@@ -105,6 +105,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 5 | pendidikan-agama-buddha | `kelas-5/pendidikan-agama-buddha/buku-guru.pdf` (2021, 240 hlm.) | `kelas-5/pendidikan-agama-buddha/buku-siswa.pdf` (2021, 240 hlm.) | lihat kolom |
 | 5 | pendidikan-agama-khonghucu | `kelas-5/pendidikan-agama-khonghucu/buku-guru.pdf` (2021, 280 hlm.) | `kelas-5/pendidikan-agama-khonghucu/buku-siswa.pdf` (2021, 224 hlm.) | lihat kolom |
 | 5 | kepercayaan | `kelas-5/kepercayaan/buku-guru.pdf` (2021, 216 hlm., teks berupa gambar) | `kelas-5/kepercayaan/buku-siswa.pdf` (2021, 192 hlm.) | lihat kolom |
+| 5 | koding-ka | `kelas-5/koding-ka/buku-guru.pdf` (Koding dan Kecerdasan Artifisial, 2025, 272 hlm.) | `kelas-5/koding-ka/buku-siswa.pdf` (2025, 208 hlm.) | lihat kolom |
 | 6 | bahasa-indonesia | `kelas-6/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
 | 6 | matematika | `kelas-6/matematika/buku-guru.pdf` (2022, 160 hlm.) | `kelas-6/matematika/buku-siswa.pdf` (2022, 160 hlm.) | lihat kolom |
 | 6 | ipas | `kelas-6/ipas/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/ipas/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
@@ -122,6 +123,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 6 | pendidikan-agama-buddha | `kelas-6/pendidikan-agama-buddha/buku-guru.pdf` (2022, 208 hlm.) | `kelas-6/pendidikan-agama-buddha/buku-siswa.pdf` (2022, 272 hlm.) | lihat kolom |
 | 6 | pendidikan-agama-khonghucu | `kelas-6/pendidikan-agama-khonghucu/buku-guru.pdf` (2022, 200 hlm., teks berupa gambar) | `kelas-6/pendidikan-agama-khonghucu/buku-siswa.pdf` (2022, 200 hlm.) | lihat kolom |
 | 6 | kepercayaan | `kelas-6/kepercayaan/buku-guru.pdf` (2022, 232 hlm.) | `kelas-6/kepercayaan/buku-siswa.pdf` (2022, 176 hlm.) | lihat kolom |
+| 6 | koding-ka | belum ditemukan | belum ditemukan | – |
 
 Sumber unduhan (2026-12-19): `static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/` (cermin Sistem Informasi Perbukuan Indonesia). Bahasa Indonesia kelas 1 diupload pemilik project.
 

@@ -27,7 +27,7 @@
         "mapel": {
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-          "description": "Kode mapel: mtk, ipas, bin, big, pancasila, pjok, musik, rupa, tari, teater, islam, kristen, katolik, hindu, buddha, khonghucu, kepercayaan.",
+          "description": "Kode mapel: mtk, ipas, bin, big, pancasila, pjok, musik, rupa, tari, teater, islam, kristen, katolik, hindu, buddha, khonghucu, kepercayaan, kka.",
           "enum": [
             "mtk",
             "ipas",
@@ -45,7 +45,8 @@
             "hindu",
             "buddha",
             "khonghucu",
-            "kepercayaan"
+            "kepercayaan",
+            "kka"
           ]
         },
         "nomor": {

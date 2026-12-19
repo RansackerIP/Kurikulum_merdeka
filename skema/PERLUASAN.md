@@ -33,6 +33,7 @@ Skema yang dipakai repo ini adalah **`skema/materi-bab.schema.json`**. Berkas it
 | Pendidikan Agama Buddha | `buddha` | `pendidikan-agama-buddha` |
 | Pendidikan Agama Khonghucu | `khonghucu` | `pendidikan-agama-khonghucu` |
 | Kepercayaan terhadap Tuhan YME | `kepercayaan` | `kepercayaan` |
+| Koding dan Kecerdasan Artifisial (kelas 5–6) | `kka` | `koding-ka` |
 
 `mtk`, `ipas`, dan `bin` adalah kode yang sudah dipakai app. Sisanya baru, dan skema menolak kode di luar daftar ini.
 

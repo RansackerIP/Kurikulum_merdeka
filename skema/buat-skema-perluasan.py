@@ -21,9 +21,9 @@ bab["tujuan"].pop("maxItems", None)
 bab["tujuan"]["description"] = "Semua tujuan pembelajaran bab, persis sesuai Buku Guru (tanpa batas jumlah)."
 # 2. Kode mapel.
 bab["mapel"]["description"] = ("Kode mapel: mtk, ipas, bin, big, pancasila, pjok, musik, rupa, tari, teater, "
-                               "islam, kristen, katolik, hindu, buddha, khonghucu, kepercayaan.")
+                               "islam, kristen, katolik, hindu, buddha, khonghucu, kepercayaan, kka.")
 bab["mapel"]["enum"] = ["mtk", "ipas", "bin", "big", "pancasila", "pjok", "musik", "rupa", "tari", "teater",
-                        "islam", "kristen", "katolik", "hindu", "buddha", "khonghucu", "kepercayaan"]
+                        "islam", "kristen", "katolik", "hindu", "buddha", "khonghucu", "kepercayaan", "kka"]
 
 # 3. Pilihan bergambar: tiap pilihan boleh punya 'gambar'.
 def tambah_gambar(pilihan):

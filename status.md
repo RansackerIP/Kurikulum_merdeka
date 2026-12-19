@@ -94,6 +94,7 @@ Status:
 | 5 | pendidikan-agama-buddha | ada (2021) | ada (2021) |
 | 5 | pendidikan-agama-khonghucu | ada (2021) | ada (2021) |
 | 5 | kepercayaan | ada (2021) | ada (2021) |
+| 5 | koding-ka | ada (2025) | ada (2025) |
 | 6 | bahasa-indonesia | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 6 | matematika | ada (2022) | ada (2022) |
 | 6 | ipas | ada (Edisi Revisi 2025) | ada (2022) |
@@ -111,6 +112,7 @@ Status:
 | 6 | pendidikan-agama-buddha | ada (2022) | ada (2022) |
 | 6 | pendidikan-agama-khonghucu | ada (2022) | ada (2022) |
 | 6 | kepercayaan | ada (2022) | ada (2022) |
+| 6 | koding-ka | belum ditemukan | belum ditemukan |
 
 ## Progres bab
 
