@@ -22,4 +22,4 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 
 | Kelas | Mapel | Buku Guru | Buku Siswa | Edisi/tahun |
 |-------|-------|-----------|------------|-------------|
-| – | – | belum ada | belum ada | – |
+| 1 | bahasa-indonesia | belum ada | `kelas-1/bahasa-indonesia/buku-siswa.pdf` (Aku Bisa!, Sofie Dewayani, 248 hlm. PDF) | Edisi Revisi 2023, ISBN 978-623-118-362-0 |
