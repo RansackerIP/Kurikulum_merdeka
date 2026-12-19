@@ -41,7 +41,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 2 | bahasa-indonesia | `kelas-2/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2024, 264 hlm.) | `kelas-2/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2024, 200 hlm.) | lihat kolom |
 | 2 | matematika | `kelas-2/matematika/buku-guru.pdf` (Cetakan pertama 2022, 200 hlm.) | `kelas-2/matematika/buku-siswa.pdf` (Cetakan pertama 2022, 272 hlm.) | lihat kolom |
 | 2 | pendidikan-pancasila | `kelas-2/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 256 hlm.) | `kelas-2/pendidikan-pancasila/buku-siswa.pdf` (2023, 192 hlm.) | lihat kolom |
-| 2 | pjok | belum ditemukan | belum ditemukan | – |
+| 2 | pjok | `kelas-2/pjok/buku-guru.pdf` (2024, 280 hlm.) | `kelas-2/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
 | 2 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
 | 2 | seni-musik | `kelas-2/seni-musik/buku-guru.pdf` (Edisi Revisi 2024, 240 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
 | 2 | seni-rupa | `kelas-2/seni-rupa/buku-guru.pdf` (Edisi Revisi 2024, 224 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
@@ -54,15 +54,15 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 2 | pendidikan-agama-buddha | `kelas-2/pendidikan-agama-buddha/buku-guru.pdf` (Cetakan pertama 2021, 272 hlm.) | `kelas-2/pendidikan-agama-buddha/buku-siswa.pdf` (2021, 224 hlm., teks berupa gambar) | lihat kolom |
 | 2 | pendidikan-agama-khonghucu | `kelas-2/pendidikan-agama-khonghucu/buku-guru.pdf` (Cetakan pertama 2021, 192 hlm.) | `kelas-2/pendidikan-agama-khonghucu/buku-siswa.pdf` (Cetakan pertama 2021, 256 hlm.) | lihat kolom |
 | 2 | kepercayaan | `kelas-2/kepercayaan/buku-guru.pdf` (Cetakan pertama 2021, 240 hlm.) | `kelas-2/kepercayaan/buku-siswa.pdf` (Cetakan pertama 2021, 192 hlm.) | lihat kolom |
-| 3 | bahasa-indonesia | `kelas-3/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | belum ditemukan | lihat kolom |
+| 3 | bahasa-indonesia | `kelas-3/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | `kelas-3/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
 | 3 | matematika | `kelas-3/matematika/buku-guru.pdf` (2022, 240 hlm.) | `kelas-3/matematika/buku-siswa.pdf` (2022, 240 hlm.) | lihat kolom |
 | 3 | ipas | `kelas-3/ipas/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | `kelas-3/ipas/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
 | 3 | pendidikan-pancasila | `kelas-3/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 272 hlm.) | `kelas-3/pendidikan-pancasila/buku-siswa.pdf` (2023, 208 hlm.) | lihat kolom |
 | 3 | pjok | `kelas-3/pjok/buku-guru.pdf` (2022, 280 hlm.) | `kelas-3/pjok/buku-siswa.pdf` (2025, 264 hlm.) | lihat kolom |
-| 3 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
-| 3 | seni-musik | `kelas-3/seni-musik/buku-guru.pdf` (2022, 208 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 3 | bahasa-inggris | `kelas-3/bahasa-inggris/buku-guru.pdf` (My Next Words Grade 3, 2022, 144 hlm.) | `kelas-3/bahasa-inggris/buku-siswa.pdf` (My Next Words Grade 3, 2022, 168 hlm.) | lihat kolom |
+| 3 | seni-musik | `kelas-3/seni-musik/buku-guru.pdf` (Edisi Revisi 2025, 224 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 3 | seni-rupa | `kelas-3/seni-rupa/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
-| 3 | seni-tari | belum ditemukan | belum ditemukan | – |
+| 3 | seni-tari | `kelas-3/seni-tari/buku-guru.pdf` (2022, 200 hlm., teks berupa gambar) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 3 | seni-teater | `kelas-3/seni-teater/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 3 | pendidikan-agama-islam | `kelas-3/pendidikan-agama-islam/buku-guru.pdf` (2022, 240 hlm.) | `kelas-3/pendidikan-agama-islam/buku-siswa.pdf` (2021, 280 hlm.) | lihat kolom |
 | 3 | pendidikan-agama-kristen | `kelas-3/pendidikan-agama-kristen/buku-guru.pdf` (2022, 232 hlm.) | `kelas-3/pendidikan-agama-kristen/buku-siswa.pdf` (2022, 208 hlm.) | lihat kolom |
@@ -110,10 +110,10 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 6 | ipas | `kelas-6/ipas/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/ipas/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
 | 6 | pendidikan-pancasila | `kelas-6/pendidikan-pancasila/buku-guru.pdf` (2023, 272 hlm.) | `kelas-6/pendidikan-pancasila/buku-siswa.pdf` (2023, 208 hlm.) | lihat kolom |
 | 6 | pjok | `kelas-6/pjok/buku-guru.pdf` (2025, 280 hlm.) | `kelas-6/pjok/buku-siswa.pdf` (2025, 200 hlm.) | lihat kolom |
-| 6 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 6 | bahasa-inggris | `kelas-6/bahasa-inggris/buku-guru.pdf` (My Next Words Grade 6, 2022, 120 hlm.) | `kelas-6/bahasa-inggris/buku-siswa.pdf` (My Next Words Grade 6, 2022, 144 hlm.) | lihat kolom |
 | 6 | seni-musik | `kelas-6/seni-musik/buku-guru.pdf` (Edisi Revisi 2025, 256 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 6 | seni-rupa | `kelas-6/seni-rupa/buku-guru.pdf` (Edisi Revisi 2025, 248 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
-| 6 | seni-tari | belum ditemukan | belum ditemukan | – |
+| 6 | seni-tari | `kelas-6/seni-tari/buku-guru.pdf` (2022, 304 hlm., teks berupa gambar) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 6 | seni-teater | `kelas-6/seni-teater/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 6 | pendidikan-agama-islam | `kelas-6/pendidikan-agama-islam/buku-guru.pdf` (2022, 176 hlm.) | `kelas-6/pendidikan-agama-islam/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
 | 6 | pendidikan-agama-kristen | `kelas-6/pendidikan-agama-kristen/buku-guru.pdf` (2022, 240 hlm.) | `kelas-6/pendidikan-agama-kristen/buku-siswa.pdf` (2022, 184 hlm.) | lihat kolom |

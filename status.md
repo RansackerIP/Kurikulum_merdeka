@@ -30,7 +30,7 @@ Status:
 | 2 | bahasa-indonesia | ada (Edisi Revisi 2024) | ada (Edisi Revisi 2024) |
 | 2 | matematika | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2022) |
 | 2 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
-| 2 | pjok | belum ditemukan | belum ditemukan |
+| 2 | pjok | ada (2024) | ada (2024) |
 | 2 | bahasa-inggris | belum ditemukan | belum ditemukan |
 | 2 | seni-musik | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 2 | seni-rupa | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
@@ -43,15 +43,15 @@ Status:
 | 2 | pendidikan-agama-buddha | ada (Cetakan pertama 2021) | ada (2021) |
 | 2 | pendidikan-agama-khonghucu | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
 | 2 | kepercayaan | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
-| 3 | bahasa-indonesia | ada (Edisi Revisi 2025) | belum ditemukan |
+| 3 | bahasa-indonesia | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 3 | matematika | ada (2022) | ada (2022) |
 | 3 | ipas | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 3 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
 | 3 | pjok | ada (2022) | ada (2025) |
-| 3 | bahasa-inggris | belum ditemukan | belum ditemukan |
-| 3 | seni-musik | ada (2022) | tidak ditemukan (hanya Panduan Guru) |
+| 3 | bahasa-inggris | ada (2022) | ada (2022) |
+| 3 | seni-musik | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
 | 3 | seni-rupa | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
-| 3 | seni-tari | belum ditemukan | belum ditemukan |
+| 3 | seni-tari | ada (2022) | tidak ditemukan (hanya Panduan Guru) |
 | 3 | seni-teater | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
 | 3 | pendidikan-agama-islam | ada (2022) | ada (2021) |
 | 3 | pendidikan-agama-kristen | ada (2022) | ada (2022) |
@@ -99,10 +99,10 @@ Status:
 | 6 | ipas | ada (Edisi Revisi 2025) | ada (2022) |
 | 6 | pendidikan-pancasila | ada (2023) | ada (2023) |
 | 6 | pjok | ada (2025) | ada (2025) |
-| 6 | bahasa-inggris | belum ditemukan | belum ditemukan |
+| 6 | bahasa-inggris | ada (2022) | ada (2022) |
 | 6 | seni-musik | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
 | 6 | seni-rupa | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
-| 6 | seni-tari | belum ditemukan | belum ditemukan |
+| 6 | seni-tari | ada (2022) | tidak ditemukan (hanya Panduan Guru) |
 | 6 | seni-teater | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
 | 6 | pendidikan-agama-islam | ada (2022) | ada (2022) |
 | 6 | pendidikan-agama-kristen | ada (2022) | ada (2022) |
