@@ -108,7 +108,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 5 | koding-ka | `kelas-5/koding-ka/buku-guru.pdf` (Koding dan Kecerdasan Artifisial, 2025, 272 hlm.) | `kelas-5/koding-ka/buku-siswa.pdf` (2025, 208 hlm.) | lihat kolom |
 | 6 | bahasa-indonesia | `kelas-6/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
 | 6 | matematika | `kelas-6/matematika/buku-guru.pdf` (2022, 160 hlm.) | `kelas-6/matematika/buku-siswa.pdf` (2022, 160 hlm.) | lihat kolom |
-| 6 | ipas | `kelas-6/ipas/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/ipas/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
+| 6 | ipas | `kelas-6/ipas/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/ipas/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
 | 6 | pendidikan-pancasila | `kelas-6/pendidikan-pancasila/buku-guru.pdf` (2023, 272 hlm.) | `kelas-6/pendidikan-pancasila/buku-siswa.pdf` (2023, 208 hlm.) | lihat kolom |
 | 6 | pjok | `kelas-6/pjok/buku-guru.pdf` (2025, 280 hlm.) | `kelas-6/pjok/buku-siswa.pdf` (2025, 200 hlm.) | lihat kolom |
 | 6 | bahasa-inggris | `kelas-6/bahasa-inggris/buku-guru.pdf` (My Next Words Grade 6, 2022, 120 hlm.) | `kelas-6/bahasa-inggris/buku-siswa.pdf` (My Next Words Grade 6, 2022, 144 hlm.) | lihat kolom |

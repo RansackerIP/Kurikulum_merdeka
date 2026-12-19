@@ -97,7 +97,7 @@ Status:
 | 5 | koding-ka | ada (2025) | ada (2025) |
 | 6 | bahasa-indonesia | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 6 | matematika | ada (2022) | ada (2022) |
-| 6 | ipas | ada (Edisi Revisi 2025) | ada (2022) |
+| 6 | ipas | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 6 | pendidikan-pancasila | ada (2023) | ada (2023) |
 | 6 | pjok | ada (2025) | ada (2025) |
 | 6 | bahasa-inggris | ada (2022) | ada (2022) |
