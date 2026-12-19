@@ -63,6 +63,8 @@ Urutan tingkat: **kelas → mapel → bab → subbab → lesson**.
 
 Subbab ditulis huruf kecil sesuai buku (`a`, `b`, `c`, …).
 
+**Buku tanpa subbab A, B, C** (mis. Bahasa Indonesia, yang dibagi per kegiatan): tiap kegiatan di tabel Tujuan Pembelajaran Buku Guru menjadi satu subbab, diberi kode A, B, C sesuai urutan buku, lalu dipecah jadi 2–4 lesson. Pemetaan ini ditandai sebagai usulan (`"pembagian": "usulan"`) dan dicatat di `materi.md`. (Keputusan pemilik project, 2026-12-19.)
+
 ## Alur kerja per bab
 
 1. Pastikan Buku Guru dan Buku Siswa untuk kelas dan mapel itu sudah ada di `sumber/`.
