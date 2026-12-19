@@ -12,6 +12,7 @@ Status:
 | Kelas | Mapel | Buku Guru | Buku Siswa |
 |-------|-------|-----------|------------|
 | 1 | bahasa-indonesia | ada (Edisi Revisi 2023) | ada (Edisi Revisi 2023) |
+| 1 | matematika | ada (Cetakan pertama 2022) | belum ada |
 
 ## Progres bab
 
@@ -25,3 +26,11 @@ Status:
 | 1 | bahasa-indonesia | 6 | Temanku Berbeda | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 7 | Aku Ingin | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 8 | Di Sekitar Rumah | mentah | 2026-12-19 | – |
+| 1 | matematika | 1 | Ayo Membilang sampai dengan 10 | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 2 | Penjumlahan sampai dengan 10 | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 3 | Pengurangan sampai dengan 10 | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 4 | Mengenal Bentuk | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 5 | Ayo Membilang sampai dengan 20 | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | Buku Siswa belum ada |
+| 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | Buku Siswa belum ada |
