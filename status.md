@@ -27,6 +27,22 @@ Status:
 | 1 | pendidikan-agama-buddha | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
 | 1 | pendidikan-agama-khonghucu | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
 | 1 | kepercayaan | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 2 | bahasa-indonesia | ada (Edisi Revisi 2024) | ada (Edisi Revisi 2024) |
+| 2 | matematika | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2022) |
+| 2 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
+| 2 | pjok | belum ditemukan | belum ditemukan |
+| 2 | bahasa-inggris | belum ditemukan | belum ditemukan |
+| 2 | seni-musik | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
+| 2 | seni-rupa | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
+| 2 | seni-tari | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
+| 2 | seni-teater | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
+| 2 | pendidikan-agama-islam | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 2 | pendidikan-agama-kristen | ada (2021) | ada (2021) |
+| 2 | pendidikan-agama-katolik | ada (Cetakan pertama 2021) | ada (2021) |
+| 2 | pendidikan-agama-hindu | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 2 | pendidikan-agama-buddha | ada (Cetakan pertama 2021) | ada (2021) |
+| 2 | pendidikan-agama-khonghucu | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 2 | kepercayaan | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
 
 ## Progres bab
 

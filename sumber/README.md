@@ -38,5 +38,25 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 1 | pendidikan-agama-buddha | `kelas-1/pendidikan-agama-buddha/buku-guru.pdf` (Cetakan pertama 2021, 216 hlm.) | `kelas-1/pendidikan-agama-buddha/buku-siswa.pdf` (Cetakan pertama 2021, 240 hlm.) | lihat kolom |
 | 1 | pendidikan-agama-khonghucu | `kelas-1/pendidikan-agama-khonghucu/buku-guru.pdf` (Cetakan pertama 2021, 192 hlm.) | `kelas-1/pendidikan-agama-khonghucu/buku-siswa.pdf` (Cetakan pertama 2021, 232 hlm.) | lihat kolom |
 | 1 | kepercayaan | `kelas-1/kepercayaan/buku-guru.pdf` (Cetakan pertama 2021, 192 hlm.) | `kelas-1/kepercayaan/buku-siswa.pdf` (Cetakan pertama 2021, 168 hlm.) | lihat kolom |
+| 2 | bahasa-indonesia | `kelas-2/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2024, 264 hlm.) | `kelas-2/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2024, 200 hlm.) | lihat kolom |
+| 2 | matematika | `kelas-2/matematika/buku-guru.pdf` (Cetakan pertama 2022, 200 hlm.) | `kelas-2/matematika/buku-siswa.pdf` (Cetakan pertama 2022, 272 hlm.) | lihat kolom |
+| 2 | pendidikan-pancasila | `kelas-2/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 256 hlm.) | `kelas-2/pendidikan-pancasila/buku-siswa.pdf` (2023, 192 hlm.) | lihat kolom |
+| 2 | pjok | belum ditemukan | belum ditemukan | – |
+| 2 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 2 | seni-musik | `kelas-2/seni-musik/buku-guru.pdf` (Edisi Revisi 2024, 240 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
+| 2 | seni-rupa | `kelas-2/seni-rupa/buku-guru.pdf` (Edisi Revisi 2024, 224 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
+| 2 | seni-tari | `kelas-2/seni-tari/buku-guru.pdf` (Edisi Revisi 2024, 184 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
+| 2 | seni-teater | `kelas-2/seni-teater/buku-guru.pdf` (Edisi Revisi 2024, 192 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
+| 2 | pendidikan-agama-islam | `kelas-2/pendidikan-agama-islam/buku-guru.pdf` (Cetakan pertama 2021, 328 hlm.) | `kelas-2/pendidikan-agama-islam/buku-siswa.pdf` (Cetakan pertama 2021, 296 hlm.) | lihat kolom |
+| 2 | pendidikan-agama-kristen | `kelas-2/pendidikan-agama-kristen/buku-guru.pdf` (2021, 296 hlm., teks berupa gambar) | `kelas-2/pendidikan-agama-kristen/buku-siswa.pdf` (2021, 240 hlm., teks berupa gambar) | lihat kolom |
+| 2 | pendidikan-agama-katolik | `kelas-2/pendidikan-agama-katolik/buku-guru.pdf` (Cetakan pertama 2021, 176 hlm.) | `kelas-2/pendidikan-agama-katolik/buku-siswa.pdf` (2021, 160 hlm., teks berupa gambar) | lihat kolom |
+| 2 | pendidikan-agama-hindu | `kelas-2/pendidikan-agama-hindu/buku-guru.pdf` (Cetakan pertama 2021, 208 hlm.) | `kelas-2/pendidikan-agama-hindu/buku-siswa.pdf` (Cetakan pertama 2021, 144 hlm.) | lihat kolom |
+| 2 | pendidikan-agama-buddha | `kelas-2/pendidikan-agama-buddha/buku-guru.pdf` (Cetakan pertama 2021, 272 hlm.) | `kelas-2/pendidikan-agama-buddha/buku-siswa.pdf` (2021, 224 hlm., teks berupa gambar) | lihat kolom |
+| 2 | pendidikan-agama-khonghucu | `kelas-2/pendidikan-agama-khonghucu/buku-guru.pdf` (Cetakan pertama 2021, 192 hlm.) | `kelas-2/pendidikan-agama-khonghucu/buku-siswa.pdf` (Cetakan pertama 2021, 256 hlm.) | lihat kolom |
+| 2 | kepercayaan | `kelas-2/kepercayaan/buku-guru.pdf` (Cetakan pertama 2021, 240 hlm.) | `kelas-2/kepercayaan/buku-siswa.pdf` (Cetakan pertama 2021, 192 hlm.) | lihat kolom |
 
 Sumber unduhan (2026-12-19): `static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/` (cermin Sistem Informasi Perbukuan Indonesia). Bahasa Indonesia kelas 1 diupload pemilik project.
+
+PDF kelas 2 disimpan dengan **Git LFS** (lihat `.gitattributes`), karena beberapa file melebihi 100 MB. Setelah clone, jalankan `git lfs pull` untuk mengambil isinya.
+
+"Teks berupa gambar" berarti PDF tidak punya teks yang bisa disalin; isinya harus dibaca secara visual/OCR.
