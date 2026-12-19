@@ -26,7 +26,9 @@ Kurikulum_merdeka/
   sumber/                    # PDF buku asli (lihat sumber/README.md)
   cp/                        # Capaian Pembelajaran per fase & mapel
   skema/
-    standar-clevora-v1/      # Standar JSON Materi Bab Clevora: panduan, skema, pemeriksa, contoh
+    standar-clevora-v1/      # Standar JSON Materi Bab Clevora asli: panduan, skema, pemeriksa, contoh
+    materi-bab.schema.json   # skema yang dipakai repo ini: Standar v1 + perluasan
+    PERLUASAN.md             # isi perluasan: kode mapel, pilihan bergambar, pasangkan, tujuan tanpa batas
     rujukan.schema.json      # skema rujukan.json
     templat/                 # templat file bab + 00-indeks.md
     contoh/                  # contoh aset-brief
@@ -49,7 +51,7 @@ Sejak 2026-12-19 (keputusan pemilik project) data bab memakai **Standar JSON Mat
 
 Standar itu menolak kolom tambahan, jadi data buku yang tidak punya tempat di sana disimpan di **`rujukan.json`** (`skema/rujukan.schema.json`):
 
-- Capaian Pembelajaran dan **semua** Tujuan Pembelajaran persis sesuai buku (di berkas bab, `tujuan` dibatasi 5).
+- Capaian Pembelajaran dan Tujuan Pembelajaran persis sesuai buku, lengkap dengan halaman sumbernya.
 - Fase, elemen, prasyarat bab, status.
 - Subbab buku (A, B, C, …), halaman sumbernya, dan bagian `materi` mana yang memuatnya.
 - Asal tiap varian soal: `buku`, `adaptasi`, atau `usulan`.
@@ -63,13 +65,18 @@ Standar itu menolak kolom tambahan, jadi data buku yang tidak punya tempat di sa
 node skema/standar-clevora-v1/cek-materi.mjs konten/
 ```
 
-Berkas yang masih ada **galat** belum boleh berstatus `review-guru`.
+Berkas yang masih ada **galat** selain galat perluasan (lihat di bawah) belum boleh berstatus `review-guru`. Bentuk berkas juga divalidasi terhadap `skema/materi-bab.schema.json`.
 
-### Hal yang belum diputuskan tim pengembang
+### Perluasan atas standar
 
-- Kode mapel selain `mtk`, `ipas`, `bin` (Pancasila, PJOK, Seni, Agama, Bahasa Inggris).
-- Pilihan jawaban berupa gambar dan soal mencocokkan (belum ada di standar v1; penting untuk kelas 1).
-- Jenis `angka` dan `urutkan` belum tampil di app.
+Atas keputusan pemilik project (2026-12-20), repo ini memakai `skema/materi-bab.schema.json`, yaitu Standar v1 ditambah empat hal (rinci di `skema/PERLUASAN.md`):
+
+1. `bab.tujuan` memuat semua tujuan pembelajaran sesuai buku, tanpa batas 5.
+2. Kode mapel untuk semua mapel SD (`big`, `pancasila`, `pjok`, `musik`, `islam`, dst.).
+3. Pilihan jawaban boleh bergambar (`pilihan[].gambar`).
+4. Jenis soal baru `pasangkan` untuk soal mencocokkan.
+
+`cek-materi.mjs` versi 1 belum mengenal perluasan ini dan akan melaporkannya sebagai galat. Galat lain tetap harus diperbaiki. Jenis `angka`, `urutkan`, dan `pasangkan` belum tampil di app.
 
 ## Aturan penamaan
 
@@ -82,7 +89,7 @@ Berkas yang masih ada **galat** belum boleh berstatus `review-guru`.
 
 | Jenis | Pola | Contoh |
 |-------|------|--------|
-| Bab | `{kode-mapel}-{kelas}-{nomor}` | `mtk-1-1`, `bin-1-1` |
+| Bab | `{kode-mapel}-{kelas}-{nomor}` (kode di `skema/PERLUASAN.md`) | `mtk-1-1`, `bin-1-1`, `pancasila-1-1` |
 | Bagian materi, putaran, slot, varian | huruf kecil, angka, tanda hubung; unik dalam satu berkas | `bilangan-1-5`, `mb-p1-a1` |
 | Aset khusus bab | `{id-bab}-ast{NN}` | `mtk-1-1-ast01` |
 | Alat bantu (lintas bab) | `alat-{nama}` | `alat-bingkai-10` |
