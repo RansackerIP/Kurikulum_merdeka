@@ -31,7 +31,7 @@ Status:
 | 2 | matematika | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2022) |
 | 2 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
 | 2 | pjok | ada (2024) | ada (2024) |
-| 2 | bahasa-inggris | belum ditemukan | belum ditemukan |
+| 2 | bahasa-inggris | ada (salinan pihak ketiga) | ada (salinan pihak ketiga) |
 | 2 | seni-musik | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 2 | seni-rupa | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 2 | seni-tari | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
@@ -82,7 +82,7 @@ Status:
 | 5 | ipas | ada (Edisi Revisi 2024) | ada (Edisi Revisi 2024) |
 | 5 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (192 hlm.) |
 | 5 | pjok | ada (2024) | ada (2024) |
-| 5 | bahasa-inggris | belum ditemukan | belum ditemukan |
+| 5 | bahasa-inggris | ada (2021, salinan pihak ketiga) | ada (salinan pihak ketiga) |
 | 5 | seni-musik | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 5 | seni-rupa | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 5 | seni-tari | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |

@@ -42,7 +42,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 2 | matematika | `kelas-2/matematika/buku-guru.pdf` (Cetakan pertama 2022, 200 hlm.) | `kelas-2/matematika/buku-siswa.pdf` (Cetakan pertama 2022, 272 hlm.) | lihat kolom |
 | 2 | pendidikan-pancasila | `kelas-2/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 256 hlm.) | `kelas-2/pendidikan-pancasila/buku-siswa.pdf` (2023, 192 hlm.) | lihat kolom |
 | 2 | pjok | `kelas-2/pjok/buku-guru.pdf` (2024, 280 hlm.) | `kelas-2/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
-| 2 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 2 | bahasa-inggris | `kelas-2/bahasa-inggris/buku-guru.pdf` (My Next Words Grade 2 Teacher's Book, 152 hlm., teks berupa gambar, salinan pihak ketiga) | `kelas-2/bahasa-inggris/buku-siswa.pdf` (My Next Words Grade 2 Student's Book, 152 hlm., teks berupa gambar, salinan pihak ketiga) | lihat kolom |
 | 2 | seni-musik | `kelas-2/seni-musik/buku-guru.pdf` (Edisi Revisi 2024, 240 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
 | 2 | seni-rupa | `kelas-2/seni-rupa/buku-guru.pdf` (Edisi Revisi 2024, 224 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
 | 2 | seni-tari | `kelas-2/seni-tari/buku-guru.pdf` (Edisi Revisi 2024, 184 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
@@ -93,7 +93,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 5 | ipas | `kelas-5/ipas/buku-guru.pdf` (Edisi Revisi 2024, 264 hlm.) | `kelas-5/ipas/buku-siswa.pdf` (Edisi Revisi 2024, 208 hlm.) | lihat kolom |
 | 5 | pendidikan-pancasila | `kelas-5/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 192 hlm.) | `kelas-5/pendidikan-pancasila/buku-siswa.pdf` (192 hlm.) | lihat kolom |
 | 5 | pjok | `kelas-5/pjok/buku-guru.pdf` (2024, 280 hlm.) | `kelas-5/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
-| 5 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 5 | bahasa-inggris | `kelas-5/bahasa-inggris/buku-guru.pdf` (My Next Words Grade 5 Teacher's Book, 2021, 160 hlm., salinan pihak ketiga) | `kelas-5/bahasa-inggris/buku-siswa.pdf` (My Next Words Grade 5 Student's Book, 136 hlm., teks berupa gambar, salinan pihak ketiga) | lihat kolom |
 | 5 | seni-musik | `kelas-5/seni-musik/buku-guru.pdf` (Edisi Revisi 2024, 248 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 5 | seni-rupa | `kelas-5/seni-rupa/buku-guru.pdf` (Edisi Revisi 2024, 208 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 5 | seni-tari | `kelas-5/seni-tari/buku-guru.pdf` (Edisi Revisi 2024, 184 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
@@ -130,3 +130,10 @@ Sumber unduhan (2026-12-19): `static.sc.cloudapp.web.id/content/pdf/bukuteks/kur
 PDF kelas 2 sampai 6 disimpan dengan **Git LFS** (lihat `.gitattributes`), karena beberapa file melebihi 100 MB. Setelah clone, jalankan `git lfs pull` untuk mengambil isinya.
 
 "Teks berupa gambar" berarti PDF tidak punya teks yang bisa disalin; isinya harus dibaca secara visual/OCR.
+
+### Buku dari salinan pihak ketiga
+
+Bahasa Inggris kelas 2 dan kelas 5 (My Next Words) tidak tersedia di server Pusat Perbukuan saat diunduh (2026-12-20), jadi diambil dari salinan publik di Google Drive atas persetujuan pemilik project. Sampul, penerbit (Pusat Perbukuan Kemendikbudristek), dan nomor jilidnya sudah dicocokkan dengan seri resmi (ISBN jilid lengkap Buku Guru 978-602-244-508-1).
+
+- Kelas 2: tiap halaman diberi tulisan merah kecil berisi tautan iklan oleh pengunggahnya. Isi bukunya tidak berubah, tetapi tulisan itu bukan bagian dari buku. Ganti dengan berkas resmi bila sudah tersedia.
+- Kelas 5: tanpa tambahan apa pun.
