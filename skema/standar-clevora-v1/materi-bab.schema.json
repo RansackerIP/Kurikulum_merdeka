@@ -1,0 +1,824 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "description": "Opsional. Alamat berkas skema untuk editor.",
+      "type": "string"
+    },
+    "versiStandar": {
+      "type": "number",
+      "const": 1,
+      "description": "Versi standar ini. Isi 1."
+    },
+    "bab": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Id bab = mapel-kelas-nomor, mis. \"ipas-5-2\"."
+        },
+        "kelas": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6,
+          "description": "Kelas 1–6."
+        },
+        "mapel": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Kode mapel: \"mtk\", \"ipas\", atau \"bin\". Kode baru disepakati dulu dengan tim."
+        },
+        "nomor": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30,
+          "description": "Nomor bab di buku."
+        },
+        "judul": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Judul bab, mis. \"Rangkaian Listrik Sederhana\"."
+        },
+        "konsep": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Inti bab dalam satu frasa, dipakai di kalimat rapor: \"... memahami <konsep>\"."
+        },
+        "tujuan": {
+          "minItems": 1,
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Satu tujuan, dimulai dengan kata kerja: \"Membedakan ...\"."
+          },
+          "description": "1–5 tujuan belajar."
+        },
+        "sumber": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Opsional. Rujukan buku/kurikulum."
+        },
+        "catatan": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Opsional. Catatan untuk tim (fakta yang perlu dicek guru, dsb.). Tidak dilihat anak."
+        }
+      },
+      "required": [
+        "id",
+        "kelas",
+        "mapel",
+        "nomor",
+        "judul",
+        "konsep",
+        "tujuan"
+      ],
+      "additionalProperties": false,
+      "description": "Identitas bab."
+    },
+    "kataKunci": {
+      "minItems": 1,
+      "maxItems": 10,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kata": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Istilah."
+          },
+          "arti": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Arti dengan bahasa anak."
+          }
+        },
+        "required": [
+          "kata",
+          "arti"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Opsional. Istilah penting bab."
+    },
+    "kesalahanUmum": {
+      "minItems": 1,
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Id kesalahan, unik di seluruh berkas."
+          },
+          "anggapan": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Anggapan keliru yang sering muncul, mis. \"Lampu pasti menyala asal ada baterai\"."
+          },
+          "pelurusan": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Kalimat untuk meluruskannya dengan bahasa anak."
+          }
+        },
+        "required": [
+          "id",
+          "anggapan",
+          "pelurusan"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Opsional. Anggapan keliru yang sering muncul. Dipakai untuk koreksi dan rapor."
+    },
+    "tokohTamu": {
+      "description": "Opsional. Tokoh sejarah yang hadir sebagai tamu di adegan. Kak Tata tetap pemandu.",
+      "type": "object",
+      "properties": {
+        "nama": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Nama tokoh."
+        },
+        "keterangan": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Siapa tokoh ini dalam satu frasa, mis. \"ilmuwan dari Inggris\"."
+        },
+        "peran": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Apa yang dilakukan tokoh di adegan."
+        }
+      },
+      "required": [
+        "nama",
+        "keterangan",
+        "peran"
+      ],
+      "additionalProperties": false
+    },
+    "materi": {
+      "minItems": 1,
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Id bagian, unik di seluruh berkas."
+          },
+          "judul": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Judul bagian."
+          },
+          "penjelasan": {
+            "minItems": 1,
+            "maxItems": 8,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Satu kalimat yang diucapkan Kak Tata."
+            },
+            "description": "1–8 kalimat penjelasan, berurutan."
+          },
+          "contoh": {
+            "minItems": 1,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Satu contoh."
+            },
+            "description": "Opsional. Contoh dari kehidupan sehari-hari anak."
+          },
+          "ideInteraksi": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Opsional. Apa yang anak lakukan di layar, mis. \"menyambungkan kabel yang lepas, lampu menyala\"."
+          },
+          "gambar": {
+            "minItems": 1,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Satu gambaran."
+            },
+            "description": "Opsional. Gambaran ilustrasi yang dibutuhkan."
+          }
+        },
+        "required": [
+          "id",
+          "judul",
+          "penjelasan"
+        ],
+        "additionalProperties": false,
+        "description": "Satu bagian materi (submateri)."
+      },
+      "description": "Isi materi per bagian, berurutan. Bahan untuk adegan dan narasi."
+    },
+    "ideGame": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Opsional. Ide game untuk bab ini."
+    },
+    "latihan": {
+      "type": "object",
+      "properties": {
+        "aturan": {
+          "type": "object",
+          "properties": {
+            "percobaan": {
+              "description": "Kesempatan menjawab tiap kali soal muncul. Bawaan 2.",
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            },
+            "munculLagi": {
+              "description": "Berapa kali soal yang belum tepat muncul lagi di akhir putaran. Bawaan 1.",
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "ulangPutaran": {
+              "description": "Berapa kali putaran yang belum tuntas diulang dengan soal setara. Bawaan 1.",
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "additionalProperties": false,
+          "description": "Opsional. Kosongkan untuk memakai aturan bawaan (2 / 1 / 1)."
+        },
+        "saran": {
+          "type": "object",
+          "properties": {
+            "baik": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Saran kegiatan di rumah bila anak sudah lancar."
+            },
+            "belum-konsisten": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Saran bila anak kadang tepat, kadang belum."
+            },
+            "perlu-didampingi": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Saran bila anak perlu didampingi. Boleh mengajak bicara dengan guru."
+            }
+          },
+          "required": [
+            "baik",
+            "belum-konsisten",
+            "perlu-didampingi"
+          ],
+          "additionalProperties": false,
+          "description": "Satu langkah sederhana untuk orang tua per hasil latihan. Tidak melabeli anak."
+        },
+        "putaran": {
+          "minItems": 3,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Id putaran, unik di seluruh berkas."
+              },
+              "fokus": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Apa yang dilatih putaran ini, untuk guru dan perancang. Tidak dilihat anak."
+              },
+              "slot": {
+                "minItems": 2,
+                "maxItems": 5,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                      "description": "Id slot, unik di seluruh berkas."
+                    },
+                    "ringkas": {
+                      "type": "string",
+                      "minLength": 1,
+                      "description": "Nama pendek soal ini untuk rapor orang tua & guru, mis. \"Saklar terbuka\". Paling banyak 6 kata."
+                    },
+                    "varian": {
+                      "minItems": 2,
+                      "maxItems": 4,
+                      "type": "array",
+                      "items": {
+                        "oneOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                "description": "Id soal, unik di seluruh berkas."
+                              },
+                              "jenis": {
+                                "type": "string",
+                                "const": "pilihan",
+                                "description": "Pilih satu jawaban. Juga dipakai untuk benar/salah dan menyala/padam."
+                              },
+                              "tanya": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Pertanyaan, satu kalimat pendek."
+                              },
+                              "cerita": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Cerita pendek yang dibaca sebelum pertanyaan."
+                              },
+                              "kutipan": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Kalimat yang ditanyakan, ditampilkan sebagai teks."
+                              },
+                              "gambar": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Gambaran ilustrasi yang perlu digambar, mis. \"baterai, lampu, saklar terbuka\"."
+                              },
+                              "pilihan": {
+                                "minItems": 2,
+                                "maxItems": 4,
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "id": {
+                                      "type": "string",
+                                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                      "description": "Id pilihan, unik di soal ini, mis. \"menyala\". Kunci mengacu ke id ini."
+                                    },
+                                    "label": {
+                                      "type": "string",
+                                      "minLength": 1,
+                                      "description": "Teks pilihan yang dilihat dan didengar anak. Pendek, paling banyak 8 kata."
+                                    },
+                                    "kesalahan": {
+                                      "type": "string",
+                                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                      "description": "Opsional. Id kesalahan umum (lihat kesalahanUmum) yang biasanya membuat anak memilih ini."
+                                    }
+                                  },
+                                  "required": [
+                                    "id",
+                                    "label"
+                                  ],
+                                  "additionalProperties": false,
+                                  "description": "Satu pilihan jawaban."
+                                },
+                                "description": "2–4 pilihan. Urutannya bisa diacak app."
+                              },
+                              "kunci": {
+                                "type": "string",
+                                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                "description": "Id pilihan yang tepat."
+                              },
+                              "petunjuk": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Diucapkan saat jawaban pertama belum tepat. Menunjukkan cara berpikir, bukan jawabannya."
+                              },
+                              "alasan": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Kenapa kuncinya tepat. Diucapkan saat tepat dan saat dibahas bersama."
+                              },
+                              "koreksi": {
+                                "description": "Opsional. Koreksi khusus per pilihan yang belum tepat: { \"id-pilihan\": \"kalimat\" }. Tanpa ini, petunjuk yang dipakai.",
+                                "type": "object",
+                                "propertyNames": {
+                                  "type": "string"
+                                },
+                                "additionalProperties": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "description": "Kalimat koreksi untuk pilihan ini."
+                                }
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "jenis",
+                              "tanya",
+                              "pilihan",
+                              "kunci",
+                              "petunjuk",
+                              "alasan"
+                            ],
+                            "additionalProperties": false,
+                            "description": "Soal pilihan."
+                          },
+                          {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                "description": "Id soal, unik di seluruh berkas."
+                              },
+                              "jenis": {
+                                "type": "string",
+                                "const": "pecahan",
+                                "description": "Penjumlahan dua pecahan berpenyebut sama. Jawaban dihitung kode."
+                              },
+                              "bentuk": {
+                                "type": "string",
+                                "enum": [
+                                  "hitung",
+                                  "cerita",
+                                  "arsir"
+                                ],
+                                "description": "hitung = anak menulis hasil; cerita = soal cerita; arsir = anak mewarnai batang (hasil tidak boleh lebih dari 1)."
+                              },
+                              "operasi": {
+                                "description": "Sementara hanya \"tambah\". Boleh dikosongkan.",
+                                "type": "string",
+                                "const": "tambah"
+                              },
+                              "suku": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "string",
+                                    "pattern": "^\\d+\\/\\d+$",
+                                    "description": "Suku pertama, mis. \"1/4\"."
+                                  },
+                                  {
+                                    "type": "string",
+                                    "pattern": "^\\d+\\/\\d+$",
+                                    "description": "Suku kedua, penyebutnya sama, mis. \"2/4\"."
+                                  }
+                                ],
+                                "items": false,
+                                "minItems": 2,
+                                "maxItems": 2,
+                                "description": "Dua pecahan yang dijumlahkan."
+                              },
+                              "cerita": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Wajib untuk bentuk cerita. Cerita pendek berisi kedua pecahan."
+                              },
+                              "tanya": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Wajib untuk bentuk cerita. Pertanyaannya."
+                              },
+                              "kunci": {
+                                "type": "string",
+                                "pattern": "^\\d+\\/\\d+$",
+                                "description": "Opsional. Hasil menurut penulis; kode memeriksa hasil ini cocok dengan hitungannya."
+                              },
+                              "petunjuk": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Petunjuk tambahan; koreksi per jenis kesalahan sudah disediakan app."
+                              },
+                              "alasan": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Penjelasan saat dibahas bersama."
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "jenis",
+                              "bentuk",
+                              "suku"
+                            ],
+                            "additionalProperties": false,
+                            "description": "Soal pecahan."
+                          },
+                          {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                "description": "Id soal, unik di seluruh berkas."
+                              },
+                              "jenis": {
+                                "type": "string",
+                                "const": "angka",
+                                "description": "Anak mengetik satu bilangan. Tampilan di app menyusul."
+                              },
+                              "tanya": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Pertanyaan, satu kalimat pendek."
+                              },
+                              "cerita": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Cerita pendek sebelum pertanyaan."
+                              },
+                              "gambar": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Gambaran ilustrasi yang perlu digambar."
+                              },
+                              "kunci": {
+                                "type": "number",
+                                "description": "Bilangan yang tepat. Desimal memakai titik, mis. 2.5."
+                              },
+                              "satuan": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Opsional. Satuan di samping kotak jawaban, mis. \"cm\"."
+                              },
+                              "petunjuk": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Diucapkan saat jawaban pertama belum tepat."
+                              },
+                              "alasan": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Cara mendapatkan jawabannya, untuk dibahas bersama."
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "jenis",
+                              "tanya",
+                              "kunci",
+                              "petunjuk",
+                              "alasan"
+                            ],
+                            "additionalProperties": false,
+                            "description": "Soal isian angka."
+                          },
+                          {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                                "description": "Id soal, unik di seluruh berkas."
+                              },
+                              "jenis": {
+                                "type": "string",
+                                "const": "urutkan",
+                                "description": "Anak menyusun butir menjadi urutan yang tepat. Tampilan di app menyusul."
+                              },
+                              "tanya": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Perintah, mis. \"Urutkan dari yang paling kecil.\""
+                              },
+                              "butir": {
+                                "minItems": 3,
+                                "maxItems": 6,
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "description": "Satu butir."
+                                },
+                                "description": "3–6 butir, ditulis dalam URUTAN YANG TEPAT. App mengacaknya."
+                              },
+                              "petunjuk": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Diucapkan saat jawaban pertama belum tepat."
+                              },
+                              "alasan": {
+                                "type": "string",
+                                "minLength": 1,
+                                "description": "Kenapa urutannya begitu, untuk dibahas bersama."
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "jenis",
+                              "tanya",
+                              "butir",
+                              "petunjuk",
+                              "alasan"
+                            ],
+                            "additionalProperties": false,
+                            "description": "Soal mengurutkan."
+                          }
+                        ],
+                        "description": "Satu soal. Bentuknya ditentukan kolom jenis."
+                      },
+                      "description": "2–4 soal SETARA: konsep dan jenis sama, angka/benda/cerita beda. Varian berikutnya dipakai saat soal muncul lagi atau putaran diulang."
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "ringkas",
+                    "varian"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Satu soal dalam putaran beserta soal setaranya."
+                },
+                "description": "2–5 soal per putaran. Putaran itu pendek."
+              }
+            },
+            "required": [
+              "id",
+              "fokus",
+              "slot"
+            ],
+            "additionalProperties": false,
+            "description": "Satu putaran. Putaran disusun dari yang paling mudah."
+          },
+          "description": "3–4 putaran, dari yang paling mudah ke paling sulit."
+        }
+      },
+      "required": [
+        "saran",
+        "putaran"
+      ],
+      "additionalProperties": false,
+      "description": "Soal latihan bab dalam putaran bertingkat (D-88)."
+    },
+    "video": {
+      "type": "object",
+      "properties": {
+        "judul": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Judul video."
+        },
+        "segmen": {
+          "minItems": 1,
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Id segmen, unik di seluruh berkas."
+              },
+              "narasi": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Narasi segmen ini, kalimat pendek."
+              },
+              "visual": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Opsional. Apa yang tampil di layar."
+              }
+            },
+            "required": [
+              "id",
+              "narasi"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Segmen video berurutan."
+        },
+        "checkpoint": {
+          "minItems": 1,
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Id checkpoint, unik di seluruh berkas."
+              },
+              "setelah": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Id segmen; video berhenti di akhir segmen ini."
+              },
+              "tanya": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Pertanyaan."
+              },
+              "kutipan": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Opsional. Kalimat yang ditanyakan."
+              },
+              "pilihan": {
+                "minItems": 2,
+                "maxItems": 4,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                      "description": "Id pilihan, unik di soal ini, mis. \"menyala\". Kunci mengacu ke id ini."
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "description": "Teks pilihan yang dilihat dan didengar anak. Pendek, paling banyak 8 kata."
+                    },
+                    "kesalahan": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                      "description": "Opsional. Id kesalahan umum (lihat kesalahanUmum) yang biasanya membuat anak memilih ini."
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "label"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Satu pilihan jawaban."
+                },
+                "description": "2–4 pilihan."
+              },
+              "kunci": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Id pilihan yang tepat."
+              },
+              "petunjuk": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Diucapkan saat jawaban pertama belum tepat."
+              },
+              "alasan": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Kenapa kuncinya tepat."
+              }
+            },
+            "required": [
+              "id",
+              "setelah",
+              "tanya",
+              "pilihan",
+              "kunci",
+              "petunjuk",
+              "alasan"
+            ],
+            "additionalProperties": false,
+            "description": "Pertanyaan di tengah video. Tidak bisa dilompati."
+          },
+          "description": "1–6 checkpoint."
+        }
+      },
+      "required": [
+        "judul",
+        "segmen",
+        "checkpoint"
+      ],
+      "additionalProperties": false,
+      "description": "Opsional. Video + checkpoint (konten tipe B)."
+    },
+    "rangkuman": {
+      "minItems": 2,
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Satu kalimat rangkuman."
+      },
+      "description": "2–5 kalimat rangkuman di akhir bab."
+    }
+  },
+  "required": [
+    "versiStandar",
+    "bab",
+    "materi",
+    "latihan",
+    "rangkuman"
+  ],
+  "additionalProperties": false,
+  "description": "Materi satu bab Clevora (standar versi 1).",
+  "$id": "materi-bab.schema.json",
+  "title": "Materi Bab Clevora"
+}

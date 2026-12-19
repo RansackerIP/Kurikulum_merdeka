@@ -1,0 +1,365 @@
+{
+  "$schema": "../materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-5-2",
+    "kelas": 5,
+    "mapel": "ipas",
+    "nomor": 2,
+    "judul": "Rangkaian Listrik Sederhana",
+    "konsep": "rangkaian listrik sederhana (rangkaian tertutup dan terbuka, saklar, bahan penghantar)",
+    "tujuan": [
+      "Menyebutkan bagian rangkaian listrik sederhana: baterai, kabel, lampu, dan saklar.",
+      "Membedakan rangkaian tertutup dan rangkaian terbuka.",
+      "Menjelaskan guna saklar.",
+      "Mengelompokkan benda penghantar dan bukan penghantar listrik."
+    ],
+    "catatan": "Contoh dari bab yang sudah ada di app. Nomor bab mengikuti data contoh, bukan daftar kurikulum resmi."
+  },
+  "kataKunci": [
+    { "kata": "rangkaian tertutup", "arti": "Jalan listrik tersambung melingkar tanpa putus, jadi lampu menyala." },
+    { "kata": "rangkaian terbuka", "arti": "Jalan listrik terputus di satu tempat, jadi lampu padam." },
+    { "kata": "saklar", "arti": "Alat untuk menyambung dan memutus jalan listrik." },
+    { "kata": "penghantar", "arti": "Benda yang mudah dilewati listrik, misalnya logam." }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "asal-ada-baterai",
+      "anggapan": "Lampu pasti menyala asal ada baterai.",
+      "pelurusan": "Baterai saja belum cukup. Jalan listriknya harus tersambung melingkar tanpa putus."
+    },
+    {
+      "id": "saklar-menambah-tenaga",
+      "anggapan": "Saklar menambah tenaga listrik.",
+      "pelurusan": "Saklar tidak menambah listrik. Saklar hanya menyambung atau memutus jalannya."
+    },
+    {
+      "id": "semua-benda-menghantar",
+      "anggapan": "Semua benda bisa dilewati listrik.",
+      "pelurusan": "Hanya benda penghantar, seperti logam, yang mudah dilewati listrik. Karet, plastik, dan kayu kering tidak."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bagian-rangkaian",
+      "judul": "Bagian rangkaian",
+      "penjelasan": [
+        "Rangkaian listrik sederhana punya tiga bagian: baterai, kabel, dan lampu.",
+        "Baterai memberi tenaga listrik.",
+        "Kabel menjadi jalan listrik.",
+        "Lampu menyala saat listrik mengalir melewatinya."
+      ],
+      "contoh": ["Senter berisi baterai, kabel kecil, dan lampu."],
+      "ideInteraksi": "Anak mengetuk baterai, kabel, dan lampu satu per satu; Kak Tata menyebut gunanya.",
+      "gambar": ["Satu baterai, dua kabel, dan satu lampu di atas meja."]
+    },
+    {
+      "id": "tertutup-terbuka",
+      "judul": "Rangkaian tertutup dan terbuka",
+      "penjelasan": [
+        "Listrik keluar dari kutub plus baterai, lewat lampu, lalu kembali ke kutub minus.",
+        "Kalau jalannya tersambung melingkar tanpa putus, lampu menyala. Ini rangkaian tertutup.",
+        "Kalau satu kabel lepas, jalannya putus dan lampu padam. Ini rangkaian terbuka."
+      ],
+      "ideInteraksi": "Anak menarik ujung kabel yang lepas ke baterai; lampu menyala. Lalu melepasnya lagi; lampu padam.",
+      "gambar": ["Rangkaian dengan satu kabel lepas dari baterai."]
+    },
+    {
+      "id": "guna-saklar",
+      "judul": "Saklar",
+      "penjelasan": [
+        "Saklar dipasang di jalan listrik.",
+        "Saat saklar tertutup, jalan listrik tersambung dan lampu menyala.",
+        "Saat saklar dibuka, jalannya terputus dan lampu padam."
+      ],
+      "contoh": ["Saklar lampu di dinding rumah.", "Tombol di senter."],
+      "ideInteraksi": "Anak menggeser tuas saklar; lampu menyala dan padam."
+    },
+    {
+      "id": "bahan-penghantar",
+      "judul": "Penghantar listrik",
+      "penjelasan": [
+        "Benda yang mudah dilewati listrik disebut penghantar.",
+        "Logam seperti sendok besi, paku, dan kawat tembaga adalah penghantar.",
+        "Karet, plastik, dan kayu kering sulit dilewati listrik. Benda itu bukan penghantar."
+      ],
+      "ideInteraksi": "Anak menaruh benda di celah rangkaian; lampu hanya menyala untuk benda logam."
+    }
+  ],
+  "ideGame": "Lampu Jalan: anak menyalakan lampu jalan kota dengan menyambungkan kabel, saklar, dan bahan yang tepat.",
+  "latihan": {
+    "saran": {
+      "baik": "Minta anak menunjukkan saklar lampu di rumah dan menjelaskan apa yang terjadi saat saklar ditekan.",
+      "belum-konsisten": "Ajak anak memakai senter: buka tutup tempat baterainya, lalu bicarakan kenapa senter padam saat baterainya dilepas.",
+      "perlu-didampingi": "Dampingi dengan senter atau mainan berbaterai: tunjukkan baterai, saklar, dan lampunya, lalu nyalakan dan padamkan bersama. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "rl-p1",
+        "fokus": "Mengenali rangkaian tertutup dan terbuka dari gambar.",
+        "slot": [
+          {
+            "id": "rl-p1-tertutup",
+            "ringkas": "Rangkaian tertutup",
+            "varian": [
+              {
+                "id": "rl-p1-tertutup-a",
+                "jenis": "pilihan",
+                "tanya": "Lampu di rangkaian ini menyala atau padam?",
+                "gambar": "Baterai, dua kabel, dan lampu tersambung melingkar tanpa putus.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "menyala",
+                "petunjuk": "Ikuti kabelnya dari plus baterai. Apakah jalannya kembali sampai ke minus?",
+                "alasan": "Rangkaiannya tertutup, jadi listrik bisa berputar dan lampunya menyala."
+              },
+              {
+                "id": "rl-p1-tertutup-b",
+                "jenis": "pilihan",
+                "tanya": "Lampu di rangkaian ini menyala atau padam?",
+                "gambar": "Baterai, saklar tertutup, dan lampu tersambung melingkar.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "menyala",
+                "petunjuk": "Lihat saklarnya, lalu ikuti kabelnya. Adakah bagian yang putus?",
+                "alasan": "Saklarnya tertutup dan semua kabel tersambung, jadi lampunya menyala."
+              }
+            ]
+          },
+          {
+            "id": "rl-p1-terbuka",
+            "ringkas": "Kabel lepas",
+            "varian": [
+              {
+                "id": "rl-p1-terbuka-a",
+                "jenis": "pilihan",
+                "tanya": "Lampu di rangkaian ini menyala atau padam?",
+                "gambar": "Kabel dari lampu tidak sampai ke kutub minus baterai.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala", "kesalahan": "asal-ada-baterai" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "padam",
+                "petunjuk": "Ikuti kabel dari lampu. Apakah kabelnya kembali ke baterai?",
+                "alasan": "Kabelnya lepas, jadi jalannya terputus dan lampunya padam."
+              },
+              {
+                "id": "rl-p1-terbuka-b",
+                "jenis": "pilihan",
+                "tanya": "Lampu di rangkaian ini menyala atau padam?",
+                "gambar": "Kabel dari kutub plus baterai lepas dan tidak menyentuh lampu.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala", "kesalahan": "asal-ada-baterai" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "padam",
+                "petunjuk": "Mulai dari plus baterai. Apakah kabelnya sampai ke lampu?",
+                "alasan": "Kabel dari baterai tidak sampai ke lampu, jadi rangkaiannya terbuka dan lampunya padam."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rl-p2",
+        "fokus": "Memahami guna saklar.",
+        "slot": [
+          {
+            "id": "rl-p2-saklar-terbuka",
+            "ringkas": "Saklar terbuka",
+            "varian": [
+              {
+                "id": "rl-p2-saklar-terbuka-a",
+                "jenis": "pilihan",
+                "tanya": "Lampu di rangkaian ini menyala atau padam?",
+                "gambar": "Baterai, lampu, dan saklar yang terbuka.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala", "kesalahan": "asal-ada-baterai" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "padam",
+                "petunjuk": "Lihat saklarnya. Saklar itu sedang tertutup atau terbuka?",
+                "alasan": "Saklarnya terbuka, jadi jalan listriknya terputus dan lampunya padam."
+              },
+              {
+                "id": "rl-p2-saklar-terbuka-b",
+                "jenis": "pilihan",
+                "tanya": "Rina membuka saklar senternya. Apa yang terjadi pada lampunya?",
+                "pilihan": [
+                  { "id": "lebih-terang", "label": "Menyala lebih terang", "kesalahan": "saklar-menambah-tenaga" },
+                  { "id": "padam", "label": "Padam" },
+                  { "id": "tetap-menyala", "label": "Tetap menyala", "kesalahan": "asal-ada-baterai" }
+                ],
+                "kunci": "padam",
+                "petunjuk": "Saat saklar dibuka, jalan listriknya tersambung atau terputus?",
+                "alasan": "Saklar yang dibuka memutus jalan listrik, jadi lampunya padam."
+              }
+            ]
+          },
+          {
+            "id": "rl-p2-guna-saklar",
+            "ringkas": "Guna saklar",
+            "varian": [
+              {
+                "id": "rl-p2-guna-saklar-a",
+                "jenis": "pilihan",
+                "tanya": "Apa guna saklar pada rangkaian listrik?",
+                "pilihan": [
+                  { "id": "sambung-putus", "label": "Menyambung dan memutus jalan listrik" },
+                  { "id": "tambah-tenaga", "label": "Menambah tenaga listrik", "kesalahan": "saklar-menambah-tenaga" },
+                  { "id": "ganti-baterai", "label": "Menggantikan baterai" }
+                ],
+                "kunci": "sambung-putus",
+                "petunjuk": "Ingat saat saklar dibuka dan ditutup. Apa yang berubah pada jalan listriknya?",
+                "alasan": "Saklar menyambung jalan listrik saat ditutup dan memutusnya saat dibuka."
+              },
+              {
+                "id": "rl-p2-guna-saklar-b",
+                "jenis": "pilihan",
+                "tanya": "Saklar lampu kamar ditekan, lalu lampunya menyala. Apa yang dilakukan saklar itu?",
+                "pilihan": [
+                  { "id": "sambung", "label": "Menyambung jalan listrik" },
+                  { "id": "tambah-tenaga", "label": "Menambah tenaga listrik", "kesalahan": "saklar-menambah-tenaga" },
+                  { "id": "buat-listrik", "label": "Membuat listrik baru" }
+                ],
+                "kunci": "sambung",
+                "petunjuk": "Sebelum ditekan, lampunya padam. Berarti jalan listriknya sedang apa?",
+                "alasan": "Saklar yang ditekan menyambung jalan listrik, jadi listrik bisa sampai ke lampu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rl-p3",
+        "fokus": "Mengelompokkan bahan penghantar dan memakai semua konsep untuk masalah sehari-hari.",
+        "slot": [
+          {
+            "id": "rl-p3-penghantar",
+            "ringkas": "Bahan penghantar",
+            "varian": [
+              {
+                "id": "rl-p3-penghantar-a",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang membuat lampu menyala bila ditaruh di celah rangkaian?",
+                "gambar": "Rangkaian dengan celah di antara dua ujung kabel.",
+                "pilihan": [
+                  { "id": "sendok-logam", "label": "Sendok logam" },
+                  { "id": "karet-gelang", "label": "Karet gelang", "kesalahan": "semua-benda-menghantar" },
+                  { "id": "penggaris-plastik", "label": "Penggaris plastik", "kesalahan": "semua-benda-menghantar" }
+                ],
+                "kunci": "sendok-logam",
+                "petunjuk": "Listrik mudah lewat benda dari bahan apa?",
+                "alasan": "Sendok logam adalah penghantar, jadi celahnya tersambung dan lampu menyala."
+              },
+              {
+                "id": "rl-p3-penghantar-b",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang membuat lampu menyala bila ditaruh di celah rangkaian?",
+                "gambar": "Rangkaian dengan celah di antara dua ujung kabel.",
+                "pilihan": [
+                  { "id": "stik-kayu", "label": "Stik es krim kayu", "kesalahan": "semua-benda-menghantar" },
+                  { "id": "paku-besi", "label": "Paku besi" },
+                  { "id": "sedotan-plastik", "label": "Sedotan plastik", "kesalahan": "semua-benda-menghantar" }
+                ],
+                "kunci": "paku-besi",
+                "petunjuk": "Cari benda yang terbuat dari logam.",
+                "alasan": "Paku besi terbuat dari logam, jadi listrik bisa lewat dan lampu menyala."
+              },
+              {
+                "id": "rl-p3-penghantar-c",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang membuat lampu menyala bila ditaruh di celah rangkaian?",
+                "gambar": "Rangkaian dengan celah di antara dua ujung kabel.",
+                "pilihan": [
+                  { "id": "penghapus", "label": "Penghapus karet", "kesalahan": "semua-benda-menghantar" },
+                  { "id": "kertas", "label": "Selembar kertas", "kesalahan": "semua-benda-menghantar" },
+                  { "id": "kunci-logam", "label": "Kunci logam" }
+                ],
+                "kunci": "kunci-logam",
+                "petunjuk": "Benda mana yang terbuat dari logam?",
+                "alasan": "Kunci logam adalah penghantar, jadi celahnya tersambung dan lampu menyala."
+              }
+            ]
+          },
+          {
+            "id": "rl-p3-bukan-penghantar",
+            "ringkas": "Bukan penghantar",
+            "varian": [
+              {
+                "id": "rl-p3-bukan-penghantar-a",
+                "jenis": "pilihan",
+                "tanya": "Karet gelang ditaruh di celah rangkaian. Lampunya menyala atau padam?",
+                "gambar": "Rangkaian dengan karet gelang di celah antara dua ujung kabel.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala", "kesalahan": "semua-benda-menghantar" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "padam",
+                "petunjuk": "Karet itu penghantar atau bukan penghantar?",
+                "alasan": "Karet bukan penghantar, jadi celahnya tetap terputus dan lampunya padam."
+              },
+              {
+                "id": "rl-p3-bukan-penghantar-b",
+                "jenis": "pilihan",
+                "tanya": "Penggaris plastik ditaruh di celah rangkaian. Lampunya menyala atau padam?",
+                "gambar": "Rangkaian dengan penggaris plastik di celah antara dua ujung kabel.",
+                "pilihan": [
+                  { "id": "menyala", "label": "Menyala", "kesalahan": "semua-benda-menghantar" },
+                  { "id": "padam", "label": "Padam" }
+                ],
+                "kunci": "padam",
+                "petunjuk": "Plastik itu penghantar atau bukan penghantar?",
+                "alasan": "Plastik bukan penghantar, jadi celahnya tetap terputus dan lampunya padam."
+              }
+            ]
+          },
+          {
+            "id": "rl-p3-sehari-hari",
+            "ringkas": "Lampu yang padam",
+            "varian": [
+              {
+                "id": "rl-p3-sehari-hari-a",
+                "jenis": "pilihan",
+                "cerita": "Senter Dimas tidak menyala. Baterainya baru dan lampunya tidak rusak. Saat dibuka, ternyata ada kabel yang lepas.",
+                "tanya": "Kenapa senter Dimas tidak menyala?",
+                "pilihan": [
+                  { "id": "jalan-putus", "label": "Jalan listriknya terputus" },
+                  { "id": "baterai-habis", "label": "Baterainya habis" },
+                  { "id": "lampu-kecil", "label": "Lampunya terlalu kecil" }
+                ],
+                "kunci": "jalan-putus",
+                "petunjuk": "Baca lagi ceritanya. Bagian mana yang lepas?",
+                "alasan": "Kabel yang lepas membuat rangkaiannya terbuka, jadi listrik tidak bisa berputar."
+              },
+              {
+                "id": "rl-p3-sehari-hari-b",
+                "jenis": "pilihan",
+                "cerita": "Lampu meja Sari padam. Kabelnya tersambung dan lampunya baik. Ternyata saklarnya masih terbuka.",
+                "tanya": "Apa yang perlu Sari lakukan agar lampunya menyala?",
+                "pilihan": [
+                  { "id": "tutup-saklar", "label": "Menutup saklarnya" },
+                  { "id": "ganti-kabel", "label": "Mengganti kabelnya" },
+                  { "id": "tambah-lampu", "label": "Menambah lampu" }
+                ],
+                "kunci": "tutup-saklar",
+                "petunjuk": "Baca lagi ceritanya. Bagian mana yang membuat jalan listriknya putus?",
+                "alasan": "Saklar yang ditutup menyambung jalan listrik, jadi lampunya menyala."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Rangkaian listrik sederhana terdiri dari baterai, kabel, dan lampu.",
+    "Lampu menyala bila rangkaiannya tertutup: jalan listrik tersambung tanpa putus.",
+    "Saklar menyambung dan memutus jalan listrik.",
+    "Logam adalah penghantar listrik; karet, plastik, dan kayu kering bukan penghantar."
+  ]
+}

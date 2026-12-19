@@ -1,0 +1,253 @@
+{
+  "$schema": "../materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-3",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Penjumlahan Pecahan",
+    "konsep": "penjumlahan pecahan berpenyebut sama",
+    "tujuan": [
+      "Menjelaskan arti pembilang dan penyebut.",
+      "Menjumlahkan dua pecahan berpenyebut sama.",
+      "Menunjukkan hasil penjumlahan pecahan dengan gambar.",
+      "Menyelesaikan soal cerita penjumlahan pecahan."
+    ],
+    "catatan": "Contoh dari bab yang sudah ada di app. Bagian video hanya contoh bentuk; bab ini di app belum memakai video."
+  },
+  "kataKunci": [
+    { "kata": "penyebut", "arti": "Angka di bawah: banyaknya bagian sama besar." },
+    { "kata": "pembilang", "arti": "Angka di atas: banyaknya bagian yang diambil." },
+    { "kata": "pecahan senilai", "arti": "Pecahan yang ditulis berbeda tapi besarnya sama, seperti dua per empat dan satu per dua." }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "penyebut-dijumlah",
+      "anggapan": "Penyebut ikut dijumlahkan: 3/8 + 2/8 = 5/16.",
+      "pelurusan": "Penyebut menunjukkan ukuran potongan. Ukurannya tidak berubah, jadi penyebutnya tetap."
+    }
+  ],
+  "materi": [
+    {
+      "id": "arti-pecahan",
+      "judul": "Arti pecahan",
+      "penjelasan": [
+        "Pecahan menunjukkan bagian dari satu benda yang dibagi sama besar.",
+        "Penyebut adalah banyaknya bagian. Pembilang adalah banyaknya bagian yang diambil.",
+        "Satu pizza dibagi delapan, lalu diambil tiga potong. Itu tiga per delapan."
+      ],
+      "ideInteraksi": "Anak mengetuk potongan pizza; pecahannya bertambah satu per delapan setiap ketukan."
+    },
+    {
+      "id": "penyebut-sama",
+      "judul": "Menjumlahkan pecahan berpenyebut sama",
+      "penjelasan": [
+        "Kalau penyebutnya sama, ukuran potongannya juga sama.",
+        "Kita cukup menjumlahkan pembilangnya.",
+        "Penyebutnya tetap, karena ukuran potongannya tidak berubah."
+      ],
+      "contoh": ["Tiga per delapan ditambah dua per delapan sama dengan lima per delapan."],
+      "ideInteraksi": "Anak menarik potongan dari dua piring ke satu loyang, lalu menyusun jawabannya dari ubin angka."
+    },
+    {
+      "id": "menyederhanakan",
+      "judul": "Menyederhanakan hasil",
+      "penjelasan": [
+        "Beberapa hasil bisa ditulis lebih sederhana.",
+        "Empat per delapan sama besarnya dengan satu per dua.",
+        "Keduanya tepat, karena nilainya sama."
+      ],
+      "gambar": ["Dua batang sama panjang: satu dibagi delapan dengan empat bagian diwarnai, satu dibagi dua dengan satu bagian diwarnai."]
+    }
+  ],
+  "ideGame": "Kedai Pizza: anak menyusun potongan pizza pesanan, lalu menulis pecahannya.",
+  "latihan": {
+    "saran": {
+      "baik": "Beri apresiasi atas usahanya, lalu minta anak menjelaskan caranya dengan kata-katanya sendiri.",
+      "belum-konsisten": "Ajak latihan 5 menit: potong roti atau kertas menjadi beberapa bagian sama besar, ambil sebagian, lalu jumlahkan bersama.",
+      "perlu-didampingi": "Dampingi dengan benda nyata: potong kertas jadi bagian sama besar, ambil 1 lalu 2 bagian, dan hitung bersama. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "pp-p1",
+        "fokus": "Menjumlahkan pecahan berpenyebut sama dengan hasil kurang dari satu.",
+        "slot": [
+          {
+            "id": "pp-p1-a",
+            "ringkas": "Penyebut kecil",
+            "varian": [
+              { "id": "pp-p1-a1", "jenis": "pecahan", "bentuk": "hitung", "suku": ["1/4", "2/4"] },
+              { "id": "pp-p1-a2", "jenis": "pecahan", "bentuk": "hitung", "suku": ["1/5", "2/5"] },
+              { "id": "pp-p1-a3", "jenis": "pecahan", "bentuk": "hitung", "suku": ["2/6", "1/6"] }
+            ]
+          },
+          {
+            "id": "pp-p1-b",
+            "ringkas": "Penyebut besar",
+            "varian": [
+              { "id": "pp-p1-b1", "jenis": "pecahan", "bentuk": "hitung", "suku": ["3/9", "4/9"] },
+              { "id": "pp-p1-b2", "jenis": "pecahan", "bentuk": "hitung", "suku": ["2/7", "3/7"] },
+              { "id": "pp-p1-b3", "jenis": "pecahan", "bentuk": "hitung", "suku": ["4/11", "3/11"] }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pp-p2",
+        "fokus": "Menunjukkan hasil penjumlahan dengan mewarnai batang.",
+        "slot": [
+          {
+            "id": "pp-p2-a",
+            "ringkas": "Arsir batang",
+            "varian": [
+              { "id": "pp-p2-a1", "jenis": "pecahan", "bentuk": "arsir", "suku": ["2/6", "3/6"] },
+              { "id": "pp-p2-a2", "jenis": "pecahan", "bentuk": "arsir", "suku": ["1/8", "4/8"] },
+              { "id": "pp-p2-a3", "jenis": "pecahan", "bentuk": "arsir", "suku": ["3/10", "2/10"] }
+            ]
+          },
+          {
+            "id": "pp-p2-b",
+            "ringkas": "Arsir sampai penuh",
+            "varian": [
+              { "id": "pp-p2-b1", "jenis": "pecahan", "bentuk": "arsir", "suku": ["2/5", "3/5"], "kunci": "5/5" },
+              { "id": "pp-p2-b2", "jenis": "pecahan", "bentuk": "arsir", "suku": ["1/4", "3/4"], "kunci": "4/4" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pp-p3",
+        "fokus": "Menyelesaikan soal cerita penjumlahan pecahan.",
+        "slot": [
+          {
+            "id": "pp-p3-a",
+            "ringkas": "Cerita kue dan pizza",
+            "varian": [
+              {
+                "id": "pp-p3-a1",
+                "jenis": "pecahan",
+                "bentuk": "cerita",
+                "cerita": "Ibu memotong kue menjadi 6 bagian sama besar. Dina makan 1 potong, lalu adiknya makan 2 potong.",
+                "tanya": "Berapa bagian kue yang mereka makan bersama?",
+                "suku": ["1/6", "2/6"]
+              },
+              {
+                "id": "pp-p3-a2",
+                "jenis": "pecahan",
+                "bentuk": "cerita",
+                "cerita": "Pizza dipotong menjadi 8 bagian sama besar. Bayu makan 3 potong, lalu Tia makan 2 potong.",
+                "tanya": "Berapa bagian pizza yang sudah dimakan?",
+                "suku": ["3/8", "2/8"]
+              }
+            ]
+          },
+          {
+            "id": "pp-p3-b",
+            "ringkas": "Cerita pita dan jus",
+            "varian": [
+              {
+                "id": "pp-p3-b1",
+                "jenis": "pecahan",
+                "bentuk": "cerita",
+                "cerita": "Ibu memakai dua per sepuluh meter pita untuk kado pertama. Untuk kado kedua, ibu memakai lima per sepuluh meter.",
+                "tanya": "Berapa meter pita yang ibu pakai?",
+                "suku": ["2/10", "5/10"]
+              },
+              {
+                "id": "pp-p3-b2",
+                "jenis": "pecahan",
+                "bentuk": "cerita",
+                "cerita": "Raka minum satu per empat gelas jus pagi hari. Sore harinya, ia minum dua per empat gelas lagi.",
+                "tanya": "Berapa gelas jus yang Raka minum hari itu?",
+                "suku": ["1/4", "2/4"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pp-p4",
+        "fokus": "Menjumlahkan pecahan yang hasilnya bisa disederhanakan. Jawaban yang belum disederhanakan tetap tepat.",
+        "slot": [
+          {
+            "id": "pp-p4-a",
+            "ringkas": "Hasil setengah",
+            "varian": [
+              { "id": "pp-p4-a1", "jenis": "pecahan", "bentuk": "hitung", "suku": ["2/8", "2/8"], "kunci": "1/2" },
+              { "id": "pp-p4-a2", "jenis": "pecahan", "bentuk": "hitung", "suku": ["1/6", "2/6"], "kunci": "1/2" },
+              { "id": "pp-p4-a3", "jenis": "pecahan", "bentuk": "hitung", "suku": ["3/10", "2/10"], "kunci": "1/2" }
+            ]
+          },
+          {
+            "id": "pp-p4-b",
+            "ringkas": "Hasil disederhanakan",
+            "varian": [
+              { "id": "pp-p4-b1", "jenis": "pecahan", "bentuk": "hitung", "suku": ["2/9", "4/9"], "kunci": "2/3" },
+              { "id": "pp-p4-b2", "jenis": "pecahan", "bentuk": "hitung", "suku": ["1/12", "5/12"], "kunci": "1/2" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "video": {
+    "judul": "Video Penjumlahan Pecahan",
+    "segmen": [
+      {
+        "id": "pembuka",
+        "narasi": "Halo! Hari ini kita menjumlahkan pecahan yang penyebutnya sama.",
+        "visual": "Kak Tata di depan pizza yang dipotong delapan."
+      },
+      {
+        "id": "potongan",
+        "narasi": "Pizza ini dipotong menjadi delapan bagian sama besar. Satu potong adalah satu per delapan.",
+        "visual": "Pizza delapan potong, satu potong disorot."
+      },
+      {
+        "id": "menjumlah",
+        "narasi": "Bayu mengambil tiga potong, Tia mengambil dua potong. Tiga tambah dua sama dengan lima potong.",
+        "visual": "Tiga potong dan dua potong pindah ke satu piring."
+      },
+      {
+        "id": "aturan",
+        "narasi": "Penyebutnya tetap delapan, karena ukuran potongannya tidak berubah. Jadi hasilnya lima per delapan.",
+        "visual": "Persamaan pecahan dengan penyebut disorot."
+      }
+    ],
+    "checkpoint": [
+      {
+        "id": "cp-satu-potong",
+        "setelah": "potongan",
+        "tanya": "Pizza dipotong delapan bagian sama besar. Satu potong itu berapa bagian pizza?",
+        "pilihan": [
+          { "id": "seperdelapan", "label": "1/8" },
+          { "id": "setengah", "label": "1/2" },
+          { "id": "delapan", "label": "8" }
+        ],
+        "kunci": "seperdelapan",
+        "petunjuk": "Pizzanya dibagi menjadi berapa bagian?",
+        "alasan": "Pizza dibagi delapan bagian sama besar, jadi satu potong adalah satu per delapan."
+      },
+      {
+        "id": "cp-penyebut",
+        "setelah": "menjumlah",
+        "tanya": "Tiga per delapan ditambah dua per delapan. Berapa penyebut hasilnya?",
+        "pilihan": [
+          { "id": "delapan", "label": "8" },
+          { "id": "enam-belas", "label": "16", "kesalahan": "penyebut-dijumlah" },
+          { "id": "lima", "label": "5" }
+        ],
+        "kunci": "delapan",
+        "petunjuk": "Apakah ukuran potongan pizzanya berubah?",
+        "alasan": "Ukuran potongannya tetap seperdelapan, jadi penyebutnya tetap delapan."
+      }
+    ]
+  },
+  "rangkuman": [
+    "Penyebut adalah banyaknya bagian, pembilang adalah banyaknya bagian yang diambil.",
+    "Untuk menjumlahkan pecahan berpenyebut sama, jumlahkan pembilangnya.",
+    "Penyebutnya tetap, karena ukuran potongannya tidak berubah.",
+    "Hasil seperti empat per delapan boleh ditulis lebih sederhana menjadi satu per dua."
+  ]
+}
