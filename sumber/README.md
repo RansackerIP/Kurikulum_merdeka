@@ -54,9 +54,77 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 2 | pendidikan-agama-buddha | `kelas-2/pendidikan-agama-buddha/buku-guru.pdf` (Cetakan pertama 2021, 272 hlm.) | `kelas-2/pendidikan-agama-buddha/buku-siswa.pdf` (2021, 224 hlm., teks berupa gambar) | lihat kolom |
 | 2 | pendidikan-agama-khonghucu | `kelas-2/pendidikan-agama-khonghucu/buku-guru.pdf` (Cetakan pertama 2021, 192 hlm.) | `kelas-2/pendidikan-agama-khonghucu/buku-siswa.pdf` (Cetakan pertama 2021, 256 hlm.) | lihat kolom |
 | 2 | kepercayaan | `kelas-2/kepercayaan/buku-guru.pdf` (Cetakan pertama 2021, 240 hlm.) | `kelas-2/kepercayaan/buku-siswa.pdf` (Cetakan pertama 2021, 192 hlm.) | lihat kolom |
+| 3 | bahasa-indonesia | `kelas-3/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | belum ditemukan | lihat kolom |
+| 3 | matematika | `kelas-3/matematika/buku-guru.pdf` (2022, 240 hlm.) | `kelas-3/matematika/buku-siswa.pdf` (2022, 240 hlm.) | lihat kolom |
+| 3 | ipas | `kelas-3/ipas/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | `kelas-3/ipas/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
+| 3 | pendidikan-pancasila | `kelas-3/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 272 hlm.) | `kelas-3/pendidikan-pancasila/buku-siswa.pdf` (2023, 208 hlm.) | lihat kolom |
+| 3 | pjok | `kelas-3/pjok/buku-guru.pdf` (2022, 280 hlm.) | `kelas-3/pjok/buku-siswa.pdf` (2025, 264 hlm.) | lihat kolom |
+| 3 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 3 | seni-musik | `kelas-3/seni-musik/buku-guru.pdf` (2022, 208 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 3 | seni-rupa | `kelas-3/seni-rupa/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 3 | seni-tari | belum ditemukan | belum ditemukan | – |
+| 3 | seni-teater | `kelas-3/seni-teater/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 3 | pendidikan-agama-islam | `kelas-3/pendidikan-agama-islam/buku-guru.pdf` (2022, 240 hlm.) | `kelas-3/pendidikan-agama-islam/buku-siswa.pdf` (2021, 280 hlm.) | lihat kolom |
+| 3 | pendidikan-agama-kristen | `kelas-3/pendidikan-agama-kristen/buku-guru.pdf` (2022, 232 hlm.) | `kelas-3/pendidikan-agama-kristen/buku-siswa.pdf` (2022, 208 hlm.) | lihat kolom |
+| 3 | pendidikan-agama-katolik | `kelas-3/pendidikan-agama-katolik/buku-guru.pdf` (2022, 224 hlm.) | `kelas-3/pendidikan-agama-katolik/buku-siswa.pdf` (2022, 184 hlm.) | lihat kolom |
+| 3 | pendidikan-agama-hindu | `kelas-3/pendidikan-agama-hindu/buku-guru.pdf` (2022, 232 hlm., teks berupa gambar) | `kelas-3/pendidikan-agama-hindu/buku-siswa.pdf` (2022, 184 hlm.) | lihat kolom |
+| 3 | pendidikan-agama-buddha | `kelas-3/pendidikan-agama-buddha/buku-guru.pdf` (2022, 240 hlm., teks berupa gambar) | `kelas-3/pendidikan-agama-buddha/buku-siswa.pdf` (2022, 224 hlm., teks berupa gambar) | lihat kolom |
+| 3 | pendidikan-agama-khonghucu | `kelas-3/pendidikan-agama-khonghucu/buku-guru.pdf` (2022, 224 hlm.) | `kelas-3/pendidikan-agama-khonghucu/buku-siswa.pdf` (2022, 256 hlm.) | lihat kolom |
+| 3 | kepercayaan | `kelas-3/kepercayaan/buku-guru.pdf` (2022, 224 hlm.) | `kelas-3/kepercayaan/buku-siswa.pdf` (2022, 144 hlm., teks berupa gambar) | lihat kolom |
+| 4 | bahasa-indonesia | `kelas-4/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2023, 288 hlm.) | `kelas-4/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2023, 232 hlm.) | lihat kolom |
+| 4 | matematika | `kelas-4/matematika/buku-guru.pdf` (2022, 264 hlm.) | `kelas-4/matematika/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
+| 4 | ipas | `kelas-4/ipas/buku-guru.pdf` (Edisi Revisi 2023, 280 hlm.) | `kelas-4/ipas/buku-siswa.pdf` (Edisi Revisi 2023, 208 hlm.) | lihat kolom |
+| 4 | pendidikan-pancasila | `kelas-4/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 208 hlm.) | `kelas-4/pendidikan-pancasila/buku-siswa.pdf` (2023, 176 hlm.) | lihat kolom |
+| 4 | pjok | `kelas-4/pjok/buku-guru.pdf` (2022, 280 hlm.) | `kelas-4/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
+| 4 | bahasa-inggris | `kelas-4/bahasa-inggris/buku-guru.pdf` (2021, 88 hlm.) | `kelas-4/bahasa-inggris/buku-siswa.pdf` (2021, 152 hlm.) | lihat kolom |
+| 4 | seni-musik | `kelas-4/seni-musik/buku-guru.pdf` (Edisi Revisi 2023, 272 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 4 | seni-rupa | `kelas-4/seni-rupa/buku-guru.pdf` (Edisi Revisi 2023, 192 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 4 | seni-tari | `kelas-4/seni-tari/buku-guru.pdf` (Edisi Revisi 2023, 256 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 4 | seni-teater | `kelas-4/seni-teater/buku-guru.pdf` (Edisi Revisi 2023, 272 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 4 | pendidikan-agama-islam | `kelas-4/pendidikan-agama-islam/buku-guru.pdf` (2021, 304 hlm.) | `kelas-4/pendidikan-agama-islam/buku-siswa.pdf` (2021, 216 hlm.) | lihat kolom |
+| 4 | pendidikan-agama-kristen | `kelas-4/pendidikan-agama-kristen/buku-guru.pdf` (2021, 216 hlm.) | `kelas-4/pendidikan-agama-kristen/buku-siswa.pdf` (2021, 160 hlm.) | lihat kolom |
+| 4 | pendidikan-agama-katolik | `kelas-4/pendidikan-agama-katolik/buku-guru.pdf` (2021, 256 hlm.) | `kelas-4/pendidikan-agama-katolik/buku-siswa.pdf` (2021, 224 hlm.) | lihat kolom |
+| 4 | pendidikan-agama-hindu | `kelas-4/pendidikan-agama-hindu/buku-guru.pdf` (2021, 216 hlm.) | `kelas-4/pendidikan-agama-hindu/buku-siswa.pdf` (2021, 216 hlm.) | lihat kolom |
+| 4 | pendidikan-agama-buddha | `kelas-4/pendidikan-agama-buddha/buku-guru.pdf` (2021, 272 hlm.) | `kelas-4/pendidikan-agama-buddha/buku-siswa.pdf` (2021, 256 hlm.) | lihat kolom |
+| 4 | pendidikan-agama-khonghucu | `kelas-4/pendidikan-agama-khonghucu/buku-guru.pdf` (2021, 248 hlm.) | `kelas-4/pendidikan-agama-khonghucu/buku-siswa.pdf` (2021, 208 hlm.) | lihat kolom |
+| 4 | kepercayaan | `kelas-4/kepercayaan/buku-guru.pdf` (2021, 264 hlm.) | `kelas-4/kepercayaan/buku-siswa.pdf` (2021, 232 hlm.) | lihat kolom |
+| 5 | bahasa-indonesia | `kelas-5/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2024, 216 hlm.) | `kelas-5/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2024, 208 hlm.) | lihat kolom |
+| 5 | matematika | `kelas-5/matematika/buku-guru.pdf` (2022, 440 hlm.) | `kelas-5/matematika/buku-siswa.pdf` (2022, 328 hlm.) | lihat kolom |
+| 5 | ipas | `kelas-5/ipas/buku-guru.pdf` (Edisi Revisi 2024, 264 hlm.) | `kelas-5/ipas/buku-siswa.pdf` (Edisi Revisi 2024, 208 hlm.) | lihat kolom |
+| 5 | pendidikan-pancasila | `kelas-5/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 192 hlm.) | `kelas-5/pendidikan-pancasila/buku-siswa.pdf` (192 hlm.) | lihat kolom |
+| 5 | pjok | `kelas-5/pjok/buku-guru.pdf` (2024, 280 hlm.) | `kelas-5/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
+| 5 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 5 | seni-musik | `kelas-5/seni-musik/buku-guru.pdf` (Edisi Revisi 2024, 248 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 5 | seni-rupa | `kelas-5/seni-rupa/buku-guru.pdf` (Edisi Revisi 2024, 208 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 5 | seni-tari | `kelas-5/seni-tari/buku-guru.pdf` (Edisi Revisi 2024, 184 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 5 | seni-teater | `kelas-5/seni-teater/buku-guru.pdf` (Edisi Revisi 2024, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 5 | pendidikan-agama-islam | `kelas-5/pendidikan-agama-islam/buku-guru.pdf` (2021, 248 hlm.) | `kelas-5/pendidikan-agama-islam/buku-siswa.pdf` (2021, 288 hlm., teks berupa gambar) | lihat kolom |
+| 5 | pendidikan-agama-kristen | `kelas-5/pendidikan-agama-kristen/buku-guru.pdf` (2021, 240 hlm.) | `kelas-5/pendidikan-agama-kristen/buku-siswa.pdf` (2021, 176 hlm.) | lihat kolom |
+| 5 | pendidikan-agama-katolik | `kelas-5/pendidikan-agama-katolik/buku-guru.pdf` (2021, 264 hlm., teks berupa gambar) | `kelas-5/pendidikan-agama-katolik/buku-siswa.pdf` (2021, 224 hlm.) | lihat kolom |
+| 5 | pendidikan-agama-hindu | `kelas-5/pendidikan-agama-hindu/buku-guru.pdf` (2021, 200 hlm.) | `kelas-5/pendidikan-agama-hindu/buku-siswa.pdf` (2021, 176 hlm.) | lihat kolom |
+| 5 | pendidikan-agama-buddha | `kelas-5/pendidikan-agama-buddha/buku-guru.pdf` (2021, 240 hlm.) | `kelas-5/pendidikan-agama-buddha/buku-siswa.pdf` (2021, 240 hlm.) | lihat kolom |
+| 5 | pendidikan-agama-khonghucu | `kelas-5/pendidikan-agama-khonghucu/buku-guru.pdf` (2021, 280 hlm.) | `kelas-5/pendidikan-agama-khonghucu/buku-siswa.pdf` (2021, 224 hlm.) | lihat kolom |
+| 5 | kepercayaan | `kelas-5/kepercayaan/buku-guru.pdf` (2021, 216 hlm., teks berupa gambar) | `kelas-5/kepercayaan/buku-siswa.pdf` (2021, 192 hlm.) | lihat kolom |
+| 6 | bahasa-indonesia | `kelas-6/bahasa-indonesia/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/bahasa-indonesia/buku-siswa.pdf` (Edisi Revisi 2025, 208 hlm.) | lihat kolom |
+| 6 | matematika | `kelas-6/matematika/buku-guru.pdf` (2022, 160 hlm.) | `kelas-6/matematika/buku-siswa.pdf` (2022, 160 hlm.) | lihat kolom |
+| 6 | ipas | `kelas-6/ipas/buku-guru.pdf` (Edisi Revisi 2025, 264 hlm.) | `kelas-6/ipas/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
+| 6 | pendidikan-pancasila | `kelas-6/pendidikan-pancasila/buku-guru.pdf` (2023, 272 hlm.) | `kelas-6/pendidikan-pancasila/buku-siswa.pdf` (2023, 208 hlm.) | lihat kolom |
+| 6 | pjok | `kelas-6/pjok/buku-guru.pdf` (2025, 280 hlm.) | `kelas-6/pjok/buku-siswa.pdf` (2025, 200 hlm.) | lihat kolom |
+| 6 | bahasa-inggris | belum ditemukan | belum ditemukan | – |
+| 6 | seni-musik | `kelas-6/seni-musik/buku-guru.pdf` (Edisi Revisi 2025, 256 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 6 | seni-rupa | `kelas-6/seni-rupa/buku-guru.pdf` (Edisi Revisi 2025, 248 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 6 | seni-tari | belum ditemukan | belum ditemukan | – |
+| 6 | seni-teater | `kelas-6/seni-teater/buku-guru.pdf` (Edisi Revisi 2025, 280 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
+| 6 | pendidikan-agama-islam | `kelas-6/pendidikan-agama-islam/buku-guru.pdf` (2022, 176 hlm.) | `kelas-6/pendidikan-agama-islam/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
+| 6 | pendidikan-agama-kristen | `kelas-6/pendidikan-agama-kristen/buku-guru.pdf` (2022, 240 hlm.) | `kelas-6/pendidikan-agama-kristen/buku-siswa.pdf` (2022, 184 hlm.) | lihat kolom |
+| 6 | pendidikan-agama-katolik | `kelas-6/pendidikan-agama-katolik/buku-guru.pdf` (2022, 240 hlm.) | `kelas-6/pendidikan-agama-katolik/buku-siswa.pdf` (2022, 200 hlm.) | lihat kolom |
+| 6 | pendidikan-agama-hindu | `kelas-6/pendidikan-agama-hindu/buku-guru.pdf` (2022, 224 hlm., teks berupa gambar) | `kelas-6/pendidikan-agama-hindu/buku-siswa.pdf` (2022, 144 hlm.) | lihat kolom |
+| 6 | pendidikan-agama-buddha | `kelas-6/pendidikan-agama-buddha/buku-guru.pdf` (2022, 208 hlm.) | `kelas-6/pendidikan-agama-buddha/buku-siswa.pdf` (2022, 272 hlm.) | lihat kolom |
+| 6 | pendidikan-agama-khonghucu | `kelas-6/pendidikan-agama-khonghucu/buku-guru.pdf` (2022, 200 hlm., teks berupa gambar) | `kelas-6/pendidikan-agama-khonghucu/buku-siswa.pdf` (2022, 200 hlm.) | lihat kolom |
+| 6 | kepercayaan | `kelas-6/kepercayaan/buku-guru.pdf` (2022, 232 hlm.) | `kelas-6/kepercayaan/buku-siswa.pdf` (2022, 176 hlm.) | lihat kolom |
 
 Sumber unduhan (2026-12-19): `static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/` (cermin Sistem Informasi Perbukuan Indonesia). Bahasa Indonesia kelas 1 diupload pemilik project.
 
-PDF kelas 2 disimpan dengan **Git LFS** (lihat `.gitattributes`), karena beberapa file melebihi 100 MB. Setelah clone, jalankan `git lfs pull` untuk mengambil isinya.
+PDF kelas 2 sampai 6 disimpan dengan **Git LFS** (lihat `.gitattributes`), karena beberapa file melebihi 100 MB. Setelah clone, jalankan `git lfs pull` untuk mengambil isinya.
 
 "Teks berupa gambar" berarti PDF tidak punya teks yang bisa disalin; isinya harus dibaca secara visual/OCR.
