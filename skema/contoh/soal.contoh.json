@@ -1,0 +1,62 @@
+{
+  "$schema": "../soal.schema.json",
+  "versi_skema": "1.0",
+  "bab_id": "k1-matematika-b01",
+  "soal": [
+    {
+      "id": "k1-matematika-b01-s001",
+      "lesson_id": "k1-matematika-b01-a-l1",
+      "tipe": "pilih-gambar",
+      "tingkat": 1,
+      "pertanyaan": "Mana yang ada 3?",
+      "opsi": [
+        { "id": "a", "aset": "k1-matematika-b01-ast03", "jumlah_benda": 2 },
+        { "id": "b", "aset": "k1-matematika-b01-ast04", "jumlah_benda": 3 },
+        { "id": "c", "aset": "k1-matematika-b01-ast05", "jumlah_benda": 4 }
+      ],
+      "kunci": ["b"],
+      "penjelasan": "Perosotan ada 3. Hitung: satu, dua, tiga.",
+      "asal": "adaptasi",
+      "halaman_sumber": { "buku_siswa": ["3"] }
+    },
+    {
+      "id": "k1-matematika-b01-s002",
+      "lesson_id": "k1-matematika-b01-a-l1",
+      "tipe": "mencocokkan",
+      "tingkat": 2,
+      "pertanyaan": "Hitung. Lalu pasangkan dengan angkanya.",
+      "kiri": [
+        { "id": "hidung", "aset": "k1-matematika-b01-ast07", "jumlah_benda": 1 },
+        { "id": "mata", "aset": "k1-matematika-b01-ast06", "jumlah_benda": 2 },
+        { "id": "jari", "aset": "k1-matematika-b01-ast08", "jumlah_benda": 5 }
+      ],
+      "kanan": [
+        { "id": "n1", "teks": "1" },
+        { "id": "n2", "teks": "2" },
+        { "id": "n5", "teks": "5" }
+      ],
+      "kunci": [
+        { "kiri": "hidung", "kanan": "n1" },
+        { "kiri": "mata", "kanan": "n2" },
+        { "kiri": "jari", "kanan": "n5" }
+      ],
+      "penjelasan": "Hidung ada 1. Mata ada 2. Jari satu tangan ada 5.",
+      "asal": "adaptasi",
+      "halaman_sumber": { "buku_siswa": ["5"] },
+      "catatan_review": ["Soal di buku juga memuat kaki (2) dan jari dua tangan (10); di sini dipersingkat untuk lesson 1-5."]
+    },
+    {
+      "id": "k1-matematika-b01-s003",
+      "lesson_id": "k1-matematika-b01-a-l1",
+      "tipe": "mengisi",
+      "tingkat": 2,
+      "pertanyaan": "Ada berapa sepeda?",
+      "aset": ["k1-matematika-b01-ast05"],
+      "alat_bantu": "alat-bingkai-10",
+      "kunci": ["4", "empat"],
+      "penjelasan": "Sepeda ada 4. Hitung: satu, dua, tiga, empat.",
+      "asal": "adaptasi",
+      "halaman_sumber": { "buku_siswa": ["3"] }
+    }
+  ]
+}
