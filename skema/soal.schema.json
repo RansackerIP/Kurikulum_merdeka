@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RansackerIP/Kurikulum_merdeka/skema/soal.schema.json",
+  "title": "soal.json — soal latihan satu bab",
+  "description": "Satu file per bab. Tiap soal punya kunci jawaban dan penjelasan singkat. Bentuk 'kunci' bergantung pada 'tipe'.",
+  "type": "object",
+  "required": ["versi_skema", "bab_id", "soal"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "versi_skema": { "const": "1.0" },
+    "bab_id": { "$ref": "lesson.schema.json#/$defs/id_bab" },
+    "soal": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/soal" } }
+  },
+  "$defs": {
+    "pilihan": {
+      "description": "Satu pilihan/kartu. Minimal teks atau aset.",
+      "type": "object",
+      "required": ["id"],
+      "anyOf": [{ "required": ["teks"] }, { "required": ["aset"] }],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+$" },
+        "teks": { "type": "string" },
+        "aset": { "$ref": "lesson.schema.json#/$defs/id_aset" },
+        "jumlah_benda": {
+          "description": "Untuk gambar kumpulan benda: banyak benda yang digambar.",
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "daftar_pilihan": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/pilihan" } },
+    "soal": {
+      "type": "object",
+      "required": ["id", "lesson_id", "tipe", "tingkat", "pertanyaan", "kunci", "penjelasan", "asal", "halaman_sumber"],
+      "properties": {
+        "id": { "$ref": "lesson.schema.json#/$defs/id_soal" },
+        "lesson_id": { "$ref": "lesson.schema.json#/$defs/id_lesson" },
+        "tipe": {
+          "enum": ["pilih-gambar", "pilihan-ganda", "benar-salah", "mencocokkan", "mengurutkan", "mengisi"]
+        },
+        "tingkat": {
+          "description": "1 = mudah, 2 = sedang, 3 = menantang.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "pertanyaan": { "type": "string", "description": "Kalimat soal untuk anak, sesuai usia." },
+        "aset": {
+          "description": "Gambar/animasi pendukung soal.",
+          "type": "array",
+          "items": { "$ref": "lesson.schema.json#/$defs/id_aset" }
+        },
+        "alat_bantu": { "$ref": "lesson.schema.json#/$defs/id_alat_bantu" },
+        "opsi": { "$ref": "#/$defs/daftar_pilihan" },
+        "kiri": { "$ref": "#/$defs/daftar_pilihan" },
+        "kanan": { "$ref": "#/$defs/daftar_pilihan" },
+        "item": { "$ref": "#/$defs/daftar_pilihan" },
+        "kunci": {},
+        "penjelasan": {
+          "description": "Penjelasan singkat kenapa jawaban itu benar, untuk anak.",
+          "type": "string"
+        },
+        "asal": {
+          "description": "'buku' = diambil dari Buku Siswa; 'adaptasi' = diubah dari soal buku; 'usulan' = dibuat penyusun berdasarkan materi buku.",
+          "enum": ["buku", "adaptasi", "usulan"]
+        },
+        "halaman_sumber": { "$ref": "lesson.schema.json#/$defs/halaman_sumber" },
+        "catatan_review": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": { "properties": { "tipe": { "enum": ["pilih-gambar", "pilihan-ganda"] } } },
+          "then": {
+            "required": ["opsi"],
+            "properties": {
+              "kunci": {
+                "description": "ID opsi yang benar (boleh lebih dari satu).",
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string" }
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "tipe": { "const": "benar-salah" } } },
+          "then": { "properties": { "kunci": { "type": "boolean" } } }
+        },
+        {
+          "if": { "properties": { "tipe": { "const": "mencocokkan" } } },
+          "then": {
+            "required": ["kiri", "kanan"],
+            "properties": {
+              "kunci": {
+                "description": "Pasangan benar: ID di 'kiri' dengan ID di 'kanan'.",
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["kiri", "kanan"],
+                  "additionalProperties": false,
+                  "properties": { "kiri": { "type": "string" }, "kanan": { "type": "string" } }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "tipe": { "const": "mengurutkan" } } },
+          "then": {
+            "required": ["item"],
+            "properties": {
+              "kunci": {
+                "description": "ID 'item' dalam urutan yang benar.",
+                "type": "array",
+                "minItems": 2,
+                "items": { "type": "string" }
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "tipe": { "const": "mengisi" } } },
+          "then": {
+            "properties": {
+              "kunci": {
+                "description": "Semua jawaban yang diterima (mis. [\"7\", \"tujuh\"]).",
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": ["string", "number"] }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

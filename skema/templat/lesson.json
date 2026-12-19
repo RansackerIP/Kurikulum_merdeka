@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../skema/lesson.schema.json",
+  "versi_skema": "1.0",
+  "bab": {
+    "id": "<k1-mapel-b01>",
+    "kelas": 0,
+    "fase": "<A/B/C>",
+    "mapel": "<mapel>",
+    "nomor": 0,
+    "judul": "<judul bab>",
+    "prasyarat_bab": [],
+    "status": "review-guru",
+    "sumber": {
+      "buku_guru": { "judul": "<judul>", "penerbit": "Kemendikbudristek", "tahun": 0, "file": "sumber/kelas-<N>/<mapel>/buku-guru.pdf" },
+      "buku_siswa": { "judul": "<judul>", "penerbit": "Kemendikbudristek", "tahun": 0, "file": "sumber/kelas-<N>/<mapel>/buku-siswa.pdf" }
+    },
+    "subbab": [
+      { "kode": "A", "judul": "<judul subbab>", "halaman_sumber": { "buku_guru": ["<x-y>"], "buku_siswa": ["<x-y>"] } }
+    ]
+  },
+  "alat_bantu": [],
+  "lessons": [
+    {
+      "id": "<k1-mapel-b01-a-l1>",
+      "urutan": 1,
+      "judul": "<judul lesson>",
+      "kelas": 0,
+      "fase": "<A/B/C>",
+      "mapel": "<mapel>",
+      "elemen": "<elemen>",
+      "bab": { "nomor": 0, "judul": "<judul bab>" },
+      "subbab": { "kode": "A", "judul": "<judul subbab>" },
+      "pembagian": "<buku/usulan>",
+      "capaian_pembelajaran": ["<teks CP persis sesuai buku>"],
+      "tujuan_pembelajaran": ["<teks TP persis sesuai buku>"],
+      "prasyarat": [],
+      "materi": {
+        "konsep_inti": ["<...>"],
+        "penjelasan_anak": ["<kalimat pendek>"],
+        "contoh": [{ "teks": "<...>", "benda_konkret": ["<...>"], "aset": [] }]
+      },
+      "interaksi": [
+        {
+          "tipe": "<tipe>",
+          "instruksi": "<perintah untuk anak>",
+          "aset": [],
+          "ulang_sampai_paham": { "aktif": true, "syarat_lulus": { "benar_beruntun": 3 }, "bantuan_saat_salah": "<...>" }
+        }
+      ],
+      "rujukan_soal": [],
+      "aset": [],
+      "halaman_sumber": { "buku_guru": ["<x>"], "buku_siswa": ["<x>"] },
+      "catatan_review": []
+    }
+  ]
+}
