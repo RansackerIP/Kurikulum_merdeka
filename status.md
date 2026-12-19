@@ -13,6 +13,20 @@ Status:
 |-------|-------|-----------|------------|
 | 1 | bahasa-indonesia | ada (Edisi Revisi 2023) | ada (Edisi Revisi 2023) |
 | 1 | matematika | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2022) |
+| 1 | pendidikan-pancasila | ada (Edisi Revisi 2023 (cetakan kedua)) | ada (Cetakan pertama 2023) |
+| 1 | pjok | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2024) |
+| 1 | bahasa-inggris | ada (My Next Words Grade 1 Teacher's Book) | ada (My Next Words Grade 1 Student's Book) |
+| 1 | seni-musik | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
+| 1 | seni-rupa | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
+| 1 | seni-tari | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
+| 1 | seni-teater | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
+| 1 | pendidikan-agama-islam | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 1 | pendidikan-agama-kristen | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 1 | pendidikan-agama-katolik | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 1 | pendidikan-agama-hindu | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 1 | pendidikan-agama-buddha | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 1 | pendidikan-agama-khonghucu | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
+| 1 | kepercayaan | ada (Cetakan pertama 2021) | ada (Cetakan pertama 2021) |
 
 ## Progres bab
 
