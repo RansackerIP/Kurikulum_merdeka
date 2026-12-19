@@ -27,9 +27,9 @@ Sumber: Buku Guru hlm. <x–y>, Buku Siswa hlm. <x–y>
 
 **Benda konkret yang dipakai:** <...>
 
-**Pembagian lesson** (<dari buku / usulan>):
+**Bagian materi di berkas bab** (<dari buku / usulan>):
 
-1. `<id-lesson>` — <judul lesson>
+1. `<id-materi>` — <judul bagian>
 
 ## Catatan untuk guru penasihat
 

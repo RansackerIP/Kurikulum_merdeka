@@ -1,5 +1,6 @@
-# Contoh isi lesson.json dan soal.json
+# Contoh
 
-Contoh ini memakai **Matematika kelas 1, Bab 1, Subbab A** dan hanya berisi **1 lesson dan 3 soal**. Tujuannya menunjukkan bentuk data, bukan hasil akhir bab. Bab lengkapnya dikerjakan saat diminta, dan baru saat itu disimpan ke `konten/`.
+- `aset-brief.contoh.md`: contoh brief untuk ilustrator, animator, dan sound fx (Matematika kelas 1, bab 1, subbab A).
+- Contoh berkas bab Standar Clevora ada di `../standar-clevora-v1/contoh/` (`ipas-5-2.json`, `mtk-5-3.json`).
 
-Isi diambil dari Buku Guru hlm. 5, 15–22 dan Buku Siswa hlm. 3–5. Nama benda di Tabel 1.1 (jungkat-jungkit, ayunan, perosotan, sepeda, kursi) dibaca dari gambar, karena buku tidak menuliskan namanya.
+Contoh `lesson.json`/`soal.json` skema lama sudah dihapus sejak format diganti (2026-12-19); lihat riwayat git bila perlu.

@@ -16,7 +16,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 ## Catatan
 
 - GitHub menolak file di atas 100 MB. PDF yang lebih besar perlu Git LFS atau disimpan di luar repo (catat lokasinya di bawah).
-- Catat edisi/tahun terbit di tabel bawah, karena nomor halaman di `materi.md` dan `lesson.json` merujuk ke edisi ini.
+- Catat edisi/tahun terbit di tabel bawah, karena nomor halaman di `materi.md` dan `rujukan.json` merujuk ke edisi ini.
 
 ## Daftar buku yang tersedia
 

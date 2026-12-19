@@ -5,7 +5,7 @@ Bank materi Kurikulum Merdeka jenjang SD untuk aplikasi **Clevora**: pelajaran i
 Repo ini dipakai oleh dua pihak:
 
 1. **Tim kreatif** (ilustrator, animator, fx): membaca `materi.md` dan `aset-brief.md` sebagai acuan adegan dan aset.
-2. **Mesin aplikasi**: membaca `lesson.json` dan `soal.json` sebagai data terstruktur (lihat skema di `skema/`).
+2. **Mesin aplikasi**: membaca berkas bab Standar Clevora (mis. `mtk-1-1.json`) sebagai data terstruktur.
 
 ## Jenjang dan fase
 
@@ -26,57 +26,84 @@ Kurikulum_merdeka/
   sumber/                    # PDF buku asli (lihat sumber/README.md)
   cp/                        # Capaian Pembelajaran per fase & mapel
   skema/
-    lesson.schema.json       # skema lesson.json
-    soal.schema.json         # skema soal.json
-    templat/                 # templat kosong keempat file bab + 00-indeks.md
+    standar-clevora-v1/      # Standar JSON Materi Bab Clevora: panduan, skema, pemeriksa, contoh
+    rujukan.schema.json      # skema rujukan.json
+    templat/                 # templat file bab + 00-indeks.md
+    contoh/                  # contoh aset-brief
   konten/
     alat-bantu.md            # daftar alat bantu yang dipakai berulang (lintas bab)
     kelas-1/
       matematika/
         00-indeks.md         # daftar bab dan urutannya
         bab-01-nama-bab/
-          materi.md
-          lesson.json
-          soal.json
-          aset-brief.md
+          mtk-1-1.json       # data bab untuk app (Standar Clevora v1)
+          rujukan.json       # CP, semua TP, prasyarat, subbab, halaman, asal soal
+          materi.md          # ringkasan untuk tim
+          aset-brief.md      # brief ilustrasi, animasi, efek suara
     kelas-2/ … kelas-6/
 ```
 
-Urutan tingkat: **kelas → mapel → bab → subbab → lesson**.
+## Format data bab
+
+Sejak 2026-12-19 (keputusan pemilik project) data bab memakai **Standar JSON Materi Bab Clevora v1** (`skema/standar-clevora-v1/README.md`): satu bab = satu berkas JSON bernama id bab, berisi `bab`, `materi` (1–8 bagian), `latihan` (3–4 putaran × 2–5 soal × 2–4 varian setara), dan `rangkuman`.
+
+Standar itu menolak kolom tambahan, jadi data buku yang tidak punya tempat di sana disimpan di **`rujukan.json`** (`skema/rujukan.schema.json`):
+
+- Capaian Pembelajaran dan **semua** Tujuan Pembelajaran persis sesuai buku (di berkas bab, `tujuan` dibatasi 5).
+- Fase, elemen, prasyarat bab, status.
+- Subbab buku (A, B, C, …), halaman sumbernya, dan bagian `materi` mana yang memuatnya.
+- Asal tiap varian soal: `buku`, `adaptasi`, atau `usulan`.
+- Daftar bagian yang bukan dari buku (rangkuman, saran orang tua, konsep, ide interaksi, ide game, dsb.).
+
+`rujukan.json` tidak punya kolom `bab` atau `versiStandar`, sehingga dilewati pemeriksa.
+
+### Memeriksa
+
+```
+node skema/standar-clevora-v1/cek-materi.mjs konten/
+```
+
+Berkas yang masih ada **galat** belum boleh berstatus `review-guru`.
+
+### Hal yang belum diputuskan tim pengembang
+
+- Kode mapel selain `mtk`, `ipas`, `bin` (Pancasila, PJOK, Seni, Agama, Bahasa Inggris).
+- Pilihan jawaban berupa gambar dan soal mencocokkan (belum ada di standar v1; penting untuk kelas 1).
+- Jenis `angka` dan `urutkan` belum tampil di app.
 
 ## Aturan penamaan
 
 - Nama folder dan file: huruf kecil, pakai tanda hubung, tanpa spasi.
 - Folder kelas: `kelas-1` … `kelas-6`.
-- Folder mapel (slug): `matematika`, `bahasa-indonesia`, `pendidikan-pancasila`, `ipas`, `pjok`, `seni-rupa`, `seni-musik`, `seni-tari`, `seni-teater`, `bahasa-inggris`, `pendidikan-agama-islam`, dst. Slug yang sama dipakai di dalam ID.
+- Folder mapel: `matematika`, `bahasa-indonesia`, `pendidikan-pancasila`, `ipas`, `pjok`, `seni-rupa`, `seni-musik`, `seni-tari`, `seni-teater`, `bahasa-inggris`, `pendidikan-agama-islam`, dst.
 - Folder bab: `bab-NN-judul-singkat`, nomor dua digit sesuai buku. Contoh: `bab-01-membilang-sampai-10`.
 
 ### Format ID
 
 | Jenis | Pola | Contoh |
 |-------|------|--------|
-| Bab | `k{kelas}-{mapel}-b{NN}` | `k1-matematika-b01` |
-| Lesson | `{id-bab}-{subbab}-l{N}` | `k1-matematika-b01-a-l1` |
-| Soal | `{id-bab}-s{NNN}` | `k1-matematika-b01-s001` |
-| Aset khusus bab | `{id-bab}-ast{NN}` | `k1-matematika-b01-ast01` |
+| Bab | `{kode-mapel}-{kelas}-{nomor}` | `mtk-1-1`, `bin-1-1` |
+| Bagian materi, putaran, slot, varian | huruf kecil, angka, tanda hubung; unik dalam satu berkas | `bilangan-1-5`, `mb-p1-a1` |
+| Aset khusus bab | `{id-bab}-ast{NN}` | `mtk-1-1-ast01` |
 | Alat bantu (lintas bab) | `alat-{nama}` | `alat-bingkai-10` |
 
-Subbab ditulis huruf kecil sesuai buku (`a`, `b`, `c`, …).
+**Buku tanpa subbab A, B, C** (mis. Bahasa Indonesia, yang dibagi per kegiatan): tiap kegiatan di tabel Tujuan Pembelajaran Buku Guru menjadi satu subbab, diberi kode A, B, C sesuai urutan buku, dan ditandai `"pembagian": "usulan"` di `rujukan.json`. (Keputusan pemilik project, 2026-12-19.)
 
-**Buku tanpa subbab A, B, C** (mis. Bahasa Indonesia, yang dibagi per kegiatan): tiap kegiatan di tabel Tujuan Pembelajaran Buku Guru menjadi satu subbab, diberi kode A, B, C sesuai urutan buku, lalu dipecah jadi 2–4 lesson. Pemetaan ini ditandai sebagai usulan (`"pembagian": "usulan"`) dan dicatat di `materi.md`. (Keputusan pemilik project, 2026-12-19.)
+Tiap subbab buku dipetakan ke satu atau lebih bagian `materi`. Karena standar membatasi 8 bagian per bab, subbab yang berdekatan boleh digabung; pemetaannya dicatat di `rujukan.json`.
 
 ## Alur kerja per bab
 
 1. Pastikan Buku Guru dan Buku Siswa untuk kelas dan mapel itu sudah ada di `sumber/`.
 2. Buat folder bab di `konten/kelas-N/mapel/` dari templat di `skema/templat/`.
 3. Isi keempat file:
+   - `{id-bab}.json`: data bab sesuai Standar Clevora v1.
+   - `rujukan.json`: data buku pendamping.
    - `materi.md`: ringkasan materi per subbab, ditulis ulang dengan kalimat sendiri, dengan nomor halaman sumber.
-   - `lesson.json`: data per lesson (2–4 lesson per subbab), sesuai `skema/lesson.schema.json`.
-   - `soal.json`: soal latihan, kunci, dan penjelasan, sesuai `skema/soal.schema.json`.
    - `aset-brief.md`: daftar ilustrasi, animasi, dan efek beserta deskripsinya.
-4. Catat alat bantu baru di `konten/alat-bantu.md`.
-5. Perbarui `00-indeks.md` mapel dan `status.md`.
-6. Commit dengan pesan jelas, contoh: `Matematika kelas 1 bab 1: membilang sampai 10`.
+4. Jalankan pemeriksa sampai tanpa galat.
+5. Catat alat bantu baru di `konten/alat-bantu.md`.
+6. Perbarui `00-indeks.md` mapel dan `status.md`.
+7. Commit dengan pesan jelas, contoh: `Matematika kelas 1 bab 1: membilang sampai 10`.
 
 ## Prinsip isi
 
@@ -85,19 +112,11 @@ Subbab ditulis huruf kecil sesuai buku (`a`, `b`, `c`, …).
 - Tidak mengarang di luar isi buku. Yang tidak jelas ditanyakan dulu.
 - Bahasa sesuai usia dan fase. Kelas 1: kalimat sangat pendek dan sederhana.
 - Utamakan benda konkret sehari-hari yang dikenal anak Indonesia, termasuk anak di daerah tertinggal.
-- Pembagian lesson yang merupakan usulan (bukan dari buku) ditandai `"pembagian": "usulan"`.
+- Semua yang merupakan usulan (bukan dari buku) dicatat di `rujukan.json` dan disebut di `bab.catatan`.
+- Aturan menulis untuk anak mengikuti Standar Clevora: kelas 1–3 maksimal 12 kata per kalimat, tanpa kata "salah", tanpa poin/level/nyawa.
 
 ## Status bab
 
 `mentah` → `olah` → `review-guru` → `final`
 
 Status `final` hanya ditetapkan pemilik project setelah dicek guru penasihat. Lihat `status.md`.
-
-## Validasi JSON
-
-Skema memakai JSON Schema draft 2020-12. Contoh validasi:
-
-```
-npx ajv-cli validate --spec=draft2020 -s skema/lesson.schema.json -d "konten/kelas-1/matematika/bab-01-*/lesson.json"
-npx ajv-cli validate --spec=draft2020 -s skema/soal.schema.json -d "konten/kelas-1/matematika/bab-01-*/soal.json"
-```

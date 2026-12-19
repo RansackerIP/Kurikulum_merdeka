@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../../skema/standar-clevora-v1/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mapel-kelas-nomor",
+    "kelas": 1,
+    "mapel": "mapel",
+    "nomor": 1,
+    "judul": "<judul bab persis buku>",
+    "konsep": "<konsep bab, untuk kalimat rapor>",
+    "tujuan": ["<maksimal 5; daftar lengkap ada di rujukan.json>"],
+    "sumber": "<Buku Guru & Buku Siswa, tahun, halaman bab>",
+    "catatan": "<catatan untuk tim; sebut bagian yang merupakan usulan>"
+  },
+  "materi": [
+    {
+      "id": "id-materi",
+      "judul": "<judul bagian>",
+      "penjelasan": ["<kalimat Kak Tata, kelas 1-3 maksimal 12 kata>"],
+      "contoh": ["<contoh benda sehari-hari>"],
+      "ideInteraksi": "<apa yang anak lakukan di layar>",
+      "gambar": ["<apa yang tampak di ilustrasi>"]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "<kegiatan sederhana di rumah>",
+      "belum-konsisten": "<kegiatan sederhana di rumah>",
+      "perlu-didampingi": "<kegiatan sederhana di rumah>"
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "<apa yang dilatih>",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "<nama soal, maksimal 6 kata>",
+            "varian": [
+              { "id": "p1-a1", "jenis": "pilihan", "tanya": "<pertanyaan>", "gambar": "<apa yang tampak>", "pilihan": [{ "id": "a", "label": "<teks>" }, { "id": "b", "label": "<teks>" }], "kunci": "a", "petunjuk": "<cara berpikir>", "alasan": "<kenapa tepat>" },
+              { "id": "p1-a2", "jenis": "pilihan", "tanya": "<pertanyaan setara>", "gambar": "<apa yang tampak>", "pilihan": [{ "id": "a", "label": "<teks>" }, { "id": "b", "label": "<teks>" }], "kunci": "b", "petunjuk": "<cara berpikir>", "alasan": "<kenapa tepat>" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": ["<kalimat 1>", "<kalimat 2>"]
+}

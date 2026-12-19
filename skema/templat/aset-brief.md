@@ -7,15 +7,15 @@ Konteks: benda dan suasana sehari-hari anak Indonesia, termasuk di daerah tertin
 
 ## Alat bantu lintas bab (buat sekali, pakai ulang)
 
-| ID | Nama | Dipakai di lesson | Catatan |
+| ID | Nama | Dipakai di | Catatan |
 |----|------|-------------------|---------|
-| `alat-<nama>` | <nama> | <id lesson> | Detail di `konten/alat-bantu.md` |
+| `alat-<nama>` | <nama> | <id materi / id varian> | Detail di `konten/alat-bantu.md` |
 
 ## Ilustrasi
 
 | ID | Deskripsi | Dipakai di | Acuan buku (hlm.) |
 |----|-----------|------------|-------------------|
-| `<id-bab>-ast01` | <...> | <lesson/soal> | Buku Siswa hlm. <x> |
+| `<id-bab>-ast01` | <...> | <id materi / id varian> | Buku Siswa hlm. <x> |
 
 ## Animasi
 

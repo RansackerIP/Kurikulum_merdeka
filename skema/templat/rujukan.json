@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mapel-kelas-nomor",
+  "fase": "A",
+  "elemen": ["<elemen>"],
+  "status": "review-guru",
+  "prasyaratBab": [],
+  "sumber": {
+    "bukuGuru": { "judul": "<judul>", "tahun": 0, "file": "sumber/kelas-<N>/<mapel>/buku-guru.pdf" },
+    "bukuSiswa": { "judul": "<judul>", "tahun": 0, "file": "sumber/kelas-<N>/<mapel>/buku-siswa.pdf" }
+  },
+  "capaianPembelajaran": [
+    { "teks": "<teks CP persis sesuai buku>", "elemen": "<elemen>", "halaman": { "bukuGuru": ["0"] } }
+  ],
+  "tujuanPembelajaran": [
+    { "teks": "<teks TP persis sesuai buku>", "halaman": { "bukuGuru": ["0"] } }
+  ],
+  "subbab": [
+    { "kode": "A", "judul": "<judul subbab>", "pembagian": "buku", "materiId": ["id-materi"], "tujuanPembelajaran": [1], "halaman": { "bukuGuru": ["0-0"], "bukuSiswa": ["0-0"] } }
+  ],
+  "soal": [
+    { "varianId": "id-varian", "asal": "adaptasi", "subbab": "A", "halaman": { "bukuSiswa": ["0"] } }
+  ],
+  "alatBantu": [],
+  "usulan": [
+    { "bagian": "rangkuman", "keterangan": "Ditulis penyusun dari isi bab; tidak ada di buku." }
+  ],
+  "catatanReview": []
+}

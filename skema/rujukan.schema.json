@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RansackerIP/Kurikulum_merdeka/skema/rujukan.schema.json",
+  "title": "rujukan.json — data buku pendamping berkas bab Standar Clevora",
+  "description": "Satu berkas per bab, di samping <id-bab>.json. Memuat hal yang tidak punya tempat di Standar Clevora v1: CP, semua TP persis buku, prasyarat, subbab, halaman sumber, asal tiap soal, dan daftar bagian yang merupakan usulan. Berkas ini sengaja tidak punya kolom 'bab' maupun 'versiStandar' supaya dilewati cek-materi.mjs.",
+  "type": "object",
+  "required": ["versiRujukan", "babId", "fase", "elemen", "status", "prasyaratBab", "sumber", "capaianPembelajaran", "tujuanPembelajaran", "subbab", "soal", "usulan", "catatanReview"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "versiRujukan": { "const": 1 },
+    "babId": { "$ref": "#/$defs/id", "description": "Sama dengan bab.id di berkas Standar Clevora, mis. mtk-1-1." },
+    "fase": { "enum": ["A", "B", "C"] },
+    "elemen": { "description": "Elemen CP persis sesuai buku, mis. Bilangan.", "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "status": { "description": "'final' hanya ditetapkan pemilik project.", "enum": ["mentah", "olah", "review-guru", "final"] },
+    "prasyaratBab": { "description": "Id bab yang harus dipahami lebih dulu. Kosong jika tidak ada.", "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true },
+    "sumber": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "bukuGuru": { "$ref": "#/$defs/buku" }, "bukuSiswa": { "$ref": "#/$defs/buku" } }
+    },
+    "capaianPembelajaran": {
+      "description": "Teks CP persis sesuai buku.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/kutipan" }
+    },
+    "tujuanPembelajaran": {
+      "description": "SEMUA TP bab persis sesuai Buku Guru (bab.tujuan di Standar Clevora dibatasi 5).",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/kutipan" }
+    },
+    "subbab": {
+      "description": "Subbab sesuai buku (A, B, C, ...) dan bagian materi[] mana di berkas bab yang memuatnya.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["kode", "judul", "pembagian", "materiId", "halaman"],
+        "additionalProperties": false,
+        "properties": {
+          "kode": { "type": "string", "pattern": "^[A-Z]$" },
+          "judul": { "type": "string" },
+          "pembagian": { "description": "'buku' bila subbab ini ada di buku; 'usulan' bila pemetaan penyusun (mis. kegiatan di Bahasa Indonesia).", "enum": ["buku", "usulan"] },
+          "materiId": { "description": "Id bagian materi[] di berkas bab.", "type": "array", "items": { "$ref": "#/$defs/id" } },
+          "tujuanPembelajaran": { "description": "Nomor urut (mulai 1) TP di daftar tujuanPembelajaran yang dilatih subbab ini.", "type": "array", "items": { "type": "integer", "minimum": 1 } },
+          "halaman": { "$ref": "#/$defs/halamanSumber" }
+        }
+      }
+    },
+    "soal": {
+      "description": "Satu entri per varian soal di latihan (dan per checkpoint video bila ada).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["varianId", "asal"],
+        "additionalProperties": false,
+        "properties": {
+          "varianId": { "$ref": "#/$defs/id" },
+          "asal": { "description": "'buku' = soal dari Buku Siswa; 'adaptasi' = diubah dari soal buku; 'usulan' = dibuat penyusun dari materi buku.", "enum": ["buku", "adaptasi", "usulan"] },
+          "subbab": { "type": "string", "pattern": "^[A-Z]$" },
+          "halaman": { "$ref": "#/$defs/halamanSumber" },
+          "catatan": { "type": "string" }
+        }
+      }
+    },
+    "alatBantu": { "description": "Id alat bantu lintas bab (konten/alat-bantu.md).", "type": "array", "items": { "type": "string", "pattern": "^alat-[a-z0-9]+(-[a-z0-9]+)*$" }, "uniqueItems": true },
+    "usulan": {
+      "description": "Bagian berkas bab yang BUKAN dari buku (mis. rangkuman, saran orang tua, konsep, ideInteraksi, ideGame, kesalahanUmum, pembagian materi).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["bagian", "keterangan"],
+        "additionalProperties": false,
+        "properties": { "bagian": { "type": "string" }, "keterangan": { "type": "string" } }
+      }
+    },
+    "catatanReview": { "description": "Hal yang perlu dicek guru penasihat.", "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "halaman": { "description": "Nomor halaman cetak. Rentang ditulis \"12-15\".", "type": "array", "items": { "type": "string", "pattern": "^[0-9ivxlc]+(-[0-9ivxlc]+)?$" } },
+    "halamanSumber": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "bukuGuru": { "$ref": "#/$defs/halaman" }, "bukuSiswa": { "$ref": "#/$defs/halaman" } }
+    },
+    "kutipan": {
+      "type": "object",
+      "required": ["teks", "halaman"],
+      "additionalProperties": false,
+      "properties": { "teks": { "type": "string" }, "elemen": { "type": "string" }, "halaman": { "$ref": "#/$defs/halamanSumber" } }
+    },
+    "buku": {
+      "type": "object",
+      "required": ["judul", "file"],
+      "additionalProperties": false,
+      "properties": {
+        "judul": { "type": "string" },
+        "penulis": { "type": "string" },
+        "tahun": { "type": "integer" },
+        "isbn": { "type": "string" },
+        "file": { "type": "string", "pattern": "^sumber/" }
+      }
+    }
+  }
+}

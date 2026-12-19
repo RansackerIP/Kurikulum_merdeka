@@ -3,7 +3,7 @@
 Status:
 
 - `mentah`: bab belum dikerjakan, atau baru ada PDF sumbernya.
-- `olah`: sedang diolah menjadi materi.md, lesson.json, soal.json, aset-brief.md.
+- `olah`: sedang diolah menjadi berkas bab (Standar Clevora), rujukan.json, materi.md, aset-brief.md.
 - `review-guru`: selesai diolah, menunggu dicek guru penasihat.
 - `final`: sudah disetujui. **Hanya pemilik project yang menetapkan status ini.**
 
