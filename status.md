@@ -142,3 +142,4 @@ Status:
 | 5 | pendidikan-agama-islam | 7 | Ketika Kehidupan Telah Berhenti | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-07-ketika-kehidupan-telah-berhenti/ |
 | 5 | pendidikan-agama-islam | 8 | Senangnya Berteman | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-08-senangnya-berteman/ |
 | 5 | pendidikan-agama-islam | 9 | Ibadah Haji dan Kurban | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-09-ibadah-haji-dan-kurban/ |
+| 5 | pendidikan-agama-islam | 10 | Keteladanan Khulafaurasyidin | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-10-keteladanan-khulafaurasyidin/ |
