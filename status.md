@@ -140,3 +140,4 @@ Status:
 | 3 | ipas | 5 | Bijak Berbelanja Kebutuhan | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-05-bijak-berbelanja-kebutuhan/` |
 | 3 | ipas | 6 | Energi, sang Pemberi Kekuatan | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-06-energi-sang-pemberi-kekuatan/` |
 | 3 | ipas | 7 | Jejak Penjelajah | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-07-jejak-penjelajah/` |
+| 3 | ipas | 8 | Rahasia Tiga Wujud Zat | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-08-rahasia-tiga-wujud-zat/` |
