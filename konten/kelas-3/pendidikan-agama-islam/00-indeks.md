@@ -18,4 +18,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 7 | Ayo Beriman Kepada Kitab-Kitab Allah Swt. | `islam-3-7` | `bab-07-ayo-beriman-kepada-kitab-kitab-allah/` | 157-178 / 131-148 | `islam-3-2` | review-guru |
 | 8 | Aku Senang Berkalimah Ṭayyibah | `islam-3-8` | `bab-08-aku-senang-berkalimah-tayyibah/` | 179-198 / 149-166 | – | review-guru |
 | 9 | Senangnya Salat Rawātib | `islam-3-9` | `bab-09-senangnya-salat-rawatib/` | 199-226 / 167-186 | `islam-3-6` | review-guru |
-| 10 | Nabi Muhammad saw. Rasulku | `islam-3-10` | `bab-10-nabi-muhammad-rasulku/` | 227-248 / 187-203 | `islam-3-5` | mentah |
+| 10 | Nabi Muhammad saw. Rasulku | `islam-3-10` | `bab-10-nabi-muhammad-rasulku/` | 227-244 / 187-203 | `islam-3-5` `islam-3-1` | review-guru |
