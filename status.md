@@ -137,3 +137,4 @@ Status:
 | 1 | pendidikan-agama-katolik | 1 | Aku Bangga Menjadi Diriku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-katolik/bab-01-aku-bangga-menjadi-diriku/ |
 | 1 | pendidikan-agama-katolik | 2 | Aku Berkembang dalam Lingkungan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-katolik/bab-02-aku-berkembang-dalam-lingkungan/ |
 | 1 | pendidikan-agama-katolik | 3 | Allah Sang Pencipta | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-katolik/bab-03-allah-sang-pencipta/ |
+| 1 | pendidikan-agama-katolik | 4 | Kisah Kelahiran Yesus Kristus | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-katolik/bab-04-kisah-kelahiran-yesus-kristus/ |
