@@ -1,0 +1,1102 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-7",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 7,
+    "judul": "Membandingkan Ciri-Ciri Bangun Datar",
+    "konsep": "syarat tiga ruas garis membentuk segitiga, jenis segitiga menurut sudut dan panjang sisi, jumlah sudut dalam segitiga 180 derajat, serta membandingkan ciri trapesium, jajargenjang, persegi panjang, belah ketupat, persegi, dan layang-layang untuk menggolongkan satu bangun ke bangun lain",
+    "tujuan": [
+      "7.1 membandingkan karakteristik segitiga,",
+      "7.1.1 menemukan syarat tiga ruas garis dapat membentuk segitiga,",
+      "7.1.2 membandingkan karakteristik segitiga berdasarkan besar sudutnya,",
+      "7.1.3 menemukan jumlah sudut-sudut dalam sebuah segitiga,",
+      "7.1.4 membandingkan karakteristik segitiga berdasarkan panjang sisinya,",
+      "7.2 membandingkan karakteristik segi empat,",
+      "7.2.1 mengingat kembali karakteristik trapesium,",
+      "7.2.2 membandingkan karakteristik jajargenjang dan trapesium,",
+      "7.2.3 membandingkan karakteristik persegi panjang dan jajargenjang,",
+      "7.2.4 membandingkan karakteristik belah ketupat dan jajargenjang,",
+      "7.2.5 membandingkan karakteristik persegi dan belah ketupat,",
+      "7.2.6 membandingkan karakteristik persegi dan persegi panjang, serta",
+      "7.2.7 membandingkan karakteristik layang-layang dan belah ketupat."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 285-344; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 191-234.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 285 beserta nomornya (7.1 dan 7.2 beserta rinciannya). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "segitiga lancip",
+      "arti": "Segitiga yang ketiga sudutnya lancip."
+    },
+    {
+      "kata": "segitiga siku-siku",
+      "arti": "Segitiga yang salah satu sudutnya siku-siku."
+    },
+    {
+      "kata": "segitiga tumpul",
+      "arti": "Segitiga yang salah satu sudutnya tumpul."
+    },
+    {
+      "kata": "segitiga sama kaki",
+      "arti": "Segitiga yang setidaknya dua sisinya sama panjang."
+    },
+    {
+      "kata": "segitiga sama sisi",
+      "arti": "Segitiga yang ketiga sisinya sama panjang."
+    },
+    {
+      "kata": "trapesium",
+      "arti": "Segi empat yang mempunyai setidaknya sepasang sisi sejajar."
+    },
+    {
+      "kata": "jajargenjang",
+      "arti": "Segi empat yang sisi-sisi berhadapannya sejajar."
+    },
+    {
+      "kata": "sumbu simetri",
+      "arti": "Garis lipatan yang membuat dua bagian bangun tepat berimpit."
+    },
+    {
+      "kata": "digolongkan",
+      "arti": "Bangun B digolongkan sebagai bangun A bila semua ciri A dimiliki B."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "tiga-garis-pasti-segitiga",
+      "anggapan": "Sembarang tiga ruas garis dianggap pasti bisa membentuk segitiga.",
+      "pelurusan": "Jumlah panjang dua sisi harus lebih dari sisi ketiga. 5, 4, dan 12 tidak bisa."
+    },
+    {
+      "id": "semua-sudut-tumpul",
+      "anggapan": "Semua sudut segitiga tumpul dianggap tumpul, atau semua sudut segitiga siku-siku dianggap siku-siku.",
+      "pelurusan": "Segitiga tumpul hanya punya satu sudut tumpul; segitiga siku-siku hanya satu sudut siku-siku."
+    },
+    {
+      "id": "sama-sisi-bukan-sama-kaki",
+      "anggapan": "Segitiga sama sisi dianggap tidak boleh disebut segitiga sama kaki.",
+      "pelurusan": "Semua ciri segitiga sama kaki dimiliki segitiga sama sisi, jadi sama sisi juga sama kaki."
+    },
+    {
+      "id": "penggolongan-terbalik",
+      "anggapan": "Karena persegi punya semua ciri persegi panjang, persegi panjang dianggap persegi.",
+      "pelurusan": "Arahnya: persegi digolongkan sebagai persegi panjang, bukan sebaliknya."
+    },
+    {
+      "id": "trapesium-tepat-sepasang",
+      "anggapan": "Trapesium dianggap hanya boleh punya tepat sepasang sisi sejajar.",
+      "pelurusan": "Buku ini memakai pengertian: trapesium punya setidaknya sepasang sisi sejajar."
+    },
+    {
+      "id": "ciri-tambahan",
+      "anggapan": "Sulit menyebut ciri tambahan agar bangun menjadi bangun yang lebih khusus.",
+      "pelurusan": "Contoh: jajargenjang ditambah satu sudut siku-siku menjadi persegi panjang."
+    }
+  ],
+  "materi": [
+    {
+      "id": "syarat-segitiga",
+      "judul": "Syarat membentuk segitiga",
+      "penjelasan": [
+        "Yohana dan teman-teman mengamati bentuk bangunan di Candi Sewu.",
+        "Segitiga dibatasi tiga sisi, tetapi tidak sembarang tiga ruas garis bisa menjadi segitiga.",
+        "Coba rangkai tiga sedotan dengan tali, lalu bandingkan panjangnya.",
+        "Tiga sisi dapat dibuat segitiga jika jumlah panjang dua sisi lebih dari sisi ketiganya."
+      ],
+      "contoh": [
+        "Sedotan 5, 6, 7 cm: bisa, karena 5 + 6 = 11 lebih dari 7.",
+        "Sedotan 5, 4, 12 cm: tidak bisa, karena 5 + 4 = 9 kurang dari 12."
+      ],
+      "ideInteraksi": "Anak memilih tiga sedotan lalu merangkainya; bila ujungnya tidak bertemu, jumlah dua sisi dan sisi ketiga ditampilkan.",
+      "gambar": [
+        "Candi Sewu dan bangunan candi berbentuk segitiga.",
+        "Tiga sedotan dirangkai tali menjadi segitiga."
+      ]
+    },
+    {
+      "id": "segitiga-menurut-sudut",
+      "judul": "Segitiga menurut besar sudutnya",
+      "penjelasan": [
+        "Periksa tiap sudut segitiga dengan lipatan kertas siku-siku.",
+        "Segitiga yang ketiga sudutnya lancip disebut segitiga lancip.",
+        "Segitiga yang salah satu sudutnya siku-siku disebut segitiga siku-siku.",
+        "Segitiga yang salah satu sudutnya tumpul disebut segitiga tumpul.",
+        "Segitiga siku-siku hanya punya satu sudut siku-siku, segitiga tumpul hanya satu sudut tumpul."
+      ],
+      "contoh": [
+        "Segitiga DEF: D lancip, E siku-siku, F lancip, jadi segitiga siku-siku.",
+        "Segitiga HIJ: I tumpul, jadi segitiga tumpul."
+      ],
+      "ideInteraksi": "Anak menempelkan lipatan siku-siku ke tiap sudut segitiga; sudut berwarna menurut jenisnya dan nama segitiga muncul."
+    },
+    {
+      "id": "jumlah-sudut-segitiga",
+      "judul": "Jumlah sudut dalam segitiga",
+      "penjelasan": [
+        "Asep menggunting ketiga sudut segitiga lancip.",
+        "Ketiga potongan diimpitkan rapat dan membentuk sudut lurus.",
+        "Sudut lurus besarnya 180°, jadi jumlah sudut dalam segitiga 180°.",
+        "Lukas mencoba dengan segitiga tumpul, hasilnya juga 180°.",
+        "Karena itu segitiga tidak mungkin punya dua sudut siku-siku."
+      ],
+      "contoh": [
+        "Dua sudut 90° sudah 180°, sudut ketiga menjadi 0°: tidak mungkin.",
+        "Segitiga siku-siku sama kaki: dua sudut lainnya masing-masing 45°."
+      ],
+      "ideInteraksi": "Pojok segitiga disobek dan diseret ke satu titik; ketiganya membentuk garis lurus 180 derajat.",
+      "gambar": [
+        "Percobaan Asep (segitiga lancip) dan Lukas (segitiga tumpul)."
+      ]
+    },
+    {
+      "id": "segitiga-menurut-sisi",
+      "judul": "Segitiga menurut panjang sisinya",
+      "penjelasan": [
+        "Segitiga sama kaki punya setidaknya 2 sisi sama panjang dan 2 sudut sama besar.",
+        "Segitiga sama kaki punya 1 simetri lipat dan 1 simetri putar.",
+        "Segitiga sama sisi punya 3 sisi sama panjang dan 3 sudut masing-masing 60°.",
+        "Segitiga sama sisi punya 3 simetri lipat dan 3 simetri putar.",
+        "Segitiga sembarang tidak punya sisi yang sama panjang."
+      ],
+      "contoh": [
+        "Semua ciri segitiga sama kaki dimiliki segitiga sama sisi, jadi sama sisi juga sama kaki.",
+        "Segitiga sama kaki belum tentu sama sisi."
+      ],
+      "ideInteraksi": "Segitiga kertas dilipat dan diputar dalam bingkainya; banyak simetri lipat dan putar terhitung.",
+      "gambar": [
+        "Segitiga sama kaki, sama sisi, siku-siku sama kaki, tumpul sama kaki, dan sembarang."
+      ]
+    },
+    {
+      "id": "trapesium",
+      "judul": "Segi empat dan trapesium",
+      "penjelasan": [
+        "Segi empat adalah bangun datar yang dibatasi empat sisi.",
+        "Trapesium adalah segi empat yang mempunyai setidaknya sepasang sisi sejajar.",
+        "Trapesium siku-siku punya sudut siku-siku.",
+        "Trapesium sama kaki punya satu simetri lipat dan kaki yang sama panjang.",
+        "Di kelas IV trapesium disebut punya tepat sepasang sisi sejajar; buku ini memakai pengertian yang lebih luas."
+      ],
+      "contoh": [
+        "Trapesium PQRS: PQ sejajar SR, kaki PS dan QR sama panjang, jadi trapesium sama kaki."
+      ],
+      "ideInteraksi": "Anak menggeser satu titik segi empat; tanda sisi sejajar muncul bila jaraknya sama di dua tempat.",
+      "gambar": [
+        "Trapesium sembarang, trapesium siku-siku, dan trapesium sama kaki."
+      ]
+    },
+    {
+      "id": "jajargenjang-persegi-panjang",
+      "judul": "Jajargenjang dan persegi panjang",
+      "penjelasan": [
+        "Jajargenjang punya sisi berhadapan sejajar dan sama panjang, serta sudut berhadapan sama besar.",
+        "Jajargenjang punya setidaknya sepasang sisi sejajar, jadi termasuk trapesium.",
+        "Jajargenjang bukan trapesium sama kaki karena tidak punya sumbu simetri.",
+        "Persegi panjang punya semua ciri jajargenjang, jadi digolongkan sebagai jajargenjang.",
+        "Persegi panjang adalah jajargenjang yang salah satu sudutnya siku-siku."
+      ],
+      "contoh": [
+        "Jajargenjang dari empat sedotan diubah sudutnya sampai siku-siku menjadi persegi panjang."
+      ],
+      "ideInteraksi": "Anak menarik pojok jajargenjang sampai siku-siku; semua sudut ikut menjadi siku-siku dan namanya berubah menjadi persegi panjang.",
+      "gambar": [
+        "Jajargenjang dari dua pasang sedotan sama panjang."
+      ]
+    },
+    {
+      "id": "belah-ketupat-persegi",
+      "judul": "Belah ketupat dan persegi",
+      "penjelasan": [
+        "Belah ketupat punya semua ciri jajargenjang, jadi digolongkan sebagai jajargenjang.",
+        "Jajargenjang belum tentu belah ketupat karena sisinya tidak harus sama panjang.",
+        "Persegi punya semua ciri belah ketupat dan semua ciri persegi panjang.",
+        "Persegi adalah belah ketupat yang salah satu sudutnya siku-siku.",
+        "Persegi adalah persegi panjang yang sisi-sisi berurutannya sama panjang."
+      ],
+      "contoh": [
+        "Persegi boleh disebut persegi panjang, jajargenjang, belah ketupat, dan trapesium."
+      ],
+      "ideInteraksi": "Dua kolom ciri dibandingkan; bila semua ciri satu bangun tercentang di bangun lain, muncul tanda 'digolongkan sebagai'.",
+      "gambar": [
+        "Kompleks Candi Sewu 185 m x 165 m dilihat dari atas."
+      ]
+    },
+    {
+      "id": "layang-layang",
+      "judul": "Layang-layang dan belah ketupat",
+      "penjelasan": [
+        "Layang-layang punya dua pasang sisi berurutan sama panjang.",
+        "Diagonalnya berpotongan tegak lurus dan salah satunya sumbu simetri.",
+        "Belah ketupat punya semua ciri layang-layang, jadi digolongkan sebagai layang-layang.",
+        "Belah ketupat adalah layang-layang yang semua diagonalnya sumbu simetri."
+      ],
+      "contoh": [
+        "Layang-layang dilipat menurut satu diagonal: kedua bagian tepat berimpit."
+      ],
+      "ideInteraksi": "Anak menyeret kartu bangun ke bagan keluarga bangun datar; panah menunjukkan bangun mana yang digolongkan ke bangun lain.",
+      "gambar": [
+        "Peta konsep keluarga segi empat dari buku."
+      ]
+    }
+  ],
+  "ideGame": "Keluarga Bangun Datar: anak menyeret kartu bangun ke bagan keluarga dan menjawab pertanyaan 'bolehkah bangun ini disebut ...?' untuk membuka cabang berikutnya (dari Peta Konsep dan Eksplorasi 7.2).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari benda berbentuk segi empat di rumah, lalu menyebut semua nama yang boleh dipakai untuknya. Misalnya, ubin persegi juga persegi panjang dan belah ketupat.",
+      "belum-konsisten": "Buat tabel ciri dua bangun bersama anak, lalu centang ciri yang sama. Diskusikan bangun mana yang digolongkan ke bangun lain.",
+      "perlu-didampingi": "Rangkai sedotan dan tali bersama anak menjadi segitiga dan jajargenjang. Ubah-ubah sudutnya dan amati perubahannya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: syarat segitiga dan jenis segitiga menurut sudut (TP 7.1.1-7.1.2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Syarat tiga sisi",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Sedotan 4 cm, 6 cm, dan 6 cm. Bisakah dirangkai menjadi segitiga?",
+                "pilihan": [
+                  {
+                    "id": "tidak-bisa",
+                    "label": "Tidak bisa"
+                  },
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  }
+                ],
+                "kunci": "bisa",
+                "petunjuk": "Bandingkan jumlah dua sisi dengan sisi ketiga.",
+                "alasan": "4 + 6 = 10 lebih dari 6, dan 6 + 6 = 12 lebih dari 4. Jadi bisa."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Sedotan 5 cm, 4 cm, dan 12 cm. Bisakah dirangkai menjadi segitiga?",
+                "pilihan": [
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  },
+                  {
+                    "id": "tidak-bisa",
+                    "label": "Tidak bisa"
+                  }
+                ],
+                "kunci": "tidak-bisa",
+                "petunjuk": "Jumlahkan dua sedotan terpendek.",
+                "alasan": "5 + 4 = 9 kurang dari 12, jadi ujungnya tidak bertemu."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Sedotan 10 cm, 5 cm, dan 15 cm. Bisakah dirangkai menjadi segitiga?",
+                "pilihan": [
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  },
+                  {
+                    "id": "tidak-bisa",
+                    "label": "Tidak bisa"
+                  }
+                ],
+                "kunci": "tidak-bisa",
+                "petunjuk": "Jumlah dua sisi harus lebih dari sisi ketiga, bukan sama.",
+                "alasan": "10 + 5 = 15 sama dengan sisi ketiga, tidak lebih. Jadi tidak bisa."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Ruas garis 5 cm, 7 cm, dan 1 cm. Bisakah membentuk segitiga?",
+                "pilihan": [
+                  {
+                    "id": "tidak-bisa",
+                    "label": "Tidak bisa"
+                  },
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  }
+                ],
+                "kunci": "tidak-bisa",
+                "petunjuk": "Jumlahkan 5 dan 1, lalu bandingkan dengan 7.",
+                "alasan": "5 + 1 = 6 kurang dari 7, jadi tidak membentuk segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Aturan segitiga",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kapan tiga sisi dapat dibuat segitiga?",
+                "pilihan": [
+                  {
+                    "id": "ketiga-sisinya-harus-sama-panjang",
+                    "label": "Ketiga sisinya harus sama panjang"
+                  },
+                  {
+                    "id": "satu-sisi-lebih-dari-jumlah-dua-sisi",
+                    "label": "Satu sisi lebih dari jumlah dua sisi"
+                  },
+                  {
+                    "id": "jumlah-panjang-dua-sisi-lebih-dari-sisi",
+                    "label": "Jumlah panjang dua sisi lebih dari sisi ketiganya"
+                  }
+                ],
+                "kunci": "jumlah-panjang-dua-sisi-lebih-dari-sisi",
+                "petunjuk": "Lihat hasil tabel percobaan sedotan.",
+                "alasan": "Kesimpulan buku: jumlah dua sisi lebih dari sisi ketiga."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Sedotan 5 cm, 12 cm, dan 13 cm. Bisakah dirangkai menjadi segitiga?",
+                "pilihan": [
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  },
+                  {
+                    "id": "tidak-bisa",
+                    "label": "Tidak bisa"
+                  }
+                ],
+                "kunci": "bisa",
+                "petunjuk": "Jumlahkan 5 dan 12, lalu bandingkan dengan 13.",
+                "alasan": "5 + 12 = 17 lebih dari 13, jadi bisa."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Jenis segitiga menurut sudut",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga ABC: ketiga sudutnya lancip. Apa namanya?",
+                "pilihan": [
+                  {
+                    "id": "segitiga-siku-siku",
+                    "label": "Segitiga siku-siku"
+                  },
+                  {
+                    "id": "segitiga-lancip",
+                    "label": "Segitiga lancip"
+                  },
+                  {
+                    "id": "segitiga-tumpul",
+                    "label": "Segitiga tumpul"
+                  }
+                ],
+                "kunci": "segitiga-lancip",
+                "petunjuk": "Tidak ada sudut siku-siku atau tumpul.",
+                "alasan": "Segitiga yang ketiga sudutnya lancip disebut segitiga lancip."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Segitiga HIJ: sudut H lancip, I tumpul, J lancip. Apa namanya?",
+                "pilihan": [
+                  {
+                    "id": "segitiga-tumpul",
+                    "label": "Segitiga tumpul"
+                  },
+                  {
+                    "id": "segitiga-lancip",
+                    "label": "Segitiga lancip"
+                  },
+                  {
+                    "id": "segitiga-siku-siku",
+                    "label": "Segitiga siku-siku"
+                  }
+                ],
+                "kunci": "segitiga-tumpul",
+                "petunjuk": "Satu sudut tumpul sudah cukup.",
+                "alasan": "Segitiga yang salah satu sudutnya tumpul disebut segitiga tumpul."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Segitiga DEF: sudut D lancip, E siku-siku, F lancip. Apa namanya?",
+                "pilihan": [
+                  {
+                    "id": "segitiga-lancip",
+                    "label": "Segitiga lancip"
+                  },
+                  {
+                    "id": "segitiga-siku-siku",
+                    "label": "Segitiga siku-siku"
+                  },
+                  {
+                    "id": "segitiga-tumpul",
+                    "label": "Segitiga tumpul"
+                  }
+                ],
+                "kunci": "segitiga-siku-siku",
+                "petunjuk": "Lihat sudut E.",
+                "alasan": "Segitiga yang salah satu sudutnya siku-siku disebut segitiga siku-siku."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: jumlah sudut dan segitiga menurut sisi (TP 7.1.3-7.1.4).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Jumlah sudut segitiga",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Ketiga sudut segitiga dipotong lalu diimpitkan rapat. Terbentuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "sudut-siku-siku-90",
+                    "label": "Sudut siku-siku, 90°"
+                  },
+                  {
+                    "id": "sudut-penuh-360",
+                    "label": "Sudut penuh, 360°"
+                  },
+                  {
+                    "id": "sudut-lurus-180",
+                    "label": "Sudut lurus, 180°"
+                  }
+                ],
+                "kunci": "sudut-lurus-180",
+                "petunjuk": "Ingat percobaan Asep.",
+                "alasan": "Ketiganya membentuk garis lurus, jadi jumlahnya 180°."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Bisakah sebuah segitiga punya dua sudut siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "bisa-asalkan-sisinya-panjang",
+                    "label": "Bisa, asalkan sisinya panjang"
+                  },
+                  {
+                    "id": "tidak-karena-sudut-ketiga-menjadi-0",
+                    "label": "Tidak, karena sudut ketiga menjadi 0°"
+                  }
+                ],
+                "kunci": "tidak-karena-sudut-ketiga-menjadi-0",
+                "petunjuk": "90° + 90° sudah berapa?",
+                "alasan": "90° + 90° = 180°, jadi sudut ketiga 0°. Tidak ada segitiga seperti itu."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Dua sudut segitiga 50° dan 60°. Berapa sudut ketiganya?",
+                "pilihan": [
+                  {
+                    "id": "110",
+                    "label": "110°"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70°"
+                  }
+                ],
+                "kunci": "70",
+                "petunjuk": "Jumlah ketiga sudut 180°.",
+                "alasan": "180° − 50° − 60° = 70°."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Sudut segitiga khusus",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga siku-siku sama kaki. Berapa besar dua sudut lainnya?",
+                "pilihan": [
+                  {
+                    "id": "masing-masing-90",
+                    "label": "Masing-masing 90°"
+                  },
+                  {
+                    "id": "masing-masing-45",
+                    "label": "Masing-masing 45°"
+                  },
+                  {
+                    "id": "masing-masing-60",
+                    "label": "Masing-masing 60°"
+                  }
+                ],
+                "kunci": "masing-masing-45",
+                "petunjuk": "Sisanya 90° dibagi dua sama besar.",
+                "alasan": "180° − 90° = 90°, dibagi dua menjadi 45° dan 45°."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa besar tiap sudut segitiga sama sisi?",
+                "pilihan": [
+                  {
+                    "id": "60",
+                    "label": "60°"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  },
+                  {
+                    "id": "45",
+                    "label": "45°"
+                  }
+                ],
+                "kunci": "60",
+                "petunjuk": "Ketiga sudutnya sama besar.",
+                "alasan": "180° : 3 = 60°."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Segitiga punya 3 sisi dan dua sudut 45°. Termasuk segitiga apa?",
+                "pilihan": [
+                  {
+                    "id": "segitiga-lancip",
+                    "label": "Segitiga lancip"
+                  },
+                  {
+                    "id": "segitiga-sama-sisi",
+                    "label": "Segitiga sama sisi"
+                  },
+                  {
+                    "id": "segitiga-siku-siku-sama-kaki",
+                    "label": "Segitiga siku-siku sama kaki"
+                  }
+                ],
+                "kunci": "segitiga-siku-siku-sama-kaki",
+                "petunjuk": "Hitung sudut ketiganya dulu.",
+                "alasan": "180° − 45° − 45° = 90°, dan dua sudut sama besar."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Ciri segitiga menurut sisi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan segitiga dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segitiga sama kaki",
+                    "kanan": "setidaknya 2 sisi sama panjang"
+                  },
+                  {
+                    "kiri": "Segitiga sama sisi",
+                    "kanan": "3 sisi sama panjang"
+                  },
+                  {
+                    "kiri": "Segitiga sembarang",
+                    "kanan": "tidak ada sisi sama panjang"
+                  }
+                ],
+                "petunjuk": "Bandingkan panjang sisi-sisinya.",
+                "alasan": "Ciri dari Eksplorasi 7.1D dan Ayo Berpikir Kreatif."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan segitiga dengan banyak simetri lipatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segitiga sama sisi",
+                    "kanan": "3 simetri lipat"
+                  },
+                  {
+                    "kiri": "Segitiga sama kaki",
+                    "kanan": "1 simetri lipat"
+                  },
+                  {
+                    "kiri": "Segitiga sembarang",
+                    "kanan": "tidak punya simetri lipat"
+                  }
+                ],
+                "petunjuk": "Lipat alat peraga segitiga.",
+                "alasan": "Kunci Buku Guru hlm. 305, 308, 309."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Sama kaki dan sama sisi",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah segitiga sama sisi disebut segitiga sama kaki?",
+                "pilihan": [
+                  {
+                    "id": "tidak-boleh",
+                    "label": "Tidak boleh"
+                  },
+                  {
+                    "id": "boleh",
+                    "label": "Boleh"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Apakah semua ciri sama kaki ada di sama sisi?",
+                "alasan": "Semua ciri segitiga sama kaki dimiliki segitiga sama sisi."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Apakah segitiga sama kaki pasti segitiga sama sisi?",
+                "pilihan": [
+                  {
+                    "id": "ya-pasti",
+                    "label": "Ya, pasti"
+                  },
+                  {
+                    "id": "belum-tentu",
+                    "label": "Belum tentu"
+                  }
+                ],
+                "kunci": "belum-tentu",
+                "petunjuk": "Apakah sama kaki selalu punya 3 sisi sama panjang?",
+                "alasan": "Segitiga sama kaki tidak selalu punya 3 sisi sama panjang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: trapesium, jajargenjang, dan persegi panjang (TP 7.2-7.2.3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Segi empat dan trapesium",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Segi empat adalah bangun datar yang dibatasi oleh ...",
+                "pilihan": [
+                  {
+                    "id": "empat-sisi",
+                    "label": "Empat sisi"
+                  },
+                  {
+                    "id": "tiga-sisi",
+                    "label": "Tiga sisi"
+                  },
+                  {
+                    "id": "empat-sudut-lancip",
+                    "label": "Empat sudut lancip"
+                  }
+                ],
+                "kunci": "empat-sisi",
+                "petunjuk": "Lihat namanya.",
+                "alasan": "Segi empat adalah bangun datar yang dibatasi empat sisi."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Menurut buku ini, trapesium adalah segi empat dengan ...",
+                "pilihan": [
+                  {
+                    "id": "setidaknya-sepasang-sisi-sejajar",
+                    "label": "Setidaknya sepasang sisi sejajar"
+                  },
+                  {
+                    "id": "tepat-satu-sudut-siku-siku",
+                    "label": "Tepat satu sudut siku-siku"
+                  },
+                  {
+                    "id": "semua-sisi-sama-panjang",
+                    "label": "Semua sisi sama panjang"
+                  }
+                ],
+                "kunci": "setidaknya-sepasang-sisi-sejajar",
+                "petunjuk": "Buku memakai pengertian yang lebih luas daripada kelas IV.",
+                "alasan": "Trapesium adalah segi empat yang mempunyai setidaknya sepasang sisi sejajar."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Bangun punya 4 sisi, setidaknya sepasang sisi sejajar dan sepasang sisi sama panjang. Mana yang cocok?",
+                "pilihan": [
+                  {
+                    "id": "layang-layang",
+                    "label": "Layang-layang"
+                  },
+                  {
+                    "id": "segitiga-sama-kaki",
+                    "label": "Segitiga sama kaki"
+                  },
+                  {
+                    "id": "trapesium-sama-kaki",
+                    "label": "Trapesium sama kaki"
+                  }
+                ],
+                "kunci": "trapesium-sama-kaki",
+                "petunjuk": "Layang-layang tidak harus punya sisi sejajar.",
+                "alasan": "Kunci pengayaan: jajargenjang dan trapesium sama kaki cocok, layang-layang tidak."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Trapesium yang punya satu simetri lipat disebut ...",
+                "pilihan": [
+                  {
+                    "id": "trapesium-siku-siku",
+                    "label": "Trapesium siku-siku"
+                  },
+                  {
+                    "id": "trapesium-sama-kaki",
+                    "label": "Trapesium sama kaki"
+                  },
+                  {
+                    "id": "trapesium-sembarang",
+                    "label": "Trapesium sembarang"
+                  }
+                ],
+                "kunci": "trapesium-sama-kaki",
+                "petunjuk": "Kaki-kakinya sama panjang.",
+                "alasan": "Trapesium sama kaki adalah trapesium yang memiliki satu simetri lipat."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Jajargenjang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah jajargenjang disebut trapesium?",
+                "pilihan": [
+                  {
+                    "id": "tidak-boleh",
+                    "label": "Tidak boleh"
+                  },
+                  {
+                    "id": "boleh",
+                    "label": "Boleh"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Apakah jajargenjang punya setidaknya sepasang sisi sejajar?",
+                "alasan": "Jajargenjang punya sisi sejajar, jadi termasuk trapesium (ide Komang)."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Benarkah jajargenjang merupakan trapesium sama kaki?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Apakah jajargenjang punya sumbu simetri?",
+                "alasan": "Jajargenjang tidak punya sumbu simetri dan sudut alasnya tidak sama besar."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Pada jajargenjang ABCD, sudut mana yang sama besar?",
+                "pilihan": [
+                  {
+                    "id": "sudut-a-dan-c-sudut-b-dan-d",
+                    "label": "Sudut A dan C, sudut B dan D"
+                  },
+                  {
+                    "id": "sudut-a-dan-b-sudut-c-dan-d",
+                    "label": "Sudut A dan B, sudut C dan D"
+                  },
+                  {
+                    "id": "semua-sudut-sama-besar",
+                    "label": "Semua sudut sama besar"
+                  }
+                ],
+                "kunci": "sudut-a-dan-c-sudut-b-dan-d",
+                "petunjuk": "Sudut yang berhadapan.",
+                "alasan": "Kunci Buku Guru: sudut A = C dan sudut B = D."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Persegi panjang",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang adalah jajargenjang yang ...",
+                "pilihan": [
+                  {
+                    "id": "salah-satu-sudutnya-siku-siku",
+                    "label": "Salah satu sudutnya siku-siku"
+                  },
+                  {
+                    "id": "semua-sisinya-sama-panjang",
+                    "label": "Semua sisinya sama panjang"
+                  },
+                  {
+                    "id": "tidak-punya-sisi-sejajar",
+                    "label": "Tidak punya sisi sejajar"
+                  }
+                ],
+                "kunci": "salah-satu-sudutnya-siku-siku",
+                "petunjuk": "Ingat percobaan empat sedotan.",
+                "alasan": "Bila satu sudut jajargenjang dibuat siku-siku, semua sudut ikut siku-siku."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kompleks Candi Sewu berukuran 185 m x 165 m. Nama bangun yang paling tepat?",
+                "pilihan": [
+                  {
+                    "id": "persegi",
+                    "label": "Persegi"
+                  },
+                  {
+                    "id": "persegi-panjang",
+                    "label": "Persegi panjang"
+                  }
+                ],
+                "kunci": "persegi-panjang",
+                "petunjuk": "Apakah panjang dan lebarnya sama?",
+                "alasan": "Panjang dan lebarnya tidak sama, jadi lebih tepat persegi panjang (pendapat Lukas)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: belah ketupat, persegi, layang-layang, dan Uji Kompetensi (TP 7.2.4-7.2.7).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Belah ketupat",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah belah ketupat digolongkan sebagai jajargenjang?",
+                "pilihan": [
+                  {
+                    "id": "tidak-boleh",
+                    "label": "Tidak boleh"
+                  },
+                  {
+                    "id": "boleh",
+                    "label": "Boleh"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Periksa ciri jajargenjang satu per satu.",
+                "alasan": "Semua ciri jajargenjang dimiliki belah ketupat."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah sembarang jajargenjang disebut belah ketupat?",
+                "pilihan": [
+                  {
+                    "id": "tidak-boleh",
+                    "label": "Tidak boleh"
+                  },
+                  {
+                    "id": "boleh",
+                    "label": "Boleh"
+                  }
+                ],
+                "kunci": "tidak-boleh",
+                "petunjuk": "Apakah sisi jajargenjang harus sama panjang semua?",
+                "alasan": "Sisi jajargenjang tidak harus sama panjang dan diagonalnya tidak harus tegak lurus."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Persegi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Persegi adalah belah ketupat yang ...",
+                "pilihan": [
+                  {
+                    "id": "sisinya-tidak-sama-panjang",
+                    "label": "Sisinya tidak sama panjang"
+                  },
+                  {
+                    "id": "tidak-punya-diagonal",
+                    "label": "Tidak punya diagonal"
+                  },
+                  {
+                    "id": "salah-satu-sudutnya-siku-siku",
+                    "label": "Salah satu sudutnya siku-siku"
+                  }
+                ],
+                "kunci": "salah-satu-sudutnya-siku-siku",
+                "petunjuk": "Ciri apa yang ditambahkan pada belah ketupat?",
+                "alasan": "Kesimpulan Eksplorasi 7.2F: persegi adalah belah ketupat yang salah satu sudutnya siku-siku."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: persegi tidak dapat disebut persegi panjang?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Apakah semua ciri persegi panjang ada pada persegi?",
+                "alasan": "Persegi punya semua ciri persegi panjang, jadi boleh disebut persegi panjang."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: persegi bukan belah ketupat?",
+                "pilihan": [
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  },
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Bandingkan ciri persegi dan belah ketupat.",
+                "alasan": "Persegi adalah belah ketupat yang salah satu sudutnya siku-siku."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Layang-layang",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: salah satu diagonal layang-layang merupakan sumbu simetri?",
+                "pilihan": [
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  },
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  }
+                ],
+                "kunci": "benar",
+                "petunjuk": "Lipat layang-layang menurut diagonalnya.",
+                "alasan": "Dilipat menurut satu diagonal, kedua bagian tepat berimpit."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Belah ketupat dapat digolongkan sebagai ...",
+                "pilihan": [
+                  {
+                    "id": "hanya-layang-layang",
+                    "label": "Hanya layang-layang"
+                  },
+                  {
+                    "id": "jajargenjang-dan-juga-layang-layang",
+                    "label": "Jajargenjang dan juga layang-layang"
+                  },
+                  {
+                    "id": "bukan-keduanya",
+                    "label": "Bukan keduanya"
+                  }
+                ],
+                "kunci": "jajargenjang-dan-juga-layang-layang",
+                "petunjuk": "Belah ketupat punya semua ciri kedua bangun itu.",
+                "alasan": "Kunci Uji Kompetensi no. 7: benar."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Bangun umum ke khusus",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari bangun paling umum ke paling khusus.",
+                "butir": [
+                  "Segi empat",
+                  "Trapesium",
+                  "Jajargenjang",
+                  "Persegi panjang",
+                  "Persegi"
+                ],
+                "petunjuk": "Tiap bangun punya semua ciri bangun sebelumnya.",
+                "alasan": "Sesuai peta konsep: segi empat, trapesium, jajargenjang, persegi panjang, lalu persegi."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari bangun paling umum ke paling khusus.",
+                "butir": [
+                  "Segi empat",
+                  "Trapesium",
+                  "Jajargenjang",
+                  "Belah ketupat",
+                  "Persegi"
+                ],
+                "petunjuk": "Tiap bangun punya semua ciri bangun sebelumnya.",
+                "alasan": "Sesuai peta konsep: segi empat, trapesium, jajargenjang, belah ketupat, lalu persegi."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Tiga sisi membentuk segitiga bila jumlah dua sisi lebih dari sisi ketiga.",
+    "Jumlah sudut dalam segitiga 180°; segitiga siku-siku dan tumpul hanya punya satu sudut siku-siku atau tumpul.",
+    "Segitiga sama sisi juga segitiga sama kaki, tetapi tidak sebaliknya.",
+    "Trapesium punya setidaknya sepasang sisi sejajar; jajargenjang termasuk trapesium.",
+    "Persegi panjang dan belah ketupat termasuk jajargenjang; persegi termasuk keduanya; belah ketupat termasuk layang-layang."
+  ]
+}

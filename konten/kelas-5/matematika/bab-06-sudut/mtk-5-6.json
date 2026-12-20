@@ -1,0 +1,1260 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-6",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 6,
+    "judul": "Sudut",
+    "konsep": "sudut siku-siku di lingkungan sekitar, bagian-bagian sudut, jenis sudut (nol, lancip, siku-siku, tumpul, lurus, refleks, penuh), mengukur dan membandingkan besar sudut dengan busur derajat, serta melukis sudut dengan ukuran tertentu",
+    "tujuan": [
+      "6.1 menemukan sudut siku-siku di lingkungan sekitar,",
+      "6.2 memahami bagian-bagian sudut,",
+      "6.3 menyebutkan jenis-jenis sudut,",
+      "6.4 mengelompokkan sudut berdasarkan ciri-cirinya,",
+      "6.5 mengukur besar sudut dengan menggunakan busur derajat,",
+      "6.6 membandingkan besar sudut,",
+      "6.7 melukis sudut dengan ukuran tertentu,",
+      "6.8 memecahkan masalah yang berkaitan dengan sudut, dan",
+      "6.9 membuat rancangan peta kota dengan menggunakan konsep sudut."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 247-284; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 163-190.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 247 beserta nomornya. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "sudut",
+      "arti": "Daerah yang dibentuk dua garis yang bertemu di satu titik."
+    },
+    {
+      "kata": "titik sudut",
+      "arti": "Titik tempat dua kaki sudut bertemu."
+    },
+    {
+      "kata": "kaki sudut",
+      "arti": "Dua garis yang membentuk sudut."
+    },
+    {
+      "kata": "sudut siku-siku",
+      "arti": "Sudut yang besarnya 90 derajat, seperti pojok bingkai foto."
+    },
+    {
+      "kata": "sudut lancip",
+      "arti": "Sudut yang lebih kecil dari sudut siku-siku (antara 0 dan 90 derajat)."
+    },
+    {
+      "kata": "sudut tumpul",
+      "arti": "Sudut yang lebih besar dari sudut siku-siku dan kurang dari 180 derajat."
+    },
+    {
+      "kata": "sudut refleks",
+      "arti": "Sudut yang besarnya lebih dari 180 dan kurang dari 360 derajat."
+    },
+    {
+      "kata": "derajat",
+      "arti": "Satuan besar sudut, ditulis dengan lambang °."
+    },
+    {
+      "kata": "busur derajat",
+      "arti": "Alat untuk mengukur dan melukis sudut."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "semua-pojok-sudut",
+      "anggapan": "Semua pojok benda dianggap sudut.",
+      "pelurusan": "Sudut harus punya titik sudut dan dua kaki sudut. Pojok kotak pensil yang membulat bukan sudut."
+    },
+    {
+      "id": "siku-siku-satu-posisi",
+      "anggapan": "Sudut siku-siku dikira selalu berposisi satu kaki mendatar dan satu tegak.",
+      "pelurusan": "Sudut siku-siku bisa menghadap ke mana saja. Yang penting besarnya 90 derajat."
+    },
+    {
+      "id": "kaki-harus-mendatar",
+      "anggapan": "Salah satu kaki sudut dianggap harus selalu mendatar.",
+      "pelurusan": "Kaki sudut boleh miring ke arah mana pun, ukurannya tetap sama."
+    },
+    {
+      "id": "lipatan-tidak-berimpit",
+      "anggapan": "Saat memeriksa dengan lipatan kertas, kakinya tidak ditempelkan pada kaki sudut benda.",
+      "pelurusan": "Satu kaki lipatan harus berimpit dengan satu kaki sudut benda, baru bandingkan kaki lainnya."
+    },
+    {
+      "id": "salah-skala-busur",
+      "anggapan": "Skala busur dibaca dari arah yang salah, sehingga 55 derajat terbaca 125.",
+      "pelurusan": "Kaki yang berimpit garis dasar selalu 0 derajat. Baca skala yang dimulai dari 0 pada kaki itu."
+    },
+    {
+      "id": "kaki-panjang-sudut-besar",
+      "anggapan": "Sudut dengan kaki lebih panjang atau ujung lebih berjauhan dianggap lebih besar.",
+      "pelurusan": "Besar sudut adalah besar bukaannya. Panjang kaki tidak memengaruhi besar sudut."
+    },
+    {
+      "id": "busur-harus-mendatar",
+      "anggapan": "Busur derajat dikira harus selalu diletakkan mendatar.",
+      "pelurusan": "Busur boleh diputar mengikuti kaki sudut, asalkan pusatnya di titik sudut."
+    }
+  ],
+  "materi": [
+    {
+      "id": "sudut-siku-siku",
+      "judul": "Sudut siku-siku di sekitar kita",
+      "penjelasan": [
+        "Pojok meja, pojok buku, dan pojok bingkai adalah contoh sudut.",
+        "Pojok bingkai foto membentuk sudut siku-siku.",
+        "Tukang kayu memakai penggaris siku-siku untuk memeriksanya.",
+        "Kita bisa membuat alat serupa dari kertas yang dilipat dua kali.",
+        "Tempelkan pojok lipatan ke pojok benda untuk memeriksa sudut siku-siku."
+      ],
+      "contoh": [
+        "Persegi panjang punya 4 sudut siku-siku.",
+        "Belah ketupat tidak punya sudut siku-siku."
+      ],
+      "ideInteraksi": "Detektif sudut: anak menyeret lipatan kertas ke pojok-pojok benda di gambar kelas dan menandai mana yang siku-siku.",
+      "gambar": [
+        "Pojok bingkai foto dan penggaris siku-siku tukang kayu.",
+        "Langkah melipat kertas menjadi sudut siku-siku."
+      ]
+    },
+    {
+      "id": "bagian-sudut",
+      "judul": "Pengertian dan bagian sudut",
+      "penjelasan": [
+        "Sudut adalah daerah yang dibentuk dua garis yang bertemu di satu titik.",
+        "Titik pertemuannya disebut titik sudut.",
+        "Kedua garisnya disebut kaki sudut.",
+        "Pojok kotak pensil yang membulat tidak punya titik sudut, jadi bukan sudut."
+      ],
+      "contoh": [
+        "Jarum jam membentuk sudut; titik sudutnya di poros jarum."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian sudut pada gambar dan menamainya: titik sudut atau kaki sudut.",
+      "gambar": [
+        "Sudut dengan label titik sudut dan dua kaki sudut.",
+        "Kotak pensil dengan pojok membulat."
+      ]
+    },
+    {
+      "id": "lancip-tumpul",
+      "judul": "Sudut lancip, siku-siku, dan tumpul",
+      "penjelasan": [
+        "Bandingkan setiap sudut dengan sudut siku-siku.",
+        "Sudut yang lebih kecil dari sudut siku-siku disebut sudut lancip.",
+        "Sudut yang lebih besar dari sudut siku-siku disebut sudut tumpul.",
+        "Jenis sudut tidak bergantung pada arah atau posisi kakinya."
+      ],
+      "contoh": [
+        "Gunting yang dibuka sedikit membentuk sudut lancip.",
+        "Pukul 08.00 jarum jam membentuk sudut tumpul.",
+        "Pojok jendela membentuk sudut siku-siku."
+      ],
+      "ideInteraksi": "Anak memutar satu kaki sudut; warnanya berubah dari lancip ke siku-siku ke tumpul.",
+      "gambar": [
+        "Tabel tiga kelompok sudut: lebih kecil, sama dengan, dan lebih besar dari siku-siku."
+      ]
+    },
+    {
+      "id": "busur-derajat",
+      "judul": "Derajat dan busur derajat",
+      "penjelasan": [
+        "Seberapa lebar kipas terbuka bisa dibandingkan lewat sudutnya.",
+        "Besar sudut punya satuan derajat, ditulis °.",
+        "Alat ukurnya disebut busur derajat.",
+        "Bagian busur: titik pusat, garis dasar, skala luar, dan skala dalam."
+      ],
+      "contoh": [
+        "Kipas penari pakarena dari Sulawesi Selatan membentuk sudut saat dibuka."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian busur derajat lalu namanya muncul.",
+      "gambar": [
+        "Penari pakarena membawa kipas.",
+        "Busur derajat dengan label titik pusat, garis dasar, skala luar, dan skala dalam."
+      ]
+    },
+    {
+      "id": "mengukur-sudut",
+      "judul": "Mengukur sudut",
+      "penjelasan": [
+        "Letakkan titik pusat busur pada titik sudut.",
+        "Geser busur sampai garis dasarnya berimpit dengan salah satu kaki sudut.",
+        "Kaki yang berimpit garis dasar selalu menunjukkan 0°.",
+        "Baca angka yang ditunjuk kaki lainnya, itulah besar sudutnya.",
+        "Sudut siku-siku besarnya 90°."
+      ],
+      "contoh": [
+        "Sudut kipas pada contoh buku besarnya 125°.",
+        "Kipas 3 terbuka 135°, paling lebar dari empat kipas."
+      ],
+      "ideInteraksi": "Busur derajat bisa diseret dan diputar; saat pusat dan garis dasar pas, angka besar sudut menyala.",
+      "gambar": [
+        "Empat kipas lipat yang terbuka dengan lebar berbeda."
+      ]
+    },
+    {
+      "id": "jenis-sudut-lain",
+      "judul": "Jenis sudut lainnya",
+      "penjelasan": [
+        "Sudut lancip lebih dari 0° dan kurang dari 90°.",
+        "Sudut tumpul lebih dari 90° dan kurang dari 180°.",
+        "Sudut nol besarnya 0°, sudut lurus 180°, dan sudut penuh 360°.",
+        "Bagian luar sudut juga sudut, disebut sudut refleks.",
+        "Sudut refleks lebih dari 180° dan kurang dari 360°."
+      ],
+      "contoh": [
+        "Sudut dalam 120° punya sudut refleks 360° − 120° = 240°.",
+        "Cara lain: 180° + 60° = 240°."
+      ],
+      "ideInteraksi": "Anak memutar satu kaki sudut satu putaran penuh; nama jenis sudut berganti di setiap batas.",
+      "gambar": [
+        "Sudut nol, sudut lurus, dan sudut penuh."
+      ]
+    },
+    {
+      "id": "membandingkan-sudut",
+      "judul": "Membandingkan besar sudut",
+      "penjelasan": [
+        "Besar sudut adalah besar bukaan antara dua kakinya.",
+        "Panjang kaki sudut tidak memengaruhi besar sudut.",
+        "Dua sudut bisa sama besar walau kakinya berbeda panjang.",
+        "Cara tepat membandingkan adalah mengukur keduanya dengan busur derajat."
+      ],
+      "contoh": [
+        "Pukul 01.00 jarum jam membentuk 30°, pukul 04.00 membentuk 120°.",
+        "Tiap jarak satu angka pada jam besarnya 30°."
+      ],
+      "ideInteraksi": "Dua sudut dengan kaki berbeda panjang; anak menebak mana yang lebih besar, lalu memeriksanya dengan busur.",
+      "gambar": [
+        "Pasangan sudut sama besar dengan panjang kaki berbeda."
+      ]
+    },
+    {
+      "id": "melukis-sudut",
+      "judul": "Melukis sudut",
+      "penjelasan": [
+        "Lukas ingin menggambar kipas yang membentuk sudut 150°.",
+        "Buat titik sudut dan satu kaki sudut.",
+        "Letakkan pusat busur di titik sudut, garis dasar pada kaki sudut.",
+        "Beri titik pada angka 150, dibaca dari 0 pada kaki sudut.",
+        "Angkat busur, lalu hubungkan titik sudut dan titik itu dengan garis lurus."
+      ],
+      "contoh": [
+        "Jika skala terbaca dari arah lain, sudut yang terlukis 60°, bukan 120°."
+      ],
+      "ideInteraksi": "Anak melukis sudut sesuai ukuran di layar; bila terbalik membaca skala, sudut tampak lancip dan diberi petunjuk.",
+      "gambar": [
+        "Langkah melukis sudut 150° dengan busur derajat.",
+        "Contoh denah kota untuk proyek ahli tata kota."
+      ]
+    }
+  ],
+  "ideGame": "Detektif Sudut: anak menjelajah gambar ruang kelas, memeriksa pojok-pojok benda dengan lipatan kertas, lalu memasukkan temuannya ke keranjang lancip, siku-siku, atau tumpul (dari Eksplorasi 6.1-6.2).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari sudut di rumah, menebak jenisnya, lalu mengukurnya dengan busur derajat. Coba juga menggambar rasi bintang buatan sendiri lengkap dengan ukuran sudutnya.",
+      "belum-konsisten": "Buat lipatan kertas siku-siku bersama anak. Bandingkan pojok-pojok benda dengan lipatan itu sebelum memakai busur.",
+      "perlu-didampingi": "Pakai jam dinding: putar jarum bersama anak dan sebutkan jenis sudutnya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: menemukan sudut siku-siku (TP 6.1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Penggaris siku-siku",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang dipakai tukang kayu untuk memastikan pojok bingkai siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "penggaris-siku-siku",
+                    "label": "Penggaris siku-siku"
+                  },
+                  {
+                    "id": "meteran",
+                    "label": "Meteran"
+                  },
+                  {
+                    "id": "timbangan",
+                    "label": "Timbangan"
+                  }
+                ],
+                "kunci": "penggaris-siku-siku",
+                "petunjuk": "Alat ini berbentuk seperti huruf L.",
+                "alasan": "Pembuat bingkai memakai penggaris siku-siku untuk memeriksa pojok bingkai."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kertas dilipat mendatar, lalu dilipat lagi tegak. Pojok lipatannya membentuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "sudut-lancip",
+                    "label": "Sudut lancip"
+                  },
+                  {
+                    "id": "sudut-tumpul",
+                    "label": "Sudut tumpul"
+                  },
+                  {
+                    "id": "sudut-siku-siku",
+                    "label": "Sudut siku-siku"
+                  }
+                ],
+                "kunci": "sudut-siku-siku",
+                "petunjuk": "Lipatan ini dipakai seperti penggaris siku-siku.",
+                "alasan": "Dua kali melipat dengan rapi menghasilkan sudut siku-siku."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Saat memeriksa pojok benda, bagaimana meletakkan lipatan kertas?",
+                "pilihan": [
+                  {
+                    "id": "lipatan-diletakkan-di-mana-saja-dekat-po",
+                    "label": "Lipatan diletakkan di mana saja dekat pojok"
+                  },
+                  {
+                    "id": "lipatan-ditaruh-di-tengah-benda",
+                    "label": "Lipatan ditaruh di tengah benda"
+                  },
+                  {
+                    "id": "satu-kaki-lipatan-menempel-kaki-sudut-be",
+                    "label": "Satu kaki lipatan menempel kaki sudut benda"
+                  }
+                ],
+                "kunci": "satu-kaki-lipatan-menempel-kaki-sudut-be",
+                "petunjuk": "Lihat Miskonsepsi pada Buku Guru.",
+                "alasan": "Kaki lipatan harus berimpit kaki sudut benda, baru kaki lainnya dibandingkan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Banyak sudut siku-siku",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak sudut siku-siku pada persegi panjang?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Periksa keempat pojoknya.",
+                "alasan": "Keempat sudut persegi panjang adalah sudut siku-siku."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bangun segi lima berbentuk rumah punya berapa sudut siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Hanya dua pojok bawahnya yang tegak lurus.",
+                "alasan": "Dua sudut bawah siku-siku, tiga sudut lainnya bukan."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak sudut siku-siku pada belah ketupat yang miring seperti gambar?",
+                "pilihan": [
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "0",
+                "petunjuk": "Bandingkan tiap pojok dengan lipatan siku-siku.",
+                "alasan": "Sudut belah ketupat itu lancip atau tumpul, tidak ada yang siku-siku."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Siku-siku di posisi miring",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Persegi diputar sehingga tampak miring. Berapa sudut siku-sikunya sekarang?",
+                "pilihan": [
+                  {
+                    "id": "tidak-ada-lagi",
+                    "label": "Tidak ada lagi"
+                  },
+                  {
+                    "id": "tetap-4",
+                    "label": "Tetap 4"
+                  },
+                  {
+                    "id": "tinggal-2",
+                    "label": "Tinggal 2"
+                  }
+                ],
+                "kunci": "tetap-4",
+                "petunjuk": "Memutar bangun tidak mengubah besar sudutnya.",
+                "alasan": "Posisi berubah, tetapi keempat sudutnya tetap siku-siku."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Benarkah sudut siku-siku harus selalu digambar dengan satu kaki mendatar?",
+                "pilihan": [
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  },
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Coba putar lipatan kertasmu.",
+                "alasan": "Sudut siku-siku bisa menghadap ke mana saja; besarnya tetap 90 derajat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: bagian dan jenis sudut (TP 6.2-6.4).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bagian sudut",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Titik tempat dua kaki sudut bertemu disebut ...",
+                "pilihan": [
+                  {
+                    "id": "kaki-sudut",
+                    "label": "Kaki sudut"
+                  },
+                  {
+                    "id": "titik-pusat",
+                    "label": "Titik pusat"
+                  },
+                  {
+                    "id": "titik-sudut",
+                    "label": "Titik sudut"
+                  }
+                ],
+                "kunci": "titik-sudut",
+                "petunjuk": "Lihat gambar bagian-bagian sudut.",
+                "alasan": "Dua garis bertemu di satu titik; titik itu dinamakan titik sudut."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Dua garis yang membentuk sudut disebut ...",
+                "pilihan": [
+                  {
+                    "id": "titik-sudut",
+                    "label": "Titik sudut"
+                  },
+                  {
+                    "id": "kaki-sudut",
+                    "label": "Kaki sudut"
+                  },
+                  {
+                    "id": "garis-dasar",
+                    "label": "Garis dasar"
+                  }
+                ],
+                "kunci": "kaki-sudut",
+                "petunjuk": "Sudut punya dua bagian ini.",
+                "alasan": "Dua garis pembentuk sudut disebut kaki sudut."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pojok kotak pensil yang membulat, termasuk sudut atau bukan?",
+                "pilihan": [
+                  {
+                    "id": "sudut-karena-berada-di-pojok",
+                    "label": "Sudut, karena berada di pojok"
+                  },
+                  {
+                    "id": "bukan-sudut-karena-tidak-punya-titik-sud",
+                    "label": "Bukan sudut, karena tidak punya titik sudut"
+                  }
+                ],
+                "kunci": "bukan-sudut-karena-tidak-punya-titik-sud",
+                "petunjuk": "Ingat syarat sebuah sudut.",
+                "alasan": "Pojok membulat tidak punya titik pertemuan dua garis, jadi bukan sudut."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Lancip dan tumpul",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis sudut dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sudut lancip",
+                    "kanan": "lebih kecil dari sudut siku-siku"
+                  },
+                  {
+                    "kiri": "Sudut siku-siku",
+                    "kanan": "sama dengan pojok lipatan kertas"
+                  },
+                  {
+                    "kiri": "Sudut tumpul",
+                    "kanan": "lebih besar dari sudut siku-siku"
+                  }
+                ],
+                "petunjuk": "Bandingkan dengan sudut siku-siku.",
+                "alasan": "Sudut lancip lebih kecil dan sudut tumpul lebih besar dari siku-siku."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan jenis sudutnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gunting yang dibuka",
+                    "kanan": "lancip"
+                  },
+                  {
+                    "kiri": "Pojok jendela",
+                    "kanan": "siku-siku"
+                  },
+                  {
+                    "kiri": "Kipas yang dibuka lebar",
+                    "kanan": "tumpul"
+                  }
+                ],
+                "petunjuk": "Bayangkan bukaan setiap benda.",
+                "alasan": "Kunci Buku Guru: gunting lancip, jendela siku-siku, kipas tumpul."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sudut pada benda",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Pukul 08.00, jarum pendek dan panjang membentuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  }
+                ],
+                "kunci": "tumpul",
+                "petunjuk": "Jarum panjang di 12, jarum pendek di 8.",
+                "alasan": "Jarak 4 angka lebih lebar dari siku-siku, jadi sudutnya tumpul."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Sudut pada persimpangan jalan di gambar termasuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  }
+                ],
+                "kunci": "lancip",
+                "petunjuk": "Jalan cabang bertemu jalan utama dengan bukaan sempit.",
+                "alasan": "Kunci Buku Guru: sudut pada persimpangan jalan itu lancip."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Pukul 02.00, jarum pendek dan panjang membentuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "lurus",
+                    "label": "Lurus"
+                  }
+                ],
+                "kunci": "lancip",
+                "petunjuk": "Jarak jarumnya hanya dua angka.",
+                "alasan": "Contoh buku: pukul 02.00 jarum jam membentuk sudut lancip."
+              },
+              {
+                "id": "p2-c4",
+                "jenis": "pilihan",
+                "tanya": "Pukul 10.30, jarum pendek dan panjang membentuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  }
+                ],
+                "kunci": "tumpul",
+                "petunjuk": "Jarum pendek ada di tengah angka 10 dan 11, jarum panjang di 6.",
+                "alasan": "Contoh kunci Buku Guru: pukul 10.30 membentuk sudut tumpul."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: mengukur dan membandingkan sudut (TP 6.5-6.6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Busur derajat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang dipakai untuk menyatakan besar sudut adalah ...",
+                "pilihan": [
+                  {
+                    "id": "derajat",
+                    "label": "Derajat"
+                  },
+                  {
+                    "id": "sentimeter",
+                    "label": "Sentimeter"
+                  },
+                  {
+                    "id": "gram",
+                    "label": "Gram"
+                  }
+                ],
+                "kunci": "derajat",
+                "petunjuk": "Satuan ini ditulis dengan lambang °.",
+                "alasan": "Besar sudut dinyatakan dalam derajat dan diukur dengan busur derajat."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa langkah pertama mengukur sudut dengan busur derajat?",
+                "pilihan": [
+                  {
+                    "id": "letakkan-titik-pusat-busur-pada-titik-su",
+                    "label": "Letakkan titik pusat busur pada titik sudut"
+                  },
+                  {
+                    "id": "baca-angka-pada-kaki-sudut",
+                    "label": "Baca angka pada kaki sudut"
+                  },
+                  {
+                    "id": "tarik-garis-dari-angka-0",
+                    "label": "Tarik garis dari angka 0"
+                  }
+                ],
+                "kunci": "letakkan-titik-pusat-busur-pada-titik-su",
+                "petunjuk": "Busur harus menempel di titik sudut dulu.",
+                "alasan": "Langkah 1 buku: pusat busur di titik sudut, lalu garis dasar diimpitkan ke satu kaki."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kaki sudut yang berimpit dengan garis dasar busur selalu menunjukkan ...",
+                "pilihan": [
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  },
+                  {
+                    "id": "180",
+                    "label": "180°"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0°"
+                  }
+                ],
+                "kunci": "0",
+                "petunjuk": "Pengukuran dimulai dari kaki ini.",
+                "alasan": "Kaki yang berimpit garis dasar selalu 0°, jadi bacaan dimulai dari situ."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mengukur kipas",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kipas 1 terbuka 105°, kipas 2 130°, kipas 3 135°, kipas 4 85°. Mana yang paling lebar?",
+                "pilihan": [
+                  {
+                    "id": "kipas-3",
+                    "label": "Kipas 3"
+                  },
+                  {
+                    "id": "kipas-2",
+                    "label": "Kipas 2"
+                  },
+                  {
+                    "id": "kipas-4",
+                    "label": "Kipas 4"
+                  }
+                ],
+                "kunci": "kipas-3",
+                "petunjuk": "Cari sudut paling besar.",
+                "alasan": "135° paling besar, jadi kipas 3 terbuka paling lebar."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Sudut siku-siku dari lipatan kertas diukur dengan busur. Berapa besarnya?",
+                "pilihan": [
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  },
+                  {
+                    "id": "180",
+                    "label": "180°"
+                  },
+                  {
+                    "id": "45",
+                    "label": "45°"
+                  }
+                ],
+                "kunci": "90",
+                "petunjuk": "Ini sudut yang memisahkan lancip dan tumpul.",
+                "alasan": "Kunci Buku Guru: ukuran sudut siku-siku 90°."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Sudut terbaca 55° pada skala luar, padahal kaki dasarnya di 0 skala dalam. Berapa besar sebenarnya?",
+                "pilihan": [
+                  {
+                    "id": "125",
+                    "label": "125°"
+                  },
+                  {
+                    "id": "55",
+                    "label": "55°"
+                  },
+                  {
+                    "id": "180",
+                    "label": "180°"
+                  }
+                ],
+                "kunci": "125",
+                "petunjuk": "Gunakan skala yang dimulai dari 0 pada kaki dasar.",
+                "alasan": "Skala dalam dari 0 menunjuk 125°; bacaan 55° memakai skala yang tidak dimulai dari 0."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Jenis sudut",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis sudut dengan besarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sudut lancip",
+                    "kanan": "lebih dari 0° dan kurang dari 90°"
+                  },
+                  {
+                    "kiri": "Sudut siku-siku",
+                    "kanan": "90°"
+                  },
+                  {
+                    "kiri": "Sudut tumpul",
+                    "kanan": "lebih dari 90° dan kurang dari 180°"
+                  },
+                  {
+                    "kiri": "Sudut lurus",
+                    "kanan": "180°"
+                  }
+                ],
+                "petunjuk": "Bandingkan dengan 90° dan 180°.",
+                "alasan": "Sesuai Eksplorasi 6.3 no. 3 dan penjelasan sudut lurus di buku."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama sudut dengan besarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sudut nol",
+                    "kanan": "0°"
+                  },
+                  {
+                    "kiri": "Sudut lurus",
+                    "kanan": "180°"
+                  },
+                  {
+                    "kiri": "Sudut refleks",
+                    "kanan": "lebih dari 180° dan kurang dari 360°"
+                  },
+                  {
+                    "kiri": "Sudut penuh",
+                    "kanan": "360°"
+                  }
+                ],
+                "petunjuk": "Lihat penjelasan jenis sudut lainnya.",
+                "alasan": "Sudut nol 0°, lurus 180°, refleks antara 180° dan 360°, penuh 360°."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Sudut pada jarum jam",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Berapa sudut terkecil jarum jam pada pukul 01.00?",
+                "pilihan": [
+                  {
+                    "id": "60",
+                    "label": "60°"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30°"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  }
+                ],
+                "kunci": "30",
+                "petunjuk": "Jarak satu angka jam besarnya 30°.",
+                "alasan": "Jarum berjarak satu angka, jadi 30°."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Berapa sudut terkecil jarum jam pada pukul 04.00?",
+                "pilihan": [
+                  {
+                    "id": "40",
+                    "label": "40°"
+                  },
+                  {
+                    "id": "120",
+                    "label": "120°"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  }
+                ],
+                "kunci": "120",
+                "petunjuk": "Hitung jarak angkanya, lalu kalikan 30°.",
+                "alasan": "Jarak 4 angka: 4 × 30° = 120°."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa sudut terkecil jarum jam pada pukul 07.00?",
+                "pilihan": [
+                  {
+                    "id": "210",
+                    "label": "210°"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70°"
+                  },
+                  {
+                    "id": "150",
+                    "label": "150°"
+                  }
+                ],
+                "kunci": "150",
+                "petunjuk": "Ambil jarak yang lebih pendek antara kedua jarum.",
+                "alasan": "Jarak terpendek 5 angka: 5 × 30° = 150°."
+              },
+              {
+                "id": "p3-d4",
+                "jenis": "pilihan",
+                "tanya": "Berapa sudut terkecil jarum jam pada pukul 04.30?",
+                "pilihan": [
+                  {
+                    "id": "30",
+                    "label": "30°"
+                  },
+                  {
+                    "id": "45",
+                    "label": "45°"
+                  },
+                  {
+                    "id": "135",
+                    "label": "135°"
+                  }
+                ],
+                "kunci": "45",
+                "petunjuk": "Pukul 04.30 jarum pendek di tengah angka 4 dan 5.",
+                "alasan": "Dari tengah 4-5 ke angka 6 jaraknya satu setengah angka: 45°."
+              }
+            ]
+          },
+          {
+            "id": "p3-e",
+            "ringkas": "Membandingkan sudut",
+            "varian": [
+              {
+                "id": "p3-e1",
+                "jenis": "pilihan",
+                "tanya": "Dua sudut sama bukaannya, tetapi kaki sudut 2 lebih panjang. Mana yang lebih besar?",
+                "pilihan": [
+                  {
+                    "id": "sudut-2",
+                    "label": "Sudut 2"
+                  },
+                  {
+                    "id": "sudut-1",
+                    "label": "Sudut 1"
+                  },
+                  {
+                    "id": "sama-besar",
+                    "label": "Sama besar"
+                  }
+                ],
+                "kunci": "sama-besar",
+                "petunjuk": "Apakah panjang kaki mengubah bukaan?",
+                "alasan": "Panjang kaki tidak memengaruhi besar sudut; ukur dengan busur untuk memastikan."
+              },
+              {
+                "id": "p3-e2",
+                "jenis": "pilihan",
+                "tanya": "Sudut dalamnya 120°. Berapa besar sudut refleks di bagian luarnya?",
+                "pilihan": [
+                  {
+                    "id": "240",
+                    "label": "240°"
+                  },
+                  {
+                    "id": "60",
+                    "label": "60°"
+                  },
+                  {
+                    "id": "300",
+                    "label": "300°"
+                  }
+                ],
+                "kunci": "240",
+                "petunjuk": "Satu putaran penuh 360°.",
+                "alasan": "360° − 120° = 240°, atau 180° + 60° = 240°."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D dan Uji Kompetensi: melukis sudut dan memecahkan masalah (TP 6.7-6.9).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah melukis",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah melukis sudut 150°.",
+                "butir": [
+                  "Buat titik sudut dan satu kaki sudut",
+                  "Letakkan pusat busur di titik sudut, garis dasar pada kaki",
+                  "Buat titik pada angka 150 di busur",
+                  "Hubungkan titik sudut dan titik itu dengan garis"
+                ],
+                "petunjuk": "Mulai dari titik sudut dan satu kaki.",
+                "alasan": "Urutan buku: titik dan kaki, letakkan busur, beri titik 150, tarik garis."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan sudut dari yang paling kecil.",
+                "butir": [
+                  "30°",
+                  "52°",
+                  "75°",
+                  "110°",
+                  "140°"
+                ],
+                "petunjuk": "Bandingkan angkanya.",
+                "alasan": "Sudut yang dilukis di Ayo Berlatih no. 1, dari terkecil ke terbesar."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Melukis dengan benar",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Ingin melukis 120°, tetapi skala dibaca dari arah lain. Sudut apa yang terlukis?",
+                "pilihan": [
+                  {
+                    "id": "120-sudut-tumpul",
+                    "label": "120°, sudut tumpul"
+                  },
+                  {
+                    "id": "180-sudut-lurus",
+                    "label": "180°, sudut lurus"
+                  },
+                  {
+                    "id": "60-sudut-lancip",
+                    "label": "60°, sudut lancip"
+                  }
+                ],
+                "kunci": "60-sudut-lancip",
+                "petunjuk": "Ingat: 120° termasuk tumpul.",
+                "alasan": "Skala terbalik menghasilkan 60°; padahal sudut 120° seharusnya tumpul."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Sudut 165° yang akan dilukis termasuk jenis sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "refleks",
+                    "label": "Refleks"
+                  }
+                ],
+                "kunci": "tumpul",
+                "petunjuk": "Bandingkan dengan 90° dan 180°.",
+                "alasan": "165° lebih dari 90° dan kurang dari 180°, jadi tumpul."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Saat melukis sudut, haruskah satu kakinya selalu mendatar?",
+                "pilihan": [
+                  {
+                    "id": "tidak-kaki-sudut-boleh-berarah-apa-saja",
+                    "label": "Tidak, kaki sudut boleh berarah apa saja"
+                  },
+                  {
+                    "id": "ya-harus-selalu-mendatar",
+                    "label": "Ya, harus selalu mendatar"
+                  }
+                ],
+                "kunci": "tidak-kaki-sudut-boleh-berarah-apa-saja",
+                "petunjuk": "Lihat catatan guru pada kunci Ayo Berlatih.",
+                "alasan": "Bentuk dan arah sudut bebas, asalkan ukurannya sesuai."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Jam dan persimpangan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana sudut terkecil jarum jam yang paling besar: pukul 11.00, 08.00, atau 06.00?",
+                "pilihan": [
+                  {
+                    "id": "pukul-0800-yaitu-120",
+                    "label": "Pukul 08.00, yaitu 120°"
+                  },
+                  {
+                    "id": "pukul-1100-yaitu-30",
+                    "label": "Pukul 11.00, yaitu 30°"
+                  },
+                  {
+                    "id": "pukul-0600-yaitu-180",
+                    "label": "Pukul 06.00, yaitu 180°"
+                  }
+                ],
+                "kunci": "pukul-0600-yaitu-180",
+                "petunjuk": "Hitung sudut tiap pukul dengan 30° per angka.",
+                "alasan": "11.00 = 30°, 08.00 = 120°, 06.00 = 180°. Yang terbesar pukul 06.00."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Sudut Jalan Nuri dan Jalan Bangau 90°. Termasuk sudut apa?",
+                "pilihan": [
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  }
+                ],
+                "kunci": "siku-siku",
+                "petunjuk": "Ahli tata kota menyebut sudut ini paling ideal.",
+                "alasan": "90° adalah sudut siku-siku; persimpangan ini yang ideal."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Sudut antarjalan 110°, 90°, 25°, dan 130°. Di sudut mana kendaraan paling sulit berbelok?",
+                "pilihan": [
+                  {
+                    "id": "130-antara-jalan-ketilang-dan-jalan-jala",
+                    "label": "130°, antara Jalan Ketilang dan Jalan Jalak"
+                  },
+                  {
+                    "id": "25-antara-jalan-bangau-dan-jalan-ketilan",
+                    "label": "25°, antara Jalan Bangau dan Jalan Ketilang"
+                  },
+                  {
+                    "id": "90-antara-jalan-nuri-dan-jalan-bangau",
+                    "label": "90°, antara Jalan Nuri dan Jalan Bangau"
+                  }
+                ],
+                "kunci": "25-antara-jalan-bangau-dan-jalan-ketilan",
+                "petunjuk": "Makin kecil sudutnya, makin sulit berbelok.",
+                "alasan": "25° paling kecil, jadi belokan Bangau-Ketilang paling sulit."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Memasang keramik",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Tiga keramik segi lima bersudut 108° bertemu di satu titik. Berapa sudut celah sisanya?",
+                "pilihan": [
+                  {
+                    "id": "108",
+                    "label": "108°"
+                  },
+                  {
+                    "id": "36",
+                    "label": "36°"
+                  },
+                  {
+                    "id": "72",
+                    "label": "72°"
+                  }
+                ],
+                "kunci": "36",
+                "petunjuk": "Satu putaran penuh 360°.",
+                "alasan": "3 × 108° = 324°, lalu 360° − 324° = 36°."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Satu sudut persegi 90° dan dua sudut segi lima 108° bertemu. Berapa sudut celahnya?",
+                "pilihan": [
+                  {
+                    "id": "54",
+                    "label": "54°"
+                  },
+                  {
+                    "id": "72",
+                    "label": "72°"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90°"
+                  }
+                ],
+                "kunci": "54",
+                "petunjuk": "Jumlahkan sudut yang ada, lalu kurangkan dari 360°.",
+                "alasan": "90° + 108° + 108° = 306°, lalu 360° − 306° = 54°."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Sudut dibentuk dua kaki sudut yang bertemu di titik sudut; pojok membulat bukan sudut.",
+    "Sudut siku-siku 90°, bisa diperiksa dengan lipatan kertas.",
+    "Lancip kurang dari 90°, tumpul antara 90° dan 180°, lurus 180°, refleks antara 180° dan 360°, penuh 360°.",
+    "Ukur sudut dengan busur derajat: pusat di titik sudut, garis dasar pada satu kaki (0°).",
+    "Panjang kaki tidak memengaruhi besar sudut; sudut dilukis dengan busur derajat."
+  ]
+}
