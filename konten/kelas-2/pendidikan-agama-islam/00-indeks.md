@@ -15,7 +15,7 @@ Offset halaman PDF: Buku Guru = halaman cetak + 14, Buku Siswa = halaman cetak +
 | 3 | Ayo Berperilaku Terpuji | `islam-2-3` | `bab-03-ayo-berperilaku-terpuji/` | 61-84 / 75-106 | `islam-1-7` | review-guru |
 | 4 | Alhamdulillah, Aku Bisa Salat | `islam-2-4` | `bab-04-aku-bisa-salat/` | 85-120 / 107-132 | `islam-1-4` `islam-1-9` | review-guru |
 | 5 | Asyiknya Belajar Kisah Nabi Nuh a.s. | `islam-2-5` | `bab-05-kisah-nabi-nuh/` | 121-142 / 133-160 | `islam-1-5` | review-guru |
-| 6 | Senang Bisa Membaca Al-Qur'an | `islam-2-6` | – | 143-172 / 161-200 | `islam-2-1` | mentah |
+| 6 | Senang Bisa Membaca Al-Qur'an | `islam-2-6` | `bab-06-senang-membaca-al-quran/` | 143-172 / 161-200 | `islam-2-1` | review-guru |
 | 7 | Mari Mengenal Malaikat-Malaikat Allah | `islam-2-7` | – | 173-196 / 201-228 | `islam-1-2` | mentah |
 | 8 | Aku Senang Bisa Berakhlak Terpuji | `islam-2-8` | – | 197-218 / 229-252 | `islam-1-9` | mentah |
 | 9 | Ayo Zikir dan Doa Setelah Salat | `islam-2-9` | – | 219-236 / 253-272 | `islam-2-4` | mentah |
