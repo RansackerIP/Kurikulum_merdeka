@@ -138,3 +138,4 @@ Status:
 | 3 | pendidikan-agama-kristen | 2 | Manusia Ciptaan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-02-manusia-ciptaan-allah/ |
 | 3 | pendidikan-agama-kristen | 3 | Allah Memelihara Hidupku | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-03-allah-memelihara-hidupku/ |
 | 3 | pendidikan-agama-kristen | 4 | Tubuhku untuk Memuliakan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-04-tubuhku-untuk-memuliakan-allah/ |
+| 3 | pendidikan-agama-kristen | 5 | Bergaul dengan Semua Orang | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-05-bergaul-dengan-semua-orang/ |
