@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | bahasa-indonesia | 1 | Anak-Anak yang Mengubah Dunia | review-guru | 2026-12-20 | konten/kelas-6/bahasa-indonesia/bab-01-anak-anak-yang-mengubah-dunia/ |
 | 6 | bahasa-indonesia | 2 | Nusantara Berjuta Cerita | review-guru | 2026-12-20 | konten/kelas-6/bahasa-indonesia/bab-02-nusantara-berjuta-cerita/ |
+| 6 | bahasa-indonesia | 3 | Temukan Minat, Tunjukkan Bakat | review-guru | 2026-12-20 | konten/kelas-6/bahasa-indonesia/bab-03-temukan-minat-tunjukkan-bakat/ |
