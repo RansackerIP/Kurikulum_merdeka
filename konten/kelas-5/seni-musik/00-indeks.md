@@ -1,0 +1,16 @@
+# Seni Musik Kelas 5 — Indeks Bab
+
+Fase: C  
+Buku Guru: Panduan Guru Seni Musik untuk SD/MI Kelas V, Edisi Revisi 2024, Dani Nur Saputra dan Jefry Ardyantama Putra (`sumber/kelas-5/seni-musik/buku-guru.pdf`). Halaman PDF = halaman cetak + 16.  
+Buku Siswa: tidak ada (buku menyatakan pembelajaran Seni Musik kelas V meniadakan buku siswa, hlm. 17). Soal disusun dari Uji Kompetensi, LKPD, formatif, dan kegiatan di Panduan Guru.
+
+Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajaran (dua per bab) dijadikan satu subbab A-B sesuai urutan buku dan ditandai usulan. TP bab diambil dari bagian Pendahuluan tiap bab; elemen ditentukan dengan mencocokkan TP itu ke Tabel 3 Tujuan Pembelajaran Fase C (hlm. 12-13). Prasyarat ditentukan penyusun dari bagian Konsep dan Keterampilan Prasyarat tiap bab; alasannya ada di `catatanReview` tiap `rujukan.json`.
+
+| No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|------------|--------|-----------|--------|
+| 1 | Alat Musik Ritmis dan Melodis | `musik-5-1` | `bab-01-alat-musik-ritmis-dan-melodis/` | 25-62 | Mengalami | `musik-4-1`, `musik-4-3` | review-guru |
+| 2 | Unsur-Unsur Musik | `musik-5-2` | – | 63-98 | – | – | mentah |
+| 3 | Apresiasi Musik | `musik-5-3` | – | 99-138 | – | – | mentah |
+| 4 | Bermain Alat Musik Sederhana | `musik-5-4` | – | 139-162 | – | – | mentah |
+| 5 | Menyanyikan Lagu | `musik-5-5` | – | 163-200 | – | – | mentah |
+| 6 | Membuat Kreasi Musik Sederhana | `musik-5-6` | – | 201-220 | – | – | mentah |
