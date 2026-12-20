@@ -11,6 +11,6 @@ Halaman = nomor cetak. PDF Buku Guru = cetak + 16; PDF Buku Siswa = cetak + 10.
 | No | Bab | Id | Folder | Elemen | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Cerita Ramayana | `hindu-1-1` | `bab-01-cerita-ramayana/` | Kitab Suci | 1-42 / 35-82 | – | review-guru |
-| 2 | Ciptaan Hyang Widhi Wasa | `hindu-1-2` | `bab-02-ciptaan-hyang-widhi-wasa/` | Tattwa | 43-84 / 83-136 | – | mentah |
+| 2 | Ciptaan Hyang Widhi Wasa | `hindu-1-2` | `bab-02-ciptaan-hyang-widhi-wasa/` | Tattwa | 43-84 / 83-136 | – | review-guru |
 | 3 | Tri Kaya Parisudha | `hindu-1-3` | `bab-03-tri-kaya-parisudha/` | Susila | 85-136 / 137-176 | – | mentah |
 | 4 | Tri Sandhya dan Dainika Upasana | `hindu-1-4` | `bab-04-tri-sandhya-dan-dainika-upasana/` | Acara | 137-186 / 179-222 | – | mentah |
