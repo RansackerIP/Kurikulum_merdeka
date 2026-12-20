@@ -9,7 +9,7 @@ Urutan mengikuti buku (8 bab). Kode bab = `ipas-4-<nomor>`. Subbab = Topik A, B,
 | No | Bab | Folder | Prasyarat | Status |
 |----|-----|--------|-----------|--------|
 | 1 | Mengubah Bentuk Energi | `bab-01-mengubah-bentuk-energi/` | ipas-3-6, ipas-3-4 | review-guru |
-| 2 | Gaya di Sekitar Kita | – | – | mentah |
+| 2 | Gaya di Sekitar Kita | `bab-02-gaya-di-sekitar-kita/` | – | review-guru |
 | 3 | Di Sini Tempat Tinggalku! | – | – | mentah |
 | 4 | Iklim dan Perubahannya | – | – | mentah |
 | 5 | Ini Khas Daerahku! | – | – | mentah |
