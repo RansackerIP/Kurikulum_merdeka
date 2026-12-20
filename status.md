@@ -126,7 +126,7 @@ Status:
 | 1 | bahasa-indonesia | 6 | Temanku Berbeda | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 7 | Aku Ingin | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 8 | Di Sekitar Rumah | mentah | 2026-12-19 | – |
-| 1 | matematika | 1 | Ayo Membilang sampai dengan 10 | mentah | 2026-12-19 | – |
+| 1 | matematika | 1 | Ayo Membilang sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-01-ayo-membilang-sampai-dengan-10/` |
 | 1 | matematika | 2 | Penjumlahan sampai dengan 10 | mentah | 2026-12-19 | – |
 | 1 | matematika | 3 | Pengurangan sampai dengan 10 | mentah | 2026-12-19 | – |
 | 1 | matematika | 4 | Mengenal Bentuk | mentah | 2026-12-19 | – |

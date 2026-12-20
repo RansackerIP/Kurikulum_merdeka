@@ -1,0 +1,1235 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-1",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 1,
+    "judul": "Ayo Membilang sampai dengan 10",
+    "konsep": "membilang sampai 10: menghitung, membaca, menulis, dan membandingkan bilangan, menghitung maju-mundur, serta pasangan bilangan",
+    "tujuan": [
+      "menghitung banyak benda sampai dengan 10;",
+      "membaca lambang bilangan sampai dengan 10;",
+      "menulis lambang bilangan sampai dengan 10;",
+      "mengenal bilangan 0 dengan menunjukkan model konkret;",
+      "menunjukkan konsep sama banyak, lebih banyak, dan lebih sedikit dari dua kelompok benda menggunakan benda konkret;",
+      "menghitung maju dan mundur sampai dengan 10;",
+      "menyusun bilangan dengan menggunakan model konkret;",
+      "mengurai bilangan dengan menggunakan model konkret."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 15-50; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 1-40.",
+    "catatan": "Status review-guru. Pembagian 8 bagian materi dan semua varian soal adalah susunan penyusun dari isi buku (rinci di rujukan.json). Tujuan ditulis persis Buku Guru hlm. 16. Latihan menulis angka (menebalkan) belum bisa dibuat sebagai soal karena app belum punya jenis soal menulis; diusulkan jadi interaksi di materi 'menulis-bilangan'."
+  },
+  "kataKunci": [
+    {
+      "kata": "membilang",
+      "arti": "Menyebut bilangan sambil menghitung benda satu per satu."
+    },
+    {
+      "kata": "lambang bilangan",
+      "arti": "Tulisan angka, seperti 1, 2, 3."
+    },
+    {
+      "kata": "bingkai 10",
+      "arti": "Kotak 10 petak, dua baris, untuk menunjukkan banyak benda."
+    },
+    {
+      "kata": "nol",
+      "arti": "Bilangan untuk banyak benda bila tidak ada benda sama sekali."
+    },
+    {
+      "kata": "sama banyak",
+      "arti": "Semua benda punya pasangan, tidak ada yang tersisa."
+    },
+    {
+      "kata": "lebih banyak",
+      "arti": "Kelompok yang masih punya benda tanpa pasangan."
+    },
+    {
+      "kata": "lebih sedikit",
+      "arti": "Kelompok yang bendanya habis lebih dulu saat dipasangkan."
+    },
+    {
+      "kata": "menghitung maju",
+      "arti": "Menghitung dari bilangan kecil ke besar, langkahnya sama."
+    },
+    {
+      "kata": "menghitung mundur",
+      "arti": "Menghitung dari bilangan besar ke kecil, langkahnya sama."
+    },
+    {
+      "kata": "pasangan bilangan",
+      "arti": "Satu bilangan yang dipisah menjadi dua bagian, atau dua bilangan yang digabung."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "hitung-dua-kali",
+      "anggapan": "Benda yang sudah dihitung ikut dihitung lagi, atau ada yang terlewat.",
+      "pelurusan": "Hitung urut dari kiri ke kanan. Beri tanda pada benda yang sudah dihitung."
+    },
+    {
+      "id": "nol-dibaca-kosong",
+      "anggapan": "Angka 0 dibaca kosong.",
+      "pelurusan": "Angka 0 dibaca nol. Nol adalah bilangan untuk banyak benda bila tidak ada isinya."
+    },
+    {
+      "id": "lebih-banyak-karena-besar",
+      "anggapan": "Kelompok yang bendanya lebih besar atau memakan tempat lebih luas pasti lebih banyak.",
+      "pelurusan": "Pasangkan benda satu per satu. Kelompok yang masih ada sisa adalah yang lebih banyak."
+    },
+    {
+      "id": "pasangan-hanya-satu",
+      "anggapan": "Satu bilangan hanya punya satu pasangan bilangan.",
+      "pelurusan": "Satu bilangan bisa diurai dengan banyak cara. Lima bisa 2 dan 3, bisa juga 4 dan 1."
+    }
+  ],
+  "materi": [
+    {
+      "id": "menghitung-benda",
+      "judul": "Menghitung dan membaca bilangan 1 sampai 10",
+      "penjelasan": [
+        "Ayo kita menghitung benda di taman bermain.",
+        "Tunjuk bendanya satu per satu.",
+        "Sebut bilangannya sambil menunjuk. Satu, dua, tiga.",
+        "Hitung urut dari kiri ke kanan.",
+        "Bilangan terakhir yang kita sebut adalah banyak bendanya.",
+        "Baca bilangannya per suku kata. Sa-tu. Du-a. Ti-ga.",
+        "Ingat, bacanya delapan, bukan lapan. Tujuh, bukan tuju."
+      ],
+      "contoh": [
+        "1 jungkat-jungkit, 2 ayunan, 3 perosotan, 4 sepeda, 5 kursi.",
+        "6 buku, 7 layang-layang, 8 kelereng, 9 balon, 10 bola.",
+        "Di tubuh: 1 hidung, 2 mata, 10 jari tangan."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di gambar taman satu per satu. Tiap ketukan memberi tanda pada benda dan Kak Tata menyebut bilangannya. Setelah benda terakhir, lambang bilangan muncul dan dibaca per suku kata.",
+      "gambar": [
+        "Taman bermain: jungkat-jungkit, ayunan, perosotan, sepeda, kursi taman, layang-layang, balon, keranjang bola.",
+        "Tabel tiga kolom: gambar benda, bingkai 10 terisi, lambang bilangan 1 sampai 10 dengan suku katanya.",
+        "Anak berdiri tegak untuk menghitung mata, hidung, telinga, tangan, kaki, dan jari."
+      ]
+    },
+    {
+      "id": "bingkai-10",
+      "judul": "Bingkai 10",
+      "penjelasan": [
+        "Ini bingkai 10. Ada dua baris.",
+        "Satu baris ada lima petak.",
+        "Isi petak satu per satu. Mulai dari baris atas.",
+        "Satu baris penuh berarti lima.",
+        "Dua baris penuh berarti sepuluh."
+      ],
+      "contoh": [
+        "Tujuh kancing: baris atas penuh, baris bawah terisi dua.",
+        "Tiga batu kecil: tiga petak terisi di baris atas."
+      ],
+      "ideInteraksi": "Kak Tata menyebut satu bilangan. Anak menarik kancing, batu kecil, atau biji ke petak bingkai 10 sampai banyaknya pas. Tantangan: bingkai muncul sebentar, anak menebak banyaknya tanpa menghitung satu per satu.",
+      "gambar": [
+        "Bingkai 10 kosong, 2 baris x 5 kolom.",
+        "Bingkai 10 berisi tujuh kancing baju."
+      ]
+    },
+    {
+      "id": "menulis-bilangan",
+      "judul": "Menulis lambang bilangan 0 sampai 10",
+      "penjelasan": [
+        "Duduk tegak. Pegang pensil dengan nyaman.",
+        "Tulis angka dalam satu guratan.",
+        "Mulai menulis dari atas.",
+        "Ayo coba dulu di udara dengan jarimu."
+      ],
+      "ideInteraksi": "Anak menebalkan angka 0 sampai 10 dengan jari di layar, mengikuti panah guratan yang dimulai dari atas. Sebelumnya, anak menggerakkan jari di udara mengikuti animasi.",
+      "gambar": [
+        "Angka 0 sampai 10 bergaris putus-putus dengan panah arah guratan dan titik mulai di atas.",
+        "Gambar kepik sebanyak angka di samping tiap angka."
+      ]
+    },
+    {
+      "id": "bilangan-nol",
+      "judul": "Bilangan 0 (nol)",
+      "penjelasan": [
+        "Lihat dua keranjang ini.",
+        "Keranjang pertama berisi 10 bola.",
+        "Keranjang kedua tidak ada isinya.",
+        "Banyak bola di keranjang kedua adalah 0.",
+        "Angka 0 dibaca nol.",
+        "Tangan dikepal, tidak ada jari terbuka. Itu juga nol."
+      ],
+      "contoh": [
+        "Keranjang tanpa bola: banyak bola nol.",
+        "Nomor telepon 021 dibaca nol, dua, satu."
+      ],
+      "ideInteraksi": "Anak mengambil bola dari keranjang satu per satu sambil menghitung mundur sampai keranjang habis, lalu Kak Tata berkata: sekarang bolanya nol. Lanjut: Kak Tata menyebut bilangan, anak menunjukkan jari di depan kamera atau memilih gambar tangan yang tepat.",
+      "gambar": [
+        "Dua keranjang anyaman: satu berisi 10 bola, satu tanpa isi.",
+        "Tangan terkepal di samping angka 0.",
+        "Tiga cara menunjukkan 6 dengan jari dua tangan."
+      ]
+    },
+    {
+      "id": "sama-banyak",
+      "judul": "Sama banyak",
+      "penjelasan": [
+        "Di taman ada 4 sepeda dan 4 burung.",
+        "Ayo pasangkan satu sepeda dengan satu burung.",
+        "Semua sepeda punya pasangan.",
+        "Semua burung juga punya pasangan.",
+        "Jadi, sepeda dan burung sama banyak."
+      ],
+      "ideInteraksi": "Anak menarik garis dari tiap sepeda ke satu burung. Bila semua sudah berpasangan dan tidak ada sisa, Kak Tata berkata sama banyak.",
+      "gambar": [
+        "Empat sepeda di kiri, empat burung di kanan, garis penghubung di antaranya."
+      ]
+    },
+    {
+      "id": "lebih-banyak-sedikit",
+      "judul": "Lebih banyak dan lebih sedikit",
+      "penjelasan": [
+        "Di taman ada 5 kursi dan 4 sepeda.",
+        "Pasangkan satu kursi dengan satu sepeda.",
+        "Ada satu kursi yang tidak punya pasangan.",
+        "Jadi, kursi lebih banyak dari sepeda.",
+        "Sepeda lebih sedikit dari kursi.",
+        "Kelompok yang masih ada sisa adalah yang lebih banyak."
+      ],
+      "contoh": [
+        "5 kursi dan 7 layang-layang: layang-layang lebih banyak.",
+        "Kira punya 4 pensil, Tika punya 5 pensil: pensil Tika lebih banyak."
+      ],
+      "ideInteraksi": "Anak memasangkan kursi dan sepeda dengan garis. Kursi yang tersisa berkedip. Anak lalu mengetuk kelompok yang lebih banyak atau lebih sedikit.",
+      "gambar": [
+        "Lima kursi taman di kiri, empat sepeda di kanan, satu kursi tanpa garis pasangan.",
+        "Dua anak membandingkan pensil di atas meja."
+      ]
+    },
+    {
+      "id": "maju-mundur",
+      "judul": "Menghitung maju dan mundur",
+      "penjelasan": [
+        "Upe naik tangga. Upe menghitung maju mulai dari 1.",
+        "Satu, dua, tiga, terus sampai sepuluh.",
+        "Menghitung maju mulai dari bilangan kecil ke besar.",
+        "Upe turun tangga. Upe menghitung mundur mulai dari 10.",
+        "Sepuluh, sembilan, delapan, terus sampai satu.",
+        "Menghitung mundur mulai dari bilangan besar ke kecil.",
+        "Langkahnya selalu sama, satu-satu."
+      ],
+      "ideInteraksi": "Anak mengetuk anak tangga balok satu per satu. Tokoh Upe naik sambil menyebut bilangan, lalu turun sambil menghitung mundur. Lanjut: anak mengisi bilangan yang hilang pada ulat bilangan.",
+      "gambar": [
+        "Tangga dari tumpukan balok, 1 sampai 10 balok, dengan lingkaran bilangan di bawahnya.",
+        "Ulat bilangan dengan beberapa lingkaran kosong."
+      ]
+    },
+    {
+      "id": "pasangan-bilangan",
+      "judul": "Pasangan bilangan",
+      "penjelasan": [
+        "Ada 5 kue. Dua donat dan tiga kue bolu.",
+        "Lima bisa dipisah menjadi dua dan tiga.",
+        "Dua dan tiga digabung menjadi lima.",
+        "Lingkaran besar untuk semua kue.",
+        "Dua lingkaran kecil untuk tiap bagian.",
+        "Satu bilangan bisa dipisah dengan banyak cara.",
+        "Lima juga bisa empat dan satu."
+      ],
+      "contoh": [
+        "7 bola: 3 bola hijau dan 4 bola merah.",
+        "8 mobil-mobilan: 3 dan 5, atau 4 dan 4."
+      ],
+      "ideInteraksi": "Anak menarik benda dari lingkaran besar ke dua lingkaran kecil. Bilangan di tiap lingkaran berubah sesuai banyak bendanya. Anak mencoba cara lain untuk bilangan yang sama.",
+      "gambar": [
+        "Piring berisi dua donat dan tiga kue bolu, di samping model pasangan bilangan 5, 2, 3.",
+        "Model pasangan bilangan: satu lingkaran besar tersambung ke dua lingkaran kecil."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung benda di rumah, misalnya sendok atau sandal, lalu menyebut mana yang lebih banyak.",
+      "belum-konsisten": "Siapkan 10 biji kacang atau batu kecil. Minta anak menghitung sambil memindahkan satu per satu ke piring lain.",
+      "perlu-didampingi": "Hitung bersama anak benda yang sama setiap hari, sambil menunjuk satu per satu dengan jari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: menghitung banyak benda, membaca lambang bilangan, bingkai 10, dan bilangan 0 (TP 1, 2, 4).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menghitung banyak benda",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa pensil?",
+                "gambar": "Enam pensil berjajar acak di atas meja.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Tunjuk pensilnya satu per satu. Mulai dari kiri.",
+                "alasan": "Satu, dua, tiga, empat, lima, enam. Ada enam pensil.",
+                "koreksi": {
+                  "lima": "Ada pensil yang terlewat. Coba hitung lagi pelan-pelan.",
+                  "tujuh": "Ada pensil yang terhitung dua kali. Beri tanda yang sudah dihitung."
+                }
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa kelereng?",
+                "gambar": "Delapan kelereng warna-warni di atas lantai.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Tunjuk kelerengnya satu per satu. Jangan ada yang terlewat.",
+                "alasan": "Kelerengnya ada delapan. Bilangan terakhir yang disebut adalah delapan."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa balon?",
+                "gambar": "Sembilan balon diikat jadi satu.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "sembilan",
+                "petunjuk": "Hitung balonnya dari kiri ke kanan.",
+                "alasan": "Balonnya ada sembilan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pasangkan benda dengan bilangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Hitung. Lalu pasangkan dengan bilangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hidung",
+                    "gambarKiri": "Satu hidung, tampak dekat.",
+                    "kanan": "1"
+                  },
+                  {
+                    "kiri": "Mata",
+                    "gambarKiri": "Sepasang mata.",
+                    "kanan": "2"
+                  },
+                  {
+                    "kiri": "Jari satu tangan",
+                    "gambarKiri": "Satu telapak tangan terbuka.",
+                    "kanan": "5"
+                  },
+                  {
+                    "kiri": "Jari dua tangan",
+                    "gambarKiri": "Dua telapak tangan terbuka.",
+                    "kanan": "10"
+                  }
+                ],
+                "petunjuk": "Hitung dulu bagian tubuhnya. Lalu cari bilangannya.",
+                "alasan": "Hidung ada satu. Mata ada dua. Jari satu tangan lima. Jari dua tangan sepuluh."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Hitung. Lalu pasangkan dengan bilangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tas",
+                    "gambarKiri": "Satu tas sekolah.",
+                    "kanan": "1"
+                  },
+                  {
+                    "kiri": "Kotak pensil",
+                    "gambarKiri": "Dua kotak pensil.",
+                    "kanan": "2"
+                  },
+                  {
+                    "kiri": "Penghapus",
+                    "gambarKiri": "Tiga penghapus.",
+                    "kanan": "3"
+                  },
+                  {
+                    "kiri": "Buku",
+                    "gambarKiri": "Empat buku tulis.",
+                    "kanan": "4"
+                  }
+                ],
+                "petunjuk": "Hitung tiap kelompok benda satu per satu.",
+                "alasan": "Tas satu, kotak pensil dua, penghapus tiga, buku empat."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Membaca bingkai 10",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa titik di bingkai 10?",
+                "gambar": "Bingkai 10: baris atas penuh lima titik, baris bawah dua titik.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Satu baris penuh itu lima. Lalu hitung lanjut.",
+                "alasan": "Baris atas lima. Lanjut enam, tujuh. Jadi tujuh."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa titik di bingkai 10?",
+                "gambar": "Bingkai 10: baris atas penuh lima titik, baris bawah empat titik.",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "sembilan",
+                "petunjuk": "Ada satu petak yang masih kosong.",
+                "alasan": "Sepuluh petak, satu kosong. Jadi ada sembilan titik."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa titik di bingkai 10?",
+                "gambar": "Bingkai 10: baris atas terisi tiga titik, baris bawah kosong.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung titiknya saja, bukan petak kosongnya.",
+                "alasan": "Ada tiga titik. Satu, dua, tiga."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Mengenal bilangan nol",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Keranjang ini tidak ada isinya. Berapa banyak bolanya?",
+                "gambar": "Satu keranjang anyaman tanpa isi.",
+                "pilihan": [
+                  {
+                    "id": "nol",
+                    "label": "0"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "nol",
+                "petunjuk": "Adakah bola di dalam keranjang?",
+                "alasan": "Tidak ada bola. Banyak bolanya nol.",
+                "koreksi": {
+                  "satu": "Keranjangnya satu, tapi bolanya tidak ada."
+                }
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Tangan ini dikepal. Berapa jari yang terbuka?",
+                "gambar": "Satu tangan terkepal, tidak ada jari terbuka.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "0"
+                  }
+                ],
+                "kunci": "nol",
+                "petunjuk": "Lihat jarinya. Adakah yang terbuka?",
+                "alasan": "Tidak ada jari yang terbuka. Jadi nol."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca angka ini?",
+                "gambar": "Angka 0 besar.",
+                "pilihan": [
+                  {
+                    "id": "nol",
+                    "label": "Nol"
+                  },
+                  {
+                    "id": "kosong",
+                    "label": "Kosong",
+                    "kesalahan": "nol-dibaca-kosong"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "Sepuluh"
+                  }
+                ],
+                "kunci": "nol",
+                "petunjuk": "Ini lambang bilangan untuk tidak ada benda.",
+                "alasan": "Angka 0 dibaca nol."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: sama banyak, lebih banyak, lebih sedikit dengan memasangkan satu per satu (TP 5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Memilih yang lebih banyak",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Buah mana yang lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "tomat",
+                    "label": "Tomat",
+                    "gambar": "Tiga tomat merah berjajar."
+                  },
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk",
+                    "gambar": "Empat jeruk berjajar."
+                  }
+                ],
+                "kunci": "jeruk",
+                "petunjuk": "Pasangkan satu tomat dengan satu jeruk.",
+                "alasan": "Ada satu jeruk yang tidak punya pasangan. Jeruk lebih banyak."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kue mana yang lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "onde",
+                    "label": "Onde-onde",
+                    "gambar": "Enam onde-onde berjajar."
+                  },
+                  {
+                    "id": "donat",
+                    "label": "Donat",
+                    "gambar": "Lima donat berjajar."
+                  }
+                ],
+                "kunci": "onde",
+                "petunjuk": "Hitung tiap kelompok. Lalu bandingkan.",
+                "alasan": "Onde-onde ada enam. Donat ada lima. Onde-onde lebih banyak."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "kursi",
+                    "label": "Kursi",
+                    "gambar": "Lima kursi taman berjajar."
+                  },
+                  {
+                    "id": "layang",
+                    "label": "Layang-layang",
+                    "gambar": "Tujuh layang-layang berjajar."
+                  }
+                ],
+                "kunci": "layang",
+                "petunjuk": "Pasangkan satu kursi dengan satu layang-layang.",
+                "alasan": "Ada layang-layang yang tidak punya pasangan. Layang-layang lebih banyak."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Memilih yang lebih sedikit",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Buah mana yang lebih sedikit?",
+                "pilihan": [
+                  {
+                    "id": "mangga",
+                    "label": "Mangga",
+                    "gambar": "Empat mangga berjajar."
+                  },
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk",
+                    "gambar": "Enam jeruk berjajar."
+                  }
+                ],
+                "kunci": "mangga",
+                "petunjuk": "Pasangkan satu per satu. Mana yang habis duluan?",
+                "alasan": "Mangga habis lebih dulu. Mangga lebih sedikit."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang lebih sedikit?",
+                "pilihan": [
+                  {
+                    "id": "sepeda",
+                    "label": "Sepeda",
+                    "gambar": "Empat sepeda berjajar."
+                  },
+                  {
+                    "id": "kursi",
+                    "label": "Kursi",
+                    "gambar": "Lima kursi taman berjajar."
+                  }
+                ],
+                "kunci": "sepeda",
+                "petunjuk": "Pasangkan satu sepeda dengan satu kursi.",
+                "alasan": "Ada kursi yang tersisa. Jadi sepeda lebih sedikit."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Bola mana yang lebih sedikit?",
+                "pilihan": [
+                  {
+                    "id": "kasti",
+                    "label": "Bola kasti",
+                    "gambar": "Tiga bola kasti berjajar."
+                  },
+                  {
+                    "id": "plastik",
+                    "label": "Bola plastik",
+                    "gambar": "Empat bola plastik berjajar."
+                  }
+                ],
+                "kunci": "kasti",
+                "petunjuk": "Hitung tiap kelompok. Mana yang bilangannya lebih kecil?",
+                "alasan": "Bola kasti ada tiga. Bola plastik empat. Bola kasti lebih sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sama banyak atau tidak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apakah sayur dan kue sama banyak?",
+                "gambar": "Kotak A: enam kubis. Kotak B: enam kue lapis.",
+                "pilihan": [
+                  {
+                    "id": "ya",
+                    "label": "Ya"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak"
+                  }
+                ],
+                "kunci": "ya",
+                "petunjuk": "Pasangkan satu kubis dengan satu kue lapis.",
+                "alasan": "Semua punya pasangan. Tidak ada sisa. Jadi sama banyak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah sepeda dan burung sama banyak?",
+                "gambar": "Empat sepeda dan lima burung.",
+                "pilihan": [
+                  {
+                    "id": "ya",
+                    "label": "Ya"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Pasangkan satu sepeda dengan satu burung. Ada sisa?",
+                "alasan": "Ada satu burung tanpa pasangan. Jadi tidak sama banyak."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apakah sendok dan piring sama banyak?",
+                "gambar": "Tiga piring, masing-masing berisi satu sendok.",
+                "pilihan": [
+                  {
+                    "id": "ya",
+                    "label": "Ya"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak"
+                  }
+                ],
+                "kunci": "ya",
+                "petunjuk": "Setiap piring punya satu sendok?",
+                "alasan": "Tiap piring punya satu sendok. Tidak ada sisa. Sama banyak."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Cerita membandingkan banyak",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "cerita": "Kira mempunyai 4 pensil. Tika mempunyai 5 pensil.",
+                "tanya": "Siapa yang pensilnya lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "kira",
+                    "label": "Kira"
+                  },
+                  {
+                    "id": "tika",
+                    "label": "Tika"
+                  }
+                ],
+                "kunci": "tika",
+                "petunjuk": "Bandingkan empat dan lima.",
+                "alasan": "Lima lebih banyak dari empat. Pensil Tika lebih banyak."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "cerita": "Dayu membawa 6 jambu. Rudi membawa 3 jambu.",
+                "tanya": "Siapa yang jambunya lebih sedikit?",
+                "pilihan": [
+                  {
+                    "id": "dayu",
+                    "label": "Dayu"
+                  },
+                  {
+                    "id": "rudi",
+                    "label": "Rudi"
+                  }
+                ],
+                "kunci": "rudi",
+                "petunjuk": "Bandingkan enam dan tiga.",
+                "alasan": "Tiga lebih sedikit dari enam. Jambu Rudi lebih sedikit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: menghitung maju dan mundur sampai 10, melengkapi urutan bilangan (TP 6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Melanjutkan hitungan maju",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Satu, dua, ... Bilangan berikutnya berapa?",
+                "gambar": "Daun bertuliskan 1 dan 2, daun ketiga kosong.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Menghitung maju, bilangannya bertambah satu.",
+                "alasan": "Sesudah dua adalah tiga."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Empat, lima, ... Bilangan berikutnya berapa?",
+                "gambar": "Daun bertuliskan 4 dan 5, daun ketiga kosong.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Menghitung maju, bilangannya bertambah satu.",
+                "alasan": "Sesudah lima adalah enam."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Enam, ..., delapan. Bilangan di tengah berapa?",
+                "gambar": "Daun bertuliskan 6, daun kosong, lalu daun bertuliskan 8.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Hitung maju dari enam.",
+                "alasan": "Enam, tujuh, delapan. Yang di tengah tujuh."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melanjutkan hitungan mundur",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Sepuluh, sembilan, ... Bilangan berikutnya berapa?",
+                "gambar": "Ulat bilangan: 10, 9, lalu lingkaran kosong.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Menghitung mundur, bilangannya berkurang satu.",
+                "alasan": "Sesudah sembilan, mundur satu menjadi delapan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Lima, empat, ... Bilangan berikutnya berapa?",
+                "gambar": "Ulat bilangan: 5, 4, lalu lingkaran kosong.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Menghitung mundur, bilangannya berkurang satu.",
+                "alasan": "Lima, empat, tiga."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Tujuh, ..., lima. Bilangan di tengah berapa?",
+                "gambar": "Ulat bilangan: 7, lingkaran kosong, 5.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung mundur dari tujuh.",
+                "alasan": "Tujuh, enam, lima. Yang di tengah enam."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Mengurutkan bilangan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan. Hitung maju dari yang terkecil.",
+                "butir": [
+                  "3",
+                  "4",
+                  "5",
+                  "6",
+                  "7"
+                ],
+                "petunjuk": "Mulai dari bilangan paling kecil.",
+                "alasan": "Tiga, empat, lima, enam, tujuh. Tiap langkah bertambah satu."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan. Hitung mundur dari yang terbesar.",
+                "butir": [
+                  "10",
+                  "9",
+                  "8",
+                  "7",
+                  "6"
+                ],
+                "petunjuk": "Mulai dari bilangan paling besar.",
+                "alasan": "Sepuluh, sembilan, delapan, tujuh, enam. Tiap langkah berkurang satu."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan. Hitung maju dari yang terkecil.",
+                "butir": [
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "petunjuk": "Mulai dari bilangan paling kecil.",
+                "alasan": "Satu, dua, tiga, empat, lima."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: pasangan bilangan, menyusun dan mengurai bilangan sampai 10 (TP 7, 8).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Mencari bagian yang hilang",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 kue. Dua donat. Berapa kue bolu?",
+                "gambar": "Model pasangan bilangan: 5 di lingkaran besar, 2 dan lingkaran kosong. Di sampingnya 2 donat dan beberapa kue bolu.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung kue bolunya. Atau hitung maju dari dua sampai lima.",
+                "alasan": "Lima dipisah menjadi dua dan tiga. Kue bolunya tiga."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Delapan dipisah. Satu bagian 5. Bagian lainnya berapa?",
+                "gambar": "Model pasangan bilangan: 8, 5, dan lingkaran kosong. Delapan buah mangga dan rambutan.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung maju dari lima sampai delapan.",
+                "alasan": "Lima dan tiga digabung menjadi delapan."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada 7 bola. Tiga bola hijau. Berapa bola merah?",
+                "gambar": "Model pasangan bilangan: 7, 3, dan lingkaran kosong. Tiga bola hijau dan beberapa bola merah.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Hitung bola merahnya satu per satu.",
+                "alasan": "Tujuh dipisah menjadi tiga dan empat."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Pasangan bilangan yang jumlahnya sama",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dua bilangan yang jumlahnya 5.",
+                "pasangan": [
+                  {
+                    "kiri": "1",
+                    "gambarKiri": "Satu kelereng.",
+                    "kanan": "4",
+                    "gambarKanan": "Empat kelereng."
+                  },
+                  {
+                    "kiri": "2",
+                    "gambarKiri": "Dua kelereng.",
+                    "kanan": "3",
+                    "gambarKanan": "Tiga kelereng."
+                  },
+                  {
+                    "kiri": "3",
+                    "gambarKiri": "Tiga kelereng.",
+                    "kanan": "2",
+                    "gambarKanan": "Dua kelereng."
+                  },
+                  {
+                    "kiri": "4",
+                    "gambarKiri": "Empat kelereng.",
+                    "kanan": "1",
+                    "gambarKanan": "Satu kelereng."
+                  }
+                ],
+                "petunjuk": "Gabungkan kelerengnya. Apakah jadi lima?",
+                "alasan": "Satu dan empat lima. Dua dan tiga lima. Tiga dan dua lima. Empat dan satu lima."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dua bilangan yang jumlahnya 6.",
+                "pasangan": [
+                  {
+                    "kiri": "5",
+                    "gambarKiri": "Menara lima balok.",
+                    "kanan": "1",
+                    "gambarKanan": "Satu balok."
+                  },
+                  {
+                    "kiri": "4",
+                    "gambarKiri": "Menara empat balok.",
+                    "kanan": "2",
+                    "gambarKanan": "Menara dua balok."
+                  },
+                  {
+                    "kiri": "3",
+                    "gambarKiri": "Menara tiga balok.",
+                    "kanan": "3",
+                    "gambarKanan": "Menara tiga balok."
+                  }
+                ],
+                "petunjuk": "Tumpuk kedua menara. Apakah tingginya enam balok?",
+                "alasan": "Lima dan satu enam. Empat dan dua enam. Tiga dan tiga enam."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Memilih pasangan yang tepat",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Upe punya 8 mobil-mobilan. Pasangan mana yang menjadi 8?",
+                "pilihan": [
+                  {
+                    "id": "empat-empat",
+                    "label": "4 dan 4"
+                  },
+                  {
+                    "id": "tiga-empat",
+                    "label": "3 dan 4"
+                  },
+                  {
+                    "id": "dua-lima",
+                    "label": "2 dan 5"
+                  }
+                ],
+                "kunci": "empat-empat",
+                "petunjuk": "Gabungkan kedua bilangan. Hitung maju.",
+                "alasan": "Empat dan empat digabung menjadi delapan."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Pasangan mana yang menjadi 7?",
+                "pilihan": [
+                  {
+                    "id": "dua-empat",
+                    "label": "2 dan 4"
+                  },
+                  {
+                    "id": "enam-satu",
+                    "label": "6 dan 1"
+                  },
+                  {
+                    "id": "tiga-tiga",
+                    "label": "3 dan 3"
+                  }
+                ],
+                "kunci": "enam-satu",
+                "petunjuk": "Hitung maju dari bilangan pertama.",
+                "alasan": "Enam lalu satu lagi menjadi tujuh."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Pasangan mana yang menjadi 9?",
+                "pilihan": [
+                  {
+                    "id": "lima-tiga",
+                    "label": "5 dan 3"
+                  },
+                  {
+                    "id": "empat-empat",
+                    "label": "4 dan 4"
+                  },
+                  {
+                    "id": "lima-empat",
+                    "label": "5 dan 4"
+                  }
+                ],
+                "kunci": "lima-empat",
+                "petunjuk": "Hitung maju dari lima.",
+                "alasan": "Lima, lalu enam, tujuh, delapan, sembilan. Lima dan empat menjadi sembilan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kita menghitung benda dengan menunjuk satu per satu.",
+    "Angka 0 dibaca nol. Nol berarti tidak ada benda.",
+    "Pasangkan satu per satu untuk membandingkan banyak benda.",
+    "Hitung maju dari kecil ke besar. Hitung mundur dari besar ke kecil.",
+    "Satu bilangan bisa dipisah menjadi dua bagian."
+  ],
+  "ideGame": "Taman Bilangan: anak membantu Malosi merapikan taman bermain. Tiap mainan dihitung lalu ditaruh di bingkai 10 yang sesuai; kursi dipasangkan dengan sepeda; anak tangga perosotan dinaiki sambil menghitung maju dan dituruni sambil menghitung mundur; kue dibagi ke dua piring untuk menemukan pasangan bilangan."
+}
