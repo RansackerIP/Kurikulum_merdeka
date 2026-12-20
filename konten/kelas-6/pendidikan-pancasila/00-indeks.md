@@ -15,4 +15,4 @@ Halaman PDF = halaman cetak + 12 (Buku Guru) dan + 18 (Buku Siswa). Halaman BG d
 | 4 | Belajar Bermusyawarah | `pancasila-6-4` | `bab-04-belajar-bermusyawarah/` | UUD NRI 1945 | 75-92 / 129-152 | `pancasila-6-2`, `pancasila-5-1` | review-guru |
 | 5 | Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari | `pancasila-6-5` | `bab-05-menghormati-perbedaan-budaya-dan-agama/` | Bhinneka Tunggal Ika | 93-114 / 153-196 | `pancasila-5-3`, `pancasila-6-3` | review-guru |
 | 6 | Provinsiku Bagian dari Wilayah Negara Kesatuan Republik Indonesia | `pancasila-6-6` | `bab-06-provinsiku-bagian-dari-wilayah-nkri/` | NKRI | 115-134 / 197-222 | `pancasila-5-4`, `pancasila-6-5` | review-guru |
-| 7 | Menjaga Persatuan dan Kesatuan dengan Gotong Royong | `pancasila-6-7` | – | NKRI | 135-152 / 223- | – | mentah |
+| 7 | Menjaga Persatuan dan Kesatuan dengan Gotong Royong | `pancasila-6-7` | `bab-07-menjaga-persatuan-dengan-gotong-royong/` | NKRI | 135-152 / 223-244 | `pancasila-4-3`, `pancasila-6-5`, `pancasila-6-6` | review-guru |

@@ -140,3 +140,4 @@ Status:
 | 6 | pendidikan-pancasila | 4 | Belajar Bermusyawarah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-04-belajar-bermusyawarah/ |
 | 6 | pendidikan-pancasila | 5 | Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-05-menghormati-perbedaan-budaya-dan-agama/ |
 | 6 | pendidikan-pancasila | 6 | Provinsiku Bagian dari Wilayah Negara Kesatuan Republik Indonesia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-06-provinsiku-bagian-dari-wilayah-nkri/ |
+| 6 | pendidikan-pancasila | 7 | Menjaga Persatuan dan Kesatuan dengan Gotong Royong | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-07-menjaga-persatuan-dengan-gotong-royong/ |
