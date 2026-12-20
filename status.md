@@ -141,3 +141,4 @@ Status:
 | 5 | pendidikan-agama-kristen | 5 | Yesus Disalib, Mati, dan Bangkit Bagiku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-05-yesus-disalib-mati-dan-bangkit-bagiku/ |
 | 5 | pendidikan-agama-kristen | 6 | Menjadi Manusia Baru | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-06-menjadi-manusia-baru/ |
 | 5 | pendidikan-agama-kristen | 7 | Aku Mau Bertobat | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-07-aku-mau-bertobat/ |
+| 5 | pendidikan-agama-kristen | 8 | Aku Mau Bersahabat dengan Semua Orang | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-08-aku-mau-bersahabat-dengan-semua-orang/ |

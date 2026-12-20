@@ -18,3 +18,4 @@ Buku Guru tidak memuat kunci jawaban; semua pertanyaan buku terbuka. Soal piliha
 | 5 | Yesus Disalib, Mati, dan Bangkit Bagiku | `kristen-5-5` | `bab-05-yesus-disalib-mati-dan-bangkit-bagiku/` | 49-60 / 97-108 | Allah Berkarya | `kristen-5-4` | review-guru |
 | 6 | Menjadi Manusia Baru | `kristen-5-6` | `bab-06-menjadi-manusia-baru/` | 61-72 / 109-122 | Allah Berkarya | `kristen-5-5` | review-guru |
 | 7 | Aku Mau Bertobat | `kristen-5-7` | `bab-07-aku-mau-bertobat/` | 73-84 / 123-134 | Manusia dan Nilai-nilai Kristiani | `kristen-5-6` | review-guru |
+| 8 | Aku Mau Bersahabat dengan Semua Orang | `kristen-5-8` | `bab-08-aku-mau-bersahabat-dengan-semua-orang/` | 85-98 / 135-146 | Manusia dan Nilai-nilai Kristiani | `kristen-5-7` | review-guru |
