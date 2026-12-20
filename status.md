@@ -137,3 +137,4 @@ Status:
 | 6 | pendidikan-pancasila | 1 | Belajar Pancasila dengan Menyenangkan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-01-belajar-pancasila-dengan-menyenangkan/ |
 | 6 | pendidikan-pancasila | 2 | Mengamalkan Pancasila untuk Kebahagiaan Bersama | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-02-mengamalkan-pancasila-untuk-kebahagiaan-bersama/ |
 | 6 | pendidikan-pancasila | 3 | Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-03-mengenal-norma-hak-dan-kewajiban/ |
+| 6 | pendidikan-pancasila | 4 | Belajar Bermusyawarah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-04-belajar-bermusyawarah/ |
