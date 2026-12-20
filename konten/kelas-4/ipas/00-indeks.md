@@ -15,6 +15,6 @@ Urutan mengikuti buku (8 bab). Kode bab = `ipas-4-<nomor>`. Subbab = Topik A, B,
 | 5 | Ini Khas Daerahku! | `bab-05-ini-khas-daerahku/` | ipas-4-3, ipas-4-4 | review-guru |
 | 6 | Peranku di Lingkungan Sekolah dan Masyarakat | `bab-06-peranku-di-lingkungan-sekolah-dan-masyarakat/` | ipas-3-3 | review-guru |
 | 7 | Keragaman Budaya dan Kearifan Lokal | `bab-07-keragaman-budaya-dan-kearifan-lokal/` | ipas-3-2, ipas-4-6 | review-guru |
-| 8 | Menjadi Pahlawan Lingkungan | – | – | mentah |
+| 8 | Menjadi Pahlawan Lingkungan | `bab-08-menjadi-pahlawan-lingkungan/` | ipas-4-1, ipas-4-4, ipas-4-5, ipas-4-7 | review-guru |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian IPAS kelas 4).
