@@ -137,3 +137,4 @@ Status:
 | 6 | pendidikan-agama-kristen | 1 | Allah Berkarya di Tengah-Tengah Masyarakat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-01-allah-berkarya-di-tengah-masyarakat/ |
 | 6 | pendidikan-agama-kristen | 2 | Mendengar Tangisan Sesama | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-02-mendengar-tangisan-sesama/ |
 | 6 | pendidikan-agama-kristen | 3 | Allah, Sumber Kekuatanku! | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-03-allah-sumber-kekuatanku/ |
+| 6 | pendidikan-agama-kristen | 4 | Aku, Pribadi yang Istimewa | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-04-aku-pribadi-yang-istimewa/ |
