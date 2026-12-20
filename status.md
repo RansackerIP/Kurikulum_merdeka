@@ -145,3 +145,4 @@ Status:
 | 2 | pendidikan-agama-kristen | 9 | Mengasihi Orang yang Berbeda Suku | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-09-mengasihi-orang-yang-berbeda-suku/ |
 | 2 | pendidikan-agama-kristen | 10 | Mengasihi Orang yang Berbeda Agama | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-10-mengasihi-orang-yang-berbeda-agama/ |
 | 2 | pendidikan-agama-kristen | 11 | Tuhan Memelihara Alam | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-11-tuhan-memelihara-alam/ |
+| 2 | pendidikan-agama-kristen | 12 | Merawat Lingkungan Sekolahku | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-12-merawat-lingkungan-sekolahku/ |

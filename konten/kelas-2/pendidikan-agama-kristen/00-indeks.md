@@ -22,3 +22,4 @@ Buku tidak memuat soal pilihan ganda; kunci hanya untuk teka-teki/permainan tert
 | 9 | Mengasihi Orang yang Berbeda Suku | `kristen-2-9` | `bab-09-mengasihi-orang-yang-berbeda-suku/` | 153-170 / 159-174 | Gereja dan Masyarakat Majemuk (subelemen Masyarakat Majemuk) | `kristen-1-10` | review-guru |
 | 10 | Mengasihi Orang yang Berbeda Agama | `kristen-2-10` | `bab-10-mengasihi-orang-yang-berbeda-agama/` | 171-188 / 175-190 | Gereja dan Masyarakat Majemuk (subelemen Masyarakat Majemuk) | `kristen-1-10`, `kristen-2-9` | review-guru |
 | 11 | Tuhan Memelihara Alam | `kristen-2-11` | `bab-11-tuhan-memelihara-alam/` | 189-206 / 191-208 | Alam dan Lingkungan Hidup (subelemen Alam Ciptaan Allah) | `kristen-1-11` | review-guru |
+| 12 | Merawat Lingkungan Sekolahku | `kristen-2-12` | `bab-12-merawat-lingkungan-sekolahku/` | 207-223 / 209-224 | Alam dan Lingkungan Hidup (subelemen Tanggung Jawab Manusia terhadap Alam) | `kristen-1-12`, `kristen-2-11` | review-guru |
