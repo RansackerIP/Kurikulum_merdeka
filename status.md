@@ -143,3 +143,4 @@ Status:
 | 5 | pendidikan-agama-kristen | 7 | Aku Mau Bertobat | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-07-aku-mau-bertobat/ |
 | 5 | pendidikan-agama-kristen | 8 | Aku Mau Bersahabat dengan Semua Orang | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-08-aku-mau-bersahabat-dengan-semua-orang/ |
 | 5 | pendidikan-agama-kristen | 9 | Aku Meneladani Yesus yang Berbela Rasa | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-09-aku-meneladani-yesus-yang-berbela-rasa/ |
+| 5 | pendidikan-agama-kristen | 10 | Aku Suka Menolong Sesama | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-10-aku-suka-menolong-sesama/ |

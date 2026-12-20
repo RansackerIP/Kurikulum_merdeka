@@ -20,3 +20,4 @@ Buku Guru tidak memuat kunci jawaban; semua pertanyaan buku terbuka. Soal piliha
 | 7 | Aku Mau Bertobat | `kristen-5-7` | `bab-07-aku-mau-bertobat/` | 73-84 / 123-134 | Manusia dan Nilai-nilai Kristiani | `kristen-5-6` | review-guru |
 | 8 | Aku Mau Bersahabat dengan Semua Orang | `kristen-5-8` | `bab-08-aku-mau-bersahabat-dengan-semua-orang/` | 85-98 / 135-146 | Manusia dan Nilai-nilai Kristiani | `kristen-5-7` | review-guru |
 | 9 | Aku Meneladani Yesus yang Berbela Rasa | `kristen-5-9` | `bab-09-aku-meneladani-yesus-yang-berbela-rasa/` | 99-110 / 147-158 | Gereja dan Masyarakat Majemuk | `kristen-5-8` | review-guru |
+| 10 | Aku Suka Menolong Sesama | `kristen-5-10` | `bab-10-aku-suka-menolong-sesama/` | 111-122 / 159-172 | Gereja dan Masyarakat Majemuk | `kristen-5-9` | review-guru |
