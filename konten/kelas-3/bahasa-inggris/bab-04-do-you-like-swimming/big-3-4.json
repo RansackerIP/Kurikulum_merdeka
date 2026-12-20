@@ -1,0 +1,809 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-4",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 4,
+    "judul": "Do you like swimming?",
+    "konsep": "hobi (kegiatan yang disukai) dengan like dan likes ditambah kata kerja -ing, serta pertanyaan Do you like ...? dan Does he/she like ...?",
+    "tujuan": [
+      "Peserta didik mampu mengungkapkan hobi yang mereka sukai.",
+      "Peserta didik mampu berbicara tentang hobinya serta hobi temannya.",
+      "Peserta didik mampu merespon pertanyaan yes/no.",
+      "Students are able to say what they like doing (reading, studying, swimming, watching, singing, playing, riding bike).",
+      "Students are able to talk about their hobby and their friend’s hobby.",
+      "Students are able to respond with yes/no question."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 30-39; Student's Book hlm. 45-60",
+    "catatan": "Unit 4 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "hobby",
+      "arti": "Kegiatan yang kita suka."
+    },
+    {
+      "kata": "swimming",
+      "arti": "Berenang."
+    },
+    {
+      "kata": "riding a bike",
+      "arti": "Bersepeda."
+    },
+    {
+      "kata": "Cici likes singing.",
+      "arti": "Cici suka bernyanyi."
+    },
+    {
+      "kata": "Does Made like ...?",
+      "arti": "Apakah Made suka ...?"
+    },
+    {
+      "kata": "Yes, he does.",
+      "arti": "Ya, dia suka."
+    },
+    {
+      "kata": "No, she doesn't.",
+      "arti": "Tidak, dia tidak suka."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "like-tanpa-ing",
+      "anggapan": "Hobi ditulis Cici likes sing.",
+      "pelurusan": "Setelah like atau likes, kata kegiatannya pakai -ing: Cici likes singing."
+    },
+    {
+      "id": "do-untuk-dia",
+      "anggapan": "Untuk bertanya tentang Made pakai Do Made like?",
+      "pelurusan": "Untuk satu orang lain pakai Does: Does Made like swimming?"
+    },
+    {
+      "id": "he-untuk-perempuan",
+      "anggapan": "Untuk Aisyah dijawab Yes, he does.",
+      "pelurusan": "Aisyah perempuan, jadi she: Yes, she does."
+    }
+  ],
+  "materi": [
+    {
+      "id": "di-kolam-renang",
+      "judul": "Di kolam renang",
+      "penjelasan": [
+        "Joshua dan teman-temannya ada di kolam renang.",
+        "Ada yang bertanya: Do you like swimming?",
+        "Joshua menjawab: Yes, I like it.",
+        "Lalu ada pertanyaan: Does your brother like swimming?",
+        "Jawabnya: Yes, he likes it.",
+        "Apa hobimu? What is your hobby?"
+      ],
+      "contoh": [
+        "Do you like swimming?",
+        "Yes, I like it.",
+        "Yes, he likes it."
+      ],
+      "ideInteraksi": "Anak mengetuk anak-anak di kolam renang. Tiap tokoh bertanya atau menjawab dengan rekaman, anak menirukan.",
+      "gambar": [
+        "Joshua dan teman-teman di kolam renang, gelembung kata dari buku."
+      ]
+    },
+    {
+      "id": "nama-hobi",
+      "judul": "Nama-nama hobi",
+      "penjelasan": [
+        "Hobi adalah kegiatan yang kita suka.",
+        "Aisyah likes riding a bike. Aisyah suka bersepeda.",
+        "Joshua likes swimming. Cici likes singing.",
+        "Bagas likes reading a storybook.",
+        "Kata kegiatannya berakhiran -ing.",
+        "Swim jadi swimming. Sing jadi singing."
+      ],
+      "contoh": [
+        "Aisyah likes riding a bike.",
+        "Cici likes singing.",
+        "Made likes flying a kite."
+      ],
+      "ideInteraksi": "Anak mengetuk kartu hobi. Tokoh di kartu bergerak, Kak Tata membacakan kalimatnya, anak menirukan.",
+      "gambar": [
+        "Kartu hobi: bersepeda, berenang, bernyanyi, membaca buku cerita, bermain sepak bola, bermain boneka, menonton TV, bermain layang-layang."
+      ]
+    },
+    {
+      "id": "like-likes-hobi",
+      "judul": "Like dan likes",
+      "penjelasan": [
+        "Untuk satu orang, pakai likes.",
+        "Cici likes singing.",
+        "Untuk dua orang atau lebih, pakai like.",
+        "Joshua and his friends like playing football.",
+        "Cici and Aisyah like playing doll.",
+        "Ujang and his father like watching TV."
+      ],
+      "contoh": [
+        "Made likes watching TV.",
+        "Cici and Aisyah like playing doll."
+      ],
+      "ideInteraksi": "Anak menyeret satu atau dua tokoh ke gambar hobi. App memilih like atau likes, lalu anak menirukan kalimatnya.",
+      "gambar": [
+        "Joshua dan teman-teman bermain sepak bola; Cici dan Aisyah bermain boneka; Ujang dan ayahnya menonton TV."
+      ]
+    },
+    {
+      "id": "do-you-like-hobi",
+      "judul": "Do you like ...?",
+      "penjelasan": [
+        "Kita bisa bertanya hobi teman.",
+        "Do you like reading a storybook?",
+        "Kalau suka: Yes, I do.",
+        "Kalau tidak suka: No, I don't like it.",
+        "Tanya lima teman, lalu tulis Yes atau No."
+      ],
+      "contoh": [
+        "Do you like singing? No, I don't like it.",
+        "Do you like swimming? Yes, I like it."
+      ],
+      "ideInteraksi": "Survei: anak bertanya kepada lima tokoh tentang hobi di tabel. Tokoh menjawab, anak mencentang Yes atau No.",
+      "gambar": [
+        "Dua anak bertanya jawab tentang hobi, tabel survei bergambar hobi."
+      ]
+    },
+    {
+      "id": "does-he-like",
+      "judul": "Does he like ...?",
+      "penjelasan": [
+        "Untuk bertanya tentang orang lain, pakai Does.",
+        "Does Joshua like reading a storybook?",
+        "Jawab: Yes, he does. Artinya ya, dia suka.",
+        "Does Joshua like swimming?",
+        "Jawab: No, he doesn't. Artinya tidak.",
+        "Untuk anak perempuan pakai she: Yes, she does."
+      ],
+      "contoh": [
+        "Does Aisyah like singing? Yes, she does.",
+        "Does Made like flying a kite? No, he doesn't."
+      ],
+      "ideInteraksi": "Tokoh muncul dengan gambar kegiatannya. Anak mendengar pertanyaan Does ... like ...? lalu memilih jawaban he/she dan does/doesn't.",
+      "gambar": [
+        "Lima tokoh dengan kegiatannya: Aisyah dengan radio, anak bersepeda, Cici bermain boneka, anak menendang bola, anak berenang."
+      ]
+    },
+    {
+      "id": "permainan-bisik",
+      "judul": "Permainan berbisik",
+      "penjelasan": [
+        "Ayo bermain berbisik.",
+        "Teman paling depan melihat gambar hobi.",
+        "Ia membisikkan kalimatnya ke teman di belakang.",
+        "Contoh: I like swimming.",
+        "Teman paling belakang menulis kalimatnya di papan."
+      ],
+      "contoh": [
+        "I like swimming."
+      ],
+      "ideInteraksi": "Rantai tokoh berbisik: anak mendengar bisikan yang makin pelan, lalu memilih gambar hobi yang dibisikkan.",
+      "gambar": [
+        "Anak-anak berbaris saling berbisik, gambar hobi dipegang guru."
+      ]
+    }
+  ],
+  "ideGame": "Tebak hobi: siluet tokoh bergerak (berenang, bersepeda, bernyanyi). Anak menebak hobinya, lalu menjawab Does ... like ...? dengan Yes, he/she does atau No, he/she doesn't.",
+  "latihan": {
+    "saran": {
+      "baik": "Tanyakan hobi anak dalam bahasa Inggris: Do you like swimming? Bantu menjawab Yes, I do atau No, I don't like it.",
+      "belum-konsisten": "Ceritakan hobi anggota keluarga bersama anak: My father likes reading. My sister likes singing.",
+      "perlu-didampingi": "Peragakan satu hobi, lalu minta anak menebak dalam bahasa Inggris: swimming, singing, atau riding a bike."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal nama hobi",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Hobi dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Hobi apa yang tepat?",
+                "gambar": "Joshua bersepeda di taman.",
+                "pilihan": [
+                  {
+                    "id": "riding",
+                    "label": "riding"
+                  },
+                  {
+                    "id": "swimming",
+                    "label": "swimming"
+                  }
+                ],
+                "kunci": "riding",
+                "petunjuk": "Lihat apa yang Joshua naiki.",
+                "alasan": "Joshua naik sepeda. Joshua likes riding."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Hobi apa yang tepat?",
+                "gambar": "Made dan Joshua duduk di depan televisi.",
+                "pilihan": [
+                  {
+                    "id": "swimming",
+                    "label": "swimming"
+                  },
+                  {
+                    "id": "watching-tv",
+                    "label": "watching TV"
+                  }
+                ],
+                "kunci": "watching-tv",
+                "petunjuk": "Lihat apa yang ada di depan mereka.",
+                "alasan": "Made dan Joshua di depan televisi. Made and Joshua like watching TV."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Hobi apa yang tepat?",
+                "gambar": "Aisyah duduk membaca buku.",
+                "pilihan": [
+                  {
+                    "id": "writing",
+                    "label": "writing"
+                  },
+                  {
+                    "id": "reading",
+                    "label": "reading"
+                  }
+                ],
+                "kunci": "reading",
+                "petunjuk": "Aisyah memegang buku terbuka.",
+                "alasan": "Aisyah membaca buku. Aisyah likes reading."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Kalimat hobi dari gambar",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Joshua berenang di kolam.",
+                "pilihan": [
+                  {
+                    "id": "joshua-likes-swimming",
+                    "label": "Joshua likes swimming."
+                  },
+                  {
+                    "id": "joshua-likes-singing",
+                    "label": "Joshua likes singing."
+                  },
+                  {
+                    "id": "joshua-likes-reading",
+                    "label": "Joshua likes reading."
+                  }
+                ],
+                "kunci": "joshua-likes-swimming",
+                "petunjuk": "Lihat, Joshua ada di air.",
+                "alasan": "Joshua berenang. Joshua likes swimming."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Cici bernyanyi dengan not lagu di sekitarnya.",
+                "pilihan": [
+                  {
+                    "id": "cici-likes-dancing",
+                    "label": "Cici likes dancing."
+                  },
+                  {
+                    "id": "cici-likes-singing",
+                    "label": "Cici likes singing."
+                  },
+                  {
+                    "id": "cici-likes-swimming",
+                    "label": "Cici likes swimming."
+                  }
+                ],
+                "kunci": "cici-likes-singing",
+                "petunjuk": "Lihat mulut Cici dan not lagunya.",
+                "alasan": "Cici bernyanyi. Cici likes singing."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Made menarik benang layang-layang di lapangan.",
+                "pilihan": [
+                  {
+                    "id": "made-likes-riding-a-bike",
+                    "label": "Made likes riding a bike."
+                  },
+                  {
+                    "id": "made-likes-watching-tv",
+                    "label": "Made likes watching TV."
+                  },
+                  {
+                    "id": "made-likes-flying-a-kite",
+                    "label": "Made likes flying a kite."
+                  }
+                ],
+                "kunci": "made-likes-flying-a-kite",
+                "petunjuk": "Lihat apa yang ada di langit.",
+                "alasan": "Made bermain layang-layang. Made likes flying a kite."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Hobi dan artinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hobi dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "swimming",
+                    "kanan": "berenang"
+                  },
+                  {
+                    "kiri": "singing",
+                    "kanan": "bernyanyi"
+                  },
+                  {
+                    "kiri": "reading",
+                    "kanan": "membaca"
+                  }
+                ],
+                "petunjuk": "Ingat gambar di kartu hobi.",
+                "alasan": "Swimming berenang, singing bernyanyi, reading membaca."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hobi dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "riding a bike",
+                    "kanan": "bersepeda"
+                  },
+                  {
+                    "kiri": "watching TV",
+                    "kanan": "menonton TV"
+                  },
+                  {
+                    "kiri": "playing doll",
+                    "kanan": "bermain boneka"
+                  }
+                ],
+                "petunjuk": "Ingat gambar di kartu hobi.",
+                "alasan": "Riding a bike bersepeda, watching TV menonton TV, playing doll bermain boneka."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hobi dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "playing football",
+                    "kanan": "bermain sepak bola"
+                  },
+                  {
+                    "kiri": "flying a kite",
+                    "kanan": "bermain layang-layang"
+                  },
+                  {
+                    "kiri": "dancing",
+                    "kanan": "menari"
+                  }
+                ],
+                "petunjuk": "Football itu sepak bola. Kite itu layang-layang.",
+                "alasan": "Playing football bermain sepak bola, flying a kite bermain layang-layang, dancing menari."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Bertanya dan menjawab tentang hobi",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Does ... like?",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "Does Aisyah like singing?",
+                "gambar": "Aisyah bernyanyi di dekat radio.",
+                "pilihan": [
+                  {
+                    "id": "yes-she-does",
+                    "label": "Yes, she does."
+                  },
+                  {
+                    "id": "no-she-doesnt",
+                    "label": "No, she doesn't."
+                  }
+                ],
+                "kunci": "yes-she-does",
+                "petunjuk": "Lihat gambar Aisyah. Ia bernyanyi.",
+                "alasan": "Aisyah bernyanyi. Jadi, Yes, she does."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "Does Made like flying a kite?",
+                "gambar": "Made bersepeda.",
+                "pilihan": [
+                  {
+                    "id": "yes-he-does",
+                    "label": "Yes, he does."
+                  },
+                  {
+                    "id": "no-he-doesnt",
+                    "label": "No, he doesn't."
+                  }
+                ],
+                "kunci": "no-he-doesnt",
+                "petunjuk": "Lihat gambar Made. Ia sedang bersepeda.",
+                "alasan": "Made bersepeda, bukan bermain layang-layang. No, he doesn't."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "Does Joshua like riding a bike?",
+                "gambar": "Joshua berenang di kolam.",
+                "pilihan": [
+                  {
+                    "id": "yes-he-does",
+                    "label": "Yes, he does."
+                  },
+                  {
+                    "id": "no-he-doesnt",
+                    "label": "No, he doesn't."
+                  }
+                ],
+                "kunci": "no-he-doesnt",
+                "petunjuk": "Lihat gambar Joshua. Ia di kolam.",
+                "alasan": "Joshua berenang, bukan bersepeda. No, he doesn't."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "He atau she",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "Does Cici like playing doll?",
+                "gambar": "Cici bermain boneka.",
+                "pilihan": [
+                  {
+                    "id": "yes-she-does",
+                    "label": "Yes, she does."
+                  },
+                  {
+                    "id": "yes-he-does",
+                    "label": "Yes, he does."
+                  }
+                ],
+                "kunci": "yes-she-does",
+                "petunjuk": "Cici anak perempuan.",
+                "alasan": "Cici perempuan, jadi she. Yes, she does."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "Does Made like playing ball?",
+                "gambar": "Made menendang bola.",
+                "pilihan": [
+                  {
+                    "id": "yes-she-does",
+                    "label": "Yes, she does."
+                  },
+                  {
+                    "id": "yes-he-does",
+                    "label": "Yes, he does."
+                  }
+                ],
+                "kunci": "yes-he-does",
+                "petunjuk": "Made anak laki-laki.",
+                "alasan": "Made laki-laki, jadi he. Yes, he does."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "Does Aisyah like dancing?",
+                "gambar": "Aisyah bernyanyi, tidak menari.",
+                "pilihan": [
+                  {
+                    "id": "no-she-doesnt",
+                    "label": "No, she doesn't."
+                  },
+                  {
+                    "id": "no-he-doesnt",
+                    "label": "No, he doesn't."
+                  }
+                ],
+                "kunci": "no-she-doesnt",
+                "petunjuk": "Aisyah anak perempuan.",
+                "alasan": "Aisyah perempuan, jadi she. No, she doesn't."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Do you like?",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Kamu suka membaca. Apa jawabanmu?",
+                "kutipan": "Do you like reading a storybook?",
+                "pilihan": [
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  },
+                  {
+                    "id": "no-i-dont-like-it",
+                    "label": "No, I don't like it."
+                  }
+                ],
+                "kunci": "yes-i-do",
+                "petunjuk": "Kamu suka. Jawabnya Yes.",
+                "alasan": "Kalau suka, jawab Yes, I do."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Kamu tidak suka bernyanyi. Apa jawabanmu?",
+                "kutipan": "Do you like singing?",
+                "pilihan": [
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  },
+                  {
+                    "id": "no-i-dont-like-it",
+                    "label": "No, I don't like it."
+                  }
+                ],
+                "kunci": "no-i-dont-like-it",
+                "petunjuk": "Kamu tidak suka. Jawabnya No.",
+                "alasan": "Kalau tidak suka, jawab No, I don't like it."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Cici tidak suka menari. Apa jawaban Cici?",
+                "kutipan": "Do you like dancing, Cici?",
+                "pilihan": [
+                  {
+                    "id": "no-i-dont-like-it",
+                    "label": "No, I don't like it."
+                  },
+                  {
+                    "id": "yes-i-like-it",
+                    "label": "Yes, I like it."
+                  }
+                ],
+                "kunci": "no-i-dont-like-it",
+                "petunjuk": "Cici tidak suka. Jawabnya No.",
+                "alasan": "Cici tidak suka menari. No, I don't like it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menulis kalimat hobi",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Like atau likes",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Joshua and his friends ___ playing football.",
+                "pilihan": [
+                  {
+                    "id": "like",
+                    "label": "like"
+                  },
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  }
+                ],
+                "kunci": "like",
+                "petunjuk": "Joshua dan teman-temannya, banyak orang.",
+                "alasan": "Banyak orang pakai like. Joshua and his friends like playing football."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Bagas ___ reading a storybook.",
+                "pilihan": [
+                  {
+                    "id": "like",
+                    "label": "like"
+                  },
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  }
+                ],
+                "kunci": "likes",
+                "petunjuk": "Bagas satu orang.",
+                "alasan": "Satu orang pakai likes. Bagas likes reading a storybook."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Ujang and his father ___ watching TV.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "like",
+                    "label": "like"
+                  }
+                ],
+                "kunci": "like",
+                "petunjuk": "Ujang dan ayahnya, dua orang.",
+                "alasan": "Dua orang pakai like. Ujang and his father like watching TV."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun kalimat hobi",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Aisyah",
+                  "likes",
+                  "riding",
+                  "a bike."
+                ],
+                "petunjuk": "Mulai dari nama orangnya.",
+                "alasan": "Aisyah likes riding a bike. Aisyah suka bersepeda."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Does",
+                  "Made",
+                  "like",
+                  "swimming?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan Does.",
+                "alasan": "Does Made like swimming? Apakah Made suka berenang?"
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Do",
+                  "you",
+                  "like",
+                  "singing?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan Do.",
+                "alasan": "Do you like singing? Kamu suka bernyanyi?"
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Kalimat yang tepat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang tepat?",
+                "gambar": "Aisyah bermain boneka di atas tikar.",
+                "pilihan": [
+                  {
+                    "id": "aisyah-likes-playing-doll",
+                    "label": "Aisyah likes playing doll."
+                  },
+                  {
+                    "id": "aisyah-like-playing-doll",
+                    "label": "Aisyah like playing doll."
+                  },
+                  {
+                    "id": "aisyah-likes-swimming",
+                    "label": "Aisyah likes swimming."
+                  }
+                ],
+                "kunci": "aisyah-likes-playing-doll",
+                "petunjuk": "Aisyah satu orang. Lihat juga mainannya.",
+                "alasan": "Aisyah bermain boneka, satu orang pakai likes."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang tepat?",
+                "gambar": "Joshua bersepeda.",
+                "pilihan": [
+                  {
+                    "id": "joshua-likes-riding",
+                    "label": "Joshua likes riding."
+                  },
+                  {
+                    "id": "joshua-like-riding",
+                    "label": "Joshua like riding."
+                  },
+                  {
+                    "id": "joshua-likes-singing",
+                    "label": "Joshua likes singing."
+                  }
+                ],
+                "kunci": "joshua-likes-riding",
+                "petunjuk": "Joshua satu orang. Lihat sepedanya.",
+                "alasan": "Joshua bersepeda, satu orang pakai likes."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang tepat?",
+                "gambar": "Cici bernyanyi memegang mikrofon.",
+                "pilihan": [
+                  {
+                    "id": "cici-likes-singing",
+                    "label": "Cici likes singing."
+                  },
+                  {
+                    "id": "cici-like-singing",
+                    "label": "Cici like singing."
+                  },
+                  {
+                    "id": "cici-likes-reading",
+                    "label": "Cici likes reading."
+                  }
+                ],
+                "kunci": "cici-likes-singing",
+                "petunjuk": "Cici satu orang. Lihat mikrofonnya.",
+                "alasan": "Cici bernyanyi, satu orang pakai likes."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Hobi: riding a bike, swimming, singing, reading, playing football.",
+    "Satu orang pakai likes: Cici likes singing.",
+    "Tanya teman: Do you like ...? Yes, I do.",
+    "Tanya orang lain: Does Made like ...? Yes, he does."
+  ]
+}
