@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Seni Tari kelas 2
+
+Alat baru dari Seni Tari kelas 2. Seni Tari kelas 2 juga memakai ulang `alat-move-and-freeze`, `alat-kartu-gerak`, `alat-hitungan-tari`, dan `alat-panggung-kelas` dari Seni Tari kelas 1 (tambahan kartu dan variasinya ditulis di aset-brief tiap bab).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-pengatur-unsur-tari` | Pengatur ruang, tenaga, waktu | Seni Tari kelas 2 | Tiga penggeser: jangkauan luas-sempit, tenaga kuat-lemah, tempo cepat-sedang-lambat, plus tombol di tempat/berpindah. Tokoh menari sesuai posisi penggeser. Di bab 2 ditambah pilihan suasana (senang, tenang, takut). | tari-2-1, tari-2-2 | BG hlm. 34-35, 58-60, 72-73, 109 |
+| `alat-pola-lintasan` | Papan pola lintasan | Seni Tari kelas 2 | Lantai dilihat dari atas. Anak menggambar jalan dengan jari (lurus, melingkar, miring); tokoh berjalan mengikuti garis putus-putus. Bisa dipakai lagi untuk pola lantai di kelas atas. | tari-2-1 | BG hlm. 53-54, 60 |
