@@ -137,3 +137,4 @@ Status:
 | 6 | pendidikan-agama-hindu | 1 | Mengetahui Catur Weda sebagai Pedoman Hidup | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-hindu/bab-01-mengetahui-catur-weda-sebagai-pedoman-hidup/ |
 | 6 | pendidikan-agama-hindu | 2 | Memahami Karmaphala sebagai Hukum Sebab-Akibat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-hindu/bab-02-memahami-karmaphala-sebagai-hukum-sebab-akibat/ |
 | 6 | pendidikan-agama-hindu | 3 | Memahami Ajaran Catur Guru dalam Kehidupan Sehari-hari | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-hindu/bab-03-memahami-ajaran-catur-guru-dalam-kehidupan-sehari-hari/ |
+| 6 | pendidikan-agama-hindu | 4 | Memahami Manggalaning Yajna dalam Kehidupan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-hindu/bab-04-memahami-manggalaning-yajna-dalam-kehidupan/ |

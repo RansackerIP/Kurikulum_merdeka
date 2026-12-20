@@ -11,7 +11,7 @@ Gaya umum: ilustrasi kartun hangat seperti Buku Siswa. Anak sekolah, guru, orang
 |----|------|------------|---------|
 | `alat-tokoh-hindu-6` | Tokoh buku Agama Hindu kelas 6 | semua bagian | Lihat `konten/alat-bantu.md` |
 | `alat-kartu-catur-guru` | Empat kartu Catur Guru | `pengertian-catur-guru`, `hormat-catur-guru`, p1-p3 | Sudah ada dari Agama Hindu kelas 5; dipakai ulang |
-| `alat-papan-tiga-tempat` | Papan tiga tempat | `guru-pengajian-wisesa`, p2-b2 | Sudah ada dari Pendidikan Kepercayaan kelas 1; label rumah, sekolah, masyarakat |
+| `alat-papan-tiga-tempat` | Papan tiga tempat | `guru-pengajian-wisesa`, p2-b2 | Sudah ada dari Pendidikan Pancasila kelas 4; label rumah, sekolah, masyarakat |
 
 ## Ilustrasi
 
@@ -49,5 +49,5 @@ Gaya umum: ilustrasi kartun hangat seperti Buku Siswa. Anak sekolah, guru, orang
 ## Catatan untuk tim kreatif
 
 - Pakai ulang `alat-kartu-catur-guru` dari Agama Hindu kelas 5 (empat kartu, depan gambar, belakang cara berbakti).
-- Papan tiga tempat dari Pendidikan Kepercayaan kelas 1 bisa dipakai dengan label rumah, sekolah, masyarakat.
+- Papan tiga tempat dari Pendidikan Pancasila kelas 4 bisa dipakai dengan label rumah, sekolah, masyarakat.
 - Busana Arjuna, Panca Pandawa, dan Prahlada mengikuti gaya wayang atau ilustrasi Buku Siswa; mohon dicek guru agama Hindu.
