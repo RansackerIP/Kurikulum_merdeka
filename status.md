@@ -134,3 +134,5 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 1 | seni-tari | 1 | Bergerak dengan Rangsangan | review-guru | 2026-12-20 | `konten/kelas-1/seni-tari/bab-01-bergerak-dengan-rangsangan/` |
+| 1 | seni-tari | 2 | Gerak Tari | mentah | 2026-12-20 | – |
