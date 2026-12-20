@@ -57,7 +57,6 @@ Status:
 | 3 | pendidikan-agama-kristen | ada (2022) | ada (2022) |
 | 3 | pendidikan-agama-katolik | ada (2022) | ada (2022) |
 | 3 | pendidikan-agama-hindu | ada (2022) | ada (2022) |
-| 3 | pendidikan-agama-buddha | ada (2022) | ada (2022) |
 | 3 | pendidikan-agama-khonghucu | ada (2022) | ada (2022) |
 | 3 | kepercayaan | ada (2022) | ada (2022) |
 | 4 | bahasa-indonesia | ada (Edisi Revisi 2023) | ada (Edisi Revisi 2023) |
@@ -134,3 +133,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 3 | pendidikan-agama-buddha | 1 | Mengenal Pangeran Siddharta | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-01-mengenal-pangeran-siddharta/ |

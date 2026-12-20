@@ -1,0 +1,13 @@
+# Pendidikan Agama Buddha dan Budi Pekerti Kelas 3 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Pendidikan Agama Buddha dan Budi Pekerti untuk SD Kelas III, Widi Astiyono & Sri Winarni, cetakan pertama 2022 (`sumber/kelas-3/pendidikan-agama-buddha/buku-guru.pdf`; PDF tanpa lapisan teks, dibaca dengan OCR dan dicek dari gambar halaman)
+Buku Siswa: Pendidikan Agama Buddha dan Budi Pekerti untuk SD Kelas III, Sri Winarni & Widi Astiyono, cetakan pertama 2022 (`sumber/kelas-3/pendidikan-agama-buddha/buku-siswa.pdf`; PDF tanpa lapisan teks, dibaca dengan OCR dan dicek dari gambar halaman)
+
+Urutan mengikuti buku: 10 bab, 30 pembelajaran. Subbab tiap bab = Pembelajaran di buku, diberi kode A, B, C, ... urut di dalam bab. Tokoh anak di buku: Wirya, Edo, Putu, dan teman-temannya.
+Kode mapel: `buddha`. Judul bab mengikuti Buku Siswa; bila judul di Buku Guru berbeda, dicatat di `catatanReview` bab itu. Kutipan kitab suci ditulis seperti Buku Siswa dan wajib dicocokkan guru.
+Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 10.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Mengenal Pangeran Siddharta | `buddha-3-1` | `bab-01-mengenal-pangeran-siddharta/` | 1-30 / 20-48 | `buddha-1-5` | review-guru |
