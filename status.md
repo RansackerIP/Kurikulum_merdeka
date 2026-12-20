@@ -137,4 +137,4 @@ Status:
 | 1 | pendidikan-agama-hindu | 1 | Cerita Ramayana | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-hindu/bab-01-cerita-ramayana/ |
 | 1 | pendidikan-agama-hindu | 2 | Ciptaan Hyang Widhi Wasa | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-hindu/bab-02-ciptaan-hyang-widhi-wasa/ |
 | 1 | pendidikan-agama-hindu | 3 | Tri Kaya Parisudha | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-hindu/bab-03-tri-kaya-parisudha/ |
-| 1 | pendidikan-agama-hindu | 4 | Tri Sandhya dan Dainika Upasana | mentah | 2026-12-20 | – |
+| 1 | pendidikan-agama-hindu | 4 | Tri Sandhya dan Dainika Upasana | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-hindu/bab-04-tri-sandhya-dan-dainika-upasana/ |
