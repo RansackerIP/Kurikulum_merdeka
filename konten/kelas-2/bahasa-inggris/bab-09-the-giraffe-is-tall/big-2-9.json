@@ -1,0 +1,835 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-9",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 9,
+    "judul": "The giraffe is tall",
+    "konsep": "menyebut bagian tubuh hewan (head, neck, body, legs, tail, trunk, ear) dan kalimat It has",
+    "tujuan": [
+      "Peserta didik mampu menyebutkan nama hewan dan bagian tubuh pada binatang",
+      "Students are able to say parts of the body.",
+      "Students are able to mention parts of the body through simple sentence."
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 88-95; Student's Book hlm. 99-110",
+    "catatan": "Unit 9 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "head",
+      "arti": "kepala"
+    },
+    {
+      "kata": "neck",
+      "arti": "leher"
+    },
+    {
+      "kata": "tail",
+      "arti": "ekor"
+    },
+    {
+      "kata": "legs",
+      "arti": "kaki"
+    },
+    {
+      "kata": "trunk",
+      "arti": "belalai gajah"
+    },
+    {
+      "kata": "It has",
+      "arti": "ia punya; dipakai untuk menyebut bagian tubuh hewan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "trunk-nose",
+      "anggapan": "Hidung gajah disebut nose.",
+      "pelurusan": "Hidung panjang gajah disebut trunk (belalai)."
+    },
+    {
+      "id": "neck-head",
+      "anggapan": "Neck dan head tertukar.",
+      "pelurusan": "Head artinya kepala. Neck artinya leher, di bawah kepala."
+    },
+    {
+      "id": "is-has",
+      "anggapan": "It is a long neck.",
+      "pelurusan": "Untuk bagian tubuh pakai has: It has a long neck."
+    }
+  ],
+  "materi": [
+    {
+      "id": "lagu-anggota-tubuh",
+      "judul": "Lagu Head and shoulder",
+      "penjelasan": [
+        "Ayo bernyanyi sambil memegang tubuhmu.",
+        "Head and shoulder knees and toes, knees and toes.",
+        "And eyes, and ears, and mouth and nose.",
+        "Head artinya kepala. Toes artinya jari kaki."
+      ],
+      "contoh": [
+        "Head and shoulder knees and toes."
+      ],
+      "ideInteraksi": "Tokoh anak memegang bagian tubuh yang sedang dinyanyikan; bagian itu menyala.",
+      "gambar": [
+        "Kimi bernyanyi di atas papan lirik lagu."
+      ]
+    },
+    {
+      "id": "tubuh-jerapah",
+      "judul": "Bagian tubuh jerapah",
+      "penjelasan": [
+        "Look, this is a giraffe.",
+        "Head, nose, neck.",
+        "Body, legs, tail.",
+        "The giraffe has a long neck."
+      ],
+      "contoh": [
+        "Head.",
+        "Neck.",
+        "Tail."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian tubuh jerapah; Kak Tata menyebut namanya, anak menirukan.",
+      "gambar": [
+        "Jerapah dengan label Head, Nose, Neck, Body, Tail, Legs."
+      ]
+    },
+    {
+      "id": "tubuh-gajah",
+      "judul": "Bagian tubuh gajah",
+      "penjelasan": [
+        "Ini gajah. Beri nomor pada tubuhnya.",
+        "1 head, 2 trunk, 3 tail.",
+        "4 legs, 5 ear, 6 body.",
+        "Trunk adalah belalai gajah."
+      ],
+      "contoh": [
+        "Trunk.",
+        "Ear."
+      ],
+      "ideInteraksi": "Anak menyeret angka 1-6 ke bagian tubuh gajah; angka 3 sudah ada di ekor sebagai contoh.",
+      "gambar": [
+        "Gajah tanpa label; daftar Head, Trunk, Tail, Legs, Ear, Body bernomor."
+      ]
+    },
+    {
+      "id": "tubuh-singa",
+      "judul": "Tempel tubuh singa",
+      "penjelasan": [
+        "Gunting potongan tubuh singa.",
+        "Tempel di tempat yang cocok.",
+        "Hairs, head, body, legs, tail.",
+        "This is a lion. It has a head, a body, legs, and a tail."
+      ],
+      "contoh": [
+        "This is a lion."
+      ],
+      "ideInteraksi": "Anak menyeret potongan kepala, rambut, badan, kaki, dan ekor singa ke garis putus-putus.",
+      "gambar": [
+        "Kerangka singa bergaris putus dengan label Hairs, Head, Body, Legs, Tail.",
+        "Potongan tubuh singa untuk digunting."
+      ]
+    },
+    {
+      "id": "lempar-bola",
+      "judul": "Main lempar bola",
+      "penjelasan": [
+        "Berdiri melingkar dengan teman.",
+        "Lempar bola dan pegang satu bagian tubuh.",
+        "What is it?",
+        "Temanmu menjawab: Head."
+      ],
+      "contoh": [
+        "What is it? Head."
+      ],
+      "ideInteraksi": "Bola melayang ke anak; tokoh guru memegang bagian tubuh, anak memilih namanya.",
+      "gambar": [
+        "Guru memegang kepala bertanya What is it?, anak-anak melingkar, satu anak menjawab Head."
+      ]
+    },
+    {
+      "id": "it-has",
+      "judul": "It is dan It has",
+      "penjelasan": [
+        "It is untuk nama hewan.",
+        "It has untuk bagian tubuhnya.",
+        "It is a monkey. It has a long tail.",
+        "It is an elephant. It has a trunk.",
+        "It is a giraffe. It has a long neck."
+      ],
+      "contoh": [
+        "It is a lion. It has four legs.",
+        "It is a cow. It has a big body."
+      ],
+      "ideInteraksi": "Anak menarik garis dari hewan ke kalimat yang cocok.",
+      "gambar": [
+        "Monyet, gajah, jerapah, sapi, singa di kiri; lima kalimat di kanan."
+      ]
+    }
+  ],
+  "ideGame": "Rakit hewan: Kak Tata menyebut \"It has a long neck\" atau \"It has a trunk\", anak memilih potongan tubuh yang cocok sampai hewan utuh lalu hewan bergerak.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyebut bagian tubuh hewan peliharaan: It has a long tail.",
+      "belum-konsisten": "Nyanyikan Head and shoulder sambil memegang tubuh, lalu tunjuk tubuh hewan di buku.",
+      "perlu-didampingi": "Tunjuk satu bagian tubuh, sebut namanya bersama: head, neck, tail."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal bagian tubuh",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama bagian tubuh jerapah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Jerapah. Bagian yang ditunjuk apa?",
+                "gambar": "Jerapah, panah menunjuk lehernya.",
+                "pilihan": [
+                  {
+                    "id": "neck",
+                    "label": "neck"
+                  },
+                  {
+                    "id": "tail",
+                    "label": "tail"
+                  },
+                  {
+                    "id": "nose",
+                    "label": "nose"
+                  }
+                ],
+                "kunci": "neck",
+                "petunjuk": "Bagian panjang di bawah kepala.",
+                "alasan": "Leher dalam bahasa Inggris adalah neck."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Jerapah. Bagian yang ditunjuk apa?",
+                "gambar": "Jerapah, panah menunjuk ekornya.",
+                "pilihan": [
+                  {
+                    "id": "head",
+                    "label": "head"
+                  },
+                  {
+                    "id": "tail",
+                    "label": "tail"
+                  },
+                  {
+                    "id": "legs",
+                    "label": "legs"
+                  }
+                ],
+                "kunci": "tail",
+                "petunjuk": "Ada di belakang badan.",
+                "alasan": "Ekor dalam bahasa Inggris adalah tail."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Jerapah. Bagian yang ditunjuk apa?",
+                "gambar": "Jerapah, panah menunjuk kepalanya.",
+                "pilihan": [
+                  {
+                    "id": "body",
+                    "label": "body"
+                  },
+                  {
+                    "id": "neck",
+                    "label": "neck"
+                  },
+                  {
+                    "id": "head",
+                    "label": "head"
+                  }
+                ],
+                "kunci": "head",
+                "petunjuk": "Bagian paling atas.",
+                "alasan": "Kepala dalam bahasa Inggris adalah head."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bagian tubuh gajah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama hidung panjang gajah?",
+                "gambar": "Gajah abu-abu",
+                "pilihan": [
+                  {
+                    "id": "trunk",
+                    "label": "trunk"
+                  },
+                  {
+                    "id": "tail",
+                    "label": "tail"
+                  },
+                  {
+                    "id": "ear",
+                    "label": "ear"
+                  }
+                ],
+                "kunci": "trunk",
+                "petunjuk": "Gajah memakainya untuk minum.",
+                "alasan": "Belalai gajah disebut trunk."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Nomor 5 adalah ear. Apa artinya?",
+                "gambar": "Gajah abu-abu",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "kaki"
+                  },
+                  {
+                    "id": "telinga",
+                    "label": "telinga"
+                  },
+                  {
+                    "id": "badan",
+                    "label": "badan"
+                  }
+                ],
+                "kunci": "telinga",
+                "petunjuk": "Gajah punya telinga lebar.",
+                "alasan": "Ear artinya telinga."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Nomor 4 adalah legs. Apa artinya?",
+                "gambar": "Gajah abu-abu",
+                "pilihan": [
+                  {
+                    "id": "ekor",
+                    "label": "ekor"
+                  },
+                  {
+                    "id": "kepala",
+                    "label": "kepala"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "kaki"
+                  }
+                ],
+                "kunci": "kaki",
+                "petunjuk": "Gajah berdiri dengan ini.",
+                "alasan": "Legs artinya kaki."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melanjutkan lagu",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan lagu: Head and shoulder knees and ___.",
+                "pilihan": [
+                  {
+                    "id": "toes",
+                    "label": "toes"
+                  },
+                  {
+                    "id": "tail",
+                    "label": "tail"
+                  },
+                  {
+                    "id": "neck",
+                    "label": "neck"
+                  }
+                ],
+                "kunci": "toes",
+                "petunjuk": "Ingat lagunya.",
+                "alasan": "Lagunya: Head and shoulder knees and toes."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan lagu: and eyes, and ears, and mouth and ___.",
+                "pilihan": [
+                  {
+                    "id": "head",
+                    "label": "head"
+                  },
+                  {
+                    "id": "nose",
+                    "label": "nose"
+                  },
+                  {
+                    "id": "legs",
+                    "label": "legs"
+                  }
+                ],
+                "kunci": "nose",
+                "petunjuk": "Ingat lagunya.",
+                "alasan": "Lagunya: and mouth and nose."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan lagu: ___ and shoulder knees and toes.",
+                "pilihan": [
+                  {
+                    "id": "neck",
+                    "label": "Neck"
+                  },
+                  {
+                    "id": "body",
+                    "label": "Body"
+                  },
+                  {
+                    "id": "head",
+                    "label": "Head"
+                  }
+                ],
+                "kunci": "head",
+                "petunjuk": "Lagu dimulai dari kepala.",
+                "alasan": "Lagunya: Head and shoulder knees and toes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Bagian tubuh singa dan bermain",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Tubuh singa",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Singa. Bagian yang ditunjuk apa?",
+                "gambar": "Singa, panah menunjuk rambut lebatnya.",
+                "pilihan": [
+                  {
+                    "id": "hairs",
+                    "label": "hairs"
+                  },
+                  {
+                    "id": "trunk",
+                    "label": "trunk"
+                  },
+                  {
+                    "id": "neck",
+                    "label": "neck"
+                  }
+                ],
+                "kunci": "hairs",
+                "petunjuk": "Rambut lebat di sekitar kepala.",
+                "alasan": "Buku menyebut rambut singa hairs."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Singa. Bagian yang ditunjuk apa?",
+                "gambar": "Singa, panah menunjuk badannya.",
+                "pilihan": [
+                  {
+                    "id": "head",
+                    "label": "head"
+                  },
+                  {
+                    "id": "body",
+                    "label": "body"
+                  },
+                  {
+                    "id": "tail",
+                    "label": "tail"
+                  }
+                ],
+                "kunci": "body",
+                "petunjuk": "Bagian besar di tengah.",
+                "alasan": "Badan dalam bahasa Inggris adalah body."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Singa. Bagian yang ditunjuk apa?",
+                "gambar": "Singa, panah menunjuk ekornya.",
+                "pilihan": [
+                  {
+                    "id": "hairs",
+                    "label": "hairs"
+                  },
+                  {
+                    "id": "legs",
+                    "label": "legs"
+                  },
+                  {
+                    "id": "tail",
+                    "label": "tail"
+                  }
+                ],
+                "kunci": "tail",
+                "petunjuk": "Panjang di belakang.",
+                "alasan": "Ekor dalam bahasa Inggris adalah tail."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "What is it?",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Guru memegang kepala. What is it?",
+                "gambar": "Guru memegang kepalanya.",
+                "pilihan": [
+                  {
+                    "id": "head",
+                    "label": "Head."
+                  },
+                  {
+                    "id": "nose",
+                    "label": "Nose."
+                  },
+                  {
+                    "id": "ear",
+                    "label": "Ear."
+                  }
+                ],
+                "kunci": "head",
+                "petunjuk": "Kepala.",
+                "alasan": "Kepala dalam bahasa Inggris adalah head."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Guru memegang hidung. What is it?",
+                "gambar": "Guru memegang hidungnya.",
+                "pilihan": [
+                  {
+                    "id": "mouth",
+                    "label": "Mouth."
+                  },
+                  {
+                    "id": "nose",
+                    "label": "Nose."
+                  },
+                  {
+                    "id": "neck",
+                    "label": "Neck."
+                  }
+                ],
+                "kunci": "nose",
+                "petunjuk": "Hidung.",
+                "alasan": "Hidung dalam bahasa Inggris adalah nose."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Guru memegang leher. What is it?",
+                "gambar": "Guru memegang lehernya.",
+                "pilihan": [
+                  {
+                    "id": "head",
+                    "label": "Head."
+                  },
+                  {
+                    "id": "body",
+                    "label": "Body."
+                  },
+                  {
+                    "id": "neck",
+                    "label": "Neck."
+                  }
+                ],
+                "kunci": "neck",
+                "petunjuk": "Leher.",
+                "alasan": "Leher dalam bahasa Inggris adalah neck."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Arti kata",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti body?",
+                "pilihan": [
+                  {
+                    "id": "badan",
+                    "label": "badan"
+                  },
+                  {
+                    "id": "kepala",
+                    "label": "kepala"
+                  },
+                  {
+                    "id": "ekor",
+                    "label": "ekor"
+                  }
+                ],
+                "kunci": "badan",
+                "petunjuk": "Bagian tengah tubuh.",
+                "alasan": "Body artinya badan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti neck?",
+                "pilihan": [
+                  {
+                    "id": "hidung",
+                    "label": "hidung"
+                  },
+                  {
+                    "id": "leher",
+                    "label": "leher"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "kaki"
+                  }
+                ],
+                "kunci": "leher",
+                "petunjuk": "Jerapah punya yang panjang.",
+                "alasan": "Neck artinya leher."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa arti tail?",
+                "pilihan": [
+                  {
+                    "id": "telinga",
+                    "label": "telinga"
+                  },
+                  {
+                    "id": "belalai",
+                    "label": "belalai"
+                  },
+                  {
+                    "id": "ekor",
+                    "label": "ekor"
+                  }
+                ],
+                "kunci": "ekor",
+                "petunjuk": "Monyet punya yang panjang.",
+                "alasan": "Tail artinya ekor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Kalimat It has",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pasangkan hewan dan kalimat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hewan dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Gajah abu-abu",
+                    "kanan": "It has a trunk."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Jerapah berleher panjang",
+                    "kanan": "It has a long neck."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Monyet berekor panjang",
+                    "kanan": "It has a long tail."
+                  }
+                ],
+                "petunjuk": "Lihat bagian tubuh tiap hewan.",
+                "alasan": "Gajah punya belalai, jerapah leher panjang, monyet ekor panjang."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hewan dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Singa berambut lebat",
+                    "kanan": "It has four legs."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Sapi belang",
+                    "kanan": "It has a big body."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Gajah abu-abu",
+                    "kanan": "It has a trunk."
+                  }
+                ],
+                "petunjuk": "Lihat bagian tubuh tiap hewan.",
+                "alasan": "Singa punya empat kaki, sapi badan besar, gajah belalai."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hewan dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Jerapah berleher panjang",
+                    "kanan": "It has a long neck."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Monyet berekor panjang",
+                    "kanan": "It has a long tail."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Sapi belang",
+                    "kanan": "It has a big body."
+                  }
+                ],
+                "petunjuk": "Lihat bagian tubuh tiap hewan.",
+                "alasan": "Jerapah leher panjang, monyet ekor panjang, sapi badan besar."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Is atau has",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "It is a giraffe. It ___ a long neck.",
+                "gambar": "Jerapah berleher panjang",
+                "pilihan": [
+                  {
+                    "id": "is",
+                    "label": "is"
+                  },
+                  {
+                    "id": "has",
+                    "label": "has"
+                  }
+                ],
+                "kunci": "has",
+                "petunjuk": "Bagian tubuh memakai has.",
+                "alasan": "It has a long neck."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "It ___ a lion. It has four legs.",
+                "gambar": "Singa berambut lebat",
+                "pilihan": [
+                  {
+                    "id": "is",
+                    "label": "is"
+                  },
+                  {
+                    "id": "has",
+                    "label": "has"
+                  }
+                ],
+                "kunci": "is",
+                "petunjuk": "Nama hewan memakai is.",
+                "alasan": "It is a lion."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "It is an elephant. It ___ big ears.",
+                "gambar": "Gajah abu-abu",
+                "pilihan": [
+                  {
+                    "id": "is",
+                    "label": "is"
+                  },
+                  {
+                    "id": "has",
+                    "label": "has"
+                  }
+                ],
+                "kunci": "has",
+                "petunjuk": "Telinga adalah bagian tubuh.",
+                "alasan": "It has big ears."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "It",
+                  "has",
+                  "a",
+                  "trunk."
+                ],
+                "petunjuk": "Mulai dengan It.",
+                "alasan": "Kalimatnya: It has a trunk."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "It",
+                  "has",
+                  "four",
+                  "legs."
+                ],
+                "petunjuk": "Mulai dengan It.",
+                "alasan": "Kalimatnya: It has four legs."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "It",
+                  "has",
+                  "a",
+                  "long tail."
+                ],
+                "petunjuk": "Mulai dengan It.",
+                "alasan": "Kalimatnya: It has a long tail."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Bagian tubuh hewan: head, nose, neck, body, legs, tail.",
+    "Gajah punya trunk (belalai) dan ear (telinga) besar.",
+    "It is untuk nama hewan. It has untuk bagian tubuhnya."
+  ]
+}

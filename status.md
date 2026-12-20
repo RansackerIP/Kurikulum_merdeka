@@ -142,3 +142,4 @@ Status:
 | 2 | bahasa-inggris | 6 | It is my family | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-06-it-is-my-family/ |
 | 2 | bahasa-inggris | 7 | She is my sister | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-07-she-is-my-sister/ |
 | 2 | bahasa-inggris | 8 | The elephant is big | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-08-the-elephant-is-big/ |
+| 2 | bahasa-inggris | 9 | The giraffe is tall | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-09-the-giraffe-is-tall/ |
