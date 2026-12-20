@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-buddha | 1 | Terbuka terhadap Keberagaman | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-01-terbuka-terhadap-keberagaman/ |
+| 4 | pendidikan-agama-buddha | 2 | Bahasaku Identitasku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-02-bahasaku-identitasku/ |
