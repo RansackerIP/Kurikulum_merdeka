@@ -142,3 +142,4 @@ Status:
 | 1 | bahasa-inggris | 6 | My garden is colorful | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-06-my-garden-is-colorful/ |
 | 1 | bahasa-inggris | 7 | It is a big circle | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-07-it-is-a-big-circle/ |
 | 1 | bahasa-inggris | 8 | I have two pencils | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-08-i-have-two-pencils/ |
+| 1 | bahasa-inggris | 9 | At Cici's farm | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-09-at-cicis-farm/ |
