@@ -246,11 +246,6 @@
                 "tanya": "Mana yang gerak di tempat?",
                 "pilihan": [
                   {
-                    "id": "bungkuk",
-                    "label": "Membungkuk",
-                    "gambar": "Anak membungkuk, tangan menyentuh kaki"
-                  },
-                  {
                     "id": "jalan",
                     "label": "Berjalan",
                     "gambar": "Anak berjalan ke sekolah membawa tas"
@@ -259,6 +254,11 @@
                     "id": "lari",
                     "label": "Berlari",
                     "gambar": "Anak berlari di lapangan"
+                  },
+                  {
+                    "id": "bungkuk",
+                    "label": "Membungkuk",
+                    "gambar": "Anak membungkuk, tangan menyentuh kaki"
                   }
                 ],
                 "kunci": "bungkuk",
@@ -271,6 +271,11 @@
                 "tanya": "Mana yang gerak di tempat?",
                 "pilihan": [
                   {
+                    "id": "jalan",
+                    "label": "Berjalan",
+                    "gambar": "Anak berjalan di jalan desa"
+                  },
+                  {
                     "id": "lari",
                     "label": "Berlari",
                     "gambar": "Anak berlari mengejar teman"
@@ -279,11 +284,6 @@
                     "id": "geliat",
                     "label": "Menggeliat",
                     "gambar": "Kucing menggeliat setelah bangun tidur"
-                  },
-                  {
-                    "id": "jalan",
-                    "label": "Berjalan",
-                    "gambar": "Anak berjalan di jalan desa"
                   }
                 ],
                 "kunci": "geliat",
@@ -296,6 +296,11 @@
                 "tanya": "Mana yang gerak di tempat?",
                 "pilihan": [
                   {
+                    "id": "ayun",
+                    "label": "Mengayun lengan",
+                    "gambar": "Anak berdiri mengayun kedua lengan"
+                  },
+                  {
                     "id": "jalan",
                     "label": "Berjalan",
                     "gambar": "Anak berjalan ke warung"
@@ -304,11 +309,6 @@
                     "id": "lari",
                     "label": "Berlari",
                     "gambar": "Anak berlari lomba"
-                  },
-                  {
-                    "id": "ayun",
-                    "label": "Mengayun lengan",
-                    "gambar": "Anak berdiri mengayun kedua lengan"
                   }
                 ],
                 "kunci": "ayun",
@@ -327,16 +327,16 @@
                 "tanya": "Apa itu gerak di tempat?",
                 "pilihan": [
                   {
+                    "id": "pindah",
+                    "label": "Pindah ke tempat lain"
+                  },
+                  {
                     "id": "tubuh",
                     "label": "Tubuh bergerak, tidak pindah"
                   },
                   {
                     "id": "diam",
                     "label": "Diam saja"
-                  },
-                  {
-                    "id": "pindah",
-                    "label": "Pindah ke tempat lain"
                   }
                 ],
                 "kunci": "tubuh",
@@ -373,16 +373,16 @@
                 "tanya": "Kamu menggaruk hidung. Bagian apa yang ditekuk?",
                 "pilihan": [
                   {
+                    "id": "pinggang",
+                    "label": "Pinggang"
+                  },
+                  {
                     "id": "siku",
                     "label": "Siku"
                   },
                   {
                     "id": "lutut",
                     "label": "Lutut"
-                  },
-                  {
-                    "id": "pinggang",
-                    "label": "Pinggang"
                   }
                 ],
                 "kunci": "siku",
@@ -417,16 +417,16 @@
                 "tanya": "Bagian tubuh mana yang bisa mengayun?",
                 "pilihan": [
                   {
-                    "id": "lengan",
-                    "label": "Lengan"
-                  },
-                  {
                     "id": "hidung",
                     "label": "Hidung"
                   },
                   {
                     "id": "telinga",
                     "label": "Telinga"
+                  },
+                  {
+                    "id": "lengan",
+                    "label": "Lengan"
                   }
                 ],
                 "kunci": "lengan",
@@ -451,16 +451,16 @@
                 "tanya": "Memeras handuk. Gerak apa ini?",
                 "pilihan": [
                   {
+                    "id": "tekuk",
+                    "label": "Menekuk"
+                  },
+                  {
                     "id": "pilin",
                     "label": "Memilin"
                   },
                   {
                     "id": "ayun",
                     "label": "Mengayun"
-                  },
-                  {
-                    "id": "tekuk",
-                    "label": "Menekuk"
                   }
                 ],
                 "kunci": "pilin",
@@ -473,16 +473,16 @@
                 "tanya": "Badan dibungkukkan sampai tangan menyentuh kaki. Gerak apa ini?",
                 "pilihan": [
                   {
-                    "id": "tekuk",
-                    "label": "Menekuk"
-                  },
-                  {
                     "id": "pilin",
                     "label": "Memilin"
                   },
                   {
                     "id": "ayun",
                     "label": "Mengayun"
+                  },
+                  {
+                    "id": "tekuk",
+                    "label": "Menekuk"
                   }
                 ],
                 "kunci": "tekuk",
@@ -634,11 +634,6 @@
                 "tanya": "Mana bentuk tubuh membusur?",
                 "pilihan": [
                   {
-                    "id": "liuk",
-                    "label": "Bentuk A",
-                    "gambar": "Berdiri, badan miring ke samping"
-                  },
-                  {
                     "id": "bungkuk",
                     "label": "Bentuk B",
                     "gambar": "Badan condong ke depan, tangan ke kaki"
@@ -647,6 +642,11 @@
                     "id": "busur",
                     "label": "Bentuk C",
                     "gambar": "Telentang, badan terangkat melengkung ke atas"
+                  },
+                  {
+                    "id": "liuk",
+                    "label": "Bentuk A",
+                    "gambar": "Berdiri, badan miring ke samping"
                   }
                 ],
                 "kunci": "busur",
@@ -671,16 +671,16 @@
                 "tanya": "Bagaimana menirukan burung bangau?",
                 "pilihan": [
                   {
+                    "id": "duduk",
+                    "label": "Duduk selonjor"
+                  },
+                  {
                     "id": "satu",
                     "label": "Berdiri satu kaki"
                   },
                   {
                     "id": "lari",
                     "label": "Berlari cepat"
-                  },
-                  {
-                    "id": "duduk",
-                    "label": "Duduk selonjor"
                   }
                 ],
                 "kunci": "satu",
@@ -693,16 +693,16 @@
                 "tanya": "Menirukan bangau. Di mana kedua lengan?",
                 "pilihan": [
                   {
+                    "id": "lutut",
+                    "label": "Memegang lutut"
+                  },
+                  {
                     "id": "samping",
                     "label": "Diayun ke samping"
                   },
                   {
                     "id": "pinggang",
                     "label": "Di pinggang"
-                  },
-                  {
-                    "id": "lutut",
-                    "label": "Memegang lutut"
                   }
                 ],
                 "kunci": "samping",
@@ -743,16 +743,16 @@
                 "tanya": "Menirukan pesawat. Ke mana satu kaki diayun?",
                 "pilihan": [
                   {
+                    "id": "atas",
+                    "label": "Ke atas kepala"
+                  },
+                  {
                     "id": "belakang",
                     "label": "Ke belakang"
                   },
                   {
                     "id": "depan",
                     "label": "Ke depan"
-                  },
-                  {
-                    "id": "atas",
-                    "label": "Ke atas kepala"
                   }
                 ],
                 "kunci": "belakang",
@@ -771,16 +771,16 @@
                 "tanya": "Menirukan pohon tertiup angin. Apa yang kamu lakukan?",
                 "pilihan": [
                   {
-                    "id": "goyang",
-                    "label": "Lengan ke atas, badan bergoyang"
-                  },
-                  {
                     "id": "lari",
                     "label": "Berlari keliling"
                   },
                   {
                     "id": "tidur",
                     "label": "Tidur diam"
+                  },
+                  {
+                    "id": "goyang",
+                    "label": "Lengan ke atas, badan bergoyang"
                   }
                 ],
                 "kunci": "goyang",
@@ -815,16 +815,16 @@
                 "tanya": "Menirukan huruf dilakukan bersama siapa?",
                 "pilihan": [
                   {
+                    "id": "tidak",
+                    "label": "Tidak perlu teman"
+                  },
+                  {
                     "id": "pasangan",
                     "label": "Bersama pasangan"
                   },
                   {
                     "id": "sendiri",
                     "label": "Selalu sendiri"
-                  },
-                  {
-                    "id": "tidak",
-                    "label": "Tidak perlu teman"
                   }
                 ],
                 "kunci": "pasangan",
@@ -843,16 +843,16 @@
                 "tanya": "Kamu menirukan bangau sambil menghitung. Untuk apa menghitung?",
                 "pilihan": [
                   {
+                    "id": "tidur",
+                    "label": "Supaya mengantuk"
+                  },
+                  {
                     "id": "lama",
                     "label": "Tahu berapa lama kuat"
                   },
                   {
                     "id": "lari",
                     "label": "Supaya berlari cepat"
-                  },
-                  {
-                    "id": "tidur",
-                    "label": "Supaya mengantuk"
                   }
                 ],
                 "kunci": "lama",
@@ -865,12 +865,12 @@
                 "tanya": "Dimas bertahan sampai 25. Lani sampai 12. Siapa lebih lama?",
                 "pilihan": [
                   {
-                    "id": "dimas",
-                    "label": "Dimas"
-                  },
-                  {
                     "id": "lani",
                     "label": "Lani"
+                  },
+                  {
+                    "id": "dimas",
+                    "label": "Dimas"
                   }
                 ],
                 "kunci": "dimas",
@@ -917,16 +917,16 @@
                 "tanya": "Saat peregangan, tiap gerakan dihitung sampai berapa?",
                 "pilihan": [
                   {
+                    "id": "seratus",
+                    "label": "Sampai seratus"
+                  },
+                  {
                     "id": "delapan",
                     "label": "Sampai delapan"
                   },
                   {
                     "id": "dua",
                     "label": "Sampai dua"
-                  },
-                  {
-                    "id": "seratus",
-                    "label": "Sampai seratus"
                   }
                 ],
                 "kunci": "delapan",
@@ -1026,16 +1026,16 @@
                 "tanya": "Mengoper balon lewat samping. Pinggang melakukan apa?",
                 "pilihan": [
                   {
-                    "id": "pilin",
-                    "label": "Memilin"
-                  },
-                  {
                     "id": "lompat",
                     "label": "Melompat"
                   },
                   {
                     "id": "lari",
                     "label": "Berlari"
+                  },
+                  {
+                    "id": "pilin",
+                    "label": "Memilin"
                   }
                 ],
                 "kunci": "pilin",
@@ -1048,16 +1048,16 @@
                 "tanya": "Mengoper balon lewat bawah. Badan melakukan apa?",
                 "pilihan": [
                   {
-                    "id": "bungkuk",
-                    "label": "Membungkuk"
-                  },
-                  {
                     "id": "lompat",
                     "label": "Melompat"
                   },
                   {
                     "id": "lari",
                     "label": "Berlari"
+                  },
+                  {
+                    "id": "bungkuk",
+                    "label": "Membungkuk"
                   }
                 ],
                 "kunci": "bungkuk",
