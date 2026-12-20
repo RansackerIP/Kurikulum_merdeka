@@ -22,6 +22,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 10 | She is Cici and he is Made | `big-1-10` | `bab-10-she-is-cici-and-he-is-made/` | 89-95 / 59-62 | `big-1-2` | review-guru |
 | 11 | Aisyah's family | `big-1-11` | `bab-11-aisyahs-family/` | 96-104 / 63-67 | `big-1-10` | review-guru |
 | 12 | She has some fruits | `big-1-12` | `bab-12-she-has-some-fruits/` | 105-115 / 68-72 | `big-1-8`, `big-1-10` | review-guru |
-| 13 | I like fruits | `big-1-13` | `bab-13-i-like-fruits/` | 116-125 / 73-85 | `big-1-12` | mentah |
+| 13 | I like fruits | `big-1-13` | `bab-13-i-like-fruits/` | 116-125 / 73-85 | `big-1-12` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.
