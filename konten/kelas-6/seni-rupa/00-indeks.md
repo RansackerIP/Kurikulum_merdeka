@@ -9,3 +9,4 @@ Urutan mengikuti buku (5 bab, masing-masing 9 JP). Buku ini memakai CP terbaru (
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Menemukan Keindahan di Sekitar Kita | `rupa-6-1` | `bab-01-menemukan-keindahan-di-sekitar-kita/` | 27-68 | Mengalami, Merefleksikan | `rupa-5-1`, `rupa-5-3` | review-guru |
+| 2 | Belajar dari Karya Orang Lain | `rupa-6-2` | `bab-02-belajar-dari-karya-orang-lain/` | 69-104 | Merefleksikan, Berpikir dan Bekerja Artistik | `rupa-6-1`, `rupa-5-2` | review-guru |

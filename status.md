@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | seni-rupa | 1 | Menemukan Keindahan di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-6/seni-rupa/bab-01-menemukan-keindahan-di-sekitar-kita/` |
+| 6 | seni-rupa | 2 | Belajar dari Karya Orang Lain | review-guru | 2026-12-20 | `konten/kelas-6/seni-rupa/bab-02-belajar-dari-karya-orang-lain/` |
