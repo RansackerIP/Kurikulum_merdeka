@@ -16,4 +16,4 @@ Prasyarat lintas kelas disimpulkan penyusun (buku tidak menulis prasyarat).
 | 1 | Agama Khonghucu Pedoman Hidupku | `khonghucu-4-1` | `bab-01-agama-khonghucu-pedoman-hidupku/` | 1-46 / 49-94 | `khonghucu-2-3`, `khonghucu-3-1` | review-guru |
 | 2 | Nabi Kongzi Tian zhi Muduo | `khonghucu-4-2` | `bab-02-nabi-kongzi-tian-zhi-muduo/` | 47-84 / 95-140 | `khonghucu-3-5`, `khonghucu-2-3` | review-guru |
 | 3 | Perilaku Delapan Kebajikan | `khonghucu-4-3` | `bab-03-perilaku-delapan-kebajikan/` | 85-124 / 141-186 | `khonghucu-4-1`, `khonghucu-3-6` | review-guru |
-| 4 | Teladan Ibunda Agung | `khonghucu-4-4` | `bab-04-teladan-ibunda-agung/` | 125-166 / 187-226 | `khonghucu-2-3`, `khonghucu-4-2` | mentah |
+| 4 | Teladan Ibunda Agung | `khonghucu-4-4` | `bab-04-teladan-ibunda-agung/` | 125-166 / 187-226 | `khonghucu-2-3`, `khonghucu-4-2` | review-guru |
