@@ -1,0 +1,707 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kepercayaan-1-2",
+    "kelas": 1,
+    "mapel": "kepercayaan",
+    "nomor": 2,
+    "judul": "Rasa Sayang",
+    "konsep": "Aku menyayangi keluarga, teman, dan guru. Rasa sayang ditunjukkan dengan perbuatan baik.",
+    "tujuan": [
+      "Peserta didik mampu menunjukkan rasa sayang dan cinta pada ibu, ayah, kakak, adik, dan keluarga semuanya.",
+      "Peserta didik mampu menunjukkan sikap sayang dan peduli terhadap sesama teman-temannya.",
+      "Peserta didik diharapkan dapat dan mampu menunjukkan sikap sayang dan hormat pada guru (penyuluh)."
+    ],
+    "sumber": "Buku Panduan Guru Pendidikan Kepercayaan terhadap Tuhan YME dan Budi Pekerti SD Kelas I (2021) hlm. 37-60; Buku Siswa hlm. 25-44",
+    "catatan": "Subbab A-C sesuai subtopik buku. Pembagian bagian materi, rangkuman, konsep, ideInteraksi, ideGame, saran, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "keluarga",
+      "arti": "Ayah, ibu, kakak, adik, dan kita."
+    },
+    {
+      "kata": "sayang",
+      "arti": "Rasa suka dan peduli kepada orang lain."
+    },
+    {
+      "kata": "sahabat",
+      "arti": "Teman yang baik dan setia."
+    },
+    {
+      "kata": "hormat",
+      "arti": "Bersikap sopan dan menghargai orang lain."
+    },
+    {
+      "kata": "penyuluh",
+      "arti": "Guru pendidikan kepercayaan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "sayang-ucapan",
+      "anggapan": "Sayang cukup diucapkan saja.",
+      "pelurusan": "Sayang ditunjukkan dengan perbuatan, seperti membantu dan berbagi."
+    },
+    {
+      "id": "teman-sama",
+      "anggapan": "Teman harus sama denganku.",
+      "pelurusan": "Teman punya ciri dan kesukaan berbeda. Kita tetap saling menyayangi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "keluarga-bahagia",
+      "judul": "Keluargaku bahagia",
+      "penjelasan": [
+        "Ini keluargaku.",
+        "Keluargaku bahagia.",
+        "Ayah dan ibu sayang padaku.",
+        "Aku sayang kakakku.",
+        "Kami saling menyayangi.",
+        "Keluarga sangat berharga.",
+        "Kasih sayang keluarga sepanjang masa."
+      ],
+      "contoh": [
+        "Ibu",
+        "Ayah",
+        "Kakak",
+        "Adik"
+      ],
+      "ideInteraksi": "Gambar keluarga di rumah. Anak mengetuk tiap anggota keluarga, Kak Tata menyebut namanya.",
+      "gambar": [
+        "Keluarga bahagia: ayah, ibu, kakak, dan adik di depan rumah."
+      ]
+    },
+    {
+      "id": "bantu-keluarga",
+      "judul": "Saling membantu di rumah",
+      "penjelasan": [
+        "Anggota keluarga saling membantu.",
+        "Ada yang menyapu.",
+        "Ada yang mengepel.",
+        "Ada yang mencuci pakaian.",
+        "Ada yang mencuci mobil.",
+        "Rumah menjadi bersih."
+      ],
+      "ideInteraksi": "Anak memilih satu pekerjaan rumah, lalu tokoh keluarga memperagakannya.",
+      "gambar": [
+        "Empat kartu pekerjaan: cuci mobil, menyapu, cuci pakaian, mengepel."
+      ]
+    },
+    {
+      "id": "teman-baik",
+      "judul": "Temanku baik",
+      "penjelasan": [
+        "Aku memiliki teman.",
+        "Temanku sangat baik.",
+        "Dia selalu membantu.",
+        "Dia selalu ada di setiap waktu.",
+        "Itulah teman setiaku.",
+        "Sahabat yang baik itu tulus hatinya."
+      ],
+      "ideInteraksi": "Dua anak bersalaman dan tersenyum. Anak mengetuk untuk membuat mereka saling menyapa.",
+      "gambar": [
+        "Dua anak bersalaman di halaman sekolah."
+      ]
+    },
+    {
+      "id": "perbuatan-teman",
+      "judul": "Perbuatan baik kepada teman",
+      "penjelasan": [
+        "Teman yang baik saling menolong.",
+        "Teman yang baik saling menyapa.",
+        "Teman yang baik mau berbagi.",
+        "Kita tidak mengganggu teman yang sedang belajar."
+      ],
+      "contoh": [
+        "Membantu memungut barang teman yang jatuh.",
+        "Saling memberi salam.",
+        "Berbagi kue dengan teman."
+      ],
+      "ideInteraksi": "Empat kartu perbuatan. Anak mencentang perbuatan yang menunjukkan pertemanan baik.",
+      "gambar": [
+        "Anak membantu teman yang barangnya jatuh.",
+        "Dua anak saling memberi salam.",
+        "Dua anak berbagi kue."
+      ]
+    },
+    {
+      "id": "kenal-teman",
+      "judul": "Mengenal ciri dan kesukaan teman",
+      "penjelasan": [
+        "Tiap teman punya ciri.",
+        "Ada yang tinggi.",
+        "Ada yang rambutnya ikal.",
+        "Tiap teman punya kesukaan.",
+        "Ada yang suka berenang.",
+        "Mari bertanya kepada teman."
+      ],
+      "contoh": [
+        "Yogi tinggi, suka berenang.",
+        "Eca rambutnya ikal, suka bermain boneka.",
+        "Kardi suka main sepak bola."
+      ],
+      "ideInteraksi": "Anak mewawancarai tiga teman di layar. Tiap teman menjawab ciri dan kesukaannya.",
+      "gambar": [
+        "Tiga anak dengan ciri berbeda dan benda kesukaannya."
+      ]
+    },
+    {
+      "id": "guru-baik",
+      "judul": "Guruku baik",
+      "penjelasan": [
+        "Hai, namaku Reing.",
+        "Aku siswa kelas satu.",
+        "Sekolahku di SD Melati.",
+        "Guruku sangat baik.",
+        "Guru mengajari kita membaca dan menulis.",
+        "Guru juga mau memaafkan kita."
+      ],
+      "ideInteraksi": "Reing mengajak anak masuk kelas. Anak mengetuk guru untuk mendengar sapaannya.",
+      "gambar": [
+        "Reing dan guru di depan kelas SD Melati."
+      ]
+    },
+    {
+      "id": "sayang-guru",
+      "judul": "Sikap sayang kepada guru",
+      "penjelasan": [
+        "Kita sayang kepada guru.",
+        "Kita patuh kepada guru.",
+        "Kita santun dan sopan.",
+        "Kita tertib dan disiplin.",
+        "Kita memberi salam Rahayu kepada guru."
+      ],
+      "contoh": [
+        "Mendengarkan guru saat mengajar.",
+        "Memberi salam saat bertemu guru."
+      ],
+      "ideInteraksi": "Anak memilih sikap yang tepat saat guru masuk kelas: memberi salam Rahayu.",
+      "gambar": [
+        "Murid memberi salam Rahayu kepada guru."
+      ]
+    },
+    {
+      "id": "doa-sayang",
+      "judul": "Doa untuk orang yang kusayangi",
+      "penjelasan": [
+        "Tuhan, lindungilah orang yang aku sayangi.",
+        "Lindungilah keluargaku.",
+        "Lindungilah teman-temanku dan guruku.",
+        "Semoga mereka selalu sehat.",
+        "Rahayu."
+      ],
+      "ideInteraksi": "Anak menaruh gambar keluarga, teman, dan guru di dalam lingkaran doa, lalu berdoa bersama Kak Tata.",
+      "gambar": [
+        "Anak berdoa dengan tenang, dikelilingi gambar keluarga, teman, dan guru."
+      ]
+    }
+  ],
+  "ideGame": "Lingkaran Sayang: anak mengumpulkan hati dengan memilih perbuatan baik untuk keluarga, teman, dan guru. Tiap hati membuat lingkaran sayang makin terang.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menceritakan satu perbuatan sayang untuk keluarga, teman, dan guru hari ini.",
+      "belum-konsisten": "Buat cerita keluarga bahagia bersama anak, lalu tanyakan cara ia menunjukkan sayang.",
+      "perlu-didampingi": "Bersama anak, sebutkan satu perbuatan baik setiap pagi, misalnya berpamitan atau membantu. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: sayang pada keluarga",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Anggota keluarga",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ketuk gambar ibu.",
+                "pilihan": [
+                  {
+                    "id": "kakak",
+                    "label": "Kakak",
+                    "gambar": "Anak perempuan berseragam SD"
+                  },
+                  {
+                    "id": "ibu",
+                    "label": "Ibu",
+                    "gambar": "Perempuan dewasa berkebaya ungu"
+                  },
+                  {
+                    "id": "adik",
+                    "label": "Adik",
+                    "gambar": "Anak kecil memakai baju abu-abu"
+                  }
+                ],
+                "kunci": "ibu",
+                "petunjuk": "Ibu adalah orang tua kita.",
+                "alasan": "Ini ibu. Ibu sayang padaku."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ketuk gambar ayah.",
+                "pilihan": [
+                  {
+                    "id": "adik",
+                    "label": "Adik",
+                    "gambar": "Anak kecil memakai baju abu-abu"
+                  },
+                  {
+                    "id": "kakak",
+                    "label": "Kakak",
+                    "gambar": "Anak perempuan berseragam SD"
+                  },
+                  {
+                    "id": "ayah",
+                    "label": "Ayah",
+                    "gambar": "Laki-laki dewasa berikat kepala"
+                  }
+                ],
+                "kunci": "ayah",
+                "petunjuk": "Ayah adalah orang tua kita.",
+                "alasan": "Ini ayah. Ayah sayang padaku."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Keluarga saling menyayangi",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Keluargaku bahagia. Kami saling ...",
+                "pilihan": [
+                  {
+                    "id": "marah",
+                    "label": "Memarahi"
+                  },
+                  {
+                    "id": "jauh",
+                    "label": "Menjauhi"
+                  },
+                  {
+                    "id": "sayang",
+                    "label": "Menyayangi"
+                  }
+                ],
+                "kunci": "sayang",
+                "petunjuk": "Baca lagi bacaan Keluargaku.",
+                "alasan": "Kami saling menyayangi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita sayang keluarga?",
+                "pilihan": [
+                  {
+                    "id": "berharga",
+                    "label": "Keluarga sangat berharga"
+                  },
+                  {
+                    "id": "hadiah",
+                    "label": "Supaya dapat hadiah"
+                  },
+                  {
+                    "id": "takut",
+                    "label": "Karena takut"
+                  }
+                ],
+                "kunci": "berharga",
+                "petunjuk": "Ingat pesan Bu Guru.",
+                "alasan": "Keluarga adalah harta yang paling berharga."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Membantu di rumah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana cara menyayangi keluarga?",
+                "pilihan": [
+                  {
+                    "id": "berantak",
+                    "label": "Mainan berserakan",
+                    "gambar": "Mainan berserakan di lantai"
+                  },
+                  {
+                    "id": "teriak",
+                    "label": "Berteriak pada adik",
+                    "gambar": "Anak berteriak pada adik"
+                  },
+                  {
+                    "id": "bantu",
+                    "label": "Membantu menyapu",
+                    "gambar": "Anak membantu menyapu lantai"
+                  }
+                ],
+                "kunci": "bantu",
+                "petunjuk": "Pilih perbuatan yang menolong keluarga.",
+                "alasan": "Membantu pekerjaan rumah tanda sayang keluarga."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Lantai dibersihkan dengan kain basah. Itu namanya ...",
+                "pilihan": [
+                  {
+                    "id": "mengepel",
+                    "label": "Mengepel"
+                  },
+                  {
+                    "id": "menyapu",
+                    "label": "Menyapu"
+                  },
+                  {
+                    "id": "mencuci",
+                    "label": "Mencuci pakaian"
+                  }
+                ],
+                "kunci": "mengepel",
+                "petunjuk": "Lihat ember dan kain pel.",
+                "alasan": "Membersihkan lantai dengan kain basah namanya mengepel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: sayang teman",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Perbuatan baik pada teman",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana pertemanan yang baik?",
+                "pilihan": [
+                  {
+                    "id": "ganggu",
+                    "label": "Mengganggu teman belajar",
+                    "gambar": "Anak bertopi merah mengganggu teman menulis"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Menertawakan teman",
+                    "gambar": "Anak menertawakan teman yang jatuh"
+                  },
+                  {
+                    "id": "berbagi",
+                    "label": "Berbagi kue",
+                    "gambar": "Dua anak berbagi kue"
+                  }
+                ],
+                "kunci": "berbagi",
+                "petunjuk": "Teman yang baik membuat temannya senang.",
+                "alasan": "Berbagi kue menunjukkan pertemanan yang baik."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana pertemanan yang baik?",
+                "pilihan": [
+                  {
+                    "id": "ganggu",
+                    "label": "Mengganggu teman belajar",
+                    "gambar": "Anak bertopi merah mengganggu teman menulis"
+                  },
+                  {
+                    "id": "salam",
+                    "label": "Saling memberi salam",
+                    "gambar": "Dua anak saling memberi salam"
+                  },
+                  {
+                    "id": "rebut",
+                    "label": "Merebut mainan",
+                    "gambar": "Anak merebut mainan teman"
+                  }
+                ],
+                "kunci": "salam",
+                "petunjuk": "Teman yang baik saling menghormati.",
+                "alasan": "Saling memberi salam menunjukkan pertemanan yang baik."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Teman yang baik",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Temanku sangat baik. Dia selalu ...",
+                "pilihan": [
+                  {
+                    "id": "mengejek",
+                    "label": "Mengejek"
+                  },
+                  {
+                    "id": "pergi",
+                    "label": "Pergi"
+                  },
+                  {
+                    "id": "membantu",
+                    "label": "Membantu"
+                  }
+                ],
+                "kunci": "membantu",
+                "petunjuk": "Baca lagi Mari Bercerita.",
+                "alasan": "Temanku sangat baik. Dia selalu membantu."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Buku teman jatuh. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "tawa",
+                    "label": "Menertawakan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  },
+                  {
+                    "id": "bantu",
+                    "label": "Membantu memungut"
+                  }
+                ],
+                "kunci": "bantu",
+                "petunjuk": "Teman yang baik suka menolong.",
+                "alasan": "Kita membantu memungut buku teman. Itu tanda sayang teman."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Ciri dan kesukaan teman",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Yogi suka berenang. Itu ... Yogi.",
+                "pilihan": [
+                  {
+                    "id": "nama",
+                    "label": "Nama"
+                  },
+                  {
+                    "id": "kesukaan",
+                    "label": "Kesukaan"
+                  },
+                  {
+                    "id": "rumah",
+                    "label": "Rumah"
+                  }
+                ],
+                "kunci": "kesukaan",
+                "petunjuk": "Berenang adalah hal yang ia suka.",
+                "alasan": "Berenang adalah kesukaan Yogi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Eca rambutnya ikal. Itu ... Eca.",
+                "pilihan": [
+                  {
+                    "id": "kesukaan",
+                    "label": "Kesukaan"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Mainan"
+                  },
+                  {
+                    "id": "ciri",
+                    "label": "Ciri"
+                  }
+                ],
+                "kunci": "ciri",
+                "petunjuk": "Rambut ikal tampak dari luar.",
+                "alasan": "Rambut ikal adalah ciri Eca."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: aku sayang guruku",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Sikap sayang guru",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap sayang kepada guru?",
+                "pilihan": [
+                  {
+                    "id": "ribut",
+                    "label": "Ribut di kelas"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Malas belajar"
+                  },
+                  {
+                    "id": "patuh",
+                    "label": "Patuh"
+                  }
+                ],
+                "kunci": "patuh",
+                "petunjuk": "Pilih sikap yang membuat guru senang.",
+                "alasan": "Patuh adalah sikap sayang kepada guru."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap sayang kepada guru?",
+                "pilihan": [
+                  {
+                    "id": "kasar",
+                    "label": "Berkata kasar"
+                  },
+                  {
+                    "id": "telat",
+                    "label": "Sering terlambat"
+                  },
+                  {
+                    "id": "sopan",
+                    "label": "Sopan"
+                  }
+                ],
+                "kunci": "sopan",
+                "petunjuk": "Pilih sikap yang baik.",
+                "alasan": "Sopan adalah sikap sayang kepada guru."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Bertemu guru",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bertemu guru di pagi hari, kita ...",
+                "pilihan": [
+                  {
+                    "id": "salam",
+                    "label": "Memberi salam Rahayu",
+                    "gambar": "Anak memberi salam Rahayu"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Lari menjauh",
+                    "gambar": "Anak berlari menjauh"
+                  },
+                  {
+                    "id": "pura",
+                    "label": "Pura-pura tidak lihat",
+                    "gambar": "Anak memalingkan wajah"
+                  }
+                ],
+                "kunci": "salam",
+                "petunjuk": "Kita menghormati guru.",
+                "alasan": "Kita memberi salam Rahayu kepada guru."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Guru sedang mengajar. Kita ...",
+                "pilihan": [
+                  {
+                    "id": "ngobrol",
+                    "label": "Mengobrol",
+                    "gambar": "Murid mengobrol"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Bermain",
+                    "gambar": "Murid bermain bola di kelas"
+                  },
+                  {
+                    "id": "dengar",
+                    "label": "Mendengarkan",
+                    "gambar": "Murid duduk mendengarkan"
+                  }
+                ],
+                "kunci": "dengar",
+                "petunjuk": "Guru memberi kita ilmu.",
+                "alasan": "Kita mendengarkan guru. Itu tanda hormat."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Guru dan doa",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang mengajari kita membaca di sekolah?",
+                "pilihan": [
+                  {
+                    "id": "teman",
+                    "label": "Teman"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Guru"
+                  },
+                  {
+                    "id": "penjual",
+                    "label": "Penjual"
+                  }
+                ],
+                "kunci": "guru",
+                "petunjuk": "Ingat lagu Guruku Tersayang.",
+                "alasan": "Guru mengajari kita membaca dan menulis."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kita berdoa untuk orang yang kita sayangi. Siapa?",
+                "pilihan": [
+                  {
+                    "id": "semua",
+                    "label": "Keluarga, teman, guru"
+                  },
+                  {
+                    "id": "aku",
+                    "label": "Aku saja"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak ada"
+                  }
+                ],
+                "kunci": "semua",
+                "petunjuk": "Ingat Mari Berdoa.",
+                "alasan": "Tuhan, lindungilah keluargaku, temanku, dan guruku."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Aku sayang keluargaku. Kami saling menyayangi.",
+    "Teman yang baik saling membantu dan berbagi.",
+    "Aku sayang dan hormat kepada guru.",
+    "Aku berdoa untuk keluarga, teman, dan guru."
+  ]
+}

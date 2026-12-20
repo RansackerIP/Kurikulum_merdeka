@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | kepercayaan | 1 | Mengenal Diriku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-01-mengenal-diriku/ |
+| 1 | kepercayaan | 2 | Rasa Sayang | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-02-rasa-sayang/ |
