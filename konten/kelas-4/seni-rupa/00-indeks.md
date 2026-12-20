@@ -13,4 +13,4 @@ Urutan mengikuti buku (6 bab, satu TP per bab dari Tabel Skema Pembelajaran tiap
 | 3 | Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi | `rupa-4-3` | `bab-03-mengkreasikan-karya-dua-dan-tiga-dimensi/` | 67-100 | Menciptakan | `rupa-4-1`, `rupa-4-2` | review-guru |
 | 4 | Membuat Konstruksi Sederhana | `rupa-4-4` | `bab-04-membuat-konstruksi-sederhana/` | 101-118 | Berpikir dan Bekerja Artistik, Menciptakan | `rupa-4-3` | review-guru |
 | 5 | Menanggapi Karya Seni Rupa | `rupa-4-5` | `bab-05-menanggapi-karya-seni-rupa/` | 119-134 | Berdampak | – | review-guru |
-| 6 | Membuat Karya Seni yang Berdampak | `rupa-4-6` | – | 135-158 | Berdampak | `rupa-4-5`, `rupa-4-3` | mentah |
+| 6 | Membuat Karya Seni yang Berdampak | `rupa-4-6` | `bab-06-membuat-karya-seni-yang-berdampak/` | 135-158 | Berdampak | `rupa-4-5`, `rupa-4-3` | review-guru |
