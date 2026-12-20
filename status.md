@@ -145,3 +145,4 @@ Status:
 | 4 | pendidikan-agama-kristen | 9 | Aku Bersedia Melayani | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-09-aku-bersedia-melayani/ |
 | 4 | pendidikan-agama-kristen | 10 | Mensyukuri Keberagaman dalam Masyarakat Indonesia | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-10-mensyukuri-keberagaman-dalam-masyarakat-indonesia/ |
 | 4 | pendidikan-agama-kristen | 11 | Bersyukur untuk Alam dan Lingkunganku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-11-bersyukur-untuk-alam-dan-lingkunganku/ |
+| 4 | pendidikan-agama-kristen | 12 | Aku dan Kebersihan Lingkunganku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-12-aku-dan-kebersihan-lingkunganku/ |
