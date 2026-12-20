@@ -12,3 +12,4 @@ Buku Guru tidak memuat kunci jawaban; semua pertanyaan buku terbuka. Soal piliha
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Keluarga adalah Tempat Pertama dan Utama Aku Belajar | `kristen-5-1` | `bab-01-keluarga-tempat-pertama-dan-utama-belajar/` | 1-12 / 47-60 | Allah Berkarya | `kristen-2-1` | review-guru |
+| 2 | Bersyukur untuk Sekolah, Tempatku Belajar | `kristen-5-2` | `bab-02-bersyukur-untuk-sekolah-tempatku-belajar/` | 13-24 / 61-72 | Allah Berkarya | `kristen-5-1` | review-guru |
