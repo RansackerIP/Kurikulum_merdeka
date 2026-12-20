@@ -138,3 +138,4 @@ Status:
 | 2 | pendidikan-agama-buddha | 2 | Indahnya Perbedaan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-02-indahnya-perbedaan/ |
 | 2 | pendidikan-agama-buddha | 3 | Bersikap Hormat dan Menjaga Ucapan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-03-bersikap-hormat-dan-menjaga-ucapan/ |
 | 2 | pendidikan-agama-buddha | 4 | Sukacita Warna-Warni Simbol Keagamaan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-04-sukacita-warna-warni-simbol-keagamaan/ |
+| 2 | pendidikan-agama-buddha | 5 | Hidup Penuh Syukur | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-05-hidup-penuh-syukur/ |
