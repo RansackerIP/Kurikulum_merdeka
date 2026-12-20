@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-hindu | 1 | Nilai-Nilai dalam Kitab Ramāyana | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-01-nilai-nilai-dalam-kitab-ramayana/ |
 | 4 | pendidikan-agama-hindu | 2 | Kemahakuasaan Hyang Widhi Wasa sebagai Cadu Sakti | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-02-kemahakuasaan-hyang-widhi-wasa-sebagai-cadu-sakti/ |
+| 4 | pendidikan-agama-hindu | 3 | Subha Asubha Karma | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-03-subha-asubha-karma/ |
