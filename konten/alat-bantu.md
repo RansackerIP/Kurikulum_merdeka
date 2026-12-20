@@ -12,10 +12,11 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 Dipakai ulang dari bagian Bahasa Inggris kelas 1-4 (bila bagian itu belum ada di berkas ini, deskripsi singkatnya):
 
-- `alat-tokoh-my-next-words`: Tokoh buku My Next Words (Made, Joshua, Cici, Aisyah, Lili, Alfonso, kucing Kimi). Dibuat di Bahasa Inggris kelas 1; untuk kelas 5 tokoh yang sama tampil sebagai anak kelas 5. Diketuk: tokoh mengucapkan kalimat Inggrisnya. Dipakai di big-5-1.
-- `alat-tabel-survei`: Tabel survei centang/isian dari Bahasa Inggris kelas 1. Kolom diganti per unit. Dipakai di big-5-1.
-- `alat-kartu-makanan-minuman`: Kartu makanan dan minuman dari Bahasa Inggris kelas 2. Untuk kelas 5 ditambah rasa, satuan hitung, dan harga. Dipakai di big-5-1.
+- `alat-tokoh-my-next-words`: Tokoh buku My Next Words (Made, Joshua, Cici, Aisyah, Lili, Alfonso, kucing Kimi). Dibuat di Bahasa Inggris kelas 1; untuk kelas 5 tokoh yang sama tampil sebagai anak kelas 5. Diketuk: tokoh mengucapkan kalimat Inggrisnya. Dipakai di big-5-1, big-5-2.
+- `alat-tabel-survei`: Tabel survei centang/isian dari Bahasa Inggris kelas 1. Kolom diganti per unit. Dipakai di big-5-1, big-5-2.
+- `alat-kartu-makanan-minuman`: Kartu makanan dan minuman dari Bahasa Inggris kelas 2. Untuk kelas 5 ditambah rasa, satuan hitung, dan harga. Dipakai di big-5-1, big-5-2.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-piring-rasa` | Piring rasa dan ekspresi wajah | Bahasa Inggris kelas 5 | Empat piring berlabel sweet, sour, salty, bitter, masing-masing dengan wajah tokoh yang menunjukkan rasanya (tersenyum, mengernyit, mengecap, meringis). Gambar makanan dari `alat-kartu-makanan-minuman` diseret ke piring yang cocok; piring menyala dan kalimat It tastes ... dibacakan. Diketuk: kata rasa dibacakan dengan ekspresinya. | big-5-1 | BG hlm. 5, 9 (guru menunjukkan ekspresi rasa); BS hlm. 4-5, 9 |
+| `alat-wadah-satuan` | Rak wadah satuan hitung | Bahasa Inggris kelas 5 | Rak berisi wadah dan ukuran: glass, cup, bottle, bowl, plate, slice, bar, loaf, piece, hand, scoop, spoon. Makanan atau minuman dari `alat-kartu-makanan-minuman` diseret ke wadah yang cocok, lalu frasanya dibacakan (a glass of orange juice, a hand of bananas). Dipakai juga untuk berbelanja dan memesan. | big-5-2 | BG hlm. 15-16; BS hlm. 14, 21 |

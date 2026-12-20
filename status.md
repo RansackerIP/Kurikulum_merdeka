@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | bahasa-inggris | 1 | What delicious bakso! | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-01-what-delicious-bakso/ |
+| 5 | bahasa-inggris | 2 | I want an ice cream cone | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-02-i-want-an-ice-cream-cone/ |
