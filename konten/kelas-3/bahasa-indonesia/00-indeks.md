@@ -9,6 +9,6 @@ Urutan mengikuti buku (4 bab). Berbeda dengan buku kelas 1 dan 2, buku kelas 3 m
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Kawan Seiring | `bin-3-1` | `bab-01-kawan-seiring/` | 1-48 / 25-74 | `bin-2-1` | review-guru |
-| 2 | Yuk, Berpendapat! | `bin-3-2` | `bab-02-yuk-berpendapat/` | 49-94 / 75-124 | – | mentah |
+| 2 | Yuk, Berpendapat! | `bin-3-2` | `bab-02-yuk-berpendapat/` | 49-94 / 75-124 | `bin-3-1` | review-guru |
 | 3 | Pribadi yang Hebat | `bin-3-3` | `bab-03-pribadi-yang-hebat/` | 95-140 / 125-186 | – | mentah |
 | 4 | Menyelamatkan Lingkungan | `bin-3-4` | `bab-04-menyelamatkan-lingkungan/` | 141-190 / 187-252 | – | mentah |

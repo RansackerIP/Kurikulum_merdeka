@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | bahasa-indonesia | 1 | Kawan Seiring | review-guru | 2026-12-20 | konten/kelas-3/bahasa-indonesia/bab-01-kawan-seiring/ |
+| 3 | bahasa-indonesia | 2 | Yuk, Berpendapat! | review-guru | 2026-12-20 | konten/kelas-3/bahasa-indonesia/bab-02-yuk-berpendapat/ |
