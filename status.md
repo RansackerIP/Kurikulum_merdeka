@@ -134,3 +134,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | seni-teater | 1 | Eksplorasi Gerak dan Suara | review-guru | 2026-12-20 | `konten/kelas-5/seni-teater/bab-01-eksplorasi-gerak-dan-suara/` |
+| 5 | seni-teater | 2 | Eksplorasi Peran | review-guru | 2026-12-20 | `konten/kelas-5/seni-teater/bab-02-eksplorasi-peran/` |
