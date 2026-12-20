@@ -15,6 +15,6 @@ Urutan mengikuti buku. Kode bab = `mtk-2-<nomor>`. Halaman PDF: Buku Guru = hlm.
 | 5 | Pecahan | `bab-05-pecahan/` | – | review-guru |
 | 6 | Pengukuran | `bab-06-pengukuran/` | – | review-guru |
 | 7 | Ayo Membilang sampai dengan 100 | `bab-07-ayo-membilang-sampai-dengan-100/` | mtk-2-1 | review-guru |
-| 8 | Berbagai Diagram | – | – | mentah |
+| 8 | Berbagai Diagram | `bab-08-berbagai-diagram/` | mtk-1-8 | review-guru |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 2).
