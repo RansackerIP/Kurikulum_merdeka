@@ -13,7 +13,7 @@ Offset halaman PDF: Buku Guru = halaman cetak + 10; Buku Siswa = halaman cetak +
 | 1 | Meneladan Sifat Buddha dalam Mengatasi Kesulitan | `buddha-6-1` | `bab-01-meneladan-sifat-buddha-dalam-mengatasi-kesulitan/` | 1-5 | 1-32 / 23-52 | `buddha-5-3` | review-guru |
 | 2 | Meneladan Sifat-Sifat Luhur Bodhisattva | `buddha-6-2` | `bab-02-meneladan-sifat-sifat-luhur-bodhisattva/` | 6-10 | 33-68 / 53-76 | `buddha-5-3`, `buddha-6-1` | review-guru |
 | 3 | Menyelesaikan Masalah dengan Musyawarah | `buddha-6-3` | `bab-03-menyelesaikan-masalah-dengan-musyawarah/` | 11-13 | 69-90 / 77-90 | `buddha-5-1` | review-guru |
-| 4 | Menghargai Perbedaan Pendapat | `buddha-6-4` | `bab-04-menghargai-perbedaan-pendapat/` | 14-16 | 91-126 / 91-108 | – | mentah |
+| 4 | Menghargai Perbedaan Pendapat | `buddha-6-4` | `bab-04-menghargai-perbedaan-pendapat/` | 14-16 | 91-126 / 91-108 | `buddha-6-3` | review-guru |
 | 5 | Menghormati Ibadah Berbagai Aliran dan Agama Lain | `buddha-6-5` | `bab-05-menghormati-ibadah-berbagai-aliran-dan-agama/` | 17-19 | 127-148 / 109-122 | – | mentah |
 | 6 | Mendukung Kegiatan Puja | `buddha-6-6` | `bab-06-mendukung-kegiatan-puja/` | 20-22 | 149-182 / 123-140 | – | mentah |
 | 7 | Hak-Kewajiban Anak dan Peserta Didik | `buddha-6-7` | `bab-07-hak-kewajiban-anak-dan-peserta-didik/` | 23-26 | 183-212 / 141-158 | – | mentah |
