@@ -13,3 +13,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 2 | Teladan Mulia Asmaulhusna | `islam-4-2` | `bab-02-teladan-mulia-asmaulhusna/` | 23-36 / 50-61 | `islam-3-2` | review-guru |
 | 3 | Indahnya Saling Menghargai dalam Keragaman | `islam-4-3` | `bab-03-indahnya-saling-menghargai-dalam-keragaman/` | 41-50 / 67-85 | `islam-4-1` | review-guru |
 | 4 | Menyambut Usia Balig | `islam-4-4` | `bab-04-menyambut-usia-balig/` | 57-71 / 90-108 | `islam-1-4` | review-guru |
+| 5 | Kisah Hijrah Nabi Muhammad saw. ke Madinah | `islam-4-5` | `bab-05-kisah-hijrah-nabi-muhammad-saw-ke-madinah/` | 77-91 / 115-132 | `islam-3-10` | review-guru |
