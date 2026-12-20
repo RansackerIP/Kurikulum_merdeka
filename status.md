@@ -139,3 +139,4 @@ Status:
 | 5 | pendidikan-agama-kristen | 3 | Allah Memelihara Hidupku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-03-allah-memelihara-hidupku/ |
 | 5 | pendidikan-agama-kristen | 4 | Yesus Lahir Bagiku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-04-yesus-lahir-bagiku/ |
 | 5 | pendidikan-agama-kristen | 5 | Yesus Disalib, Mati, dan Bangkit Bagiku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-05-yesus-disalib-mati-dan-bangkit-bagiku/ |
+| 5 | pendidikan-agama-kristen | 6 | Menjadi Manusia Baru | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-06-menjadi-manusia-baru/ |
