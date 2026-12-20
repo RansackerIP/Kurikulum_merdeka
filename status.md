@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pendidikan-agama-buddha | 1 | Identitas Keluargaku | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-01-identitas-keluargaku/ |
 | 2 | pendidikan-agama-buddha | 2 | Indahnya Perbedaan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-02-indahnya-perbedaan/ |
+| 2 | pendidikan-agama-buddha | 3 | Bersikap Hormat dan Menjaga Ucapan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-03-bersikap-hormat-dan-menjaga-ucapan/ |
