@@ -140,3 +140,4 @@ Status:
 | 2 | kepercayaan | 4 | Sekolahku Tercinta | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-04-sekolahku-tercinta/` |
 | 2 | kepercayaan | 5 | Berdoa kepada Tuhan | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-05-berdoa-kepada-tuhan/` |
 | 2 | kepercayaan | 6 | Aku Anak Penghayat Kepercayaan | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-06-aku-anak-penghayat-kepercayaan/` |
+| 2 | kepercayaan | 7 | Kewajibanku | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-07-kewajibanku/` |

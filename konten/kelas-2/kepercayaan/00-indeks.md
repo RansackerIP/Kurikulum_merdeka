@@ -17,5 +17,5 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Lirik lagu ci
 | 4 | Sekolahku Tercinta | `kepercayaan-2-4` | `bab-04-sekolahku-tercinta/` | 65-86 / 92-117 | `kepercayaan-2-1`, `kepercayaan-2-3` | review-guru |
 | 5 | Berdoa kepada Tuhan | `kepercayaan-2-5` | `bab-05-berdoa-kepada-tuhan/` | 87-106 / 118-144 | `kepercayaan-2-2` | review-guru |
 | 6 | Aku Anak Penghayat Kepercayaan | `kepercayaan-2-6` | `bab-06-aku-anak-penghayat-kepercayaan/` | 107-128 / 145-170 | `kepercayaan-2-5` | review-guru |
-| 7 | Kewajibanku | `kepercayaan-2-7` | – | 129-150 / 171-196 | – | mentah |
+| 7 | Kewajibanku | `kepercayaan-2-7` | `bab-07-kewajibanku/` | 129-150 / 171-196 | `kepercayaan-1-6`, `kepercayaan-2-1` | review-guru |
 | 8 | Hati Tenteram dengan Berperilaku Baik | `kepercayaan-2-8` | – | 151-172 / 197-220 | – | mentah |
