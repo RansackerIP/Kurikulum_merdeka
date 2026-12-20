@@ -134,3 +134,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | seni-tari | 1 | Mengenal Bentuk dan Teknik Gerak Tari Tradisional | review-guru | 2026-12-20 | `konten/kelas-6/seni-tari/bab-01-bentuk-dan-teknik-gerak-tari-tradisional/` |
+| 6 | seni-tari | 2 | Menata Gerak Tari Kreasi Baru | review-guru | 2026-12-20 | `konten/kelas-6/seni-tari/bab-02-menata-gerak-tari-kreasi-baru/` |
