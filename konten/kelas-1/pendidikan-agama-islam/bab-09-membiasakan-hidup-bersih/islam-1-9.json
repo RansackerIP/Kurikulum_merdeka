@@ -1,0 +1,915 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "islam-1-9",
+    "kelas": 1,
+    "mapel": "islam",
+    "nomor": 9,
+    "judul": "Membiasakan Hidup Bersih",
+    "konsep": "Hidup bersih, bersuci dari najis dan hadas, serta tata cara wudu dan tayamum.",
+    "tujuan": [
+      "membiasakan bersuci dengan benar;",
+      "menampilkan sikap hidup bersih setiap hari;",
+      "menyebutkan pengertian bertaharah dengan benar;",
+      "menyebutkan jenis-jenis bertaharah dengan tepat;",
+      "menyebutkan cara bersuci dari najis dan hadas dengan benar;",
+      "menyebutkan hikmah bersuci dengan tepat;",
+      "mempraktikkan wudu dengan benar; dan",
+      "mempraktikkan tayamum dengan benar."
+    ],
+    "sumber": "Buku Panduan Guru PAI dan Budi Pekerti SD Kelas I (2021) hlm. 195-216; Buku Siswa hlm. 149-166",
+    "catatan": "Tokoh buku: Ahmad dan Fatimah. Wudu dan tayamum diajarkan dengan gambar urutan; doa dan niat tidak diketik karena Buku Siswa hanya menulis \"Berdoa\" dan \"berniat dalam hati\". Subbab A-D sesuai buku; pembagian bagian materi, konsep, ideInteraksi, saran, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "bersuci",
+      "arti": "Membersihkan diri dari hadas atau najis."
+    },
+    {
+      "kata": "taharah",
+      "arti": "Nama lain bersuci."
+    },
+    {
+      "kata": "najis",
+      "arti": "Kotoran, seperti air kencing dan bangkai."
+    },
+    {
+      "kata": "hadas",
+      "arti": "Keadaan tidak suci, seperti setelah kentut."
+    },
+    {
+      "kata": "wudu",
+      "arti": "Bersuci dengan air sebelum salat."
+    },
+    {
+      "kata": "tayamum",
+      "arti": "Pengganti wudu dengan debu yang suci."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "najis-hadas",
+      "anggapan": "Najis dan hadas sama saja.",
+      "pelurusan": "Najis adalah kotoran, dicuci dengan air. Hadas, seperti kentut, dihilangkan dengan wudu."
+    },
+    {
+      "id": "wudu-acak",
+      "anggapan": "Urutan wudu boleh acak.",
+      "pelurusan": "Wudu harus tertib, artinya berurutan sesuai tata caranya."
+    },
+    {
+      "id": "tayamum-kapan-saja",
+      "anggapan": "Tayamum boleh kapan saja.",
+      "pelurusan": "Tayamum boleh bila tidak menemukan air atau sedang sakit."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bersih-diri",
+      "judul": "Menjaga kebersihan diri",
+      "penjelasan": [
+        "Kotoran adalah tempat penyakit.",
+        "Setelah buang air, kita bersihkan kotoran dengan air.",
+        "Jika tidak ada air, pakai batu atau tisu.",
+        "Kita mandi sehari dua kali.",
+        "Kita menggosok gigi dengan sikat dan pasta gigi.",
+        "Kita keramas dan memotong kuku yang panjang.",
+        "Kita mencuci tangan dengan sabun dan air mengalir.",
+        "Kita memakai masker saat keluar rumah."
+      ],
+      "contoh": [
+        "Ahmad menggosok gigi.",
+        "Fatimah rajin memotong kuku.",
+        "Mencuci tangan dengan sabun."
+      ],
+      "ideInteraksi": "Kaki Ahmad terkena kotoran. Anak memilih cara membersihkannya. Lalu anak membantu Ahmad mandi, menggosok gigi, dan mencuci tangan.",
+      "gambar": [
+        "Kotoran di kaki Ahmad.",
+        "Ahmad menggosok gigi.",
+        "Fatimah memotong kuku.",
+        "Mencuci tangan dengan sabun.",
+        "Ahmad memakai masker."
+      ]
+    },
+    {
+      "id": "bersih-lingkungan",
+      "judul": "Menjaga kebersihan lingkungan",
+      "penjelasan": [
+        "Pakaian yang kita pakai harus bersih.",
+        "Pakaian kotor segera dicuci.",
+        "Setelah bangun tidur, kita rapikan tempat tidur.",
+        "Setelah bermain, kita rapikan mainan.",
+        "Sepatu dan sandal diletakkan pada tempatnya.",
+        "Hidup bersih menjauhkan kita dari penyakit."
+      ],
+      "contoh": [
+        "Ahmad merapikan kamar tidur.",
+        "Ahmad dan Fatimah merapikan mainan.",
+        "Membersihkan lingkungan sekolah bersama teman."
+      ],
+      "ideInteraksi": "Anak menyeret mainan, sepatu, dan baju kotor ke tempatnya masing-masing sampai kamar Ahmad rapi.",
+      "gambar": [
+        "Ahmad merapikan kamar tidur.",
+        "Ahmad dan Fatimah merapikan mainan.",
+        "Fatimah merapikan sepatu dan sandal.",
+        "Fatimah dan teman membersihkan sekolah."
+      ]
+    },
+    {
+      "id": "bersuci",
+      "judul": "Bersuci dari najis dan hadas",
+      "penjelasan": [
+        "Bersuci juga disebut bertaharah.",
+        "Bersuci adalah membersihkan diri dari hadas atau najis.",
+        "Najis: air kencing, kotoran manusia, dan bangkai.",
+        "Najis dicuci dengan air suci dan menyucikan.",
+        "Hadas: buang air kecil, buang air besar, dan kentut.",
+        "Kita bersuci dari hadas dengan berwudu.",
+        "Bersih dari najis dan hadas disebut suci."
+      ],
+      "contoh": [
+        "Ahmad mencuci najis dengan air.",
+        "Buang angin saat salat, kita berwudu lagi."
+      ],
+      "ideInteraksi": "Anak memilah kartu ke dua keranjang: najis (dicuci air) dan hadas (berwudu).",
+      "gambar": [
+        "Ahmad membersihkan najis dengan air.",
+        "Ahmad dan teman berwudu."
+      ]
+    },
+    {
+      "id": "wudu",
+      "judul": "Berwudu",
+      "penjelasan": [
+        "Sebelum salat, kita harus berwudu.",
+        "Kita berwudu dengan air suci dan menyucikan.",
+        "Wudu harus tertib.",
+        "Tertib artinya berurutan sesuai tata cara wudu.",
+        "Urutannya: cuci tangan, berkumur, bersihkan hidung.",
+        "Lalu basuh muka sambil berniat dalam hati.",
+        "Lalu basuh tangan sampai siku, usap kepala, basuh telinga.",
+        "Terakhir basuh kaki, lalu berdoa."
+      ],
+      "contoh": [
+        "Ahmad berwudu dengan tertib.",
+        "Pak guru mengajari cara berwudu."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian tubuh Ahmad sesuai urutan wudu. Bagian yang benar berkilau terkena air.",
+      "gambar": [
+        "Delapan urutan wudu bernomor.",
+        "Pak guru mengajari cara berwudu."
+      ]
+    },
+    {
+      "id": "tayamum",
+      "judul": "Bertayamum",
+      "penjelasan": [
+        "Tayamum adalah pengganti wudu.",
+        "Kita boleh bertayamum jika tidak menemukan air.",
+        "Kalau sakit, kita juga boleh bertayamum.",
+        "Tayamum diawali dengan niat.",
+        "Kita bertayamum dengan debu yang suci.",
+        "Urutannya: ambil debu, usap wajah.",
+        "Lalu ambil lagi debu, usap tangan."
+      ],
+      "contoh": [
+        "Ahmad dan teman praktik tayamum."
+      ],
+      "ideInteraksi": "Anak mencentang daftar gerakan tayamum saat melihat Ahmad bertayamum.",
+      "gambar": [
+        "Empat urutan tayamum.",
+        "Ahmad dan teman praktik tayamum dengan daftar centang."
+      ]
+    }
+  ],
+  "ideGame": "Rumah Bersih Ahmad: anak membantu Ahmad dari pagi sampai berangkat salat. Merapikan kamar, mencuci tangan, lalu berwudu dengan urutan benar.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak memperagakan wudu dengan urutan yang benar di rumah, lalu ceritakan bedanya najis dan hadas.",
+      "belum-konsisten": "Tempel gambar urutan wudu di dekat tempat wudu. Ajak anak mengikutinya setiap akan salat.",
+      "perlu-didampingi": "Berwudulah bersama anak pelan-pelan sambil menyebut tiap gerakan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: hidup bersih",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membersihkan kotoran",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kotoran adalah tempat bersarangnya ...",
+                "pilihan": [
+                  {
+                    "id": "bunga",
+                    "label": "Bunga"
+                  },
+                  {
+                    "id": "kuman",
+                    "label": "Kuman"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Mainan"
+                  }
+                ],
+                "kunci": "kuman",
+                "petunjuk": "Kotoran adalah tempat penyakit.",
+                "alasan": "Kotoran tempat bersarangnya kuman, bibit penyakit."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Tidak ada air. Kotoran dibersihkan dengan ...",
+                "pilihan": [
+                  {
+                    "id": "batu-tisu",
+                    "label": "Batu atau tisu"
+                  },
+                  {
+                    "id": "baju",
+                    "label": "Baju"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Dibiarkan saja"
+                  }
+                ],
+                "kunci": "batu-tisu",
+                "petunjuk": "Lihat Gambar 9.2.",
+                "alasan": "Jika tidak ada air, kotoran dibersihkan dengan batu atau tisu."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Merawat badan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kuku yang panjang dan kotor menyebabkan ...",
+                "pilihan": [
+                  {
+                    "id": "kuat",
+                    "label": "Badan kuat"
+                  },
+                  {
+                    "id": "cantik",
+                    "label": "Tangan cantik"
+                  },
+                  {
+                    "id": "penyakit",
+                    "label": "Penyakit"
+                  }
+                ],
+                "kunci": "penyakit",
+                "petunjuk": "Kotoran di kuku membawa kuman.",
+                "alasan": "Kuku panjang dan kotor menyebabkan penyakit."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Dalam sehari, kita mandi ...",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "Dua kali"
+                  },
+                  {
+                    "id": "seminggu",
+                    "label": "Sekali seminggu"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak perlu"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Pagi dan sore.",
+                "alasan": "Kita mandi sehari dua kali."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita harus hidup bersih?",
+                "pilihan": [
+                  {
+                    "id": "lapar",
+                    "label": "Supaya cepat lapar"
+                  },
+                  {
+                    "id": "sehat",
+                    "label": "Terhindar dari penyakit"
+                  },
+                  {
+                    "id": "kantuk",
+                    "label": "Supaya mengantuk"
+                  }
+                ],
+                "kunci": "sehat",
+                "petunjuk": "Kotoran adalah tempat penyakit.",
+                "alasan": "Hidup bersih menjauhkan kita dari penyakit."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Kebiasaan bersih",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana kebiasaan hidup bersih?",
+                "pilihan": [
+                  {
+                    "id": "sungai",
+                    "label": "Buang sampah di sungai"
+                  },
+                  {
+                    "id": "sabun",
+                    "label": "Cuci tangan pakai sabun"
+                  },
+                  {
+                    "id": "kuku",
+                    "label": "Membiarkan kuku panjang"
+                  }
+                ],
+                "kunci": "sabun",
+                "petunjuk": "Pakai sabun dan air mengalir.",
+                "alasan": "Mencuci tangan dengan sabun adalah kebiasaan bersih."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana kebiasaan hidup bersih?",
+                "pilihan": [
+                  {
+                    "id": "lempar",
+                    "label": "Melempar sepatu sembarangan"
+                  },
+                  {
+                    "id": "baju",
+                    "label": "Memakai baju kotor lagi"
+                  },
+                  {
+                    "id": "rapi",
+                    "label": "Merapikan mainan"
+                  }
+                ],
+                "kunci": "rapi",
+                "petunjuk": "Setelah bermain, kita ...",
+                "alasan": "Setelah bermain, kita merapikan mainan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: bersuci dari najis dan hadas",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arti bersuci",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Bersuci juga disebut ...",
+                "pilihan": [
+                  {
+                    "id": "bermain",
+                    "label": "Bermain"
+                  },
+                  {
+                    "id": "bertaharah",
+                    "label": "Bertaharah"
+                  },
+                  {
+                    "id": "berlari",
+                    "label": "Berlari"
+                  }
+                ],
+                "kunci": "bertaharah",
+                "petunjuk": "Kata ini dari bahasa Arab.",
+                "alasan": "Bersuci juga disebut bertaharah."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Bersuci adalah membersihkan diri dari ...",
+                "pilihan": [
+                  {
+                    "id": "hadas-najis",
+                    "label": "Hadas atau najis"
+                  },
+                  {
+                    "id": "lapar",
+                    "label": "Rasa lapar"
+                  },
+                  {
+                    "id": "kantuk",
+                    "label": "Rasa kantuk"
+                  }
+                ],
+                "kunci": "hadas-najis",
+                "petunjuk": "Bersih dari keduanya disebut suci.",
+                "alasan": "Bersuci adalah membersihkan diri dari hadas atau najis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Najis dan hadas",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk najis?",
+                "pilihan": [
+                  {
+                    "id": "kentut",
+                    "label": "Kentut"
+                  },
+                  {
+                    "id": "air-wudu",
+                    "label": "Air wudu"
+                  },
+                  {
+                    "id": "bangkai",
+                    "label": "Bangkai"
+                  }
+                ],
+                "kunci": "bangkai",
+                "petunjuk": "Najis adalah kotoran yang dicuci.",
+                "alasan": "Bangkai termasuk najis. Kentut termasuk hadas."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk hadas?",
+                "pilihan": [
+                  {
+                    "id": "kentut",
+                    "label": "Kentut"
+                  },
+                  {
+                    "id": "mandi",
+                    "label": "Mandi"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Makan"
+                  }
+                ],
+                "kunci": "kentut",
+                "petunjuk": "Hadas dihilangkan dengan berwudu.",
+                "alasan": "Kentut termasuk hadas."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Cara bersuci",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Buang angin saat salat. Kita harus ...",
+                "pilihan": [
+                  {
+                    "id": "terus",
+                    "label": "Terus salat"
+                  },
+                  {
+                    "id": "wudu",
+                    "label": "Berwudu lagi"
+                  },
+                  {
+                    "id": "tertawa",
+                    "label": "Tertawa"
+                  }
+                ],
+                "kunci": "wudu",
+                "petunjuk": "Buang angin termasuk hadas.",
+                "alasan": "Hadas dihilangkan dengan berwudu lagi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Setelah wudu, terkena darah. Kita ...",
+                "pilihan": [
+                  {
+                    "id": "bersihkan",
+                    "label": "Membersihkan darahnya"
+                  },
+                  {
+                    "id": "biarkan",
+                    "label": "Membiarkannya"
+                  },
+                  {
+                    "id": "baju",
+                    "label": "Mengusapnya ke baju"
+                  }
+                ],
+                "kunci": "bersihkan",
+                "petunjuk": "Kotoran harus dibersihkan.",
+                "alasan": "Darah yang mengenai badan dibersihkan."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Akibat najis",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Najis tidak dibersihkan dapat menyebabkan ...",
+                "pilihan": [
+                  {
+                    "id": "sehat",
+                    "label": "Badan sehat"
+                  },
+                  {
+                    "id": "wangi",
+                    "label": "Badan wangi"
+                  },
+                  {
+                    "id": "penyakit",
+                    "label": "Penyakit"
+                  }
+                ],
+                "kunci": "penyakit",
+                "petunjuk": "Najis adalah kotoran.",
+                "alasan": "Najis yang tidak dibersihkan dapat menyebabkan penyakit."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Najis tidak dibersihkan. Kuman akan ...",
+                "pilihan": [
+                  {
+                    "id": "masuk",
+                    "label": "Masuk ke tubuh"
+                  },
+                  {
+                    "id": "pergi",
+                    "label": "Pergi sendiri"
+                  },
+                  {
+                    "id": "bunga",
+                    "label": "Menjadi bunga"
+                  }
+                ],
+                "kunci": "masuk",
+                "petunjuk": "Kotoran adalah tempat kuman.",
+                "alasan": "Kuman dari najis akan masuk ke dalam tubuh."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: berwudu",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Urutan wudu",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan awal wudu.",
+                "butir": [
+                  "Mencuci tangan",
+                  "Berkumur",
+                  "Membersihkan lubang hidung",
+                  "Membasuh muka sambil berniat"
+                ],
+                "petunjuk": "Lihat Gambar 9.15 nomor 1 sampai 4.",
+                "alasan": "Wudu dimulai dengan mencuci tangan, berkumur, hidung, lalu muka."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan akhir wudu.",
+                "butir": [
+                  "Membasuh tangan sampai siku",
+                  "Mengusap kepala",
+                  "Membasuh telinga",
+                  "Membasuh kaki",
+                  "Berdoa"
+                ],
+                "petunjuk": "Lihat Gambar 9.15 nomor 5 sampai 8.",
+                "alasan": "Setelah muka: tangan, kepala, telinga, kaki, lalu berdoa."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Arti wudu dan tertib",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Berwudu menyucikan diri dari ...",
+                "pilihan": [
+                  {
+                    "id": "lapar",
+                    "label": "Lapar"
+                  },
+                  {
+                    "id": "hadas",
+                    "label": "Hadas"
+                  },
+                  {
+                    "id": "lelah",
+                    "label": "Lelah"
+                  }
+                ],
+                "kunci": "hadas",
+                "petunjuk": "Kita bersuci dari hadas dengan ...",
+                "alasan": "Berwudu menyucikan diri dari hadas."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Wudu harus tertib. Tertib artinya ...",
+                "pilihan": [
+                  {
+                    "id": "berurutan",
+                    "label": "Berurutan"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat-cepat"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Sambil bermain"
+                  }
+                ],
+                "kunci": "berurutan",
+                "petunjuk": "Ikuti nomor pada gambar.",
+                "alasan": "Tertib artinya berurutan sesuai tata cara wudu."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Air dan waktu wudu",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kita berwudu dengan air yang ...",
+                "pilihan": [
+                  {
+                    "id": "kotor",
+                    "label": "Kotor"
+                  },
+                  {
+                    "id": "berwarna",
+                    "label": "Berwarna"
+                  },
+                  {
+                    "id": "suci",
+                    "label": "Suci dan menyucikan"
+                  }
+                ],
+                "kunci": "suci",
+                "petunjuk": "Air untuk bersuci harus bersih.",
+                "alasan": "Kita berwudu dengan air suci dan menyucikan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kita harus berwudu sebelum ...",
+                "pilihan": [
+                  {
+                    "id": "salat",
+                    "label": "Salat"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bermain bola"
+                  },
+                  {
+                    "id": "tv",
+                    "label": "Menonton televisi"
+                  }
+                ],
+                "kunci": "salat",
+                "petunjuk": "Lihat kalimat pertama subbab Berwudu.",
+                "alasan": "Sebelum salat, kita harus berwudu."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Niat dan doa",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Kita berniat dalam hati saat ...",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "Membasuh kaki"
+                  },
+                  {
+                    "id": "muka",
+                    "label": "Membasuh muka"
+                  },
+                  {
+                    "id": "kumur",
+                    "label": "Berkumur"
+                  }
+                ],
+                "kunci": "muka",
+                "petunjuk": "Lihat gambar nomor 4.",
+                "alasan": "Membasuh muka sambil berniat dalam hati."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Setelah membasuh kaki, kita ...",
+                "pilihan": [
+                  {
+                    "id": "doa",
+                    "label": "Berdoa"
+                  },
+                  {
+                    "id": "kumur",
+                    "label": "Berkumur lagi"
+                  },
+                  {
+                    "id": "mandi",
+                    "label": "Mandi"
+                  }
+                ],
+                "kunci": "doa",
+                "petunjuk": "Lihat akhir Gambar 9.15.",
+                "alasan": "Wudu diakhiri dengan berdoa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: tayamum",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Arti tayamum",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Tayamum adalah ...",
+                "pilihan": [
+                  {
+                    "id": "wudu",
+                    "label": "Pengganti wudu"
+                  },
+                  {
+                    "id": "salat",
+                    "label": "Pengganti salat"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Cara bermain"
+                  }
+                ],
+                "kunci": "wudu",
+                "petunjuk": "Tayamum dilakukan bila tidak ada air.",
+                "alasan": "Tayamum adalah pengganti wudu."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Tayamum menggunakan ...",
+                "pilihan": [
+                  {
+                    "id": "sabun",
+                    "label": "Air sabun"
+                  },
+                  {
+                    "id": "debu",
+                    "label": "Debu yang suci"
+                  },
+                  {
+                    "id": "minyak",
+                    "label": "Minyak"
+                  }
+                ],
+                "kunci": "debu",
+                "petunjuk": "Lihat Gambar 9.17.",
+                "alasan": "Kita bertayamum dengan debu yang suci."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Kapan tayamum",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Kita boleh bertayamum jika ...",
+                "pilihan": [
+                  {
+                    "id": "malas",
+                    "label": "Malas berwudu"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Ingin cepat"
+                  },
+                  {
+                    "id": "tak-air",
+                    "label": "Tidak menemukan air"
+                  }
+                ],
+                "kunci": "tak-air",
+                "petunjuk": "Tayamum pengganti wudu.",
+                "alasan": "Kita boleh bertayamum jika tidak menemukan air atau sakit."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Akan bersuci, tetapi tidak ada air. Kita ...",
+                "pilihan": [
+                  {
+                    "id": "tayamum",
+                    "label": "Bertayamum dengan debu"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak usah bersuci"
+                  },
+                  {
+                    "id": "kotor",
+                    "label": "Pakai air kotor"
+                  }
+                ],
+                "kunci": "tayamum",
+                "petunjuk": "Ingat pengganti wudu.",
+                "alasan": "Jika tidak ada air, kita bertayamum dengan debu yang suci."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Urutan tayamum",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara bertayamum.",
+                "butir": [
+                  "Mengambil debu yang suci",
+                  "Mengusap wajah",
+                  "Mengambil lagi debu",
+                  "Mengusap tangan"
+                ],
+                "petunjuk": "Wajah dulu, baru tangan.",
+                "alasan": "Ambil debu, usap wajah, ambil debu lagi, usap tangan."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tayamum dari niat.",
+                "butir": [
+                  "Berniat",
+                  "Mengambil debu yang suci",
+                  "Mengusap wajah",
+                  "Mengambil lagi debu",
+                  "Mengusap tangan"
+                ],
+                "petunjuk": "Tayamum diawali dengan niat.",
+                "alasan": "Tayamum diawali niat, lalu wajah, lalu tangan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Hidup bersih menjauhkan kita dari penyakit.",
+    "Bersuci atau bertaharah adalah membersihkan diri dari hadas atau najis.",
+    "Wudu menghilangkan hadas. Kita berwudu dengan air yang suci.",
+    "Wudu harus tertib, artinya berurutan.",
+    "Tayamum adalah pengganti wudu jika tidak menemukan air."
+  ]
+}

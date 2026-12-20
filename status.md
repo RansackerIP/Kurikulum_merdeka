@@ -142,3 +142,4 @@ Status:
 | 1 | pendidikan-agama-islam | 6 | Al-Qur'an Pedoman Hidupku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-06-al-quran-pedoman-hidupku/ |
 | 1 | pendidikan-agama-islam | 7 | Kasih Sayang terhadap Sesama | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-07-kasih-sayang-terhadap-sesama/ |
 | 1 | pendidikan-agama-islam | 8 | Aku Suka Berterima Kasih dan Disiplin | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-08-berterima-kasih-dan-disiplin/ |
+| 1 | pendidikan-agama-islam | 9 | Membiasakan Hidup Bersih | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-09-membiasakan-hidup-bersih/ |
