@@ -138,3 +138,4 @@ Status:
 | 6 | pjok | 2 | Sahabat Lapangan: Serunya Main Adil dan Kompak! | review-guru | 2026-12-20 | `konten/kelas-6/pjok/bab-02-sahabat-lapangan/` |
 | 6 | pjok | 3 | Energi Super: Rahasia Tubuh Sehat dan Kuat | review-guru | 2026-12-20 | `konten/kelas-6/pjok/bab-03-energi-super/` |
 | 6 | pjok | 4 | Makanan Sehat: Bahan Bakar untuk Bergerak | review-guru | 2026-12-20 | `konten/kelas-6/pjok/bab-04-makanan-sehat/` |
+| 6 | pjok | 5 | Pahlawan Cilik: Siap Menolong dan Jaga Diri | review-guru | 2026-12-20 | `konten/kelas-6/pjok/bab-05-pahlawan-cilik/` |
