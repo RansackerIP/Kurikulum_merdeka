@@ -137,3 +137,4 @@ Status:
 | 5 | pendidikan-pancasila | 1 | Pancasila dalam Kehidupanku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-01-pancasila-dalam-kehidupanku/ |
 | 5 | pendidikan-pancasila | 2 | Norma dalam Kehidupanku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-02-norma-dalam-kehidupanku/ |
 | 5 | pendidikan-pancasila | 3 | Keragaman Budaya Indonesiaku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-03-keragaman-budaya-indonesiaku/ |
+| 5 | pendidikan-pancasila | 4 | Aku dan Lingkungan Sekitarku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-04-aku-dan-lingkungan-sekitarku/ |
