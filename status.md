@@ -138,7 +138,7 @@ Status:
 | 6 | pendidikan-agama-buddha | 2 | Meneladan Sifat-Sifat Luhur Bodhisattva | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-02-meneladan-sifat-sifat-luhur-bodhisattva/ |
 | 6 | pendidikan-agama-buddha | 3 | Menyelesaikan Masalah dengan Musyawarah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-03-menyelesaikan-masalah-dengan-musyawarah/ |
 | 6 | pendidikan-agama-buddha | 4 | Menghargai Perbedaan Pendapat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-04-menghargai-perbedaan-pendapat/ |
-| 6 | pendidikan-agama-buddha | 5 | Menghormati Ibadah Berbagai Aliran dan Agama Lain | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 5 | Menghormati Ibadah Berbagai Aliran dan Agama Lain | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-05-menghormati-ibadah-berbagai-aliran-dan-agama-lain/ |
 | 6 | pendidikan-agama-buddha | 6 | Mendukung Kegiatan Puja | mentah | 2026-12-20 | – |
 | 6 | pendidikan-agama-buddha | 7 | Hak-Kewajiban Anak dan Peserta Didik | mentah | 2026-12-20 | – |
 | 6 | pendidikan-agama-buddha | 8 | Hak dan Kewajiban Umat Buddha, Warga Negara, dan Masyarakat | mentah | 2026-12-20 | – |
