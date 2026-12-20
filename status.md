@@ -14,7 +14,7 @@ Status:
 | 1 | bahasa-indonesia | ada (Edisi Revisi 2023) | ada (Edisi Revisi 2023) |
 | 1 | matematika | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2022) |
 | 1 | pendidikan-pancasila | ada (Edisi Revisi 2023 (cetakan kedua)) | ada (Cetakan pertama 2023) |
-| 1 | pjok | ada (Cetakan pertama 2022) | ada (Cetakan pertama 2024) |
+| 1 | pjok | ada (Cetakan pertama 2024) | ada (Cetakan pertama 2024) |
 | 1 | bahasa-inggris | ada (My Next Words Grade 1 Teacher's Book) | ada (My Next Words Grade 1 Student's Book) |
 | 1 | seni-musik | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
 | 1 | seni-rupa | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
