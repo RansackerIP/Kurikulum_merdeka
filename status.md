@@ -75,7 +75,6 @@ Status:
 | 4 | pendidikan-agama-katolik | ada (2021) | ada (2021) |
 | 4 | pendidikan-agama-hindu | ada (2021) | ada (2021) |
 | 4 | pendidikan-agama-buddha | ada (2021) | ada (2021) |
-| 4 | pendidikan-agama-khonghucu | ada (2021) | ada (2021) |
 | 4 | kepercayaan | ada (2021) | ada (2021) |
 | 5 | bahasa-indonesia | ada (Edisi Revisi 2024) | ada (Edisi Revisi 2024) |
 | 5 | matematika | ada (2022) | ada (2022) |
@@ -134,3 +133,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 4 | pendidikan-agama-khonghucu | 1 | Agama Khonghucu Pedoman Hidupku | review-guru | 2026-12-20 | `konten/kelas-4/pendidikan-agama-khonghucu/bab-01-agama-khonghucu-pedoman-hidupku/` |
