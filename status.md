@@ -137,3 +137,4 @@ Status:
 | 3 | pendidikan-agama-buddha | 2 | Mengenal Guru Agung Buddha Gotama | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-02-mengenal-guru-agung-buddha-gotama/ |
 | 3 | pendidikan-agama-buddha | 3 | Menghargai Identitas Masyarakat di Lingkungan Terdekat | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-03-menghargai-identitas-masyarakat/ |
 | 3 | pendidikan-agama-buddha | 4 | Mencintai Keberagaman Budaya | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-04-mencintai-keberagaman-budaya/ |
+| 3 | pendidikan-agama-buddha | 5 | Menghargai Sesama dan Lingkungan | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-05-menghargai-sesama-dan-lingkungan/ |

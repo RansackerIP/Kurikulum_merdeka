@@ -14,3 +14,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 | 2 | Mengenal Guru Agung Buddha Gotama | `buddha-3-2` | `bab-02-mengenal-guru-agung-buddha-gotama/` | 31-64 / 49-73 | `buddha-3-1` | review-guru |
 | 3 | Menghargai Identitas Masyarakat di Lingkungan Terdekat | `buddha-3-3` | `bab-03-menghargai-identitas-masyarakat/` | 65-80 / 74-89 | `buddha-2-2` | review-guru |
 | 4 | Mencintai Keberagaman Budaya | `buddha-3-4` | `bab-04-mencintai-keberagaman-budaya/` | 81-102 / 91-109 | `buddha-3-3` | review-guru |
+| 5 | Menghargai Sesama dan Lingkungan | `buddha-3-5` | `bab-05-menghargai-sesama-dan-lingkungan/` | 103-118 / 110-125 | `buddha-2-9` | review-guru |
