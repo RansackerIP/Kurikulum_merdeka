@@ -1,0 +1,1525 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-5-1",
+    "kelas": 5,
+    "mapel": "musik",
+    "nomor": 1,
+    "judul": "Alat Musik Ritmis dan Melodis",
+    "konsep": "ciri, contoh, dan sumber bunyi alat musik ritmis dan melodis, pola ritmik, serta membaca notasi angka",
+    "tujuan": [
+      "Peserta didik dapat mengidentifikasi bunyi alat musik, baik intrinsik maupun ekstrinsik dengan memadukan alat musik ritmis dan melodis.",
+      "Peserta didik dapat menggunakan dan mengembangkan unsur-unsur bunyi musik berupa nada, irama, dan melodi."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 25-62 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, Uji Kompetensi dan kuncinya hlm. 53-55, LKPD hlm. 59-62). Subbab A-B = Kegiatan Pembelajaran 1-2 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "alat musik ritmis",
+      "arti": "Alat musik tanpa nada yang menjaga tempo dan irama."
+    },
+    {
+      "kata": "alat musik melodis",
+      "arti": "Alat musik yang bisa memainkan nada dan melodi."
+    },
+    {
+      "kata": "ritme",
+      "arti": "Pola bunyi berulang yang menjaga tempo dan aksen."
+    },
+    {
+      "kata": "melodi",
+      "arti": "Rangkaian nada yang beralun menjadi lagu."
+    },
+    {
+      "kata": "membranofon",
+      "arti": "Alat musik yang berbunyi dari selaput yang dipukul."
+    },
+    {
+      "kata": "idiofon",
+      "arti": "Alat musik yang berbunyi dari getaran badannya sendiri."
+    },
+    {
+      "kata": "notasi angka",
+      "arti": "Tulisan musik yang memakai angka 1 sampai 7."
+    },
+    {
+      "kata": "pentatonis",
+      "arti": "Tangga nada lima nada yang umum di musik tradisional."
+    },
+    {
+      "kata": "diatonis",
+      "arti": "Tangga nada tujuh nada yang umum di musik dunia."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ritmis-bernada",
+      "anggapan": "Alat musik ritmis bisa memainkan lagu sendiri.",
+      "pelurusan": "Alat ritmis tidak bernada, jadi perlu alat melodis untuk melodinya."
+    },
+    {
+      "id": "ritmis-tidak-penting",
+      "anggapan": "Alat musik ritmis tidak penting karena bukan alat utama.",
+      "pelurusan": "Alat ritmis menjaga tempo dan mengiringi, tanpanya lagu kurang hidup."
+    },
+    {
+      "id": "semua-dipukul-membran",
+      "anggapan": "Semua alat ritmis berbunyi dari kulit yang dipukul.",
+      "pelurusan": "Ada juga idiofon, seperti marakas, yang berbunyi dari badannya sendiri."
+    },
+    {
+      "id": "angka-bukan-nada",
+      "anggapan": "Angka di notasi angka adalah hitungan ketukan.",
+      "pelurusan": "Angka 1 sampai 7 adalah nama nada do sampai si."
+    },
+    {
+      "id": "titik-diabaikan",
+      "anggapan": "Titik di notasi angka boleh diabaikan.",
+      "pelurusan": "Titik di atas angka membuat nada lebih tinggi; titik di samping memanjangkan ketukan."
+    },
+    {
+      "id": "melodis-hanya-barat",
+      "anggapan": "Alat musik melodis hanya gitar dan piano.",
+      "pelurusan": "Indonesia punya banyak alat melodis, seperti kolintang, sasando, dan kecapi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "ritmis-pengertian",
+      "judul": "Apa itu alat musik ritmis?",
+      "penjelasan": [
+        "Ritme adalah pola berulang yang menjaga tempo dan aksen dalam musik.",
+        "Lagu mars punya ritme seperti orang berbaris, jadi terasa bersemangat.",
+        "Lagu himne punya ritme pelan sehingga suasananya khidmat.",
+        "Alat musik ritmis bertugas menentukan tempo dan mengiringi lagu.",
+        "Alat ini juga menandai bagian lagu dan menyelaraskan gerak tari.",
+        "Alat musik ritmis bukan alat utama, melainkan pengiring.",
+        "Supaya lagu lengkap, perlu ada alat musik melodis seperti suling atau kecapi."
+      ],
+      "contoh": [
+        "Drum set, gendang, dan tamborin mengiringi lagu.",
+        "Gendang dangdut menjaga tempo lagu tetap stabil."
+      ],
+      "ideInteraksi": "Kak Tata memutar lagu mars lalu lagu himne. Anak mengetuk layar mengikuti ritmenya, lalu memilih kartu suasana: bersemangat atau khidmat.",
+      "gambar": [
+        "Trompet dan drum set berdampingan untuk dibandingkan.",
+        "Barisan anak berbaris diiringi drum, tanda lagu mars."
+      ]
+    },
+    {
+      "id": "ritmis-ciri",
+      "judul": "Ciri-ciri alat musik ritmis",
+      "penjelasan": [
+        "Alat musik ritmis tidak memiliki nada seperti gitar atau piano.",
+        "Bunyinya mengentak, ceria, dan penuh semangat.",
+        "Bentuknya sederhana, misalnya rebana dan tamborin.",
+        "Cara memainkannya dipukul, ditabuh, atau digoyangkan.",
+        "Bunyinya khas dan unik.",
+        "Gendang, misalnya, dibuat dari kulit sapi yang dikeringkan."
+      ],
+      "contoh": [
+        "Rebana dan tamborin dipukul dengan telapak tangan.",
+        "Marakas digoyangkan sampai isinya berbunyi."
+      ],
+      "ideInteraksi": "Anak menyentuh tiap alat di layar untuk mendengar bunyinya, lalu menggeser alat ke cara memainkannya: dipukul, ditabuh, atau digoyangkan.",
+      "gambar": [
+        "Rebana, tamborin, gendang, dan marakas dengan tanda cara memainkannya."
+      ]
+    },
+    {
+      "id": "ritmis-sumber-bunyi",
+      "judul": "Sumber bunyi alat musik ritmis",
+      "penjelasan": [
+        "Alat musik berbunyi karena ada bagian yang bergetar.",
+        "Membranofon berbunyi dari membran, yaitu selaput yang dipukul.",
+        "Gendang dan ketipung termasuk membranofon.",
+        "Bunyinya berubah sesuai kekuatan dan letak pukulan.",
+        "Idiofon berbunyi dari getaran badan alat itu sendiri.",
+        "Marakas termasuk idiofon karena isinya manik-manik atau kacang.",
+        "Alat ritmis tidak bisa bermain nada, tetapi bisa bermain keras dan lembut.",
+        "Tiap daerah punya alat ritmis khas, misalnya tifa dari Papua."
+      ],
+      "contoh": [
+        "Gendang dari daerah Jawa dan Sunda.",
+        "Tifa dari Papua."
+      ],
+      "ideInteraksi": "Anak memukul gendang di layar di tengah dan di pinggir, keras dan pelan, lalu mendengar bedanya. Setelah itu anak memilah alat ke rak Membranofon atau Idiofon.",
+      "gambar": [
+        "Penampang gendang dengan membran yang bergetar.",
+        "Marakas terbuka berisi manik-manik."
+      ]
+    },
+    {
+      "id": "pola-ritmik",
+      "judul": "Bermain pola ritmik",
+      "penjelasan": [
+        "Pola ritmik bisa ditulis dengan huruf B dan T.",
+        "B adalah bunyi bass yang rendah, seperti dug atau bah.",
+        "T adalah bunyi treble yang tinggi, seperti tak atau plak.",
+        "Titik berarti diam sejenak tanpa bunyi.",
+        "Garis tegak memisahkan tiap kelompok empat ketukan.",
+        "Mainkan pola dengan sabar dan teliti bersama teman.",
+        "Coba mainkan juga lebih keras, lebih lembut, lebih cepat, atau lebih lambat."
+      ],
+      "contoh": [
+        "Pola 1: B . B . | T B T T | B . B . | T B T T |",
+        "Galon bisa berbunyi dug dan kaleng berbunyi tak."
+      ],
+      "ideInteraksi": "Kotak-kotak ketukan berjalan di layar. Anak mengetuk drum bass saat huruf B dan kaleng saat huruf T, lalu bermain bersama dua kelompok lain yang memainkan pola berbeda.",
+      "gambar": [
+        "Pola ritmik B dan T di papan tulis dengan garis birama.",
+        "Anak memukul galon dan kaleng bekas."
+      ]
+    },
+    {
+      "id": "melodis-tradisional",
+      "judul": "Alat musik melodis tradisional",
+      "penjelasan": [
+        "Alat musik melodis dapat menghasilkan nada.",
+        "Nada-nada yang beralun disebut melodi.",
+        "Indonesia kaya dengan alat musik melodis tradisional.",
+        "Ada yang dimainkan sendiri, ada yang bersama dalam ensambel seperti gamelan.",
+        "Alat tradisional banyak dibuat dari bahan di lingkungan sekitar.",
+        "Penciptanya umumnya tidak diketahui karena dibuat sejak masa lampau."
+      ],
+      "contoh": [
+        "Saron dan bonang (Jawa dan Bali), kolintang (Sulawesi Utara).",
+        "Sape (Kalimantan Timur), sasando (Nusa Tenggara Timur).",
+        "Kecapi dan suling (Jawa Barat), rebab (Jawa Tengah), arbab (Aceh)."
+      ],
+      "ideInteraksi": "Peta Indonesia menyala di layar. Anak menyeret kartu alat musik ke daerah asalnya, lalu mendengar bunyi alat itu.",
+      "gambar": [
+        "Saron, bonang, kolintang, sape, sasando, kecapi, suling, rebab, dan arbab.",
+        "Pertunjukan gamelan."
+      ]
+    },
+    {
+      "id": "melodis-barat",
+      "judul": "Alat musik melodis Barat",
+      "penjelasan": [
+        "Alat musik melodis Barat berasal dari negara Barat, seperti di Eropa.",
+        "Gitar dimainkan dengan dipetik.",
+        "Piano dan keyboard dimainkan dengan ditekan.",
+        "Flute dan saksofon dimainkan dengan ditiup.",
+        "Biola dimainkan dengan digesek.",
+        "Alat tradisional Indonesia umumnya memainkan tangga nada pentatonis.",
+        "Alat musik Barat memainkan tangga nada diatonis yang umum di musik dunia."
+      ],
+      "contoh": [
+        "Pertunjukan orkestra memakai biola, selo, dan piano.",
+        "Gitar sering dipakai mengiringi lagu di rumah."
+      ],
+      "ideInteraksi": "Anak memasangkan tiap alat Barat dengan gerak tangan yang memainkannya: memetik, menekan, meniup, atau menggesek. Alat berbunyi saat pasangannya tepat.",
+      "gambar": [
+        "Gitar, piano, keyboard, flute, saksofon, dan biola.",
+        "Pertunjukan musik orkestra."
+      ]
+    },
+    {
+      "id": "notasi-angka",
+      "judul": "Membaca notasi angka",
+      "penjelasan": [
+        "Notasi angka adalah tulisan musik yang memakai angka.",
+        "Angka 1 sampai 7 dibaca do, re, mi, fa, sol, la, si.",
+        "Angka 1 dengan titik di atasnya adalah do tinggi.",
+        "Pada pianika, do ada di kiri dan do tinggi di kanan.",
+        "Makin besar angkanya, makin tinggi nadanya dalam satu tangga nada.",
+        "Perhatikan titik di atas dan di samping angka supaya ritmenya tepat.",
+        "Latihan dimulai dari not 1 ketuk, lalu 2, 3, dan 4 ketuk."
+      ],
+      "contoh": [
+        "1 2 3 4 5 6 7 dibaca do re mi fa sol la si.",
+        "Angka 1 bertitik di atas dibaca do tinggi.",
+        "Do-mi-sol ditulis 1-3-5."
+      ],
+      "ideInteraksi": "Tuts pianika di layar berlabel angka. Kak Tata menyebut nada, anak menekan tuts yang tepat; lalu anak menaiki tangga nada dari 1 sampai do tinggi.",
+      "gambar": [
+        "Tuts pianika berlabel 1 sampai 7 dan do tinggi.",
+        "Tangga nada bertuliskan Do sampai Do tinggi dengan angka 1-7."
+      ]
+    },
+    {
+      "id": "main-melodi",
+      "judul": "Memainkan melodi sederhana",
+      "penjelasan": [
+        "Sekarang kita mainkan melodi dari notasi angka.",
+        "Twinkle Twinkle Little Star diawali 1 1 5 5 6 6 5.",
+        "Symphony 9 karya Beethoven diawali 3 3 4 5 5 4 3 2.",
+        "Mainkan bersama dengan tempo sedang mengikuti ketukan guru.",
+        "Lalu coba makin cepat, makin lambat, makin keras, dan makin lembut.",
+        "Alat ritmis menjaga tempo, alat melodis membawakan melodi."
+      ],
+      "contoh": [
+        "Ketukan bisa berasal dari tepuk tangan atau spidol dipukul ke meja.",
+        "Gendang dan pianika dimainkan bersama dalam satu lagu."
+      ],
+      "ideInteraksi": "Not angka berjalan di layar seperti karaoke. Anak menekan tuts pianika tepat waktu, lalu menggeser penggeser tempo dan volume untuk mendengar perubahannya.",
+      "gambar": [
+        "Anak-anak memainkan pianika bersama di kelas.",
+        "Not angka Twinkle Twinkle Little Star dengan garis birama."
+      ]
+    }
+  ],
+  "ideGame": "Panggung Dua Regu: Kak Tata memimpin regu Ritmis dan regu Melodis. Alat musik berjatuhan dari langit, anak memasukkannya ke regu yang tepat. Di babak akhir anak memainkan pola B-T bersama regu Ritmis lalu melodi Twinkle Twinkle Little Star bersama regu Melodis sampai panggung menyala.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari benda di rumah yang bisa berbunyi dug dan tak, lalu memainkan pola ritmik bersama.",
+      "belum-konsisten": "Sebutkan satu alat musik, lalu tanyakan apakah alat itu bisa memainkan nada atau tidak.",
+      "perlu-didampingi": "Nyanyikan do sampai si sambil menunjuk angka 1 sampai 7 bersama anak. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Alat musik ritmis",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Ciri alat musik ritmis",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa ciri utama alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "tidak-bernada",
+                    "label": "Tidak memiliki nada"
+                  },
+                  {
+                    "id": "banyak-nada",
+                    "label": "Memiliki banyak nada"
+                  },
+                  {
+                    "id": "selalu-petik",
+                    "label": "Selalu dimainkan dengan dipetik"
+                  },
+                  {
+                    "id": "rumit",
+                    "label": "Bentuknya rumit seperti piano"
+                  }
+                ],
+                "kunci": "tidak-bernada",
+                "petunjuk": "Bandingkan bunyi gendang dengan bunyi gitar.",
+                "alasan": "Alat musik ritmis tidak memiliki nada seperti gitar atau piano."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa tugas alat musik ritmis dalam sebuah lagu?",
+                "pilihan": [
+                  {
+                    "id": "tempo",
+                    "label": "Menjaga tempo dan mengiringi lagu"
+                  },
+                  {
+                    "id": "melodi",
+                    "label": "Membawakan melodi utama lagu"
+                  },
+                  {
+                    "id": "lirik",
+                    "label": "Menyanyikan lirik lagu"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "Memainkan tangga nada"
+                  }
+                ],
+                "kunci": "tempo",
+                "petunjuk": "Ingat, alat ritmis adalah pengiring.",
+                "alasan": "Alat musik ritmis menentukan tempo dan mengiringi lagu."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara memainkan alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "pukul",
+                    "label": "Dipukul, ditabuh, atau digoyangkan"
+                  },
+                  {
+                    "id": "gesek",
+                    "label": "Digesek dengan busur"
+                  },
+                  {
+                    "id": "tiup",
+                    "label": "Ditiup lewat lubang"
+                  },
+                  {
+                    "id": "tekan",
+                    "label": "Ditekan tutsnya"
+                  }
+                ],
+                "kunci": "pukul",
+                "petunjuk": "Ingat cara memainkan rebana dan marakas.",
+                "alasan": "Alat musik ritmis dimainkan dengan dipukul, ditabuh, atau digoyangkan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Contoh alat musik ritmis",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Alat musik ritmis ini mengatur tempo gamelan dan dibuat dari kayu serta kulit. Apa namanya?",
+                "pilihan": [
+                  {
+                    "id": "gendang",
+                    "label": "Gendang"
+                  },
+                  {
+                    "id": "drum",
+                    "label": "Drum"
+                  },
+                  {
+                    "id": "gitar",
+                    "label": "Gitar"
+                  },
+                  {
+                    "id": "piano",
+                    "label": "Piano"
+                  }
+                ],
+                "kunci": "gendang",
+                "petunjuk": "Alat ini ada di pertunjukan gamelan.",
+                "alasan": "Gendang mengatur tempo pada pertunjukan gamelan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Manakah yang termasuk alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "tamborin",
+                    "label": "Tamborin"
+                  },
+                  {
+                    "id": "gitar",
+                    "label": "Gitar"
+                  },
+                  {
+                    "id": "saksofon",
+                    "label": "Saksofon"
+                  },
+                  {
+                    "id": "kecapi",
+                    "label": "Kecapi"
+                  }
+                ],
+                "kunci": "tamborin",
+                "petunjuk": "Cari alat yang dimainkan dengan dipukul atau digoyangkan.",
+                "alasan": "Tamborin termasuk alat musik ritmis berbentuk sederhana."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Manakah yang termasuk alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "tifa",
+                    "label": "Tifa"
+                  },
+                  {
+                    "id": "biola",
+                    "label": "Biola"
+                  },
+                  {
+                    "id": "suling",
+                    "label": "Suling"
+                  },
+                  {
+                    "id": "kolintang",
+                    "label": "Kolintang"
+                  }
+                ],
+                "kunci": "tifa",
+                "petunjuk": "Cari alat yang tidak bisa memainkan nada.",
+                "alasan": "Tifa dari Papua termasuk alat musik ritmis."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Manakah yang termasuk alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "drum",
+                    "label": "Drum"
+                  },
+                  {
+                    "id": "piano",
+                    "label": "Piano"
+                  },
+                  {
+                    "id": "sasando",
+                    "label": "Sasando"
+                  },
+                  {
+                    "id": "flute",
+                    "label": "Flute"
+                  }
+                ],
+                "kunci": "drum",
+                "petunjuk": "Cari alat yang dipukul untuk menjaga tempo.",
+                "alasan": "Drum termasuk alat musik ritmis."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Membranofon dan idiofon",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Gendang berbunyi dari bagian apa?",
+                "pilihan": [
+                  {
+                    "id": "membran",
+                    "label": "Membran atau selaput yang dipukul"
+                  },
+                  {
+                    "id": "dawai",
+                    "label": "Dawai yang dipetik"
+                  },
+                  {
+                    "id": "isi",
+                    "label": "Isi yang digoyangkan"
+                  },
+                  {
+                    "id": "tuts",
+                    "label": "Tuts yang ditekan"
+                  }
+                ],
+                "kunci": "membran",
+                "petunjuk": "Lihat bagian gendang yang dipukul.",
+                "alasan": "Gendang termasuk membranofon, bunyinya dari membran yang dipukul."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Marakas termasuk alat musik jenis apa?",
+                "pilihan": [
+                  {
+                    "id": "idiofon",
+                    "label": "Idiofon"
+                  },
+                  {
+                    "id": "membranofon",
+                    "label": "Membranofon"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Alat musik melodis"
+                  }
+                ],
+                "kunci": "idiofon",
+                "petunjuk": "Marakas tidak punya selaput yang dipukul.",
+                "alasan": "Marakas berbunyi dari getaran badannya sendiri, jadi termasuk idiofon."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Ketipung termasuk alat musik jenis apa?",
+                "pilihan": [
+                  {
+                    "id": "membranofon",
+                    "label": "Membranofon"
+                  },
+                  {
+                    "id": "idiofon",
+                    "label": "Idiofon"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Alat musik melodis"
+                  }
+                ],
+                "kunci": "membranofon",
+                "petunjuk": "Ketipung dimainkan dengan memukul selaputnya.",
+                "alasan": "Ketipung berbunyi dari membran, jadi termasuk membranofon."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Membaca pola ritmik",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Pada pola ritmik, huruf B berarti bunyi apa?",
+                "pilihan": [
+                  {
+                    "id": "bass",
+                    "label": "Bunyi bass, seperti dug"
+                  },
+                  {
+                    "id": "treble",
+                    "label": "Bunyi treble, seperti tak"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa bunyi"
+                  }
+                ],
+                "kunci": "bass",
+                "petunjuk": "B adalah huruf awal kata bass.",
+                "alasan": "B adalah bunyi bass, misalnya dug atau bah."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Pada pola ritmik, huruf T berarti bunyi apa?",
+                "pilihan": [
+                  {
+                    "id": "treble",
+                    "label": "Bunyi treble, seperti tak"
+                  },
+                  {
+                    "id": "bass",
+                    "label": "Bunyi bass, seperti dug"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa bunyi"
+                  }
+                ],
+                "kunci": "treble",
+                "petunjuk": "T adalah huruf awal kata treble.",
+                "alasan": "T adalah bunyi treble, misalnya tak atau plak."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa bunyi T pada kelompok ini?",
+                "kutipan": "T B T T",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung huruf T saja, lewati huruf B.",
+                "alasan": "Kelompok T B T T punya tiga bunyi T dan satu bunyi B."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Alat musik melodis",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Ciri alat musik melodis",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Manakah perbedaan yang tepat antara alat musik ritmis dan melodis?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Ritmis tidak bernada, melodis bernada"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Ritmis bernada, melodis tidak bernada"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Melodis tidak bernada, ritmis lebih bernada"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Sama saja"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat, melodi tersusun dari nada-nada.",
+                "alasan": "Alat musik ritmis tidak bernada, sedangkan alat musik melodis bernada."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "nada",
+                    "label": "Alat musik yang dapat menghasilkan nada"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Alat musik yang hanya menjaga tempo"
+                  },
+                  {
+                    "id": "goyang",
+                    "label": "Alat musik yang selalu digoyangkan"
+                  },
+                  {
+                    "id": "membran",
+                    "label": "Alat musik yang berbunyi dari membran"
+                  }
+                ],
+                "kunci": "nada",
+                "petunjuk": "Kata melodis berasal dari kata melodi.",
+                "alasan": "Alat musik melodis dapat menghasilkan nada sehingga bisa memainkan melodi."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Manakah yang termasuk alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "kecapi",
+                    "label": "Kecapi"
+                  },
+                  {
+                    "id": "gendang",
+                    "label": "Gendang"
+                  },
+                  {
+                    "id": "marakas",
+                    "label": "Marakas"
+                  },
+                  {
+                    "id": "tamborin",
+                    "label": "Tamborin"
+                  }
+                ],
+                "kunci": "kecapi",
+                "petunjuk": "Cari alat yang bisa memainkan nada.",
+                "alasan": "Kecapi dapat memainkan nada, jadi termasuk alat musik melodis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mengenali alat musik tradisional",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Alat musik melodis suku Dayak ini dipetik dan berdenting indah. Apa namanya?",
+                "pilihan": [
+                  {
+                    "id": "sape",
+                    "label": "Sape"
+                  },
+                  {
+                    "id": "kecapi",
+                    "label": "Kecapi"
+                  },
+                  {
+                    "id": "saron",
+                    "label": "Saron"
+                  },
+                  {
+                    "id": "bonang",
+                    "label": "Bonang"
+                  }
+                ],
+                "kunci": "sape",
+                "petunjuk": "Suku Dayak tinggal di Kalimantan.",
+                "alasan": "Sape adalah alat musik petik dari suku Dayak, Kalimantan Timur."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Alat musik melodis tradisional dari Nusa Tenggara Timur adalah ....",
+                "pilihan": [
+                  {
+                    "id": "sasando",
+                    "label": "Sasando"
+                  },
+                  {
+                    "id": "kolintang",
+                    "label": "Kolintang"
+                  },
+                  {
+                    "id": "arbab",
+                    "label": "Arbab"
+                  },
+                  {
+                    "id": "rebab",
+                    "label": "Rebab"
+                  }
+                ],
+                "kunci": "sasando",
+                "petunjuk": "Ingat tabel alat musik dan asal daerahnya.",
+                "alasan": "Sasando berasal dari Nusa Tenggara Timur."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Alat musik melodis tradisional dari Sulawesi Utara adalah ....",
+                "pilihan": [
+                  {
+                    "id": "kolintang",
+                    "label": "Kolintang"
+                  },
+                  {
+                    "id": "sasando",
+                    "label": "Sasando"
+                  },
+                  {
+                    "id": "sape",
+                    "label": "Sape"
+                  },
+                  {
+                    "id": "arbab",
+                    "label": "Arbab"
+                  }
+                ],
+                "kunci": "kolintang",
+                "petunjuk": "Ingat tabel alat musik dan asal daerahnya.",
+                "alasan": "Kolintang berasal dari Sulawesi Utara."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Asal daerah alat musik",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan asal daerahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sasando",
+                    "kanan": "Nusa Tenggara Timur"
+                  },
+                  {
+                    "kiri": "Kolintang",
+                    "kanan": "Sulawesi Utara"
+                  },
+                  {
+                    "kiri": "Sape",
+                    "kanan": "Kalimantan Timur"
+                  },
+                  {
+                    "kiri": "Arbab",
+                    "kanan": "Aceh"
+                  }
+                ],
+                "petunjuk": "Ingat peta alat musik melodis tradisional.",
+                "alasan": "Sasando dari NTT, kolintang dari Sulawesi Utara, sape dari Kalimantan Timur, arbab dari Aceh."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan asal daerahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kecapi",
+                    "kanan": "Jawa Barat"
+                  },
+                  {
+                    "kiri": "Rebab",
+                    "kanan": "Jawa Tengah"
+                  },
+                  {
+                    "kiri": "Saron dan bonang",
+                    "kanan": "Jawa dan Bali"
+                  },
+                  {
+                    "kiri": "Sasando",
+                    "kanan": "Nusa Tenggara Timur"
+                  }
+                ],
+                "petunjuk": "Ingat peta alat musik melodis tradisional.",
+                "alasan": "Kecapi dari Jawa Barat, rebab dari Jawa Tengah, saron dan bonang dari Jawa dan Bali, sasando dari NTT."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Cara memainkan alat Barat",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gitar",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Piano",
+                    "kanan": "Ditekan"
+                  },
+                  {
+                    "kiri": "Saksofon",
+                    "kanan": "Ditiup"
+                  },
+                  {
+                    "kiri": "Biola",
+                    "kanan": "Digesek"
+                  }
+                ],
+                "petunjuk": "Bayangkan gerak tangan dan mulut pemainnya.",
+                "alasan": "Gitar dipetik, piano ditekan, saksofon ditiup, biola digesek."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Keyboard",
+                    "kanan": "Ditekan"
+                  },
+                  {
+                    "kiri": "Flute",
+                    "kanan": "Ditiup"
+                  },
+                  {
+                    "kiri": "Gitar",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Biola",
+                    "kanan": "Digesek"
+                  }
+                ],
+                "petunjuk": "Bayangkan gerak tangan dan mulut pemainnya.",
+                "alasan": "Keyboard ditekan, flute ditiup, gitar dipetik, biola digesek."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Notasi angka",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Mengenal not angka",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Not angka terdiri atas susunan ....",
+                "pilihan": [
+                  {
+                    "id": "angka",
+                    "label": "angka"
+                  },
+                  {
+                    "id": "huruf",
+                    "label": "huruf"
+                  },
+                  {
+                    "id": "huruf-angka",
+                    "label": "huruf dan angka"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "garis"
+                  }
+                ],
+                "kunci": "angka",
+                "petunjuk": "Lihat namanya: not angka.",
+                "alasan": "Not angka tersusun dari angka-angka."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Angka 5 pada not angka dibaca ....",
+                "pilihan": [
+                  {
+                    "id": "sol",
+                    "label": "sol"
+                  },
+                  {
+                    "id": "fa",
+                    "label": "fa"
+                  },
+                  {
+                    "id": "la",
+                    "label": "la"
+                  },
+                  {
+                    "id": "mi",
+                    "label": "mi"
+                  }
+                ],
+                "kunci": "sol",
+                "petunjuk": "Hitung dari 1 = do.",
+                "alasan": "Urutannya 1 do, 2 re, 3 mi, 4 fa, 5 sol."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Nada la ditulis dengan angka ....",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung do, re, mi, fa, sol, la.",
+                "alasan": "La adalah nada keenam, jadi ditulis 6."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Urutan nada",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Susunan penyebutan not angka yang benar adalah ....",
+                "pilihan": [
+                  {
+                    "id": "d",
+                    "label": "do re mi fa sol la si do"
+                  },
+                  {
+                    "id": "a",
+                    "label": "do mi sol mi do"
+                  },
+                  {
+                    "id": "b",
+                    "label": "do si la sol fa mi re do"
+                  },
+                  {
+                    "id": "c",
+                    "label": "do do re mi mi fa fa sol"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Mulai dari 1 dan naik satu per satu.",
+                "alasan": "Not angka 1 sampai 7 dan do tinggi dibaca do re mi fa sol la si do."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Nada sesudah fa adalah ....",
+                "pilihan": [
+                  {
+                    "id": "sol",
+                    "label": "sol"
+                  },
+                  {
+                    "id": "mi",
+                    "label": "mi"
+                  },
+                  {
+                    "id": "la",
+                    "label": "la"
+                  },
+                  {
+                    "id": "re",
+                    "label": "re"
+                  }
+                ],
+                "kunci": "sol",
+                "petunjuk": "Ucapkan do re mi fa, lalu lanjutkan.",
+                "alasan": "Sesudah fa (4) adalah sol (5)."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Nada paling tinggi pada tangga nada satu oktaf adalah ....",
+                "pilihan": [
+                  {
+                    "id": "do-tinggi",
+                    "label": "Do tinggi, angka 1 bertitik di atas"
+                  },
+                  {
+                    "id": "si",
+                    "label": "Si, angka 7"
+                  },
+                  {
+                    "id": "do",
+                    "label": "Do, angka 1 tanpa titik"
+                  },
+                  {
+                    "id": "sol",
+                    "label": "Sol, angka 5"
+                  }
+                ],
+                "kunci": "do-tinggi",
+                "petunjuk": "Lihat anak tangga paling atas.",
+                "alasan": "Tangga nada berakhir di do tinggi, ditulis 1 dengan titik di atas."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menulis not angka",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Tuliskan susunan not angka dari do-mi-re-fa-mi-sol-fa-la-sol.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "1-3-2-4-3-5-4-6-5"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1-2-3-4-5-6-7-1-2"
+                  },
+                  {
+                    "id": "c",
+                    "label": "1-3-2-4-3-5-4-5-6"
+                  },
+                  {
+                    "id": "d",
+                    "label": "3-1-4-2-5-3-6-4-5"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ubah tiap nada menjadi angka satu per satu.",
+                "alasan": "Do 1, mi 3, re 2, fa 4, mi 3, sol 5, fa 4, la 6, sol 5."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Not angka untuk sol-mi-re-do adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "5-3-2-1"
+                  },
+                  {
+                    "id": "b",
+                    "label": "5-4-3-1"
+                  },
+                  {
+                    "id": "c",
+                    "label": "4-3-2-1"
+                  },
+                  {
+                    "id": "d",
+                    "label": "5-3-1-2"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat sol 5, mi 3, re 2, do 1.",
+                "alasan": "Sol 5, mi 3, re 2, do 1, jadi 5-3-2-1."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Not angka untuk do-re-mi-do adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "1-2-3-1"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1-2-3-4"
+                  },
+                  {
+                    "id": "c",
+                    "label": "1-3-2-1"
+                  },
+                  {
+                    "id": "d",
+                    "label": "2-3-4-2"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat do 1, re 2, mi 3.",
+                "alasan": "Do 1, re 2, mi 3, do 1, jadi 1-2-3-1."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Membaca melodi lagu",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Melodi Twinkle Twinkle Little Star diawali 1 1 5 5. Bagaimana menyanyikannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "do do sol sol"
+                  },
+                  {
+                    "id": "b",
+                    "label": "do do fa fa"
+                  },
+                  {
+                    "id": "c",
+                    "label": "re re sol sol"
+                  },
+                  {
+                    "id": "d",
+                    "label": "do re mi fa"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ubah angka 1 dan 5 menjadi nama nada.",
+                "alasan": "Angka 1 dibaca do dan angka 5 dibaca sol."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Melodi Symphony 9 diawali 3 3 4 5. Bagaimana menyanyikannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "mi mi fa sol"
+                  },
+                  {
+                    "id": "b",
+                    "label": "re re mi fa"
+                  },
+                  {
+                    "id": "c",
+                    "label": "mi mi sol la"
+                  },
+                  {
+                    "id": "d",
+                    "label": "do do re mi"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ubah angka 3, 4, dan 5 menjadi nama nada.",
+                "alasan": "Angka 3 mi, 4 fa, dan 5 sol."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Pada pianika bernada dasar C, tuts do tinggi ada di sebelah mana dari do?",
+                "pilihan": [
+                  {
+                    "id": "kanan",
+                    "label": "Di sebelah kanan"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Di sebelah kiri"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Di tuts yang sama"
+                  }
+                ],
+                "kunci": "kanan",
+                "petunjuk": "Nada makin tinggi saat tuts makin ke kanan.",
+                "alasan": "Pada pianika, do rendah di kiri dan do tinggi di kanan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Ritmis dan melodis dalam bermusik",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Ritmis atau melodis",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Gitar termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Apakah gitar bisa memainkan nada lagu?",
+                "alasan": "Gitar bisa memainkan nada, jadi termasuk alat musik melodis."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Tifa termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  }
+                ],
+                "kunci": "ritmis",
+                "petunjuk": "Apakah tifa bisa memainkan nada lagu?",
+                "alasan": "Tifa dipukul untuk menjaga irama, jadi termasuk alat musik ritmis."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Kolintang termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Kolintang punya bilah-bilah dengan nada berbeda.",
+                "alasan": "Kolintang dapat memainkan nada, jadi termasuk alat musik melodis."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Rebana termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  }
+                ],
+                "kunci": "ritmis",
+                "petunjuk": "Rebana berbunyi saat ditepuk, tanpa nada lagu.",
+                "alasan": "Rebana adalah alat musik ritmis berbentuk sederhana."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Peran dalam kelompok musik",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Gendang dimainkan tanpa alat lain. Apa yang perlu ditambahkan supaya lagu lengkap?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Alat musik melodis seperti suling"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Alat musik ritmis seperti tamborin"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk tangan yang lebih keras"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Lagu membutuhkan melodi, bukan hanya irama.",
+                "alasan": "Alat ritmis perlu ditemani alat melodis seperti suling atau kecapi supaya lagu lengkap."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Dalam kelompok musik, apa peran alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "melodi",
+                    "label": "Membawakan melodi lagu"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Hanya menjaga tempo"
+                  },
+                  {
+                    "id": "aba",
+                    "label": "Memberi tanda gerak tari saja"
+                  }
+                ],
+                "kunci": "melodi",
+                "petunjuk": "Melodis berasal dari kata melodi.",
+                "alasan": "Alat musik melodis membawakan alunan nada atau melodi."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Pola ritmik dimainkan makin keras lalu makin lembut. Apa yang sedang dilatih?",
+                "pilihan": [
+                  {
+                    "id": "dinamika",
+                    "label": "Dinamika bunyi"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "Tinggi rendah nada"
+                  },
+                  {
+                    "id": "melodi",
+                    "label": "Melodi lagu"
+                  }
+                ],
+                "kunci": "dinamika",
+                "petunjuk": "Keras dan lembut berbeda dengan tinggi dan rendah.",
+                "alasan": "Keras lembutnya bunyi disebut dinamika; alat ritmis dilatih dengan variasi dinamika."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Pentatonis dan diatonis",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Alat musik tradisional Indonesia umumnya memainkan tangga nada ....",
+                "pilihan": [
+                  {
+                    "id": "pentatonis",
+                    "label": "pentatonis"
+                  },
+                  {
+                    "id": "diatonis",
+                    "label": "diatonis"
+                  },
+                  {
+                    "id": "kromatis",
+                    "label": "kromatis"
+                  }
+                ],
+                "kunci": "pentatonis",
+                "petunjuk": "Ingat perbedaan alat tradisional dan alat Barat.",
+                "alasan": "Buku menyebut alat tradisional memainkan tangga nada pentatonis."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Alat musik Barat umumnya memainkan tangga nada ....",
+                "pilihan": [
+                  {
+                    "id": "diatonis",
+                    "label": "diatonis"
+                  },
+                  {
+                    "id": "pentatonis",
+                    "label": "pentatonis"
+                  },
+                  {
+                    "id": "kromatis",
+                    "label": "kromatis"
+                  }
+                ],
+                "kunci": "diatonis",
+                "petunjuk": "Tangga nada ini umum dipakai di musik dunia.",
+                "alasan": "Alat musik Barat memainkan tangga nada diatonis."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Mencocokkan gambar alat musik",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar alat musik dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Satu set gendang dan simbal",
+                    "gambarKiri": "drum set dengan simbal",
+                    "kanan": "Drum"
+                  },
+                  {
+                    "kiri": "Dua alat bergagang berisi butiran",
+                    "gambarKiri": "sepasang marakas",
+                    "kanan": "Marakas"
+                  },
+                  {
+                    "kiri": "Bilah logam berjajar di atas kotak kayu",
+                    "gambarKiri": "saron gamelan",
+                    "kanan": "Saron"
+                  },
+                  {
+                    "kiri": "Kotak kayu panjang berdawai",
+                    "gambarKiri": "kecapi Sunda",
+                    "kanan": "Kecapi"
+                  }
+                ],
+                "petunjuk": "Lihat bentuk dan bahan tiap alat.",
+                "alasan": "Drum berupa set gendang dan simbal, marakas berisi butiran, saron punya bilah logam, kecapi punya dawai."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar alat musik dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kayu berlubang yang ditiup",
+                    "gambarKiri": "suling bambu",
+                    "kanan": "Suling"
+                  },
+                  {
+                    "kiri": "Bilah kayu berjajar dipukul dengan stik",
+                    "gambarKiri": "kolintang",
+                    "kanan": "Kolintang"
+                  },
+                  {
+                    "kiri": "Dawai yang digesek dengan busur",
+                    "gambarKiri": "biola dan busurnya",
+                    "kanan": "Biola"
+                  },
+                  {
+                    "kiri": "Lingkaran kayu berselaput dan bergemerincing",
+                    "gambarKiri": "tamborin",
+                    "kanan": "Tamborin"
+                  }
+                ],
+                "petunjuk": "Lihat bentuk dan cara memainkan tiap alat.",
+                "alasan": "Suling ditiup, kolintang dipukul, biola digesek, tamborin dipukul atau digoyangkan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Alat musik ritmis tidak bernada; tugasnya menjaga tempo dan mengiringi.",
+    "Alat ritmis dipukul, ditabuh, atau digoyangkan; sumber bunyinya membran atau badan alat itu sendiri.",
+    "Alat musik melodis bisa memainkan nada dan melodi, misalnya kolintang, sasando, gitar, dan biola.",
+    "Notasi angka 1 sampai 7 dibaca do, re, mi, fa, sol, la, si.",
+    "Musik terdengar lengkap saat alat ritmis dan melodis dimainkan bersama."
+  ]
+}
