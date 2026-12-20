@@ -14,5 +14,5 @@ Halaman PDF: Buku Guru = halaman cetak + 14; Buku Siswa = halaman cetak + 16.
 | 1 | Aku Diciptakan sebagai Perempuan atau Laki-laki | `katolik-5-1` | `bab-01-aku-diciptakan-sebagai-perempuan-atau-laki-laki/` | 1-28 / 17-48 | Pribadi Peserta Didik | `katolik-4-1` (disimpulkan) | review-guru |
 | 2 | Tokoh-Tokoh Khusus Perjanjian Lama | `katolik-5-2` | `bab-02-tokoh-tokoh-khusus-perjanjian-lama/` | 29-64 / 49-88 | Yesus Kristus | `katolik-4-2` (disimpulkan) | review-guru |
 | 3 | Yesus Sang Mesias | `katolik-5-3` | `bab-03-yesus-sang-mesias/` | 65-118 / 89-146 | Yesus Kristus | `katolik-5-2`, `katolik-4-3` (disimpulkan) | review-guru |
-| 4 | Roh Kudus Membimbing Gereja | `katolik-5-4` | `bab-04-roh-kudus-membimbing-gereja/` | 119-168 / 147-200 | Gereja | `katolik-5-3` (disimpulkan) | mentah |
+| 4 | Roh Kudus Membimbing Gereja | `katolik-5-4` | `bab-04-roh-kudus-membimbing-gereja/` | 119-168 / 147-200 | Gereja | `katolik-5-3` (disimpulkan) | review-guru |
 | 5 | Mewujudkan Iman di Tengah Masyarakat | `katolik-5-5` | `bab-05-mewujudkan-iman-di-tengah-masyarakat/` | 169-197 / 201-237 | Masyarakat | `katolik-5-4`, `katolik-4-5` (disimpulkan) | mentah |
