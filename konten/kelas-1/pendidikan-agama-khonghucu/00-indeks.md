@@ -14,7 +14,7 @@ Soal asal buku diambil dari tes tertulis dan kunci jawaban Buku Guru serta Aku B
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Aku Karunia Tian | `khonghucu-1-1` | `bab-01-aku-karunia-tian/` | 1-36 / 49-69 | – | review-guru |
 | 2 | Aku Seorang Junzi | `khonghucu-1-2` | `bab-02-aku-seorang-junzi/` | 37-62 / 71-88 | `khonghucu-1-1` | review-guru |
-| 3 | Nabi Kongzi Idolaku | `khonghucu-1-3` | `bab-03-nabi-kongzi-idolaku/` | 63-118 / 89-120 | `khonghucu-1-1` | mentah |
+| 3 | Nabi Kongzi Idolaku | `khonghucu-1-3` | `bab-03-nabi-kongzi-idolaku/` | 63-118 / 89-120 | `khonghucu-1-1` | review-guru |
 | 4 | Tian Yang Maha Esa | `khonghucu-1-4` | `bab-04-tian-yang-maha-esa/` | 119-140 / 121-136 | `khonghucu-1-1` | mentah |
 | 5 | Aku Anak Berbakti | `khonghucu-1-5` | `bab-05-aku-anak-berbakti/` | 141-164 / 137-152 | `khonghucu-1-2`, `khonghucu-1-4` | mentah |
 | 6 | Aku Berterima Kasih | `khonghucu-1-6` | `bab-06-aku-berterima-kasih/` | 165-196 / 153-172 | `khonghucu-1-4`, `khonghucu-1-5` | mentah |
