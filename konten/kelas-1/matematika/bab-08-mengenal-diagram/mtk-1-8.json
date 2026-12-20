@@ -1,0 +1,1256 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-8",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 8,
+    "judul": "Mengenal Diagram",
+    "konsep": "mengelompokkan dan menghitung data, membaca daftar dan tabel, serta membaca dan memaknai diagram gambar paling banyak empat kategori",
+    "tujuan": [
+      "mengelompokkan objek;",
+      "menghitung setiap kelompok objek;",
+      "membaca daftar dan tabel maksimal empat kategori;",
+      "membaca diagram gambar maksimal empat kategori;",
+      "menginterpretasikan diagram gambar maksimal empat kategori."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 175-190; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 219-242.",
+    "catatan": "Status review-guru. Tujuan persis daftar TP Buku Guru hlm. 176. Pembagian materi dan varian soal disusun penyusun (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "data",
+      "arti": "Catatan tentang benda, misalnya banyak mainan atau sayur kesukaan."
+    },
+    {
+      "kata": "mengelompokkan",
+      "arti": "Menyatukan benda yang sejenis, sewarna, atau sebentuk."
+    },
+    {
+      "kata": "daftar",
+      "arti": "Catatan data yang ditulis dari atas ke bawah."
+    },
+    {
+      "kata": "tabel",
+      "arti": "Data yang disusun dalam baris dan kolom."
+    },
+    {
+      "kata": "baris",
+      "arti": "Bagian tabel yang mendatar, dari kiri ke kanan."
+    },
+    {
+      "kata": "kolom",
+      "arti": "Bagian tabel yang menurun, dari atas ke bawah."
+    },
+    {
+      "kata": "diagram gambar",
+      "arti": "Data yang ditunjukkan dengan gambar. Satu gambar mewakili satu benda."
+    },
+    {
+      "kata": "mewakili",
+      "arti": "Menjadi tanda untuk. Satu bintang mewakili satu anak."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "hitung-tanpa-kelompok",
+      "anggapan": "Benda yang berantakan bisa dihitung cepat tanpa dikelompokkan.",
+      "pelurusan": "Kelompokkan dulu menurut jenis atau warna. Lalu hitung tiap kelompok."
+    },
+    {
+      "id": "tabel-baris-kolom-tertukar",
+      "anggapan": "Angka di tabel dibaca dari baris yang lain.",
+      "pelurusan": "Cari nama bendanya dulu. Angka di sebelahnya adalah banyaknya."
+    },
+    {
+      "id": "diagram-dibaca-tinggi-gambar",
+      "anggapan": "Di diagram, gambar yang lebih besar berarti lebih banyak.",
+      "pelurusan": "Hitung banyak gambarnya, bukan besar gambarnya."
+    },
+    {
+      "id": "lebih-banyak-dijumlah",
+      "anggapan": "Berapa lebih banyak dicari dengan menjumlah.",
+      "pelurusan": "Lebih banyak dicari dengan mengurangkan. Yang besar dikurangi yang kecil."
+    }
+  ],
+  "materi": [
+    {
+      "id": "mengelompokkan-data",
+      "judul": "Mengelompokkan data",
+      "penjelasan": [
+        "Kira pergi ke toko mainan Paman.",
+        "Tokonya berantakan. Mainan sulit dihitung.",
+        "Kira merapikan mainan menurut jenisnya.",
+        "Sekarang mainan mudah dihitung.",
+        "Pesawat, boneka, dan bola adalah contoh data.",
+        "Data bisa dikelompokkan menurut jenis, warna, atau bentuk."
+      ],
+      "contoh": [
+        "Bola dikelompokkan menurut warna: merah, kuning, hijau."
+      ],
+      "ideInteraksi": "Mainan berserakan di layar; anak menarik tiap mainan ke rak jenisnya. Angka banyaknya muncul di tiap rak.",
+      "gambar": [
+        "Toko mainan Paman yang berantakan.",
+        "Toko mainan yang sudah rapi per jenis."
+      ]
+    },
+    {
+      "id": "daftar",
+      "judul": "Membaca dan membuat daftar",
+      "penjelasan": [
+        "Daftar ditulis dari atas ke bawah.",
+        "Daftar Mainan di Toko: ada 12 pesawat.",
+        "Ada 8 mobil-mobilan, 10 boneka, dan 6 bola.",
+        "Mainan paling banyak adalah pesawat.",
+        "Daftar membuat data mudah dibaca."
+      ],
+      "contoh": [
+        "Daftar Warna Bola: 7 merah, 4 kuning, 6 hijau."
+      ],
+      "ideInteraksi": "Setelah tiap rak dihitung, satu baris daftar muncul dari atas ke bawah.",
+      "gambar": [
+        "Kertas daftar bergaris dengan gambar kecil tiap mainan."
+      ]
+    },
+    {
+      "id": "tabel",
+      "judul": "Mengenal tabel",
+      "penjelasan": [
+        "Upe punya 7 bola merah, 4 kuning, dan 6 hijau.",
+        "Data bola Upe bisa ditulis dalam tabel.",
+        "Tabel punya judul, baris, dan kolom.",
+        "Baris itu mendatar. Kolom itu menurun.",
+        "Tabel bisa menurun atau mendatar."
+      ],
+      "contoh": [
+        "Tabel Banyak Bola: merah 7, kuning 4, hijau 6."
+      ],
+      "ideInteraksi": "Bola Upe meluncur ke kolom warnanya; angka banyaknya tertulis di kolom sebelah. Tabel lalu berputar dari menurun menjadi mendatar.",
+      "gambar": [
+        "Tabel menurun dan tabel mendatar data bola Upe."
+      ]
+    },
+    {
+      "id": "membaca-tabel",
+      "judul": "Membaca tabel",
+      "penjelasan": [
+        "Lihat judul tabel dulu.",
+        "Cari nama bendanya.",
+        "Angka di sebelahnya adalah banyaknya.",
+        "Bandingkan angka untuk mencari yang paling banyak.",
+        "Jumlahkan semua angka untuk mencari jumlah semuanya."
+      ],
+      "contoh": [
+        "Tabel Mainan Kesukaan: boneka 3, gasing 5, kelereng 4, bola 6."
+      ],
+      "ideInteraksi": "Anak mengetuk nama benda; baris dan angkanya menyala bersamaan.",
+      "gambar": [
+        "Tabel mainan kesukaan dengan ikon boneka, gasing, kelereng, bola."
+      ]
+    },
+    {
+      "id": "diagram-gambar",
+      "judul": "Diagram gambar",
+      "penjelasan": [
+        "Upe bertanya sayur kesukaan teman-temannya.",
+        "Hasilnya dibuat diagram gambar.",
+        "Satu gambar sayur untuk satu anak.",
+        "Ada 3 anak suka jagung dan 4 suka wortel.",
+        "Ada 3 anak suka brokoli dan 2 suka kol.",
+        "Ayo makan sayur setiap hari supaya sehat."
+      ],
+      "contoh": [
+        "Wortel paling disukai, ada 4 anak."
+      ],
+      "ideInteraksi": "Kartu sayur di papan meluncur satu per satu ke kolom sayurnya, membentuk diagram gambar menurun.",
+      "gambar": [
+        "Upe di depan papan berisi gambar sayur.",
+        "Diagram Sayur Kesukaan menurun."
+      ]
+    },
+    {
+      "id": "gambar-mewakili",
+      "judul": "Satu gambar mewakili satu",
+      "penjelasan": [
+        "Diagram gambar juga bisa mendatar.",
+        "Lihat keterangan di bawah diagram.",
+        "Gambar wajah senyum mewakili 1 anak.",
+        "Hitung gambar di tiap baris.",
+        "Ada 5 anak yang suka kelereng.",
+        "Semua ada 14 anak."
+      ],
+      "contoh": [
+        "Tika mendata mainan kesukaan: kelereng 5, mobil-mobilan 4, boneka 2, gasing 3."
+      ],
+      "ideInteraksi": "Anak mengetuk gambar satu per satu di satu baris; angka hitungan muncul di ujung baris.",
+      "gambar": [
+        "Diagram Mainan Kesukaan mendatar dengan gambar wajah senyum."
+      ]
+    },
+    {
+      "id": "memaknai-diagram",
+      "judul": "Memaknai diagram gambar",
+      "penjelasan": [
+        "Malosi, Halim, dan Upe bermain karet gelang.",
+        "Malosi 5, Halim 3, Upe 4 karet gelang.",
+        "Malosi punya 2 lebih banyak dari Halim.",
+        "Malosi punya paling banyak.",
+        "Halim punya paling sedikit.",
+        "Semuanya ada 12 karet gelang."
+      ],
+      "contoh": [
+        "5 - 3 = 2. Jadi Malosi 2 lebih banyak dari Halim."
+      ],
+      "ideInteraksi": "Kolom karet gelang Malosi dan Halim dijajarkan; dua karet gelang lebih Malosi menyala.",
+      "gambar": [
+        "Diagram Banyak Karet Gelang tiga anak."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mendata benda di rumah, misalnya sendok dan piring, lalu menulisnya dalam tabel.",
+      "belum-konsisten": "Kumpulkan mainan anak. Minta anak mengelompokkan menurut jenis, lalu menghitung tiap kelompok.",
+      "perlu-didampingi": "Buat diagram gambar besar bersama anak dan hitung gambarnya satu per satu. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengelompokkan data dan membaca daftar (TP 1-3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengelompokkan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "cerita": "Upe punya bola merah, bola kuning, dan bola hijau.",
+                "tanya": "Bola Upe dikelompokkan menurut apa?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Ukuran"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Nama pemilik"
+                  }
+                ],
+                "kunci": "warna",
+                "petunjuk": "Lihat nama tiap kelompok bola.",
+                "alasan": "Bola dikelompokkan menjadi merah, kuning, dan hijau. Itu warna."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "cerita": "Kira menyusun pesawat, mobil-mobilan, boneka, dan bola di rak masing-masing.",
+                "tanya": "Mainan di toko dikelompokkan menurut apa?",
+                "pilihan": [
+                  {
+                    "id": "jenis",
+                    "label": "Jenis mainan"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga"
+                  }
+                ],
+                "kunci": "jenis",
+                "petunjuk": "Lihat nama tiap kelompok mainan.",
+                "alasan": "Mainan dikelompokkan menjadi pesawat, mobil-mobilan, boneka, dan bola."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan kelompok alat tulis?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pensil"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Penghapus"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bola"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Alat tulis dipakai untuk menulis dan menggambar.",
+                "alasan": "Bola adalah mainan, bukan alat tulis."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menghitung untuk daftar",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa jeruk?",
+                "gambar": "Kumpulan 5 jeruk, 4 apel, dan 6 mangga.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Hitung jeruk satu per satu.",
+                "alasan": "Ada 5 jeruk."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa mangga?",
+                "gambar": "Kumpulan 5 jeruk, 4 apel, dan 6 mangga.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung mangga satu per satu.",
+                "alasan": "Ada 6 mangga."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa kelereng biru?",
+                "gambar": "Kumpulan 3 kelereng merah, 5 biru, 4 kuning, 4 hijau.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Hitung kelereng biru saja.",
+                "alasan": "Ada 5 kelereng biru."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Membaca daftar",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mainan apa yang paling banyak?",
+                "gambar": "Daftar Mainan: 12 pesawat, 8 mobil-mobilan, 10 boneka, 6 bola.",
+                "pilihan": [
+                  {
+                    "id": "pesawat",
+                    "label": "Pesawat"
+                  },
+                  {
+                    "id": "boneka",
+                    "label": "Boneka"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  }
+                ],
+                "kunci": "pesawat",
+                "petunjuk": "Cari angka paling besar di daftar.",
+                "alasan": "12 paling besar. Pesawat paling banyak."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bola warna apa yang paling sedikit?",
+                "gambar": "Daftar Warna Bola: 7 merah, 4 kuning, 6 hijau.",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Hijau"
+                  }
+                ],
+                "kunci": "kuning",
+                "petunjuk": "Cari angka paling kecil di daftar.",
+                "alasan": "4 paling kecil. Bola kuning paling sedikit."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kelereng apa yang sama banyak?",
+                "gambar": "Daftar Kelereng: 3 merah, 5 biru, 4 kuning, 4 hijau.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Merah dan biru"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kuning dan hijau"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Biru dan kuning"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari dua angka yang sama.",
+                "alasan": "Kuning 4 dan hijau 4. Sama banyak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: membaca tabel (TP 3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Membaca angka di tabel",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak yang suka bola?",
+                "gambar": "Tabel Mainan Kesukaan: boneka 3, gasing 5, kelereng 4, bola 6.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Cari kata bola, lalu lihat angkanya.",
+                "alasan": "Di bawah bola tertulis 6."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak yang suka kue talam?",
+                "gambar": "Tabel Kue Kesukaan: kue talam 5, kue cucur 3, kue lapis 5, kue bugis 6.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Cari kue talam, lalu lihat angkanya.",
+                "alasan": "Di bawah kue talam tertulis 5."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa pita biru?",
+                "gambar": "Tabel Pita Wei: merah 3, biru 5, kuning 2.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Cari warna biru, lalu lihat angkanya.",
+                "alasan": "Di sebelah biru tertulis 5."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Yang paling banyak di tabel",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mainan apa yang paling disukai?",
+                "gambar": "Tabel Mainan Kesukaan: boneka 3, gasing 5, kelereng 4, bola 6.",
+                "pilihan": [
+                  {
+                    "id": "gasing",
+                    "label": "Gasing"
+                  },
+                  {
+                    "id": "kelereng",
+                    "label": "Kelereng"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Cari angka paling besar.",
+                "alasan": "6 paling besar. Bola paling disukai."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Kue apa yang paling disukai?",
+                "gambar": "Tabel Kue Kesukaan: kue talam 5, kue cucur 3, kue lapis 5, kue bugis 6.",
+                "pilihan": [
+                  {
+                    "id": "talam",
+                    "label": "Kue talam"
+                  },
+                  {
+                    "id": "lapis",
+                    "label": "Kue lapis"
+                  },
+                  {
+                    "id": "bugis",
+                    "label": "Kue bugis"
+                  }
+                ],
+                "kunci": "bugis",
+                "petunjuk": "Cari angka paling besar.",
+                "alasan": "6 paling besar. Kue bugis paling disukai."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pensil warna apa yang paling sedikit?",
+                "gambar": "Tabel Pensil Warna: kuning 4, biru 3, merah 5, hitam 6.",
+                "pilihan": [
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "hitam",
+                    "label": "Hitam"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Cari angka paling kecil.",
+                "alasan": "3 paling kecil. Pensil biru paling sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menjumlah data tabel",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa jumlah pensil hitam dan pensil merah?",
+                "gambar": "Tabel Pensil Warna: kuning 4, biru 3, merah 5, hitam 6.",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "Jumlahkan 6 dan 5.",
+                "alasan": "6 + 5 = 11.",
+                "koreksi": {
+                  "satu": "Itu selisihnya. Jumlah dicari dengan menjumlahkan."
+                }
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapakah jumlah semua anak?",
+                "gambar": "Tabel Mainan Kesukaan: boneka 3, gasing 5, kelereng 4, bola 6.",
+                "pilihan": [
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "delapan-belas",
+                "petunjuk": "Jumlahkan 3, 5, 4, dan 6.",
+                "alasan": "3 + 5 + 4 + 6 = 18."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapakah jumlah semua anak?",
+                "gambar": "Tabel Kue Kesukaan: kue talam 5, kue cucur 3, kue lapis 5, kue bugis 6.",
+                "pilihan": [
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  },
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "sembilan-belas",
+                "petunjuk": "Jumlahkan 5, 3, 5, dan 6.",
+                "alasan": "5 + 3 + 5 + 6 = 19."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Bagian tabel",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Bagian tabel yang mendatar disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "baris",
+                    "label": "Baris"
+                  },
+                  {
+                    "id": "kolom",
+                    "label": "Kolom"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Judul"
+                  }
+                ],
+                "kunci": "baris",
+                "petunjuk": "Mendatar artinya dari kiri ke kanan.",
+                "alasan": "Bagian mendatar disebut baris."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Bagian tabel yang menurun disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "baris",
+                    "label": "Baris"
+                  },
+                  {
+                    "id": "kolom",
+                    "label": "Kolom"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Judul"
+                  }
+                ],
+                "kunci": "kolom",
+                "petunjuk": "Menurun artinya dari atas ke bawah.",
+                "alasan": "Bagian menurun disebut kolom."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: membaca diagram gambar (TP 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menghitung di diagram",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak yang suka wortel?",
+                "gambar": "Diagram Sayur Kesukaan: jagung 3, wortel 4, brokoli 3, kol 2.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Hitung gambar wortel di diagram.",
+                "alasan": "Ada 4 gambar wortel. Jadi 4 anak."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak yang suka kelereng?",
+                "gambar": "Diagram Mainan Kesukaan mendatar: kelereng 5, mobil-mobilan 4, boneka 2, gasing 3.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Satu wajah senyum mewakili 1 anak.",
+                "alasan": "Ada 5 wajah senyum di baris kelereng."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak yang suka jambu air?",
+                "gambar": "Diagram Buah Kesukaan: jeruk 6, apel 4, belimbing 7, jambu air 5.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Satu bintang mewakili 1 anak.",
+                "alasan": "Ada 5 bintang di atas jambu air."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak yang suka brokoli?",
+                "gambar": "Diagram Sayur Kesukaan: brokoli 4, wortel 7, jagung 5.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Satu bintang mewakili 1 anak.",
+                "alasan": "Ada 4 bintang di atas brokoli."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Paling disukai",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Sayur apa yang paling disukai?",
+                "gambar": "Diagram Sayur Kesukaan: jagung 3, wortel 4, brokoli 3, kol 2.",
+                "pilihan": [
+                  {
+                    "id": "jagung",
+                    "label": "Jagung"
+                  },
+                  {
+                    "id": "wortel",
+                    "label": "Wortel"
+                  },
+                  {
+                    "id": "kol",
+                    "label": "Kol"
+                  }
+                ],
+                "kunci": "wortel",
+                "petunjuk": "Cari kolom dengan gambar paling banyak.",
+                "alasan": "Wortel punya 4 gambar, paling banyak."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Buah apa yang paling disukai?",
+                "gambar": "Diagram Buah Kesukaan: jeruk 6, apel 4, belimbing 7, jambu air 5.",
+                "pilihan": [
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk"
+                  },
+                  {
+                    "id": "apel",
+                    "label": "Apel"
+                  },
+                  {
+                    "id": "belimbing",
+                    "label": "Belimbing"
+                  }
+                ],
+                "kunci": "belimbing",
+                "petunjuk": "Cari kolom dengan bintang paling banyak.",
+                "alasan": "Belimbing punya 7 bintang, paling banyak."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Mainan apa yang paling sedikit disukai?",
+                "gambar": "Diagram Mainan Kesukaan mendatar: kelereng 5, mobil-mobilan 4, boneka 2, gasing 3.",
+                "pilihan": [
+                  {
+                    "id": "boneka",
+                    "label": "Boneka"
+                  },
+                  {
+                    "id": "gasing",
+                    "label": "Gasing"
+                  },
+                  {
+                    "id": "mobil",
+                    "label": "Mobil-mobilan"
+                  }
+                ],
+                "kunci": "boneka",
+                "petunjuk": "Cari baris dengan gambar paling sedikit.",
+                "alasan": "Boneka hanya 2 wajah senyum."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Ada berapa anak semuanya",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak pada diagram?",
+                "gambar": "Diagram Mainan Kesukaan mendatar: kelereng 5, mobil-mobilan 4, boneka 2, gasing 3.",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "empat-belas",
+                "petunjuk": "Jumlahkan 5, 4, 2, dan 3.",
+                "alasan": "5 + 4 + 2 + 3 = 14."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa karet gelang semuanya?",
+                "gambar": "Diagram Banyak Karet Gelang: Malosi 5, Halim 3, Upe 4.",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Jumlahkan 5, 3, dan 4.",
+                "alasan": "5 + 3 + 4 = 12."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa anak pada diagram?",
+                "gambar": "Diagram Sayur Kesukaan: jagung 3, wortel 4, brokoli 3, kol 2.",
+                "pilihan": [
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Jumlahkan 3, 4, 3, dan 2.",
+                "alasan": "3 + 4 + 3 + 2 = 12."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: memaknai diagram gambar (TP 5).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Berapa lebih banyak",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa lebih banyak karet gelang Malosi dari Halim?",
+                "gambar": "Diagram Banyak Karet Gelang: Malosi 5, Halim 3, Upe 4.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Kurangkan 5 dengan 3.",
+                "alasan": "5 - 3 = 2.",
+                "koreksi": {
+                  "delapan": "Itu jumlahnya. Lebih banyak dicari dengan mengurangkan."
+                }
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Yang suka belimbing berapa lebih banyak dari yang suka apel?",
+                "gambar": "Diagram Buah Kesukaan: jeruk 6, apel 4, belimbing 7, jambu air 5.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Kurangkan 7 dengan 4.",
+                "alasan": "7 - 4 = 3.",
+                "koreksi": {
+                  "sebelas": "Itu jumlahnya. Lebih banyak dicari dengan mengurangkan."
+                }
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Yang suka wortel berapa lebih banyak dari yang suka jagung?",
+                "gambar": "Diagram Sayur Kesukaan: brokoli 4, wortel 7, jagung 5.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Kurangkan 7 dengan 5.",
+                "alasan": "7 - 5 = 2."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Diagram dari cerita",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Pak Budi punya 4 ayam. Bebeknya 2 kurangnya dari ayam.",
+                "tanya": "Ada berapa bebek Pak Budi?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Banyak ayam dikurangi 2.",
+                "alasan": "4 - 2 = 2. Ada 2 bebek."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "cerita": "Pak Budi punya 4 ayam. Kelincinya 1 lebihnya dari ayam.",
+                "tanya": "Ada berapa kelinci Pak Budi?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Banyak ayam ditambah 1.",
+                "alasan": "4 + 1 = 5. Ada 5 kelinci."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "cerita": "Pak Budi punya 4 ayam, 2 bebek, dan 5 kelinci.",
+                "tanya": "Hewan Pak Budi apa yang paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "ayam",
+                    "label": "Ayam"
+                  },
+                  {
+                    "id": "bebek",
+                    "label": "Bebek"
+                  },
+                  {
+                    "id": "kelinci",
+                    "label": "Kelinci"
+                  }
+                ],
+                "kunci": "kelinci",
+                "petunjuk": "Bandingkan 4, 2, dan 5.",
+                "alasan": "5 paling besar. Kelinci paling banyak."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Paling sedikit dan jumlah",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "cerita": "Ibu membeli 6 jeruk, 3 apel, 4 mangga, dan 5 belimbing.",
+                "tanya": "Buah apa yang paling sedikit dibeli Ibu?",
+                "pilihan": [
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk"
+                  },
+                  {
+                    "id": "apel",
+                    "label": "Apel"
+                  },
+                  {
+                    "id": "mangga",
+                    "label": "Mangga"
+                  }
+                ],
+                "kunci": "apel",
+                "petunjuk": "Bandingkan 6, 3, 4, dan 5.",
+                "alasan": "3 paling kecil. Apel paling sedikit."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "cerita": "Kira punya 5 kaus pendek, 4 kaus panjang, dan 3 celana.",
+                "tanya": "Pakaian Kira apa yang paling sedikit?",
+                "pilihan": [
+                  {
+                    "id": "pendek",
+                    "label": "Kaus pendek"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Kaus panjang"
+                  },
+                  {
+                    "id": "celana",
+                    "label": "Celana"
+                  }
+                ],
+                "kunci": "celana",
+                "petunjuk": "Bandingkan 5, 4, dan 3.",
+                "alasan": "3 paling kecil. Celana paling sedikit."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "cerita": "Kira punya 5 kaus pendek, 4 kaus panjang, dan 3 celana.",
+                "tanya": "Berapa jumlah semua pakaian Kira?",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Jumlahkan 5, 4, dan 3.",
+                "alasan": "5 + 4 + 3 = 12."
+              },
+              {
+                "id": "p4-c4",
+                "jenis": "pilihan",
+                "cerita": "Pak Budi punya 4 ayam, 2 bebek, dan 5 kelinci.",
+                "tanya": "Berapa jumlah semua hewan Pak Budi?",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "Jumlahkan 4, 2, dan 5.",
+                "alasan": "4 + 2 + 5 = 11."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Data bisa dikelompokkan menurut jenis, warna, atau bentuk.",
+    "Daftar ditulis dari atas ke bawah.",
+    "Tabel punya judul, baris, dan kolom.",
+    "Di diagram gambar, satu gambar mewakili satu benda.",
+    "Hitung gambar untuk mencari paling banyak dan jumlahnya."
+  ],
+  "ideGame": "Toko Mainan Paman: anak membantu Kira merapikan toko yang berantakan. Mainan ditarik ke rak jenisnya, lalu angkanya ditulis di daftar dan tabel. Di akhir hari, Paman bertanya mainan apa yang paling laku; anak menyusun diagram gambar dan menjawab dari diagram itu."
+}
