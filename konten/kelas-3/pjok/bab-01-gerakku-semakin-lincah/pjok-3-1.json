@@ -1,0 +1,851 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-3-1",
+    "kelas": 3,
+    "mapel": "pjok",
+    "nomor": 1,
+    "judul": "Gerakku Semakin Lincah",
+    "konsep": "gerak berpindah tempat, gerak di tempat, dan gerak menggunakan benda dengan cara yang tepat",
+    "tujuan": [
+      "berjalan, berlari, dan melompat;",
+      "meliuk, menekuk, dan mengayun; serta",
+      "melempar, menangkap, memukul, memantulkan, dan menendang."
+    ],
+    "sumber": "Buku Siswa PJOK SD/MI Kelas III (2025) hlm. 1-52; CP dari Buku Panduan Guru PJOK SD/MI Kelas III (2022) hlm. 19",
+    "catatan": "Subbab A-C mengikuti Buku Siswa 2025. TP dari Buku Siswa hlm. 2 karena Panduan Guru yang sepasang belum ada. Konsep, rangkuman, saran, ideInteraksi, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "berlari",
+      "arti": "Bergerak maju dengan cepat memakai kaki."
+    },
+    {
+      "kata": "melompat",
+      "arti": "Menolak tanah lalu badan melayang di udara."
+    },
+    {
+      "kata": "melempar",
+      "arti": "Mengayunkan tangan untuk melepas benda ke arah tertentu."
+    },
+    {
+      "kata": "menangkap",
+      "arti": "Menerima benda yang datang dengan tangan."
+    },
+    {
+      "kata": "menendang",
+      "arti": "Mendorong bola dengan kaki."
+    },
+    {
+      "kata": "keseimbangan",
+      "arti": "Kemampuan menjaga tubuh supaya tidak jatuh."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "cepat-cukup",
+      "anggapan": "Asal cepat dan kuat, gerakan pasti bagus.",
+      "pelurusan": "Gerakan juga harus tepat dan seimbang supaya tidak jatuh."
+    },
+    {
+      "id": "tangkap-tanpa-lihat",
+      "anggapan": "Menangkap bola bisa sambil melihat ke arah lain.",
+      "pelurusan": "Lihat bola terus sampai bola masuk ke tanganmu."
+    },
+    {
+      "id": "lari-tanpa-ayun",
+      "anggapan": "Saat berlari, lengan diam saja.",
+      "pelurusan": "Ayunkan lengan supaya tubuh seimbang dan tidak mudah jatuh."
+    }
+  ],
+  "materi": [
+    {
+      "id": "cerita-rafi",
+      "judul": "Rafi ingin jadi jago gerak",
+      "penjelasan": [
+        "Rafi terjatuh saat melompati gawang kecil.",
+        "Rafi kira cepat dan kuat sudah cukup.",
+        "Mira bilang gerakan harus kuat, seimbang, dan tepat waktu.",
+        "Bu Dini, guru PJOK, mengajak semua anak belajar.",
+        "Bergerak bukan hanya soal cepat.",
+        "Yang penting, bagaimana kamu melakukannya.",
+        "Gerakan yang benar membuat kita tidak mudah cedera."
+      ],
+      "contoh": [
+        "Peregangan sebelum bermain.",
+        "Berjalan di atas garis lurus."
+      ],
+      "ideInteraksi": "Anak mengikuti cerita bergambar Rafi. Di akhir, anak memilih alasan pentingnya gerakan yang benar.",
+      "gambar": [
+        "Rafi terjatuh di dekat gawang kecil; Mira menghampiri; Bu Dini mengajak anak duduk di lapangan."
+      ]
+    },
+    {
+      "id": "zona-gerak",
+      "judul": "Tantangan zona gerak",
+      "penjelasan": [
+        "Ada tiga zona gerak di lapangan.",
+        "Zona 1: lompati simpai berurutan.",
+        "Zona 2: berdiri satu kaki seperti bangau atau pesawat.",
+        "Zona 3: lempar dan tangkap bola kecil bersama teman.",
+        "Supaya tidak jatuh, jaga keseimbangan.",
+        "Jangan terburu-buru saat berlari atau melompat."
+      ],
+      "contoh": [
+        "Pose bangau di halaman.",
+        "Lempar tangkap bola kertas."
+      ],
+      "ideInteraksi": "Tokoh berpindah antara tiga zona; anak mengetuk gerak yang cocok untuk tiap zona.",
+      "gambar": [
+        "Tiga zona: simpai berjajar, anak berdiri satu kaki, dua anak lempar tangkap bola."
+      ]
+    },
+    {
+      "id": "gerak-berpindah",
+      "judul": "Gerak berpindah tempat",
+      "penjelasan": [
+        "Berjalan, berlari, dan melompat membuat tubuh berpindah tempat.",
+        "Gerak ini kita pakai saat ke sekolah dan bermain.",
+        "Di permainan Jelajah Pulau Misteri, kamu melewati jembatan dan pulau.",
+        "Jembatan dilewati dengan berjalan jinjit, biasa, atau cepat.",
+        "Pulau dilewati dengan berlari atau berlari zig-zag.",
+        "Perhatikan sikap tubuh, ayunan lengan, dan langkah kaki."
+      ],
+      "contoh": [
+        "Berjalan cepat supaya tidak terlambat.",
+        "Berlari zig-zag melewati botol bekas."
+      ],
+      "ideInteraksi": "Anak menggerakkan tokoh di lintasan: garis lurus sebagai jembatan, bilah bambu sebagai pulau.",
+      "gambar": [
+        "Lintasan Jelajah Pulau Misteri: garis tali rafia, bilah bambu berjajar, pembatas zig-zag."
+      ]
+    },
+    {
+      "id": "jago-lompat",
+      "judul": "Melompat dengan tepat",
+      "penjelasan": [
+        "Si Jago Lompat punya tiga rintangan.",
+        "Lompati simpai zig-zag, kardus berjajar, lalu gawang kecil.",
+        "Ayunkan lengan saat melompat.",
+        "Mendaratlah dengan lutut sedikit ditekuk.",
+        "Di Jejak Si Lincah, ikuti warna jejak kaki.",
+        "Jejak hijau: lompat dengan kaki kanan.",
+        "Jejak merah: lompat dengan kaki kiri."
+      ],
+      "contoh": [
+        "Melompati parit kecil.",
+        "Engklek di halaman rumah."
+      ],
+      "ideInteraksi": "Anak mengetuk jejak hijau dan merah; tokoh melompat dengan kaki kanan atau kiri sesuai warna.",
+      "gambar": [
+        "Tiga zona lompatan: simpai, kardus, gawang kecil.",
+        "Jalur jejak kaki hijau dan merah berbentuk zig-zag, bola di ujung."
+      ]
+    },
+    {
+      "id": "gerak-di-tempat",
+      "judul": "Gerak di tempat",
+      "penjelasan": [
+        "Gerak di tempat tidak membuat tubuh berpindah.",
+        "Mengambil pensil jatuh berarti menekuk lutut.",
+        "Lempar tangkap bola berarti mengayunkan lengan.",
+        "Gerak ini membuat otot lentur dan tubuh seimbang.",
+        "Di permainan Lava Panas, kaki harus tetap di atas alas.",
+        "Lakukan perintah: angkat tangan, jongkok, atau angkat satu kaki.",
+        "Tahan posisimu sampai hitungan sepuluh."
+      ],
+      "contoh": [
+        "Meliuk ke kanan dan ke kiri.",
+        "Memutar badan."
+      ],
+      "ideInteraksi": "Kak Tata memberi perintah gerak; anak memilih gambar gerak yang sesuai sambil tokoh tetap di atas alas kardus.",
+      "gambar": [
+        "Dua anak berdiri berhadapan di atas alas kardus, mengangkat tangan dan satu kaki."
+      ]
+    },
+    {
+      "id": "jembatan-yoga",
+      "judul": "Jembatan bergoyang dan yoga ceria",
+      "penjelasan": [
+        "Di Jembatan Angin Bergoyang, kelompok berbaris berpegangan tangan.",
+        "Angin sepoi-sepoi: membungkuk sedikit dan mengayun tangan.",
+        "Angin kencang: membungkuk lebih dalam dan memutar badan.",
+        "Pegangan tangan jangan sampai putus.",
+        "Yoga ceria membuat tubuh kuat, seimbang, dan lentur.",
+        "Pose pohon: berdiri satu kaki, tangan ke atas.",
+        "Pose kupu-kupu: duduk, telapak kaki disatukan, lutut naik turun."
+      ],
+      "contoh": [
+        "Pose pohon kembar bersama teman.",
+        "Pose perahu berlayar."
+      ],
+      "ideInteraksi": "Anak mendengar 'angin sepoi-sepoi' atau 'angin kencang' lalu memilih gerak jembatan yang cocok; lalu meniru pose yoga.",
+      "gambar": [
+        "Barisan anak berpegangan tangan membungkuk dan memilin badan.",
+        "Pose yoga: pohon, sapi, kupu-kupu, pohon kembar, tenda, segitiga, perahu."
+      ]
+    },
+    {
+      "id": "lempar-tangkap",
+      "judul": "Melempar dan menangkap bola",
+      "penjelasan": [
+        "Melempar dan menangkap melatih kerja sama mata dan tangan.",
+        "Gerak ini juga membuat otot kuat.",
+        "Di Si Jago Tangkap, berdirilah di dalam simpai.",
+        "Lempar bola ke pasangan dengan mendatar atau melambung.",
+        "Kalau bola tertangkap, mundur satu langkah.",
+        "Saat menangkap, buka tangan dan lihat bola."
+      ],
+      "contoh": [
+        "Lempar tangkap bola plastik.",
+        "Menyapu kamar juga memakai gerak tangan."
+      ],
+      "ideInteraksi": "Anak mengatur arah lemparan mendatar atau melambung; bila tertangkap, simpai mundur satu langkah.",
+      "gambar": [
+        "Dua anak berdiri di simpai saling melempar bola; contoh lempar melambung dan mendatar."
+      ]
+    },
+    {
+      "id": "tendang-pantul",
+      "judul": "Menendang dan memantulkan bola",
+      "penjelasan": [
+        "Di Tendang dan Henti Bola, tendang bola ke arah temanmu.",
+        "Berdirilah di samping bola dengan seimbang.",
+        "Perhatikan kekuatan dan ketepatan kakimu.",
+        "Di Estafet Bola Naga, oper bola lewat atas kepala.",
+        "Anak paling belakang lari ke depan.",
+        "Di pembatas, pantulkan bola lima kali sambil berjalan."
+      ],
+      "contoh": [
+        "Menendang bola plastik ke botol bekas.",
+        "Memantulkan bola karet."
+      ],
+      "ideInteraksi": "Anak mengoper bola dari depan ke belakang barisan naga, lalu mengetuk berirama untuk memantulkan bola lima kali.",
+      "gambar": [
+        "Rafi menendang bola ke Mira di antara botol pembatas.",
+        "Barisan naga mengoper bola lewat atas kepala; anak memantulkan bola."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bermain engklek atau lempar tangkap bola di rumah sambil menyebut nama geraknya.",
+      "belum-konsisten": "Minta anak memperagakan satu gerak, lalu tanyakan bagian tubuh mana yang bergerak.",
+      "perlu-didampingi": "Dampingi anak berlatih berjalan di garis lurus dan lempar tangkap bola dari jarak dekat."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Gerak berpindah tempat",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pentingnya gerak yang benar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa kita harus berlari dengan cara benar?",
+                "cerita": "Rafi berlari mengejar bola. Ia terjatuh karena lengannya tidak diayun dengan benar.",
+                "pilihan": [
+                  {
+                    "id": "lelah",
+                    "label": "Supaya tidak mudah lelah"
+                  },
+                  {
+                    "id": "jatuh",
+                    "label": "Supaya tidak jatuh dan cedera"
+                  },
+                  {
+                    "id": "kalah",
+                    "label": "Supaya teman kalah"
+                  }
+                ],
+                "kunci": "jatuh",
+                "petunjuk": "Ingat Rafi yang terjatuh.",
+                "alasan": "Berlari dengan cara benar membuat kita tidak mudah jatuh dan cedera."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa penting memahami cara bergerak yang benar?",
+                "pilihan": [
+                  {
+                    "id": "cedera",
+                    "label": "Agar tidak mudah cedera"
+                  },
+                  {
+                    "id": "menang",
+                    "label": "Agar selalu menang"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Agar bisa diam saja"
+                  }
+                ],
+                "kunci": "cedera",
+                "petunjuk": "Pikirkan apa yang terjadi pada Rafi.",
+                "alasan": "Gerakan yang benar membuat kita tidak mudah cedera."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Keseimbangan berjalan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat berjalan di atas garis lurus, kita harus menjaga apa?",
+                "pilihan": [
+                  {
+                    "id": "emosi",
+                    "label": "Emosi"
+                  },
+                  {
+                    "id": "seimbang",
+                    "label": "Keseimbangan"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Kecepatan"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Supaya kaki tidak keluar garis.",
+                "alasan": "Berjalan di garis lurus perlu keseimbangan supaya tidak jatuh."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang membuatmu tidak mudah jatuh saat bergerak?",
+                "pilihan": [
+                  {
+                    "id": "buru",
+                    "label": "Terburu-buru"
+                  },
+                  {
+                    "id": "seimbang",
+                    "label": "Menjaga keseimbangan"
+                  },
+                  {
+                    "id": "mata",
+                    "label": "Menutup mata"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Ingat zona keseimbangan.",
+                "alasan": "Menjaga keseimbangan membuat kita tidak mudah jatuh."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melompat",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Gerakan melompat melatih kekuatan bagian tubuh apa?",
+                "pilihan": [
+                  {
+                    "id": "leher",
+                    "label": "Leher"
+                  },
+                  {
+                    "id": "lengan",
+                    "label": "Lengan"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Kaki"
+                  }
+                ],
+                "kunci": "kaki",
+                "petunjuk": "Bagian tubuh apa yang menolak tanah?",
+                "alasan": "Saat melompat, kaki menolak tanah. Jadi kaki makin kuat."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Jejak kaki hijau. Lompat dengan kaki apa?",
+                "pilihan": [
+                  {
+                    "id": "kanan",
+                    "label": "Kaki kanan"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Kaki kiri"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua kaki"
+                  }
+                ],
+                "kunci": "kanan",
+                "petunjuk": "Ingat aturan warna jejak.",
+                "alasan": "Di Jejak Si Lincah, jejak hijau berarti melompat dengan kaki kanan."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Nama gerak berpindah",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan geraknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Jelajah Pulau Misteri",
+                    "kanan": "berjalan dan berlari"
+                  },
+                  {
+                    "kiri": "Si Jago Lompat",
+                    "kanan": "melompati rintangan"
+                  },
+                  {
+                    "kiri": "Jejak Si Lincah",
+                    "kanan": "melompat satu kaki"
+                  }
+                ],
+                "petunjuk": "Ingat isi tiap permainan.",
+                "alasan": "Jelajah pulau melatih berjalan dan berlari. Si Jago Lompat melompati rintangan. Jejak Si Lincah melompat satu kaki."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan nama geraknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Anak berjalan di atas ujung jari kaki",
+                    "kanan": "berjalan jinjit"
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Anak berlari berkelok melewati pembatas",
+                    "kanan": "berlari zig-zag"
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Anak melayang di atas gawang kecil",
+                    "kanan": "melompat"
+                  }
+                ],
+                "petunjuk": "Lihat kaki tokoh di gambar.",
+                "alasan": "Jinjit memakai ujung jari kaki, zig-zag berkelok, melompat melayang di udara."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Gerak di tempat",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arti gerak di tempat",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk gerak di tempat?",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Berlari ke kelas"
+                  },
+                  {
+                    "id": "tekuk",
+                    "label": "Menekuk lutut ambil pensil"
+                  },
+                  {
+                    "id": "lompat",
+                    "label": "Melompati parit"
+                  }
+                ],
+                "kunci": "tekuk",
+                "petunjuk": "Gerak di tempat tidak berpindah tempat.",
+                "alasan": "Menekuk lutut mengambil pensil tidak membuat kita berpindah tempat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gerak di tempat artinya bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "pindah",
+                    "label": "Tubuh berpindah tempat"
+                  },
+                  {
+                    "id": "tetap",
+                    "label": "Tubuh tidak berpindah tempat"
+                  },
+                  {
+                    "id": "benda",
+                    "label": "Selalu memakai bola"
+                  }
+                ],
+                "kunci": "tetap",
+                "petunjuk": "Ingat arti kata 'di tempat'.",
+                "alasan": "Gerak di tempat dilakukan tanpa berpindah tempat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Lava panas",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Di permainan Lava Panas, kakimu harus di mana?",
+                "pilihan": [
+                  {
+                    "id": "tanah",
+                    "label": "Di tanah"
+                  },
+                  {
+                    "id": "alas",
+                    "label": "Tetap di atas alas"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari keluar"
+                  }
+                ],
+                "kunci": "alas",
+                "petunjuk": "Bayangkan tanahnya lava panas.",
+                "alasan": "Kaki harus tetap di atas alas. Kamu tidak boleh jatuh ke tanah."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana supaya tetap di atas alas lama?",
+                "pilihan": [
+                  {
+                    "id": "seimbang",
+                    "label": "Menjaga keseimbangan"
+                  },
+                  {
+                    "id": "dorong",
+                    "label": "Mendorong teman"
+                  },
+                  {
+                    "id": "loncat",
+                    "label": "Meloncat terus"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Apa yang membuat tubuh tidak jatuh?",
+                "alasan": "Keseimbangan membuat kita bisa menahan posisi lebih lama."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Jembatan bergoyang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Guru berkata 'Angin kencang!'. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Berdiri diam"
+                  },
+                  {
+                    "id": "lepas",
+                    "label": "Melepas pegangan"
+                  },
+                  {
+                    "id": "dalam",
+                    "label": "Membungkuk dalam, memutar badan"
+                  }
+                ],
+                "kunci": "dalam",
+                "petunjuk": "Angin kencang membuat jembatan bergoyang kuat.",
+                "alasan": "Saat angin kencang, membungkuk lebih dalam dan memutar badan, pegangan tetap erat."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Guru berkata 'Angin sepoi-sepoi!'. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "sedikit",
+                    "label": "Membungkuk sedikit, ayun tangan"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari ke depan"
+                  },
+                  {
+                    "id": "duduk",
+                    "label": "Duduk di tanah"
+                  }
+                ],
+                "kunci": "sedikit",
+                "petunjuk": "Angin sepoi-sepoi itu lembut.",
+                "alasan": "Saat angin sepoi-sepoi, membungkuk sedikit dan mengayun tangan dengan lembut."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Pose yoga",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pose dengan caranya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pose pohon",
+                    "kanan": "berdiri satu kaki, tangan ke atas"
+                  },
+                  {
+                    "kiri": "Pose kupu-kupu",
+                    "kanan": "duduk, lutut naik turun"
+                  },
+                  {
+                    "kiri": "Pose sapi",
+                    "kanan": "merangkak, punggung melengkung"
+                  }
+                ],
+                "petunjuk": "Bayangkan bentuk pohon, kupu-kupu, dan sapi.",
+                "alasan": "Pose pohon berdiri satu kaki, kupu-kupu duduk menggerakkan lutut, sapi merangkak."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan nama gerakannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Anak memiringkan badan ke samping",
+                    "kanan": "meliuk"
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Anak menekuk lutut ke depan",
+                    "kanan": "menekuk kaki"
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Anak memutar badan ke belakang",
+                    "kanan": "memutar badan"
+                  }
+                ],
+                "petunjuk": "Lihat bagian tubuh yang bergerak.",
+                "alasan": "Meliuk memiringkan badan, menekuk melipat lutut, memutar badan berbalik arah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Gerak menggunakan benda",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menangkap bola",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Agar bola bisa ditangkap dengan baik, kita harus apa?",
+                "pilihan": [
+                  {
+                    "id": "tutup",
+                    "label": "Menutup mata"
+                  },
+                  {
+                    "id": "samping",
+                    "label": "Menengok ke samping"
+                  },
+                  {
+                    "id": "fokus",
+                    "label": "Fokus melihat bola"
+                  }
+                ],
+                "kunci": "fokus",
+                "petunjuk": "Mata harus ke mana?",
+                "alasan": "Melihat bola terus membantu tangan menangkap tepat waktu."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang membantu Arga menangkap bola?",
+                "gambar": "Arga bersiap menangkap bola yang dilempar temannya.",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa melihat bola"
+                  },
+                  {
+                    "id": "buka",
+                    "label": "Buka tangan, lihat bola"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Siap dengan satu tangan"
+                  }
+                ],
+                "kunci": "buka",
+                "petunjuk": "Tangan dan mata harus siap.",
+                "alasan": "Membuka tangan dan fokus melihat bola membantu menangkap dengan benar."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kerja sama mata dan tangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Melempar dan menangkap bola melatih kerja sama apa?",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "Kaki dan lutut"
+                  },
+                  {
+                    "id": "mata",
+                    "label": "Mata dan tangan"
+                  },
+                  {
+                    "id": "lutut",
+                    "label": "Lutut dan tangan"
+                  }
+                ],
+                "kunci": "mata",
+                "petunjuk": "Apa yang kamu pakai untuk melihat dan memegang bola?",
+                "alasan": "Mata melihat bola, tangan menangkapnya. Keduanya bekerja sama."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa Mira melihat sasaran saat melempar?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Agar bola cepat kembali"
+                  },
+                  {
+                    "id": "arah",
+                    "label": "Agar bola tepat arah"
+                  },
+                  {
+                    "id": "takut",
+                    "label": "Agar teman takut"
+                  }
+                ],
+                "kunci": "arah",
+                "petunjuk": "Apa gunanya melihat sasaran?",
+                "alasan": "Melihat sasaran membuat bola tepat ke arah teman."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menendang bola",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana posisi tubuh saat menendang bola?",
+                "pilihan": [
+                  {
+                    "id": "belakang",
+                    "label": "Menghadap ke belakang"
+                  },
+                  {
+                    "id": "samping",
+                    "label": "Di samping bola, seimbang"
+                  },
+                  {
+                    "id": "duduk",
+                    "label": "Duduk di tanah"
+                  }
+                ],
+                "kunci": "samping",
+                "petunjuk": "Tubuh harus kokoh saat kaki menendang.",
+                "alasan": "Berdiri di samping bola dengan seimbang membuat tendangan kuat dan tepat."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Ayu ingin tendangannya tepat sasaran. Apa yang diperhatikan?",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "Kekuatan dan ketepatan kaki"
+                  },
+                  {
+                    "id": "lengan",
+                    "label": "Kecepatan ayunan lengan"
+                  },
+                  {
+                    "id": "pinggang",
+                    "label": "Kelenturan pinggang"
+                  }
+                ],
+                "kunci": "kaki",
+                "petunjuk": "Bagian tubuh apa yang menendang?",
+                "alasan": "Menendang memakai kaki. Kekuatan dan ketepatannya menentukan arah bola."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Estafet bola naga",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah Estafet Bola Naga.",
+                "butir": [
+                  "Oper bola lewat atas kepala",
+                  "Anak terakhir lari ke depan",
+                  "Pantulkan bola lima kali",
+                  "Kembali ke depan barisan"
+                ],
+                "petunjuk": "Mulai dari anak paling depan.",
+                "alasan": "Bola dioper ke belakang. Anak terakhir lari ke depan sambil memantulkan bola."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah Si Jago Tangkap.",
+                "butir": [
+                  "Berdiri di simpai berhadapan",
+                  "Lempar bola ke pasangan",
+                  "Pasangan menangkap bola",
+                  "Mundur satu langkah"
+                ],
+                "petunjuk": "Apa yang terjadi kalau bola tertangkap?",
+                "alasan": "Berdiri di simpai, melempar, menangkap, lalu mundur satu langkah kalau berhasil."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Gerak yang benar membuat kita tidak mudah jatuh dan cedera.",
+    "Berjalan, berlari, dan melompat adalah gerak berpindah tempat.",
+    "Meliuk, menekuk, dan mengayun adalah gerak di tempat.",
+    "Melempar dan menangkap melatih kerja sama mata dan tangan.",
+    "Saat menendang, berdiri di samping bola dengan seimbang."
+  ]
+}
