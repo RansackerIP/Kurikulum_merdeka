@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Hindu kelas 6
+
+Pakai ulang alat yang sudah ada: `alat-cari-kata` (`hindu-6-1`).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-tokoh-hindu-6` | Tokoh buku Agama Hindu kelas 6 | Agama Hindu kelas 6 | Set tokoh: Bayu dan Ayu (siswa kelas VI berseragam SD), Ibu Wati (guru agama Hindu), orang tua, serta pemangku dan sulinggih untuk adegan upacara. Ekspresi senang, berpikir, sembahyang; pakaian sembahyang sopan untuk adegan di pura. | `hindu-6-1` | BS 2, 26, 33, 52 |
+| `alat-kartu-catur-weda` | Kartu Catur Weda Samhita | Agama Hindu kelas 6 | Empat kartu bolak-balik Rg, Sama, Yajur, Atharwa Weda. Depan: nama dan ikon (doa, nyanyian, api yajna, ramuan obat). Belakang: isi, rsi penghimpun, jumlah mantra. Tiap kartu bisa ditempeli cabang Brahmana, Aranyaka, Upanisad. | `hindu-6-1` | BS 10-12; BG 75-81 |
