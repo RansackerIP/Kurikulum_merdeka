@@ -10,3 +10,4 @@ Urutan mengikuti buku (6 bab). Buku kelas 5 memakai subbab berhuruf (Subbab A, B
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Aku yang Unik | `bin-5-1` | `bab-01-aku-yang-unik/` | 1-18, LKPD 140-158 / 41-60, 154-156 | – | review-guru |
 | 2 | Buku Jendela Dunia | `bin-5-2` | `bab-02-buku-jendela-dunia/` | 19-44, LKPD 161-167 / 61-80, 167-169 | `bin-5-1` | review-guru |
+| 3 | Ekspresi Diri Melalui Hobi | `bin-5-3` | `bab-03-ekspresi-diri-melalui-hobi/` | 45-64, LKPD 168-170 / 81-98, 170-171 | – | review-guru |
