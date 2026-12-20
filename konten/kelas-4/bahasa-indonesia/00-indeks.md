@@ -1,0 +1,11 @@
+# Bahasa Indonesia Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: Panduan Guru Bahasa Indonesia: Lihat Sekitar untuk SD/MI Kelas IV, Edisi Revisi 2023 (`sumber/kelas-4/bahasa-indonesia/buku-guru.pdf`)
+Buku Siswa: Bahasa Indonesia: Lihat Sekitar untuk SD/MI Kelas IV, Edisi Revisi 2023 (`sumber/kelas-4/bahasa-indonesia/buku-siswa.pdf`)
+
+Urutan mengikuti buku (8 bab). Buku kelas 4 tidak memakai subbab A, B, C: isinya kegiatan bernomor di Panduan Pembelajaran Buku Siswa (bagian F tiap bab Buku Guru). Penyusun mengelompokkan kegiatan itu menjadi 3–4 subbab per bab menurut teks bacaan utamanya, jadi subbab di rujukan.json bertanda `usulan`. Tujuan pembelajaran tiap bab = daftar Tujuan Pembelajaran di halaman pembuka bab Buku Siswa (sama dengan Buku Guru); TP tiap kegiatan dikutip di materi.md. CP Fase B: Tabel 2 Buku Guru hlm. 13. Halaman PDF: Buku Guru = halaman cetak + 14, Buku Siswa = halaman cetak + 10.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Sudah Besar | `bin-4-1` | `bab-01-sudah-besar/` | 1-24 / 45-68 | `bin-3-1` | review-guru |
