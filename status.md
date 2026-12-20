@@ -137,3 +137,4 @@ Status:
 | 4 | bahasa-inggris | 2 | There are 67 English books | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-02-there-are-67-english-books/ |
 | 4 | bahasa-inggris | 3 | My living room is beside the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-03-my-living-room-is-beside-the-kitchen/ |
 | 4 | bahasa-inggris | 4 | Cici cooks in the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-04-cici-cooks-in-the-kitchen/ |
+| 4 | bahasa-inggris | 5 | Where is my pencil? | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-05-where-is-my-pencil/ |
