@@ -139,3 +139,4 @@ Status:
 | 1 | kepercayaan | 3 | Kegiatanku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-03-kegiatanku/ |
 | 1 | kepercayaan | 4 | Indahnya Alamku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-04-indahnya-alamku/ |
 | 1 | kepercayaan | 5 | Karunia Tuhan | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-05-karunia-tuhan/ |
+| 1 | kepercayaan | 6 | Kewajibanku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-06-kewajibanku/ |
