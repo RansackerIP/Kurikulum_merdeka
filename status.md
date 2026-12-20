@@ -137,3 +137,4 @@ Status:
 | 5 | pjok | 1 | Eksplorasi Gerak | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-01-eksplorasi-gerak/` |
 | 5 | pjok | 2 | Berpikir Cerdas, Bergerak Taktis | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-02-berpikir-cerdas-bergerak-taktis/` |
 | 5 | pjok | 3 | Aturan Baru, Permainan Seru | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-03-aturan-baru-permainan-seru/` |
+| 5 | pjok | 4 | Komunitas Kesehatan | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-04-komunitas-kesehatan/` |
