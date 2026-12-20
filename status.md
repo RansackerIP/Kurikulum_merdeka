@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | pendidikan-agama-katolik | 1 | Aku Bangga Menjadi Diriku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-katolik/bab-01-aku-bangga-menjadi-diriku/ |
+| 1 | pendidikan-agama-katolik | 2 | Aku Berkembang dalam Lingkungan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-katolik/bab-02-aku-berkembang-dalam-lingkungan/ |
