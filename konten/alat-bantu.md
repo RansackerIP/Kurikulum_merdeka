@@ -7,3 +7,13 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Islam kelas 3
+
+Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1 (PR Agama Islam kelas 1): `alat-papan-hijaiah`, `alat-urutan-wudu`, `alat-kaligrafi-tebal`.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-tokoh-pai-3` | Tokoh anak PAI kelas 3 | Pendidikan Agama Islam kelas 3 | Anak SD/MI kelas 3: laki-laki berpeci dan perempuan berkerudung, seragam sekolah dan baju muslim. Pose dasar: mengaji, berdoa, salat, membaca buku, berdiskusi dalam kelompok. Diketuk: tokoh mengucap salam. Dipakai sebagai pemeran cerita dan soal. | islam-3-1 dst. | BS hlm. 3, 21 |
+| `alat-ayat-bertahap` | Bingkai ayat dan hadis menyala per bagian | Pendidikan Agama Islam kelas 3-6 | Bingkai berisi ayat atau hadis bernomor. Tiap bagian diketuk: rekaman qari/qariah diputar dan bagian itu menyala; mode hafalan menyembunyikan bagian berikutnya, anak memilih lanjutannya. Bisa menampilkan terjemah di bawah tiap bagian. Teks Arab dicek guru. | islam-3-1, islam-3-6 | BS hlm. 5, 12 |
+| `alat-detektif-tajwid` | Kaca pembesar detektif tajwid | Pendidikan Agama Islam kelas 3-6 | Kaca pembesar yang digeser anak di atas potongan ayat. Huruf hukum bacaan yang dicari (mis. qalqalah) menyala bila tersorot, lalu anak memasukkan kartu ke kotak jenis hukum bacaan (mis. sugra atau kubra). Rekaman qari diputar sesudahnya. | islam-3-1 | BS hlm. 7-8 |
