@@ -1,0 +1,14 @@
+# Pendidikan Agama Kristen dan Budi Pekerti Kelas 1 — Indeks Bab
+
+Fase: A
+Buku Guru: Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas I, Veronika Hematang, 2021, ISBN 978-602-244-463-3 (`sumber/kelas-1/pendidikan-agama-kristen/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas I, Veronika Hematang, 2021, ISBN 978-602-244-461-9 (`sumber/kelas-1/pendidikan-agama-kristen/buku-siswa.pdf`)
+
+Urutan mengikuti buku (12 pelajaran). Subbab A-E (kadang A-D) sesuai Buku Siswa. Tokoh buku di semua bab: Ruben dan Hana.
+Kode mapel: `kristen`. Nomor halaman PDF = halaman cetak + 8 (Buku Guru dan Buku Siswa).
+Elemen: pelajaran 1-5 Allah Berkarya; 6 Manusia dan Nilai-nilai Kristiani; 7-8 Allah Berkarya serta Manusia dan Nilai-nilai Kristiani; 9-10 Gereja dan Masyarakat Majemuk; 11-12 Alam dan Lingkungan Hidup (dari Pengantar tiap pelajaran di Buku Guru).
+Buku tidak memuat soal tertulis maupun kunci jawaban; soal disusun dari kegiatan, cerita, dan ayat. Kutipan ayat ditulis persis buku. Lirik lagu Kidung Ceria tidak diketik (cek izin).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Aku Istimewa | `kristen-1-1` | `bab-01-aku-istimewa/` | 1-12 / 21-30 | – | review-guru |
