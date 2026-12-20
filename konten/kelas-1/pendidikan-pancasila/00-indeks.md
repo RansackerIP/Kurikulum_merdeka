@@ -11,4 +11,4 @@ Urutan mengikuti buku. Subbab A, B, C (D) sesuai buku. Tokoh buku di semua bab: 
 | 1 | Aku dan Teman-Temanku | `pancasila-1-1` | `bab-01-aku-dan-teman-temanku/` | 1-36 / 29-67 | – | review-guru |
 | 2 | Aku Patuh pada Aturan | `pancasila-1-2` | `bab-02-aku-patuh-pada-aturan/` | 37-74 / 69-103 | `pancasila-1-1` | review-guru |
 | 3 | Aku Mengenal Indonesia | `pancasila-1-3` | `bab-03-aku-mengenal-indonesia/` | 75-118 / 105-148 | – | review-guru |
-| 4 | Aku dan Lingkunganku | `pancasila-1-4` | `bab-04-aku-dan-lingkunganku/` | 119-166 / 149-198 | – | mentah |
+| 4 | Aku dan Lingkunganku | `pancasila-1-4` | `bab-04-aku-dan-lingkunganku/` | 119-166 / 149-198 | `pancasila-1-2` | review-guru |
