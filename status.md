@@ -138,3 +138,4 @@ Status:
 | 5 | pendidikan-agama-hindu | 2 | Unsur-Unsur Pembentuk Alam Semesta | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-02-unsur-unsur-pembentuk-alam-semesta/ |
 | 5 | pendidikan-agama-hindu | 3 | Ajaran Catur Asrama dalam Kehidupan | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-03-ajaran-catur-asrama-dalam-kehidupan/ |
 | 5 | pendidikan-agama-hindu | 4 | Pañca Yajña dalam Kehidupan Sehari-Hari | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-04-panca-yajna-dalam-kehidupan-sehari-hari/ |
+| 5 | pendidikan-agama-hindu | 5 | Sejarah Perkembangan Hindu di Indonesia | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-05-sejarah-perkembangan-hindu-di-indonesia/ |

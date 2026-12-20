@@ -14,6 +14,6 @@ Halaman = nomor cetak. PDF Buku Guru = cetak + 18; PDF Buku Siswa = cetak + 16. 
 | 2 | Unsur-Unsur Pembentuk Alam Semesta | `hindu-5-2` | `bab-02-unsur-unsur-pembentuk-alam-semesta/` | Sraddha dan Bhakti | 29-50 / 56-57, 86-105 | `hindu-3-2`, `hindu-4-2` | review-guru |
 | 3 | Ajaran Catur Asrama dalam Kehidupan | `hindu-5-3` | `bab-03-ajaran-catur-asrama-dalam-kehidupan/` | Susila | 51-74 / 57, 106-123 | `hindu-4-3`, `hindu-5-1` | review-guru |
 | 4 | Pañca Yajña dalam Kehidupan Sehari-Hari | `hindu-5-4` | `bab-04-panca-yajna-dalam-kehidupan-sehari-hari/` | Acara | 75-104 / 57-58, 124-143 | `hindu-3-4`, `hindu-5-2` | review-guru |
-| 5 | Sejarah Perkembangan Hindu di Indonesia | `hindu-5-5` | – | Sejarah | 105-142 / 58, 144-162 | – | mentah |
+| 5 | Sejarah Perkembangan Hindu di Indonesia | `hindu-5-5` | `bab-05-sejarah-perkembangan-hindu-di-indonesia/` | Sejarah | 105-142 / 58, 144-162 | `hindu-3-5`, `hindu-4-5` | review-guru |
 
 Prasyarat disimpulkan penyusun (buku tidak menuliskannya); lihat `rujukan.json` tiap bab. Bab kelas 4 (`hindu-4-N`) memakai nomor bab Buku Siswa kelas IV (1 Ramayana, 2 Cadu Sakti, 3 Subha Asubha Karma, 4 Tempat Suci, 5 Tokoh Hindu Setelah Kemerdekaan); berkasnya belum dibuat saat bab ini diolah.
