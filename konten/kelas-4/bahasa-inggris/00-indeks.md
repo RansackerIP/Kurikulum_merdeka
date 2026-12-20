@@ -21,7 +21,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 9 | I go to school after having breakfast | `big-4-9` | `bab-09-i-go-to-school-after-having-breakfast/` | 97-109 / 48-53 | `big-4-8`, `big-4-4` | review-guru |
 | 10 | He always gets up at 5 o'clock | `big-4-10` | `bab-10-he-always-gets-up-at-5-oclock/` | 110-117 / 54-59 | `big-4-9` | review-guru |
 | 11 | How do you go to school? | `big-4-11` | `bab-11-how-do-you-go-to-school/` | 118-126 / 60-64 | `big-4-9` | review-guru |
+| 12 | He Goes to School by Bike | `big-4-12` | `bab-12-he-goes-to-school-by-bike/` | 127-133 / 65-71 | `big-4-11` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 3 (buku tidak menuliskan prasyarat); mohon dicek guru.
-
-Unit 12-12 belum diolah.

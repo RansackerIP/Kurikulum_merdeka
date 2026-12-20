@@ -144,3 +144,4 @@ Status:
 | 4 | bahasa-inggris | 9 | I go to school after having breakfast | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-09-i-go-to-school-after-having-breakfast/ |
 | 4 | bahasa-inggris | 10 | He always gets up at 5 o'clock | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-10-he-always-gets-up-at-5-oclock/ |
 | 4 | bahasa-inggris | 11 | How do you go to school? | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-11-how-do-you-go-to-school/ |
+| 4 | bahasa-inggris | 12 | He Goes to School by Bike | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-12-he-goes-to-school-by-bike/ |
