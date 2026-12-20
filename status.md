@@ -141,3 +141,4 @@ Status:
 | 4 | pendidikan-agama-buddha | 5 | Beragamnya Kegiatan Keagamaanku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-05-beragamnya-kegiatan-keagamaanku/ |
 | 4 | pendidikan-agama-buddha | 6 | Hidup Bersih dan Sehat | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-06-hidup-bersih-dan-sehat/ |
 | 4 | pendidikan-agama-buddha | 7 | Kebersihan dan Kelestarian Lingkungan | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-07-kebersihan-dan-kelestarian-lingkungan/ |
+| 4 | pendidikan-agama-buddha | 8 | Alam Sahabatku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-08-alam-sahabatku/ |
