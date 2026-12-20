@@ -140,3 +140,4 @@ Status:
 | 5 | ipas | 4 | Air Sumber Kehidupan | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-04-air-sumber-kehidupan/` |
 | 5 | ipas | 5 | Daerahku yang Bersejarah | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-05-daerahku-yang-bersejarah/` |
 | 5 | ipas | 6 | Perubahan pada Diriku | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-06-perubahan-pada-diriku/` |
+| 5 | ipas | 7 | Bermain dengan Cahaya | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-07-bermain-dengan-cahaya/` |

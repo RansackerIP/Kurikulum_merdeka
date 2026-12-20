@@ -18,7 +18,7 @@ Prasyarat dari kelas 3 dan 4 disimpulkan penyusun dari bagian "Konsep dan Ketera
 | 4 | Air Sumber Kehidupan | `bab-04-air-sumber-kehidupan/` | ipas-3-8, ipas-4-3 | review-guru |
 | 5 | Daerahku yang Bersejarah | `bab-05-daerahku-yang-bersejarah/` | ipas-3-2, ipas-4-5 | review-guru |
 | 6 | Perubahan pada Diriku | `bab-06-perubahan-pada-diriku/` | ipas-3-4 | review-guru |
-| 7 | Bermain dengan Cahaya | – | – | mentah |
+| 7 | Bermain dengan Cahaya | `bab-07-bermain-dengan-cahaya/` | ipas-3-6, ipas-4-1 | review-guru |
 | 8 | Ramai karena Bunyi | – | – | mentah |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian IPAS kelas 5).
