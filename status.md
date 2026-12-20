@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pendidikan-agama-katolik | 1 | Aku Diciptakan sebagai Perempuan atau Laki-laki | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-katolik/bab-01-aku-diciptakan-sebagai-perempuan-atau-laki-laki/ |
+| 5 | pendidikan-agama-katolik | 2 | Tokoh-Tokoh Khusus Perjanjian Lama | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-katolik/bab-02-tokoh-tokoh-khusus-perjanjian-lama/ |
