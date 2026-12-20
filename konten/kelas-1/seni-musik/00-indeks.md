@@ -10,5 +10,5 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Bermain dan Bernyanyi | `musik-1-1` | `bab-01-bermain-dan-bernyanyi/` | 34-62 | Mengalami | – | review-guru |
 | 2 | Tepuk Tangan dan Entakkan Kakimu | `musik-1-2` | `bab-02-tepuk-tangan-dan-entakkan-kakimu/` | 64-98 | Mengalami; Berpikir dan Bekerja Artistik | – | review-guru |
-| 3 | Dengarkan dan Bunyikan | `musik-1-3` | – | 100-138 | Mengalami; Berpikir dan Bekerja Artistik | – | mentah |
+| 3 | Dengarkan dan Bunyikan | `musik-1-3` | `bab-03-dengarkan-dan-bunyikan/` | 100-138 | Mengalami; Berpikir dan Bekerja Artistik | `musik-1-1`, `musik-1-2` | review-guru |
 | 4 | Mari Bermain Musik | `musik-1-4` | – | 140-169 | Mengalami; Merefleksikan; Menciptakan; Berdampak | – | mentah |

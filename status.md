@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | seni-musik | 1 | Bermain dan Bernyanyi | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-01-bermain-dan-bernyanyi/` |
 | 1 | seni-musik | 2 | Tepuk Tangan dan Entakkan Kakimu | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-02-tepuk-tangan-dan-entakkan-kakimu/` |
+| 1 | seni-musik | 3 | Dengarkan dan Bunyikan | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-03-dengarkan-dan-bunyikan/` |
