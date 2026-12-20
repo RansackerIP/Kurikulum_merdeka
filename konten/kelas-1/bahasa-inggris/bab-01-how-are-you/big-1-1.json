@@ -1,0 +1,901 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-1-1",
+    "kelas": 1,
+    "mapel": "big",
+    "nomor": 1,
+    "judul": "How are you?",
+    "konsep": "sapaan bahasa Inggris pagi, siang, malam, berpamitan, dan menanyakan kabar",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu menyebutkan sapaan kepada teman-teman, orang tua, dan guru menggunakan bahasa tubuh yang baik dengan ramah dan tepat.",
+      "Children are able to greet their friends in a friendly manner.",
+      "Children are able to greet parents and teachers politely."
+    ],
+    "sumber": "My Next Words Grade I, Teacher's Book (2021) hlm. 1-10; Student's Book hlm. 1-22",
+    "catatan": "Unit 1 buku My Next Words. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi; guru Miss Rahma (Bu Rahma), Miss Nina, Mr. Togar (Pak Togar). Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "good morning",
+      "arti": "Sapaan pagi hari."
+    },
+    {
+      "kata": "good afternoon",
+      "arti": "Sapaan siang sampai sore hari."
+    },
+    {
+      "kata": "good evening",
+      "arti": "Sapaan malam hari."
+    },
+    {
+      "kata": "goodbye",
+      "arti": "Ucapan saat berpisah."
+    },
+    {
+      "kata": "How are you?",
+      "arti": "Apa kabar?"
+    },
+    {
+      "kata": "I am fine",
+      "arti": "Aku baik."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "evening-pagi",
+      "anggapan": "Good evening dipakai saat pagi hari.",
+      "pelurusan": "Pagi hari kita bilang Good morning. Good evening untuk malam."
+    },
+    {
+      "id": "goodbye-bertemu",
+      "anggapan": "Goodbye diucapkan saat baru bertemu.",
+      "pelurusan": "Goodbye diucapkan saat berpisah. Saat bertemu, kita bilang Hello."
+    }
+  ],
+  "materi": [
+    {
+      "id": "sapaan-waktu",
+      "judul": "Good morning, good afternoon, good evening",
+      "penjelasan": [
+        "Ayo lihat gambar. Ada Cici dan Aisyah.",
+        "Pagi hari, kita bilang Good morning.",
+        "Siang hari, kita bilang Good afternoon.",
+        "Malam hari, kita bilang Good evening.",
+        "Saat berpisah, kita bilang Goodbye.",
+        "Ucapkan sambil tersenyum dan melambai."
+      ],
+      "contoh": [
+        "Good morning, Aisyah.",
+        "Good afternoon, Cici.",
+        "Goodbye, Cici."
+      ],
+      "ideInteraksi": "Anak mengetuk panel matahari terbit, matahari penuh, atau bulan. Kak Tata mengucapkan sapaannya, anak menirukan.",
+      "gambar": [
+        "Cici dan Aisyah berolahraga di halaman sekolah pagi hari.",
+        "Panel langit pagi, siang, malam, dan tangan melambai."
+      ]
+    },
+    {
+      "id": "apa-kabar",
+      "judul": "How are you?",
+      "penjelasan": [
+        "Kita juga bisa bertanya kabar.",
+        "Cici bertanya: Hi, Aisyah. How are you?",
+        "Artinya: Apa kabar?",
+        "Aisyah menjawab: I am fine.",
+        "Kita juga bisa menjawab: I am ok, atau I am good."
+      ],
+      "contoh": [
+        "How are you, Made?",
+        "Oh, I am good, Cici."
+      ],
+      "ideInteraksi": "Anak mengetuk Cici untuk mendengar pertanyaan, lalu memilih jawaban Aisyah. Anak menekan tombol rekam dan menjawab sendiri.",
+      "gambar": [
+        "Cici dan Aisyah bertemu di jalan, gelembung kata How are you? dan I am fine."
+      ]
+    },
+    {
+      "id": "menyapa-teman",
+      "judul": "Menyapa teman sekelas",
+      "penjelasan": [
+        "Cici masuk kelas. Ia menyapa: Hello, friends. Good morning.",
+        "Teman-teman menjawab: Good morning.",
+        "Ayo berkeliling dan sapa temanmu.",
+        "Kita juga bisa bermain lempar bola sambil menyapa.",
+        "Lempar bola sambil bilang Good morning.",
+        "Teman yang menangkap menjawab Good morning."
+      ],
+      "contoh": [
+        "Hello, friends.",
+        "Good morning, Made."
+      ],
+      "ideInteraksi": "Permainan lempar bola: bola melayang ke tokoh, anak memilih sapaan yang diucapkan tokoh itu.",
+      "gambar": [
+        "Cici menyapa teman di kelas, ada papan tulis dan bendera.",
+        "Anak-anak bermain lempar bola di taman."
+      ]
+    },
+    {
+      "id": "menyapa-guru",
+      "judul": "Menyapa guru",
+      "penjelasan": [
+        "Kepada guru, kita menyapa dengan sopan.",
+        "Kepada guru perempuan, sebut Miss atau Ma'am.",
+        "Kepada guru laki-laki, sebut Sir.",
+        "Good morning, Miss Rahma.",
+        "Good afternoon, Miss Nina.",
+        "Good morning, Sir."
+      ],
+      "contoh": [
+        "Good morning, Ma'am.",
+        "Good afternoon, Miss Nina."
+      ],
+      "ideInteraksi": "Anak bertemu guru di gerbang sekolah. Anak memilih sapaan yang sopan, lalu guru membalas.",
+      "gambar": [
+        "Cici dan Made menyapa Miss Rahma di halaman sekolah pagi hari.",
+        "Dua anak menyapa Miss Nina di gerbang SD siang hari."
+      ]
+    },
+    {
+      "id": "guru-olahraga",
+      "judul": "Cerita Pak Togar",
+      "penjelasan": [
+        "Rabu pagi, ada pelajaran olahraga.",
+        "Bu Rahma datang bersama Pak Togar.",
+        "Bu Rahma menyapa: Good morning, children.",
+        "Anak-anak menjawab: Good morning.",
+        "Pak Togar adalah guru olahraga.",
+        "Pak Togar mengajak ke halaman. Let's have sport!"
+      ],
+      "contoh": [
+        "Morning, children.",
+        "Morning, Pak."
+      ],
+      "ideInteraksi": "Cerita dibacakan per adegan. Di tiap adegan anak mengetuk tokoh yang sedang menyapa.",
+      "gambar": [
+        "Bu Rahma dan Pak Togar berpeluit masuk kelas; anak-anak duduk."
+      ]
+    },
+    {
+      "id": "pamit-orang-tua",
+      "judul": "Aisyah pamit ke sekolah",
+      "penjelasan": [
+        "Senin pagi, Aisyah mau berangkat sekolah.",
+        "Aisyah menyapa ibu: Good morning, Mom.",
+        "Ibu menjawab: Good morning, Aisyah.",
+        "Lalu Aisyah pamit kepada ayah: Goodbye, Dad.",
+        "Ayah menjawab: Goodbye."
+      ],
+      "contoh": [
+        "Good morning, Mom.",
+        "Goodbye, Dad."
+      ],
+      "ideInteraksi": "Anak menyeret Aisyah ke ibu, lalu ke ayah. Anak memilih sapaan yang tepat di tiap tempat.",
+      "gambar": [
+        "Aisyah menyapa ibu di depan rumah.",
+        "Aisyah melambai kepada ayah sambil berkata Goodbye, Dad."
+      ]
+    },
+    {
+      "id": "pilih-sapaan",
+      "judul": "Sapaan yang tepat",
+      "penjelasan": [
+        "Lihat gambarnya dulu. Pagi, siang, atau malam?",
+        "Ada matahari terbit? Itu pagi. Good morning.",
+        "Matahari tinggi? Itu siang. Good afternoon.",
+        "Ada bulan dan bintang? Itu malam. Good evening.",
+        "Mau tidur malam hari? Kita bilang Good night."
+      ],
+      "ideInteraksi": "Anak memberi tanda centang pada gambar yang sesuai dengan sapaannya.",
+      "gambar": [
+        "Empat gambar: taman pagi, malam berbulan, rumah siang hari, anak tidur di kamar."
+      ]
+    },
+    {
+      "id": "tulis-dan-lagu",
+      "judul": "Menulis sapaan dan bernyanyi",
+      "penjelasan": [
+        "Ayo lengkapi huruf yang hilang.",
+        "G, o, o, d. Good. M, o, r, n, i, n, g. Morning.",
+        "Lalu tebalkan tulisan Good morning dan Goodbye.",
+        "Sekarang kita bernyanyi Good Morning.",
+        "Good morning, good morning. Oh, bright sunshine."
+      ],
+      "contoh": [
+        "Good morning.",
+        "Good afternoon.",
+        "Good evening.",
+        "Goodbye."
+      ],
+      "ideInteraksi": "Anak menelusuri tulisan sapaan bergaris putus dengan jari. Huruf yang hilang dipilih dari kartu huruf.",
+      "gambar": [
+        "Tulisan sapaan bergaris putus untuk ditebalkan.",
+        "Matahari bersinar dengan not lagu."
+      ]
+    }
+  ],
+  "ideGame": "Lempar bola sapaan: bola dilempar ke tokoh di layar, lalu anak memilih sapaan yang sesuai dengan waktu di latar (pagi, siang, malam).",
+  "latihan": {
+    "saran": {
+      "baik": "Biasakan menyapa Good morning kepada keluarga setiap pagi, dan Goodbye saat berangkat sekolah.",
+      "belum-konsisten": "Tanyakan How are you? kepada anak sepulang sekolah. Bantu ia menjawab I am fine.",
+      "perlu-didampingi": "Tunjuk langit pagi dan malam bersama anak. Ucapkan Good morning atau Good evening bersama-sama."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal sapaan sesuai waktu dan menjawab How are you",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Sapaan sesuai waktu",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Pagi hari. Apa sapaannya?",
+                "gambar": "Cici dan Aisyah berolahraga. Setengah matahari muncul di balik bukit. Langit pagi cerah.",
+                "pilihan": [
+                  {
+                    "id": "good-morning",
+                    "label": "Good morning"
+                  },
+                  {
+                    "id": "good-afternoon",
+                    "label": "Good afternoon"
+                  },
+                  {
+                    "id": "good-evening",
+                    "label": "Good evening"
+                  }
+                ],
+                "kunci": "good-morning",
+                "petunjuk": "Lihat mataharinya. Baru terbit, kan?",
+                "alasan": "Matahari baru terbit. Itu pagi. Jadi, Good morning."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Siang hari. Apa sapaannya?",
+                "gambar": "Anak-anak pulang sekolah. Matahari bulat penuh dan terik di atas sekolah.",
+                "pilihan": [
+                  {
+                    "id": "good-evening",
+                    "label": "Good evening"
+                  },
+                  {
+                    "id": "good-morning",
+                    "label": "Good morning"
+                  },
+                  {
+                    "id": "good-afternoon",
+                    "label": "Good afternoon"
+                  }
+                ],
+                "kunci": "good-afternoon",
+                "petunjuk": "Matahari sudah tinggi. Itu siang.",
+                "alasan": "Matahari tinggi dan terik. Itu siang. Jadi, Good afternoon."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Malam hari. Apa sapaannya?",
+                "gambar": "Keluarga di teras rumah. Langit gelap, ada bulan sabit dan bintang. Jam menunjuk pukul 7.",
+                "pilihan": [
+                  {
+                    "id": "good-evening",
+                    "label": "Good evening"
+                  },
+                  {
+                    "id": "good-morning",
+                    "label": "Good morning"
+                  },
+                  {
+                    "id": "good-afternoon",
+                    "label": "Good afternoon"
+                  }
+                ],
+                "kunci": "good-evening",
+                "petunjuk": "Lihat bulannya. Hari sudah gelap.",
+                "alasan": "Ada bulan dan bintang. Itu malam. Jadi, Good evening."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Ucapan saat berpisah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Cici pulang. Apa yang diucapkan?",
+                "gambar": "Cici melambai pulang, temannya melambai di depan rumah.",
+                "pilihan": [
+                  {
+                    "id": "how-are-you",
+                    "label": "How are you?"
+                  },
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye"
+                  },
+                  {
+                    "id": "good-morning",
+                    "label": "Good morning"
+                  }
+                ],
+                "kunci": "goodbye",
+                "petunjuk": "Cici pergi sambil melambai.",
+                "alasan": "Saat berpisah, kita bilang Goodbye."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Aisyah pamit kepada ayah. Apa ucapannya?",
+                "gambar": "Aisyah berseragam melambai kepada ayah di depan rumah.",
+                "pilihan": [
+                  {
+                    "id": "good-evening-dad",
+                    "label": "Good evening, Dad."
+                  },
+                  {
+                    "id": "i-am-fine-dad",
+                    "label": "I am fine, Dad."
+                  },
+                  {
+                    "id": "goodbye-dad",
+                    "label": "Goodbye, Dad."
+                  }
+                ],
+                "kunci": "goodbye-dad",
+                "petunjuk": "Aisyah mau berangkat sekolah.",
+                "alasan": "Aisyah berpisah dengan ayah. Jadi, Goodbye, Dad."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Pelajaran selesai. Apa ucapanmu kepada guru?",
+                "gambar": "Anak-anak melambai kepada guru perempuan di pintu kelas.",
+                "pilihan": [
+                  {
+                    "id": "goodbye-miss",
+                    "label": "Goodbye, Miss."
+                  },
+                  {
+                    "id": "good-morning-miss",
+                    "label": "Good morning, Miss."
+                  },
+                  {
+                    "id": "hello-miss",
+                    "label": "Hello, Miss."
+                  }
+                ],
+                "kunci": "goodbye-miss",
+                "petunjuk": "Kamu mau pulang. Kamu berpisah dengan guru.",
+                "alasan": "Saat pulang, kita berpisah. Jadi, Goodbye, Miss."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menjawab How are you",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Cici bertanya, How are you? Apa jawaban Aisyah?",
+                "gambar": "Cici dan Aisyah bertemu di jalan.",
+                "pilihan": [
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye."
+                  },
+                  {
+                    "id": "good-evening",
+                    "label": "Good evening."
+                  },
+                  {
+                    "id": "i-am-fine",
+                    "label": "I am fine."
+                  }
+                ],
+                "kunci": "i-am-fine",
+                "petunjuk": "How are you artinya apa kabar.",
+                "alasan": "How are you dijawab dengan kabar kita. I am fine artinya aku baik."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Cici bertanya, How are you, Made? Apa jawaban Made?",
+                "gambar": "Cici dan Made di kelas.",
+                "pilihan": [
+                  {
+                    "id": "oh-i-am-good",
+                    "label": "Oh, I am good."
+                  },
+                  {
+                    "id": "good-afternoon",
+                    "label": "Good afternoon."
+                  },
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye."
+                  }
+                ],
+                "kunci": "oh-i-am-good",
+                "petunjuk": "Cici menanyakan kabar Made.",
+                "alasan": "Made menjawab kabarnya. I am good artinya aku baik."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Guru bertanya, How are you? Apa jawabanmu?",
+                "gambar": "Guru perempuan tersenyum bertanya kepada anak.",
+                "pilihan": [
+                  {
+                    "id": "good-night",
+                    "label": "Good night."
+                  },
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye."
+                  },
+                  {
+                    "id": "i-am-ok",
+                    "label": "I am ok."
+                  }
+                ],
+                "kunci": "i-am-ok",
+                "petunjuk": "Jawab dengan kabarmu.",
+                "alasan": "I am ok artinya aku baik-baik saja."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menyapa guru dan orang tua dengan sopan; mencocokkan sapaan dengan gambar",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menyapa guru dengan sopan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Pagi hari bertemu Miss Rahma. Apa sapaanmu?",
+                "gambar": "Cici dan Made menyapa Miss Rahma di halaman sekolah. Setengah matahari muncul di balik bukit. Langit pagi cerah.",
+                "pilihan": [
+                  {
+                    "id": "goodbye-miss-rahma",
+                    "label": "Goodbye, Miss Rahma."
+                  },
+                  {
+                    "id": "good-morning-miss-rahma",
+                    "label": "Good morning, Miss Rahma."
+                  },
+                  {
+                    "id": "good-evening-miss-rahma",
+                    "label": "Good evening, Miss Rahma."
+                  }
+                ],
+                "kunci": "good-morning-miss-rahma",
+                "petunjuk": "Ini pagi hari. Kamu baru bertemu.",
+                "alasan": "Pagi hari dan baru bertemu. Jadi, Good morning, Miss Rahma."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Siang hari bertemu Miss Nina. Apa sapaanmu?",
+                "gambar": "Dua anak menyapa Miss Nina di gerbang SD. Matahari bulat penuh dan terik di atas sekolah.",
+                "pilihan": [
+                  {
+                    "id": "good-morning-miss-nina",
+                    "label": "Good morning, Miss Nina."
+                  },
+                  {
+                    "id": "goodbye-miss-nina",
+                    "label": "Goodbye, Miss Nina."
+                  },
+                  {
+                    "id": "good-afternoon-miss-nina",
+                    "label": "Good afternoon, Miss Nina."
+                  }
+                ],
+                "kunci": "good-afternoon-miss-nina",
+                "petunjuk": "Matahari sudah tinggi. Itu siang.",
+                "alasan": "Siang hari dan baru bertemu. Jadi, Good afternoon, Miss Nina."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pagi hari bertemu guru laki-laki. Apa sapaanmu?",
+                "gambar": "Made menyapa Pak Togar di kelas pagi hari.",
+                "pilihan": [
+                  {
+                    "id": "goodbye-sir",
+                    "label": "Goodbye, Sir."
+                  },
+                  {
+                    "id": "good-morning-sir",
+                    "label": "Good morning, Sir."
+                  },
+                  {
+                    "id": "good-evening-sir",
+                    "label": "Good evening, Sir."
+                  }
+                ],
+                "kunci": "good-morning-sir",
+                "petunjuk": "Guru laki-laki dipanggil Sir.",
+                "alasan": "Pagi hari kita bilang Good morning. Guru laki-laki dipanggil Sir."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menyapa orang tua",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pagi hari Aisyah bertemu ibu. Apa sapaannya?",
+                "gambar": "Aisyah berseragam menyapa ibu di depan rumah pagi hari.",
+                "pilihan": [
+                  {
+                    "id": "good-evening-mom",
+                    "label": "Good evening, Mom."
+                  },
+                  {
+                    "id": "goodbye-mom",
+                    "label": "Goodbye, Mom."
+                  },
+                  {
+                    "id": "good-morning-mom",
+                    "label": "Good morning, Mom."
+                  }
+                ],
+                "kunci": "good-morning-mom",
+                "petunjuk": "Ini pagi. Aisyah baru bertemu ibu.",
+                "alasan": "Pagi hari dan baru bertemu. Jadi, Good morning, Mom."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Malam hari ayah pulang kerja. Apa sapaanmu?",
+                "gambar": "Ayah pulang kerja, langit gelap berbulan, anak menyambut di pintu.",
+                "pilihan": [
+                  {
+                    "id": "good-evening-dad",
+                    "label": "Good evening, Dad."
+                  },
+                  {
+                    "id": "good-morning-dad",
+                    "label": "Good morning, Dad."
+                  },
+                  {
+                    "id": "goodbye-dad",
+                    "label": "Goodbye, Dad."
+                  }
+                ],
+                "kunci": "good-evening-dad",
+                "petunjuk": "Lihat langitnya. Sudah gelap.",
+                "alasan": "Malam hari kita bilang Good evening."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Siang hari ibu menjemput. Apa sapaanmu?",
+                "gambar": "Ibu menjemput anak di gerbang sekolah siang hari.",
+                "pilihan": [
+                  {
+                    "id": "goodbye-mom",
+                    "label": "Goodbye, Mom."
+                  },
+                  {
+                    "id": "good-afternoon-mom",
+                    "label": "Good afternoon, Mom."
+                  },
+                  {
+                    "id": "good-evening-mom",
+                    "label": "Good evening, Mom."
+                  }
+                ],
+                "kunci": "good-afternoon-mom",
+                "petunjuk": "Matahari masih tinggi. Itu siang.",
+                "alasan": "Siang hari kita bilang Good afternoon."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Gambar dan sapaannya",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sapaan dengan gambarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Good morning",
+                    "gambarKiri": "Teks Good morning",
+                    "kanan": "Matahari terbit",
+                    "gambarKanan": "Setengah matahari di balik bukit"
+                  },
+                  {
+                    "kiri": "Good afternoon",
+                    "gambarKiri": "Teks Good afternoon",
+                    "kanan": "Matahari tinggi",
+                    "gambarKanan": "Matahari bulat penuh"
+                  },
+                  {
+                    "kiri": "Good evening",
+                    "gambarKiri": "Teks Good evening",
+                    "kanan": "Bulan dan bintang",
+                    "gambarKanan": "Bulan sabit dan bintang"
+                  }
+                ],
+                "petunjuk": "Ingat. Pagi, siang, lalu malam.",
+                "alasan": "Pagi Good morning. Siang Good afternoon. Malam Good evening."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan sapaannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Taman pagi",
+                    "gambarKiri": "Taman dengan matahari terbit",
+                    "kanan": "Good morning"
+                  },
+                  {
+                    "kiri": "Taman malam",
+                    "gambarKiri": "Taman gelap dengan bulan sabit",
+                    "kanan": "Good evening"
+                  },
+                  {
+                    "kiri": "Rumah siang",
+                    "gambarKiri": "Rumah dengan matahari tinggi",
+                    "kanan": "Good afternoon"
+                  }
+                ],
+                "petunjuk": "Lihat langit di tiap gambar.",
+                "alasan": "Matahari terbit itu pagi. Matahari tinggi itu siang. Bulan itu malam."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ucapan dengan gambarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Good morning",
+                    "kanan": "Baru bertemu pagi",
+                    "gambarKanan": "Anak menyapa guru pagi hari"
+                  },
+                  {
+                    "kiri": "Goodbye",
+                    "kanan": "Berpisah",
+                    "gambarKanan": "Anak melambai sambil pergi"
+                  },
+                  {
+                    "kiri": "Good evening",
+                    "kanan": "Malam hari",
+                    "gambarKanan": "Keluarga di teras rumah malam hari"
+                  }
+                ],
+                "petunjuk": "Bertemu atau berpisah? Pagi atau malam?",
+                "alasan": "Bertemu pagi Good morning. Berpisah Goodbye. Malam Good evening."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menulis sapaan, menyusun kalimat, dan memahami cerita",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Melengkapi huruf sapaan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? Go_d morning",
+                "kutipan": "Go_d morning",
+                "pilihan": [
+                  {
+                    "id": "o",
+                    "label": "o"
+                  },
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "e",
+                    "label": "e"
+                  }
+                ],
+                "kunci": "o",
+                "petunjuk": "Good punya dua huruf o.",
+                "alasan": "Good ditulis G, o, o, d."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? Good aft_rnoon",
+                "kutipan": "Good aft_rnoon",
+                "pilihan": [
+                  {
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "id": "o",
+                    "label": "o"
+                  },
+                  {
+                    "id": "i",
+                    "label": "i"
+                  }
+                ],
+                "kunci": "e",
+                "petunjuk": "Ucapkan pelan. After, noon.",
+                "alasan": "Afternoon ditulis a, f, t, e, r, n, o, o, n."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? Goodb_e",
+                "kutipan": "Goodb_e",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "y",
+                    "label": "y"
+                  },
+                  {
+                    "id": "i",
+                    "label": "i"
+                  }
+                ],
+                "kunci": "y",
+                "petunjuk": "Goodbye diakhiri b, y, e.",
+                "alasan": "Goodbye ditulis G, o, o, d, b, y, e."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun kalimat sapaan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "How",
+                  "are",
+                  "you?"
+                ],
+                "petunjuk": "Kalimat tanya diakhiri tanda tanya.",
+                "alasan": "Kalimatnya: How are you?"
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "I",
+                  "am",
+                  "fine."
+                ],
+                "petunjuk": "Mulai dengan I.",
+                "alasan": "Kalimatnya: I am fine."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Good",
+                  "morning,",
+                  "Cici."
+                ],
+                "petunjuk": "Mulai dengan Good.",
+                "alasan": "Kalimatnya: Good morning, Cici."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Memahami cerita sapaan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Siapa guru olahraga?",
+                "cerita": "Rabu pagi, Bu Rahma datang. Ia bersama Pak Togar. Bu Rahma bilang: This is Pak Togar, your sport teacher.",
+                "pilihan": [
+                  {
+                    "id": "pak-togar",
+                    "label": "Pak Togar"
+                  },
+                  {
+                    "id": "pak-hasan",
+                    "label": "Pak Hasan"
+                  },
+                  {
+                    "id": "bu-rahma",
+                    "label": "Bu Rahma"
+                  }
+                ],
+                "kunci": "pak-togar",
+                "petunjuk": "Dengar lagi cerita Bu Rahma.",
+                "alasan": "Bu Rahma bilang, This is Pak Togar, your sport teacher."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kepada siapa Aisyah bilang Goodbye?",
+                "cerita": "Senin pagi Aisyah mau sekolah. Ia bilang: Good morning, Mom. Lalu ia bilang: Goodbye, Dad.",
+                "pilihan": [
+                  {
+                    "id": "dad",
+                    "label": "Dad"
+                  },
+                  {
+                    "id": "mom",
+                    "label": "Mom"
+                  },
+                  {
+                    "id": "cici",
+                    "label": "Cici"
+                  }
+                ],
+                "kunci": "dad",
+                "petunjuk": "Dengar lagi akhir ceritanya.",
+                "alasan": "Aisyah bilang Goodbye, Dad. Dad artinya ayah."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kapan anak-anak menyapa Pak Togar?",
+                "cerita": "Pak Togar bilang: Morning, children. Anak-anak menjawab: Morning, Pak.",
+                "pilihan": [
+                  {
+                    "id": "pagi-hari",
+                    "label": "Pagi hari"
+                  },
+                  {
+                    "id": "siang-hari",
+                    "label": "Siang hari"
+                  },
+                  {
+                    "id": "malam-hari",
+                    "label": "Malam hari"
+                  }
+                ],
+                "kunci": "pagi-hari",
+                "petunjuk": "Anak-anak bilang Morning, Pak.",
+                "alasan": "Morning berarti pagi. Jadi, mereka bertemu pagi hari."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pagi hari kita bilang Good morning.",
+    "Siang hari kita bilang Good afternoon. Malam hari Good evening.",
+    "Saat berpisah kita bilang Goodbye.",
+    "How are you? dijawab I am fine."
+  ]
+}

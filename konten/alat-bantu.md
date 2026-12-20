@@ -4,6 +4,7 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
-| – | – | – | – | – | – |
+| `alat-tokoh-my-next-words` | Tokoh buku My Next Words: Made, Joshua, Cici, Aisyah, kucing Kimi, dan guru (Miss Rahma, Miss Nina, Pak Togar) | Bahasa Inggris kelas 1 (tokoh yang sama dipakai di seri My Next Words kelas lain) | Made dan Joshua anak laki-laki, Cici dan Aisyah (berjilbab) anak perempuan, berseragam SD merah putih; Kimi kucing oranye. Pose dasar: berdiri, melambai, menunjuk, memegang benda, berbicara dengan gelembung kata. Diketuk: tokoh menyebut kalimat Inggrisnya (rekaman penutur). | big-1-1 dst. | BS hlm. ix, 2-17 |
+| `alat-tabel-survei` | Tabel survei centang | Bahasa Inggris kelas 1 | Tabel dua sampai empat kolom (ungkapan/benda, nama teman, centang atau Yes/No). Anak "bertanya" ke tokoh di layar, tokoh menjawab dengan rekaman, anak mengetuk sel untuk mencentang. Isi kolom diganti per unit. | big-1-1, big-1-3, big-1-4, big-1-5, big-1-8, big-1-13 | BS hlm. 13, 15, 31, 38, 49, 74, 122, 124 |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
