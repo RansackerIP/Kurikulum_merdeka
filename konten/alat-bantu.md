@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Bahasa Indonesia kelas 5
 
-Alat baru dari Bahasa Indonesia kelas 5. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-jurnal-membaca`, `alat-kamus-mini`, `alat-kartu-imbuhan-me`, `alat-palet-warna`.
+Alat baru dari Bahasa Indonesia kelas 5. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-jurnal-membaca`, `alat-kamus-mini`, `alat-kartu-imbuhan-me`, `alat-palet-warna`, `alat-rambu-larangan`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
@@ -25,3 +25,6 @@ Alat baru dari Bahasa Indonesia kelas 5. Alat yang dipakai ulang dari mapel atau
 | `alat-meja-prosedur` | Meja kerja prosedur | Bahasa Indonesia kelas 5 | Meja kerja dengan alat dan bahan (spidol, gunting, selotip, plastik tebal, dll.). Anak menyeret alat sesuai urutan langkah; hasil kerja terbentuk bertahap. Dipakai untuk teks prosedur dan alur kerja. | bin-5-4 | BS hlm. 68, 76; BG hlm. 103-104, 107-108 |
 | `alat-denah-lapak` | Denah lapangan dan lapak | Bahasa Indonesia kelas 5 | Denah lapangan dengan penonton, lapak pedagang, dan pohon. Lapak bisa dipindah dan ditata (payung, tanda, pajangan); jumlah pembeli berubah sesuai letak dan tampilan lapak. | bin-5-4 | BS hlm. 77-81; BG hlm. 104 |
 | `alat-rancangan-wirausaha` | Formulir rancangan wirausaha | Bahasa Indonesia kelas 5 | Formulir kelompok: nama anggota, hobi, kegiatan wirausaha yang mungkin, jenis kegiatan terpilih, dan pembagian kerja. Hasilnya menjadi lapak di pasar kecil kelas. | bin-5-4 | BS hlm. 85-87; BG hlm. 105-106 |
+| `alat-penulisan-angka` | Pemeriksa angka dan bilangan | Bahasa Indonesia kelas 5 | Paragraf berisi bilangan yang bisa diketuk. Anak memilih bentuk huruf atau angka; aturan yang berlaku muncul (jam memakai titik, satu-dua kata ditulis huruf, bilangan berkoma dan tahun ditulis angka, apostrof untuk tahun). | bin-5-5 | BS hlm. 98-100; BG hlm. 119-120, 126 |
+| `alat-rantai-sebab-akibat` | Rantai sebab akibat | Bahasa Indonesia kelas 5 | Kartu sebab (kiri) disambungkan ke kartu akibat (kanan) dengan garis; rantai yang tepat menyala dan memutar adegan cerita berikutnya. Bisa dipakai untuk cerita atau artikel apa pun. | bin-5-5 | BS hlm. 106; BG hlm. 121, 128 |
+| `alat-pemeriksa-kapital` | Pemeriksa huruf kapital | Bahasa Indonesia kelas 5 | Paragraf huruf kecil; anak mengetuk huruf yang seharusnya kapital. Huruf berubah besar dan alasan aturannya muncul (awal kalimat, nama orang, nama daerah, nama khusus hewan, awal kalimat langsung). | bin-5-5 | BS hlm. 107-108; BG hlm. 121, 128-129 |

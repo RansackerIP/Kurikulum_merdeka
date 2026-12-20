@@ -138,3 +138,4 @@ Status:
 | 5 | bahasa-indonesia | 2 | Buku Jendela Dunia | review-guru | 2026-12-20 | konten/kelas-5/bahasa-indonesia/bab-02-buku-jendela-dunia/ |
 | 5 | bahasa-indonesia | 3 | Ekspresi Diri Melalui Hobi | review-guru | 2026-12-20 | konten/kelas-5/bahasa-indonesia/bab-03-ekspresi-diri-melalui-hobi/ |
 | 5 | bahasa-indonesia | 4 | Belajar Berwirausaha | review-guru | 2026-12-20 | konten/kelas-5/bahasa-indonesia/bab-04-belajar-berwirausaha/ |
+| 5 | bahasa-indonesia | 5 | Cinta Indonesia | review-guru | 2026-12-20 | konten/kelas-5/bahasa-indonesia/bab-05-cinta-indonesia/ |
