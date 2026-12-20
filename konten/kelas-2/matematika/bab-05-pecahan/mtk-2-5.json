@@ -1,0 +1,1169 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-5",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 5,
+    "judul": "Pecahan",
+    "konsep": "pecahan setengah dari benda utuh dan dari kumpulan benda, serta seperempat dari benda utuh, dengan membagi menjadi bagian yang sama besar atau sama banyak",
+    "tujuan": [
+      "menunjukkan pecahan setengah dari benda utuh yang dibagi menjadi dua sama besar;",
+      "menamai pecahan setengah pada benda utuh yang dibagi menjadi dua sama besar;",
+      "menunjukkan pecahan setengah dari kumpulan benda yang dibagi menjadi dua sama banyak;",
+      "menamai pecahan setengah pada kumpulan benda yang dibagi menjadi dua sama banyak;",
+      "menunjukkan pecahan seperempat dari benda utuh yang dibagi menjadi empat sama besar;",
+      "menamai pecahan seperempat pada benda utuh yang dibagi menjadi empat sama besar."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 101-122; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 125-154.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 102. Buku memakai kata setengah dan seperempat tanpa lambang 1/2 dan 1/4, jadi berkas ini juga tidak memakai lambang. Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "pecahan",
+      "arti": "Bagian dari satu benda utuh atau dari kumpulan benda."
+    },
+    {
+      "kata": "utuh",
+      "arti": "Benda yang belum dipotong."
+    },
+    {
+      "kata": "sama besar",
+      "arti": "Potongannya tidak ada yang lebih besar atau lebih kecil."
+    },
+    {
+      "kata": "setengah",
+      "arti": "Satu dari dua bagian yang sama besar."
+    },
+    {
+      "kata": "sama banyak",
+      "arti": "Banyak benda di tiap kelompok sama."
+    },
+    {
+      "kata": "seperempat",
+      "arti": "Satu dari empat bagian yang sama besar."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "asal-dua-bagian",
+      "anggapan": "Benda yang dipotong dua sudah pasti setengah.",
+      "pelurusan": "Kedua potongan harus sama besar. Bila satu lebih besar, itu bukan setengah."
+    },
+    {
+      "id": "asal-empat-bagian",
+      "anggapan": "Benda yang dipotong empat sudah pasti seperempat.",
+      "pelurusan": "Keempat potongan harus sama besar."
+    },
+    {
+      "id": "setengah-kumpulan-satu",
+      "anggapan": "Setengah dari 6 ikan adalah 1 ikan.",
+      "pelurusan": "Bagi 6 ikan menjadi dua kelompok sama banyak. Tiap kelompok 3 ikan."
+    },
+    {
+      "id": "seperempat-lebih-besar",
+      "anggapan": "Seperempat lebih besar dari setengah karena angka empat lebih besar.",
+      "pelurusan": "Makin banyak potongan, makin kecil tiap potongan. Seperempat lebih kecil dari setengah."
+    }
+  ],
+  "materi": [
+    {
+      "id": "setengah-benda-utuh",
+      "judul": "Setengah dari benda utuh",
+      "penjelasan": [
+        "Kira ingin berbagi martabak manis dengan Tika.",
+        "Satu martabak utuh dipotong menjadi dua bagian.",
+        "Kedua bagian harus sama besar.",
+        "Setiap potongan bernilai setengah.",
+        "Bila tidak sama besar, itu bukan setengah."
+      ],
+      "contoh": [
+        "Satu martabak dibagi dua sama besar untuk dua anak."
+      ],
+      "ideInteraksi": "Anak menggeser garis potong di atas martabak; garis menempel di tengah dan kedua potongan dibandingkan dengan menumpuknya.",
+      "gambar": [
+        "Martabak manis bulat utuh, lalu dipotong menjadi dua bagian sama besar."
+      ]
+    },
+    {
+      "id": "setengah-di-sekitar",
+      "judul": "Setengah di sekitar kita",
+      "penjelasan": [
+        "Kita bisa menemukan setengah benda di sekitar.",
+        "Setengah semangka.",
+        "Setengah gelas air.",
+        "Setengah sendok gula.",
+        "Setengah kue bolu.",
+        "Cari contoh lain di rumahmu."
+      ],
+      "contoh": [
+        "Setengah buah apel."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di dapur; benda terbelah atau terisi sampai setengah, lalu Kak Tata menyebut namanya.",
+      "gambar": [
+        "Setengah semangka, setengah gelas air, setengah sendok gula, setengah lipatan kertas, setengah kue bolu."
+      ]
+    },
+    {
+      "id": "melipat-setengah",
+      "judul": "Melipat kertas menjadi setengah",
+      "penjelasan": [
+        "Ambil selembar kertas persegi.",
+        "Lipat menjadi dua bagian sama besar.",
+        "Satu lipatan adalah setengah kertas.",
+        "Ada beberapa cara melipat.",
+        "Bisa dilipat lurus atau dari sudut ke sudut.",
+        "Yang penting kedua bagian sama besar."
+      ],
+      "contoh": [
+        "Segi empat dipotong dua sama besar menunjukkan setengah."
+      ],
+      "ideInteraksi": "Anak mengetuk kertas origami untuk melipatnya dengan tiga cara; tiap lipatan yang sama besar diberi bayangan setengah.",
+      "gambar": [
+        "Kertas origami merah dilipat dua dengan tiga cara: tegak, mendatar, dan dari sudut ke sudut."
+      ]
+    },
+    {
+      "id": "setengah-kumpulan",
+      "judul": "Setengah dari kumpulan benda",
+      "penjelasan": [
+        "Malosi punya 4 kelereng.",
+        "Ia memberi setengahnya kepada Upe.",
+        "Ambil 2 kelereng: satu untuk Upe, satu untuk Malosi.",
+        "Ambil lagi 2 kelereng: dibagi lagi.",
+        "Masing-masing mendapat 2 kelereng.",
+        "Jadi, setengah dari 4 kelereng adalah 2 kelereng."
+      ],
+      "contoh": [
+        "Setengah dari 8 pensil adalah 4 pensil."
+      ],
+      "ideInteraksi": "Anak menyeret kelereng satu per satu bergantian ke Upe dan Malosi sampai habis, lalu menghitung bagian masing-masing.",
+      "gambar": [
+        "Malosi dan Upe bermain kelereng; 4 kelereng di tengah."
+      ]
+    },
+    {
+      "id": "setengah-sama-banyak",
+      "judul": "Sama banyak atau tidak?",
+      "penjelasan": [
+        "Halim punya 6 ikan di akuarium.",
+        "Ia memindahkan ikan ke dua tempat.",
+        "Tiap tempat berisi 3 ikan. Itu setengah.",
+        "Bila 4 ikan dan 2 ikan, itu bukan setengah.",
+        "Sebab kedua kelompok tidak sama banyak."
+      ],
+      "contoh": [
+        "10 pensil dibagi 5 dan 5. Itu setengah."
+      ],
+      "ideInteraksi": "Dua akuarium kecil berdampingan. Anak memindahkan ikan; timbangan di bawahnya seimbang bila sama banyak.",
+      "gambar": [
+        "Akuarium berisi 6 ikan, dua toples kecil di sampingnya."
+      ]
+    },
+    {
+      "id": "seperempat-benda-utuh",
+      "judul": "Seperempat dari benda utuh",
+      "penjelasan": [
+        "Kira punya satu martabak manis.",
+        "Ia ingin makan bersama Malosi, Upe, dan Tika.",
+        "Martabak dipotong menjadi empat bagian sama besar.",
+        "Setiap potongan bernilai seperempat.",
+        "Ada empat anak, masing-masing mendapat seperempat."
+      ],
+      "contoh": [
+        "Apel dipotong menjadi empat bagian sama besar."
+      ],
+      "ideInteraksi": "Anak menarik dua garis potong di atas martabak; bila keempat potongan sama besar, tiap tokoh menerima satu potongan.",
+      "gambar": [
+        "Martabak manis bulat dipotong empat sama besar, Kira, Malosi, Upe, Tika di sekeliling meja."
+      ]
+    },
+    {
+      "id": "melipat-seperempat",
+      "judul": "Melipat kertas menjadi seperempat",
+      "penjelasan": [
+        "Lipat kertas menjadi dua sama besar.",
+        "Lipat lagi menjadi dua sama besar.",
+        "Buka lipatannya. Ada empat bagian sama besar.",
+        "Satu bagian adalah seperempat kertas.",
+        "Satu gambar utuh, setengah, dan seperempat berbeda besarnya.",
+        "Seperempat lebih kecil dari setengah."
+      ],
+      "contoh": [
+        "Persegi dilipat dua kali menjadi empat persegi kecil."
+      ],
+      "ideInteraksi": "Anak melipat kertas dua kali; garis lipatan muncul saat dibuka, lalu anak mewarnai satu bagian.",
+      "gambar": [
+        "Kertas persegi dilipat dua kali lalu dibuka, tampak empat bagian sama besar.",
+        "Satu gambar utuh, setengah gambar, dan seperempat gambar berjajar."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membagi makanan di rumah sama besar, misalnya roti atau tempe, lalu menyebut setengah atau seperempat.",
+      "belum-konsisten": "Lipat kertas bekas bersama anak menjadi dua lalu empat bagian sama besar, kemudian warnai satu bagian.",
+      "perlu-didampingi": "Gunakan potongan kertas untuk menunjukkan setengah dan seperempat secara nyata. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: setengah dari benda utuh (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Memilih gambar setengah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menunjukkan setengah?",
+                "pilihan": [
+                  {
+                    "id": "dua-bagian-sama-besar",
+                    "label": "Dua bagian sama besar",
+                    "gambar": "Segi empat dipotong tegak tepat di tengah, satu bagian diwarnai"
+                  },
+                  {
+                    "id": "dua-bagian-tidak-sama",
+                    "label": "Dua bagian tidak sama",
+                    "gambar": "Segi empat dipotong dekat tepi, bagian kecil diwarnai"
+                  },
+                  {
+                    "id": "tiga-bagian",
+                    "label": "Tiga bagian",
+                    "gambar": "Segi empat dipotong menjadi tiga bagian, satu diwarnai"
+                  }
+                ],
+                "kunci": "dua-bagian-sama-besar",
+                "petunjuk": "Setengah berarti dua bagian sama besar.",
+                "alasan": "Segi empat dipotong menjadi dua bagian sama besar."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Martabak mana yang dipotong setengah?",
+                "pilihan": [
+                  {
+                    "id": "potongan-sama-besar",
+                    "label": "Potongan sama besar",
+                    "gambar": "Martabak bulat dipotong tepat di tengah"
+                  },
+                  {
+                    "id": "belum-dipotong",
+                    "label": "Belum dipotong",
+                    "gambar": "Martabak bulat utuh"
+                  },
+                  {
+                    "id": "potongan-besar-dan-kecil",
+                    "label": "Potongan besar dan kecil",
+                    "gambar": "Martabak bulat dipotong dekat tepi"
+                  }
+                ],
+                "kunci": "potongan-sama-besar",
+                "petunjuk": "Bandingkan besar kedua potongan.",
+                "alasan": "Martabak dipotong dua sama besar, jadi tiap potongan setengah."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Lingkaran mana yang diwarnai setengah?",
+                "pilihan": [
+                  {
+                    "id": "semua-diwarnai",
+                    "label": "Semua diwarnai",
+                    "gambar": "Lingkaran penuh diwarnai"
+                  },
+                  {
+                    "id": "separuh-diwarnai",
+                    "label": "Separuh diwarnai",
+                    "gambar": "Lingkaran dengan garis tengah, separuh diwarnai"
+                  },
+                  {
+                    "id": "sedikit-diwarnai",
+                    "label": "Sedikit diwarnai",
+                    "gambar": "Lingkaran dengan potongan kecil diwarnai"
+                  }
+                ],
+                "kunci": "separuh-diwarnai",
+                "petunjuk": "Cari yang diwarnai satu dari dua bagian sama besar.",
+                "alasan": "Lingkaran dibagi dua sama besar dan satu bagian diwarnai."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menamai potongan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Martabak dipotong dua sama besar. Satu potongan bernilai ...",
+                "pilihan": [
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  },
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Ada berapa potongan sama besar?",
+                "alasan": "Satu dari dua bagian sama besar adalah setengah."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kertas dilipat dua sama besar. Satu lipatan bernilai ...",
+                "pilihan": [
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Kertas terbagi menjadi berapa bagian?",
+                "alasan": "Dua bagian sama besar, tiap bagian setengah."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Kue bolu dipotong dua sama besar. Satu potong bernilai ...",
+                "pilihan": [
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Hitung banyak potongan yang sama besar.",
+                "alasan": "Satu dari dua potongan sama besar adalah setengah."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Setengah di sekitar kita",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Gelas berisi air sampai separuhnya. Itu disebut ...",
+                "gambar": "Gelas bening berisi air sampai tengah.",
+                "pilihan": [
+                  {
+                    "id": "gelas-kosong",
+                    "label": "Gelas kosong"
+                  },
+                  {
+                    "id": "setengah-gelas-air",
+                    "label": "Setengah gelas air"
+                  },
+                  {
+                    "id": "satu-gelas-air",
+                    "label": "Satu gelas air"
+                  }
+                ],
+                "kunci": "setengah-gelas-air",
+                "petunjuk": "Air hanya mengisi separuh gelas.",
+                "alasan": "Air mengisi setengah gelas."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Semangka dibelah dua sama besar. Satu belahan disebut ...",
+                "gambar": "Semangka dibelah dua sama besar.",
+                "pilihan": [
+                  {
+                    "id": "seperempat-semangka",
+                    "label": "Seperempat semangka"
+                  },
+                  {
+                    "id": "satu-semangka",
+                    "label": "Satu semangka"
+                  },
+                  {
+                    "id": "setengah-semangka",
+                    "label": "Setengah semangka"
+                  }
+                ],
+                "kunci": "setengah-semangka",
+                "petunjuk": "Semangka dibagi menjadi berapa bagian?",
+                "alasan": "Satu dari dua belahan sama besar adalah setengah semangka."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Sendok terisi gula sampai separuhnya. Itu disebut ...",
+                "gambar": "Sendok makan berisi gula sampai separuh.",
+                "pilihan": [
+                  {
+                    "id": "satu-sendok-gula",
+                    "label": "Satu sendok gula"
+                  },
+                  {
+                    "id": "setengah-sendok-gula",
+                    "label": "Setengah sendok gula"
+                  },
+                  {
+                    "id": "sendok-kosong",
+                    "label": "Sendok kosong"
+                  }
+                ],
+                "kunci": "setengah-sendok-gula",
+                "petunjuk": "Gula hanya mengisi separuh sendok.",
+                "alasan": "Gula mengisi setengah sendok."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Cara melipat setengah",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Kertas dilipat dua. Kapan hasilnya setengah?",
+                "pilihan": [
+                  {
+                    "id": "kedua-bagian-sama-besar",
+                    "label": "Kedua bagian sama besar"
+                  },
+                  {
+                    "id": "satu-bagian-lebih-besar",
+                    "label": "Satu bagian lebih besar"
+                  },
+                  {
+                    "id": "kertasnya-disobek",
+                    "label": "Kertasnya disobek"
+                  }
+                ],
+                "kunci": "kedua-bagian-sama-besar",
+                "petunjuk": "Ingat syarat setengah.",
+                "alasan": "Setengah bila kedua bagian sama besar."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Mana lipatan yang menghasilkan setengah?",
+                "pilihan": [
+                  {
+                    "id": "lipat-tepat-di-tengah",
+                    "label": "Lipat tepat di tengah",
+                    "gambar": "Kertas persegi dilipat tepat di tengah"
+                  },
+                  {
+                    "id": "lipat-dekat-tepi",
+                    "label": "Lipat dekat tepi",
+                    "gambar": "Kertas persegi dilipat dekat tepi"
+                  }
+                ],
+                "kunci": "lipat-tepat-di-tengah",
+                "petunjuk": "Lipatan harus membagi dua sama besar.",
+                "alasan": "Lipat tepat di tengah membuat dua bagian sama besar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: setengah dari kumpulan benda (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Setengah dari kumpulan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Malosi punya 4 kelereng. Setengahnya untuk Upe. Upe dapat berapa?",
+                "gambar": "4 kelereng warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Bagi 4 kelereng menjadi dua sama banyak.",
+                "alasan": "4 kelereng dibagi dua sama banyak, masing-masing 2."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa setengah dari 6 ikan?",
+                "gambar": "6 ikan di akuarium.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Bagi menjadi dua kelompok sama banyak.",
+                "alasan": "6 ikan dibagi dua, masing-masing 3."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Tika punya 8 pensil. Berapa setengahnya?",
+                "gambar": "8 pensil berwarna.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Bagi pensil satu-satu ke dua kelompok.",
+                "alasan": "8 pensil dibagi dua sama banyak, masing-masing 4."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Berapa setengah dari 10 sedotan?",
+                "gambar": "10 sedotan.",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Bagi bergantian ke dua kelompok.",
+                "alasan": "10 sedotan dibagi dua, masing-masing 5."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Setengah atau bukan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "6 ikan dibagi menjadi 4 dan 2. Apakah itu setengah?",
+                "pilihan": [
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "bukan-setengah",
+                    "label": "Bukan setengah"
+                  }
+                ],
+                "kunci": "bukan-setengah",
+                "petunjuk": "Apakah kedua kelompok sama banyak?",
+                "alasan": "4 dan 2 tidak sama banyak, jadi bukan setengah."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "6 ikan dibagi menjadi 3 dan 3. Apakah itu setengah?",
+                "pilihan": [
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "bukan-setengah",
+                    "label": "Bukan setengah"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Bandingkan banyak ikan di tiap kelompok.",
+                "alasan": "3 dan 3 sama banyak, jadi setengah."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "8 kelinci dibagi menjadi 5 dan 3. Apakah itu setengah?",
+                "pilihan": [
+                  {
+                    "id": "bukan-setengah",
+                    "label": "Bukan setengah"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  }
+                ],
+                "kunci": "bukan-setengah",
+                "petunjuk": "Apakah 5 sama dengan 3?",
+                "alasan": "5 dan 3 tidak sama banyak, jadi bukan setengah."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "8 ayam dibagi menjadi 4 dan 4. Apakah itu setengah?",
+                "pilihan": [
+                  {
+                    "id": "bukan-setengah",
+                    "label": "Bukan setengah"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Bandingkan kedua kelompok.",
+                "alasan": "4 dan 4 sama banyak, jadi setengah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Memilih kelompok setengah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menunjukkan setengah dari 6 kucing?",
+                "pilihan": [
+                  {
+                    "id": "3-dan-3",
+                    "label": "3 dan 3",
+                    "gambar": "Dua kelompok, masing-masing 3 kucing"
+                  },
+                  {
+                    "id": "5-dan-1",
+                    "label": "5 dan 1",
+                    "gambar": "Kelompok 5 kucing dan 1 kucing"
+                  },
+                  {
+                    "id": "4-dan-2",
+                    "label": "4 dan 2",
+                    "gambar": "Kelompok 4 kucing dan 2 kucing"
+                  }
+                ],
+                "kunci": "3-dan-3",
+                "petunjuk": "Cari dua kelompok yang sama banyak.",
+                "alasan": "6 kucing dibagi 3 dan 3."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menunjukkan setengah dari 8 anjing?",
+                "pilihan": [
+                  {
+                    "id": "4-dan-4",
+                    "label": "4 dan 4",
+                    "gambar": "Dua kelompok, masing-masing 4 anjing"
+                  },
+                  {
+                    "id": "5-dan-3",
+                    "label": "5 dan 3",
+                    "gambar": "Kelompok 5 anjing dan 3 anjing"
+                  },
+                  {
+                    "id": "6-dan-2",
+                    "label": "6 dan 2",
+                    "gambar": "Kelompok 6 anjing dan 2 anjing"
+                  }
+                ],
+                "kunci": "4-dan-4",
+                "petunjuk": "Kedua kelompok harus sama banyak.",
+                "alasan": "8 anjing dibagi 4 dan 4."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menunjukkan setengah dari 4 monyet?",
+                "pilihan": [
+                  {
+                    "id": "2-dan-2",
+                    "label": "2 dan 2",
+                    "gambar": "Dua kelompok, masing-masing 2 monyet"
+                  },
+                  {
+                    "id": "3-dan-1",
+                    "label": "3 dan 1",
+                    "gambar": "Kelompok 3 monyet dan 1 monyet"
+                  },
+                  {
+                    "id": "4-dan-0",
+                    "label": "4 dan 0",
+                    "gambar": "Satu kelompok 4 monyet"
+                  }
+                ],
+                "kunci": "2-dan-2",
+                "petunjuk": "Bagi satu-satu bergantian.",
+                "alasan": "4 monyet dibagi 2 dan 2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: seperempat dari benda utuh (TP 5, 6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Memilih gambar seperempat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menunjukkan seperempat?",
+                "pilihan": [
+                  {
+                    "id": "dua-bagian-satu-diwarnai",
+                    "label": "Dua bagian, satu diwarnai",
+                    "gambar": "Persegi dibagi dua sama besar, satu bagian diwarnai"
+                  },
+                  {
+                    "id": "empat-bagian-tidak-sama",
+                    "label": "Empat bagian tidak sama",
+                    "gambar": "Persegi dibagi empat tidak sama besar, satu bagian diwarnai"
+                  },
+                  {
+                    "id": "empat-bagian-sama-satu-diwarna",
+                    "label": "Empat bagian sama, satu diwarnai",
+                    "gambar": "Persegi dibagi empat sama besar, satu bagian diwarnai"
+                  }
+                ],
+                "kunci": "empat-bagian-sama-satu-diwarna",
+                "petunjuk": "Seperempat: satu dari empat bagian sama besar.",
+                "alasan": "Persegi dibagi empat sama besar dan satu bagian diwarnai."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Martabak mana yang dipotong seperempat-seperempat?",
+                "pilihan": [
+                  {
+                    "id": "empat-potong-beda-besar",
+                    "label": "Empat potong beda besar",
+                    "gambar": "Martabak bulat dipotong empat dengan besar berbeda"
+                  },
+                  {
+                    "id": "empat-potong-sama-besar",
+                    "label": "Empat potong sama besar",
+                    "gambar": "Martabak bulat dipotong empat sama besar"
+                  },
+                  {
+                    "id": "dua-potong-sama-besar",
+                    "label": "Dua potong sama besar",
+                    "gambar": "Martabak bulat dipotong dua sama besar"
+                  }
+                ],
+                "kunci": "empat-potong-sama-besar",
+                "petunjuk": "Hitung potongan dan bandingkan besarnya.",
+                "alasan": "Empat potongan sama besar, tiap potong seperempat."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Lingkaran mana yang diwarnai seperempat?",
+                "pilihan": [
+                  {
+                    "id": "satu-dari-empat-diwarnai",
+                    "label": "Satu dari empat diwarnai",
+                    "gambar": "Lingkaran dibagi empat sama besar, satu bagian diwarnai"
+                  },
+                  {
+                    "id": "satu-dari-dua-diwarnai",
+                    "label": "Satu dari dua diwarnai",
+                    "gambar": "Lingkaran dibagi dua, satu bagian diwarnai"
+                  },
+                  {
+                    "id": "semua-diwarnai",
+                    "label": "Semua diwarnai",
+                    "gambar": "Lingkaran penuh diwarnai"
+                  }
+                ],
+                "kunci": "satu-dari-empat-diwarnai",
+                "petunjuk": "Cari lingkaran dengan empat bagian sama besar.",
+                "alasan": "Lingkaran dibagi empat sama besar dan satu bagian diwarnai."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menamai potongan seperempat",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Martabak dibagi untuk Kira, Malosi, Upe, dan Tika sama besar. Tiap anak dapat ...",
+                "pilihan": [
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  }
+                ],
+                "kunci": "seperempat",
+                "petunjuk": "Martabak dibagi menjadi berapa bagian?",
+                "alasan": "Empat bagian sama besar, tiap anak dapat seperempat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Apel dipotong empat sama besar. Satu potong bernilai ...",
+                "pilihan": [
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  }
+                ],
+                "kunci": "seperempat",
+                "petunjuk": "Hitung potongan yang sama besar.",
+                "alasan": "Satu dari empat potongan sama besar adalah seperempat."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Kertas dilipat menjadi empat bagian sama besar. Satu bagian bernilai ...",
+                "pilihan": [
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  }
+                ],
+                "kunci": "seperempat",
+                "petunjuk": "Ada empat bagian sama besar.",
+                "alasan": "Satu dari empat bagian sama besar adalah seperempat."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Melipat menjadi seperempat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kertas dilipat dua, lalu dilipat dua lagi. Ada berapa bagian?",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Buka lipatannya dan hitung bagiannya.",
+                "alasan": "Dua kali melipat dua menghasilkan 4 bagian sama besar."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Seperempat berarti benda dibagi menjadi berapa bagian sama besar?",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Seper-empat.",
+                "alasan": "Seperempat adalah satu dari empat bagian sama besar."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Setengah berarti benda dibagi menjadi berapa bagian sama besar?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Setengah adalah separuh.",
+                "alasan": "Setengah adalah satu dari dua bagian sama besar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Campuran: setengah, seperempat, dan utuh (TP 2, 4, 6).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Utuh, setengah, atau seperempat",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan cara membagi dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tidak dipotong",
+                    "kanan": "Utuh"
+                  },
+                  {
+                    "kiri": "Dua bagian sama besar",
+                    "kanan": "Setengah"
+                  },
+                  {
+                    "kiri": "Empat bagian sama besar",
+                    "kanan": "Seperempat"
+                  }
+                ],
+                "petunjuk": "Hitung banyak bagian yang sama besar.",
+                "alasan": "Tidak dipotong berarti utuh, dua bagian setengah, empat bagian seperempat."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Martabak bulat",
+                    "kanan": "Utuh",
+                    "gambarKiri": "Martabak bulat utuh"
+                  },
+                  {
+                    "kiri": "Martabak separuh",
+                    "kanan": "Setengah",
+                    "gambarKiri": "Separuh martabak"
+                  },
+                  {
+                    "kiri": "Martabak sepotong kecil",
+                    "kanan": "Seperempat",
+                    "gambarKiri": "Satu potong dari empat potong martabak"
+                  }
+                ],
+                "petunjuk": "Bandingkan dengan martabak utuh.",
+                "alasan": "Martabak bulat utuh, separuhnya setengah, sepotong dari empat seperempat."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Mana yang lebih besar",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih besar: setengah martabak atau seperempat martabak?",
+                "pilihan": [
+                  {
+                    "id": "seperempat-martabak",
+                    "label": "Seperempat martabak"
+                  },
+                  {
+                    "id": "setengah-martabak",
+                    "label": "Setengah martabak"
+                  }
+                ],
+                "kunci": "setengah-martabak",
+                "petunjuk": "Makin banyak potongan, makin kecil tiap potong.",
+                "alasan": "Setengah lebih besar dari seperempat."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih kecil: setengah kertas atau seperempat kertas?",
+                "pilihan": [
+                  {
+                    "id": "seperempat-kertas",
+                    "label": "Seperempat kertas"
+                  },
+                  {
+                    "id": "setengah-kertas",
+                    "label": "Setengah kertas"
+                  }
+                ],
+                "kunci": "seperempat-kertas",
+                "petunjuk": "Seperempat didapat dari setengah yang dilipat lagi.",
+                "alasan": "Seperempat lebih kecil dari setengah."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bagian yang diwarnai",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Persegi dibagi empat sama besar. Satu bagian diwarnai. Itu ...",
+                "gambar": "Persegi dibagi empat sama besar, satu bagian diwarnai.",
+                "pilihan": [
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  },
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  }
+                ],
+                "kunci": "seperempat",
+                "petunjuk": "Ada empat bagian sama besar.",
+                "alasan": "Satu dari empat bagian sama besar adalah seperempat."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Persegi dibagi dua sama besar. Satu bagian diwarnai. Itu ...",
+                "gambar": "Persegi dibagi dua sama besar, satu bagian diwarnai.",
+                "pilihan": [
+                  {
+                    "id": "utuh",
+                    "label": "Utuh"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Ada dua bagian sama besar.",
+                "alasan": "Satu dari dua bagian sama besar adalah setengah."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Lingkaran dibagi empat tidak sama besar. Satu bagian diwarnai. Itu ...",
+                "gambar": "Lingkaran dibagi empat dengan besar berbeda, satu diwarnai.",
+                "pilihan": [
+                  {
+                    "id": "bukan-seperempat",
+                    "label": "Bukan seperempat"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "Seperempat"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah"
+                  }
+                ],
+                "kunci": "bukan-seperempat",
+                "petunjuk": "Apakah keempat bagian sama besar?",
+                "alasan": "Bagian tidak sama besar, jadi bukan seperempat."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Setengah adalah satu dari dua bagian yang sama besar.",
+    "Setengah dari kumpulan benda: bagi menjadi dua kelompok sama banyak.",
+    "Seperempat adalah satu dari empat bagian yang sama besar.",
+    "Potongan yang tidak sama besar bukan setengah atau seperempat."
+  ],
+  "ideGame": "Pesta martabak: pesanan datang untuk dua atau empat anak; anak menarik garis potong supaya semua dapat bagian sama besar, lalu menyusun potongan setengah dan seperempat menjadi gambar (dari Ayo Berkarya BS hlm. 153)."
+}

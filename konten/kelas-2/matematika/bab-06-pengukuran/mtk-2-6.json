@@ -1,0 +1,1359 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-6",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 6,
+    "judul": "Pengukuran",
+    "konsep": "membandingkan berat benda (lebih berat, lebih ringan, sama berat, paling berat, paling ringan), mengukur berat dengan satuan tidak baku, membaca jam tepat pada jam analog dan digital, serta membandingkan lama kegiatan",
+    "tujuan": [
+      "membandingkan berat benda melalui eksplorasi;",
+      "menggunakan konsep lebih berat, lebih ringan, sama berat, paling berat, dan paling ringan untuk mendeskripsikan berat benda;",
+      "mengukur berat benda dengan satuan tidak baku;",
+      "membaca waktu (tepat) menggunakan jam digital dan jam analog;",
+      "membandingkan durasi waktu (lama dan sebentar) dari suatu kegiatan."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 123-142; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 155-190.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 124. Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "lebih berat",
+      "arti": "Benda yang membuat timbangan turun."
+    },
+    {
+      "kata": "lebih ringan",
+      "arti": "Benda yang membuat timbangan naik."
+    },
+    {
+      "kata": "sama berat",
+      "arti": "Timbangan seimbang, kedua sisi sama tinggi."
+    },
+    {
+      "kata": "timbangan jungkat-jungkit",
+      "arti": "Papan yang tengahnya diam dan ujungnya naik turun."
+    },
+    {
+      "kata": "satuan tidak baku",
+      "arti": "Benda kecil yang sama untuk mengukur, seperti kelereng."
+    },
+    {
+      "kata": "jarum pendek",
+      "arti": "Jarum jam yang menunjukkan jam."
+    },
+    {
+      "kata": "jarum panjang",
+      "arti": "Jarum jam yang menunjukkan menit."
+    },
+    {
+      "kata": "lebih lama",
+      "arti": "Kegiatan yang memakan waktu lebih banyak."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "besar-pasti-berat",
+      "anggapan": "Benda yang lebih besar pasti lebih berat.",
+      "pelurusan": "Tebak dulu, lalu buktikan dengan menimbang. Hasil timbangan yang menentukan."
+    },
+    {
+      "id": "sisi-atas-berat",
+      "anggapan": "Benda di sisi timbangan yang naik lebih berat.",
+      "pelurusan": "Benda yang lebih berat ada di sisi yang lebih bawah."
+    },
+    {
+      "id": "tukar-jarum",
+      "anggapan": "Jarum panjang dibaca sebagai jam.",
+      "pelurusan": "Jarum pendek menunjukkan jam. Jarum panjang di angka 12 berarti tepat."
+    },
+    {
+      "id": "satuan-beda-ukuran",
+      "anggapan": "Kelereng besar dan kecil boleh dicampur saat menimbang.",
+      "pelurusan": "Pakai benda kecil yang ukurannya sama sebagai alat ukur."
+    }
+  ],
+  "materi": [
+    {
+      "id": "membandingkan-berat",
+      "judul": "Membandingkan berat",
+      "penjelasan": [
+        "Teman-teman sedang piket membersihkan kelas.",
+        "Ada benda yang berat dan ada yang ringan.",
+        "Lihat semangka, apel, jeruk, dan anggur.",
+        "Buah mana yang paling berat?",
+        "Kita bisa menebak, lalu membuktikan dengan menimbang."
+      ],
+      "contoh": [
+        "Buku lebih berat dari pensil."
+      ],
+      "ideInteraksi": "Anak memegang dua benda di layar dengan dua tangan; tangan yang memegang benda lebih berat turun lebih rendah.",
+      "gambar": [
+        "Anak-anak piket mengangkat meja, kursi, dan sapu di kelas.",
+        "Semangka, apel, jeruk, dan anggur berjajar."
+      ]
+    },
+    {
+      "id": "alat-menimbang",
+      "judul": "Menimbang dengan jungkat-jungkit",
+      "penjelasan": [
+        "Kita bisa menimbang dengan timbangan jungkat-jungkit.",
+        "Bisa juga dengan gantungan baju atau kedua tangan.",
+        "Benda yang lebih berat berada lebih bawah.",
+        "Benda yang lebih ringan berada lebih atas.",
+        "Bila seimbang, kedua benda sama berat."
+      ],
+      "contoh": [
+        "Apel turun, anggur naik. Apel lebih berat dari anggur."
+      ],
+      "ideInteraksi": "Anak menaruh dua benda di kedua ujung jungkat-jungkit; papan miring ke benda yang lebih berat.",
+      "gambar": [
+        "Timbangan jungkat-jungkit dengan apel dan anggur.",
+        "Gantungan baju dengan dua kantong plastik bening."
+      ]
+    },
+    {
+      "id": "paling-berat-ringan",
+      "judul": "Paling berat dan paling ringan",
+      "penjelasan": [
+        "Semangka lebih berat dari apel.",
+        "Apel lebih berat dari anggur.",
+        "Semangka lebih berat dari apel dan anggur.",
+        "Jadi, semangka paling berat.",
+        "Anggur paling ringan."
+      ],
+      "contoh": [
+        "Labu, kol, wortel: labu paling berat, wortel paling ringan."
+      ],
+      "ideInteraksi": "Anak menimbang tiga buah berpasangan, lalu menyusunnya dari yang paling ringan sampai paling berat.",
+      "gambar": [
+        "Tiga timbangan jungkat-jungkit: semangka-apel, apel-anggur, semangka-anggur."
+      ]
+    },
+    {
+      "id": "satuan-tidak-baku-berat",
+      "judul": "Mengukur berat dengan benda kecil",
+      "penjelasan": [
+        "Tika ingin mengukur berat bonekanya.",
+        "Ia memakai bola tenis sebagai alat ukur.",
+        "Satu, dua, tiga bola tenis: boneka masih lebih berat.",
+        "Empat bola tenis: timbangan seimbang.",
+        "Jadi, berat 1 boneka adalah 4 bola tenis.",
+        "Alat ukur lain: balok mainan, kelereng, uang logam."
+      ],
+      "contoh": [
+        "Berat 1 gunting adalah 5 kelereng."
+      ],
+      "ideInteraksi": "Anak menambah bola tenis satu per satu ke sisi timbangan sampai seimbang, lalu menghitung bolanya.",
+      "gambar": [
+        "Tika dengan boneka di satu sisi timbangan dan bola tenis di sisi lain."
+      ]
+    },
+    {
+      "id": "membaca-jam",
+      "judul": "Membaca jam tepat",
+      "penjelasan": [
+        "Pukul berapa Halim bangun tidur?",
+        "Jam membantu kita mengetahui waktu.",
+        "Jarum pendek menunjukkan jam.",
+        "Jarum panjang menunjukkan menit.",
+        "Jarum pendek di 5, jarum panjang di 12.",
+        "Itu pukul 5 tepat. Jam digital menulis 05:00."
+      ],
+      "contoh": [
+        "Jarum pendek di 7, jarum panjang di 12: pukul 7 tepat."
+      ],
+      "ideInteraksi": "Anak memutar jarum pendek jam analog; jam digital di sampingnya ikut berubah. Jarum panjang terkunci di 12.",
+      "gambar": [
+        "Halim bangun tidur, jam dinding menunjukkan pukul 5.",
+        "Jam analog dan jam digital dengan label jarum panjang, jarum pendek, jam, menit."
+      ]
+    },
+    {
+      "id": "kegiatan-sehari-hari",
+      "judul": "Kegiatan pagi, siang, sore, malam",
+      "penjelasan": [
+        "Tika sarapan pukul 6 pagi.",
+        "Tika belajar di sekolah mulai pukul 7 pagi.",
+        "Tika makan di kantin pukul 12 siang.",
+        "Tika bermain bersama adik pukul 4 sore.",
+        "Tika tidur sejak pukul 9 malam."
+      ],
+      "contoh": [
+        "Malam hari langit gelap dan ada bulan."
+      ],
+      "ideInteraksi": "Anak menyeret gambar kegiatan Tika ke kolom pagi, siang, sore, atau malam; jam di atasnya menunjukkan pukulnya.",
+      "gambar": [
+        "Lima adegan Tika: sarapan, belajar di kelas, makan di kantin, bermain dengan adik, tidur; jam dinding di tiap adegan."
+      ]
+    },
+    {
+      "id": "lama-sebentar",
+      "judul": "Lebih lama dan lebih sebentar",
+      "penjelasan": [
+        "Setiap hari Minggu, Kira berolahraga.",
+        "Ia berlari mulai pukul 6 sampai pukul 7 pagi.",
+        "Lalu Kira mandi supaya badan segar.",
+        "Berolahraga lebih lama dari mandi.",
+        "Mandi lebih sebentar dari berolahraga."
+      ],
+      "contoh": [
+        "Bermain bola lebih lama dari mencuci tangan."
+      ],
+      "ideInteraksi": "Dua kegiatan berjalan bersamaan dengan pasir di jam pasir; kegiatan yang selesai duluan lebih sebentar.",
+      "gambar": [
+        "Kira berlari mengelilingi taman pada pagi hari Minggu."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menimbang dua benda di rumah dengan kedua tangan, lalu menyebut mana yang lebih berat.",
+      "belum-konsisten": "Buat timbangan dari gantungan baju dan dua kantong plastik. Ukur berat benda dengan kelereng atau batu kecil.",
+      "perlu-didampingi": "Praktikkan menimbang dengan benda nyata dan baca jam dinding bersama setiap pagi. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: membandingkan berat benda (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Lebih berat atau lebih ringan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kupu-kupu ... burung.",
+                "gambar": "Kupu-kupu dan burung.",
+                "pilihan": [
+                  {
+                    "id": "lebih-ringan-dari",
+                    "label": "Lebih ringan dari"
+                  },
+                  {
+                    "id": "lebih-berat-dari",
+                    "label": "Lebih berat dari"
+                  },
+                  {
+                    "id": "sama-berat-dengan",
+                    "label": "Sama berat dengan"
+                  }
+                ],
+                "kunci": "lebih-ringan-dari",
+                "petunjuk": "Bayangkan memegang keduanya.",
+                "alasan": "Kupu-kupu lebih ringan dari burung."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kucing dewasa ... tikus.",
+                "gambar": "Kucing dewasa dan tikus.",
+                "pilihan": [
+                  {
+                    "id": "lebih-berat-dari",
+                    "label": "Lebih berat dari"
+                  },
+                  {
+                    "id": "sama-berat-dengan",
+                    "label": "Sama berat dengan"
+                  },
+                  {
+                    "id": "lebih-ringan-dari",
+                    "label": "Lebih ringan dari"
+                  }
+                ],
+                "kunci": "lebih-berat-dari",
+                "petunjuk": "Mana yang lebih sulit diangkat?",
+                "alasan": "Kucing dewasa lebih berat dari tikus."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Kol ... wortel.",
+                "gambar": "Timbangan jungkat-jungkit: kol di sisi bawah, wortel di sisi atas.",
+                "pilihan": [
+                  {
+                    "id": "sama-berat-dengan",
+                    "label": "Sama berat dengan"
+                  },
+                  {
+                    "id": "lebih-berat-dari",
+                    "label": "Lebih berat dari"
+                  },
+                  {
+                    "id": "lebih-ringan-dari",
+                    "label": "Lebih ringan dari"
+                  }
+                ],
+                "kunci": "lebih-berat-dari",
+                "petunjuk": "Lihat timbangannya. Mana yang turun?",
+                "alasan": "Kol lebih berat dari wortel."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Membaca timbangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apel di sisi bawah. Anggur di sisi atas. Mana yang lebih berat?",
+                "gambar": "Timbangan jungkat-jungkit: apel turun, anggur naik.",
+                "pilihan": [
+                  {
+                    "id": "anggur",
+                    "label": "Anggur"
+                  },
+                  {
+                    "id": "sama-berat",
+                    "label": "Sama berat"
+                  },
+                  {
+                    "id": "apel",
+                    "label": "Apel"
+                  }
+                ],
+                "kunci": "apel",
+                "petunjuk": "Benda lebih berat berada lebih bawah.",
+                "alasan": "Apel di bawah, jadi apel lebih berat."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Buku di sisi bawah. Pensil di sisi atas. Mana yang lebih ringan?",
+                "gambar": "Timbangan jungkat-jungkit: buku turun, pensil naik.",
+                "pilihan": [
+                  {
+                    "id": "sama-berat",
+                    "label": "Sama berat"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "Buku"
+                  }
+                ],
+                "kunci": "pensil",
+                "petunjuk": "Benda lebih ringan berada lebih atas.",
+                "alasan": "Pensil di atas, jadi pensil lebih ringan."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Timbangan seimbang. Tomat dan jeruk ....",
+                "gambar": "Timbangan jungkat-jungkit seimbang: tomat dan jeruk.",
+                "pilihan": [
+                  {
+                    "id": "sama-berat",
+                    "label": "Sama berat"
+                  },
+                  {
+                    "id": "tomat-lebih-berat",
+                    "label": "Tomat lebih berat"
+                  },
+                  {
+                    "id": "jeruk-lebih-berat",
+                    "label": "Jeruk lebih berat"
+                  }
+                ],
+                "kunci": "sama-berat",
+                "petunjuk": "Seimbang berarti kedua sisi sama tinggi.",
+                "alasan": "Timbangan seimbang, jadi tomat dan jeruk sama berat."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Paling berat dan paling ringan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Semangka, apel, atau anggur. Mana yang paling berat?",
+                "pilihan": [
+                  {
+                    "id": "anggur",
+                    "label": "Anggur"
+                  },
+                  {
+                    "id": "semangka",
+                    "label": "Semangka"
+                  },
+                  {
+                    "id": "apel",
+                    "label": "Apel"
+                  }
+                ],
+                "kunci": "semangka",
+                "petunjuk": "Semangka lebih berat dari apel dan anggur.",
+                "alasan": "Semangka paling berat."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Semangka, apel, atau anggur. Mana yang paling ringan?",
+                "pilihan": [
+                  {
+                    "id": "semangka",
+                    "label": "Semangka"
+                  },
+                  {
+                    "id": "apel",
+                    "label": "Apel"
+                  },
+                  {
+                    "id": "anggur",
+                    "label": "Anggur"
+                  }
+                ],
+                "kunci": "anggur",
+                "petunjuk": "Anggur lebih ringan dari apel.",
+                "alasan": "Anggur paling ringan."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Labu, kol, atau wortel. Mana yang paling berat?",
+                "gambar": "Timbangan: labu lebih berat dari kol, kol lebih berat dari wortel.",
+                "pilihan": [
+                  {
+                    "id": "kol",
+                    "label": "Kol"
+                  },
+                  {
+                    "id": "labu",
+                    "label": "Labu"
+                  },
+                  {
+                    "id": "wortel",
+                    "label": "Wortel"
+                  }
+                ],
+                "kunci": "labu",
+                "petunjuk": "Labu lebih berat dari kol dan wortel.",
+                "alasan": "Labu paling berat."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Labu, kol, atau wortel. Mana yang paling ringan?",
+                "gambar": "Timbangan: labu lebih berat dari kol, kol lebih berat dari wortel.",
+                "pilihan": [
+                  {
+                    "id": "kol",
+                    "label": "Kol"
+                  },
+                  {
+                    "id": "wortel",
+                    "label": "Wortel"
+                  },
+                  {
+                    "id": "labu",
+                    "label": "Labu"
+                  }
+                ],
+                "kunci": "wortel",
+                "petunjuk": "Wortel lebih ringan dari kol dan labu.",
+                "alasan": "Wortel paling ringan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: mengukur berat dengan satuan tidak baku (TP 3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Hasil menimbang",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Boneka seimbang dengan 4 bola tenis. Berat boneka adalah ...",
+                "gambar": "Timbangan seimbang: boneka dan 4 bola tenis.",
+                "pilihan": [
+                  {
+                    "id": "1-bola-tenis",
+                    "label": "1 bola tenis"
+                  },
+                  {
+                    "id": "4-bola-tenis",
+                    "label": "4 bola tenis"
+                  },
+                  {
+                    "id": "3-bola-tenis",
+                    "label": "3 bola tenis"
+                  }
+                ],
+                "kunci": "4-bola-tenis",
+                "petunjuk": "Hitung bola tenis saat timbangan seimbang.",
+                "alasan": "Saat seimbang ada 4 bola tenis. Berat boneka 4 bola tenis."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gunting seimbang dengan 5 kelereng. Berat gunting adalah ...",
+                "gambar": "Timbangan seimbang: gunting dan 5 kelereng.",
+                "pilihan": [
+                  {
+                    "id": "6-kelereng",
+                    "label": "6 kelereng"
+                  },
+                  {
+                    "id": "4-kelereng",
+                    "label": "4 kelereng"
+                  },
+                  {
+                    "id": "5-kelereng",
+                    "label": "5 kelereng"
+                  }
+                ],
+                "kunci": "5-kelereng",
+                "petunjuk": "Hitung kelereng di sisi lain.",
+                "alasan": "Timbangan seimbang dengan 5 kelereng."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Labu seimbang dengan 4 apel. Berat labu adalah ...",
+                "gambar": "Timbangan seimbang: labu dan 4 apel.",
+                "pilihan": [
+                  {
+                    "id": "4-apel",
+                    "label": "4 apel"
+                  },
+                  {
+                    "id": "2-apel",
+                    "label": "2 apel"
+                  },
+                  {
+                    "id": "5-apel",
+                    "label": "5 apel"
+                  }
+                ],
+                "kunci": "4-apel",
+                "petunjuk": "Hitung apel di sisi lain timbangan.",
+                "alasan": "Timbangan seimbang dengan 4 apel."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Buku seimbang dengan 3 bola tenis. Berat buku adalah ...",
+                "gambar": "Timbangan seimbang: buku dan 3 bola tenis.",
+                "pilihan": [
+                  {
+                    "id": "4-bola-tenis",
+                    "label": "4 bola tenis"
+                  },
+                  {
+                    "id": "3-bola-tenis",
+                    "label": "3 bola tenis"
+                  },
+                  {
+                    "id": "2-bola-tenis",
+                    "label": "2 bola tenis"
+                  }
+                ],
+                "kunci": "3-bola-tenis",
+                "petunjuk": "Hitung bola tenisnya.",
+                "alasan": "Timbangan seimbang dengan 3 bola tenis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kapan berhenti menambah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Tika menambah bola tenis. Kapan ia berhenti?",
+                "pilihan": [
+                  {
+                    "id": "saat-bola-habis",
+                    "label": "Saat bola habis"
+                  },
+                  {
+                    "id": "saat-boneka-naik-tinggi",
+                    "label": "Saat boneka naik tinggi"
+                  },
+                  {
+                    "id": "saat-timbangan-seimbang",
+                    "label": "Saat timbangan seimbang"
+                  }
+                ],
+                "kunci": "saat-timbangan-seimbang",
+                "petunjuk": "Kita mencari berat yang sama.",
+                "alasan": "Berat diukur saat timbangan seimbang."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Boneka masih lebih berat dari 3 bola tenis. Apa yang dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "tambah-bola-tenis",
+                    "label": "Tambah bola tenis"
+                  },
+                  {
+                    "id": "selesai-menimbang",
+                    "label": "Selesai menimbang"
+                  },
+                  {
+                    "id": "kurangi-bola-tenis",
+                    "label": "Kurangi bola tenis"
+                  }
+                ],
+                "kunci": "tambah-bola-tenis",
+                "petunjuk": "Sisi boneka masih di bawah.",
+                "alasan": "Boneka masih lebih berat, jadi tambah bola tenis."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Alat ukur yang baik adalah benda kecil yang ....",
+                "pilihan": [
+                  {
+                    "id": "paling-besar",
+                    "label": "Paling besar"
+                  },
+                  {
+                    "id": "ukurannya-sama",
+                    "label": "Ukurannya sama"
+                  },
+                  {
+                    "id": "ukurannya-berbeda-kurang-beda",
+                    "label": "Ukurannya berbeda-beda"
+                  }
+                ],
+                "kunci": "ukurannya-sama",
+                "petunjuk": "Ingat petunjuk Ayo Mencoba.",
+                "alasan": "Pakai benda kecil berukuran sama, seperti kelereng."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Membandingkan dengan satuan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Jeruk 6 balok, mangga 8 balok, rambutan 3 balok. Mana paling berat?",
+                "pilihan": [
+                  {
+                    "id": "mangga",
+                    "label": "Mangga"
+                  },
+                  {
+                    "id": "rambutan",
+                    "label": "Rambutan"
+                  },
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk"
+                  }
+                ],
+                "kunci": "mangga",
+                "petunjuk": "Bilangan balok paling banyak berarti paling berat.",
+                "alasan": "Mangga 8 balok, paling banyak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Jeruk 6 balok, mangga 8 balok, rambutan 3 balok. Mana paling ringan?",
+                "pilihan": [
+                  {
+                    "id": "rambutan",
+                    "label": "Rambutan"
+                  },
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk"
+                  },
+                  {
+                    "id": "mangga",
+                    "label": "Mangga"
+                  }
+                ],
+                "kunci": "rambutan",
+                "petunjuk": "Cari bilangan balok paling sedikit.",
+                "alasan": "Rambutan hanya 3 balok."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Jeruk 6 balok. Mangga 8 balok. Jeruk lebih ... dari mangga.",
+                "pilihan": [
+                  {
+                    "id": "ringan",
+                    "label": "Ringan"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Berat"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Panjang"
+                  }
+                ],
+                "kunci": "ringan",
+                "petunjuk": "6 lebih sedikit dari 8.",
+                "alasan": "6 balok lebih sedikit dari 8 balok, jadi jeruk lebih ringan."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Berat beberapa benda",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "1 jeruk seberat 2 stroberi. 2 jeruk seberat berapa stroberi?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Tiap jeruk seberat 2 stroberi.",
+                "alasan": "2 + 2 = 4 stroberi."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "1 jeruk seberat 2 stroberi. 3 jeruk seberat berapa stroberi?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Jumlahkan 2 stroberi tiga kali.",
+                "alasan": "2 + 2 + 2 = 6 stroberi."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "1 kelapa seberat 2 pisang. 1 pisang seberat 2 apel. Kelapa seberat berapa apel?",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Ganti tiap pisang dengan 2 apel.",
+                "alasan": "2 pisang sama dengan 2 + 2 = 4 apel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: membaca jam tepat (TP 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Membaca jam analog",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Jarum pendek di 5. Jarum panjang di 12. Pukul berapa?",
+                "gambar": "Jam analog menunjukkan pukul 5 tepat.",
+                "pilihan": [
+                  {
+                    "id": "pukul-6",
+                    "label": "Pukul 6"
+                  },
+                  {
+                    "id": "pukul-12",
+                    "label": "Pukul 12"
+                  },
+                  {
+                    "id": "pukul-5",
+                    "label": "Pukul 5"
+                  }
+                ],
+                "kunci": "pukul-5",
+                "petunjuk": "Jarum pendek menunjukkan jam.",
+                "alasan": "Jarum pendek di 5, jadi pukul 5 tepat."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Jarum pendek di 7. Jarum panjang di 12. Pukul berapa?",
+                "gambar": "Jam analog menunjukkan pukul 7 tepat.",
+                "pilihan": [
+                  {
+                    "id": "pukul-12",
+                    "label": "Pukul 12"
+                  },
+                  {
+                    "id": "pukul-7",
+                    "label": "Pukul 7"
+                  },
+                  {
+                    "id": "pukul-8",
+                    "label": "Pukul 8"
+                  }
+                ],
+                "kunci": "pukul-7",
+                "petunjuk": "Lihat ke mana jarum pendek menunjuk.",
+                "alasan": "Jarum pendek di 7, jadi pukul 7 tepat."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Jarum pendek di 9. Jarum panjang di 12. Pukul berapa?",
+                "gambar": "Jam analog menunjukkan pukul 9 tepat.",
+                "pilihan": [
+                  {
+                    "id": "pukul-9",
+                    "label": "Pukul 9"
+                  },
+                  {
+                    "id": "pukul-12",
+                    "label": "Pukul 12"
+                  },
+                  {
+                    "id": "pukul-10",
+                    "label": "Pukul 10"
+                  }
+                ],
+                "kunci": "pukul-9",
+                "petunjuk": "Jarum panjang di 12 berarti tepat.",
+                "alasan": "Jarum pendek di 9, jadi pukul 9 tepat."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Jarum pendek di 4. Jarum panjang di 12. Pukul berapa?",
+                "gambar": "Jam analog menunjukkan pukul 4 tepat.",
+                "pilihan": [
+                  {
+                    "id": "pukul-3",
+                    "label": "Pukul 3"
+                  },
+                  {
+                    "id": "pukul-4",
+                    "label": "Pukul 4"
+                  },
+                  {
+                    "id": "pukul-12",
+                    "label": "Pukul 12"
+                  }
+                ],
+                "kunci": "pukul-4",
+                "petunjuk": "Baca jarum pendek dulu.",
+                "alasan": "Jarum pendek di 4, jadi pukul 4 tepat."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Membaca jam digital",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Jam digital menunjukkan 05:00. Pukul berapa?",
+                "gambar": "Jam digital 05:00.",
+                "pilihan": [
+                  {
+                    "id": "pukul-5",
+                    "label": "Pukul 5"
+                  },
+                  {
+                    "id": "pukul-50",
+                    "label": "Pukul 50"
+                  },
+                  {
+                    "id": "pukul-10",
+                    "label": "Pukul 10"
+                  }
+                ],
+                "kunci": "pukul-5",
+                "petunjuk": "Angka di kiri titik dua adalah jam.",
+                "alasan": "05:00 berarti pukul 5 tepat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Jam digital menunjukkan 06:00. Pukul berapa?",
+                "gambar": "Jam digital 06:00.",
+                "pilihan": [
+                  {
+                    "id": "pukul-12",
+                    "label": "Pukul 12"
+                  },
+                  {
+                    "id": "pukul-6",
+                    "label": "Pukul 6"
+                  },
+                  {
+                    "id": "pukul-60",
+                    "label": "Pukul 60"
+                  }
+                ],
+                "kunci": "pukul-6",
+                "petunjuk": "Baca angka jam di sebelah kiri.",
+                "alasan": "06:00 berarti pukul 6 tepat."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Pukul 7 tepat ditulis di jam digital sebagai ...",
+                "pilihan": [
+                  {
+                    "id": "70-00",
+                    "label": "70:00"
+                  },
+                  {
+                    "id": "07-00",
+                    "label": "07:00"
+                  },
+                  {
+                    "id": "00-07",
+                    "label": "00:07"
+                  }
+                ],
+                "kunci": "07-00",
+                "petunjuk": "Jam di kiri, menit di kanan.",
+                "alasan": "Pukul 7 tepat ditulis 07:00."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bagian-bagian jam",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Jarum pendek menunjukkan ....",
+                "pilihan": [
+                  {
+                    "id": "hari",
+                    "label": "Hari"
+                  },
+                  {
+                    "id": "menit",
+                    "label": "Menit"
+                  },
+                  {
+                    "id": "jam",
+                    "label": "Jam"
+                  }
+                ],
+                "kunci": "jam",
+                "petunjuk": "Ingat bagian-bagian jam.",
+                "alasan": "Jarum pendek menunjukkan jam."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Jarum panjang menunjukkan ....",
+                "pilihan": [
+                  {
+                    "id": "hari",
+                    "label": "Hari"
+                  },
+                  {
+                    "id": "menit",
+                    "label": "Menit"
+                  },
+                  {
+                    "id": "jam",
+                    "label": "Jam"
+                  }
+                ],
+                "kunci": "menit",
+                "petunjuk": "Ingat bagian-bagian jam.",
+                "alasan": "Jarum panjang menunjukkan menit."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Saat pukul berapa pun tepat, jarum panjang di angka ....",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Lihat lagi jam pukul 5 tepat.",
+                "alasan": "Jam tepat: jarum panjang selalu di angka 12."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: kegiatan sehari-hari dan lama kegiatan (TP 4, 5).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Pagi, siang, sore, malam",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Tika sarapan pukul 6 ....",
+                "pilihan": [
+                  {
+                    "id": "malam",
+                    "label": "Malam"
+                  },
+                  {
+                    "id": "pagi",
+                    "label": "Pagi"
+                  },
+                  {
+                    "id": "siang",
+                    "label": "Siang"
+                  }
+                ],
+                "kunci": "pagi",
+                "petunjuk": "Sarapan dilakukan setelah bangun tidur.",
+                "alasan": "Tika sarapan pukul 6 pagi."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Tika makan di kantin pukul 12 ....",
+                "pilihan": [
+                  {
+                    "id": "malam",
+                    "label": "Malam"
+                  },
+                  {
+                    "id": "pagi",
+                    "label": "Pagi"
+                  },
+                  {
+                    "id": "siang",
+                    "label": "Siang"
+                  }
+                ],
+                "kunci": "siang",
+                "petunjuk": "Makan di kantin saat istirahat sekolah.",
+                "alasan": "Tika makan di kantin pukul 12 siang."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Tika bermain bersama adik pukul 4 ....",
+                "pilihan": [
+                  {
+                    "id": "malam",
+                    "label": "Malam"
+                  },
+                  {
+                    "id": "pagi",
+                    "label": "Pagi"
+                  },
+                  {
+                    "id": "sore",
+                    "label": "Sore"
+                  }
+                ],
+                "kunci": "sore",
+                "petunjuk": "Sepulang sekolah, sebelum malam.",
+                "alasan": "Tika bermain pukul 4 sore."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Tika tidur sejak pukul 9 ....",
+                "pilihan": [
+                  {
+                    "id": "malam",
+                    "label": "Malam"
+                  },
+                  {
+                    "id": "pagi",
+                    "label": "Pagi"
+                  },
+                  {
+                    "id": "siang",
+                    "label": "Siang"
+                  }
+                ],
+                "kunci": "malam",
+                "petunjuk": "Langit sudah gelap.",
+                "alasan": "Tika tidur sejak pukul 9 malam."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Kegiatan yang lebih lama",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih lama: berolahraga atau mandi?",
+                "pilihan": [
+                  {
+                    "id": "mandi",
+                    "label": "Mandi"
+                  },
+                  {
+                    "id": "berolahraga",
+                    "label": "Berolahraga"
+                  }
+                ],
+                "kunci": "berolahraga",
+                "petunjuk": "Kira berolahraga dari pukul 6 sampai 7.",
+                "alasan": "Berolahraga lebih lama dari mandi."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih lama: mencuci tangan atau bermain bola?",
+                "pilihan": [
+                  {
+                    "id": "bermain-bola",
+                    "label": "Bermain bola"
+                  },
+                  {
+                    "id": "mencuci-tangan",
+                    "label": "Mencuci tangan"
+                  }
+                ],
+                "kunci": "bermain-bola",
+                "petunjuk": "Bayangkan berapa lama tiap kegiatan.",
+                "alasan": "Bermain bola lebih lama dari mencuci tangan."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih lama: tidur malam atau menyikat gigi?",
+                "pilihan": [
+                  {
+                    "id": "menyikat-gigi",
+                    "label": "Menyikat gigi"
+                  },
+                  {
+                    "id": "tidur-malam",
+                    "label": "Tidur malam"
+                  }
+                ],
+                "kunci": "tidur-malam",
+                "petunjuk": "Tidur malam sampai pagi.",
+                "alasan": "Tidur malam lebih lama dari menyikat gigi."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih lama: belajar di sekolah atau sarapan?",
+                "pilihan": [
+                  {
+                    "id": "belajar-di-sekolah",
+                    "label": "Belajar di sekolah"
+                  },
+                  {
+                    "id": "sarapan",
+                    "label": "Sarapan"
+                  }
+                ],
+                "kunci": "belajar-di-sekolah",
+                "petunjuk": "Belajar di sekolah dari pagi sampai siang.",
+                "alasan": "Belajar di sekolah lebih lama dari sarapan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Kegiatan yang lebih sebentar",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih sebentar: menyisir rambut atau mandi?",
+                "pilihan": [
+                  {
+                    "id": "mandi",
+                    "label": "Mandi"
+                  },
+                  {
+                    "id": "menyisir-rambut",
+                    "label": "Menyisir rambut"
+                  }
+                ],
+                "kunci": "menyisir-rambut",
+                "petunjuk": "Kegiatan mana yang cepat selesai?",
+                "alasan": "Menyisir rambut lebih sebentar dari mandi."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih sebentar: mandi atau berolahraga?",
+                "pilihan": [
+                  {
+                    "id": "mandi",
+                    "label": "Mandi"
+                  },
+                  {
+                    "id": "berolahraga",
+                    "label": "Berolahraga"
+                  }
+                ],
+                "kunci": "mandi",
+                "petunjuk": "Kira berolahraga satu jam.",
+                "alasan": "Mandi lebih sebentar dari berolahraga."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih sebentar: mencuci tangan atau tidur malam?",
+                "pilihan": [
+                  {
+                    "id": "mencuci-tangan",
+                    "label": "Mencuci tangan"
+                  },
+                  {
+                    "id": "tidur-malam",
+                    "label": "Tidur malam"
+                  }
+                ],
+                "kunci": "mencuci-tangan",
+                "petunjuk": "Kegiatan mana yang selesai lebih dulu?",
+                "alasan": "Mencuci tangan lebih sebentar dari tidur malam."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Urutan kegiatan sehari",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Urutan kegiatan yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "sikat-gigi-makan-siang-bangun",
+                    "label": "Sikat gigi, makan siang, bangun"
+                  },
+                  {
+                    "id": "bangun-sikat-gigi-makan-siang",
+                    "label": "Bangun, sikat gigi, makan siang"
+                  },
+                  {
+                    "id": "makan-siang-bangun-sikat-gigi",
+                    "label": "Makan siang, bangun, sikat gigi"
+                  }
+                ],
+                "kunci": "bangun-sikat-gigi-makan-siang",
+                "petunjuk": "Mulai dari kegiatan paling pagi.",
+                "alasan": "Bangun tidur, menyikat gigi, lalu makan siang."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Urutan kegiatan yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "sekolah-tidur-sarapan",
+                    "label": "Sekolah, tidur, sarapan"
+                  },
+                  {
+                    "id": "tidur-sarapan-sekolah",
+                    "label": "Tidur, sarapan, sekolah"
+                  },
+                  {
+                    "id": "sarapan-sekolah-tidur",
+                    "label": "Sarapan, sekolah, tidur"
+                  }
+                ],
+                "kunci": "sarapan-sekolah-tidur",
+                "petunjuk": "Pagi dulu, malam paling akhir.",
+                "alasan": "Sarapan pagi, sekolah, lalu tidur malam."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Urutan kegiatan yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "bermain-sore-sekolah-tidur",
+                    "label": "Bermain sore, sekolah, tidur"
+                  },
+                  {
+                    "id": "tidur-sekolah-bermain-sore",
+                    "label": "Tidur, sekolah, bermain sore"
+                  },
+                  {
+                    "id": "sekolah-bermain-sore-tidur",
+                    "label": "Sekolah, bermain sore, tidur"
+                  }
+                ],
+                "kunci": "sekolah-bermain-sore-tidur",
+                "petunjuk": "Sekolah pagi, bermain sore, tidur malam.",
+                "alasan": "Sekolah, bermain sore, lalu tidur malam."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Benda yang lebih berat membuat timbangan turun.",
+    "Kita bisa mengukur berat dengan benda kecil yang sama.",
+    "Jarum pendek menunjukkan jam, jarum panjang menunjukkan menit.",
+    "Jam tepat: jarum panjang di angka 12.",
+    "Kita bisa membandingkan kegiatan yang lebih lama dan lebih sebentar."
+  ],
+  "ideGame": "Pasar timbang: pembeli meminta buah seberat sekian kelereng; anak menaruh buah dan kelereng di timbangan sampai seimbang. Di akhir hari, anak memasang jam untuk kegiatan pagi, siang, sore, dan malam (dari Ayo Mencoba BS dan Ayo Berkarya hlm. 189)."
+}

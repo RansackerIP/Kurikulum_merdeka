@@ -1,0 +1,1274 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-8",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 8,
+    "judul": "Berbagai Diagram",
+    "konsep": "data sederhana paling banyak empat kategori: membaca, menafsirkan, dan menyajikan data dengan diagram turus dan diagram gambar, termasuk paling banyak, sama banyak, lebihnya, kurangnya, dan jumlah",
+    "tujuan": [
+      "membaca data dalam bentuk turus maksimal empat kategori;",
+      "menginterpretasikan data dalam bentuk turus maksimal empat kategori;",
+      "menyajikan data dengan menggunakan turus;",
+      "membaca data dalam bentuk diagram gambar maksimal empat kategori;",
+      "menginterpretasikan data dalam bentuk diagram gambar maksimal empat kategori;",
+      "menyajikan data dengan menggunakan diagram gambar."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 159-173; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 225-250.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 160 (TP 5 terpotong di halaman itu, dilengkapi dari Tabel 8.1 hlm. 162 dan TP Subbab B hlm. 167). Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "data",
+      "arti": "Keterangan yang dikumpulkan, misalnya buah kesukaan teman."
+    },
+    {
+      "kata": "turus",
+      "arti": "Tanda garis seperti lidi untuk menghitung data."
+    },
+    {
+      "kata": "diagram turus",
+      "arti": "Tabel berisi nama, turus, dan banyaknya."
+    },
+    {
+      "kata": "diagram gambar",
+      "arti": "Diagram yang memakai gambar untuk menunjukkan banyaknya."
+    },
+    {
+      "kata": "mewakili",
+      "arti": "Satu gambar menunjukkan satu benda atau satu anak."
+    },
+    {
+      "kata": "paling banyak",
+      "arti": "Kategori dengan turus atau gambar terbanyak."
+    },
+    {
+      "kata": "sama banyak",
+      "arti": "Dua kategori yang banyaknya sama."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ikat-lima-dihitung-satu",
+      "anggapan": "Satu ikat turus dihitung satu.",
+      "pelurusan": "Satu ikat berisi lima turus. Hitung lima, lalu tambah turus sisanya."
+    },
+    {
+      "id": "baris-panjang-pasti-banyak",
+      "anggapan": "Gambar yang lebih besar dianggap lebih banyak.",
+      "pelurusan": "Hitung banyak gambarnya, bukan besar gambarnya. Setiap gambar mewakili satu."
+    },
+    {
+      "id": "lebihnya-tertukar",
+      "anggapan": "Lebihnya dan kurangnya tertukar.",
+      "pelurusan": "Kategori yang lebih banyak punya lebihnya. Kategori yang lebih sedikit punya kurangnya."
+    },
+    {
+      "id": "lupa-data-terlewat",
+      "anggapan": "Ada benda yang terhitung dua kali atau terlewat.",
+      "pelurusan": "Tandai setiap benda yang sudah dihitung, lalu tulis turusnya."
+    }
+  ],
+  "materi": [
+    {
+      "id": "hari-buah",
+      "judul": "Hari buah",
+      "penjelasan": [
+        "Hari ini adalah hari buah.",
+        "Semua siswa membawa buah kesukaan.",
+        "Lili dan teman-teman makan buah di kantin.",
+        "Buah apa yang dibawa?",
+        "Buah apa yang paling disukai?",
+        "Kelompokkan buah menurut jenisnya, lalu hitung."
+      ],
+      "contoh": [
+        "Buah banyak mengandung vitamin dan air.",
+        "Makan buah setiap hari supaya tubuh sehat."
+      ],
+      "ideInteraksi": "Buah-buahan berserakan di meja kantin. Anak menarik tiap buah ke keranjang jenisnya.",
+      "gambar": [
+        "Lili dan teman-teman makan buah di kantin sekolah.",
+        "Kumpulan buah: anggur, jeruk, apel, dan pisang bercampur."
+      ]
+    },
+    {
+      "id": "menulis-turus",
+      "judul": "Menulis turus",
+      "penjelasan": [
+        "Turus berbentuk seperti lidi.",
+        "Satu turus menunjukkan satu benda.",
+        "1 jeruk ditulis I.",
+        "2 jeruk ditulis II.",
+        "Turus kelima ditulis miring mencoret empat turus.",
+        "Satu ikat turus berarti lima.",
+        "Ikat lima memudahkan kita menghitung."
+      ],
+      "contoh": [
+        "6 ditulis satu ikat lima dan I.",
+        "10 ditulis dua ikat lima."
+      ],
+      "ideInteraksi": "Setiap buah diketuk, satu turus muncul. Pada ketukan kelima, garis miring mengikat empat turus.",
+      "gambar": [
+        "Turus 1 sampai 10; setiap lima turus diikat garis miring."
+      ]
+    },
+    {
+      "id": "diagram-turus",
+      "judul": "Membaca diagram turus",
+      "penjelasan": [
+        "Diagram turus punya tiga kolom.",
+        "Kolom nama buah, kolom turus, dan kolom banyak anak.",
+        "Anggur disukai 2 anak.",
+        "Jeruk disukai 6 anak.",
+        "Apel disukai 4 anak. Pisang disukai 3 anak.",
+        "Jeruk paling banyak disukai."
+      ],
+      "contoh": [
+        "Mainan balok ditulis satu ikat lima dan II, yaitu 7."
+      ],
+      "ideInteraksi": "Baris diagram menyala satu per satu. Kak Tata menghitung turusnya lima-lima.",
+      "gambar": [
+        "Diagram turus buah kesukaan Lili dan teman-teman: anggur, jeruk, apel, pisang."
+      ]
+    },
+    {
+      "id": "lebih-kurang-turus",
+      "judul": "Lebihnya dan kurangnya",
+      "penjelasan": [
+        "Paman Halim seorang peternak.",
+        "Ada 10 ayam dan 11 bebek.",
+        "Bebek paling banyak.",
+        "Banyak bebek 1 lebihnya dari banyak ayam.",
+        "Ada 8 kambing dan 6 sapi.",
+        "Banyak sapi 2 kurangnya dari banyak kambing."
+      ],
+      "contoh": [
+        "Bunga tulip 5, bunga lili 4. Tulip 1 lebihnya dari lili."
+      ],
+      "ideInteraksi": "Dua baris turus disejajarkan. Turus yang tidak punya pasangan menyala sebagai lebihnya.",
+      "gambar": [
+        "Peternakan Paman Halim dengan ayam, kambing, sapi, dan bebek.",
+        "Diagram turus hewan ternak Paman Halim."
+      ]
+    },
+    {
+      "id": "diagram-gambar",
+      "judul": "Diagram gambar",
+      "penjelasan": [
+        "Data buah kesukaan bisa dibuat diagram gambar.",
+        "Setiap gambar bintang mewakili 1 buah.",
+        "Anggur punya 2 bintang.",
+        "Jeruk punya 6 bintang.",
+        "Apel punya 4 bintang. Pisang punya 3 bintang.",
+        "Selain bintang, boleh memakai gambar lain."
+      ],
+      "contoh": [
+        "Gambar bulat atau hati juga bisa mewakili satu benda."
+      ],
+      "ideInteraksi": "Anak menempel bintang kertas di baris buah. Satu buah dihitung, satu bintang menempel.",
+      "gambar": [
+        "Diagram gambar buah kesukaan dengan bintang warna-warni."
+      ]
+    },
+    {
+      "id": "membaca-diagram-gambar",
+      "judul": "Membaca diagram gambar",
+      "penjelasan": [
+        "Tika merangkai bunga bersama ibunya.",
+        "Setiap gambar bunga mewakili 1 bunga.",
+        "Ada 7 mawar dan 4 lili.",
+        "Ada 5 tulip dan 4 aster.",
+        "Lili dan aster sama banyak.",
+        "Mawar paling banyak."
+      ],
+      "contoh": [
+        "Kira mendata kue kesukaan: kue talam paling banyak disukai."
+      ],
+      "ideInteraksi": "Anak mengetuk baris yang paling panjang, lalu dua baris yang sama panjang.",
+      "gambar": [
+        "Rangkaian bunga Tika: mawar, lili, tulip, aster.",
+        "Diagram gambar banyak bunga dalam satu rangkaian."
+      ]
+    },
+    {
+      "id": "menjumlah-dari-diagram",
+      "judul": "Menjumlah dari diagram",
+      "penjelasan": [
+        "Ibu merangkai parsel buah untuk Bibi.",
+        "Ada 4 jeruk, 3 apel, 6 pisang, dan 2 mangga.",
+        "Mangga dan pisang: 2 + 6 = 8.",
+        "Apel dan jeruk: 3 + 4 = 7.",
+        "Semua buah: 4 + 3 + 6 + 2 = 15."
+      ],
+      "contoh": [
+        "Siswa yang berlari 3 putaran dan 4 putaran dijumlahkan."
+      ],
+      "ideInteraksi": "Dua baris diagram diketuk, gambarnya bergabung dan dihitung bersama.",
+      "gambar": [
+        "Parsel buah Ibu dalam keranjang berpita.",
+        "Diagram gambar banyak buah dalam parsel."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mendata kesukaan anggota keluarga, lalu menulisnya dengan turus dan gambar.",
+      "belum-konsisten": "Kumpulkan benda di rumah, misalnya buah atau mainan. Minta anak menulis turusnya dan menghitung tiap jenis.",
+      "perlu-didampingi": "Baca diagram bersama anak baris demi baris dengan menunjuk tiap gambar. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: menulis dan membaca turus (TP 1, 3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membaca turus",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mobil-mobilan: II. Berapa anak yang suka?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Satu turus untuk satu anak.",
+                "alasan": "Ada dua turus, jadi 2 anak."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Boneka: IIII. Berapa anak yang suka?",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Hitung turusnya satu per satu.",
+                "alasan": "Ada empat turus tanpa ikatan, jadi 4 anak."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Kelereng: satu ikat lima dan I. Berapa anak yang suka?",
+                "gambar": "Turus kelereng: satu ikat lima dan satu turus.",
+                "pilihan": [
+                  {
+                    "id": "51",
+                    "label": "51"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Satu ikat berisi lima turus.",
+                "alasan": "Lima ditambah satu sama dengan 6."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Mainan balok: satu ikat lima dan II. Berapa anak yang suka?",
+                "gambar": "Turus mainan balok: satu ikat lima dan dua turus.",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "52",
+                    "label": "52"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Hitung lima dulu, lalu tambah sisanya.",
+                "alasan": "Lima ditambah dua sama dengan 7."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menulis turus",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Brokoli disukai 7 anak. Turus mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "satu-ikat-lima-dan-i",
+                    "label": "Satu ikat lima dan I"
+                  },
+                  {
+                    "id": "tujuh-ikat-lima",
+                    "label": "Tujuh ikat lima"
+                  },
+                  {
+                    "id": "satu-ikat-lima-dan-ii",
+                    "label": "Satu ikat lima dan II"
+                  }
+                ],
+                "kunci": "satu-ikat-lima-dan-ii",
+                "petunjuk": "Satu ikat lima berarti lima.",
+                "alasan": "Lima dan dua turus sama dengan 7."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bayam disukai 4 anak. Turus mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "empat-ikat-lima",
+                    "label": "Empat ikat lima"
+                  },
+                  {
+                    "id": "iiii",
+                    "label": "IIII"
+                  },
+                  {
+                    "id": "satu-ikat-lima",
+                    "label": "Satu ikat lima"
+                  }
+                ],
+                "kunci": "iiii",
+                "petunjuk": "Empat belum sampai lima.",
+                "alasan": "Empat turus tanpa ikatan menunjukkan 4."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Wortel disukai 6 anak. Turus mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "satu-ikat-lima-dan-i",
+                    "label": "Satu ikat lima dan I"
+                  },
+                  {
+                    "id": "iiiiii-tanpa-ikatan",
+                    "label": "IIIIII tanpa ikatan"
+                  },
+                  {
+                    "id": "enam-ikat-lima",
+                    "label": "Enam ikat lima"
+                  }
+                ],
+                "kunci": "satu-ikat-lima-dan-i",
+                "petunjuk": "Turus kelima selalu mengikat empat turus.",
+                "alasan": "Satu ikat lima dan satu turus menunjukkan 6."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Jagung disukai 3 anak. Turus mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "satu-ikat-lima-dan-iii",
+                    "label": "Satu ikat lima dan III"
+                  },
+                  {
+                    "id": "tiga-ikat-lima",
+                    "label": "Tiga ikat lima"
+                  },
+                  {
+                    "id": "iii",
+                    "label": "III"
+                  }
+                ],
+                "kunci": "iii",
+                "petunjuk": "Tulis satu turus untuk satu anak.",
+                "alasan": "Tiga turus menunjukkan 3."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menghitung data menjadi turus",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Ibu membeli 7 jeruk. Turus jeruk adalah ...",
+                "gambar": "Meja pasar berisi 3 apel, 7 jeruk, 1 semangka, dan 3 alpukat.",
+                "pilihan": [
+                  {
+                    "id": "iiiiiii-tanpa-ikatan",
+                    "label": "IIIIIII tanpa ikatan"
+                  },
+                  {
+                    "id": "satu-ikat-lima-dan-ii",
+                    "label": "Satu ikat lima dan II"
+                  },
+                  {
+                    "id": "satu-ikat-lima-dan-i",
+                    "label": "Satu ikat lima dan I"
+                  }
+                ],
+                "kunci": "satu-ikat-lima-dan-ii",
+                "petunjuk": "Hitung jeruknya, lalu ikat setiap lima.",
+                "alasan": "7 = lima dan dua, jadi satu ikat lima dan II."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Ibu membeli 3 apel. Turus apel adalah ...",
+                "gambar": "Meja pasar berisi 3 apel, 7 jeruk, 1 semangka, dan 3 alpukat.",
+                "pilihan": [
+                  {
+                    "id": "satu-ikat-lima",
+                    "label": "Satu ikat lima"
+                  },
+                  {
+                    "id": "iiii",
+                    "label": "IIII"
+                  },
+                  {
+                    "id": "iii",
+                    "label": "III"
+                  }
+                ],
+                "kunci": "iii",
+                "petunjuk": "Satu turus untuk satu apel.",
+                "alasan": "Ada 3 apel, jadi III."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Ibu membeli 1 semangka. Turus semangka adalah ...",
+                "gambar": "Meja pasar berisi 3 apel, 7 jeruk, 1 semangka, dan 3 alpukat.",
+                "pilihan": [
+                  {
+                    "id": "ii",
+                    "label": "II"
+                  },
+                  {
+                    "id": "i",
+                    "label": "I"
+                  },
+                  {
+                    "id": "satu-ikat-lima",
+                    "label": "Satu ikat lima"
+                  }
+                ],
+                "kunci": "i",
+                "petunjuk": "Berapa semangka di meja?",
+                "alasan": "Hanya ada 1 semangka, jadi I."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: menafsirkan diagram turus (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Paling banyak",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Anggur II, jeruk ikat lima dan I, apel IIII. Mana paling disukai?",
+                "gambar": "Diagram turus buah kesukaan: anggur, jeruk, apel, pisang.",
+                "pilihan": [
+                  {
+                    "id": "anggur",
+                    "label": "Anggur"
+                  },
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk"
+                  },
+                  {
+                    "id": "apel",
+                    "label": "Apel"
+                  }
+                ],
+                "kunci": "jeruk",
+                "petunjuk": "Cari baris dengan turus terbanyak.",
+                "alasan": "Jeruk punya 6 turus, paling banyak."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Hewan ternak Paman Halim. Hewan mana paling banyak?",
+                "gambar": "Diagram turus hewan ternak: ayam dua ikat lima, kambing ikat lima dan III, sapi ikat lima dan I, bebek dua ikat lima dan I.",
+                "pilihan": [
+                  {
+                    "id": "sapi",
+                    "label": "Sapi"
+                  },
+                  {
+                    "id": "ayam",
+                    "label": "Ayam"
+                  },
+                  {
+                    "id": "bebek",
+                    "label": "Bebek"
+                  }
+                ],
+                "kunci": "bebek",
+                "petunjuk": "Bandingkan banyak hewan di diagram.",
+                "alasan": "Bebek ada 11, paling banyak."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Rangkaian bunga Tika. Bunga mana paling banyak?",
+                "gambar": "Diagram turus bunga: mawar ikat lima dan II, lili IIII, tulip ikat lima, aster IIII.",
+                "pilihan": [
+                  {
+                    "id": "mawar",
+                    "label": "Mawar"
+                  },
+                  {
+                    "id": "lili",
+                    "label": "Lili"
+                  },
+                  {
+                    "id": "aster",
+                    "label": "Aster"
+                  }
+                ],
+                "kunci": "mawar",
+                "petunjuk": "Hitung turus tiap bunga.",
+                "alasan": "Mawar ada 7, paling banyak."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Lebihnya",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada 11 bebek dan 10 ayam. Bebek berapa lebihnya?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Hitung maju dari 10 sampai 11.",
+                "alasan": "Banyak bebek 1 lebihnya dari banyak ayam."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 8 kambing dan 6 sapi. Kambing berapa lebihnya?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Hitung maju dari 6 sampai 8.",
+                "alasan": "Banyak kambing 2 lebihnya dari banyak sapi."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 tulip dan 4 lili. Tulip berapa lebihnya?",
+                "pilihan": [
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Hitung maju dari 4 sampai 5.",
+                "alasan": "Banyak tulip 1 lebihnya dari banyak lili."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Ada 7 jeruk dan 3 apel. Jeruk berapa lebihnya?",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Hitung maju dari 3 sampai 7.",
+                "alasan": "Jeruk 4 lebihnya dari apel."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Kurangnya dan sama banyak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada 4 aster dan 7 mawar. Aster berapa kurangnya?",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung mundur dari 7 sampai 4.",
+                "alasan": "Banyak aster 3 kurangnya dari banyak mawar."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada 1 semangka dan 3 alpukat. Semangka berapa kurangnya?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Hitung mundur dari 3 sampai 1.",
+                "alasan": "Semangka 2 kurangnya dari alpukat."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Lili IIII, aster IIII, mawar ikat lima dan II. Bunga mana sama banyak?",
+                "pilihan": [
+                  {
+                    "id": "lili-dan-aster",
+                    "label": "Lili dan aster"
+                  },
+                  {
+                    "id": "mawar-dan-lili",
+                    "label": "Mawar dan lili"
+                  },
+                  {
+                    "id": "mawar-dan-aster",
+                    "label": "Mawar dan aster"
+                  }
+                ],
+                "kunci": "lili-dan-aster",
+                "petunjuk": "Cari dua baris dengan turus yang sama.",
+                "alasan": "Lili dan aster sama-sama 4."
+              },
+              {
+                "id": "p2-c4",
+                "jenis": "pilihan",
+                "tanya": "Apel III, alpukat III, jeruk ikat lima dan II. Buah mana sama banyak?",
+                "pilihan": [
+                  {
+                    "id": "apel-dan-jeruk",
+                    "label": "Apel dan jeruk"
+                  },
+                  {
+                    "id": "apel-dan-alpukat",
+                    "label": "Apel dan alpukat"
+                  },
+                  {
+                    "id": "jeruk-dan-alpukat",
+                    "label": "Jeruk dan alpukat"
+                  }
+                ],
+                "kunci": "apel-dan-alpukat",
+                "petunjuk": "Cari dua baris dengan turus yang sama.",
+                "alasan": "Apel dan alpukat sama-sama 3."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: membaca dan menyajikan diagram gambar (TP 4, 6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Membaca diagram gambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kue cucur punya 6 bintang. Berapa anak yang suka?",
+                "gambar": "Diagram gambar kue kesukaan: kue cucur 6 bintang, onde-onde 5, lemper 3, kue talam 7.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Setiap bintang mewakili 1 anak.",
+                "alasan": "6 bintang berarti 6 anak."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lemper punya 3 bintang. Berapa anak yang suka?",
+                "gambar": "Diagram gambar kue kesukaan: kue cucur 6 bintang, onde-onde 5, lemper 3, kue talam 7.",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung bintang di baris lemper.",
+                "alasan": "3 bintang berarti 3 anak."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang menyukai warna merah?",
+                "gambar": "Diagram gambar warna kesukaan: merah 7 bintang, kuning 3, biru 5, hitam 2.",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Hitung bintang di baris merah.",
+                "alasan": "Ada 7 bintang, jadi 7 siswa."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang menyukai warna biru?",
+                "gambar": "Diagram gambar warna kesukaan: merah 7 bintang, kuning 3, biru 5, hitam 2.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Setiap bintang mewakili 1 siswa.",
+                "alasan": "Ada 5 bintang, jadi 5 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyajikan dengan gambar",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada 7 anak suka benteng. Berapa gambar di baris benteng?",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Satu gambar untuk satu anak.",
+                "alasan": "7 anak digambar dengan 7 gambar."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 4 anak suka bermain karet. Berapa gambar di barisnya?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Setiap gambar mewakili 1 anak.",
+                "alasan": "4 anak digambar dengan 4 gambar."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 pisang di gambar. Berapa bintang untuk pisang?",
+                "gambar": "Kumpulan buah: 6 pisang, 3 manggis, 9 jeruk, 4 stroberi.",
+                "pilihan": [
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Hitung pisangnya dulu.",
+                "alasan": "6 pisang digambar dengan 6 bintang."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Ada 9 jeruk di gambar. Berapa bintang untuk jeruk?",
+                "gambar": "Kumpulan buah: 6 pisang, 3 manggis, 9 jeruk, 4 stroberi.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Tandai jeruk yang sudah dihitung.",
+                "alasan": "9 jeruk digambar dengan 9 bintang."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Paling banyak di diagram gambar",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kue mana yang paling banyak disukai?",
+                "gambar": "Diagram gambar kue kesukaan: kue cucur 6 bintang, onde-onde 5, lemper 3, kue talam 7.",
+                "pilihan": [
+                  {
+                    "id": "onde-kurang-onde",
+                    "label": "Onde-onde"
+                  },
+                  {
+                    "id": "kue-cucur",
+                    "label": "Kue cucur"
+                  },
+                  {
+                    "id": "kue-talam",
+                    "label": "Kue talam"
+                  }
+                ],
+                "kunci": "kue-talam",
+                "petunjuk": "Cari baris dengan bintang terbanyak.",
+                "alasan": "Kue talam punya 7 bintang, paling banyak."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Warna apa yang paling disukai?",
+                "gambar": "Diagram gambar warna kesukaan: merah 7 bintang, kuning 3, biru 5, hitam 2.",
+                "pilihan": [
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Baris mana yang paling banyak bintangnya?",
+                "alasan": "Merah punya 7 bintang, paling banyak."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Permainan mana yang paling banyak disukai?",
+                "gambar": "Diagram gambar permainan tradisional: karet 4, lompat tali 6, petak umpet 5, benteng 7.",
+                "pilihan": [
+                  {
+                    "id": "benteng",
+                    "label": "Benteng"
+                  },
+                  {
+                    "id": "petak-umpet",
+                    "label": "Petak umpet"
+                  },
+                  {
+                    "id": "lompat-tali",
+                    "label": "Lompat tali"
+                  }
+                ],
+                "kunci": "benteng",
+                "petunjuk": "Bandingkan banyak gambar tiap baris.",
+                "alasan": "Benteng disukai 7 anak, paling banyak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: menafsirkan diagram gambar dengan lebihnya, kurangnya, dan jumlah (TP 5).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Lebihnya dan kurangnya",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Penyuka biru 5, penyuka hitam 2. Biru berapa lebihnya?",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung maju dari 2 sampai 5.",
+                "alasan": "Penyuka biru 3 lebihnya dari penyuka hitam."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Penyuka kuning 3, penyuka biru 5. Kuning berapa kurangnya?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Hitung mundur dari 5 sampai 3.",
+                "alasan": "Penyuka kuning 2 kurangnya dari penyuka biru."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Kue talam 7, kue cucur 6. Kue talam berapa lebihnya?",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Hitung maju dari 6 sampai 7.",
+                "alasan": "Kue talam 1 lebihnya dari kue cucur."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Menjumlah dari diagram",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Parsel berisi 2 mangga dan 6 pisang. Berapa jumlahnya?",
+                "gambar": "Diagram gambar parsel: jeruk 4, apel 3, pisang 6, mangga 2.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "26",
+                    "label": "26"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Jumlahkan gambar mangga dan pisang.",
+                "alasan": "2 + 6 = 8."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Parsel berisi 3 apel dan 4 jeruk. Berapa jumlahnya?",
+                "gambar": "Diagram gambar parsel: jeruk 4, apel 3, pisang 6, mangga 2.",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "34",
+                    "label": "34"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Jumlahkan gambar apel dan jeruk.",
+                "alasan": "3 + 4 = 7."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Jeruk 4, apel 3, pisang 6, mangga 2. Berapa semua buah?",
+                "gambar": "Diagram gambar parsel: jeruk 4, apel 3, pisang 6, mangga 2.",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "15",
+                "petunjuk": "Jumlahkan semua baris.",
+                "alasan": "4 + 3 + 6 + 2 = 15."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Lebih dari dua putaran",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Siswa yang berlari 3 dan 4 putaran ada berapa?",
+                "gambar": "Diagram gambar siswa berlari: 1 putaran 5 siswa, 2 putaran 3, 3 putaran 4, 4 putaran 2.",
+                "pilihan": [
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Lebih dari dua berarti 3 dan 4 putaran.",
+                "alasan": "4 siswa berlari 3 putaran, 2 siswa berlari 4 putaran. 4 + 2 = 6."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Siswa yang berlari 1 dan 2 putaran ada berapa?",
+                "gambar": "Diagram gambar siswa berlari: 1 putaran 5 siswa, 2 putaran 3, 3 putaran 4, 4 putaran 2.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Jumlahkan baris 1 putaran dan 2 putaran.",
+                "alasan": "5 + 3 = 8."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Siswa yang berlari kurang dari tiga putaran ada berapa?",
+                "gambar": "Diagram gambar siswa berlari: 1 putaran 5 siswa, 2 putaran 3, 3 putaran 4, 4 putaran 2.",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Kurang dari tiga berarti 1 dan 2 putaran.",
+                "alasan": "5 + 3 = 8."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Data bisa disajikan dengan diagram turus dan diagram gambar.",
+    "Satu turus menunjukkan satu benda; setiap lima turus diikat.",
+    "Pada diagram gambar, setiap gambar mewakili satu benda.",
+    "Dari diagram kita tahu paling banyak, sama banyak, lebihnya, dan kurangnya."
+  ],
+  "ideGame": "Mendata bersama Kak Tata: anak memilih kue tradisional kesukaan beberapa teman virtual, menulis turusnya, lalu menempel gambar di diagram gambar dan menyebut kue yang paling disukai (dari Ayo Berkarya BS hlm. 249)."
+}

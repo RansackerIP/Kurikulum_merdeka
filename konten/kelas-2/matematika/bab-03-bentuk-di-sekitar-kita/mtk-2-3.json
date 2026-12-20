@@ -1,0 +1,1395 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-3",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Bentuk di Sekitar Kita",
+    "konsep": "bangun datar segi banyak (segitiga, segi empat, segi lima, segi enam) dan bentuk lengkung termasuk lingkaran, mengurai dan menyusun bangun datar, serta bangun ruang kubus, balok, tabung, kerucut, dan bola",
+    "tujuan": [
+      "membedakan segi banyak dan bukan segi banyak;",
+      "menjelaskan ciri-ciri bangun datar (segitiga, segi empat, segi banyak, dan lingkaran);",
+      "mengurai satu bangun datar menjadi beberapa bangun datar lain;",
+      "menyusun beberapa bangun datar untuk menghasilkan bentuk segitiga, segi empat, dan segi banyak;",
+      "mengenal bangun ruang (balok, kubus, kerucut, dan bola);",
+      "menamai bangun ruang (balok, kubus, kerucut, dan bola);",
+      "mendeskripsikan perbedaan bangun datar dan bangun ruang."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 61-84; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 65-100.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 62. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "bangun datar",
+      "arti": "Bentuk yang hanya punya satu permukaan."
+    },
+    {
+      "kata": "sisi",
+      "arti": "Garis lurus pada bangun datar."
+    },
+    {
+      "kata": "segi banyak",
+      "arti": "Bangun datar yang dibatasi beberapa sisi lurus."
+    },
+    {
+      "kata": "bentuk lengkung",
+      "arti": "Bangun datar yang dibatasi garis lengkung."
+    },
+    {
+      "kata": "lingkaran",
+      "arti": "Bentuk lengkung yang bulat sempurna, seperti uang logam."
+    },
+    {
+      "kata": "mengurai",
+      "arti": "Memotong satu bangun menjadi beberapa bangun."
+    },
+    {
+      "kata": "menyusun",
+      "arti": "Menggabungkan beberapa bangun menjadi bentuk baru."
+    },
+    {
+      "kata": "bangun ruang",
+      "arti": "Bentuk yang punya lebih dari satu permukaan dan bisa diisi."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "segi-empat-harus-tegak",
+      "anggapan": "Segi empat yang diputar miring bukan segi empat lagi.",
+      "pelurusan": "Hitung sisinya. Selama ada 4 sisi lurus, itu segi empat."
+    },
+    {
+      "id": "lengkung-semua-lingkaran",
+      "anggapan": "Semua bentuk lengkung adalah lingkaran.",
+      "pelurusan": "Lingkaran hanya yang bulat sempurna. Bentuk telur juga lengkung, tetapi bukan lingkaran."
+    },
+    {
+      "id": "menyusun-boleh-menumpuk",
+      "anggapan": "Saat menyusun, potongan boleh ditumpuk.",
+      "pelurusan": "Potongan tidak boleh menumpuk. Sisinya harus saling menempel."
+    },
+    {
+      "id": "datar-ruang-sama",
+      "anggapan": "Gambar kotak dan kotak sungguhan sama saja.",
+      "pelurusan": "Kotak sungguhan punya banyak permukaan dan bisa diisi. Gambarnya hanya satu permukaan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bangun-datar",
+      "judul": "Bangun datar di sekitar kita",
+      "penjelasan": [
+        "Paman membawa sarang lebah untuk Upe.",
+        "Permukaan sarang lebah punya enam sisi.",
+        "Di kelas 1 kita kenal segitiga, segi empat, dan bentuk lengkung.",
+        "Semua bentuk itu disebut bangun datar.",
+        "Bangun datar bisa dikelompokkan.",
+        "Kelompokkan menurut sisinya, bukan warnanya."
+      ],
+      "contoh": [
+        "Segitiga, segi empat, dan bentuk lengkung adalah bangun datar."
+      ],
+      "ideInteraksi": "Anak menyeret potongan bangun datar warna-warni ke dua kotak, lalu Kak Tata bertanya apa dasar kelompoknya.",
+      "gambar": [
+        "Upe dan Paman dengan sarang lebah berisi madu; sel sarang segi enam terlihat jelas."
+      ]
+    },
+    {
+      "id": "segi-banyak-dan-lengkung",
+      "judul": "Segi banyak dan bentuk lengkung",
+      "penjelasan": [
+        "Garis lurus pada bangun datar disebut sisi.",
+        "Bangun datar yang dibatasi sisi lurus disebut segi banyak.",
+        "Segitiga dan segi empat termasuk segi banyak.",
+        "Bangun datar yang dibatasi garis lengkung disebut bentuk lengkung.",
+        "Bentuk lengkung tidak punya sisi lurus."
+      ],
+      "contoh": [
+        "Segi banyak: segitiga, segi empat, segi enam.",
+        "Bentuk lengkung: bentuk telur, lingkaran."
+      ],
+      "ideInteraksi": "Anak menelusuri tepi bangun dengan jari. Tepi lurus menyala biru, tepi lengkung menyala jingga.",
+      "gambar": [
+        "Beberapa segi banyak dengan sisi bernomor, dan beberapa bentuk lengkung."
+      ]
+    },
+    {
+      "id": "segitiga-dan-segi-empat",
+      "judul": "Ciri segitiga dan segi empat",
+      "penjelasan": [
+        "Banyak sisi menentukan nama segi banyak.",
+        "Segitiga punya 3 sisi.",
+        "Segi empat punya 4 sisi.",
+        "Segi empat bisa panjang, miring, atau sama sisi.",
+        "Yang penting sisinya ada 4."
+      ],
+      "contoh": [
+        "Kertas buku dan papan tulis berbentuk segi empat."
+      ],
+      "ideInteraksi": "Anak mengetuk tiap sisi bangun; sisi menyala dan Kak Tata menghitung: satu, dua, tiga, empat.",
+      "gambar": [
+        "Kumpulan segi empat berbagai ukuran dan arah, serta bangun bukan segi empat."
+      ]
+    },
+    {
+      "id": "segi-lima-dan-segi-enam",
+      "judul": "Segi lima dan segi enam",
+      "penjelasan": [
+        "Segi banyak dengan 5 sisi disebut segi lima.",
+        "Segi banyak dengan 6 sisi disebut segi enam.",
+        "Sarang lebah berbentuk segi enam.",
+        "Ada bunga yang berbentuk segi lima.",
+        "Tuhan Yang Maha Esa menciptakan bentuk yang indah."
+      ],
+      "contoh": [
+        "Cari benda bersisi lima atau enam di sekitarmu."
+      ],
+      "ideInteraksi": "Anak membangun segi lima dan segi enam dengan menarik stik ke papan, lalu menghitung sisinya.",
+      "gambar": [
+        "Bunga berbentuk segi lima dan sarang lebah segi enam.",
+        "Benda di sekitar dari buku: rumah burung, ubin lantai, jam dinding."
+      ]
+    },
+    {
+      "id": "lingkaran",
+      "judul": "Lingkaran",
+      "penjelasan": [
+        "Ambil satu uang logam.",
+        "Cetak bentuknya di atas kertas.",
+        "Putar uang logam di atas cetakannya.",
+        "Bentuknya tetap pas.",
+        "Uang logam termasuk contoh lingkaran.",
+        "Lingkaran terlihat bulat sempurna."
+      ],
+      "contoh": [
+        "Bentuk telur juga lengkung, tetapi tidak bulat sempurna."
+      ],
+      "ideInteraksi": "Anak memutar koin di atas cetakannya; koin tetap pas. Lalu anak memutar bentuk telur; bentuknya tidak pas lagi.",
+      "gambar": [
+        "Uang logam di atas kertas dengan cetakan lingkaran pensil."
+      ]
+    },
+    {
+      "id": "mengurai-bangun-datar",
+      "judul": "Mengurai bangun datar",
+      "penjelasan": [
+        "Mengurai artinya memotong satu bangun menjadi beberapa bangun.",
+        "Bentuk ini bisa diurai jadi 2 segitiga dan 1 segi empat.",
+        "Bentuk yang sama juga bisa jadi 2 segitiga dan 2 segi empat.",
+        "Cara mengurai memengaruhi hasilnya.",
+        "Tarik garis dulu, lalu gunting."
+      ],
+      "contoh": [
+        "Segi empat dipotong dari sudut ke sudut menjadi 2 segitiga."
+      ],
+      "ideInteraksi": "Anak menarik garis putus-putus di atas bangun, lalu mengetuk gunting; potongan terpisah dan diberi nama.",
+      "gambar": [
+        "Bentuk segi enam memanjang dengan garis putus-putus, hasil uraian 2 segitiga dan 1 segi empat."
+      ]
+    },
+    {
+      "id": "menyusun-bangun-datar",
+      "judul": "Menyusun bangun datar",
+      "penjelasan": [
+        "Beberapa bangun datar bisa disusun jadi bentuk baru.",
+        "2 segitiga dan 1 segi empat bisa jadi segi enam.",
+        "Susunannya bisa berbeda-beda.",
+        "Potongan tidak boleh menumpuk.",
+        "Sisi potongan harus saling menempel."
+      ],
+      "contoh": [
+        "2 segitiga disusun bisa menjadi segi empat atau segitiga besar."
+      ],
+      "ideInteraksi": "Anak menyeret potongan tangram ke papan; potongan menempel bila sisinya pas dan tidak menumpuk.",
+      "gambar": [
+        "Dua segitiga dan satu segi empat, lalu hasil susunannya menjadi segi enam."
+      ]
+    },
+    {
+      "id": "bangun-ruang",
+      "judul": "Bangun ruang",
+      "penjelasan": [
+        "Bangun datar hanya punya satu permukaan.",
+        "Bangun ruang punya lebih dari satu permukaan.",
+        "Bangun ruang bisa diisi.",
+        "Bola, tabung, dan kerucut punya permukaan lengkung, mudah menggelinding.",
+        "Kubus dan balok permukaannya datar.",
+        "Permukaan kubus berupa segi empat yang sama ukurannya."
+      ],
+      "contoh": [
+        "Kardus berbentuk balok. Dadu berbentuk kubus.",
+        "Botol minum berbentuk tabung. Topi ulang tahun berbentuk kerucut."
+      ],
+      "ideInteraksi": "Anak mendorong benda di bidang miring; benda berpermukaan lengkung menggelinding, kubus dan balok tetap diam.",
+      "gambar": [
+        "Kubus, balok, tabung, kerucut, dan bola dengan nama di bawahnya.",
+        "Benda sehari-hari: kardus, kubus rubik, botol minum, topi kerucut, bola basket."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak berburu bentuk di rumah: cari benda segi empat, lingkaran, kubus, dan tabung.",
+      "belum-konsisten": "Siapkan potongan kertas segitiga dan segi empat. Minta anak menyusunnya menjadi bentuk baru.",
+      "perlu-didampingi": "Pakai benda nyata berbentuk segi banyak dan hitung sisinya bersama. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: segi banyak dan bentuk lengkung, nama dan banyak sisi (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Segi banyak atau bukan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan segi banyak?",
+                "pilihan": [
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran",
+                    "gambar": "Lingkaran hijau"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga",
+                    "gambar": "Segitiga sama sisi berwarna merah muda"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat",
+                    "gambar": "Segi empat biru"
+                  }
+                ],
+                "kunci": "lingkaran",
+                "petunjuk": "Cari bangun yang tepinya lengkung.",
+                "alasan": "Lingkaran dibatasi garis lengkung, jadi bukan segi banyak."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk segi banyak?",
+                "pilihan": [
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam",
+                    "gambar": "Segi enam kuning"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran",
+                    "gambar": "Lingkaran hijau"
+                  },
+                  {
+                    "id": "bentuk-telur",
+                    "label": "Bentuk telur",
+                    "gambar": "Bentuk telur jingga"
+                  }
+                ],
+                "kunci": "segi-enam",
+                "petunjuk": "Cari bangun yang semua tepinya lurus.",
+                "alasan": "Segi enam dibatasi 6 sisi lurus."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bentuk lengkung?",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga",
+                    "gambar": "Segitiga sama sisi berwarna merah muda"
+                  },
+                  {
+                    "id": "bentuk-telur",
+                    "label": "Bentuk telur",
+                    "gambar": "Bentuk telur jingga"
+                  },
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima",
+                    "gambar": "Segi lima ungu"
+                  }
+                ],
+                "kunci": "bentuk-telur",
+                "petunjuk": "Bentuk lengkung dibatasi garis lengkung.",
+                "alasan": "Bentuk telur tidak punya sisi lurus."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Banyak sisi bangun datar",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak sisi segi enam?",
+                "gambar": "Segi enam kuning dengan sisi bernomor.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Nama segi banyak menunjukkan banyak sisinya.",
+                "alasan": "Segi enam punya 6 sisi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak sisi segitiga?",
+                "gambar": "Segitiga sama sisi berwarna merah muda",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung tepi lurusnya.",
+                "alasan": "Segitiga punya 3 sisi."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak sisi segi lima?",
+                "gambar": "Segi lima ungu.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Hitung sisinya satu per satu.",
+                "alasan": "Segi lima punya 5 sisi."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak sisi segi empat?",
+                "gambar": "Segi empat biru diputar miring.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Ketuk tiap sisi sambil menghitung.",
+                "alasan": "Segi empat punya 4 sisi."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Nama bangun dari sisinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bangun ini punya 5 sisi. Apa namanya?",
+                "gambar": "Segi lima ungu.",
+                "pilihan": [
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima"
+                  },
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam"
+                  }
+                ],
+                "kunci": "segi-lima",
+                "petunjuk": "Lima sisi, jadi segi ....",
+                "alasan": "Segi banyak dengan 5 sisi disebut segi lima."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bangun ini punya 6 sisi. Apa namanya?",
+                "gambar": "Segi enam kuning.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima"
+                  },
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam"
+                  }
+                ],
+                "kunci": "segi-enam",
+                "petunjuk": "Hitung sisinya.",
+                "alasan": "Segi banyak dengan 6 sisi disebut segi enam."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bangun ini punya 3 sisi. Apa namanya?",
+                "gambar": "Segitiga hijau miring.",
+                "pilihan": [
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran"
+                  }
+                ],
+                "kunci": "segitiga",
+                "petunjuk": "Tiga sisi, jadi segi ....",
+                "alasan": "Segi banyak dengan 3 sisi disebut segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Bentuk benda di sekitar",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Sarang lebah berbentuk apa?",
+                "gambar": "Sarang lebah dengan madu.",
+                "pilihan": [
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam"
+                  },
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran"
+                  }
+                ],
+                "kunci": "segi-enam",
+                "petunjuk": "Hitung sisi satu lubang sarang lebah.",
+                "alasan": "Tiap lubang sarang lebah punya 6 sisi."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Uang logam berbentuk apa?",
+                "gambar": "Uang logam.",
+                "pilihan": [
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  }
+                ],
+                "kunci": "lingkaran",
+                "petunjuk": "Uang logam bulat sempurna.",
+                "alasan": "Uang logam termasuk contoh lingkaran."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Bunga ini berbentuk apa?",
+                "gambar": "Bunga lima kelopak membentuk segi lima.",
+                "pilihan": [
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima"
+                  },
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  }
+                ],
+                "kunci": "segi-lima",
+                "petunjuk": "Hitung ujung kelopaknya.",
+                "alasan": "Bunga ini membentuk segi lima."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: ciri bangun datar, segi empat, dan lingkaran (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Mencocokkan bangun dan cirinya",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segitiga",
+                    "kanan": "3 sisi"
+                  },
+                  {
+                    "kiri": "Segi empat",
+                    "kanan": "4 sisi"
+                  },
+                  {
+                    "kiri": "Lingkaran",
+                    "kanan": "Satu garis lengkung"
+                  }
+                ],
+                "petunjuk": "Hitung sisinya. Lingkaran tidak punya sisi lurus.",
+                "alasan": "Segitiga 3 sisi, segi empat 4 sisi, lingkaran satu garis lengkung."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segi lima",
+                    "kanan": "5 sisi"
+                  },
+                  {
+                    "kiri": "Segi enam",
+                    "kanan": "6 sisi"
+                  },
+                  {
+                    "kiri": "Segitiga",
+                    "kanan": "3 sisi"
+                  }
+                ],
+                "petunjuk": "Nama segi banyak menunjukkan banyak sisi.",
+                "alasan": "Segi lima 5 sisi, segi enam 6 sisi, segitiga 3 sisi."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama dengan gambar bangunnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bangun biru",
+                    "kanan": "Segi empat",
+                    "gambarKiri": "Segi empat biru"
+                  },
+                  {
+                    "kiri": "Bangun kuning",
+                    "kanan": "Segi enam",
+                    "gambarKiri": "Segi enam kuning"
+                  },
+                  {
+                    "kiri": "Bangun hijau",
+                    "kanan": "Lingkaran",
+                    "gambarKiri": "Lingkaran hijau"
+                  }
+                ],
+                "petunjuk": "Hitung sisi tiap gambar.",
+                "alasan": "Bangun biru segi empat, kuning segi enam, hijau lingkaran."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menemukan segi empat",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang segi empat?",
+                "pilihan": [
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima",
+                    "gambar": "Segi lima ungu"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga",
+                    "gambar": "Segitiga sama sisi berwarna merah muda"
+                  },
+                  {
+                    "id": "segi-empat-miring",
+                    "label": "Segi empat miring",
+                    "gambar": "Segi empat biru diputar miring"
+                  }
+                ],
+                "kunci": "segi-empat-miring",
+                "petunjuk": "Cari bangun dengan 4 sisi.",
+                "alasan": "Segi empat miring tetap punya 4 sisi."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang segi empat?",
+                "pilihan": [
+                  {
+                    "id": "segi-empat-panjang",
+                    "label": "Segi empat panjang",
+                    "gambar": "Segi empat panjang hijau"
+                  },
+                  {
+                    "id": "bentuk-telur",
+                    "label": "Bentuk telur",
+                    "gambar": "Bentuk telur jingga"
+                  },
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam",
+                    "gambar": "Segi enam kuning"
+                  }
+                ],
+                "kunci": "segi-empat-panjang",
+                "petunjuk": "Hitung sisi tiap bangun.",
+                "alasan": "Segi empat panjang punya 4 sisi."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan segi empat?",
+                "pilihan": [
+                  {
+                    "id": "segi-empat-besar",
+                    "label": "Segi empat besar",
+                    "gambar": "Segi empat besar biru"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga",
+                    "gambar": "Segitiga sama sisi berwarna merah muda"
+                  },
+                  {
+                    "id": "segi-empat-kecil",
+                    "label": "Segi empat kecil",
+                    "gambar": "Segi empat kecil merah"
+                  }
+                ],
+                "kunci": "segitiga",
+                "petunjuk": "Cari bangun yang sisinya tidak 4.",
+                "alasan": "Segitiga hanya punya 3 sisi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Lingkaran atau bukan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lingkaran?",
+                "pilihan": [
+                  {
+                    "id": "bulat-sempurna",
+                    "label": "Bulat sempurna",
+                    "gambar": "Lingkaran hijau"
+                  },
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam",
+                    "gambar": "Segi enam kuning"
+                  },
+                  {
+                    "id": "bentuk-telur",
+                    "label": "Bentuk telur",
+                    "gambar": "Bentuk telur jingga"
+                  }
+                ],
+                "kunci": "bulat-sempurna",
+                "petunjuk": "Lingkaran bulat sempurna.",
+                "alasan": "Lingkaran terlihat bulat sempurna seperti uang logam."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Uang logam diputar di atas cetakannya. Bentuknya tetap pas. Bentuk apa itu?",
+                "pilihan": [
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran"
+                  },
+                  {
+                    "id": "bentuk-telur",
+                    "label": "Bentuk telur"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  }
+                ],
+                "kunci": "lingkaran",
+                "petunjuk": "Bentuk yang tetap pas saat diputar bulat sempurna.",
+                "alasan": "Uang logam berbentuk lingkaran."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Bentuk telur diputar di atas cetakannya. Apakah tetap pas?",
+                "pilihan": [
+                  {
+                    "id": "tidak-pas",
+                    "label": "Tidak pas"
+                  },
+                  {
+                    "id": "tetap-pas",
+                    "label": "Tetap pas"
+                  }
+                ],
+                "kunci": "tidak-pas",
+                "petunjuk": "Bentuk telur tidak bulat sempurna.",
+                "alasan": "Bentuk telur bukan lingkaran, jadi tidak pas saat diputar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: mengurai dan menyusun bangun datar (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Hasil mengurai",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Bentuk ini diurai di dua garis. Hasilnya apa?",
+                "gambar": "Bentuk segi enam memanjang dengan dua garis putus-putus tegak.",
+                "pilihan": [
+                  {
+                    "id": "2-segi-empat",
+                    "label": "2 segi empat"
+                  },
+                  {
+                    "id": "3-segitiga",
+                    "label": "3 segitiga"
+                  },
+                  {
+                    "id": "2-segitiga-1-segi-empat",
+                    "label": "2 segitiga, 1 segi empat"
+                  }
+                ],
+                "kunci": "2-segitiga-1-segi-empat",
+                "petunjuk": "Lihat potongan di kiri, tengah, dan kanan.",
+                "alasan": "Ujung kiri dan kanan jadi segitiga, tengahnya segi empat."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Segi empat dipotong dari sudut ke sudut. Hasilnya apa?",
+                "gambar": "Segi empat dengan garis putus-putus dari sudut ke sudut.",
+                "pilihan": [
+                  {
+                    "id": "2-segi-empat",
+                    "label": "2 segi empat"
+                  },
+                  {
+                    "id": "2-segitiga",
+                    "label": "2 segitiga"
+                  },
+                  {
+                    "id": "1-segi-lima",
+                    "label": "1 segi lima"
+                  }
+                ],
+                "kunci": "2-segitiga",
+                "petunjuk": "Garisnya menghubungkan dua sudut.",
+                "alasan": "Segi empat terbelah menjadi 2 segitiga."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Segi empat dipotong lurus di tengah. Hasilnya apa?",
+                "gambar": "Segi empat dengan garis putus-putus tegak di tengah.",
+                "pilihan": [
+                  {
+                    "id": "2-segi-empat",
+                    "label": "2 segi empat"
+                  },
+                  {
+                    "id": "2-segitiga",
+                    "label": "2 segitiga"
+                  },
+                  {
+                    "id": "1-segitiga",
+                    "label": "1 segitiga"
+                  }
+                ],
+                "kunci": "2-segi-empat",
+                "petunjuk": "Garisnya sejajar dengan sisi.",
+                "alasan": "Segi empat terbelah menjadi 2 segi empat kecil."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Hasil menyusun",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "2 segitiga dan 1 segi empat disusun. Mana hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "segi-enam-memanjang",
+                    "label": "Segi enam memanjang",
+                    "gambar": "Segi enam memanjang"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran",
+                    "gambar": "Lingkaran hijau"
+                  },
+                  {
+                    "id": "bentuk-telur",
+                    "label": "Bentuk telur",
+                    "gambar": "Bentuk telur jingga"
+                  }
+                ],
+                "kunci": "segi-enam-memanjang",
+                "petunjuk": "Potongan lurus disusun jadi bentuk bersisi lurus.",
+                "alasan": "Potongan bersisi lurus menghasilkan segi banyak, yaitu segi enam."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "2 segitiga sama besar disusun. Bisa jadi apa?",
+                "pilihan": [
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima",
+                    "gambar": "Segi lima ungu"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat",
+                    "gambar": "Segi empat dari dua segitiga"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran",
+                    "gambar": "Lingkaran hijau"
+                  }
+                ],
+                "kunci": "segi-empat",
+                "petunjuk": "Tempelkan sisi terpanjangnya.",
+                "alasan": "Dua segitiga yang ditempel sisinya bisa jadi segi empat."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Segi empat dan segitiga disusun di atasnya. Bentuknya seperti apa?",
+                "pilihan": [
+                  {
+                    "id": "telur",
+                    "label": "Telur",
+                    "gambar": "Bentuk telur"
+                  },
+                  {
+                    "id": "rumah",
+                    "label": "Rumah",
+                    "gambar": "Bentuk rumah: segitiga di atas segi empat"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola",
+                    "gambar": "Lingkaran"
+                  }
+                ],
+                "kunci": "rumah",
+                "petunjuk": "Segitiga di atas seperti atap.",
+                "alasan": "Segitiga di atas segi empat membentuk rumah, yaitu segi lima."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Aturan menyusun",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Saat menyusun, apakah potongan boleh menumpuk?",
+                "pilihan": [
+                  {
+                    "id": "boleh-menumpuk",
+                    "label": "Boleh menumpuk"
+                  },
+                  {
+                    "id": "tidak-boleh-menumpuk",
+                    "label": "Tidak boleh menumpuk"
+                  }
+                ],
+                "kunci": "tidak-boleh-menumpuk",
+                "petunjuk": "Ingat aturan menyusun bangun datar.",
+                "alasan": "Potongan tidak boleh menumpuk, sisinya harus menempel."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat menyusun, sisi potongan harus bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "saling-menumpuk",
+                    "label": "Saling menumpuk"
+                  },
+                  {
+                    "id": "saling-menempel",
+                    "label": "Saling menempel"
+                  },
+                  {
+                    "id": "saling-berjauhan",
+                    "label": "Saling berjauhan"
+                  }
+                ],
+                "kunci": "saling-menempel",
+                "petunjuk": "Potongan disusun rapat.",
+                "alasan": "Sisi potongan harus saling menempel."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Banyak potongan uraian",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Segi empat diberi 2 garis dari sudut ke sudut. Ada berapa segitiga?",
+                "gambar": "Segi empat dengan dua garis silang dari sudut ke sudut.",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Hitung potongan yang terbentuk.",
+                "alasan": "Dua garis silang membagi segi empat menjadi 4 segitiga."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Segi enam diberi garis dari tengah ke tiap sudut. Ada berapa segitiga?",
+                "gambar": "Segi enam dengan garis dari titik tengah ke enam sudutnya.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Hitung segitiga satu per satu.",
+                "alasan": "Segi enam punya 6 sudut, jadi terbentuk 6 segitiga."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Segi lima diberi garis dari tengah ke tiap sudut. Ada berapa segitiga?",
+                "gambar": "Segi lima dengan garis dari titik tengah ke lima sudutnya.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Satu sudut, satu garis.",
+                "alasan": "Segi lima punya 5 sudut, jadi terbentuk 5 segitiga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: bangun ruang dan bedanya dengan bangun datar (TP 5, 6, 7).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Bangun datar atau ruang",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bangun ruang?",
+                "pilihan": [
+                  {
+                    "id": "kertas-segitiga",
+                    "label": "Kertas segitiga",
+                    "gambar": "Kertas segitiga merah muda"
+                  },
+                  {
+                    "id": "kardus",
+                    "label": "Kardus",
+                    "gambar": "Kardus cokelat tertutup"
+                  },
+                  {
+                    "id": "kertas-segi-empat",
+                    "label": "Kertas segi empat",
+                    "gambar": "Kertas segi empat ungu"
+                  }
+                ],
+                "kunci": "kardus",
+                "petunjuk": "Bangun ruang bisa diisi.",
+                "alasan": "Kardus punya banyak permukaan dan bisa diisi."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bangun datar?",
+                "pilihan": [
+                  {
+                    "id": "botol-minum",
+                    "label": "Botol minum",
+                    "gambar": "Botol minum biru"
+                  },
+                  {
+                    "id": "bola-basket",
+                    "label": "Bola basket",
+                    "gambar": "Bola basket"
+                  },
+                  {
+                    "id": "kertas-lingkaran",
+                    "label": "Kertas lingkaran",
+                    "gambar": "Potongan kertas lingkaran jingga"
+                  }
+                ],
+                "kunci": "kertas-lingkaran",
+                "petunjuk": "Bangun datar hanya punya satu permukaan.",
+                "alasan": "Kertas lingkaran hanya punya satu permukaan."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Bangun ruang punya berapa permukaan?",
+                "pilihan": [
+                  {
+                    "id": "tidak-ada",
+                    "label": "Tidak ada"
+                  },
+                  {
+                    "id": "hanya-satu",
+                    "label": "Hanya satu"
+                  },
+                  {
+                    "id": "lebih-dari-satu",
+                    "label": "Lebih dari satu"
+                  }
+                ],
+                "kunci": "lebih-dari-satu",
+                "petunjuk": "Coba sentuh semua sisi kardus.",
+                "alasan": "Bangun ruang punya lebih dari satu permukaan."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Nama bangun ruang",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Dadu berbentuk bangun ruang apa?",
+                "gambar": "Dadu.",
+                "pilihan": [
+                  {
+                    "id": "balok",
+                    "label": "Balok"
+                  },
+                  {
+                    "id": "kubus",
+                    "label": "Kubus"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung"
+                  }
+                ],
+                "kunci": "kubus",
+                "petunjuk": "Semua permukaannya segi empat sama ukuran.",
+                "alasan": "Dadu berbentuk kubus."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Topi ulang tahun berbentuk apa?",
+                "gambar": "Topi ulang tahun kerucut berwarna.",
+                "pilihan": [
+                  {
+                    "id": "kerucut",
+                    "label": "Kerucut"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung"
+                  }
+                ],
+                "kunci": "kerucut",
+                "petunjuk": "Bawahnya lingkaran, atasnya runcing.",
+                "alasan": "Topi ulang tahun berbentuk kerucut."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Kardus berbentuk bangun ruang apa?",
+                "gambar": "Kardus cokelat memanjang.",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus"
+                  },
+                  {
+                    "id": "kerucut",
+                    "label": "Kerucut"
+                  },
+                  {
+                    "id": "balok",
+                    "label": "Balok"
+                  }
+                ],
+                "kunci": "balok",
+                "petunjuk": "Permukaannya segi empat, tetapi ukurannya berbeda.",
+                "alasan": "Kardus berbentuk balok."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "tanya": "Kaleng susu berbentuk apa?",
+                "gambar": "Kaleng susu.",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  }
+                ],
+                "kunci": "tabung",
+                "petunjuk": "Atas dan bawahnya lingkaran.",
+                "alasan": "Kaleng susu berbentuk tabung."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Permukaan datar atau lengkung",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang mudah menggelinding?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus",
+                    "gambar": "Kubus kuning"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola",
+                    "gambar": "Bola hijau"
+                  },
+                  {
+                    "id": "balok",
+                    "label": "Balok",
+                    "gambar": "Balok merah muda"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Cari benda berpermukaan lengkung.",
+                "alasan": "Bola berpermukaan lengkung, jadi mudah menggelinding."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang permukaannya datar semua?",
+                "pilihan": [
+                  {
+                    "id": "kerucut",
+                    "label": "Kerucut",
+                    "gambar": "Kerucut biru"
+                  },
+                  {
+                    "id": "balok",
+                    "label": "Balok",
+                    "gambar": "Balok merah muda"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung",
+                    "gambar": "Tabung ungu"
+                  }
+                ],
+                "kunci": "balok",
+                "petunjuk": "Cari benda yang tidak menggelinding.",
+                "alasan": "Balok permukaannya datar semua."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Tabung termasuk berpermukaan apa?",
+                "pilihan": [
+                  {
+                    "id": "ada-yang-lengkung",
+                    "label": "Ada yang lengkung"
+                  },
+                  {
+                    "id": "datar-semua",
+                    "label": "Datar semua"
+                  }
+                ],
+                "kunci": "ada-yang-lengkung",
+                "petunjuk": "Coba gelindingkan tabung.",
+                "alasan": "Tabung punya permukaan lengkung, jadi bisa menggelinding."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Kubus dan balok",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Permukaan kubus berbentuk segi empat yang ....",
+                "pilihan": [
+                  {
+                    "id": "sama-ukurannya",
+                    "label": "Sama ukurannya"
+                  },
+                  {
+                    "id": "berbeda-ukurannya",
+                    "label": "Berbeda ukurannya"
+                  }
+                ],
+                "kunci": "sama-ukurannya",
+                "petunjuk": "Bandingkan dadu dan kardus.",
+                "alasan": "Kubus punya permukaan segi empat yang sama ukurannya."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Permukaan balok berbentuk segi empat yang ....",
+                "pilihan": [
+                  {
+                    "id": "sama-semua-ukurannya",
+                    "label": "Sama semua ukurannya"
+                  },
+                  {
+                    "id": "berbeda-ukurannya",
+                    "label": "Berbeda ukurannya"
+                  }
+                ],
+                "kunci": "berbeda-ukurannya",
+                "petunjuk": "Lihat sisi panjang dan sisi pendek kardus.",
+                "alasan": "Balok punya permukaan segi empat yang berbeda ukurannya."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Segi banyak dibatasi sisi lurus. Bentuk lengkung dibatasi garis lengkung.",
+    "Nama segi banyak sesuai banyak sisinya, misalnya segi lima.",
+    "Lingkaran adalah bentuk lengkung yang bulat sempurna.",
+    "Bangun datar bisa diurai dan disusun menjadi bentuk baru.",
+    "Bangun ruang punya lebih dari satu permukaan dan bisa diisi."
+  ],
+  "ideGame": "Tangram digital: anak menyusun 7 potongan tangram menjadi bentuk menarik tanpa menumpuk, lalu menamai bangun datar yang muncul (dari Ayo Berkarya BS hlm. 99)."
+}
