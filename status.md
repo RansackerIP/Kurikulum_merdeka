@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pendidikan-pancasila | 1 | Pancasila dalam Kehidupanku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-01-pancasila-dalam-kehidupanku/ |
 | 5 | pendidikan-pancasila | 2 | Norma dalam Kehidupanku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-02-norma-dalam-kehidupanku/ |
+| 5 | pendidikan-pancasila | 3 | Keragaman Budaya Indonesiaku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-pancasila/bab-03-keragaman-budaya-indonesiaku/ |

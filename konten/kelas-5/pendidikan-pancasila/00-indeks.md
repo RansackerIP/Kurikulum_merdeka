@@ -11,5 +11,5 @@ Halaman PDF = halaman cetak + 16 (Buku Guru) dan + 18 (Buku Siswa).
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Pancasila dalam Kehidupanku | `pancasila-5-1` | `bab-01-pancasila-dalam-kehidupanku/` | Pancasila | 1-34 / 19-52 | `pancasila-4-4` (kelas 4) | review-guru |
 | 2 | Norma dalam Kehidupanku | `pancasila-5-2` | `bab-02-norma-dalam-kehidupanku/` | UUD NRI 1945 | 35-72 / 53-92 | `pancasila-4-2` (kelas 4) | review-guru |
-| 3 | Keragaman Budaya Indonesiaku | `pancasila-5-3` | `bab-03-keragaman-budaya-indonesiaku/` | Bhinneka Tunggal Ika | 73-120 / 93-124 | `pancasila-4-3` (kelas 4) | mentah |
+| 3 | Keragaman Budaya Indonesiaku | `pancasila-5-3` | `bab-03-keragaman-budaya-indonesiaku/` | Bhinneka Tunggal Ika | 73-120 / 93-124 | `pancasila-4-3` (kelas 4) | review-guru |
 | 4 | Aku dan Lingkungan Sekitarku | `pancasila-5-4` | `bab-04-aku-dan-lingkungan-sekitarku/` | NKRI | 121-153 / 125-154 | `pancasila-4-1`, `pancasila-4-3` (kelas 4) | mentah |
