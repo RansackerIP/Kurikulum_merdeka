@@ -14,7 +14,7 @@ Urutan mengikuti buku. Kode bab = `mtk-1-<nomor>`.
 | 4 | Mengenal Bentuk | `bab-04-mengenal-bentuk/` | mtk-1-1 | review-guru |
 | 5 | Ayo Membilang sampai dengan 20 | `bab-05-ayo-membilang-sampai-dengan-20/` | mtk-1-1 | review-guru |
 | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | `bab-06-penjumlahan-dan-pengurangan-sampai-dengan-20/` | mtk-1-2, mtk-1-3, mtk-1-5 | review-guru |
-| 7 | Mengukur Panjang Benda | `bab-07-mengukur-panjang-benda/` | (ditentukan saat dikerjakan) | mentah |
+| 7 | Mengukur Panjang Benda | `bab-07-mengukur-panjang-benda/` | – | review-guru |
 | 8 | Mengenal Diagram | `bab-08-mengenal-diagram/` | (ditentukan saat dikerjakan) | mentah |
 
 Alat bantu lintas bab: `konten/alat-bantu.md`. Pemeriksa: `python3 skema/cek-bab.py <folder bab>`.

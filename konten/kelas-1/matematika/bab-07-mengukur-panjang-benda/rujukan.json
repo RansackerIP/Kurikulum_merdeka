@@ -1,0 +1,617 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-1-7",
+  "fase": "A",
+  "elemen": [
+    "Pengukuran"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-566-x",
+      "file": "sumber/kelas-1/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-877-8",
+      "file": "sumber/kelas-1/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik dapat membandingkan panjang. Mereka dapat mengukur dan mengestimasi panjang benda menggunakan satuan tidak baku.",
+      "elemen": "Pengukuran",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "membandingkan panjang dari dua benda;",
+      "halaman": {
+        "bukuGuru": [
+          "164"
+        ]
+      }
+    },
+    {
+      "teks": "mengurutkan benda berdasarkan panjang benda;",
+      "halaman": {
+        "bukuGuru": [
+          "164"
+        ]
+      }
+    },
+    {
+      "teks": "mengestimasi panjang benda dengan menggunakan satuan tidak baku;",
+      "halaman": {
+        "bukuGuru": [
+          "164"
+        ]
+      }
+    },
+    {
+      "teks": "mengukur panjang benda menggunakan objek lain dalam satuan tidak baku.",
+      "halaman": {
+        "bukuGuru": [
+          "164"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Membandingkan dan Mengurutkan Panjang Benda",
+      "pembagian": "buku",
+      "materiId": [
+        "tinggi-pendek",
+        "paling-tinggi",
+        "panjang-pendek",
+        "tinggi-rendah"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "166-169"
+        ],
+        "bukuSiswa": [
+          "199-207"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Mengukur Panjang Benda",
+      "pembagian": "buku",
+      "materiId": [
+        "alat-ukur",
+        "cara-mengukur",
+        "hasil-berbeda",
+        "menebak-panjang"
+      ],
+      "tujuanPembelajaran": [
+        3,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "170-172"
+        ],
+        "bukuSiswa": [
+          "208-213"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "200",
+          "202",
+          "205"
+        ]
+      },
+      "catatan": "Dari pohon pisang A-B, pensil warna, dan Ayo Berlatih no. 1; varian Malosi-Wei dari BG hlm. 166."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "200",
+          "202",
+          "205"
+        ]
+      },
+      "catatan": "Dari pohon pisang A-B, pensil warna, dan Ayo Berlatih no. 1; varian Malosi-Wei dari BG hlm. 166."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "200",
+          "202",
+          "205"
+        ]
+      },
+      "catatan": "Dari pohon pisang A-B, pensil warna, dan Ayo Berlatih no. 1; varian Malosi-Wei dari BG hlm. 166."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "205",
+          "214"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 dan Evaluasi no. 1 (sisir); varian pita dan ular usulan."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "205",
+          "214"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 dan Evaluasi no. 1 (sisir); varian pita dan ular usulan."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "205",
+          "214"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 dan Evaluasi no. 1 (sisir); varian pita dan ular usulan."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "200",
+          "199"
+        ]
+      },
+      "catatan": "Pohon pisang B sama tinggi dengan C; Kira sama tinggi dengan Upe dari BG hlm. 167."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "200",
+          "199"
+        ]
+      },
+      "catatan": "Pohon pisang B sama tinggi dengan C; Kira sama tinggi dengan Upe dari BG hlm. 167."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "205",
+          "214",
+          "207"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3 (pohon), Evaluasi no. 2 (kapal), Ayo Berlatih no. 6 (payung)."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "205",
+          "214",
+          "207"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3 (pohon), Evaluasi no. 2 (kapal), Ayo Berlatih no. 6 (payung)."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "205",
+          "214",
+          "207"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3 (pohon), Evaluasi no. 2 (kapal), Ayo Berlatih no. 6 (payung)."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "206",
+          "207",
+          "203"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4 (bunga), no. 7 (burung), cerita Kupu-Kupu Terbang."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "206",
+          "207",
+          "203"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4 (bunga), no. 7 (burung), cerita Kupu-Kupu Terbang."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "206",
+          "207",
+          "203"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4 (bunga), no. 7 (burung), cerita Kupu-Kupu Terbang."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "206",
+          "207"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4, 6, dan 7 (urutan)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "206",
+          "207"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4, 6, dan 7 (urutan)."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "206",
+          "207"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4, 6, dan 7 (urutan)."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": []
+      },
+      "catatan": "Dari soal Pengayaan BG hlm. 174 no. 1-2 (tidak ada di Buku Siswa)."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": []
+      },
+      "catatan": "Dari soal Pengayaan BG hlm. 174 no. 1-2 (tidak ada di Buku Siswa)."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "215"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 dan Evaluasi no. 5."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "215"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 dan Evaluasi no. 5."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "215"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 dan Evaluasi no. 5."
+    },
+    {
+      "varianId": "p3-a4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "215"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 dan Evaluasi no. 5."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "216"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 dan Evaluasi no. 6."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "216"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 dan Evaluasi no. 6."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "216"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 dan Evaluasi no. 6."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "213",
+          "216"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 dan 4, Evaluasi no. 6."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "213",
+          "216"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 dan 4, Evaluasi no. 6."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "212",
+          "213",
+          "216"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 dan 4, Evaluasi no. 6."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "209",
+          "216"
+        ]
+      },
+      "catatan": "Dari gambar cara mengukur meja dengan sedotan dan Evaluasi no. 7; varian buku usulan."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "209",
+          "216"
+        ]
+      },
+      "catatan": "Dari gambar cara mengukur meja dengan sedotan dan Evaluasi no. 7; varian buku usulan."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "209",
+          "216"
+        ]
+      },
+      "catatan": "Dari gambar cara mengukur meja dengan sedotan dan Evaluasi no. 7; varian buku usulan."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "210",
+          "213"
+        ]
+      },
+      "catatan": "Dari panjang buku dengan stik dan uang logam serta Ayo Berlatih no. 3; varian pensil usulan."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "210",
+          "213"
+        ]
+      },
+      "catatan": "Dari panjang buku dengan stik dan uang logam serta Ayo Berlatih no. 3; varian pensil usulan."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "210",
+          "213"
+        ]
+      },
+      "catatan": "Dari panjang buku dengan stik dan uang logam serta Ayo Berlatih no. 3; varian pensil usulan."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "211"
+        ]
+      },
+      "catatan": "Dari Tahukah Kalian (jarak aman) dan Ayo Mencoba (tebakanku); varian tebakan usulan."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "211"
+        ]
+      },
+      "catatan": "Dari Tahukah Kalian (jarak aman) dan Ayo Mencoba (tebakanku); varian tebakan usulan."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "211"
+        ]
+      },
+      "catatan": "Dari Tahukah Kalian (jarak aman) dan Ayo Mencoba (tebakanku); varian tebakan usulan."
+    }
+  ],
+  "alatBantu": [
+    "alat-satuan-tidak-baku",
+    "alat-kertas-berpetak"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-B dari buku; pemecahan per konsep mengikuti urutan Buku Siswa, penamaan bagian oleh penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun dari cerita Mencuci Tangan, pohon pisang, dan cara mengukur meja."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari F Interaksi Guru dengan Orang Tua/Wali (BG hlm. 172) dan Remedial (BG hlm. 174)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari penjelasan buku; kesalahan umum usulan, kecuali hasil-harus-sama dari BS hlm. 210."
+    }
+  ],
+  "catatanReview": [
+    "Bab 7 tidak punya prasyarat bab; membilang sampai 10 (mtk-1-1) dipakai untuk menghitung alat ukur, tetapi BG tidak menyebut prasyarat. Mohon dicek.",
+    "Skema Pembelajaran BG hlm. 165 subbab B menulis kata kunci 'Menghitung maju, Menghitung mundur' dan sumber 'Uang logam, Sedotan, Penjepit kertas'; kata kunci itu tampaknya salin dari bab lain. Kata kunci bab ini disusun dari isi subbab.",
+    "Kunci BG hlm. 169 no. 5: urutan pohon dari paling pendek 'B, C, D, A atau B, D, C, A' (C dan D sama tinggi). Soal urutkan app hanya menerima satu urutan, jadi no. 5 tidak dijadikan soal urutkan.",
+    "Banyak benda/kotak di soal diambil dari kunci BG hlm. 172 dan gambar BS hlm. 212-216 (sisir 6, gunting 5, jam tangan 7, sendok 8 penjepit; kucing 2, sapi 5, jerapah 9 kotak; pensil A 4, B 8, C 5; pita A 6, B 5, C 4; buku 2 stik/12 uang logam; botol 2 stik/7 penjepit). Kunci BG pensil no. 1: 7 penjepit; Evaluasi pensil: 9 penjepit.",
+    "Evaluasi no. 7 (cara Kira mengukur kotak pensil dengan benda berbeda-beda) tidak ada kunci di BG; diadaptasi menjadi soal memilih cara mengukur yang benar (p4-a).",
+    "Soal p2-d diambil dari Pengayaan BG (nama Mira, Dika, Ina, Susi hanya ada di soal itu).",
+    "Soal urutkan (p2-c) belum tampil di app (jenis urutkan menyusul).",
+    "Ayo Bermain berbaris, Ayo Mencoba tabel pengukuran, Evaluasi no. 4 (bercerita), dan Ayo Berkarya mencetak kaki belum menjadi soal app."
+  ]
+}
