@@ -1,0 +1,919 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-1-6",
+    "kelas": 1,
+    "mapel": "big",
+    "nomor": 6,
+    "judul": "My garden is colorful",
+    "konsep": "nama warna dalam bahasa Inggris (red, blue, yellow, green, dan lainnya)",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu mengidentifikasi macam-macam warna.",
+      "Children are able to identify different kind of colors."
+    ],
+    "sumber": "My Next Words Grade I, Teacher's Book (2021) hlm. 36-41; Student's Book hlm. 54-61",
+    "catatan": "Unit 6 buku My Next Words. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi; guru Miss Rahma (Bu Rahma), Miss Nina, Mr. Togar (Pak Togar). Subbab = kegiatan Prosedur Kegiatan Buku Guru (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "red",
+      "arti": "merah"
+    },
+    {
+      "kata": "blue",
+      "arti": "biru"
+    },
+    {
+      "kata": "yellow",
+      "arti": "kuning"
+    },
+    {
+      "kata": "green",
+      "arti": "hijau"
+    },
+    {
+      "kata": "black, white",
+      "arti": "hitam, putih"
+    },
+    {
+      "kata": "pink",
+      "arti": "merah muda"
+    },
+    {
+      "kata": "orange",
+      "arti": "oranye"
+    },
+    {
+      "kata": "brown",
+      "arti": "cokelat"
+    },
+    {
+      "kata": "purple",
+      "arti": "ungu"
+    },
+    {
+      "kata": "What color is it?",
+      "arti": "Warnanya apa?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "pink-purple",
+      "anggapan": "Pink dan purple dianggap warna yang sama.",
+      "pelurusan": "Pink itu merah muda. Purple itu ungu."
+    },
+    {
+      "id": "orange-buah",
+      "anggapan": "Orange hanya nama buah.",
+      "pelurusan": "Orange juga nama warna, yaitu oranye."
+    }
+  ],
+  "materi": [
+    {
+      "id": "taman-aisyah",
+      "judul": "Taman Aisyah",
+      "penjelasan": [
+        "Ini Aisyah dan ibunya. Mereka di taman.",
+        "Di taman ada tiga pohon dan satu burung.",
+        "Bunganya banyak dan warna-warni.",
+        "Ada blue, white, purple, dan yellow.",
+        "Ada juga pink, red, dan orange.",
+        "My garden is colorful. Tamanku warna-warni."
+      ],
+      "contoh": [
+        "3 trees",
+        "1 bird",
+        "many flowers"
+      ],
+      "ideInteraksi": "Anak mengetuk bunga di taman. Tiap bunga menyebut warnanya dalam bahasa Inggris.",
+      "gambar": [
+        "Aisyah dan ibunya di taman dengan tiga pohon, satu burung, dan bunga warna-warni."
+      ]
+    },
+    {
+      "id": "sepuluh-warna",
+      "judul": "Balon sepuluh warna",
+      "penjelasan": [
+        "Lihat, ada banyak balon. Ayo hitung.",
+        "Red itu merah. Yellow itu kuning.",
+        "Green itu hijau. Blue itu biru.",
+        "Black itu hitam. Brown itu cokelat.",
+        "White itu putih. Purple itu ungu.",
+        "Pink itu merah muda. Orange itu oranye."
+      ],
+      "contoh": [
+        "red balloon",
+        "blue balloon"
+      ],
+      "ideInteraksi": "Sepuluh balon melayang. Anak mengetuk balon, balon menyebut warnanya lalu meletus jadi confetti.",
+      "gambar": [
+        "Sepuluh balon: merah, kuning, hijau, biru, hitam, cokelat, putih, ungu, merah muda, oranye."
+      ]
+    },
+    {
+      "id": "bisik-berantai",
+      "judul": "Permainan bisik berantai",
+      "penjelasan": [
+        "Ayo main bisik berantai.",
+        "Guru membisikkan satu warna ke anak pertama.",
+        "Anak pertama membisikkan ke anak kedua.",
+        "Anak terakhir mengambil kertas warna itu.",
+        "Lalu ia menyebut warnanya keras-keras."
+      ],
+      "contoh": [
+        "green",
+        "orange"
+      ],
+      "ideInteraksi": "Bisikan berjalan dari tokoh ke tokoh. Anak mendengar warnanya, lalu mengetuk kertas lipat yang warnanya sama.",
+      "gambar": [
+        "Empat anak berbaris di kelas; kertas lipat warna-warni di lantai."
+      ]
+    },
+    {
+      "id": "dengar-warnai",
+      "judul": "Dengar dan warnai",
+      "penjelasan": [
+        "Dengarkan, lalu warnai.",
+        "Number one is blue. Angka satu warnanya biru.",
+        "Number three is green. Number five is orange.",
+        "Bag is orange. Book is red.",
+        "Pencil is purple. Ruler is brown."
+      ],
+      "contoh": [
+        "Number ten is red.",
+        "Sharpener is pink."
+      ],
+      "ideInteraksi": "Gambar garis bernomor. Kak Tata menyebut warna, anak memilih krayon lalu mengetuk bagian gambar untuk mewarnainya.",
+      "gambar": [
+        "Aisyah berpayung di bawah hujan, bagian gambar bernomor 1-6.",
+        "Angka 1, 3, 5, 8, 10 bermata untuk diwarnai.",
+        "Joshua dan Kimi dengan tas, pensil, rautan, buku, penggaris, kursi untuk diwarnai."
+      ]
+    },
+    {
+      "id": "baju-aisyah",
+      "judul": "Tunjuk dan sebut warna",
+      "penjelasan": [
+        "Lihat baju Aisyah.",
+        "Jilbab Aisyah brown. Cokelat.",
+        "Bajunya yellow. Kuning.",
+        "Roknya green. Hijau.",
+        "Tasnya blue. Biru. Sepatunya black. Hitam.",
+        "Joshua bertanya: What color is it?"
+      ],
+      "contoh": [
+        "Bag is blue.",
+        "Shoes is black."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian pakaian Aisyah, lalu mengetuk kotak warna yang cocok.",
+      "gambar": [
+        "Aisyah berjilbab cokelat, baju kuning, rok hijau, tas biru, sepatu hitam; kotak warna di samping."
+      ]
+    },
+    {
+      "id": "lagu-warna",
+      "judul": "Lagu Show me blue",
+      "penjelasan": [
+        "Ayo bernyanyi dengan nada Row, Row, Row Your Boat.",
+        "Blue, blue, show me blue. Blue, blue, blue.",
+        "Red, red, show me red. Red, red, red.",
+        "Green, green, show me green.",
+        "Yellow, yellow, show me yellow."
+      ],
+      "ideInteraksi": "Saat lagu menyebut warna, anak mengetuk benda berwarna itu di layar.",
+      "gambar": [
+        "Lirik lagu berwarna dengan gelombang air."
+      ]
+    }
+  ],
+  "ideGame": "Balon warna: balon melayang naik. Kak Tata menyebut satu warna, anak mengetuk balon yang warnanya sama sebelum balon hilang di atas layar.",
+  "latihan": {
+    "saran": {
+      "baik": "Main tebak warna di rumah: tunjuk benda, tanya What color is it?, anak menjawab dengan nama warnanya.",
+      "belum-konsisten": "Saat menggambar, minta anak memilih krayon yang disebut dalam bahasa Inggris, misalnya give me blue.",
+      "perlu-didampingi": "Pilih dua warna saja dulu, misalnya red dan blue, lalu cari benda berwarna itu di rumah."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal sepuluh nama warna",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama warna balon",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Warna apa balon ini?",
+                "gambar": "Satu balon merah.",
+                "pilihan": [
+                  {
+                    "id": "red",
+                    "label": "red"
+                  },
+                  {
+                    "id": "yellow",
+                    "label": "yellow"
+                  },
+                  {
+                    "id": "blue",
+                    "label": "blue"
+                  }
+                ],
+                "kunci": "red",
+                "petunjuk": "Warnanya seperti cabai.",
+                "alasan": "Balon ini merah. Merah itu red."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Warna apa balon ini?",
+                "gambar": "Satu balon hijau.",
+                "pilihan": [
+                  {
+                    "id": "black",
+                    "label": "black"
+                  },
+                  {
+                    "id": "green",
+                    "label": "green"
+                  },
+                  {
+                    "id": "brown",
+                    "label": "brown"
+                  }
+                ],
+                "kunci": "green",
+                "petunjuk": "Warnanya seperti daun.",
+                "alasan": "Balon ini hijau. Hijau itu green."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Warna apa balon ini?",
+                "gambar": "Satu balon ungu.",
+                "pilihan": [
+                  {
+                    "id": "orange",
+                    "label": "orange"
+                  },
+                  {
+                    "id": "purple",
+                    "label": "purple"
+                  },
+                  {
+                    "id": "pink",
+                    "label": "pink"
+                  }
+                ],
+                "kunci": "purple",
+                "petunjuk": "Warnanya seperti terong.",
+                "alasan": "Balon ini ungu. Ungu itu purple."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Kata warna dan artinya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata warna dengan warnanya.",
+                "pasangan": [
+                  {
+                    "kiri": "red",
+                    "kanan": "merah",
+                    "gambarKanan": "Kotak warna merah"
+                  },
+                  {
+                    "kiri": "yellow",
+                    "kanan": "kuning",
+                    "gambarKanan": "Kotak warna kuning"
+                  },
+                  {
+                    "kiri": "blue",
+                    "kanan": "biru",
+                    "gambarKanan": "Kotak warna biru"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Red merah, yellow kuning, blue biru."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata warna dengan warnanya.",
+                "pasangan": [
+                  {
+                    "kiri": "black",
+                    "kanan": "hitam",
+                    "gambarKanan": "Kotak warna hitam"
+                  },
+                  {
+                    "kiri": "white",
+                    "kanan": "putih",
+                    "gambarKanan": "Kotak warna putih"
+                  },
+                  {
+                    "kiri": "brown",
+                    "kanan": "cokelat",
+                    "gambarKanan": "Kotak warna cokelat"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Black hitam, white putih, brown cokelat."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata warna dengan warnanya.",
+                "pasangan": [
+                  {
+                    "kiri": "pink",
+                    "kanan": "merah muda",
+                    "gambarKanan": "Kotak warna merah muda"
+                  },
+                  {
+                    "kiri": "orange",
+                    "kanan": "oranye",
+                    "gambarKanan": "Kotak warna oranye"
+                  },
+                  {
+                    "kiri": "green",
+                    "kanan": "hijau",
+                    "gambarKanan": "Kotak warna hijau"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Pink merah muda, orange oranye, green hijau."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Warna pakaian Aisyah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "What color is Aisyah's bag?",
+                "gambar": "Aisyah berjilbab cokelat, baju kuning, rok hijau, tas biru, sepatu hitam.",
+                "pilihan": [
+                  {
+                    "id": "green",
+                    "label": "green"
+                  },
+                  {
+                    "id": "yellow",
+                    "label": "yellow"
+                  },
+                  {
+                    "id": "blue",
+                    "label": "blue"
+                  }
+                ],
+                "kunci": "blue",
+                "petunjuk": "Lihat tas di tangan Aisyah.",
+                "alasan": "Tas Aisyah biru. Bag is blue."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "What color is Aisyah's skirt?",
+                "gambar": "Aisyah berjilbab cokelat, baju kuning, rok hijau, tas biru, sepatu hitam.",
+                "pilihan": [
+                  {
+                    "id": "green",
+                    "label": "green"
+                  },
+                  {
+                    "id": "yellow",
+                    "label": "yellow"
+                  },
+                  {
+                    "id": "black",
+                    "label": "black"
+                  }
+                ],
+                "kunci": "green",
+                "petunjuk": "Lihat rok Aisyah.",
+                "alasan": "Rok Aisyah hijau. Skirt is green."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "What color is Aisyah's veil?",
+                "gambar": "Aisyah berjilbab cokelat, baju kuning, rok hijau, tas biru, sepatu hitam.",
+                "pilihan": [
+                  {
+                    "id": "blue",
+                    "label": "blue"
+                  },
+                  {
+                    "id": "green",
+                    "label": "green"
+                  },
+                  {
+                    "id": "brown",
+                    "label": "brown"
+                  }
+                ],
+                "kunci": "brown",
+                "petunjuk": "Lihat jilbab Aisyah.",
+                "alasan": "Jilbab Aisyah cokelat. Veil is brown."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memahami warna yang diucapkan dan menjawab What color is it",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Warnai sesuai ucapan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Bag is orange. Tas diwarnai apa?",
+                "gambar": "Gambar garis tas punggung.",
+                "pilihan": [
+                  {
+                    "id": "cokelat",
+                    "label": "Cokelat",
+                    "gambar": "Kotak warna cokelat"
+                  },
+                  {
+                    "id": "oranye",
+                    "label": "Oranye",
+                    "gambar": "Kotak warna oranye"
+                  },
+                  {
+                    "id": "ungu",
+                    "label": "Ungu",
+                    "gambar": "Kotak warna ungu"
+                  }
+                ],
+                "kunci": "oranye",
+                "petunjuk": "Orange itu warna jeruk.",
+                "alasan": "Orange artinya oranye. Jadi, tasnya oranye."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Pencil is purple. Pensil diwarnai apa?",
+                "gambar": "Gambar garis pensil.",
+                "pilihan": [
+                  {
+                    "id": "merah-muda",
+                    "label": "Merah muda",
+                    "gambar": "Kotak warna merah muda"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru",
+                    "gambar": "Kotak warna biru"
+                  },
+                  {
+                    "id": "ungu",
+                    "label": "Ungu",
+                    "gambar": "Kotak warna ungu"
+                  }
+                ],
+                "kunci": "ungu",
+                "petunjuk": "Purple itu warna terong.",
+                "alasan": "Purple artinya ungu. Jadi, pensilnya ungu."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Ruler is brown. Penggaris diwarnai apa?",
+                "gambar": "Gambar garis penggaris.",
+                "pilihan": [
+                  {
+                    "id": "oranye",
+                    "label": "Oranye",
+                    "gambar": "Kotak warna oranye"
+                  },
+                  {
+                    "id": "cokelat",
+                    "label": "Cokelat",
+                    "gambar": "Kotak warna cokelat"
+                  },
+                  {
+                    "id": "hitam",
+                    "label": "Hitam",
+                    "gambar": "Kotak warna hitam"
+                  }
+                ],
+                "kunci": "cokelat",
+                "petunjuk": "Brown itu warna kayu.",
+                "alasan": "Brown artinya cokelat. Jadi, penggarisnya cokelat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menjawab What color is it",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Joshua bertanya, What color is it? Apa jawabannya?",
+                "gambar": "Joshua menunjuk sebuah buku merah.",
+                "pilihan": [
+                  {
+                    "id": "it-is-blue",
+                    "label": "It is blue."
+                  },
+                  {
+                    "id": "it-is-a-book",
+                    "label": "It is a book."
+                  },
+                  {
+                    "id": "it-is-red",
+                    "label": "It is red."
+                  }
+                ],
+                "kunci": "it-is-red",
+                "petunjuk": "Lihat warna bukunya.",
+                "alasan": "Bukunya merah. Jadi, It is red."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Joshua bertanya, What color is it? Apa jawabannya?",
+                "gambar": "Joshua menunjuk rautan merah muda.",
+                "pilihan": [
+                  {
+                    "id": "it-is-pink",
+                    "label": "It is pink."
+                  },
+                  {
+                    "id": "it-is-purple",
+                    "label": "It is purple."
+                  },
+                  {
+                    "id": "it-is-a-sharpener",
+                    "label": "It is a sharpener."
+                  }
+                ],
+                "kunci": "it-is-pink",
+                "petunjuk": "Lihat warna rautannya.",
+                "alasan": "Rautannya merah muda. Jadi, It is pink."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Joshua bertanya, What color is it? Apa jawabannya?",
+                "gambar": "Joshua menunjuk kursi kuning.",
+                "pilihan": [
+                  {
+                    "id": "it-is-a-bag",
+                    "label": "It is a bag."
+                  },
+                  {
+                    "id": "it-is-yellow",
+                    "label": "It is yellow."
+                  },
+                  {
+                    "id": "it-is-white",
+                    "label": "It is white."
+                  }
+                ],
+                "kunci": "it-is-yellow",
+                "petunjuk": "Lihat warna kursinya.",
+                "alasan": "Kursinya kuning. Jadi, It is yellow."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Warna angka",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Number one is blue. Angka 1 diwarnai apa?",
+                "gambar": "Angka 1 bermata, belum berwarna.",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah",
+                    "gambar": "Kotak warna merah"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru",
+                    "gambar": "Kotak warna biru"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Hijau",
+                    "gambar": "Kotak warna hijau"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Blue itu warna langit cerah.",
+                "alasan": "Blue artinya biru. Jadi, angka 1 biru."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Number three is green. Angka 3 diwarnai apa?",
+                "gambar": "Angka 3 bermata, belum berwarna.",
+                "pilihan": [
+                  {
+                    "id": "kuning",
+                    "label": "Kuning",
+                    "gambar": "Kotak warna kuning"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru",
+                    "gambar": "Kotak warna biru"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Hijau",
+                    "gambar": "Kotak warna hijau"
+                  }
+                ],
+                "kunci": "hijau",
+                "petunjuk": "Green itu warna daun.",
+                "alasan": "Green artinya hijau. Jadi, angka 3 hijau."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Number ten is red. Angka 10 diwarnai apa?",
+                "gambar": "Angka 10 bermata, belum berwarna.",
+                "pilihan": [
+                  {
+                    "id": "merah-muda",
+                    "label": "Merah muda",
+                    "gambar": "Kotak warna merah muda"
+                  },
+                  {
+                    "id": "oranye",
+                    "label": "Oranye",
+                    "gambar": "Kotak warna oranye"
+                  },
+                  {
+                    "id": "merah",
+                    "label": "Merah",
+                    "gambar": "Kotak warna merah"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Red itu warna cabai.",
+                "alasan": "Red artinya merah. Jadi, angka 10 merah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Lagu warna, menulis kata warna, dan taman Aisyah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Melengkapi lagu warna",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Blue, blue, show me ___.",
+                "kutipan": "Blue, blue, show me ___.",
+                "pilihan": [
+                  {
+                    "id": "blue",
+                    "label": "blue"
+                  },
+                  {
+                    "id": "red",
+                    "label": "red"
+                  },
+                  {
+                    "id": "green",
+                    "label": "green"
+                  }
+                ],
+                "kunci": "blue",
+                "petunjuk": "Warnanya sama dengan awal baris.",
+                "alasan": "Liriknya: Blue, blue, show me blue."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Red, red, show me ___.",
+                "kutipan": "Red, red, show me ___.",
+                "pilihan": [
+                  {
+                    "id": "red",
+                    "label": "red"
+                  },
+                  {
+                    "id": "yellow",
+                    "label": "yellow"
+                  },
+                  {
+                    "id": "blue",
+                    "label": "blue"
+                  }
+                ],
+                "kunci": "red",
+                "petunjuk": "Warnanya sama dengan awal baris.",
+                "alasan": "Liriknya: Red, red, show me red."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Green, green, show me ___.",
+                "kutipan": "Green, green, show me ___.",
+                "pilihan": [
+                  {
+                    "id": "red",
+                    "label": "red"
+                  },
+                  {
+                    "id": "green",
+                    "label": "green"
+                  },
+                  {
+                    "id": "yellow",
+                    "label": "yellow"
+                  }
+                ],
+                "kunci": "green",
+                "petunjuk": "Warnanya sama dengan awal baris.",
+                "alasan": "Liriknya: Green, green, show me green."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi huruf kata warna",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? r_d",
+                "kutipan": "r_d",
+                "pilihan": [
+                  {
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "o",
+                    "label": "o"
+                  }
+                ],
+                "kunci": "e",
+                "petunjuk": "Red ditulis r, e, d.",
+                "alasan": "Red ditulis r, e, d."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? yel_ow",
+                "kutipan": "yel_ow",
+                "pilihan": [
+                  {
+                    "id": "l",
+                    "label": "l"
+                  },
+                  {
+                    "id": "w",
+                    "label": "w"
+                  },
+                  {
+                    "id": "r",
+                    "label": "r"
+                  }
+                ],
+                "kunci": "l",
+                "petunjuk": "Yellow punya dua huruf l.",
+                "alasan": "Yellow ditulis y, e, l, l, o, w."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? pin_",
+                "kutipan": "pin_",
+                "pilihan": [
+                  {
+                    "id": "k",
+                    "label": "k"
+                  },
+                  {
+                    "id": "g",
+                    "label": "g"
+                  },
+                  {
+                    "id": "c",
+                    "label": "c"
+                  }
+                ],
+                "kunci": "k",
+                "petunjuk": "Pink diakhiri huruf k.",
+                "alasan": "Pink ditulis p, i, n, k."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Mengamati taman Aisyah",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "How many trees are there?",
+                "gambar": "Aisyah dan ibunya di taman: tiga pohon, satu burung, bunga warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "two",
+                    "label": "two"
+                  },
+                  {
+                    "id": "one",
+                    "label": "one"
+                  }
+                ],
+                "kunci": "three",
+                "petunjuk": "Hitung pohonnya satu per satu.",
+                "alasan": "Di taman ada tiga pohon. Three trees."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "How many birds are there?",
+                "gambar": "Aisyah dan ibunya di taman: tiga pohon, satu burung, bunga warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "one",
+                    "label": "one"
+                  },
+                  {
+                    "id": "two",
+                    "label": "two"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  }
+                ],
+                "kunci": "one",
+                "petunjuk": "Lihat ke atas pohon.",
+                "alasan": "Di taman ada satu burung. One bird."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang bersama Aisyah di taman?",
+                "gambar": "Aisyah dan ibunya di taman: tiga pohon, satu burung, bunga warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "ibunya",
+                    "label": "Ibunya"
+                  },
+                  {
+                    "id": "ayahnya",
+                    "label": "Ayahnya"
+                  },
+                  {
+                    "id": "cici",
+                    "label": "Cici"
+                  }
+                ],
+                "kunci": "ibunya",
+                "petunjuk": "Lihat orang dewasa di gambar.",
+                "alasan": "Aisyah di taman bersama ibunya."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Red, yellow, green, blue, black.",
+    "Brown, white, purple, pink, orange.",
+    "Untuk bertanya warna, kita bilang What color is it?"
+  ]
+}
