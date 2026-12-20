@@ -1,0 +1,790 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-5-6",
+  "fase": "C",
+  "elemen": [
+    "Pengukuran"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-3-4",
+    "mtk-4-5"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas V",
+      "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+      "tahun": 2022,
+      "isbn": "978-602-427-899-1",
+      "file": "sumber/kelas-5/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas V",
+      "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+      "tahun": 2022,
+      "isbn": "978-602-427-916-5",
+      "file": "sumber/kelas-5/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir kelas V, peserta didik dapat menentukan keliling dan luas daerah berbagai bentuk bangun datar (segitiga, segi empat, dan segi banyak) serta gabungannya. Mereka juga dapat mengukur besar sudut.",
+      "elemen": "Pengukuran",
+      "halaman": {
+        "bukuGuru": [
+          "4"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir Fase C, peserta didik dapat menentukan keliling dan luas daerah berbagai bentuk bangun datar (segitiga, segi empat, dan segi banyak), serta gabungannya. Mereka dapat menghitung durasi waktu dan mengukur besar sudut.",
+      "elemen": "Pengukuran (Capaian Pembelajaran Per Elemen pada Fase C)",
+      "halaman": {
+        "bukuGuru": [
+          "3"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "6.1 menemukan sudut siku-siku di lingkungan sekitar,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.2 memahami bagian-bagian sudut,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.3 menyebutkan jenis-jenis sudut,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.4 mengelompokkan sudut berdasarkan ciri-cirinya,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.5 mengukur besar sudut dengan menggunakan busur derajat,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.6 membandingkan besar sudut,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.7 melukis sudut dengan ukuran tertentu,",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.8 memecahkan masalah yang berkaitan dengan sudut, dan",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    },
+    {
+      "teks": "6.9 membuat rancangan peta kota dengan menggunakan konsep sudut.",
+      "halaman": {
+        "bukuGuru": [
+          "247"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Sudut Siku-Siku",
+      "pembagian": "buku",
+      "materiId": [
+        "sudut-siku-siku"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "252-257"
+        ],
+        "bukuSiswa": [
+          "166-169"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Pengertian Sudut",
+      "pembagian": "buku",
+      "materiId": [
+        "bagian-sudut",
+        "lancip-tumpul"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        3,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "257-262"
+        ],
+        "bukuSiswa": [
+          "170-174"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Mengukur dan Membandingkan Sudut",
+      "pembagian": "buku",
+      "materiId": [
+        "busur-derajat",
+        "mengukur-sudut",
+        "jenis-sudut-lain",
+        "membandingkan-sudut"
+      ],
+      "tujuanPembelajaran": [
+        5,
+        6
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "262-268"
+        ],
+        "bukuSiswa": [
+          "175-182"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Melukis Sudut",
+      "pembagian": "buku",
+      "materiId": [
+        "melukis-sudut"
+      ],
+      "tujuanPembelajaran": [
+        7,
+        8,
+        9
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "269-275"
+        ],
+        "bukuSiswa": [
+          "183-187"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "253"
+        ],
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "BS hlm. 166 (Gambar 6.3)."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "167"
+        ]
+      },
+      "catatan": "Eksplorasi 6.1, Gambar 6.4."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "255"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi Subbab A BG hlm. 255."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "256"
+        ],
+        "bukuSiswa": [
+          "169"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 (kunci BG hlm. 256)."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "256"
+        ],
+        "bukuSiswa": [
+          "169"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (kunci BG hlm. 256)."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "256"
+        ],
+        "bukuSiswa": [
+          "169"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3 (kunci BG hlm. 256)."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "255",
+          "256"
+        ],
+        "bukuSiswa": [
+          "169"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 5 dan Miskonsepsi BG hlm. 255."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "255"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi Subbab A BG hlm. 255."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "171"
+        ]
+      },
+      "catatan": "BS hlm. 171."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "171"
+        ]
+      },
+      "catatan": "BS hlm. 171."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "258"
+        ],
+        "bukuSiswa": [
+          "170",
+          "171"
+        ]
+      },
+      "catatan": "Ayo Menyimak Gambar 6.6, pendapat Yohana."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Eksplorasi 6.2 Tabel 6.3."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "261"
+        ],
+        "bukuSiswa": [
+          "173"
+        ]
+      },
+      "catatan": "Ayo Berlatih soal 1 d-f (kunci BG hlm. 261)."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "261"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Ayo Berlatih soal 1a (kunci BG hlm. 261)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "261"
+        ],
+        "bukuSiswa": [
+          "173"
+        ]
+      },
+      "catatan": "Ayo Berlatih soal 1b (kunci BG hlm. 261)."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "262"
+        ],
+        "bukuSiswa": [
+          "174"
+        ]
+      },
+      "catatan": "Ayo Berlatih soal 2, contoh."
+    },
+    {
+      "varianId": "p2-c4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "262"
+        ]
+      },
+      "catatan": "Kunci Ayo Berlatih soal 2 BG hlm. 262."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "177"
+        ]
+      },
+      "catatan": "BS hlm. 177."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "178",
+          "179"
+        ]
+      },
+      "catatan": "Langkah mengukur sudut BS hlm. 178-179."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "264"
+        ],
+        "bukuSiswa": [
+          "179"
+        ]
+      },
+      "catatan": "BS hlm. 179 langkah 3."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "265"
+        ],
+        "bukuSiswa": [
+          "179"
+        ]
+      },
+      "catatan": "Eksplorasi 6.3 no. 1 (kunci BG hlm. 265)."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "265"
+        ],
+        "bukuSiswa": [
+          "179"
+        ]
+      },
+      "catatan": "Eksplorasi 6.3 no. 2 (kunci BG hlm. 265)."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "264"
+        ],
+        "bukuSiswa": [
+          "179"
+        ]
+      },
+      "catatan": "Dari Kemungkinan Respons BG hlm. 264 dan contoh kipas 125° BS hlm. 179."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "265"
+        ],
+        "bukuSiswa": [
+          "180",
+          "181"
+        ]
+      },
+      "catatan": "Eksplorasi 6.3 no. 3 menjodohkan (kunci BG hlm. 265) ditambah sudut lurus BS hlm. 181."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "180",
+          "181"
+        ]
+      },
+      "catatan": "Tahukah Kalian BS hlm. 180-181."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "267"
+        ],
+        "bukuSiswa": [
+          "182"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1a (kunci BG hlm. 267)."
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "267"
+        ],
+        "bukuSiswa": [
+          "182"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1c (kunci BG hlm. 267)."
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "268"
+        ],
+        "bukuSiswa": [
+          "182"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2c (kunci BG hlm. 268)."
+    },
+    {
+      "varianId": "p3-d4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "268"
+        ],
+        "bukuSiswa": [
+          "182"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2d (kunci BG hlm. 268)."
+    },
+    {
+      "varianId": "p3-e1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "266",
+          "270"
+        ]
+      },
+      "catatan": "Miskonsepsi BG hlm. 266 dan Apersepsi Subbab D BG hlm. 270."
+    },
+    {
+      "varianId": "p3-e2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "265",
+          "266"
+        ],
+        "bukuSiswa": [
+          "181"
+        ]
+      },
+      "catatan": "Tantangan BS hlm. 181 (kunci BG hlm. 265-266)."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "184"
+        ]
+      },
+      "catatan": "Langkah melukis sudut BS hlm. 183-184."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "185"
+        ]
+      },
+      "catatan": "Ukuran sudut Ayo Berlatih no. 1 BS hlm. 185, diurutkan."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "274",
+          "275"
+        ]
+      },
+      "catatan": "Miskonsepsi Subbab D BG hlm. 274-275."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "185"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2d BS hlm. 185 (jenis sudut ditanyakan penyusun)."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "271",
+          "273"
+        ]
+      },
+      "catatan": "Catatan guru BG hlm. 273 dan Kemungkinan Respons BG hlm. 271."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "276"
+        ],
+        "bukuSiswa": [
+          "188"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 1 (kunci BG hlm. 276)."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "277"
+        ],
+        "bukuSiswa": [
+          "189"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2b-ii dan 2c (kunci BG hlm. 277)."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "277"
+        ],
+        "bukuSiswa": [
+          "189"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2d (kunci BG hlm. 277)."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "277",
+          "278"
+        ],
+        "bukuSiswa": [
+          "190"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3 Pola 2; BG hlm. 277 memberi sudut segi lima 108°, besar celah dihitung penyusun."
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "277",
+          "278"
+        ],
+        "bukuSiswa": [
+          "190"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3 Pola 1; besar celah dihitung penyusun."
+    }
+  ],
+  "alatBantu": [
+    "alat-lipatan-siku",
+    "alat-busur-derajat",
+    "alat-jam-analog-digital",
+    "alat-geoboard-garis"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-D dari buku; B dipecah 2 bagian dan C 4 bagian mengikuti urutan BS. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 6.1-6.3 dan langkah melukis sudut."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Empat putaran sesuai subbab A-D; putaran D memuat Uji Kompetensi. Proyek peta kota (TP 6.9) tidak dijadikan soal karena berupa karya kelompok; ada di materi melukis-sudut."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari Panduan Pengayaan (rasi bintang) dan Interaksi dengan Orang Tua (BG hlm. 282-284), ditambah kegiatan di rumah usulan penyusun."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi bab. kesalahanUmum dari Miskonsepsi BG hlm. 255, 260, 264, 266, 271, 274-275."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-3-4 dan mtk-4-5 disimpulkan; buku hanya menyebut bangun datar kelas IV (BS hlm. 165, BG hlm. 252).",
+    "Elemen Pengukuran dipilih karena bab ini mengukur besar sudut (CP kelas V); bagian bagian sudut dan jenis sudut dekat dengan Geometri.",
+    "Teks tersalin dari bab lain di BG: hlm. 252 'materi tentang pengumpulan data', Tabel 6.2 hlm. 254 berjudul 'Pembelajaran Tabel Frekuensi', Refleksi hlm. 262 'topik terkait piktogram'.",
+    "Miskonsepsi BG hlm. 266 menulis 'jika jarak antarkaki sudut lebih besar, ukuran sudutnya lebih besar', bertentangan dengan kalimat sebelumnya. Aplikasi memakai pesan hlm. 270: jarak ujung kaki tidak memengaruhi besar sudut.",
+    "BS hlm. 171 Eksplorasi 6.2 menyebut 'Aktivitas 1'; yang dimaksud Eksplorasi 6.1.",
+    "Uji Kompetensi no. 2: empat sudut persimpangan 110° + 90° + 25° + 130° = 355°, bukan 360°. Kemungkinan ukuran di gambar dibulatkan; soal hanya memakai sudut satu per satu. BG hlm. 280 menulis 'Jalan Kutilang' (BS: Ketilang).",
+    "Uji Kompetensi no. 3 (keramik): BG hlm. 277-278 hanya memberi sudut segi lima 108° dan gambar potongan, besar celah tidak ditulis ('adalah ....'). Varian p4-d menghitung 54° (Pola 1) dan 36° (Pola 2); mohon dicek dengan gambar.",
+    "Sudut persimpangan pada Ayo Berlatih soal 1b dan tangga rumah soal 1c hanya dari gambar; kunci mengikuti BG hlm. 261 (lancip, tumpul).",
+    "Alat alat-busur-derajat (Matematika kelas 3-4) dan alat-jam-analog-digital (Matematika kelas 2) didefinisikan di PR kelas lain; di sini dicatat pemakaian kelas 5."
+  ]
+}
