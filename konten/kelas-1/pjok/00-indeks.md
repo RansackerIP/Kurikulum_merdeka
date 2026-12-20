@@ -11,3 +11,4 @@ Urutan mengikuti buku. Subbab A, B, C, ... mengikuti Buku Siswa. Tiap bab punya 
 | 1 | Serunya Gerak di Tempat | `pjok-1-1` | `bab-01-serunya-gerak-di-tempat/` | 1-32 / 25-61 | Terampil Bergerak | – | review-guru |
 | 2 | Asyiknya Gerak Berpindah Tempat | `pjok-1-2` | `bab-02-asyiknya-gerak-berpindah-tempat/` | 33-70 / 63-104 | Terampil Bergerak | `pjok-1-1` | review-guru |
 | 3 | Bergerak Menggunakan Benda | `pjok-1-3` | `bab-03-bergerak-menggunakan-benda/` | 71-104 / 105-139 | Terampil Bergerak | `pjok-1-2` | review-guru |
+| 4 | Bermain Bersama | `pjok-1-4` | `bab-04-bermain-bersama/` | 105-130 / 141-166 | Belajar melalui Gerak | `pjok-1-3` | review-guru |
