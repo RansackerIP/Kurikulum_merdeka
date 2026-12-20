@@ -7,3 +7,14 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Khonghucu kelas 5
+
+Alat baru dari Pendidikan Agama Khonghucu kelas 5. Agama Khonghucu kelas 5 juga memakai ulang alat dari Agama Khonghucu kelas 1-4: `alat-kartu-empat-pantangan`, `alat-kartu-hanzi`, `alat-kartu-renungan-junzi`, `alat-tokoh-khonghucu`.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kalender-ibadah` | Kalender Ibadah buatan anak | Pendidikan Agama Khonghucu kelas 5 | Kalender 12 halaman dari kalender duduk bekas atau karton. Halaman 1 beda Yangli dan Kongzili, halaman 2-3 nama bulan Yangli dan Kongzili, halaman berikutnya diisi bertahap: ibadah empat musim, ibadah kepada Nabi Kongzi dan Shenming, ibadah kepada leluhur. Anak menyeret kartu sembahyang ke tanggalnya; tahun Masehi yang diketik ditambah 551 menjadi tahun Kongzili. | khonghucu-5-1 | BS hlm. 24, 36, 73, 118; BG hlm. 236-238 |
+| `alat-peran-matahari-bumi-bulan` | Model peredaran matahari, bumi, dan bulan | Pendidikan Agama Khonghucu kelas 5 | Matahari diam di tengah, bumi berputar pada porosnya dan mengelilingi matahari, bulan mengelilingi bumi. Penghitung menunjukkan 24 jam (satu hari), 29 ½ hari (satu bulan Yinli), dan 365 ¼ hari (satu tahun Yangli). | khonghucu-5-1 | BS hlm. 20-22, 25 |
+| `alat-roda-empat-musim` | Roda empat musim dan sembahyangnya | Pendidikan Agama Khonghucu kelas 5 | Roda berputar dengan empat bagian: semi, panas, gugur, dingin. Tiap bagian membuka nama sembahyang (Xinnian, Duanyang, Zhongqiu, Dongzhi), tanggal, waktu, dan sajian khasnya; anak menyeret kartu sajian ke musim yang tepat. | khonghucu-5-1 | BS hlm. 33-38 |
+| `alat-segitiga-san-cai` | Segitiga San Cai | Pendidikan Agama Khonghucu kelas 5 | Segitiga dengan sudut Tian, Di (alam), dan Ren (manusia). Anak menyeret kartu perbuatan ke sisi hubungan yang tepat; segitiga menyala bila ketiga hubungan seimbang. | khonghucu-5-1 | BS hlm. 32 |
