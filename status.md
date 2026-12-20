@@ -141,3 +141,4 @@ Status:
 | 3 | pendidikan-agama-buddha | 6 | Doa Sehari-hari | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-06-doa-sehari-hari/ |
 | 3 | pendidikan-agama-buddha | 7 | Disiplin di Masyarakat | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-07-disiplin-di-masyarakat/ |
 | 3 | pendidikan-agama-buddha | 8 | Mengembangkan Kebajikan | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-08-mengembangkan-kebajikan/ |
+| 3 | pendidikan-agama-buddha | 9 | Melatih Kesabaran | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-09-melatih-kesabaran/ |

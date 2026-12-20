@@ -18,3 +18,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 | 6 | Doa Sehari-hari | `buddha-3-6` | `bab-06-doa-sehari-hari/` | 119-142 / 127-153 | `buddha-2-5` | review-guru |
 | 7 | Disiplin di Masyarakat | `buddha-3-7` | `bab-07-disiplin-di-masyarakat/` | 143-164 / 155-178 | `buddha-1-8` | review-guru |
 | 8 | Mengembangkan Kebajikan | `buddha-3-8` | `bab-08-mengembangkan-kebajikan/` | 165-176 / 179-191 | `buddha-3-5` | review-guru |
+| 9 | Melatih Kesabaran | `buddha-3-9` | `bab-09-melatih-kesabaran/` | 177-188 / 193-205 | `buddha-3-7` | review-guru |
