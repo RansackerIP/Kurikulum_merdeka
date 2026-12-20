@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-buddha | 1 | Terbuka terhadap Keberagaman | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-01-terbuka-terhadap-keberagaman/ |
 | 4 | pendidikan-agama-buddha | 2 | Bahasaku Identitasku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-02-bahasaku-identitasku/ |
+| 4 | pendidikan-agama-buddha | 3 | Budayaku Identitasku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-03-budayaku-identitasku/ |
