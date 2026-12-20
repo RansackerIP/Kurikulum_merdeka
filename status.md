@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pendidikan-agama-kristen | 1 | Keluargaku Pemberian Tuhan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-01-keluargaku-pemberian-tuhan/ |
 | 2 | pendidikan-agama-kristen | 2 | Aku Mengasihi Teman | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-02-aku-mengasihi-teman/ |
+| 2 | pendidikan-agama-kristen | 3 | Aku Menghormati Guru | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-03-aku-menghormati-guru/ |
