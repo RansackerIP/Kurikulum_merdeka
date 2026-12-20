@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Seni Rupa kelas 5
+
+Alat baru dari bab Seni Rupa kelas 5. Bab kelas 5 juga memakai ulang alat Seni Rupa kelas 1 (`alat-kartu-alat-bahan`), kelas 2 (`alat-kotak-pendapat`, `alat-kartu-langkah-berkarya`), dan kelas 3 (`alat-kartu-unsur-rupa`) tanpa mengubah perilakunya; perluasannya ditulis di aset-brief.md tiap bab.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-prinsip-rupa` | Kartu prinsip rupa | Seni Rupa kelas 5 | Kartu prinsip seni rupa: ritme, keseimbangan, proporsi, kontras, harmoni, gerak (ditambah komposisi untuk Bab III). Tiap kartu punya contoh benda: pagar berjajar (ritme), pohon dengan proporsi sesuai (proporsi), susunan simetris dan asimetris (keseimbangan). Anak memasangkan kartu unsur di bawah kartu prinsip yang mengaturnya, atau memilah kartu ke dua kotak: unsur dan prinsip. | rupa-5-1 | BG Seni Rupa kls 5 hlm. 65-66, 69, 99-101 |
+| `alat-deret-ritme` | Deret ritme | Seni Rupa kelas 5 | Papan kosong dan satu bentuk dasar (titik, garis, bidang, bentuk, atau warna) yang diseret lalu diulang berderet. Mode teratur (jarak dan ukuran sama) dan tidak teratur (jarak atau ukuran sedikit berubah). Ikon suara ketukan berirama mengikuti pengulangan. Perubahan kecil tetap terasa berirama; perubahan besar membuat deret tampak tidak harmonis. | rupa-5-1 | BG Seni Rupa kls 5 hlm. 70, 83, 86, 91 |

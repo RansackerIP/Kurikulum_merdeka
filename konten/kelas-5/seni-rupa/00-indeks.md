@@ -1,0 +1,11 @@
+# Seni Rupa Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Guru: Panduan Guru Seni Rupa untuk SD/MI Kelas V, Edisi Revisi 2024, Taufik Hidayatulloh dan Afia Fauziah (`sumber/kelas-5/seni-rupa/buku-guru.pdf`)
+Buku Siswa: tidak ada (Seni Rupa kelas 5 hanya punya Panduan Guru). Soal disusun dari materi esensial, uji kompetensi, dan LKPD di Panduan Guru; buku tidak memuat kunci jawaban.
+
+Urutan mengikuti buku (6 bab; semester 1 = Bab I-III, semester 2 = Bab IV-VI menurut ATP Tabel 7 hlm. 31-33). Subbab A dan B mengikuti Kegiatan 1 dan 2 di tiap bab; subbab C (uji kompetensi, refleksi, pengayaan, LKPD) ditandai usulan. Halaman = nomor cetak Panduan Guru (PDF = cetak + 12). Elemen bab diambil dari kode ATP; prasyarat lintas kelas disimpulkan penyusun (lihat rujukan.json tiap bab).
+
+| No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|------------|--------|-----------|--------|
+| 1 | Unsur dan Prinsip Seni Rupa di Sekitar Kita | `rupa-5-1` | `bab-01-unsur-dan-prinsip-seni-rupa-di-sekitar-kita/` | 59-76 | Mengalami, Merefleksikan, Berdampak | `rupa-3-1`, `rupa-4-1` | review-guru |
