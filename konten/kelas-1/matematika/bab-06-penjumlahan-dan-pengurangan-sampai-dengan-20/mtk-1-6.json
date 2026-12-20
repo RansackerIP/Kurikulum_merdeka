@@ -1,0 +1,1571 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-6",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 6,
+    "judul": "Penjumlahan dan Pengurangan sampai dengan 20",
+    "konsep": "lebih dari, kurang dari, dan selisih dua kelompok benda; berbagai cara menjumlah dan mengurang yang hasilnya kurang dari 20 (menghitung maju-mundur, menghitung dengan 10, penjumlahan berulang, pasangan bilangan, nilai tempat)",
+    "tujuan": [
+      "menunjukkan lebih dari, kurang dari, dan beda atau selisih dari dua kelompok benda menggunakan benda konkret;",
+      "menggunakan berbagai strategi penjumlahan antarbilangan satuan (menghitung maju, menghitung dengan 10, dan penjumlahan berulang);",
+      "menggunakan berbagai strategi penjumlahan antara bilangan puluhan dan bilangan satuan yang hasilnya kurang dari 20 (menghitung maju, pasangan bilangan, dan nilai tempat);",
+      "menggunakan berbagai strategi pengurangan yang hasilnya kurang dari 20 (menghitung mundur, pasangan bilangan, dan nilai tempat)."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 145-162; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 175-196.",
+    "catatan": "Status review-guru. Tujuan persis daftar TP Buku Guru hlm. 146. Pembagian materi dan varian soal disusun penyusun (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "lebih dari",
+      "arti": "Kelompok yang bendanya lebih banyak. Contoh: 7 itu 1 lebihnya dari 6."
+    },
+    {
+      "kata": "kurang dari",
+      "arti": "Kelompok yang bendanya lebih sedikit. Contoh: 6 itu 1 kurangnya dari 7."
+    },
+    {
+      "kata": "selisih",
+      "arti": "Beda banyak dua kelompok. Beda dan selisih artinya sama."
+    },
+    {
+      "kata": "menghitung maju",
+      "arti": "Mulai dari bilangan pertama, lalu hitung maju sebanyak bilangan kedua."
+    },
+    {
+      "kata": "menghitung dengan 10",
+      "arti": "Genapkan dulu menjadi sepuluh, lalu tambah sisanya."
+    },
+    {
+      "kata": "penjumlahan berulang",
+      "arti": "Memakai dua bilangan yang sama, misalnya 6 + 6 = 12."
+    },
+    {
+      "kata": "menghitung mundur",
+      "arti": "Mulai dari bilangan besar, lalu hitung mundur untuk mengurangi."
+    },
+    {
+      "kata": "pasangan bilangan",
+      "arti": "Memisah bilangan, misalnya 15 menjadi 10 dan 5."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Puluhan di kiri, satuan di kanan. Satuan dihitung dulu."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "selisih-dijumlah",
+      "anggapan": "Selisih 7 dan 5 dicari dengan menjumlah, jadi 12.",
+      "pelurusan": "Selisih dicari dengan mengurangkan. Yang besar dikurangi yang kecil: 7 - 5 = 2."
+    },
+    {
+      "id": "kecil-dikurangi-besar",
+      "anggapan": "Untuk selisih, bilangan pertama selalu dikurangi bilangan kedua.",
+      "pelurusan": "Bilangan yang lebih besar dikurangi bilangan yang lebih kecil."
+    },
+    {
+      "id": "hitung-maju-dari-awal",
+      "anggapan": "Saat menghitung maju 7 + 6, angka 7 ikut dihitung sebagai langkah.",
+      "pelurusan": "Mulai di 7. Lalu maju enam langkah: 8, 9, 10, 11, 12, 13."
+    },
+    {
+      "id": "puluhan-ikut-dijumlah-satuan",
+      "anggapan": "12 + 3 dikira 1 + 2 + 3 = 6.",
+      "pelurusan": "12 adalah 10 dan 2. Satuannya 2 + 3 = 5. Jadi 10 + 5 = 15."
+    }
+  ],
+  "materi": [
+    {
+      "id": "lebih-kurang-selisih",
+      "judul": "Lebih dari, kurang dari, dan selisih",
+      "penjelasan": [
+        "Ibu menghias 7 donat. Tika menghias 6 donat.",
+        "Pasangkan donat Ibu dan donat Tika satu-satu.",
+        "Donat Ibu 1 lebihnya dari donat Tika.",
+        "Donat Tika 1 kurangnya dari donat Ibu.",
+        "Beda banyak donat mereka adalah 1.",
+        "Beda disebut juga selisih."
+      ],
+      "contoh": [
+        "Donat Ibu 7, donat Tika 6. Selisihnya 1."
+      ],
+      "ideInteraksi": "Donat Ibu dan donat Tika berjajar dua baris; anak menarik garis memasangkan satu-satu, lalu donat yang tidak punya pasangan menyala.",
+      "gambar": [
+        "Tika dan Ibu menghias donat di dapur.",
+        "Dua baris donat dipasangkan satu-satu, satu donat Ibu tanpa pasangan."
+      ]
+    },
+    {
+      "id": "selisih-dikurangkan",
+      "judul": "Mencari selisih dengan mengurangkan",
+      "penjelasan": [
+        "Ada 5 bunga dan 7 kupu-kupu.",
+        "Kupu-kupu 2 lebihnya dari bunga.",
+        "Bunga 2 kurangnya dari kupu-kupu.",
+        "Selisih dicari dengan mengurangkan.",
+        "Bilangan besar dikurangi bilangan kecil.",
+        "Jadi 7 - 5 = 2."
+      ],
+      "contoh": [
+        "Selisih 7 kupu-kupu dan 5 bunga: 7 - 5 = 2."
+      ],
+      "ideInteraksi": "Tiap kupu-kupu hinggap di satu bunga; dua kupu-kupu tetap terbang, lalu muncul kalimat 7 - 5 = 2.",
+      "gambar": [
+        "Taman dengan 5 bunga mekar dan 7 kupu-kupu."
+      ]
+    },
+    {
+      "id": "tambah-maju",
+      "judul": "Menjumlah dengan menghitung maju",
+      "penjelasan": [
+        "Ibu punya 7 donat. Tika punya 6 donat.",
+        "Berapa jumlah donat mereka?",
+        "Mulai dari 7.",
+        "Hitung maju enam kali: 8, 9, 10, 11, 12, 13.",
+        "Jadi 7 + 6 = 13."
+      ],
+      "contoh": [
+        "7 + 6: mulai 7, lalu 8, 9, 10, 11, 12, 13."
+      ],
+      "ideInteraksi": "Kelinci berdiri di petak 7, lalu melompat enam kali; tiap lompatan menyebut bilangannya.",
+      "gambar": [
+        "Petak bilangan 7 sampai 13 dengan enam lompatan."
+      ]
+    },
+    {
+      "id": "tambah-dengan-10",
+      "judul": "Menjumlah dengan menghitung dengan 10",
+      "penjelasan": [
+        "Ingat, 7 dan 3 menjadi 10.",
+        "Pisahkan 6 menjadi 3 dan 3.",
+        "Tambahkan 3 ke 7 menjadi 10.",
+        "Masih ada sisa 3.",
+        "10 + 3 = 13.",
+        "Jadi 7 + 6 = 13."
+      ],
+      "contoh": [
+        "6 + 5: pisah 5 menjadi 4 dan 1. 6 + 4 = 10. 10 + 1 = 11."
+      ],
+      "ideInteraksi": "Anak menarik tiga donat ke bingkai 10 yang berisi tujuh sampai penuh, lalu menghitung sisa di bingkai kedua.",
+      "gambar": [
+        "Dua bingkai 10: satu penuh, satu berisi tiga donat.",
+        "Model pasangan bilangan 6 dipisah menjadi 3 dan 3."
+      ]
+    },
+    {
+      "id": "tambah-berulang",
+      "judul": "Menjumlah dengan penjumlahan berulang",
+      "penjelasan": [
+        "Ingat, 6 dan 6 menjadi 12.",
+        "Pisahkan 7 menjadi 1 dan 6.",
+        "6 + 6 = 12.",
+        "Tambah sisanya, 12 + 1 = 13.",
+        "Jadi 7 + 6 = 13."
+      ],
+      "contoh": [
+        "6 + 5: pisah 6 menjadi 1 dan 5. 5 + 5 = 10. 10 + 1 = 11."
+      ],
+      "ideInteraksi": "Dua baris donat sama banyak tampil berdampingan, satu donat sisa disisihkan dulu lalu ditambahkan.",
+      "gambar": [
+        "Dua piring berisi enam donat dan satu donat di samping."
+      ]
+    },
+    {
+      "id": "puluhan-tambah-satuan",
+      "judul": "Menjumlah puluhan dan satuan",
+      "penjelasan": [
+        "Upe punya 12 pensil. Malosi punya 3 pensil.",
+        "Cara 1: mulai 12, hitung maju 13, 14, 15.",
+        "Cara 2: 12 dipisah menjadi 10 dan 2.",
+        "Lalu 2 + 3 = 5, dan 10 + 5 = 15.",
+        "Cara 3: tambah satuan dulu, puluhan tetap 1.",
+        "Jadi 12 + 3 = 15."
+      ],
+      "contoh": [
+        "Tabel nilai tempat: 1 puluhan, 2 + 3 = 5 satuan. Hasilnya 15."
+      ],
+      "ideInteraksi": "Pensil Upe tersusun satu ikat sepuluh dan dua lepas; anak menarik tiga pensil Malosi ke kolom satuan.",
+      "gambar": [
+        "Upe dan Malosi dengan pensil; satu ikat 10 pensil dan pensil lepas.",
+        "Tabel nilai tempat 12 + 3 = 15."
+      ]
+    },
+    {
+      "id": "kurang-mundur",
+      "judul": "Mengurang dengan menghitung mundur",
+      "penjelasan": [
+        "Tika membeli 15 apel.",
+        "Ternyata 3 apel dimakan ulat.",
+        "Berapa sisa apel yang masih bagus?",
+        "Mulai dari 15.",
+        "Hitung mundur tiga kali: 14, 13, 12.",
+        "Jadi 15 - 3 = 12."
+      ],
+      "contoh": [
+        "15 - 3: mulai 15, lalu 14, 13, 12."
+      ],
+      "ideInteraksi": "Kelinci di petak 15 melompat mundur tiga kali; tiga apel berulat menghilang satu per satu.",
+      "gambar": [
+        "Keranjang 15 apel, 3 apel dimakan ulat.",
+        "Petak bilangan 10 sampai 15 dengan tiga lompatan mundur."
+      ]
+    },
+    {
+      "id": "kurang-pasangan-nilai-tempat",
+      "judul": "Mengurang dengan pasangan bilangan dan nilai tempat",
+      "penjelasan": [
+        "15 dipisah menjadi 10 dan 5.",
+        "Kurangi bagian kecilnya: 5 - 3 = 2.",
+        "Lalu 10 + 2 = 12.",
+        "Di tabel nilai tempat, kurangi satuannya.",
+        "Puluhannya tetap 1. Hasilnya 12.",
+        "Pilih cara yang paling mudah untukmu."
+      ],
+      "contoh": [
+        "17 - 4: 17 menjadi 10 dan 7. 7 - 4 = 3. Jadi 13."
+      ],
+      "ideInteraksi": "Model pasangan bilangan 15 terbuka menjadi 10 dan 5; tiga benda diambil dari bagian 5, lalu bagian digabung lagi.",
+      "gambar": [
+        "Model pasangan bilangan 15 menjadi 10 dan 5.",
+        "Tabel nilai tempat 15 - 3 = 12."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat cerita tambah atau kurang dari benda di rumah, sampai 20.",
+      "belum-konsisten": "Siapkan biji-bijian atau sedotan. Minta anak menyusun dua kelompok, lalu menghitung jumlah dan selisihnya.",
+      "perlu-didampingi": "Pasangkan benda dua kelompok satu-satu bersama anak, lalu hitung yang tersisa. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: lebih dari, kurang dari, dan selisih (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Berapa lebihnya",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "cerita": "Ada 8 kelereng merah. Ada 7 kelereng biru.",
+                "tanya": "Kelereng merah berapa lebihnya dari kelereng biru?",
+                "gambar": "8 kelereng merah dan 7 kelereng biru berjajar dua baris.",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Pasangkan kelereng merah dan biru satu-satu.",
+                "alasan": "Ada 8 merah dan 7 biru. 8 - 7 = 1.",
+                "koreksi": {
+                  "lima-belas": "Itu jumlahnya. Lebihnya dicari dengan mengurangkan."
+                }
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "cerita": "Ada 5 bunga. Ada 7 kupu-kupu.",
+                "tanya": "Kupu-kupu berapa lebihnya dari bunga?",
+                "gambar": "5 bunga dan 7 kupu-kupu.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Pasangkan tiap kupu-kupu dengan satu bunga.",
+                "alasan": "7 - 5 = 2. Kupu-kupu 2 lebihnya.",
+                "koreksi": {
+                  "dua-belas": "Itu jumlahnya. Lebihnya dicari dengan mengurangkan."
+                }
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "cerita": "Ada 9 pesawat. Ada 6 mobil-mobilan.",
+                "tanya": "Pesawat berapa lebihnya dari mobil-mobilan?",
+                "gambar": "9 pesawat mainan dan 6 mobil-mobilan.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Pasangkan pesawat dan mobil satu-satu.",
+                "alasan": "9 - 6 = 3. Pesawat 3 lebihnya.",
+                "koreksi": {
+                  "lima-belas": "Itu jumlahnya. Lebihnya dicari dengan mengurangkan."
+                }
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Berapa kurangnya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "cerita": "Ada 6 mangga. Ada 8 apel.",
+                "tanya": "Mangga berapa kurangnya dari apel?",
+                "gambar": "6 mangga dan 8 apel.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Pasangkan mangga dan apel satu-satu.",
+                "alasan": "8 - 6 = 2. Mangga 2 kurangnya.",
+                "koreksi": {
+                  "empat-belas": "Itu jumlahnya. Kurangnya dicari dengan mengurangkan."
+                }
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "cerita": "Ibu menghias 7 donat. Tika menghias 6 donat.",
+                "tanya": "Donat Tika berapa kurangnya dari donat Ibu?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Pasangkan donat Ibu dan Tika satu-satu.",
+                "alasan": "7 - 6 = 1. Donat Tika 1 kurangnya."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "cerita": "Ada 8 kue lapis. Ada 6 onde-onde.",
+                "tanya": "Onde-onde berapa kurangnya dari kue lapis?",
+                "gambar": "8 kue lapis dan 6 onde-onde.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Pasangkan kue lapis dan onde-onde satu-satu.",
+                "alasan": "8 - 6 = 2. Onde-onde 2 kurangnya."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mencari selisih",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "cerita": "Wei mempunyai 7 boneka. Kira mempunyai 9 boneka.",
+                "tanya": "Berapa selisih boneka Wei dan Kira?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Bilangan besar dikurangi bilangan kecil.",
+                "alasan": "9 - 7 = 2.",
+                "koreksi": {
+                  "enam-belas": "Selisih bukan jumlah. Kurangkan: 9 - 7 = 2."
+                }
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "cerita": "Tika mempunyai 8 gantungan kunci. Kira mempunyai 6.",
+                "tanya": "Berapa selisih gantungan kunci Tika dan Kira?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Bilangan besar dikurangi bilangan kecil.",
+                "alasan": "8 - 6 = 2."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Selisih dicari dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Menjumlahkan",
+                    "kesalahan": "selisih-dijumlah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Besar dikurangi kecil"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kecil dikurangi besar",
+                    "kesalahan": "kecil-dikurangi-besar"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat cerita donat Ibu dan Tika.",
+                "alasan": "Selisih dicari dengan mengurangkan. Bilangan besar dikurangi bilangan kecil."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Lebihnya lalu berapa",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "cerita": "Malosi mempunyai 5 kelereng. Kelereng Halim 2 lebihnya.",
+                "tanya": "Berapa banyak kelereng Halim?",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Kelereng Malosi ditambah 2.",
+                "alasan": "5 + 2 = 7."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "cerita": "Ada 4 kepik merah. Kepik kuning 2 kurangnya dari kepik merah.",
+                "tanya": "Berapa banyak kepik kuning?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Kepik merah dikurangi 2.",
+                "alasan": "4 - 2 = 2."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "cerita": "Upe memiliki 5 bola kecil. Bola Kira 2 lebihnya.",
+                "tanya": "Berapa banyak bola Kira?",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Bola Upe ditambah 2.",
+                "alasan": "5 + 2 = 7."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B bagian 1: penjumlahan satuan dengan satuan (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menghitung maju",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 6, hitung maju lima kali. 6 + 5 = ...?",
+                "gambar": "Petak bilangan 6 sampai 12.",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "Mulai di 6: 7, 8, 9, 10, 11.",
+                "alasan": "6 + 5 = 11.",
+                "koreksi": {
+                  "sepuluh": "Angka 6 tidak ikut dihitung. Maju lima langkah dari 6."
+                }
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 7, hitung maju enam kali. 7 + 6 = ...?",
+                "gambar": "Petak bilangan 7 sampai 14.",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Mulai di 7: 8, 9, 10, 11, 12, 13.",
+                "alasan": "7 + 6 = 13."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 8, hitung maju empat kali. 8 + 4 = ...?",
+                "gambar": "Petak bilangan 8 sampai 13.",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Mulai di 8: 9, 10, 11, 12.",
+                "alasan": "8 + 4 = 12."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menghitung dengan 10",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "6 + 5. Pisah 5 menjadi 4 dan 1. Lalu 10 + 1 = ...?",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "6 + 4 sudah menjadi 10.",
+                "alasan": "6 + 4 = 10. 10 + 1 = 11."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "7 + 6. Pisah 6 menjadi 3 dan 3. Lalu 10 + 3 = ...?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "7 + 3 sudah menjadi 10.",
+                "alasan": "7 + 3 = 10. 10 + 3 = 13."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "8 + 5. Pisah 5 menjadi 2 dan 3. Lalu 10 + 3 = ...?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "8 + 2 sudah menjadi 10.",
+                "alasan": "8 + 2 = 10. 10 + 3 = 13."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Penjumlahan berulang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "6 + 6 = 12. Jadi 7 + 6 = ...?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "7 adalah 6 dan 1 lagi.",
+                "alasan": "6 + 6 = 12. 12 + 1 = 13."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "5 + 5 = 10. Jadi 6 + 5 = ...?",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "6 adalah 5 dan 1 lagi.",
+                "alasan": "5 + 5 = 10. 10 + 1 = 11."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "7 + 7 = 14. Jadi 8 + 7 = ...?",
+                "pilihan": [
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "lima-belas",
+                "petunjuk": "8 adalah 7 dan 1 lagi.",
+                "alasan": "7 + 7 = 14. 14 + 1 = 15."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Jumlah dua kelompok",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "cerita": "Ibu mempunyai 7 donat. Tika mempunyai 6 donat.",
+                "tanya": "Berapa jumlah donat Ibu dan Tika?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Pilih cara yang paling mudah.",
+                "alasan": "7 + 6 = 13.",
+                "koreksi": {
+                  "satu": "Itu selisihnya. Jumlah dicari dengan menjumlahkan."
+                }
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "cerita": "Upe punya 5 bola. Kira punya 7 bola.",
+                "tanya": "Berapa jumlah bola Kira dan Upe?",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Bola Kira 7, bola Upe 5.",
+                "alasan": "7 + 5 = 12."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "cerita": "Ada 4 kepik merah dan 2 kepik kuning.",
+                "tanya": "Berapa jumlah kepik merah dan kuning?",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Kepik merah 4, kepik kuning 2.",
+                "alasan": "4 + 2 = 6."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B bagian 2: penjumlahan puluhan dengan satuan (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menghitung maju dari belasan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 12, hitung maju tiga kali. 12 + 3 = ...?",
+                "gambar": "Petak bilangan 12 sampai 18.",
+                "pilihan": [
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima-belas",
+                "petunjuk": "Mulai di 12: 13, 14, 15.",
+                "alasan": "12 + 3 = 15.",
+                "koreksi": {
+                  "enam": "12 adalah 10 dan 2. Puluhannya jangan dilupakan."
+                }
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 13, hitung maju empat kali. 13 + 4 = ...?",
+                "gambar": "Petak bilangan 13 sampai 18.",
+                "pilihan": [
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Mulai di 13: 14, 15, 16, 17.",
+                "alasan": "13 + 4 = 17."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 15, hitung maju tiga kali. 15 + 3 = ...?",
+                "gambar": "Petak bilangan 15 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  }
+                ],
+                "kunci": "delapan-belas",
+                "petunjuk": "Mulai di 15: 16, 17, 18.",
+                "alasan": "15 + 3 = 18."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Pasangan bilangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "14 + 3. 14 menjadi 10 dan 4. 4 + 3 = 7. Hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Tambahkan 10 dengan 7.",
+                "alasan": "10 + 7 = 17. Jadi 14 + 3 = 17.",
+                "koreksi": {
+                  "tujuh": "Masih ada 10. Tambahkan 10 + 7."
+                }
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "15 + 4. 15 menjadi 10 dan 5. 5 + 4 = 9. Hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "sembilan-belas",
+                "petunjuk": "Tambahkan 10 dengan 9.",
+                "alasan": "10 + 9 = 19. Jadi 15 + 4 = 19.",
+                "koreksi": {
+                  "sembilan": "Masih ada 10. Tambahkan 10 + 9."
+                }
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "12 + 5. 12 menjadi 10 dan 2. 2 + 5 = 7. Hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Tambahkan 10 dengan 7.",
+                "alasan": "10 + 7 = 17. Jadi 12 + 5 = 17."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Nilai tempat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "13 + 4. Satuannya 3 + 4. Puluhannya 1. Hasilnya?",
+                "gambar": "Tabel nilai tempat: 1 puluhan 3 satuan, ditambah 4 satuan.",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Puluhan 1, satuan 7.",
+                "alasan": "1 puluhan dan 7 satuan adalah 17.",
+                "koreksi": {
+                  "delapan": "Puluhan tidak dijumlah dengan satuan. Puluhan tetap 1."
+                }
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "15 + 3. Satuannya 5 + 3. Puluhannya 1. Hasilnya?",
+                "gambar": "Tabel nilai tempat: 1 puluhan 5 satuan, ditambah 3 satuan.",
+                "pilihan": [
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "n81",
+                    "label": "81"
+                  }
+                ],
+                "kunci": "delapan-belas",
+                "petunjuk": "Puluhan 1, satuan 8.",
+                "alasan": "1 puluhan dan 8 satuan adalah 18.",
+                "koreksi": {
+                  "n81": "Puluhan ditulis di kiri. Jadi 18."
+                }
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "16 + 3. Satuannya 6 + 3. Puluhannya 1. Hasilnya?",
+                "gambar": "Tabel nilai tempat: 1 puluhan 6 satuan, ditambah 3 satuan.",
+                "pilihan": [
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "sembilan-belas",
+                "petunjuk": "Puluhan 1, satuan 9.",
+                "alasan": "1 puluhan dan 9 satuan adalah 19."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Cerita penjumlahan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "cerita": "Halim mempunyai 11 kelereng. Malosi mempunyai 6 kelereng.",
+                "tanya": "Berapa jumlah kelereng mereka?",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Jumlahkan 11 dan 6.",
+                "alasan": "11 + 6 = 17.",
+                "koreksi": {
+                  "lima": "Itu selisihnya. Jumlah dicari dengan menjumlahkan."
+                }
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "cerita": "Ada 12 anak ayam mencari makan. Datang lagi 3 anak ayam.",
+                "tanya": "Berapa jumlah semua anak ayam?",
+                "pilihan": [
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "lima-belas",
+                "petunjuk": "Jumlahkan 12 dan 3.",
+                "alasan": "12 + 3 = 15."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "cerita": "Upe mempunyai 12 pensil. Malosi mempunyai 3 pensil.",
+                "tanya": "Berapa jumlah pensil Upe dan Malosi?",
+                "pilihan": [
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "lima-belas",
+                "petunjuk": "Jumlahkan 12 dan 3.",
+                "alasan": "12 + 3 = 15."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: pengurangan yang hasilnya kurang dari 20 (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Menghitung mundur",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 15, hitung mundur empat kali. 15 - 4 = ...?",
+                "gambar": "Petak bilangan 10 sampai 15.",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "Mulai di 15: 14, 13, 12, 11.",
+                "alasan": "15 - 4 = 11.",
+                "koreksi": {
+                  "sembilan-belas": "Mengurang berarti hitung mundur, bukan maju."
+                }
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 15, hitung mundur dua kali. 15 - 2 = ...?",
+                "gambar": "Petak bilangan 10 sampai 15.",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Mulai di 15: 14, 13.",
+                "alasan": "15 - 2 = 13."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Mulai di 15, hitung mundur tiga kali. 15 - 3 = ...?",
+                "gambar": "Petak bilangan 10 sampai 15.",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Mulai di 15: 14, 13, 12.",
+                "alasan": "15 - 3 = 12."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Pasangan bilangan",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "17 - 4. 17 menjadi 10 dan 7. 7 - 4 = 3. Hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Gabungkan 10 dan 3.",
+                "alasan": "10 + 3 = 13. Jadi 17 - 4 = 13.",
+                "koreksi": {
+                  "tiga": "Masih ada 10. Gabungkan 10 dan 3."
+                }
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "16 - 3. 16 menjadi 10 dan 6. 6 - 3 = 3. Hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Gabungkan 10 dan 3.",
+                "alasan": "10 + 3 = 13. Jadi 16 - 3 = 13.",
+                "koreksi": {
+                  "tiga": "Masih ada 10. Gabungkan 10 dan 3."
+                }
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "19 - 6. 19 menjadi 10 dan 9. 9 - 6 = 3. Hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Gabungkan 10 dan 3.",
+                "alasan": "10 + 3 = 13. Jadi 19 - 6 = 13."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Nilai tempat",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "16 - 4. Satuannya 6 - 4. Puluhannya tetap 1. Hasilnya?",
+                "gambar": "Tabel nilai tempat: 1 puluhan 6 satuan, dikurangi 4 satuan.",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "dua-puluh",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Puluhan 1, satuan 2.",
+                "alasan": "1 puluhan dan 2 satuan adalah 12."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "17 - 5. Satuannya 7 - 5. Puluhannya tetap 1. Hasilnya?",
+                "gambar": "Tabel nilai tempat: 1 puluhan 7 satuan, dikurangi 5 satuan.",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "n22",
+                    "label": "22"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Puluhan 1, satuan 2.",
+                "alasan": "1 puluhan dan 2 satuan adalah 12."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "18 - 5. Satuannya 8 - 5. Puluhannya tetap 1. Hasilnya?",
+                "gambar": "Tabel nilai tempat: 1 puluhan 8 satuan, dikurangi 5 satuan.",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "n23",
+                    "label": "23"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Puluhan 1, satuan 3.",
+                "alasan": "1 puluhan dan 3 satuan adalah 13."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Cerita pengurangan",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "cerita": "Ibu membeli 13 bolu kukus. Malosi memakan 2 bolu kukus.",
+                "tanya": "Berapa sisa bolu kukus Ibu sekarang?",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "Kurangkan 13 dengan 2.",
+                "alasan": "13 - 2 = 11.",
+                "koreksi": {
+                  "lima-belas": "Bolu dimakan berarti berkurang. Kurangkan: 13 - 2."
+                }
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "cerita": "Tika membeli 15 apel. Ternyata 3 apel dimakan ulat.",
+                "tanya": "Berapa sisa apel Tika yang masih bagus?",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Kurangkan 15 dengan 3.",
+                "alasan": "15 - 3 = 12."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "cerita": "Wei mempunyai 11 pensil warna. Pensil warna Kira 3 kurangnya.",
+                "tanya": "Berapa banyak pensil warna Kira?",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Pensil Wei dikurangi 3.",
+                "alasan": "11 - 3 = 8."
+              }
+            ]
+          },
+          {
+            "id": "p4-e",
+            "ringkas": "Pasangkan soal dan hasil",
+            "varian": [
+              {
+                "id": "p4-e1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pengurangan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "18 - 5",
+                    "kanan": "13"
+                  },
+                  {
+                    "kiri": "17 - 6",
+                    "kanan": "11"
+                  },
+                  {
+                    "kiri": "16 - 4",
+                    "kanan": "12"
+                  }
+                ],
+                "petunjuk": "Pakai cara yang paling mudah untukmu.",
+                "alasan": "Hasilnya berturut-turut 13, 11, dan 12."
+              },
+              {
+                "id": "p4-e2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan penjumlahan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "15 + 3",
+                    "kanan": "18"
+                  },
+                  {
+                    "kiri": "16 + 3",
+                    "kanan": "19"
+                  },
+                  {
+                    "kiri": "12 + 5",
+                    "kanan": "17"
+                  }
+                ],
+                "petunjuk": "Pakai cara yang paling mudah untukmu.",
+                "alasan": "Hasilnya berturut-turut 18, 19, dan 17."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Selisih adalah beda banyak dua kelompok.",
+    "Selisih dicari dengan bilangan besar dikurangi bilangan kecil.",
+    "Menjumlah bisa dengan menghitung maju, dengan 10, atau berulang.",
+    "Bilangan belasan bisa dipisah menjadi 10 dan sisanya.",
+    "Mengurang bisa dengan menghitung mundur atau pasangan bilangan."
+  ],
+  "ideGame": "Dapur Donat Tika: anak membantu Tika dan Ibu. Di meja hias, anak memasangkan donat dua nampan untuk menemukan lebihnya dan selisihnya. Di meja hitung, anak memilih cara (lompat maju, genapkan 10, atau donat kembar) untuk menjumlah donat sampai 20. Pelanggan membeli donat, anak menghitung sisanya dengan lompat mundur."
+}
