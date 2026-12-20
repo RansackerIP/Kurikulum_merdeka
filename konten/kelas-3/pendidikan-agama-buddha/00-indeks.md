@@ -19,3 +19,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 | 7 | Disiplin di Masyarakat | `buddha-3-7` | `bab-07-disiplin-di-masyarakat/` | 143-164 / 155-178 | `buddha-1-8` | review-guru |
 | 8 | Mengembangkan Kebajikan | `buddha-3-8` | `bab-08-mengembangkan-kebajikan/` | 165-176 / 179-191 | `buddha-3-5` | review-guru |
 | 9 | Melatih Kesabaran | `buddha-3-9` | `bab-09-melatih-kesabaran/` | 177-188 / 193-205 | `buddha-3-7` | review-guru |
+| 10 | Bersikap Sopan di Masyarakat | `buddha-3-10` | `bab-10-bersikap-sopan-di-masyarakat/` | 189-204 / 207-219 | `buddha-1-7` | review-guru |
