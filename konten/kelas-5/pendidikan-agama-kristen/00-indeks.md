@@ -14,3 +14,4 @@ Buku Guru tidak memuat kunci jawaban; semua pertanyaan buku terbuka. Soal piliha
 | 1 | Keluarga adalah Tempat Pertama dan Utama Aku Belajar | `kristen-5-1` | `bab-01-keluarga-tempat-pertama-dan-utama-belajar/` | 1-12 / 47-60 | Allah Berkarya | `kristen-2-1` | review-guru |
 | 2 | Bersyukur untuk Sekolah, Tempatku Belajar | `kristen-5-2` | `bab-02-bersyukur-untuk-sekolah-tempatku-belajar/` | 13-24 / 61-72 | Allah Berkarya | `kristen-5-1` | review-guru |
 | 3 | Allah Memelihara Hidupku | `kristen-5-3` | `bab-03-allah-memelihara-hidupku/` | 25-36 / 73-84 | Allah Berkarya | `kristen-3-3` | review-guru |
+| 4 | Yesus Lahir Bagiku | `kristen-5-4` | `bab-04-yesus-lahir-bagiku/` | 37-48 / 85-96 | Allah Berkarya | – | review-guru |
