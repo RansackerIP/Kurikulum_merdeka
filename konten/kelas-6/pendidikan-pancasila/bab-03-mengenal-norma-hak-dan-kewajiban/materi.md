@@ -4,7 +4,7 @@ Kelas 6 · Fase C · Pendidikan Pancasila · Elemen: UUD NRI 1945
 Saran waktu: 18 JP (Buku Guru hlm. 26).
 Status: review-guru
 
-**Pertanyaan pemantik bab (BS hlm. 49):** Apa yang dimaksud dengan norma, hak, dan kewajiban?
+**Pertanyaan pemantik bab (BS hlm. 49):** Pernahkah kalian mengalami kebingungan dalam membedakan hal-hal yang salah dan benar?
 
 **Prasyarat bab:** Buku Guru hlm. 97 menyebut pemahaman kedudukan dan fungsi Pancasila serta hubungan nilai dan norma, dan bekal hak dan kewajiban dari kelas V. Di repo: `pancasila-6-2` dan `pancasila-5-2` (Norma dalam Kehidupanku, kelas 5). Pemetaan ke id bab kelas 5 adalah simpulan penyusun.
 
