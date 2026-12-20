@@ -12,7 +12,7 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Lirik lagu ci
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Aku dan Keluargaku | `kepercayaan-2-1` | `bab-01-aku-dan-keluargaku/` | 1-22 / 14-38 | `kepercayaan-1-2` | review-guru |
-| 2 | Diriku Kebanggaanku | `kepercayaan-2-2` | – | 23-42 / 39-66 | – | mentah |
+| 2 | Diriku Kebanggaanku | `kepercayaan-2-2` | `bab-02-diriku-kebanggaanku/` | 23-42 / 39-66 | `kepercayaan-1-1` | review-guru |
 | 3 | Aku dan Lingkunganku | `kepercayaan-2-3` | – | 43-64 / 67-91 | – | mentah |
 | 4 | Sekolahku Tercinta | `kepercayaan-2-4` | – | 65-86 / 92-117 | – | mentah |
 | 5 | Berdoa kepada Tuhan | `kepercayaan-2-5` | – | 87-106 / 118-144 | – | mentah |
