@@ -12,7 +12,7 @@ Urutan mengikuti buku. Kode bab = `mtk-2-<nomor>`. Halaman PDF: Buku Guru = hlm.
 | 2 | Penjumlahan dan Pengurangan | `bab-02-penjumlahan-dan-pengurangan/` | mtk-1-6, mtk-2-1 | review-guru |
 | 3 | Bentuk di Sekitar Kita | `bab-03-bentuk-di-sekitar-kita/` | mtk-1-4 | review-guru |
 | 4 | Posisi Benda dan Pola di Sekitar Kita | `bab-04-posisi-benda-dan-pola-di-sekitar-kita/` | – | review-guru |
-| 5 | Pecahan | – | – | mentah |
+| 5 | Pecahan | `bab-05-pecahan/` | – | review-guru |
 | 6 | Pengukuran | – | – | mentah |
 | 7 | Ayo Membilang sampai dengan 100 | – | – | mentah |
 | 8 | Berbagai Diagram | – | – | mentah |
