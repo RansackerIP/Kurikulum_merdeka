@@ -13,3 +13,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa tidak dik
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Kepercayaan kepada Tuhan Yang Maha Esa | `kepercayaan-5-1` | `bab-01-kepercayaan-kepada-tuhan-yang-maha-esa/` | 1-20 / 17-34 | `kepercayaan-4-8` | review-guru |
+| 2 | Belajar Keteladanan dari Sang Tokoh | `kepercayaan-5-2` | `bab-02-belajar-keteladanan-dari-sang-tokoh/` | 21-36 / 35-50 | `kepercayaan-5-1`, `kepercayaan-4-9` | review-guru |
