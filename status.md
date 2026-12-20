@@ -134,3 +134,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | ipas | 1 | Keajaiban Tubuhku | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-01-keajaiban-tubuhku/` |
+| 3 | ipas | 2 | Dahulu, Kini, dan Nanti | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-02-dahulu-kini-dan-nanti/` |

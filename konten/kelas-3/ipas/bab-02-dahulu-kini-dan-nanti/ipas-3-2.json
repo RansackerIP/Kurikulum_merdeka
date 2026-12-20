@@ -1,0 +1,924 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-2",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 2,
+    "judul": "Dahulu, Kini, dan Nanti",
+    "konsep": "sejarah keluarga (keluarga inti dan keluarga besar, silsilah, asal-usul suku, bahasa, dan tradisi keluarga), asal-usul nama daerah dan peristiwa bersejarah di tempat tinggal, perubahan sosial budaya dari dahulu ke sekarang beserta penyebab dan dampaknya, serta situs dan peninggalan budaya yang perlu dijaga",
+    "tujuan": [
+      "Peserta didik dapat menjelaskan sejarah keluarga sebagai bagian dari sejarah masyarakat tempat tinggalnya.",
+      "Peserta didik dapat mengidentifikasi perubahan sosial budaya masyarakat di sekitarnya sebagai bagian dari sejarah masyarakat."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 51-76; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 25-48.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 2.1 hlm. 52 (TP 3.2 dan 3.3). Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "keluarga inti",
+      "arti": "Ayah, ibu, dan anak-anak."
+    },
+    {
+      "kata": "keluarga besar",
+      "arti": "Keluarga inti ditambah kakek, nenek, paman, dan bibi."
+    },
+    {
+      "kata": "silsilah",
+      "arti": "Gambar urutan anggota keluarga dari kakek nenek sampai kita."
+    },
+    {
+      "kata": "asal-usul",
+      "arti": "Dari mana sebuah keluarga atau nama berasal."
+    },
+    {
+      "kata": "tradisi",
+      "arti": "Kebiasaan turun-temurun yang terus dijaga."
+    },
+    {
+      "kata": "sejarah",
+      "arti": "Peristiwa pada masa lalu yang bisa kita pelajari."
+    },
+    {
+      "kata": "perubahan sosial budaya",
+      "arti": "Kehidupan manusia yang berubah seiring waktu."
+    },
+    {
+      "kata": "situs budaya",
+      "arti": "Tempat bersejarah yang perlu dijaga."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "berubah-berarti-hilang",
+      "anggapan": "Perubahan sosial berarti ada hal yang hilang.",
+      "pelurusan": "Perubahan sosial adalah penyesuaian dengan zaman, teknologi, dan kebutuhan manusia."
+    },
+    {
+      "id": "berubah-hanya-teknologi",
+      "anggapan": "Perubahan sosial hanya soal teknologi.",
+      "pelurusan": "Cara berpakaian, tradisi, pekerjaan, dan cara bergaul juga berubah."
+    },
+    {
+      "id": "cerita-rakyat-asli",
+      "anggapan": "Cerita rakyat pasti kisah yang benar-benar terjadi.",
+      "pelurusan": "Cerita rakyat memadukan sejarah dan mitos untuk menyampaikan nilai."
+    },
+    {
+      "id": "keluarga-hanya-inti",
+      "anggapan": "Keluarga hanya ayah, ibu, kakak, dan adik.",
+      "pelurusan": "Kakek, nenek, dan leluhur juga bagian dari keluarga kita."
+    }
+  ],
+  "materi": [
+    {
+      "id": "anggota-keluarga",
+      "judul": "Keluargaku dari kakek sampai aku",
+      "penjelasan": [
+        "Keluarga inti terdiri atas ayah, ibu, dan anak.",
+        "Keluarga besar juga punya kakek, nenek, paman, dan bibi.",
+        "Leluhur adalah orang tua kita pada masa lalu.",
+        "Tiap anggota keluarga punya panggilan di rumah.",
+        "Silsilah menunjukkan urutan keluarga dari kakek nenek."
+      ],
+      "contoh": [
+        "Kakek Togar Siahaan dipanggil Opung.",
+        "Ayah Jansen Siahaan dipanggil Bapak."
+      ],
+      "ideInteraksi": "Anak menyusun pohon silsilah: kartu kakek, nenek, ayah, ibu, kakak, adik diseret ke tempatnya.",
+      "gambar": [
+        "Foto keluarga besar lintas generasi: kakek, nenek, ayah, ibu, dan anak-anak."
+      ]
+    },
+    {
+      "id": "asal-usul-keluarga",
+      "judul": "Asal-usul keluargaku",
+      "penjelasan": [
+        "Tiap keluarga punya cerita asal-usul yang unik.",
+        "Kita bisa bertanya suku dan bahasa kakek nenek.",
+        "Dara lahir di Surabaya.",
+        "Ayah dan ibu Dara berasal dari Bali.",
+        "Mereka pindah karena Ayah bekerja di Surabaya.",
+        "Keluarga Dara tetap memakai pakaian adat saat upacara."
+      ],
+      "contoh": [
+        "Opung Boru dari Pulau Samosir suka membuat kain ulos.",
+        "Di Bali, nama Putu untuk anak pertama, Made untuk anak kedua."
+      ],
+      "ideInteraksi": "Anak mewawancarai tokoh kakek di layar. Tiap jawaban membuka satu kotak di kartu asal-usul keluarga.",
+      "gambar": [
+        "Keluarga Dara berpakaian adat Bali di rumah mereka di Surabaya."
+      ]
+    },
+    {
+      "id": "asal-nama-daerah",
+      "judul": "Asal-usul nama daerah",
+      "penjelasan": [
+        "Banyak nama daerah punya cerita di baliknya.",
+        "Nama bisa berasal dari tumbuhan, hewan, tokoh, atau peristiwa.",
+        "Kita bisa bertanya kepada saksi sejarah, seusia kakek nenek.",
+        "Gandaria dinamai dari pohon gandaria yang dulu banyak tumbuh.",
+        "Dulu Gandaria kampung hijau, kini bagian kota Jakarta.",
+        "Cerita rakyat memadukan sejarah dan mitos."
+      ],
+      "contoh": [
+        "Nama Bandung berasal dari kata bandungan, artinya bendungan.",
+        "Dulu Bandung berupa danau besar, kini kota besar."
+      ],
+      "ideInteraksi": "Garis waktu dua sisi: anak menggeser penggeser dari 'dahulu' ke 'sekarang' dan kampung hijau berubah menjadi kota.",
+      "gambar": [
+        "Buah gandaria hijau dan kuning keemasan.",
+        "Kampung Gandaria dahulu dan kawasan kota sekarang, berdampingan."
+      ]
+    },
+    {
+      "id": "perubahan-sosial",
+      "judul": "Kehidupan dahulu dan sekarang",
+      "penjelasan": [
+        "Kehidupan manusia selalu berubah seiring waktu.",
+        "Ini disebut perubahan sosial budaya.",
+        "Dulu orang naik kereta yang ditarik hewan.",
+        "Kini orang naik mobil dan motor.",
+        "Dulu rumah dari anyaman bambu dan atap daun.",
+        "Kini banyak rumah dari semen dan pasir.",
+        "Dulu orang berkirim surat, kini memakai telepon pintar."
+      ],
+      "contoh": [
+        "Dulu anak bermain petak umpet, lompat tali, kelereng, layangan.",
+        "Dulu orang sering memakai baju adat."
+      ],
+      "ideInteraksi": "Kartu 'dahulu' dan 'sekarang' muncul berpasangan. Anak mencocokkan kereta kuda dengan mobil, surat dengan telepon pintar.",
+      "gambar": [
+        "Infografik dahulu-kini: kereta kuda dan mobil, baju adat dan baju sekarang, rumah bambu dan rumah tembok, permainan tradisional dan gim, surat dan telepon pintar."
+      ]
+    },
+    {
+      "id": "penyebab-perubahan",
+      "judul": "Mengapa kehidupan berubah?",
+      "penjelasan": [
+        "Salah satu penyebab perubahan adalah perkembangan IPTEK.",
+        "IPTEK artinya ilmu pengetahuan dan teknologi.",
+        "Dulu orang senang berkumpul untuk bergaul.",
+        "Kini banyak orang bergaul lewat media sosial.",
+        "Kebiasaan orang dahulu dan sekarang berbeda.",
+        "Aturan baru juga bisa membuat kebiasaan berubah."
+      ],
+      "contoh": [
+        "Kakak Ian tertawa sendiri saat memakai HP.",
+        "Banu dan adiknya membuat video, didampingi Ibu."
+      ],
+      "ideInteraksi": "Cerita bergambar bersama guru dan murid. Anak mengetuk gelembung kata untuk menemukan penyebab perubahan.",
+      "gambar": [
+        "Guru dan murid di kelas membicarakan HP, media sosial, dan cara bergaul."
+      ]
+    },
+    {
+      "id": "situs-budaya",
+      "judul": "Situs dan peninggalan budaya",
+      "penjelasan": [
+        "Situs budaya adalah tempat bersejarah di sekitar kita.",
+        "Monumen Bajra Sandhi ada di Bali.",
+        "Monumen itu mengenang perjuangan rakyat Bali melawan penjajah.",
+        "Museum Soekarno ada di Nusa Tenggara Timur.",
+        "Ir. Soekarno adalah presiden pertama Indonesia.",
+        "Situs budaya perlu kita jaga bersama."
+      ],
+      "contoh": [
+        "Dara bermain di taman luas Monumen Bajra Sandhi.",
+        "Ian pernah mengunjungi Museum Soekarno yang sederhana."
+      ],
+      "ideInteraksi": "Peta Indonesia kecil dengan dua penanda. Anak mengetuk penanda untuk mendengar cerita Dara dan Ian.",
+      "gambar": [
+        "Monumen Bajra Sandhi dengan taman luas.",
+        "Bangunan Museum Soekarno yang sederhana."
+      ]
+    },
+    {
+      "id": "dampak-perubahan",
+      "judul": "Perubahan dan tradisi",
+      "penjelasan": [
+        "Perubahan bisa memudahkan pekerjaan.",
+        "Perubahan bisa mempercepat waktu kerja.",
+        "Perubahan bisa membuat hasil lebih banyak.",
+        "Ada juga perubahan yang berdampak kurang baik.",
+        "Karena itu, ada orang yang tetap menjaga tradisi.",
+        "Kakek tetap menangkap ikan dengan jala.",
+        "Jala menjaga laut dari kerusakan."
+      ],
+      "contoh": [
+        "Kakek memilih ikan yang ukurannya sesuai dengan jala.",
+        "Ibu bekerja sesuai perkembangan zaman."
+      ],
+      "ideInteraksi": "Anak membantu Kakek menebar jala. Hanya ikan besar yang tertangkap, ikan kecil lolos kembali ke laut.",
+      "gambar": [
+        "Kakek nelayan membuat jala bersama Dara di tepi pantai."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuka album foto keluarga dan menceritakan apa yang berbeda dari dahulu.",
+      "belum-konsisten": "Bantu anak menggambar silsilah keluarga, lalu tanyakan asal daerah kakek dan nenek.",
+      "perlu-didampingi": "Ceritakan satu kebiasaan dahulu dan sekarang bersama anak, misalnya permainan atau alat komunikasi. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: anggota keluarga inti dan keluarga besar, silsilah, dan panggilan (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Keluarga inti dan keluarga besar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang termasuk keluarga inti?",
+                "pilihan": [
+                  {
+                    "id": "inti",
+                    "label": "Ayah, ibu, dan anak"
+                  },
+                  {
+                    "id": "tetangga",
+                    "label": "Tetangga dan teman"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Guru dan kepala sekolah"
+                  }
+                ],
+                "kunci": "inti",
+                "petunjuk": "Keluarga inti tinggal paling dekat denganmu di rumah.",
+                "alasan": "Keluarga inti terdiri atas ayah, ibu, dan anak."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang termasuk keluarga besar?",
+                "pilihan": [
+                  {
+                    "id": "teman",
+                    "label": "Teman sekelas"
+                  },
+                  {
+                    "id": "kakek",
+                    "label": "Kakek dan nenek"
+                  },
+                  {
+                    "id": "penjual",
+                    "label": "Penjual di pasar"
+                  }
+                ],
+                "kunci": "kakek",
+                "petunjuk": "Keluarga besar masih punya hubungan darah dengan kita.",
+                "alasan": "Kakek dan nenek termasuk keluarga besar."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Silsilah keluarga",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Orang tua ayah kita disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "kakek",
+                    "label": "Kakek dan nenek"
+                  },
+                  {
+                    "id": "paman",
+                    "label": "Paman dan bibi"
+                  },
+                  {
+                    "id": "kakak",
+                    "label": "Kakak dan adik"
+                  }
+                ],
+                "kunci": "kakek",
+                "petunjuk": "Pikirkan siapa yang membesarkan ayahmu.",
+                "alasan": "Orang tua ayah adalah kakek dan nenek kita."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Di silsilah, siapa yang paling tua?",
+                "pilihan": [
+                  {
+                    "id": "ayah",
+                    "label": "Ayah"
+                  },
+                  {
+                    "id": "aku",
+                    "label": "Aku"
+                  },
+                  {
+                    "id": "kakek",
+                    "label": "Kakek"
+                  }
+                ],
+                "kunci": "kakek",
+                "petunjuk": "Siapa yang lahir paling dulu?",
+                "alasan": "Kakek lahir lebih dulu, lalu ayah, lalu aku."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Panggilan anggota keluarga",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kakek Togar Siahaan dipanggil apa di rumah?",
+                "pilihan": [
+                  {
+                    "id": "opung",
+                    "label": "Opung"
+                  },
+                  {
+                    "id": "bapak",
+                    "label": "Bapak"
+                  },
+                  {
+                    "id": "paman",
+                    "label": "Paman"
+                  }
+                ],
+                "kunci": "opung",
+                "petunjuk": "Keluarga ini berasal dari Batak.",
+                "alasan": "Dalam keluarga Batak, kakek dipanggil Opung."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa panggilan kakek bisa berbeda tiap keluarga?",
+                "pilihan": [
+                  {
+                    "id": "suku",
+                    "label": "Suku dan bahasanya berbeda"
+                  },
+                  {
+                    "id": "umur",
+                    "label": "Umur kakeknya sama"
+                  },
+                  {
+                    "id": "rumah",
+                    "label": "Rumahnya berwarna sama"
+                  }
+                ],
+                "kunci": "suku",
+                "petunjuk": "Ingat, tiap keluarga punya bahasa daerah sendiri.",
+                "alasan": "Panggilan mengikuti suku dan bahasa keluarga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: asal-usul keluarga (Kisah Keluarga Dara) dan asal-usul nama daerah (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Kisah Keluarga Dara",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Dari mana ayah dan ibu Dara berasal?",
+                "pilihan": [
+                  {
+                    "id": "surabaya",
+                    "label": "Surabaya"
+                  },
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  },
+                  {
+                    "id": "batak",
+                    "label": "Samosir"
+                  }
+                ],
+                "kunci": "bali",
+                "petunjuk": "Dara lahir di satu kota, orang tuanya dari pulau lain.",
+                "alasan": "Ayah dan ibu Dara berasal dari Bali."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa keluarga Dara pindah ke Surabaya?",
+                "pilihan": [
+                  {
+                    "id": "kerja",
+                    "label": "Ayah bekerja di Surabaya"
+                  },
+                  {
+                    "id": "liburan",
+                    "label": "Mereka sedang liburan"
+                  },
+                  {
+                    "id": "selancar",
+                    "label": "Ayah mau berselancar"
+                  }
+                ],
+                "kunci": "kerja",
+                "petunjuk": "Baca lagi bagian tentang pekerjaan Ayah.",
+                "alasan": "Ayah Dara bekerja sebagai pegawai negeri di Surabaya."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Tradisi apa yang tetap dijaga keluarga Dara?",
+                "pilihan": [
+                  {
+                    "id": "adat",
+                    "label": "Pakaian adat saat upacara"
+                  },
+                  {
+                    "id": "selancar",
+                    "label": "Berselancar tiap hari"
+                  },
+                  {
+                    "id": "pindah",
+                    "label": "Pindah rumah tiap tahun"
+                  }
+                ],
+                "kunci": "adat",
+                "petunjuk": "Tradisi adalah kebiasaan turun-temurun.",
+                "alasan": "Keluarga Dara memakai pakaian adat Bali saat upacara."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Nama dalam keluarga Bali",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Dara bernama Putu. Dara anak ke berapa?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Anak pertama"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Anak kedua"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Anak keempat"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Putu dipakai untuk anak pertama.",
+                "alasan": "Di Bali, Putu dan Gede untuk anak pertama."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Ibu Dara bernama Made. Ibu anak ke berapa?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Anak pertama"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Anak ketiga"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Anak kedua"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Made dan Kadek dipakai untuk anak kedua.",
+                "alasan": "Ibu bernama Made karena ia anak kedua."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Asal-usul nama daerah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Nama Gandaria berasal dari apa?",
+                "pilihan": [
+                  {
+                    "id": "tokoh",
+                    "label": "Nama seorang tokoh"
+                  },
+                  {
+                    "id": "pohon",
+                    "label": "Pohon buah gandaria"
+                  },
+                  {
+                    "id": "sungai",
+                    "label": "Nama sungai"
+                  }
+                ],
+                "kunci": "pohon",
+                "petunjuk": "Dulu di sana banyak tumbuh pohon buah.",
+                "alasan": "Gandaria dinamai dari pohon gandaria yang tumbuh lebat."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Dahulu daerah Bandung berupa apa?",
+                "pilihan": [
+                  {
+                    "id": "danau",
+                    "label": "Danau besar"
+                  },
+                  {
+                    "id": "kota",
+                    "label": "Kota besar"
+                  },
+                  {
+                    "id": "gurun",
+                    "label": "Padang pasir"
+                  }
+                ],
+                "kunci": "danau",
+                "petunjuk": "Nama Bandung berasal dari kata bandungan.",
+                "alasan": "Dulu Bandung berupa danau besar, banyak air dan hutan."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang cocok ditanya tentang sejarah daerah?",
+                "pilihan": [
+                  {
+                    "id": "adik",
+                    "label": "Adik yang masih kecil"
+                  },
+                  {
+                    "id": "saksi",
+                    "label": "Saksi sejarah seusia kakek"
+                  },
+                  {
+                    "id": "tamu",
+                    "label": "Tamu dari luar kota"
+                  }
+                ],
+                "kunci": "saksi",
+                "petunjuk": "Pilih orang yang melihat daerah itu sejak lama.",
+                "alasan": "Saksi sejarah mengalami sendiri keadaan daerah pada masa itu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: contoh perubahan sosial budaya dahulu dan sekarang (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Dahulu dan sekarang",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dahulu dengan benda sekarang.",
+                "pasangan": [
+                  {
+                    "kiri": "kereta kuda",
+                    "kanan": "mobil dan motor"
+                  },
+                  {
+                    "kiri": "surat",
+                    "kanan": "telepon pintar"
+                  },
+                  {
+                    "kiri": "rumah bambu",
+                    "kanan": "rumah tembok"
+                  }
+                ],
+                "petunjuk": "Cari benda yang tugasnya sama.",
+                "alasan": "Benda yang tugasnya sama berubah mengikuti zaman."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kebiasaan dahulu dengan kebiasaan sekarang.",
+                "pasangan": [
+                  {
+                    "kiri": "lompat tali",
+                    "kanan": "gim daring"
+                  },
+                  {
+                    "kiri": "baju adat tiap hari",
+                    "kanan": "baju sesuai selera"
+                  },
+                  {
+                    "kiri": "berkumpul untuk bergaul",
+                    "kanan": "bergaul lewat media sosial"
+                  }
+                ],
+                "petunjuk": "Pikirkan kebiasaan yang sejenis.",
+                "alasan": "Cara bermain, berpakaian, dan bergaul juga berubah."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mengenali perubahan sosial",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Dulu orang naik kereta tenaga hewan. Sekarang naik apa?",
+                "pilihan": [
+                  {
+                    "id": "mobil",
+                    "label": "Mobil dan motor"
+                  },
+                  {
+                    "id": "kuda",
+                    "label": "Kereta kuda juga"
+                  },
+                  {
+                    "id": "jalan",
+                    "label": "Selalu berjalan kaki"
+                  }
+                ],
+                "kunci": "mobil",
+                "petunjuk": "Kendaraan sekarang memakai mesin.",
+                "alasan": "Kini orang memakai kendaraan bermesin yang lebih cepat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk perubahan sosial budaya?",
+                "pilihan": [
+                  {
+                    "id": "tetap",
+                    "label": "Matahari terbit tiap pagi"
+                  },
+                  {
+                    "id": "hp",
+                    "label": "Surat berganti telepon pintar"
+                  },
+                  {
+                    "id": "hujan",
+                    "label": "Hujan turun di musim hujan"
+                  }
+                ],
+                "kunci": "hp",
+                "petunjuk": "Perubahan sosial terjadi pada kehidupan manusia.",
+                "alasan": "Cara berkomunikasi manusia berubah dari surat ke telepon pintar."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bukan hanya teknologi",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Selain teknologi, apa lagi yang bisa berubah?",
+                "pilihan": [
+                  {
+                    "id": "pakaian",
+                    "label": "Cara berpakaian"
+                  },
+                  {
+                    "id": "matahari",
+                    "label": "Warna matahari"
+                  },
+                  {
+                    "id": "bumi",
+                    "label": "Bentuk bumi"
+                  }
+                ],
+                "kunci": "pakaian",
+                "petunjuk": "Pikirkan kebiasaan manusia sehari-hari.",
+                "alasan": "Pakaian, tradisi, pekerjaan, dan cara bergaul juga berubah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti perubahan sosial?",
+                "pilihan": [
+                  {
+                    "id": "hilang",
+                    "label": "Semua hal lama hilang"
+                  },
+                  {
+                    "id": "sesuai",
+                    "label": "Menyesuaikan dengan zaman"
+                  },
+                  {
+                    "id": "rusak",
+                    "label": "Semua menjadi rusak"
+                  }
+                ],
+                "kunci": "sesuai",
+                "petunjuk": "Perubahan terjadi karena zaman dan kebutuhan berubah.",
+                "alasan": "Perubahan sosial adalah penyesuaian dengan zaman dan kebutuhan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: penyebab perubahan, situs budaya, dampak perubahan, dan menjaga tradisi (TP 2).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Penyebab perubahan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa salah satu penyebab perubahan sosial?",
+                "pilihan": [
+                  {
+                    "id": "iptek",
+                    "label": "Perkembangan IPTEK"
+                  },
+                  {
+                    "id": "cuaca",
+                    "label": "Hari yang cerah"
+                  },
+                  {
+                    "id": "libur",
+                    "label": "Hari libur sekolah"
+                  }
+                ],
+                "kunci": "iptek",
+                "petunjuk": "Ingat cerita guru tentang HP dan media sosial.",
+                "alasan": "Perkembangan ilmu pengetahuan dan teknologi membuat kebiasaan berubah."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa perubahan sosial terus terjadi?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Supaya hidup tetap sama"
+                  },
+                  {
+                    "id": "mudah",
+                    "label": "Mencari cara hidup mudah"
+                  },
+                  {
+                    "id": "bosan",
+                    "label": "Karena orang tidak mau bekerja"
+                  }
+                ],
+                "kunci": "mudah",
+                "petunjuk": "Pikirkan alasan orang memakai alat baru.",
+                "alasan": "Orang terus mencari cara agar hidupnya lebih mudah."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Situs budaya",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Monumen Bajra Sandhi mengenang apa?",
+                "pilihan": [
+                  {
+                    "id": "juang",
+                    "label": "Perjuangan rakyat Bali"
+                  },
+                  {
+                    "id": "pasar",
+                    "label": "Pasar tradisional"
+                  },
+                  {
+                    "id": "panen",
+                    "label": "Panen padi"
+                  }
+                ],
+                "kunci": "juang",
+                "petunjuk": "Dara bercerita tentang monumen di Bali.",
+                "alasan": "Monumen itu mengenang perjuangan rakyat Bali melawan penjajah."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang sebaiknya kita lakukan pada situs budaya?",
+                "pilihan": [
+                  {
+                    "id": "coret",
+                    "label": "Mencoret dindingnya"
+                  },
+                  {
+                    "id": "jaga",
+                    "label": "Menjaga dan merawatnya"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Membuang sampah di sana"
+                  }
+                ],
+                "kunci": "jaga",
+                "petunjuk": "Situs budaya menyimpan sejarah yang berharga.",
+                "alasan": "Situs budaya perlu dijaga agar sejarahnya tetap ada."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Dampak perubahan dan tradisi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa dampak baik dari perubahan?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Pekerjaan jadi lebih lambat"
+                  },
+                  {
+                    "id": "sedikit",
+                    "label": "Hasil jadi lebih sedikit"
+                  },
+                  {
+                    "id": "mudah",
+                    "label": "Pekerjaan jadi lebih mudah"
+                  }
+                ],
+                "kunci": "mudah",
+                "petunjuk": "Pikirkan alat baru yang membantu manusia.",
+                "alasan": "Perubahan bisa memudahkan dan mempercepat pekerjaan."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa Kakek tetap memakai jala untuk menangkap ikan?",
+                "pilihan": [
+                  {
+                    "id": "laut",
+                    "label": "Menjaga laut dari kerusakan"
+                  },
+                  {
+                    "id": "murah",
+                    "label": "Jala bisa dimakan"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Jala menangkap semua ikan"
+                  }
+                ],
+                "kunci": "laut",
+                "petunjuk": "Jala menangkap ikan dengan ukuran tertentu saja.",
+                "alasan": "Jala menjaga ekosistem laut tetap baik."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Nilai tradisi apa yang perlu dipertahankan?",
+                "pilihan": [
+                  {
+                    "id": "gotong",
+                    "label": "Gotong royong"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Bermalas-malasan"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Bekerja sendiri saja"
+                  }
+                ],
+                "kunci": "gotong",
+                "petunjuk": "Pikirkan kebiasaan saling membantu.",
+                "alasan": "Gotong royong perlu dijaga di tengah perubahan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Keluarga kita punya sejarah dan asal-usul yang unik.",
+    "Sejarah keluarga adalah bagian dari sejarah tempat tinggal.",
+    "Kehidupan manusia selalu berubah seiring waktu.",
+    "Perubahan bisa memudahkan hidup, tetapi tradisi baik tetap dijaga.",
+    "Situs budaya menyimpan sejarah yang perlu kita jaga."
+  ],
+  "ideGame": "Mesin waktu: Kak Tata memutar mesin waktu, lalu muncul benda atau kebiasaan. Anak memilih cepat apakah itu 'dahulu' atau 'sekarang', lalu mencari pasangannya (dari infografik Contoh Perubahan Sosial BS hlm. 37-38)."
+}

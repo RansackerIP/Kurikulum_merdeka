@@ -11,7 +11,7 @@ Teks PDF Buku Guru kehilangan sebagian huruf (pemetaan glif rusak). Teks dipulih
 | No | Bab | Folder | Prasyarat | Status |
 |----|-----|--------|-----------|--------|
 | 1 | Keajaiban Tubuhku | `bab-01-keajaiban-tubuhku/` | – | review-guru |
-| 2 | Dahulu, Kini, dan Nanti | – | – | mentah |
+| 2 | Dahulu, Kini, dan Nanti | `bab-02-dahulu-kini-dan-nanti/` | – | review-guru |
 | 3 | Peduli dan Berbagi | – | – | mentah |
 | 4 | Siklus Hidup yang Menakjubkan | – | – | mentah |
 | 5 | Bijak Berbelanja Kebutuhan | – | – | mentah |
