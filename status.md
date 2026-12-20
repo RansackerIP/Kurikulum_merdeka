@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | bahasa-inggris | 1 | Do you like apple? | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-01-do-you-like-apple/ |
 | 2 | bahasa-inggris | 2 | My father likes watermelon | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-02-my-father-likes-watermelon/ |
+| 2 | bahasa-inggris | 3 | Where is my pen? | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-03-where-is-my-pen/ |

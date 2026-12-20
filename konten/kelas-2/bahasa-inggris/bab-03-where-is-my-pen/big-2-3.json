@@ -1,0 +1,883 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-3",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 3,
+    "judul": "Where is my pen?",
+    "konsep": "menyebut benda di kelas dengan There is untuk satu benda dan There are untuk banyak benda",
+    "tujuan": [
+      "Pada unit 3 peserta didik mampu menyebutkan, mengungkapkan benda-benda di kelas dalam bentuk tunggal dan jamak.",
+      "Students are able to say more things in the class.",
+      "Students are able to identify things through the concept singular and plural.",
+      "Students are able to say there is or there are through the concept singular and plural."
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 23-34; Student's Book hlm. 25-39",
+    "catatan": "Unit 3 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "There is ...",
+      "arti": "Ada satu ... Contoh: There is a map."
+    },
+    {
+      "kata": "There are ...",
+      "arti": "Ada banyak ... Contoh: There are two tables."
+    },
+    {
+      "kata": "-s",
+      "arti": "Akhiran untuk benda yang banyak: book jadi books."
+    },
+    {
+      "kata": "on the desk",
+      "arti": "di atas meja"
+    },
+    {
+      "kata": "under the desk",
+      "arti": "di bawah meja"
+    },
+    {
+      "kata": "Do you see my pencil?",
+      "arti": "Apakah kamu melihat pensilku?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "there-is-banyak",
+      "anggapan": "Untuk dua benda dipakai There is: There is two pencil.",
+      "pelurusan": "Untuk benda yang banyak, pakai There are dan akhiran s. There are two pencils."
+    },
+    {
+      "id": "lupa-akhiran-s",
+      "anggapan": "Benda banyak ditulis tanpa s: There are four clock.",
+      "pelurusan": "Benda yang banyak diberi akhiran s: four clocks."
+    }
+  ],
+  "materi": [
+    {
+      "id": "benda-di-meja",
+      "judul": "Ada apa di meja?",
+      "penjelasan": [
+        "Lihat meja Cici. Ada satu pulpen.",
+        "There is a pen on the desk.",
+        "Lihat meja temannya. Ada dua pulpen.",
+        "There are two pens on the desk.",
+        "Satu benda: There is. Banyak benda: There are.",
+        "There is a book. There are four books."
+      ],
+      "contoh": [
+        "There is a pen on the desk.",
+        "There are four books on the desk."
+      ],
+      "ideInteraksi": "Benda muncul satu per satu di meja. Saat jumlahnya satu, tombol There is menyala; saat lebih dari satu, tombol There are menyala.",
+      "gambar": [
+        "Kelas dengan papan tulis, foto presiden, dan Garuda; anak duduk di meja dengan gelembung kata."
+      ]
+    },
+    {
+      "id": "satu-dan-banyak",
+      "judul": "Satu dan banyak",
+      "penjelasan": [
+        "Ayo hitung benda di kelas.",
+        "There are two tables. There are two cupboards.",
+        "There are five sharpeners. There are eight erasers.",
+        "There are five bags. There are nine clocks.",
+        "There are two bottles. There are four rulers.",
+        "There is a mat. There is a map.",
+        "Benda yang banyak diberi akhiran s."
+      ],
+      "contoh": [
+        "There are three chairs.",
+        "There is a map."
+      ],
+      "ideInteraksi": "Anak mengetuk tumpukan benda untuk menghitung, lalu memilih kalimat yang cocok.",
+      "gambar": [
+        "Kartu benda berjumlah: dua meja, dua lemari, lima rautan, delapan penghapus, lima tas, sembilan jam, dua botol, empat penggaris, tiga kursi, satu tikar, satu peta."
+      ]
+    },
+    {
+      "id": "mencari-pensil",
+      "judul": "Joshua mencari pensil",
+      "penjelasan": [
+        "Joshua ada di kelas. Pensilnya hilang.",
+        "Joshua bertanya ke Made: Do you see my pencil? Made: No.",
+        "Joshua bertanya ke Cici. Cici: No.",
+        "Joshua bertanya ke Aisyah.",
+        "Aisyah: Yes, it is under the desk.",
+        "Joshua senang: Thank you. Aisyah: You are welcome."
+      ],
+      "contoh": [
+        "Do you see my pencil?",
+        "Yes, it is under the desk."
+      ],
+      "ideInteraksi": "Anak mengetuk tokoh satu per satu untuk mendengar jawabannya, lalu mencari pensil di bawah meja.",
+      "gambar": [
+        "Joshua bertanya kepada Made, Cici, lalu Aisyah; pensil tergeletak di bawah meja."
+      ]
+    },
+    {
+      "id": "benar-atau-tidak",
+      "judul": "Benar atau tidak?",
+      "penjelasan": [
+        "Lihat meja di kelas.",
+        "Ada empat pensil, lima rautan, tiga penghapus.",
+        "There are four pencils. Ya, cocok.",
+        "There is a cupboard in the picture. Tidak ada lemari.",
+        "Beri centang kalau cocok, silang kalau tidak cocok."
+      ],
+      "contoh": [
+        "There are four pencils.",
+        "There are three erasers."
+      ],
+      "ideInteraksi": "Kalimat muncul satu per satu. Anak mengetuk centang atau silang setelah melihat gambar.",
+      "gambar": [
+        "Meja kelas berisi lima rautan, empat pensil, dan tiga penghapus. Ada jam dinding, bendera, dan kursi."
+      ]
+    },
+    {
+      "id": "hitung-dan-cocokkan",
+      "judul": "Hitung dan cocokkan",
+      "penjelasan": [
+        "Hitung bendanya dulu.",
+        "Tiga kursi: There are three chairs.",
+        "Satu lemari: There is a cupboard.",
+        "Tujuh pensil: There are seven pencils.",
+        "Lalu tarik garis ke kalimat yang cocok."
+      ],
+      "contoh": [
+        "There are four clocks.",
+        "There are six bags."
+      ],
+      "ideInteraksi": "Anak menarik garis dari kelompok benda ke kalimat yang tepat.",
+      "gambar": [
+        "Tujuh kelompok benda di kiri dan tujuh kalimat di kanan."
+      ]
+    },
+    {
+      "id": "dengar-dan-gambar",
+      "judul": "Dengar dan gambar",
+      "penjelasan": [
+        "Siapkan pensil. Dengarkan Kak Tata.",
+        "There is a pencil case on the desk.",
+        "There is a bag under the desk.",
+        "There are three pencils on the desk.",
+        "Gambar bendanya di tempat yang benar.",
+        "Lalu tebalkan dan warnai gambar meja."
+      ],
+      "contoh": [
+        "There is a bag under the desk.",
+        "There are four balls under the desk."
+      ],
+      "ideInteraksi": "Gambar garis meja kosong. Anak menyeret benda ke atas atau ke bawah meja sesuai instruksi.",
+      "gambar": [
+        "Gambar garis meja dengan laci, kosong untuk diisi.",
+        "Meja bergaris putus dengan dua apel di atasnya untuk ditebalkan."
+      ]
+    },
+    {
+      "id": "there-is-atau-there-are",
+      "judul": "There is atau There are?",
+      "penjelasan": [
+        "Ambil kartu benda. Sebut isinya.",
+        "Temanmu akan membetulkan.",
+        "Anak A: There is two pencil.",
+        "Anak B: No, there are two pencils.",
+        "Dua pensil itu banyak. Jadi, There are."
+      ],
+      "contoh": [
+        "There are two pencils."
+      ],
+      "ideInteraksi": "Tokoh mengucapkan kalimat. Anak menekan tombol Betulkan bila tidak tepat, lalu memilih kalimat yang tepat.",
+      "gambar": [
+        "Dua anak duduk berdampingan saling menunjukkan kartu bergambar pensil."
+      ]
+    },
+    {
+      "id": "tanya-teman",
+      "judul": "Berapa bendamu?",
+      "penjelasan": [
+        "Tanya teman sebangkumu.",
+        "How many bags do you have? One.",
+        "How many pencils do you have? Three.",
+        "Tulis laporannya.",
+        "There is a bag. There are three pencils."
+      ],
+      "contoh": [
+        "How many bags do you have?",
+        "There are three pencils."
+      ],
+      "ideInteraksi": "Tabel Things dan How Many. Anak bertanya ke tokoh, tokoh menjawab angka, anak menyusun kalimat laporan.",
+      "gambar": [
+        "Tabel benda: bag, pencil, books, eraser, ruler, pen, sharpener dan kolom jumlah."
+      ]
+    }
+  ],
+  "ideGame": "Kelas berantakan: benda tersebar di kelas. Kak Tata berkata There are three rulers on the desk, anak menyeret tiga penggaris ke atas meja. Lalu giliran anak memilih kalimat untuk meja yang sudah terisi.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyebut benda di kamarnya: There is a bed. There are two pillows.",
+      "belum-konsisten": "Letakkan satu atau beberapa pensil di meja. Anak memilih There is atau There are.",
+      "perlu-didampingi": "Sebut benda di rumah dalam bahasa Inggris bersama anak, lalu hitung jumlahnya bersama."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal benda di kelas",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menyebut nama benda",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama benda ini?",
+                "gambar": "Lemari kayu berpintu dua berisi buku.",
+                "pilihan": [
+                  {
+                    "id": "clock",
+                    "label": "clock"
+                  },
+                  {
+                    "id": "cupboard",
+                    "label": "cupboard"
+                  },
+                  {
+                    "id": "table",
+                    "label": "table"
+                  }
+                ],
+                "kunci": "cupboard",
+                "petunjuk": "Benda ini tempat menyimpan buku.",
+                "alasan": "Lemari dalam bahasa Inggris adalah cupboard."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama benda ini?",
+                "gambar": "Sebuah rautan pensil.",
+                "pilihan": [
+                  {
+                    "id": "sharpener",
+                    "label": "sharpener"
+                  },
+                  {
+                    "id": "eraser",
+                    "label": "eraser"
+                  },
+                  {
+                    "id": "ruler",
+                    "label": "ruler"
+                  }
+                ],
+                "kunci": "sharpener",
+                "petunjuk": "Benda ini untuk meruncingkan pensil.",
+                "alasan": "Rautan dalam bahasa Inggris adalah sharpener."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa nama benda ini?",
+                "gambar": "Peta dunia di dinding.",
+                "pilihan": [
+                  {
+                    "id": "mat",
+                    "label": "mat"
+                  },
+                  {
+                    "id": "bottle",
+                    "label": "bottle"
+                  },
+                  {
+                    "id": "map",
+                    "label": "map"
+                  }
+                ],
+                "kunci": "map",
+                "petunjuk": "Ada gambar pulau dan benua.",
+                "alasan": "Peta dalam bahasa Inggris adalah map."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Memilih gambar benda",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: There is a mat. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Tikar bergaris terbentang"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Peta dunia"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Jam dinding"
+                  }
+                ],
+                "kunci": "gambar-1",
+                "petunjuk": "Mat artinya tikar.",
+                "alasan": "There is a mat artinya ada sebuah tikar."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: There are four rulers. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Dua botol"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Empat penggaris"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Empat jam"
+                  }
+                ],
+                "kunci": "gambar-2",
+                "petunjuk": "Ruler artinya penggaris.",
+                "alasan": "There are four rulers artinya ada empat penggaris."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: There are two bottles. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Dua lemari"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Dua meja"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Dua botol"
+                  }
+                ],
+                "kunci": "gambar-3",
+                "petunjuk": "Bottle artinya botol.",
+                "alasan": "There are two bottles artinya ada dua botol."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Di mana bendanya?",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Aisyah berkata: Yes, it is under the desk. Di mana pensil Joshua?",
+                "gambar": "Aisyah menunjuk pensil di lantai bawah meja.",
+                "pilihan": [
+                  {
+                    "id": "di-atas-meja",
+                    "label": "Di atas meja"
+                  },
+                  {
+                    "id": "di-bawah-meja",
+                    "label": "Di bawah meja"
+                  },
+                  {
+                    "id": "di-dalam-tas",
+                    "label": "Di dalam tas"
+                  }
+                ],
+                "kunci": "di-bawah-meja",
+                "petunjuk": "Under artinya di bawah.",
+                "alasan": "Under the desk artinya di bawah meja."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "There is a book on the desk. Di mana bukunya?",
+                "gambar": "Aisyah berdiri di samping meja.",
+                "pilihan": [
+                  {
+                    "id": "di-atas-meja",
+                    "label": "Di atas meja"
+                  },
+                  {
+                    "id": "di-bawah-meja",
+                    "label": "Di bawah meja"
+                  },
+                  {
+                    "id": "di-dalam-lemari",
+                    "label": "Di dalam lemari"
+                  }
+                ],
+                "kunci": "di-atas-meja",
+                "petunjuk": "On artinya di atas.",
+                "alasan": "On the desk artinya di atas meja."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "There is a bag under the desk. Di mana tasnya?",
+                "gambar": "Meja kelas dengan laci.",
+                "pilihan": [
+                  {
+                    "id": "di-atas-meja",
+                    "label": "Di atas meja"
+                  },
+                  {
+                    "id": "di-dalam-lemari",
+                    "label": "Di dalam lemari"
+                  },
+                  {
+                    "id": "di-bawah-meja",
+                    "label": "Di bawah meja"
+                  }
+                ],
+                "kunci": "di-bawah-meja",
+                "petunjuk": "Under artinya di bawah.",
+                "alasan": "Under the desk artinya di bawah meja."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memakai There is dan There are",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Memilih There is atau There are",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat. ___ two tables.",
+                "kutipan": "___ two tables.",
+                "pilihan": [
+                  {
+                    "id": "there-is",
+                    "label": "There is"
+                  },
+                  {
+                    "id": "there-are",
+                    "label": "There are"
+                  }
+                ],
+                "kunci": "there-are",
+                "petunjuk": "Mejanya ada dua.",
+                "alasan": "Dua meja itu banyak. Jadi, There are two tables."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat. ___ a map.",
+                "kutipan": "___ a map.",
+                "pilihan": [
+                  {
+                    "id": "there-is",
+                    "label": "There is"
+                  },
+                  {
+                    "id": "there-are",
+                    "label": "There are"
+                  }
+                ],
+                "kunci": "there-is",
+                "petunjuk": "Petanya ada satu.",
+                "alasan": "Satu peta. Jadi, There is a map."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat. ___ five bags.",
+                "kutipan": "___ five bags.",
+                "pilihan": [
+                  {
+                    "id": "there-is",
+                    "label": "There is"
+                  },
+                  {
+                    "id": "there-are",
+                    "label": "There are"
+                  }
+                ],
+                "kunci": "there-are",
+                "petunjuk": "Tasnya ada lima.",
+                "alasan": "Lima tas itu banyak. Jadi, There are five bags."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kalimat untuk gambar",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Kalimat mana yang tepat?",
+                "gambar": "Empat jam dinding berjajar.",
+                "pilihan": [
+                  {
+                    "id": "there-is-a-clock",
+                    "label": "There is a clock."
+                  },
+                  {
+                    "id": "there-are-four-clocks",
+                    "label": "There are four clocks."
+                  },
+                  {
+                    "id": "there-are-four-clock",
+                    "label": "There are four clock."
+                  }
+                ],
+                "kunci": "there-are-four-clocks",
+                "petunjuk": "Hitung jamnya. Ingat akhiran s.",
+                "alasan": "Ada empat jam. There are four clocks."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Kalimat mana yang tepat?",
+                "gambar": "Tiga rautan berjajar.",
+                "pilihan": [
+                  {
+                    "id": "there-are-three-sharpeners",
+                    "label": "There are three sharpeners."
+                  },
+                  {
+                    "id": "there-are-three-sharpener",
+                    "label": "There are three sharpener."
+                  },
+                  {
+                    "id": "there-is-three-sharpeners",
+                    "label": "There is three sharpeners."
+                  }
+                ],
+                "kunci": "there-are-three-sharpeners",
+                "petunjuk": "Hitung rautannya. Ingat akhiran s.",
+                "alasan": "Ada tiga rautan. There are three sharpeners."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Kalimat mana yang tepat?",
+                "gambar": "Satu lemari berpintu dua.",
+                "pilihan": [
+                  {
+                    "id": "there-are-a-cupboard",
+                    "label": "There are a cupboard."
+                  },
+                  {
+                    "id": "there-is-cupboards",
+                    "label": "There is cupboards."
+                  },
+                  {
+                    "id": "there-is-a-cupboard",
+                    "label": "There is a cupboard."
+                  }
+                ],
+                "kunci": "there-is-a-cupboard",
+                "petunjuk": "Lemarinya ada satu.",
+                "alasan": "Satu lemari. There is a cupboard."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Membetulkan kalimat teman",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Teman bilang: There is two pencil. Mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "there-is-two-pencils",
+                    "label": "There is two pencils."
+                  },
+                  {
+                    "id": "there-are-two-pencils",
+                    "label": "There are two pencils."
+                  },
+                  {
+                    "id": "there-are-two-pencil",
+                    "label": "There are two pencil."
+                  }
+                ],
+                "kunci": "there-are-two-pencils",
+                "petunjuk": "Dua pensil itu banyak.",
+                "alasan": "Untuk dua pensil: There are two pencils."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Teman bilang: There is three ruler. Mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "there-are-three-rulers",
+                    "label": "There are three rulers."
+                  },
+                  {
+                    "id": "there-is-three-rulers",
+                    "label": "There is three rulers."
+                  },
+                  {
+                    "id": "there-are-three-ruler",
+                    "label": "There are three ruler."
+                  }
+                ],
+                "kunci": "there-are-three-rulers",
+                "petunjuk": "Tiga penggaris itu banyak.",
+                "alasan": "Untuk tiga penggaris: There are three rulers."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Teman bilang: There are a bag. Mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "there-are-bags",
+                    "label": "There are bags."
+                  },
+                  {
+                    "id": "there-are-a-bags",
+                    "label": "There are a bags."
+                  },
+                  {
+                    "id": "there-is-a-bag",
+                    "label": "There is a bag."
+                  }
+                ],
+                "kunci": "there-is-a-bag",
+                "petunjuk": "Tasnya hanya satu.",
+                "alasan": "Untuk satu tas: There is a bag."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menghitung, memeriksa, dan bertanya",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Cocok dengan gambar?",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "There are four pencils. Cocok dengan gambar?",
+                "gambar": "Meja kelas berisi lima rautan, empat pensil, dan tiga penghapus. Ada jam dinding, bendera, dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Hitung pensil di meja.",
+                "alasan": "Di meja ada empat pensil. Jadi, Yes."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "There are two books. Cocok dengan gambar?",
+                "gambar": "Meja kelas berisi lima rautan, empat pensil, dan tiga penghapus. Ada jam dinding, bendera, dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Cari buku di meja.",
+                "alasan": "Di meja tidak ada buku. Jadi, No."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "There is one sharpener. Cocok dengan gambar?",
+                "gambar": "Meja kelas berisi lima rautan, empat pensil, dan tiga penghapus. Ada jam dinding, bendera, dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Hitung rautan di meja.",
+                "alasan": "Di meja ada lima rautan, bukan satu. Jadi, No."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Hitung dan pasangkan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Hitung lalu pasangkan gambar dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Tiga kursi",
+                    "kanan": "There are three chairs."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Tujuh pensil",
+                    "kanan": "There are seven pencils."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Delapan penghapus",
+                    "kanan": "There are eight erasers."
+                  }
+                ],
+                "petunjuk": "Hitung bendanya satu per satu.",
+                "alasan": "Tiga kursi, tujuh pensil, delapan penghapus."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Hitung lalu pasangkan gambar dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Enam tas",
+                    "kanan": "There are six bags."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Satu lemari",
+                    "kanan": "There is a cupboard."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Empat jam",
+                    "kanan": "There are four clocks."
+                  }
+                ],
+                "petunjuk": "Hitung bendanya satu per satu.",
+                "alasan": "Enam tas, satu lemari, empat jam."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pasangkan",
+                "tanya": "Hitung lalu pasangkan gambar dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Tiga rautan",
+                    "kanan": "There are three sharpeners."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Enam tas",
+                    "kanan": "There are six bags."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Tiga kursi",
+                    "kanan": "There are three chairs."
+                  }
+                ],
+                "petunjuk": "Lihat jenis bendanya juga.",
+                "alasan": "Tiga rautan, enam tas, tiga kursi."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat tanya jawab",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Do",
+                  "you",
+                  "see",
+                  "my",
+                  "pencil?"
+                ],
+                "petunjuk": "Mulai dengan Do.",
+                "alasan": "Kalimatnya: Do you see my pencil?"
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Yes,",
+                  "it",
+                  "is",
+                  "under",
+                  "the",
+                  "desk."
+                ],
+                "petunjuk": "Mulai dengan Yes.",
+                "alasan": "Kalimatnya: Yes, it is under the desk."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How",
+                  "many",
+                  "bags",
+                  "do",
+                  "you",
+                  "have?"
+                ],
+                "petunjuk": "Mulai dengan How many.",
+                "alasan": "Kalimatnya: How many bags do you have?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Untuk satu benda, kita bilang There is. There is a map.",
+    "Untuk banyak benda, kita bilang There are. There are two tables.",
+    "Benda yang banyak diberi akhiran s: books, pencils, clocks.",
+    "On artinya di atas. Under artinya di bawah."
+  ]
+}
