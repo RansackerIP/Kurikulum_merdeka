@@ -11,7 +11,7 @@ Urutan mengikuti buku (8 bab, satu TP per bab). Subbab A, B, C mengikuti Kegiata
 | 1 | Bermain dengan Garis, Bidang, dan Warna | `rupa-2-1` | `bab-01-bermain-dengan-garis-bidang-dan-warna/` | 33-66 | Mengalami | `rupa-1-4` | review-guru |
 | 2 | Berpendapat Mengenai Karya Seni Rupa | `rupa-2-2` | `bab-02-berpendapat-mengenai-karya-seni-rupa/` | 67-82 | Merefleksikan | `rupa-2-1` | review-guru |
 | 3 | Menggali Ide untuk Berkarya | `rupa-2-3` | `bab-03-menggali-ide-untuk-berkarya/` | 83-100 | Berpikir dan Bekerja Artistik | `rupa-2-2` | review-guru |
-| 4 | Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya | `rupa-2-4` | – | 101-124 | – | – | mentah |
+| 4 | Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya | `rupa-2-4` | `bab-04-eksplorasi-teknik-alat-dan-bahan/` | 101-124 | Berpikir dan Bekerja Artistik | `rupa-1-3` | review-guru |
 | 5 | Berkarya Seni Dua Dimensi dan Tiga Dimensi | `rupa-2-5` | – | 125-136 | – | – | mentah |
 | 6 | Berkreasi Karya Seni Rupa | `rupa-2-6` | – | 137-162 | – | – | mentah |
 | 7 | Pengalaman dan Perasaan Berkreasi Seni Rupa | `rupa-2-7` | – | 163-182 | – | – | mentah |
