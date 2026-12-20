@@ -15,3 +15,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 10; Buku Siswa = halaman cetak +
 | 3 | Bersikap Hormat dan Menjaga Ucapan | `buddha-2-3` | `bab-03-bersikap-hormat-dan-menjaga-ucapan/` | 43-56 / 77-94 | `buddha-1-7` | review-guru |
 | 4 | Sukacita Warna-Warni Simbol Keagamaan | `buddha-2-4` | `bab-04-sukacita-warna-warni-simbol-keagamaan/` | 57-82 / 95-126 | `buddha-2-2` | review-guru |
 | 5 | Hidup Penuh Syukur | `buddha-2-5` | `bab-05-hidup-penuh-syukur/` | 83-108 / 127-156 | `buddha-2-4` | review-guru |
+| 6 | Senang Melaksanakan Kewajiban | `buddha-2-6` | `bab-06-senang-melaksanakan-kewajiban/` | 109-132 / 157-184 | `buddha-2-1` | review-guru |
