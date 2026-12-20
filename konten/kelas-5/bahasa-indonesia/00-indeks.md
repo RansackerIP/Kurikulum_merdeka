@@ -13,3 +13,4 @@ Urutan mengikuti buku (6 bab). Buku kelas 5 memakai subbab berhuruf (Subbab A, B
 | 3 | Ekspresi Diri Melalui Hobi | `bin-5-3` | `bab-03-ekspresi-diri-melalui-hobi/` | 45-64, LKPD 168-170 / 81-98, 170-171 | – | review-guru |
 | 4 | Belajar Berwirausaha | `bin-5-4` | `bab-04-belajar-berwirausaha/` | 65-90, LKPD 171-173 / 99-114, 172-174 | – | review-guru |
 | 5 | Cinta Indonesia | `bin-5-5` | `bab-05-cinta-indonesia/` | 91-114, LKPD 174-178 / 115-136, 175-176 | – | review-guru |
+| 6 | Sayangi Bumi | `bin-5-6` | `bab-06-sayangi-bumi/` | 115-138, LKPD 179-182 / 137-152, 177-178 | – | review-guru |
