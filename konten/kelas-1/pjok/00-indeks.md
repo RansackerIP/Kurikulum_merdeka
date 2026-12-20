@@ -9,3 +9,4 @@ Urutan mengikuti buku. Subbab A, B, C, ... mengikuti Buku Siswa. Tiap bab punya 
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Serunya Gerak di Tempat | `pjok-1-1` | `bab-01-serunya-gerak-di-tempat/` | 1-32 / 25-61 | Terampil Bergerak | – | review-guru |
+| 2 | Asyiknya Gerak Berpindah Tempat | `pjok-1-2` | `bab-02-asyiknya-gerak-berpindah-tempat/` | 33-70 / 63-104 | Terampil Bergerak | `pjok-1-1` | review-guru |
