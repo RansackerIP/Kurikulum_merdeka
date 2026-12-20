@@ -15,3 +15,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 12; Buku Siswa = halaman cetak +
 | 3 | Budayaku Identitasku | `buddha-4-3` | `bab-03-budayaku-identitasku/` | 67-94 / 81-110 | `buddha-4-1` `buddha-3-4` | review-guru |
 | 4 | Pergaulanku | `buddha-4-4` | `bab-04-pergaulanku/` | 97-122 / 111-140 | `buddha-4-1` `buddha-3-1` | review-guru |
 | 5 | Beragamnya Kegiatan Keagamaanku | `buddha-4-5` | `bab-05-beragamnya-kegiatan-keagamaanku/` | 125-152 / 141-170 | `buddha-4-2` | review-guru |
+| 6 | Hidup Bersih dan Sehat | `buddha-4-6` | `bab-06-hidup-bersih-dan-sehat/` | 155-184 / 171-200 | `buddha-3-5` | review-guru |
