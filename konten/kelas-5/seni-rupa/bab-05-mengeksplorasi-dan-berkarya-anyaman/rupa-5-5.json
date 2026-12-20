@@ -1,0 +1,889 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-5-5",
+    "kelas": 5,
+    "mapel": "rupa",
+    "nomor": 5,
+    "judul": "Mengeksplorasi dan Berkarya Anyaman",
+    "konsep": "mengenal benda anyaman, motif, bahan, dan alat menganyam, lalu membuat cendera mata anyaman sendiri",
+    "tujuan": [
+      "Peserta didik dapat mengidentifikasi nama benda/karya seni dengan teknik anyaman.",
+      "Peserta didik dapat menguraikan bahan-bahan untuk membuat benda/karya seni anyaman.",
+      "Peserta didik dapat memilih alat yang digunakan untuk membuat karya seni dengan teknik anyaman.",
+      "Peserta didik dapat menjelaskan tahapan pembuatan karya seni dengan teknik anyaman.",
+      "Peserta didik dapat membuat souvenir dari teknik anyaman dengan kreativitasnya sendiri."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 135-160 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pendahuluan, Kegiatan 1-2, materi esensial, uji kompetensi praktik, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = uji kompetensi, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "anyaman",
+      "arti": "Karya dari bahan yang disilangkan menjadi satu kesatuan yang kuat."
+    },
+    {
+      "kata": "lungsi dan pakan",
+      "arti": "Dua kelompok iratan bahan yang saling disilangkan saat menganyam."
+    },
+    {
+      "kata": "iratan",
+      "arti": "Potongan bahan pipih panjang untuk menganyam, misalnya bilah bambu atau daun."
+    },
+    {
+      "kata": "motif tunggal",
+      "arti": "Anyaman dengan silangan satu lungsi dan satu pakan."
+    },
+    {
+      "kata": "motif ganda",
+      "arti": "Anyaman dengan silangan dua lungsi dan satu pakan."
+    },
+    {
+      "kata": "motif kombinasi",
+      "arti": "Gabungan motif tunggal, ganda, dan ganda tiga sehingga muncul motif unik."
+    },
+    {
+      "kata": "cendera mata",
+      "arti": "Kerajinan untuk kenang-kenangan, disimpan sendiri atau dihadiahkan."
+    },
+    {
+      "kata": "anyaman tiga dimensi",
+      "arti": "Anyaman yang punya panjang, lebar, dan tinggi, misalnya bakul."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "anyaman-hanya-bambu",
+      "anggapan": "Anyaman hanya bisa dibuat dari bambu.",
+      "pelurusan": "Anyaman bisa dari pandan, lontar, eceng gondok, kertas, pita, atau plastik."
+    },
+    {
+      "id": "anyaman-sama-simpul",
+      "anggapan": "Menganyam sama dengan menyimpul.",
+      "pelurusan": "Menganyam berarti menyilangkan iratan. Menyimpul berarti mengikat tali."
+    },
+    {
+      "id": "motif-satu-saja",
+      "anggapan": "Anyaman hanya punya satu motif.",
+      "pelurusan": "Ada motif tunggal, ganda, ganda tiga, dan kombinasi."
+    },
+    {
+      "id": "anyaman-kuno",
+      "anggapan": "Anyaman hanya barang kuno.",
+      "pelurusan": "Anyaman kini menjadi tas, sandal, lampion, dan cendera mata."
+    },
+    {
+      "id": "tepi-tidak-penting",
+      "anggapan": "Tepi anyaman tidak perlu dirapikan.",
+      "pelurusan": "Tepi dirapikan supaya anyaman kuat dan tampak rapi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "arti-anyaman",
+      "judul": "Apa itu anyaman?",
+      "penjelasan": [
+        "Anyaman berasal dari kata anyam.",
+        "Menganyam berarti menyilangkan bahan-bahan menjadi satu kesatuan.",
+        "Hasilnya lebih kuat dan bisa dipakai.",
+        "Anyaman terbentuk dari jalinan iratan lungsi dan pakan.",
+        "Dulu anyaman dibuat untuk kebutuhan sehari-hari.",
+        "Kini anyaman juga dibuat untuk keindahan."
+      ],
+      "contoh": [
+        "Tikar, keranjang, dan perabot bambu."
+      ],
+      "ideInteraksi": "Anak menyilangkan dua bilah di layar dan melihat bilah itu saling mengunci.",
+      "gambar": [
+        "Aneka perabot anyaman bambu."
+      ]
+    },
+    {
+      "id": "motif-anyaman",
+      "judul": "Motif anyaman",
+      "penjelasan": [
+        "Motif tunggal: silangan satu lungsi dan satu pakan.",
+        "Motif ganda: silangan dua lungsi dan satu pakan.",
+        "Motif ganda tiga: silangan tiga lungsi dan satu pakan.",
+        "Motif kombinasi: gabungan motif tunggal, ganda, dan ganda tiga.",
+        "Motif kombinasi tampak lebih unik, indah, dan menarik."
+      ],
+      "contoh": [
+        "Motif tunggal tampak seperti kotak-kotak kecil bergantian."
+      ],
+      "ideInteraksi": "Papan anyam: anak memilih motif, lalu melihat pola anyaman terbentuk baris demi baris.",
+      "gambar": [
+        "Empat contoh motif: tunggal, ganda, ganda tiga, kombinasi."
+      ]
+    },
+    {
+      "id": "bahan-anyaman",
+      "judul": "Bahan anyaman",
+      "penjelasan": [
+        "Bahan alam: bambu, rotan, eceng gondok, daun kelapa, daun lontar, daun pandan, dan jerami.",
+        "Bahan alam lain: rumput, tumbuhan pakis, dan pelepah pisang.",
+        "Bahan buatan: kertas, serat plastik, pita, karet, dan kain flanel.",
+        "Bahan pewarna: cat, pigmen, dan pewarna alam.",
+        "Boleh juga hiasan tambahan sesuai keinginan.",
+        "Pilih dan cobalah bahan yang ada di sekitarmu."
+      ],
+      "contoh": [
+        "Daun pandan untuk tikar.",
+        "Pita untuk gantungan kunci."
+      ],
+      "ideInteraksi": "Anak memilah kartu bahan ke keranjang bahan alam, bahan buatan, dan pewarna.",
+      "gambar": [
+        "Bahan anyaman: bambu, rotan, pandan, lontar, pita, kertas."
+      ]
+    },
+    {
+      "id": "alat-anyaman",
+      "judul": "Alat menganyam",
+      "penjelasan": [
+        "Alat menganyam cukup sederhana.",
+        "Alat potong: cutter, gunting, dan pisau.",
+        "Di daerah tertentu ada alat khusus untuk menganyam.",
+        "Kamu boleh memakai alat yang tersedia di daerahmu.",
+        "Pakai alat potong dengan hati-hati dan aman."
+      ],
+      "contoh": [
+        "Gunting untuk memotong pita."
+      ],
+      "ideInteraksi": "Anak memilih alat yang tepat untuk memotong bahan yang berbeda.",
+      "gambar": [
+        "Gunting, cutter, dan pisau di atas alas kerja."
+      ]
+    },
+    {
+      "id": "langkah-anyam",
+      "judul": "Langkah membuat anyaman ganda",
+      "penjelasan": [
+        "Siapkan bahan anyaman, bahan alam atau buatan.",
+        "Jajarkan beberapa pakan untuk memulai.",
+        "Masukkan lungsi dengan selisih dua ruas secara bergantian.",
+        "Rapatkan pakan dan lungsi sampai rapi dan kuat.",
+        "Tambah iratan sesuai lebar yang diinginkan.",
+        "Rapikan bagian tepi supaya kuat dan rapi."
+      ],
+      "contoh": [
+        "Anyaman kertas dua warna dengan motif ganda."
+      ],
+      "ideInteraksi": "Anak menyusun iratan di papan anyam mengikuti lima langkah.",
+      "gambar": [
+        "Lima langkah bergambar membuat anyaman."
+      ]
+    },
+    {
+      "id": "cendera-mata",
+      "judul": "Cendera mata anyaman",
+      "penjelasan": [
+        "Cendera mata adalah kenang-kenangan dari suatu tempat atau kegiatan.",
+        "Cendera mata bisa disimpan atau dihadiahkan.",
+        "Cendera mata tiap daerah sering berbeda bentuk dan bahannya.",
+        "Anyaman bisa menjadi cendera mata, misalnya gantungan kunci.",
+        "Contoh lain: kipas, hiasan ikan tempelan kulkas, dan vas bunga anyaman.",
+        "Cendera mata buatan kelas bisa dijual di acara sekolah untuk amal."
+      ],
+      "contoh": [
+        "Gantungan kunci berbentuk ketupat."
+      ],
+      "ideInteraksi": "Anak membuka etalase cendera mata dan memilih satu untuk dibuat.",
+      "gambar": [
+        "Kipas anyaman, ikan anyaman, gantungan kunci ketupat, vas bunga anyaman."
+      ]
+    },
+    {
+      "id": "anyaman-dua-tiga-dimensi",
+      "judul": "Anyaman dua dan tiga dimensi",
+      "penjelasan": [
+        "Menurut bentuknya, anyaman ada dua macam.",
+        "Anyaman dua dimensi hanya punya panjang dan lebar.",
+        "Anyaman tiga dimensi punya panjang, lebar, dan tinggi.",
+        "Petani dan nelayan memakai anyaman untuk topi, bakul, tudung saji, dan tikar.",
+        "Kini anyaman juga menjadi sandal, kursi, tas, dan lampion."
+      ],
+      "contoh": [
+        "Tikar termasuk anyaman dua dimensi.",
+        "Bakul termasuk anyaman tiga dimensi."
+      ],
+      "ideInteraksi": "Anak memutar benda anyaman 3D di layar dan memilah benda ke rak datar atau rak bervolume.",
+      "gambar": [
+        "Tikar datar dan bakul bervolume berdampingan."
+      ]
+    },
+    {
+      "id": "gantungan-kunci-pita",
+      "judul": "Membuat gantungan kunci pita",
+      "penjelasan": [
+        "Siapkan pita dan ring gantungan kunci.",
+        "Masukkan dua utas pita ke lubang gantungan kunci.",
+        "Atur gantungan kunci di tengah panjang pita, lalu ikat dekat pangkalnya.",
+        "Urai menjadi empat helai pita.",
+        "Lipat dan tumpuk pita satu per satu secara bergantian.",
+        "Ulangi sampai cukup tebal, lalu ikat pangkalnya supaya tidak lepas."
+      ],
+      "contoh": [
+        "Gantungan kunci anyaman tumpuk dari pita dua warna."
+      ],
+      "ideInteraksi": "Anak melipat empat helai pita bergantian di layar sampai gantungan kunci jadi.",
+      "gambar": [
+        "Langkah bergambar anyaman tumpuk pita."
+      ]
+    }
+  ],
+  "ideGame": "Pasar Cendera Mata: anak menerima pesanan cendera mata anyaman dari pengunjung pameran sekolah. Anak memilih bahan, alat, dan motif, lalu menganyam di papan anyam. Cendera mata yang rapi dipajang di lapak kelas, dan hasil penjualannya mengisi celengan amal.",
+  "rangkuman": [
+    "Menganyam berarti menyilangkan iratan lungsi dan pakan menjadi satu kesatuan.",
+    "Motif anyaman: tunggal, ganda, ganda tiga, dan kombinasi.",
+    "Bahan anyaman bisa dari alam atau buatan; alatnya alat potong.",
+    "Anyaman ada yang dua dimensi dan tiga dimensi.",
+    "Anyaman bisa menjadi cendera mata, seperti gantungan kunci pita."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak belajar menganyam dari anggota keluarga atau tetangga yang bisa menganyam.",
+      "belum-konsisten": "Pakai dua warna kertas. Tanyakan, \"Iratan ini lewat atas atau bawah?\"",
+      "perlu-didampingi": "Mulai dari anyaman tunggal dengan sedikit iratan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal anyaman",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Arti anyaman",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti menganyam?",
+                "pilihan": [
+                  {
+                    "id": "silang",
+                    "label": "Menyilangkan bahan menjadi satu kesatuan"
+                  },
+                  {
+                    "id": "simpul",
+                    "label": "Mengikat tali dengan simpul"
+                  },
+                  {
+                    "id": "tempel",
+                    "label": "Menempel sobekan kertas"
+                  }
+                ],
+                "kunci": "silang",
+                "petunjuk": "Ingat kata menyilangkan.",
+                "alasan": "Anyaman berasal dari kata anyam, yaitu proses menyilangkan bahan-bahan menjadi satu kesatuan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Anyaman terbentuk dari jalinan iratan apa?",
+                "pilihan": [
+                  {
+                    "id": "lp",
+                    "label": "Lungsi dan pakan"
+                  },
+                  {
+                    "id": "simpul",
+                    "label": "Simpul kepala dan simpul ganda"
+                  },
+                  {
+                    "id": "titik",
+                    "label": "Titik dan garis"
+                  }
+                ],
+                "kunci": "lp",
+                "petunjuk": "Dua nama iratan yang disilangkan.",
+                "alasan": "Anyaman adalah bidang yang terwujud dari jalinan iratan lungsi dan pakan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Benda anyaman",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana benda anyaman?",
+                "pilihan": [
+                  {
+                    "id": "tikar",
+                    "label": "Tikar",
+                    "gambar": "Tikar pandan yang digelar"
+                  },
+                  {
+                    "id": "gelas",
+                    "label": "Gelas",
+                    "gambar": "Gelas kaca"
+                  },
+                  {
+                    "id": "sendok",
+                    "label": "Sendok",
+                    "gambar": "Sendok logam"
+                  },
+                  {
+                    "id": "ember",
+                    "label": "Ember",
+                    "gambar": "Ember plastik"
+                  }
+                ],
+                "kunci": "tikar",
+                "petunjuk": "Cari benda dari bahan yang disilangkan.",
+                "alasan": "Tikar dibuat dengan cara menganyam."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana benda anyaman?",
+                "pilihan": [
+                  {
+                    "id": "bakul",
+                    "label": "Bakul",
+                    "gambar": "Bakul nasi dari bambu"
+                  },
+                  {
+                    "id": "panci",
+                    "label": "Panci",
+                    "gambar": "Panci aluminium"
+                  },
+                  {
+                    "id": "botol",
+                    "label": "Botol",
+                    "gambar": "Botol minum"
+                  },
+                  {
+                    "id": "piring",
+                    "label": "Piring",
+                    "gambar": "Piring kaca"
+                  }
+                ],
+                "kunci": "bakul",
+                "petunjuk": "Lihat bahan dan jalinannya.",
+                "alasan": "Bakul bambu dibuat dari bilah bambu yang dianyam."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Guna anyaman",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa bahan-bahan dianyam?",
+                "pilihan": [
+                  {
+                    "id": "kuat",
+                    "label": "Supaya lebih kuat dan bisa dipakai"
+                  },
+                  {
+                    "id": "lemah",
+                    "label": "Supaya mudah sobek"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Supaya lebih berat"
+                  }
+                ],
+                "kunci": "kuat",
+                "petunjuk": "Bahan yang disilangkan saling mengunci.",
+                "alasan": "Bahan disilangkan menjadi satu kesatuan yang lebih kuat dan dapat digunakan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pada awalnya, anyaman dibuat untuk apa?",
+                "pilihan": [
+                  {
+                    "id": "harian",
+                    "label": "Memenuhi kebutuhan sehari-hari"
+                  },
+                  {
+                    "id": "lomba",
+                    "label": "Lomba kecepatan"
+                  },
+                  {
+                    "id": "hiasan",
+                    "label": "Hanya untuk hiasan museum"
+                  }
+                ],
+                "kunci": "harian",
+                "petunjuk": "Anyaman termasuk seni rupa terapan.",
+                "alasan": "Anyaman dibuat untuk kebutuhan praktis sehari-hari, lalu berkembang untuk keindahan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Motif anyaman",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Ciri motif",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan motif dengan silangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Motif tunggal",
+                    "kanan": "Satu lungsi dan satu pakan"
+                  },
+                  {
+                    "kiri": "Motif ganda",
+                    "kanan": "Dua lungsi dan satu pakan"
+                  },
+                  {
+                    "kiri": "Motif ganda tiga",
+                    "kanan": "Tiga lungsi dan satu pakan"
+                  }
+                ],
+                "petunjuk": "Hitung jumlah lungsinya.",
+                "alasan": "Tunggal satu lungsi, ganda dua lungsi, ganda tiga tiga lungsi; masing-masing dengan satu pakan."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan motif dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Motif kombinasi",
+                    "kanan": "Gabungan beberapa motif"
+                  },
+                  {
+                    "kiri": "Motif tunggal",
+                    "kanan": "Silangan satu-satu"
+                  },
+                  {
+                    "kiri": "Motif ganda tiga",
+                    "kanan": "Tiga lungsi sekaligus"
+                  }
+                ],
+                "petunjuk": "Kombinasi berarti gabungan.",
+                "alasan": "Kombinasi menggabungkan motif, tunggal bersilang satu-satu, ganda tiga memisahkan tiga lungsi sekaligus."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mengenali motif",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana anyaman motif tunggal?",
+                "pilihan": [
+                  {
+                    "id": "tunggal",
+                    "label": "Anyaman pertama",
+                    "gambar": "Kotak kecil bergantian seperti papan catur"
+                  },
+                  {
+                    "id": "ganda",
+                    "label": "Anyaman kedua",
+                    "gambar": "Garis miring bertangga dari silangan dua-dua"
+                  },
+                  {
+                    "id": "kombinasi",
+                    "label": "Anyaman ketiga",
+                    "gambar": "Pola belah ketupat berlapis"
+                  }
+                ],
+                "kunci": "tunggal",
+                "petunjuk": "Motif tunggal paling sederhana.",
+                "alasan": "Silangan satu-satu menghasilkan kotak kecil bergantian. Itu motif tunggal."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana anyaman motif kombinasi?",
+                "pilihan": [
+                  {
+                    "id": "kombinasi",
+                    "label": "Anyaman pertama",
+                    "gambar": "Pola belah ketupat berlapis yang rumit"
+                  },
+                  {
+                    "id": "tunggal",
+                    "label": "Anyaman kedua",
+                    "gambar": "Kotak kecil bergantian seperti papan catur"
+                  },
+                  {
+                    "id": "ganda",
+                    "label": "Anyaman ketiga",
+                    "gambar": "Garis miring bertangga sederhana"
+                  }
+                ],
+                "kunci": "kombinasi",
+                "petunjuk": "Kombinasi membentuk motif tertentu.",
+                "alasan": "Gabungan beberapa motif bisa membentuk pola belah ketupat yang unik. Itu motif kombinasi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Variasi motif",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa hasil anyaman motif kombinasi?",
+                "pilihan": [
+                  {
+                    "id": "unik",
+                    "label": "Motif yang lebih unik dan menarik"
+                  },
+                  {
+                    "id": "polos",
+                    "label": "Anyaman yang polos"
+                  },
+                  {
+                    "id": "rapuh",
+                    "label": "Anyaman yang mudah lepas"
+                  }
+                ],
+                "kunci": "unik",
+                "petunjuk": "Kombinasi memakai variasi silangan.",
+                "alasan": "Motif kombinasi membentuk silangan bervariasi dengan motif yang lebih unik, indah, dan menarik."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Setelah menguasai teknik dasar, apa yang bisa dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "variasi",
+                    "label": "Membuat variasi motif lain"
+                  },
+                  {
+                    "id": "berhenti",
+                    "label": "Berhenti menganyam"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Memakai satu motif selamanya"
+                  }
+                ],
+                "kunci": "variasi",
+                "petunjuk": "Teknik dasar adalah pijakan.",
+                "alasan": "Setelah menguasai teknik dasar, anyaman bisa divariasikan menjadi motif lain yang lebih unik."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Bahan dan alat",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bahan alam dan buatan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana bahan anyaman dari alam?",
+                "pilihan": [
+                  {
+                    "id": "pandan",
+                    "label": "Daun pandan"
+                  },
+                  {
+                    "id": "pita",
+                    "label": "Pita"
+                  },
+                  {
+                    "id": "plastik",
+                    "label": "Serat plastik"
+                  },
+                  {
+                    "id": "kertas",
+                    "label": "Kertas"
+                  }
+                ],
+                "kunci": "pandan",
+                "petunjuk": "Bahan alam berasal dari tumbuhan.",
+                "alasan": "Daun pandan termasuk bahan alam untuk menganyam."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana bahan anyaman buatan?",
+                "pilihan": [
+                  {
+                    "id": "pita",
+                    "label": "Pita"
+                  },
+                  {
+                    "id": "rotan",
+                    "label": "Rotan"
+                  },
+                  {
+                    "id": "bambu",
+                    "label": "Bambu"
+                  },
+                  {
+                    "id": "lontar",
+                    "label": "Daun lontar"
+                  }
+                ],
+                "kunci": "pita",
+                "petunjuk": "Bahan buatan dibuat oleh manusia.",
+                "alasan": "Pita termasuk bahan buatan. Rotan, bambu, dan lontar adalah bahan alam."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kelompok bahan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bahan dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Eceng gondok",
+                    "kanan": "Bahan alam"
+                  },
+                  {
+                    "kiri": "Kertas",
+                    "kanan": "Bahan buatan"
+                  },
+                  {
+                    "kiri": "Pewarna alam",
+                    "kanan": "Bahan pewarna"
+                  }
+                ],
+                "petunjuk": "Eceng gondok tumbuh di air.",
+                "alasan": "Eceng gondok bahan alam, kertas bahan buatan, pewarna alam bahan pewarna."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bahan dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Rotan",
+                    "kanan": "Bahan alam"
+                  },
+                  {
+                    "kiri": "Serat plastik",
+                    "kanan": "Bahan buatan"
+                  },
+                  {
+                    "kiri": "Cat",
+                    "kanan": "Bahan pewarna"
+                  }
+                ],
+                "petunjuk": "Cat dipakai untuk mewarnai.",
+                "alasan": "Rotan bahan alam, serat plastik bahan buatan, cat bahan pewarna."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Alat menganyam",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang dipakai untuk menganyam?",
+                "pilihan": [
+                  {
+                    "id": "potong",
+                    "label": "Alat potong seperti gunting"
+                  },
+                  {
+                    "id": "cangkul",
+                    "label": "Cangkul dan sekop"
+                  },
+                  {
+                    "id": "kuas",
+                    "label": "Penggaris besi saja"
+                  }
+                ],
+                "kunci": "potong",
+                "petunjuk": "Bahan perlu dipotong lebih dulu.",
+                "alasan": "Alat menganyam berupa alat potong: cutter, gunting, pisau, dan alat khusus daerah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Di daerahmu ada alat khusus untuk menganyam. Bolehkah kamu memakainya?",
+                "pilihan": [
+                  {
+                    "id": "boleh",
+                    "label": "Boleh, alat daerah boleh dipakai"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak, hanya gunting yang boleh"
+                  },
+                  {
+                    "id": "beli",
+                    "label": "Tidak, harus beli alat baru"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Buku mempersilakan alat yang tersedia.",
+                "alasan": "Peserta didik dipersilakan memakai alat khusus yang tersedia di daerah sekitar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Membuat cendera mata anyaman",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah kerja",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat anyaman ganda.",
+                "butir": [
+                  "Siapkan bahan anyaman",
+                  "Jajarkan beberapa pakan",
+                  "Masukkan lungsi berselisih dua ruas",
+                  "Rapatkan pakan dan lungsi",
+                  "Rapikan bagian tepi"
+                ],
+                "petunjuk": "Tepi dirapikan paling akhir.",
+                "alasan": "Siapkan bahan, jajarkan pakan, masukkan lungsi, rapatkan, lalu rapikan tepi."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat gantungan kunci pita.",
+                "butir": [
+                  "Masukkan dua pita ke lubang gantungan",
+                  "Atur gantungan di tengah pita",
+                  "Ikat pita dekat pangkal",
+                  "Lipat dan tumpuk pita bergantian",
+                  "Ikat pangkal anyaman"
+                ],
+                "petunjuk": "Pita dimasukkan ke gantungan lebih dulu.",
+                "alasan": "Masukkan pita, atur di tengah, ikat pangkal, tumpuk bergantian, lalu ikat supaya tidak lepas."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Cendera mata",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa fungsi cendera mata?",
+                "pilihan": [
+                  {
+                    "id": "kenang",
+                    "label": "Kenang-kenangan dari tempat atau kegiatan"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Alat makan sehari-hari"
+                  },
+                  {
+                    "id": "bangun",
+                    "label": "Bahan bangunan rumah"
+                  }
+                ],
+                "kunci": "kenang",
+                "petunjuk": "Cendera mata disimpan atau dihadiahkan.",
+                "alasan": "Cendera mata dijadikan kenang-kenangan dari tempat atau kegiatan tertentu."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana cendera mata anyaman?",
+                "pilihan": [
+                  {
+                    "id": "ketupat",
+                    "label": "Gantungan kunci ketupat",
+                    "gambar": "Gantungan kunci anyaman berbentuk ketupat"
+                  },
+                  {
+                    "id": "medali",
+                    "label": "Medali logam",
+                    "gambar": "Medali logam berpita"
+                  },
+                  {
+                    "id": "mug",
+                    "label": "Mug",
+                    "gambar": "Mug keramik bergambar"
+                  }
+                ],
+                "kunci": "ketupat",
+                "petunjuk": "Cari yang dibuat dengan menganyam.",
+                "alasan": "Gantungan kunci ketupat dibuat dari bahan yang dianyam."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Dua dan tiga dimensi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Anyaman tiga dimensi punya ukuran apa saja?",
+                "pilihan": [
+                  {
+                    "id": "plt",
+                    "label": "Panjang, lebar, dan tinggi"
+                  },
+                  {
+                    "id": "pl",
+                    "label": "Panjang dan lebar saja"
+                  },
+                  {
+                    "id": "p",
+                    "label": "Panjang saja"
+                  }
+                ],
+                "kunci": "plt",
+                "petunjuk": "Tiga dimensi berarti tiga ukuran.",
+                "alasan": "Anyaman tiga dimensi memiliki ukuran panjang, lebar, dan tinggi."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk anyaman tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "bakul",
+                    "label": "Bakul"
+                  },
+                  {
+                    "id": "tikar",
+                    "label": "Tikar"
+                  },
+                  {
+                    "id": "alas",
+                    "label": "Alas piring datar"
+                  }
+                ],
+                "kunci": "bakul",
+                "petunjuk": "Cari yang punya tinggi dan bisa diisi.",
+                "alasan": "Bakul punya panjang, lebar, dan tinggi, jadi termasuk anyaman tiga dimensi."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
