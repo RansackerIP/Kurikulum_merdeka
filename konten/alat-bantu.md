@@ -10,9 +10,10 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Kepercayaan kelas 4
 
-Alat baru dari Pendidikan Kepercayaan kelas 4. Kelas 4 juga memakai ulang alat dari kelas sebelumnya: `alat-salam-rahayu` (kepercayaan-4-1).
+Alat baru dari Pendidikan Kepercayaan kelas 4. Kelas 4 juga memakai ulang alat dari kelas sebelumnya: `alat-salam-rahayu` (kepercayaan-4-1), `alat-kartu-sikap` (kepercayaan-4-2).
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-pohon-keluarga` | Pohon keluarga | Pendidikan Kepercayaan kelas 4 | Bagan pohon dengan tempat foto bulat di cabang. Anak menyeret foto/nama anggota keluarga ke cabang yang tepat (orang tua di atas, anak di bawah); bisa diperluas ke keluarga besar. Dipakai juga untuk silsilah tokoh. | kepercayaan-4-1 | BS hlm. 3-4; BG hlm. 21 |
 | `alat-peta-salam` | Peta salam Nusantara | Pendidikan Kepercayaan kelas 4 | Peta Indonesia dengan balon salam daerah dan salam agama. Anak mengetuk daerah untuk mendengar salam khasnya, atau menyeret kartu salam ke daerah asalnya. Suara direkam penutur asli. | kepercayaan-4-1 | BS hlm. 13-14; BG hlm. 35, 38 |
+| `alat-lapangan-upacara` | Lapangan upacara | Pendidikan Kepercayaan kelas 4 | Denah lapangan sekolah dengan tiang bendera, barisan, dan posisi petugas (pemimpin upacara, pembawa acara, pengibar bendera, paduan suara, pembina). Anak menyeret kartu petugas ke posisinya; bendera naik perlahan saat semua tepat. | kepercayaan-4-2 | BS hlm. 30-31; BG hlm. 52-57 |

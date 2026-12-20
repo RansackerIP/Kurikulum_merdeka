@@ -12,3 +12,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa dan sujud
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Keluarga Harmonis | `kepercayaan-4-1` | `bab-01-keluarga-harmonis/` | 1-18 / 17-38 | Budi Pekerti | `kepercayaan-2-1` | review-guru |
+| 2 | Sopan Santun di Sekolah | `kepercayaan-4-2` | `bab-02-sopan-santun-di-sekolah/` | 19-36 / 39-60 | Budi Pekerti | `kepercayaan-2-4`, `kepercayaan-4-1` | review-guru |
