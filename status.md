@@ -139,3 +139,4 @@ Status:
 | 5 | bahasa-inggris | 3 | How much is it? | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-03-how-much-is-it/ |
 | 5 | bahasa-inggris | 4 | I've got a stomachache | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-04-ive-got-a-stomachache/ |
 | 5 | bahasa-inggris | 5 | What a nice skirt! | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-05-what-a-nice-skirt/ |
+| 5 | bahasa-inggris | 6 | Parts of our body that work together | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-06-parts-of-our-body-that-work-together/ |
