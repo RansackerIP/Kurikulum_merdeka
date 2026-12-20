@@ -15,3 +15,4 @@ Buku tidak memuat kunci jawaban; soal pilihan disusun dari isi buku. Lirik lagu 
 | 2 | Mendengar Tangisan Sesama | `kristen-6-2` | `bab-02-mendengar-tangisan-sesama/` | 17-30 / 53-64 | Allah Berkarya | `kristen-6-1` | review-guru |
 | 3 | Allah, Sumber Kekuatanku! | `kristen-6-3` | `bab-03-allah-sumber-kekuatanku/` | 31-44 / 65-78 | Allah Berkarya | `kristen-6-1` | review-guru |
 | 4 | Aku, Pribadi yang Istimewa | `kristen-6-4` | `bab-04-aku-pribadi-yang-istimewa/` | 45-58 / 79-92 | Allah Berkarya | `kristen-6-3` | review-guru |
+| 5 | Yesus Menyelamatkan Manusia | `kristen-6-5` | `bab-05-yesus-menyelamatkan-manusia/` | 59-72 / 93-106 | Allah Berkarya | – | review-guru |
