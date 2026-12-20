@@ -138,3 +138,4 @@ Status:
 | 2 | pjok | 2 | Serunya Bermain! | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-02-serunya-bermain/` |
 | 2 | pjok | 3 | Sehatkan Badanmu! | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-03-sehatkan-badanmu/` |
 | 2 | pjok | 4 | Pilih Makanan Sehatmu | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-04-pilih-makanan-sehatmu/` |
+| 2 | pjok | 5 | Bergerak dengan Aman | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-05-bergerak-dengan-aman/` |
