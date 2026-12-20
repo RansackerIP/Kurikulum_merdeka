@@ -9,7 +9,7 @@ Urutan mengikuti buku. Subbab A, B, C, ... mengikuti buku; bagian penutup tiap b
 | No | Bab | Id | Folder | Halaman BS | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Jago Bergerak: Taktik Juara | `pjok-6-1` | `bab-01-jago-bergerak-taktik-juara/` | 1-36 | Terampil Bergerak | `pjok-5-1`, `pjok-5-2` | review-guru |
-| 2 | Sahabat Lapangan: Serunya Main Adil dan Kompak! | `pjok-6-2` | – | 37-66 | – | – | mentah |
+| 2 | Sahabat Lapangan: Serunya Main Adil dan Kompak! | `pjok-6-2` | `bab-02-sahabat-lapangan/` | 37-66 | Belajar Melalui Gerak | `pjok-6-1`, `pjok-5-3` | review-guru |
 | 3 | Energi Super: Rahasia Tubuh Sehat dan Kuat | `pjok-6-3` | – | 67-106 | – | – | mentah |
 | 4 | Makanan Sehat: Bahan Bakar untuk Bergerak | `pjok-6-4` | – | 107-142 | – | – | mentah |
 | 5 | Pahlawan Cilik: Siap Menolong dan Jaga Diri | `pjok-6-5` | – | 143-176 | – | – | mentah |

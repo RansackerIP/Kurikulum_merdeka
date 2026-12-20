@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pjok | 1 | Jago Bergerak: Taktik Juara | review-guru | 2026-12-20 | `konten/kelas-6/pjok/bab-01-jago-bergerak-taktik-juara/` |
+| 6 | pjok | 2 | Sahabat Lapangan: Serunya Main Adil dan Kompak! | review-guru | 2026-12-20 | `konten/kelas-6/pjok/bab-02-sahabat-lapangan/` |
