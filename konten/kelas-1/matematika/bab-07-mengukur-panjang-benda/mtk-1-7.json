@@ -1,0 +1,1187 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-7",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 7,
+    "judul": "Mengukur Panjang Benda",
+    "konsep": "membandingkan dan mengurutkan tinggi, panjang, dan posisi benda; mengukur dan memperkirakan panjang benda dengan satuan tidak baku seperti jengkal, sedotan, dan penjepit kertas",
+    "tujuan": [
+      "membandingkan panjang dari dua benda;",
+      "mengurutkan benda berdasarkan panjang benda;",
+      "mengestimasi panjang benda dengan menggunakan satuan tidak baku;",
+      "mengukur panjang benda menggunakan objek lain dalam satuan tidak baku."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 163-174; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 197-218.",
+    "catatan": "Status review-guru. Tujuan persis daftar TP Buku Guru hlm. 164. Pembagian materi dan varian soal disusun penyusun (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "lebih tinggi",
+      "arti": "Ujung atasnya lebih jauh dari bawah dibanding yang lain."
+    },
+    {
+      "kata": "lebih pendek",
+      "arti": "Kebalikan dari lebih tinggi atau lebih panjang."
+    },
+    {
+      "kata": "sama tinggi",
+      "arti": "Dua benda yang tingginya tidak berbeda."
+    },
+    {
+      "kata": "paling tinggi",
+      "arti": "Lebih tinggi dari semua benda lain."
+    },
+    {
+      "kata": "lebih panjang",
+      "arti": "Dari ujung ke ujung, jaraknya lebih jauh."
+    },
+    {
+      "kata": "lebih rendah",
+      "arti": "Posisinya lebih dekat ke tanah."
+    },
+    {
+      "kata": "mengukur",
+      "arti": "Mencari panjang benda dengan alat ukur."
+    },
+    {
+      "kata": "satuan tidak baku",
+      "arti": "Alat ukur yang ukurannya bisa berbeda, misalnya jengkal atau sedotan."
+    },
+    {
+      "kata": "jengkal",
+      "arti": "Jarak dari ujung ibu jari ke ujung kelingking saat jari direntangkan."
+    },
+    {
+      "kata": "menebak panjang",
+      "arti": "Memperkirakan panjang benda sebelum mengukurnya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ujung-tidak-sejajar",
+      "anggapan": "Benda yang ujung atasnya lebih tinggi pasti lebih panjang, walau pangkalnya tidak sejajar.",
+      "pelurusan": "Sejajarkan pangkal benda dulu. Lalu bandingkan ujungnya."
+    },
+    {
+      "id": "alat-ukur-renggang",
+      "anggapan": "Alat ukur boleh diletakkan berjarak, bertumpuk, atau miring.",
+      "pelurusan": "Mulai dari ujung benda. Alat ukur rapat, tidak bertumpuk, dan tidak miring."
+    },
+    {
+      "id": "hasil-harus-sama",
+      "anggapan": "Panjang buku diukur dengan stik atau uang logam hasilnya harus sama.",
+      "pelurusan": "Stik lebih panjang dari uang logam. Jadi banyak stik lebih sedikit dari banyak uang logam."
+    },
+    {
+      "id": "tinggi-dan-rendah-tertukar",
+      "anggapan": "Burung yang terbang paling rendah dikira paling tinggi karena gambarnya paling besar.",
+      "pelurusan": "Lihat jaraknya dari tanah. Yang paling dekat tanah terbang paling rendah."
+    }
+  ],
+  "materi": [
+    {
+      "id": "tinggi-pendek",
+      "judul": "Lebih tinggi, lebih pendek, dan sama tinggi",
+      "penjelasan": [
+        "Kira, Upe, Malosi, dan Wei berbaris mencuci tangan.",
+        "Tinggi badan mereka berbeda-beda.",
+        "Malosi lebih tinggi dari Wei.",
+        "Wei lebih pendek dari Malosi.",
+        "Kira sama tinggi dengan Upe.",
+        "Tinggi badan berbeda itu ciptaan Tuhan. Kita saling menghargai."
+      ],
+      "contoh": [
+        "Pohon pisang A lebih tinggi dari pohon B. Pohon B sama tinggi dengan pohon C."
+      ],
+      "ideInteraksi": "Dua anak berdiri berdampingan di garis lantai yang sama; garis putus-putus dari kepala menunjukkan siapa yang lebih tinggi.",
+      "gambar": [
+        "Empat anak berbaris menunggu giliran mencuci tangan.",
+        "Pohon pisang A, B, C, D berdampingan."
+      ]
+    },
+    {
+      "id": "paling-tinggi",
+      "judul": "Paling tinggi, paling pendek, dan mengurutkan",
+      "penjelasan": [
+        "Bandingkan pohon pisang A, B, C, dan D.",
+        "Pohon A lebih tinggi dari pohon lain.",
+        "Jadi pohon A paling tinggi.",
+        "Pohon D lebih pendek dari pohon lain.",
+        "Jadi pohon D paling pendek.",
+        "Urutkan dari yang paling tinggi ke paling pendek."
+      ],
+      "contoh": [
+        "Urutan dari paling tinggi: A, B, C, D."
+      ],
+      "ideInteraksi": "Anak menarik pohon-pohon ke deretan urut; mahkota pohon yang tepat berkilau saat disusun benar.",
+      "gambar": [
+        "Pohon pisang A paling tinggi, D paling pendek, B dan C sama tinggi."
+      ]
+    },
+    {
+      "id": "panjang-pendek",
+      "judul": "Lebih panjang dan paling panjang",
+      "penjelasan": [
+        "Lihat pensil hijau, merah, dan biru.",
+        "Sejajarkan pangkalnya dulu.",
+        "Pensil hijau lebih pendek dari pensil merah.",
+        "Pensil biru lebih panjang dari pensil merah.",
+        "Pensil biru paling panjang.",
+        "Pensil hijau paling pendek."
+      ],
+      "contoh": [
+        "Panjang diukur dari ujung ke ujung."
+      ],
+      "ideInteraksi": "Tiga pensil miring di meja; anak menggeser pangkalnya ke garis start, lalu ujungnya dibandingkan.",
+      "gambar": [
+        "Tiga pensil warna hijau, merah, biru dengan pangkal sejajar."
+      ]
+    },
+    {
+      "id": "tinggi-rendah",
+      "judul": "Lebih tinggi dan lebih rendah",
+      "penjelasan": [
+        "Di taman ada kupu-kupu kuning, merah, dan hijau.",
+        "Kupu-kupu merah terbang lebih tinggi dari yang kuning.",
+        "Kupu-kupu hijau terbang paling tinggi.",
+        "Kupu-kupu kuning terbang paling rendah.",
+        "Tinggi posisi dilihat dari jaraknya ke tanah."
+      ],
+      "contoh": [
+        "Kupu-kupu kuning lebih rendah dari kupu-kupu merah."
+      ],
+      "ideInteraksi": "Tiga kupu-kupu terbang pada ketinggian berbeda; garis dari tanah muncul untuk tiap kupu-kupu.",
+      "gambar": [
+        "Taman dengan tiga kupu-kupu kuning, merah, hijau pada ketinggian berbeda."
+      ]
+    },
+    {
+      "id": "alat-ukur",
+      "judul": "Benda untuk mengukur",
+      "penjelasan": [
+        "Malosi siswa paling tinggi. Berapa tingginya?",
+        "Kita bisa mengukur panjang dan tinggi.",
+        "Kita bisa memakai jengkal, telapak kaki, atau depa.",
+        "Bisa juga stik es krim, pensil, atau uang logam.",
+        "Sedotan dan penjepit kertas juga bisa.",
+        "Ini disebut satuan tidak baku."
+      ],
+      "contoh": [
+        "Jengkal tangan dan telapak kaki adalah alat ukur dari tubuh kita."
+      ],
+      "ideInteraksi": "Anak mengetuk tiap alat ukur; Kak Tata menyebut namanya dan menunjukkan cara memakainya.",
+      "gambar": [
+        "Jengkal, telapak kaki, depa, stik es krim, pensil, uang logam, sedotan, penjepit kertas."
+      ]
+    },
+    {
+      "id": "cara-mengukur",
+      "judul": "Cara mengukur yang benar",
+      "penjelasan": [
+        "Mulai dari ujung benda.",
+        "Alat ukur diletakkan rapat.",
+        "Alat ukur tidak bertumpuk.",
+        "Alat ukur tidak miring.",
+        "Lalu hitung banyak alat ukurnya.",
+        "Panjang meja adalah 4 sedotan."
+      ],
+      "contoh": [
+        "Panjang meja adalah 5 jengkal tangan."
+      ],
+      "ideInteraksi": "Anak menarik sedotan ke tepi meja satu per satu; sedotan yang renggang, bertumpuk, atau miring bergetar dan kembali.",
+      "gambar": [
+        "Meja diukur dengan 4 sedotan yang rapat.",
+        "Empat contoh cara keliru: renggang, bertumpuk, miring, tidak dari ujung."
+      ]
+    },
+    {
+      "id": "hasil-berbeda",
+      "judul": "Mengapa hasilnya berbeda?",
+      "penjelasan": [
+        "Buku diukur dengan stik es krim.",
+        "Panjang buku adalah 2 stik es krim.",
+        "Buku diukur lagi dengan uang logam.",
+        "Panjang buku adalah 12 uang logam.",
+        "Stik es krim lebih panjang dari uang logam.",
+        "Jadi hasil ukurnya berbeda."
+      ],
+      "contoh": [
+        "Alat ukur pendek, hasil hitungnya banyak."
+      ],
+      "ideInteraksi": "Buku diukur dua kali berdampingan: deretan stik es krim dan deretan uang logam; angka hasilnya muncul di ujung.",
+      "gambar": [
+        "Buku hijau dengan 2 stik es krim dan 12 uang logam di bawahnya."
+      ]
+    },
+    {
+      "id": "menebak-panjang",
+      "judul": "Menebak lalu mengukur",
+      "penjelasan": [
+        "Sebelum mengukur, tebak dulu panjangnya.",
+        "Tebakanku meja 4 jengkal.",
+        "Setelah diukur, meja 5 jengkal.",
+        "Tebakan boleh tidak tepat.",
+        "Jarak aman membaca buku sekitar 3 jengkal.",
+        "Jarak aman menonton ponsel sekitar 4 jengkal."
+      ],
+      "contoh": [
+        "Kita menjaga jarak aman supaya mata sehat."
+      ],
+      "ideInteraksi": "Anak menggeser penanda tebakan, lalu tangan menjengkal meja satu per satu untuk membuktikan.",
+      "gambar": [
+        "Tabel tebakanku dan hasil pengukuranku.",
+        "Anak membaca di meja dengan jarak aman."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengukur benda di rumah dengan jengkal atau telapak kaki, lalu ceritakan di kelas.",
+      "belum-konsisten": "Ukur meja bersama anak dengan sedotan. Ingatkan: mulai dari ujung, rapat, tidak bertumpuk, tidak miring.",
+      "perlu-didampingi": "Bandingkan dua benda bersama anak dengan pangkal sejajar. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: membandingkan tinggi dan panjang dua benda (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Yang lebih pendek",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana pensil yang lebih pendek?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pensil kuning",
+                    "gambar": "Pensil kuning panjang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pensil hijau",
+                    "gambar": "Pensil hijau pendek"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Sejajarkan pangkalnya dulu.",
+                "alasan": "Ujung pensil hijau lebih dekat. Pensil hijau lebih pendek."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana pohon yang lebih pendek?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pohon B",
+                    "gambar": "Pohon pisang pendek"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pohon A",
+                    "gambar": "Pohon pisang tinggi"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan puncak kedua pohon.",
+                "alasan": "Pohon B lebih pendek dari pohon A."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "cerita": "Malosi lebih tinggi dari Wei.",
+                "tanya": "Siapa yang lebih pendek?",
+                "pilihan": [
+                  {
+                    "id": "malosi",
+                    "label": "Malosi"
+                  },
+                  {
+                    "id": "wei",
+                    "label": "Wei"
+                  }
+                ],
+                "kunci": "wei",
+                "petunjuk": "Bandingkan tinggi badan mereka.",
+                "alasan": "Wei lebih pendek dari Malosi."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Yang lebih panjang",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana sisir yang lebih panjang?",
+                "gambar": "Dua sisir dengan pangkal sejajar.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Sisir merah muda",
+                    "gambar": "Sisir merah muda panjang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Sisir ungu",
+                    "gambar": "Sisir ungu pendek"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Sejajarkan pangkal kedua sisir.",
+                "alasan": "Sisir merah muda lebih panjang."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana pita yang lebih panjang?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pita biru",
+                    "gambar": "Pita biru pendek"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pita merah",
+                    "gambar": "Pita merah panjang"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat ujung kedua pita.",
+                "alasan": "Pita merah lebih panjang."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana ular mainan yang lebih panjang?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Ular hijau",
+                    "gambar": "Ular mainan hijau panjang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Ular kuning",
+                    "gambar": "Ular mainan kuning pendek"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Sejajarkan kepala kedua ular.",
+                "alasan": "Ular hijau lebih panjang."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sama tinggi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Pohon mana yang sama tinggi dengan pohon B?",
+                "gambar": "Pohon pisang A tinggi, B dan C sama, D pendek.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pohon A"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Pohon C"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Pohon D"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Cari puncak yang sejajar dengan puncak B.",
+                "alasan": "Pohon B sama tinggi dengan pohon C."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang sama tinggi dengan Kira?",
+                "gambar": "Kira, Upe, Malosi, Wei berbaris; Kira dan Upe sama tinggi.",
+                "pilihan": [
+                  {
+                    "id": "upe",
+                    "label": "Upe"
+                  },
+                  {
+                    "id": "malosi",
+                    "label": "Malosi"
+                  },
+                  {
+                    "id": "wei",
+                    "label": "Wei"
+                  }
+                ],
+                "kunci": "upe",
+                "petunjuk": "Cari kepala yang sejajar dengan kepala Kira.",
+                "alasan": "Kira sama tinggi dengan Upe."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: paling tinggi, paling panjang, dan mengurutkan (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Yang paling tinggi atau panjang",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana pohon yang paling tinggi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pohon A",
+                    "gambar": "Pohon sedang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pohon B",
+                    "gambar": "Pohon pendek"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Pohon C",
+                    "gambar": "Pohon tinggi"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Bandingkan puncak semua pohon.",
+                "alasan": "Pohon C paling tinggi."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana kapal yang paling tinggi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kapal A",
+                    "gambar": "Kapal layar sedang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kapal B",
+                    "gambar": "Kapal layar tinggi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kapal C",
+                    "gambar": "Kapal layar rendah"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat puncak tiang layarnya.",
+                "alasan": "Kapal B paling tinggi."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana payung yang paling panjang?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Payung A",
+                    "gambar": "Payung sedang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Payung B",
+                    "gambar": "Payung panjang"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Payung C",
+                    "gambar": "Payung pendek"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Sejajarkan pangkal payung.",
+                "alasan": "Payung B paling panjang."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Yang paling pendek atau rendah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana bunga yang paling pendek?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bunga A",
+                    "gambar": "Bunga pendek"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bunga B",
+                    "gambar": "Bunga tinggi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bunga C",
+                    "gambar": "Bunga sedang"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan tinggi semua bunga.",
+                "alasan": "Bunga A paling pendek."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Burung mana yang terbang paling rendah?",
+                "gambar": "Tiga burung terbang: C paling atas, A di tengah, B paling bawah.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Burung A"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Burung B"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Burung C"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari burung yang paling dekat ke tanah.",
+                "alasan": "Burung B paling dekat ke tanah. Ia terbang paling rendah."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "cerita": "Kupu-kupu merah lebih tinggi dari kuning. Kupu-kupu hijau paling tinggi.",
+                "tanya": "Kupu-kupu mana yang terbang paling rendah?",
+                "pilihan": [
+                  {
+                    "id": "kuning",
+                    "label": "Kupu-kupu kuning"
+                  },
+                  {
+                    "id": "merah",
+                    "label": "Kupu-kupu merah"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Kupu-kupu hijau"
+                  }
+                ],
+                "kunci": "kuning",
+                "petunjuk": "Cari yang paling dekat ke tanah.",
+                "alasan": "Kupu-kupu kuning terbang paling rendah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengurutkan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan payung dari yang paling panjang.",
+                "butir": [
+                  "Payung B",
+                  "Payung A",
+                  "Payung C"
+                ],
+                "petunjuk": "Cari yang paling panjang dulu.",
+                "alasan": "Payung B paling panjang, lalu A, lalu C."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan burung dari yang terbang paling tinggi.",
+                "butir": [
+                  "Burung C",
+                  "Burung A",
+                  "Burung B"
+                ],
+                "petunjuk": "Cari yang paling jauh dari tanah dulu.",
+                "alasan": "Burung C paling tinggi, lalu A, lalu B."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan bunga dari yang paling pendek.",
+                "butir": [
+                  "Bunga A",
+                  "Bunga C",
+                  "Bunga B"
+                ],
+                "petunjuk": "Cari yang paling pendek dulu.",
+                "alasan": "Bunga A paling pendek, lalu C, lalu B."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Siapa paling tinggi",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "cerita": "Mira lebih tinggi dari Dika. Ina lebih tinggi dari Mira.",
+                "tanya": "Siapa yang paling tinggi?",
+                "pilihan": [
+                  {
+                    "id": "mira",
+                    "label": "Mira"
+                  },
+                  {
+                    "id": "dika",
+                    "label": "Dika"
+                  },
+                  {
+                    "id": "ina",
+                    "label": "Ina"
+                  }
+                ],
+                "kunci": "ina",
+                "petunjuk": "Ina lebih tinggi dari Mira. Mira lebih tinggi dari Dika.",
+                "alasan": "Ina paling tinggi."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "cerita": "Susi lebih tinggi dari Dika dan Upe. Dika lebih tinggi dari Upe.",
+                "tanya": "Siapa yang paling pendek?",
+                "pilihan": [
+                  {
+                    "id": "susi",
+                    "label": "Susi"
+                  },
+                  {
+                    "id": "dika",
+                    "label": "Dika"
+                  },
+                  {
+                    "id": "upe",
+                    "label": "Upe"
+                  }
+                ],
+                "kunci": "upe",
+                "petunjuk": "Dika lebih tinggi dari Upe.",
+                "alasan": "Upe paling pendek."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: mengukur dengan satuan tidak baku (TP 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menghitung penjepit kertas",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Panjang sisir berapa penjepit kertas?",
+                "gambar": "Sisir hijau dengan deretan 6 penjepit kertas di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung penjepit dari ujung ke ujung.",
+                "alasan": "Ada 6 penjepit kertas di bawah sisir."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Panjang gunting berapa penjepit kertas?",
+                "gambar": "Gunting dengan deretan 5 penjepit kertas di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Hitung penjepit dari ujung ke ujung.",
+                "alasan": "Ada 5 penjepit kertas di bawah gunting."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Panjang sendok berapa penjepit kertas?",
+                "gambar": "Sendok dengan deretan 8 penjepit kertas di sampingnya.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Hitung penjepit dari ujung ke ujung.",
+                "alasan": "Ada 8 penjepit kertas di samping sendok."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Panjang jam tangan berapa penjepit kertas?",
+                "gambar": "Jam tangan dengan deretan 7 penjepit kertas di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Hitung penjepit dari ujung ke ujung.",
+                "alasan": "Ada 7 penjepit kertas di bawah jam tangan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menghitung kotak",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Tinggi jerapah berapa kotak?",
+                "gambar": "Jerapah di samping tumpukan 9 kotak.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "sembilan",
+                "petunjuk": "Hitung kotak dari bawah ke atas.",
+                "alasan": "Tinggi jerapah 9 kotak."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Tinggi sapi berapa kotak?",
+                "gambar": "Sapi di samping tumpukan 5 kotak.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Hitung kotak dari bawah ke atas.",
+                "alasan": "Tinggi sapi 5 kotak."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Panjang pita A berapa kotak?",
+                "gambar": "Pita A di atas kertas berpetak, panjangnya 6 kotak.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung kotak dari ujung ke ujung.",
+                "alasan": "Panjang pita A 6 kotak."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Membandingkan hasil ukur",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "cerita": "Tinggi kucing 2 kotak. Tinggi sapi 5 kotak. Tinggi jerapah 9 kotak.",
+                "tanya": "Hewan mana yang paling tinggi?",
+                "pilihan": [
+                  {
+                    "id": "kucing",
+                    "label": "Kucing"
+                  },
+                  {
+                    "id": "sapi",
+                    "label": "Sapi"
+                  },
+                  {
+                    "id": "jerapah",
+                    "label": "Jerapah"
+                  }
+                ],
+                "kunci": "jerapah",
+                "petunjuk": "Bandingkan 2, 5, dan 9 kotak.",
+                "alasan": "9 kotak paling banyak. Jerapah paling tinggi."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "cerita": "Pensil A 4 kotak. Pensil B 8 kotak. Pensil C 5 kotak.",
+                "tanya": "Pensil mana yang paling pendek?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pensil A"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pensil B"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Pensil C"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan 4, 8, dan 5 kotak.",
+                "alasan": "4 kotak paling sedikit. Pensil A paling pendek."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "cerita": "Pita A 6 kotak. Pita B 5 kotak. Pita C 4 kotak.",
+                "tanya": "Pita mana yang paling panjang?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pita A"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pita B"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Pita C"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan 6, 5, dan 4 kotak.",
+                "alasan": "6 kotak paling banyak. Pita A paling panjang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: cara mengukur dan menebak panjang (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Cara mengukur yang benar",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana cara mengukur meja yang benar?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Cara pertama",
+                    "gambar": "Sedotan berjarak-jarak di tepi meja",
+                    "kesalahan": "alat-ukur-renggang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Cara kedua",
+                    "gambar": "Sedotan rapat dari ujung ke ujung meja"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Cara ketiga",
+                    "gambar": "Sedotan miring di atas meja",
+                    "kesalahan": "alat-ukur-renggang"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat: dari ujung, rapat, tidak bertumpuk, tidak miring.",
+                "alasan": "Cara kedua dimulai dari ujung dan sedotannya rapat."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana cara mengukur buku yang benar?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Cara pertama",
+                    "gambar": "Stik es krim bertumpuk di bawah buku",
+                    "kesalahan": "alat-ukur-renggang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Cara kedua",
+                    "gambar": "Stik es krim mulai di tengah buku",
+                    "kesalahan": "alat-ukur-renggang"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Cara ketiga",
+                    "gambar": "Stik es krim rapat dari ujung buku"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat: dari ujung, rapat, tidak bertumpuk, tidak miring.",
+                "alasan": "Cara ketiga dimulai dari ujung dan stiknya rapat."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Alat ukur harus diletakkan bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Rapat dan tidak miring"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Berjarak-jarak",
+                    "kesalahan": "alat-ukur-renggang"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bertumpuk",
+                    "kesalahan": "alat-ukur-renggang"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat cara mengukur meja dengan sedotan.",
+                "alasan": "Alat ukur rapat, tidak bertumpuk, dan tidak miring."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Hasil ukur berbeda",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Panjang buku 2 stik es krim. Panjang buku juga 12 uang logam.",
+                "tanya": "Mengapa hasil ukur buku berbeda?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bukunya berubah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Panjang alat ukurnya beda"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Hitungannya keliru"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bandingkan panjang stik dan uang logam.",
+                "alasan": "Stik es krim lebih panjang dari uang logam. Hasilnya jadi berbeda."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Botol diukur dengan apa hasilnya lebih banyak?",
+                "gambar": "Botol minum dengan 2 stik es krim dan 7 penjepit kertas di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "penjepit",
+                    "label": "Penjepit kertas"
+                  },
+                  {
+                    "id": "stik",
+                    "label": "Stik es krim"
+                  }
+                ],
+                "kunci": "penjepit",
+                "petunjuk": "Alat ukur yang pendek dipakai lebih banyak.",
+                "alasan": "Penjepit kertas lebih pendek. Jadi hasilnya lebih banyak."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Pensil diukur dengan apa hasilnya lebih sedikit?",
+                "pilihan": [
+                  {
+                    "id": "uang-logam",
+                    "label": "Uang logam"
+                  },
+                  {
+                    "id": "sedotan",
+                    "label": "Sedotan"
+                  }
+                ],
+                "kunci": "sedotan",
+                "petunjuk": "Alat ukur yang panjang dipakai lebih sedikit.",
+                "alasan": "Sedotan lebih panjang dari uang logam. Hasilnya lebih sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Menebak dan jarak aman",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Jarak aman membaca buku sekitar berapa jengkal?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Jarak aman membaca buku adalah 30 cm.",
+                "alasan": "30 cm sekitar 3 jengkal."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Jarak aman menonton ponsel sekitar berapa jengkal?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Jarak aman menonton adalah 40 cm.",
+                "alasan": "40 cm sekitar 4 jengkal."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Tebakan siapa yang paling dekat? Panjang meja 5 jengkal.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Upe: 2 jengkal"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Wei: 4 jengkal"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kira: 9 jengkal"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bilangan mana yang paling dekat dengan 5?",
+                "alasan": "4 hanya kurang satu dari 5."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kita bisa membandingkan tinggi dan panjang benda.",
+    "Sejajarkan pangkal benda sebelum membandingkan.",
+    "Kita bisa mengukur dengan jengkal, sedotan, atau penjepit kertas.",
+    "Mulai dari ujung. Alat ukur rapat, tidak bertumpuk, tidak miring.",
+    "Alat ukur berbeda membuat hasil ukur berbeda."
+  ],
+  "ideGame": "Petualangan Penjepit Kertas: anak membantu Kira menata kelas. Di tahap satu, anak menyusun teman-teman dari yang paling tinggi. Di tahap dua, anak mengukur meja, buku, dan pensil dengan sedotan atau penjepit kertas, mengikuti empat aturan mengukur. Di tahap tiga, anak menebak panjang dulu, lalu mengukur untuk membuktikan."
+}

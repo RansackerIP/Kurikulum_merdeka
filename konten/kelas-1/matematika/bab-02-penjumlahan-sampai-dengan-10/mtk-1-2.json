@@ -1,0 +1,1233 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-2",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 2,
+    "judul": "Penjumlahan sampai dengan 10",
+    "konsep": "penjumlahan sampai 10 dengan benda, gambar, dan cerita, memakai pasangan bilangan, menghitung maju, penjumlahan berulang, dan penjumlahan hasil 10",
+    "tujuan": [
+      "menunjukkan konsep penjumlahan sampai dengan 10 dengan benda konkret, gambar, cerita, atau manipulatif lainnya;",
+      "menuliskan operasi hitung untuk memecahkan masalah penjumlahan;",
+      "menggunakan berbagai strategi penjumlahan (menghitung maju, pasangan bilangan (number bond), penjumlahan ganda, penjumlahan yang hasilnya 10);",
+      "menyelesaikan masalah terkait penjumlahan dengan satu langkah penyelesaian."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 51-82; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 41-74.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 52. Buku Siswa menyebut strategi 'penjumlahan berulang', Buku Guru di TP menyebut 'penjumlahan ganda'; keduanya berarti menjumlah dua bilangan yang sama (1+1, 2+2, ...). Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "penjumlahan",
+      "arti": "Menggabungkan bersama dua kelompok benda."
+    },
+    {
+      "kata": "tanda +",
+      "arti": "Simbol penjumlahan, dibaca ditambah."
+    },
+    {
+      "kata": "tanda =",
+      "arti": "Dibaca hasilnya atau sama dengan."
+    },
+    {
+      "kata": "pasangan bilangan",
+      "arti": "Dua bagian yang digabung menjadi satu bilangan gabungan."
+    },
+    {
+      "kata": "menghitung maju",
+      "arti": "Mulai dari bilangan pertama, lalu melompat ke depan sebanyak bilangan kedua."
+    },
+    {
+      "kata": "penjumlahan berulang",
+      "arti": "Penjumlahan dua bilangan yang sama, seperti 3 + 3."
+    },
+    {
+      "kata": "soal cerita",
+      "arti": "Cerita pendek yang berisi pertanyaan hitungan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "hitung-mulai-dari-satu-lagi",
+      "anggapan": "Saat menghitung maju, bilangan awal ikut dihitung sebagai lompatan pertama.",
+      "pelurusan": "Berdiri di bilangan pertama, lalu hitung lompatannya mulai dari bilangan berikutnya. 5 + 3: enam, tujuh, delapan."
+    },
+    {
+      "id": "tanda-sama-dengan-jawaban",
+      "anggapan": "Tanda = hanya berarti 'tulis jawabannya di sini'.",
+      "pelurusan": "Tanda = berarti hasilnya sama dengan. Kiri dan kanan tanda = harus sama banyak."
+    },
+    {
+      "id": "urutan-mengubah-hasil",
+      "anggapan": "3 + 2 dan 2 + 3 hasilnya berbeda.",
+      "pelurusan": "Dua bagian yang sama digabung hasilnya tetap sama, urutannya boleh ditukar."
+    },
+    {
+      "id": "kata-tambah-saja",
+      "anggapan": "Penjumlahan hanya muncul bila ada kata 'tambah'.",
+      "pelurusan": "Kata 'datang lagi', 'membeli lagi', 'digabung', 'semuanya' juga berarti menjumlahkan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "cerita-penjumlahan",
+      "judul": "Cerita penjumlahan",
+      "penjelasan": [
+        "Ada 4 anak bermain lompat tali.",
+        "Datang lagi 2 anak.",
+        "Apakah anaknya jadi lebih banyak? Ya.",
+        "Sekarang ada 6 anak bermain.",
+        "Menjumlahkan artinya menggabungkan bersama."
+      ],
+      "contoh": [
+        "Datang lagi, membeli lagi, dan digabung berarti menjumlahkan.",
+        "Ada 3 pensil merah dan 4 pensil biru. Semuanya 7 pensil."
+      ],
+      "ideInteraksi": "Anak mengetuk tombol 'datang lagi'; dua anak berlari masuk ke barisan lompat tali. Anak lalu menghitung semua anak satu per satu.",
+      "gambar": [
+        "Empat anak bermain lompat tali karet di halaman sekolah, dua anak lain berlari mendekat."
+      ]
+    },
+    {
+      "id": "kalimat-penjumlahan",
+      "judul": "Menulis kalimat penjumlahan",
+      "penjelasan": [
+        "Mula-mula ada 4 anak. Kita tulis 4.",
+        "Bertambah 2 anak. Kita tulis + 2.",
+        "Hasilnya 6 anak. Kita tulis = 6.",
+        "Jadi, 4 + 2 = 6.",
+        "Dibaca: empat ditambah dua hasilnya enam.",
+        "Tanda + adalah simbol penjumlahan."
+      ],
+      "contoh": [
+        "3 + 4 = 7. Dibaca tiga ditambah empat hasilnya tujuh."
+      ],
+      "ideInteraksi": "Anak menarik kartu bilangan, kartu +, dan kartu = ke papan, menyusunnya sesuai cerita. Benda muncul di bawah tiap kartu bilangan.",
+      "gambar": [
+        "Kartu bilangan 4, kartu +, kartu 2, kartu =, kartu 6, dengan gambar anak di bawahnya."
+      ]
+    },
+    {
+      "id": "strategi-pasangan-bilangan",
+      "judul": "Menjumlah dengan pasangan bilangan",
+      "penjelasan": [
+        "Ada 5 apel. 3 apel merah dan 2 apel hijau.",
+        "Tiga dan dua adalah bagian. Lima adalah gabungan.",
+        "Dari pasangan bilangan, kita tulis 3 + 2 = 5.",
+        "Kita juga bisa tulis 2 + 3 = 5.",
+        "Hasilnya tetap lima."
+      ],
+      "contoh": [
+        "5 kupu-kupu: 4 kuning dan 1 merah. 4 + 1 = 5."
+      ],
+      "ideInteraksi": "Anak menarik apel merah dan apel hijau ke dua lingkaran bagian; lingkaran gabungan menampilkan jumlahnya, lalu kalimat penjumlahan tersusun.",
+      "gambar": [
+        "Model pasangan bilangan 5 dengan bagian 3 apel merah dan 2 apel hijau."
+      ]
+    },
+    {
+      "id": "strategi-menghitung-maju",
+      "judul": "Menjumlah dengan menghitung maju",
+      "penjelasan": [
+        "Kelinci berdiri di angka 5.",
+        "Kelinci melompat 3 langkah ke depan.",
+        "Hitung lompatannya: enam, tujuh, delapan.",
+        "Kelinci sampai di angka 8.",
+        "Jadi, 5 + 3 = 8."
+      ],
+      "contoh": [
+        "1 + 2: dari 1 melompat dua kali, sampai di 3."
+      ],
+      "ideInteraksi": "Anak mengetuk kelinci untuk melompat di petak bilangan 1 sampai 10. Tiap lompatan dihitung keras oleh Kak Tata.",
+      "gambar": [
+        "Petak bilangan 1 sampai 10 berjajar seperti jalan, kelinci di angka 5 dengan busur lompatan ke 6, 7, 8."
+      ]
+    },
+    {
+      "id": "penjumlahan-berulang",
+      "judul": "Penjumlahan berulang",
+      "penjelasan": [
+        "Penjumlahan berulang memakai dua bilangan yang sama.",
+        "1 + 1 = 2. 2 + 2 = 4.",
+        "3 + 3 = 6. 4 + 4 = 8.",
+        "5 + 5 = 10.",
+        "3 + 3 = 6. Jadi, 3 + 4 = 7.",
+        "Sebab empat adalah tiga ditambah satu."
+      ],
+      "contoh": [
+        "Bintik di dua sayap kepik sama banyak: 3 dan 3, jadi 6."
+      ],
+      "ideInteraksi": "Anak menambah bintik di sayap kanan kepik sampai sama dengan sayap kiri, lalu memilih hasil penjumlahannya.",
+      "gambar": [
+        "Kepik dengan dua sayap, bintik di sayap kiri dan kanan sama banyak."
+      ]
+    },
+    {
+      "id": "penjumlahan-hasil-10",
+      "judul": "Penjumlahan yang hasilnya 10",
+      "penjelasan": [
+        "Lihat bingkai 10.",
+        "Ada 8 bola merah dan 2 bola biru.",
+        "Semuanya 10 bola. 8 + 2 = 10.",
+        "Juga 2 + 8 = 10.",
+        "Pasangan lain: 9 dan 1, 7 dan 3.",
+        "Juga 6 dan 4, serta 5 dan 5."
+      ],
+      "contoh": [
+        "Buka 8 jari, tutup 2 jari. Semuanya 10 jari."
+      ],
+      "ideInteraksi": "Anak mengisi bingkai 10 dengan bola merah, lalu mengisi petak sisanya dengan bola biru. Kalimat penjumlahan hasil 10 muncul.",
+      "gambar": [
+        "Bingkai 10 berisi 8 bola merah dan 2 bola biru.",
+        "Dua tangan, 8 jari terbuka dan 2 jari tertutup."
+      ]
+    },
+    {
+      "id": "soal-cerita-penjumlahan",
+      "judul": "Soal cerita penjumlahan",
+      "penjelasan": [
+        "Ada 4 burung di pohon.",
+        "Datang lagi 2 burung.",
+        "Berapa jumlah semua burung?",
+        "Cari bilangan pentingnya: 4 dan 2.",
+        "Tulis 4 + 2 = 6.",
+        "Jawabnya: semuanya ada 6 burung.",
+        "Lalu cek lagi dengan menghitung gambarnya."
+      ],
+      "contoh": [
+        "Halim punya 3 pensil merah dan 4 pensil hijau. 3 + 4 = 7."
+      ],
+      "ideInteraksi": "Anak mengetuk bilangan penting di cerita sampai tersorot, menggambar titik sebagai sketsa, lalu menyusun kalimat penjumlahan dari kartu.",
+      "gambar": [
+        "Pohon dengan 4 burung hinggap dan 2 burung terbang mendekat."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat cerita penjumlahan dari benda di dapur, misalnya 3 sendok ditambah 2 sendok.",
+      "belum-konsisten": "Siapkan dua piring berisi biji-bijian. Minta anak menggabungkan isinya lalu menghitung semuanya.",
+      "perlu-didampingi": "Jumlahkan benda nyata bersama anak, satu per satu dengan jari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: cerita penjumlahan dan menulis kalimat penjumlahan (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menghitung hasil gabungan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada 4 mobil kuning dan 4 mobil merah. Semuanya berapa?",
+                "gambar": "Empat mobil mainan kuning dan empat mobil mainan merah.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Gabungkan mobilnya. Hitung semuanya.",
+                "alasan": "Empat ditambah empat hasilnya delapan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada 3 kue lapis dan 5 kue bolu. Semuanya berapa?",
+                "gambar": "Tiga kue lapis dan lima kue bolu kukus di piring.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Hitung kue lapis, lalu lanjutkan menghitung kue bolu.",
+                "alasan": "Tiga ditambah lima hasilnya delapan."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada 4 kelereng merah dan 5 kelereng biru. Semuanya berapa?",
+                "gambar": "Empat kelereng merah dan lima kelereng biru.",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "sembilan",
+                "petunjuk": "Gabungkan kelerengnya. Hitung satu per satu.",
+                "alasan": "Empat ditambah lima hasilnya sembilan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Memilih kalimat penjumlahan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada 4 anak bermain. Datang lagi 2 anak. Kalimatnya yang mana?",
+                "gambar": "Empat anak bermain lompat tali, dua anak datang.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "4 + 2 = 6"
+                  },
+                  {
+                    "id": "b",
+                    "label": "4 + 6 = 2"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 + 2 = 4"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Mula-mula ada berapa? Bertambah berapa?",
+                "alasan": "Mula-mula 4, bertambah 2, hasilnya 6."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 3 pensil merah dan 4 pensil biru. Kalimatnya yang mana?",
+                "gambar": "Tiga pensil merah dan empat pensil biru.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "3 + 3 = 6"
+                  },
+                  {
+                    "id": "b",
+                    "label": "3 + 4 = 7"
+                  },
+                  {
+                    "id": "c",
+                    "label": "4 + 4 = 8"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari banyak pensil merah dan pensil biru.",
+                "alasan": "Tiga pensil merah ditambah empat pensil biru hasilnya tujuh."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 ayam. Datang lagi 2 ayam. Kalimatnya yang mana?",
+                "gambar": "Lima ayam di halaman, dua ayam berjalan mendekat.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "5 + 5 = 10"
+                  },
+                  {
+                    "id": "b",
+                    "label": "2 + 3 = 5"
+                  },
+                  {
+                    "id": "c",
+                    "label": "5 + 2 = 7"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Mula-mula ada lima. Lalu datang dua.",
+                "alasan": "Lima ditambah dua hasilnya tujuh."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Membaca kalimat penjumlahan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 4 + 2 = 6?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Empat ditambah dua hasilnya enam"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Empat dua enam"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Enam ditambah dua"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Tanda + dibaca ditambah. Tanda = dibaca hasilnya.",
+                "alasan": "Kita membacanya: empat ditambah dua hasilnya enam."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 3 + 4 = 7?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tujuh ditambah tiga"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tiga ditambah empat hasilnya tujuh"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tiga empat tujuh"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Baca dari kiri. Tanda + dibaca ditambah.",
+                "alasan": "Kita membacanya: tiga ditambah empat hasilnya tujuh."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: strategi pasangan bilangan dan menghitung maju (TP 3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Penjumlahan dari pasangan bilangan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagiannya 3 dan 2. Gabungannya berapa?",
+                "gambar": "Model pasangan bilangan: bagian 3 apel merah dan 2 apel hijau, gabungan kosong.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Gabungkan kedua bagian.",
+                "alasan": "Tiga dan dua digabung menjadi lima. 3 + 2 = 5."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagiannya 4 dan 1. Gabungannya berapa?",
+                "gambar": "Model pasangan bilangan: bagian 4 kupu-kupu kuning dan 1 kupu-kupu merah.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Gabungkan kedua bagian.",
+                "alasan": "Empat dan satu digabung menjadi lima."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Gabungannya 8. Satu bagian 4. Bagian lainnya berapa?",
+                "gambar": "Model pasangan bilangan: gabungan 8, bagian 4 dan bagian kosong.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Empat ditambah berapa menjadi delapan?",
+                "alasan": "Empat dan empat menjadi delapan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Urutan bagian ditukar",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "3 + 2 = 5. Berapa 2 + 3?",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Bagiannya sama, hanya urutannya ditukar.",
+                "alasan": "Dua dan tiga tetap menjadi lima.",
+                "koreksi": {
+                  "enam": "Bagiannya sama dengan 3 + 2. Hasilnya juga sama."
+                }
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "4 + 1 = 5. Berapa 1 + 4?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Bagiannya sama, hanya urutannya ditukar.",
+                "alasan": "Satu dan empat tetap menjadi lima."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "5 + 2 = 7. Berapa 2 + 5?",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Bagiannya sama, hanya urutannya ditukar.",
+                "alasan": "Dua dan lima tetap menjadi tujuh."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menghitung maju di petak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Kelinci di angka 5. Melompat 3 langkah. Sampai di angka berapa?",
+                "gambar": "Petak bilangan 1 sampai 10, kelinci di angka 5.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Jangan hitung angka 5. Hitung lompatannya: enam, tujuh, ...",
+                "alasan": "Enam, tujuh, delapan. 5 + 3 = 8.",
+                "koreksi": {
+                  "tujuh": "Angka 5 jangan dihitung. Mulai dari enam."
+                }
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Kelinci di angka 1. Melompat 2 langkah. Sampai di angka berapa?",
+                "gambar": "Petak bilangan 1 sampai 10, kelinci di angka 1.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung lompatannya: dua, tiga.",
+                "alasan": "Dari satu melompat dua kali sampai di tiga. 1 + 2 = 3."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Kelinci di angka 4. Melompat 3 langkah. Sampai di angka berapa?",
+                "gambar": "Petak bilangan 1 sampai 10, kelinci di angka 4.",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Hitung lompatannya: lima, enam, ...",
+                "alasan": "Lima, enam, tujuh. 4 + 3 = 7."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Menjumlah dengan menghitung maju",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Berapa 3 + 2?",
+                "gambar": "Petak bilangan 1 sampai 10.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Mulai dari tiga. Hitung maju dua kali.",
+                "alasan": "Empat, lima. Jadi 3 + 2 = 5."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Berapa 5 + 2?",
+                "gambar": "Petak bilangan 1 sampai 10.",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Mulai dari lima. Hitung maju dua kali.",
+                "alasan": "Enam, tujuh. Jadi 5 + 2 = 7."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa 2 + 3?",
+                "gambar": "Petak bilangan 1 sampai 10.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Mulai dari dua. Hitung maju tiga kali.",
+                "alasan": "Tiga, empat, lima. Jadi 2 + 3 = 5."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: penjumlahan berulang (ganda) dan penjumlahan hasil 10 (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Penjumlahan berulang",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Sayap kepik berbintik 3 dan 3. Semuanya berapa?",
+                "gambar": "Kepik dengan 3 bintik di sayap kiri dan 3 bintik di sayap kanan.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Dua sayap sama banyak. Tiga ditambah tiga.",
+                "alasan": "Tiga ditambah tiga hasilnya enam."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa 4 + 4?",
+                "gambar": "Kepik dengan 4 bintik di tiap sayap.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Hitung maju empat kali dari empat.",
+                "alasan": "Empat ditambah empat hasilnya delapan."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa 5 + 5?",
+                "gambar": "Dua tangan terbuka.",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "sepuluh",
+                "petunjuk": "Ingat jari dua tangan.",
+                "alasan": "Lima jari dan lima jari menjadi sepuluh jari."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memakai penjumlahan berulang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "3 + 3 = 6. Berapa 3 + 4?",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Empat adalah tiga ditambah satu.",
+                "alasan": "Enam ditambah satu lagi menjadi tujuh."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "2 + 2 = 4. Berapa 2 + 3?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Tiga adalah dua ditambah satu.",
+                "alasan": "Empat ditambah satu lagi menjadi lima."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "4 + 4 = 8. Berapa 4 + 5?",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "sembilan",
+                "petunjuk": "Lima adalah empat ditambah satu.",
+                "alasan": "Delapan ditambah satu lagi menjadi sembilan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pasangan yang hasilnya 10",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada 8 bola merah di bingkai 10. Berapa bola biru supaya penuh?",
+                "gambar": "Bingkai 10 berisi 8 bola merah, 2 petak kosong.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Hitung petak yang masih kosong.",
+                "alasan": "Delapan dan dua menjadi sepuluh."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "7 + ... = 10. Berapa bilangan yang hilang?",
+                "gambar": "Bingkai 10 berisi 7 bola merah.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung maju dari tujuh sampai sepuluh.",
+                "alasan": "Delapan, sembilan, sepuluh. Tiga langkah. 7 + 3 = 10."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 jari terbuka. Berapa jari yang tertutup?",
+                "gambar": "Dua tangan, 6 jari terbuka dan 4 jari tertutup.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Semua jari dua tangan ada sepuluh.",
+                "alasan": "Enam dan empat menjadi sepuluh."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Mencocokkan pasangan hasil 10",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan supaya hasilnya 10.",
+                "pasangan": [
+                  {
+                    "kiri": "9",
+                    "kanan": "1"
+                  },
+                  {
+                    "kiri": "8",
+                    "kanan": "2"
+                  },
+                  {
+                    "kiri": "7",
+                    "kanan": "3"
+                  },
+                  {
+                    "kiri": "6",
+                    "kanan": "4"
+                  }
+                ],
+                "petunjuk": "Isi bingkai 10. Berapa petak yang masih kosong?",
+                "alasan": "9 dan 1, 8 dan 2, 7 dan 3, 6 dan 4. Semuanya sepuluh."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan supaya hasilnya 10.",
+                "pasangan": [
+                  {
+                    "kiri": "1",
+                    "kanan": "9"
+                  },
+                  {
+                    "kiri": "5",
+                    "kanan": "5"
+                  },
+                  {
+                    "kiri": "4",
+                    "kanan": "6"
+                  },
+                  {
+                    "kiri": "3",
+                    "kanan": "7"
+                  }
+                ],
+                "petunjuk": "Hitung maju dari bilangan kiri sampai sepuluh.",
+                "alasan": "1 dan 9, 5 dan 5, 4 dan 6, 3 dan 7. Semuanya sepuluh."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: soal cerita penjumlahan satu langkah (TP 2, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Soal cerita: berapa semuanya",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "cerita": "Halim mempunyai 3 pensil merah. Halim mempunyai 4 pensil hijau.",
+                "tanya": "Berapa jumlah semua pensil Halim?",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Cari bilangan pentingnya. Lalu jumlahkan.",
+                "alasan": "3 + 4 = 7. Halim memiliki 7 pensil."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "cerita": "Ada 5 siswa di dalam kelas. Datang lagi 3 siswa.",
+                "tanya": "Berapa jumlah semua siswa sekarang?",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Mula-mula 5. Datang lagi 3.",
+                "alasan": "5 + 3 = 8. Di kelas ada 8 siswa."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "cerita": "Ada 6 siswa di dalam kelas. Datang lagi 4 siswa.",
+                "tanya": "Berapa jumlah semua siswa sekarang?",
+                "pilihan": [
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "sepuluh",
+                "petunjuk": "Mula-mula 6. Datang lagi 4.",
+                "alasan": "6 + 4 = 10. Di kelas ada 10 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Soal cerita: memilih kalimat",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Ada 4 burung di pohon. Datang lagi 2 burung.",
+                "tanya": "Kalimat penjumlahan yang tepat yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "4 + 2 = 6"
+                  },
+                  {
+                    "id": "b",
+                    "label": "4 + 4 = 8"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 + 2 = 4"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ada berapa burung mula-mula? Berapa yang datang?",
+                "alasan": "Empat burung ditambah dua burung hasilnya enam."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "cerita": "Ada 3 sepeda. Ada 1 becak. Berapa semua kendaraan?",
+                "tanya": "Kalimat penjumlahan yang tepat yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "3 + 3 = 6"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1 + 1 = 2"
+                  },
+                  {
+                    "id": "c",
+                    "label": "3 + 1 = 4"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Hitung sepeda, lalu tambahkan becak.",
+                "alasan": "Tiga sepeda ditambah satu becak hasilnya empat kendaraan."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "cerita": "Ada 3 motor. Ada 2 mobil. Berapa semua kendaraan?",
+                "tanya": "Kalimat penjumlahan yang tepat yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "2 + 2 = 4"
+                  },
+                  {
+                    "id": "b",
+                    "label": "3 + 2 = 5"
+                  },
+                  {
+                    "id": "c",
+                    "label": "3 + 3 = 6"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Hitung motor, lalu tambahkan mobil.",
+                "alasan": "Tiga motor ditambah dua mobil hasilnya lima kendaraan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Soal cerita: menghitung roda",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "cerita": "Ada 3 sepeda dan 1 becak. Sepeda beroda 2. Becak beroda 3.",
+                "tanya": "Berapa jumlah semua rodanya?",
+                "gambar": "Tiga sepeda dan satu becak, roda terlihat jelas.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "sembilan",
+                "petunjuk": "Tiga sepeda punya 6 roda. Becak punya 3 roda.",
+                "alasan": "6 + 3 = 9. Semuanya ada 9 roda."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "cerita": "Ada 2 motor dan 2 sepeda. Motor dan sepeda beroda 2.",
+                "tanya": "Berapa jumlah semua rodanya?",
+                "gambar": "Dua motor dan dua sepeda, roda terlihat jelas.",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Dua motor punya 4 roda. Dua sepeda juga 4 roda.",
+                "alasan": "4 + 4 = 8. Semuanya ada 8 roda."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Menjumlahkan artinya menggabungkan bersama.",
+    "Tanda + dibaca ditambah. Tanda = dibaca hasilnya.",
+    "Kita bisa menjumlah dengan pasangan bilangan atau menghitung maju.",
+    "Penjumlahan berulang memakai dua bilangan yang sama.",
+    "Bingkai 10 membantu mencari pasangan yang hasilnya sepuluh."
+  ],
+  "ideGame": "Lompat Kelinci: anak membantu kelinci melompat di petak bilangan 1-10 di halaman sekolah. Tiap soal memberi tempat awal dan banyak lompatan; anak mengetuk untuk melompat dan memilih angka tempat kelinci mendarat. Tantangan akhir: isi bingkai 10 sampai penuh dengan bola dua warna."
+}

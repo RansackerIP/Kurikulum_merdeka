@@ -126,11 +126,11 @@ Status:
 | 1 | bahasa-indonesia | 6 | Temanku Berbeda | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 7 | Aku Ingin | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 8 | Di Sekitar Rumah | mentah | 2026-12-19 | – |
-| 1 | matematika | 1 | Ayo Membilang sampai dengan 10 | mentah | 2026-12-19 | – |
-| 1 | matematika | 2 | Penjumlahan sampai dengan 10 | mentah | 2026-12-19 | – |
-| 1 | matematika | 3 | Pengurangan sampai dengan 10 | mentah | 2026-12-19 | – |
-| 1 | matematika | 4 | Mengenal Bentuk | mentah | 2026-12-19 | – |
-| 1 | matematika | 5 | Ayo Membilang sampai dengan 20 | mentah | 2026-12-19 | – |
-| 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
-| 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
-| 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 1 | matematika | 1 | Ayo Membilang sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-01-ayo-membilang-sampai-dengan-10/` |
+| 1 | matematika | 2 | Penjumlahan sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-02-penjumlahan-sampai-dengan-10/` |
+| 1 | matematika | 3 | Pengurangan sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-03-pengurangan-sampai-dengan-10/` |
+| 1 | matematika | 4 | Mengenal Bentuk | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-04-mengenal-bentuk/` |
+| 1 | matematika | 5 | Ayo Membilang sampai dengan 20 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-05-ayo-membilang-sampai-dengan-20/` |
+| 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-06-penjumlahan-dan-pengurangan-sampai-dengan-20/` |
+| 1 | matematika | 7 | Mengukur Panjang Benda | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-07-mengukur-panjang-benda/` |
+| 1 | matematika | 8 | Mengenal Diagram | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-08-mengenal-diagram/` |

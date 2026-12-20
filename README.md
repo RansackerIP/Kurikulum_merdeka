@@ -63,7 +63,10 @@ Standar itu menolak kolom tambahan, jadi data buku yang tidak punya tempat di sa
 
 ```
 node skema/standar-clevora-v1/cek-materi.mjs konten/
+python3 skema/cek-bab.py konten/kelas-1/matematika/bab-01-ayo-membilang-sampai-dengan-10
 ```
+
+`skema/cek-bab.py` memeriksa berkas bab terhadap skema perluasan dan `rujukan.json` terhadap skemanya, plus aturan isi (kunci ada di pilihan, id unik, panjang kalimat kelas 1-3, kecocokan TP/materiId/varianId antara berkas bab dan rujukan.json). Butuh paket Python `jsonschema`.
 
 Berkas yang masih ada **galat** selain galat perluasan (lihat di bawah) belum boleh berstatus `review-guru`. Bentuk berkas juga divalidasi terhadap `skema/materi-bab.schema.json`.
 

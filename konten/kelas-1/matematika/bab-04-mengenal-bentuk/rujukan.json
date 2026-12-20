@@ -1,0 +1,509 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-1-4",
+  "fase": "A",
+  "elemen": [
+    "Geometri"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-1-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-566-x",
+      "file": "sumber/kelas-1/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-877-8",
+      "file": "sumber/kelas-1/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik dapat mengenal berbagai bangun datar (segitiga, segiempat, lingkaran). Mereka dapat menyusun (komposisi) dan mengurai (dekomposisi) suatu bangun datar (segitiga, segiempat, dan segibanyak).",
+      "elemen": "Geometri",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "mendeskripsikan benda berdasarkan bentuknya;",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ]
+      }
+    },
+    {
+      "teks": "mengenal bentuk dasar, yaitu segitiga, segi empat, dan bentuk lengkung;",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ]
+      }
+    },
+    {
+      "teks": "memberi nama bentuk dasar, yaitu segitiga, segi empat, dan bentuk lengkung;",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ]
+      }
+    },
+    {
+      "teks": "mengelompokkan benda berdasarkan bentuk, warna, dan ukurannya;",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ]
+      }
+    },
+    {
+      "teks": "menyusun bentuk bangun;",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ]
+      }
+    },
+    {
+      "teks": "mengurai bentuk bangun.",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Mendeskripsikan Benda Berdasarkan Bentuk",
+      "pembagian": "buku",
+      "materiId": [
+        "tiga-bentuk-dasar",
+        "bentuk-di-sekitar",
+        "kue-tradisional"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2,
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "112-116"
+        ],
+        "bukuSiswa": [
+          "117-126"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Mengelompokkan Benda",
+      "pembagian": "buku",
+      "materiId": [
+        "kelompok-bentuk-warna",
+        "kelompok-ukuran"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "116-119"
+        ],
+        "bukuSiswa": [
+          "127-133"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Menyusun dan Mengurai Bentuk Bangun",
+      "pembagian": "buku",
+      "materiId": [
+        "menyusun-bentuk",
+        "mengurai-bentuk"
+      ],
+      "tujuanPembelajaran": [
+        5,
+        6
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "120-122"
+        ],
+        "bukuSiswa": [
+          "134-139"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-120",
+          "123"
+        ]
+      },
+      "catatan": "Dari pengenalan bentuk dan Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-120",
+          "123"
+        ]
+      },
+      "catatan": "Dari pengenalan bentuk dan Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-120",
+          "123"
+        ]
+      },
+      "catatan": "Dari pengenalan bentuk dan Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "120",
+          "124"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 4 (lingkari bentuk bangun yang benar)."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "120",
+          "124"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 4 (lingkari bentuk bangun yang benar)."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "120",
+          "124"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 4 (lingkari bentuk bangun yang benar)."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-119",
+          "125"
+        ]
+      },
+      "catatan": "Dari contoh benda (jam dinding, pintu, risol) dan Ayo Berlatih no. 5."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-119",
+          "125"
+        ]
+      },
+      "catatan": "Dari contoh benda (jam dinding, pintu, risol) dan Ayo Berlatih no. 5."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-119",
+          "125"
+        ]
+      },
+      "catatan": "Dari contoh benda (jam dinding, pintu, risol) dan Ayo Berlatih no. 5."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-119",
+          "122"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1 (pasangkan yang bentuknya sama)."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-119",
+          "122"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1 (pasangkan yang bentuknya sama)."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "131"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1a."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "131"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1a."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "128",
+          "132"
+        ]
+      },
+      "catatan": "Dari pengelompokan warna kue dan Ayo Berlatih no. 1b."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "128",
+          "132"
+        ]
+      },
+      "catatan": "Dari pengelompokan warna kue dan Ayo Berlatih no. 1b."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "129",
+          "131"
+        ]
+      },
+      "catatan": "Dari Ayo Mencoba buah besar-kecil."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "129",
+          "131"
+        ]
+      },
+      "catatan": "Dari Ayo Mencoba buah besar-kecil."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (paling besar, paling kecil)."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (paling besar, paling kecil)."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (paling besar, paling kecil)."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "134-135"
+        ]
+      },
+      "catatan": "Dari gabungan dua segitiga sama besar."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "134-135"
+        ]
+      },
+      "catatan": "Dari gabungan dua segitiga sama besar."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "135",
+          "137"
+        ]
+      },
+      "catatan": "Dari Membentuk Bangun Datar dan Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "135",
+          "137"
+        ]
+      },
+      "catatan": "Dari Membentuk Bangun Datar dan Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "136",
+          "138"
+        ]
+      },
+      "catatan": "Dari kereta (Ayo Mencoba) dan Ayo Berlatih no. 2 (anjing)."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "136",
+          "138"
+        ]
+      },
+      "catatan": "Dari kereta (Ayo Mencoba) dan Ayo Berlatih no. 2 (anjing)."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "136",
+          "138"
+        ]
+      },
+      "catatan": "Dari kereta (Ayo Mencoba) dan Ayo Berlatih no. 2 (anjing)."
+    }
+  ],
+  "alatBantu": [
+    "alat-bentuk-dasar"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 7 bagian)",
+      "keterangan": "Subbab A-C dari buku; pemecahan menjadi 7 bagian usulan penyusun mengikuti urutan Buku Siswa."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun dari kegiatan piknik, kotak benda, dan kereta di buku."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan varian disusun penyusun dari Ayo Berlatih; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari F Interaksi Guru dengan Orang Tua/Wali (BG hlm. 122) dan Remedial (BG hlm. 126)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun. segitiga-harus-tegak dan segi-empat-harus-sama-sisi diturunkan dari contoh bentuk beragam di BS hlm. 120 dan catatan BG hlm. 113; lainnya usulan."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-1-1 (membilang) dipakai di subbab C untuk menghitung banyak bentuk; buku tidak menyebut prasyarat bab secara eksplisit.",
+    "Elemen Geometri. CP kelas I Geometri (BG hlm. 5) menyebut 'lingkaran', sedangkan buku memakai istilah 'bentuk lengkung' untuk kelas I. App mengikuti istilah buku.",
+    "Bab ini mengandalkan gambar. Hampir semua soal memakai pilihan bergambar (perluasan); app perlu mendukung pilihan bergambar sebelum bab ini bisa dipakai.",
+    "Kunci p3-c memakai hitungan Buku Guru: kereta 5 segi empat, 1 segitiga, 5 bentuk lengkung (BG hlm. 121); anjing 8 segi empat, 1 segitiga, 5 bentuk lengkung (BG hlm. 122). Ilustrasi app harus memakai jumlah yang sama persis.",
+    "Ayo Bermain membuat bentuk dengan tangan dan lidi/sedotan, serta proyek menggunting-menyusun bentuk (BS hlm. 125, 139, 143) belum menjadi soal app.",
+    "Varian p3-b (potongan yang hilang) adalah adaptasi bebas dari soal 'lingkari pasangannya' (BS hlm. 137); mohon dicek kesesuaiannya.",
+    "Foto kue tradisional di buku bersumber dari pihak ketiga (sajiansedap.grid.id, Pixabay); tim kreatif perlu membuat ilustrasi sendiri, bukan menyalin foto."
+  ]
+}
