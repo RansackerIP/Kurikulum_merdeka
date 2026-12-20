@@ -1,0 +1,1142 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-6",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 6,
+    "judul": "Energi, sang Pemberi Kekuatan",
+    "konsep": "pengertian energi sebagai tenaga yang membuat benda bergerak, berbunyi, atau menyala; enam bentuk energi (gerak, cahaya, panas, bunyi, listrik, kimia) dan cirinya; satu benda dapat memiliki lebih dari satu bentuk energi; energi dalam kegiatan budaya; sumber energi (matahari, makanan dan minuman, bahan bakar, angin, air, baterai, panas bumi) dan manfaatnya; hubungan sumber energi dengan bentuk energi; aktivitas yang terhenti bila sumber energi tidak ada",
+    "tujuan": [
+      "Peserta didik dapat menelusuri bentuk dan sumber energi di sekitarnya."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 167-196; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 115-144.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 6.1 hlm. 168 (TP 3.9). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "energi",
+      "arti": "Tenaga yang membuat benda bergerak, berbunyi, atau menyala."
+    },
+    {
+      "kata": "bentuk energi",
+      "arti": "Wujud energi, misalnya gerak, cahaya, panas, bunyi, listrik, kimia."
+    },
+    {
+      "kata": "energi kinetik",
+      "arti": "Nama lain energi gerak, ada saat benda bergerak."
+    },
+    {
+      "kata": "energi kimia",
+      "arti": "Energi yang tersimpan di makanan, baterai, atau bahan bakar."
+    },
+    {
+      "kata": "sumber energi",
+      "arti": "Benda atau alam asal energi, misalnya matahari atau baterai."
+    },
+    {
+      "kata": "bahan bakar",
+      "arti": "Kayu bakar, minyak tanah, gas elpiji, bensin, dan batu bara."
+    },
+    {
+      "kata": "panel surya",
+      "arti": "Alat yang mengubah sinar matahari menjadi listrik."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "energi-harus-terlihat",
+      "anggapan": "Energi hanya ada kalau terlihat, misalnya lampu menyala.",
+      "pelurusan": "Energi bunyi dari alat musik dan energi kimia dari makanan juga energi."
+    },
+    {
+      "id": "satu-indra",
+      "anggapan": "Ciri energi hanya bisa dirasakan dengan satu indra.",
+      "pelurusan": "Cahaya matahari bisa dilihat dan juga terasa panas."
+    },
+    {
+      "id": "panas-sama-cahaya",
+      "anggapan": "Energi panas dan energi cahaya itu sama.",
+      "pelurusan": "Panas terasa hangat. Cahaya membuat terang. Matahari menghasilkan keduanya."
+    },
+    {
+      "id": "sumber-sama-bentuk",
+      "anggapan": "Sumber energi sama dengan bentuk energi.",
+      "pelurusan": "Sumber adalah asalnya, misalnya baterai. Bentuk adalah wujudnya, misalnya listrik."
+    },
+    {
+      "id": "satu-sumber-satu-bentuk",
+      "anggapan": "Satu sumber energi hanya menghasilkan satu bentuk energi.",
+      "pelurusan": "Api menghasilkan panas dan cahaya sekaligus."
+    }
+  ],
+  "materi": [
+    {
+      "id": "apa-itu-energi",
+      "judul": "Apa itu energi?",
+      "penjelasan": [
+        "Banu lelah setelah bermain bola.",
+        "Mobil mainan Ian berhenti karena baterainya habis.",
+        "Manusia dan benda sama-sama butuh tenaga.",
+        "Dalam sains, tenaga ini disebut energi.",
+        "Energi membuat benda bergerak, berbunyi, atau menyala.",
+        "Saat listrik padam, lampu dan kipas tidak bisa menyala."
+      ],
+      "contoh": [
+        "Layang-layang terbang, gasing berputar, peluit berbunyi."
+      ],
+      "ideInteraksi": "Taman bermain di layar. Anak mengetuk ayunan, perosotan, dan gasing, lalu melihat benda itu bergerak.",
+      "gambar": [
+        "Taman bermain dengan ayunan, perosotan, dan jungkat-jungkit."
+      ]
+    },
+    {
+      "id": "energi-gerak-cahaya",
+      "judul": "Energi gerak dan energi cahaya",
+      "penjelasan": [
+        "Energi gerak ada saat benda bergerak atau berpindah.",
+        "Energi gerak disebut juga energi kinetik.",
+        "Makin cepat geraknya, makin besar energinya.",
+        "Energi cahaya dipancarkan oleh sumber cahaya.",
+        "Cahaya membuat kita bisa melihat.",
+        "Cahaya bisa terang, redup, atau berwarna-warni."
+      ],
+      "contoh": [
+        "Bola menggelinding, pintu terbuka, kipas angin berputar.",
+        "Matahari dan senter memancarkan cahaya."
+      ],
+      "ideInteraksi": "Anak menggeser bola makin cepat; garis energi geraknya ikut memanjang. Lalu anak menyalakan senter di ruang gelap.",
+      "gambar": [
+        "Bola menggelinding, kipas angin, blender.",
+        "Matahari dan senter menyala."
+      ]
+    },
+    {
+      "id": "energi-panas-bunyi",
+      "judul": "Energi panas dan energi bunyi",
+      "penjelasan": [
+        "Energi panas membuat suhu benda naik.",
+        "Panas bisa dirasakan oleh kulit.",
+        "Panas dipakai untuk memasak dan mengeringkan pakaian.",
+        "Energi bunyi muncul saat benda bergetar.",
+        "Getaran merambat lewat udara sampai ke telinga.",
+        "Pegang lehermu saat bicara, terasa getarannya."
+      ],
+      "contoh": [
+        "Api unggun dan penanak nasi menghasilkan panas.",
+        "Drum dan gendang menghasilkan bunyi."
+      ],
+      "ideInteraksi": "Anak memukul gendang di layar; gelombang getaran merambat ke telinga tokoh.",
+      "gambar": [
+        "Api unggun dan penanak nasi.",
+        "Anak memukul gendang; garis getaran menuju telinga."
+      ]
+    },
+    {
+      "id": "energi-listrik-kimia",
+      "judul": "Energi listrik dan energi kimia",
+      "penjelasan": [
+        "Energi listrik mengalir melalui kabel.",
+        "Listrik menyalakan lampu, televisi, dan bel sekolah.",
+        "Listrik juga menggerakkan mesin dan menghasilkan panas.",
+        "Energi kimia tersimpan di makanan, baterai, dan bahan bakar.",
+        "Setelah makan nasi, tubuh terasa bertenaga lagi.",
+        "Baterai membuat mainan bisa berjalan."
+      ],
+      "contoh": [
+        "Tanpa listrik, lampu mati dan kipas berhenti."
+      ],
+      "ideInteraksi": "Anak menyambungkan kabel ke lampu dan televisi; lalu memberi makan tokoh yang lelah sampai bertenaga.",
+      "gambar": [
+        "Lampu dan televisi menyala.",
+        "Sepiring nasi dan lauk; baterai di mobil mainan."
+      ]
+    },
+    {
+      "id": "energi-lebih-dari-satu",
+      "judul": "Satu benda, banyak energi",
+      "penjelasan": [
+        "Satu benda bisa punya lebih dari satu bentuk energi.",
+        "Kipas angin memakai listrik untuk berputar.",
+        "Kipas angin bergerak dan juga mengeluarkan bunyi.",
+        "Tarian dan permainan tradisional juga menunjukkan energi.",
+        "Masih ada energi lain: elastis, gravitasi, dan nuklir.",
+        "Karet gelang yang ditarik menyimpan energi elastis."
+      ],
+      "contoh": [
+        "Reog Ponorogo: energi gerak dan energi bunyi.",
+        "Air di bendungan punya energi gravitasi."
+      ],
+      "ideInteraksi": "Detektif Energi: anak menyeret kartu benda ke enam kotak bentuk energi. Satu kartu boleh masuk lebih dari satu kotak.",
+      "gambar": [
+        "Kipas angin berputar dengan simbol gerak, listrik, dan bunyi.",
+        "Tari reog Ponorogo, rangku alu, lompat batu Nias.",
+        "Ketapel dan bendungan."
+      ]
+    },
+    {
+      "id": "sumber-energi",
+      "judul": "Sumber energi",
+      "penjelasan": [
+        "Benda yang menyimpan energi disebut sumber energi.",
+        "Baterai menyimpan energi untuk senter dan jam.",
+        "Gas menyimpan energi untuk kompor.",
+        "Matahari adalah sumber energi terbesar di Bumi.",
+        "Matahari memberi cahaya dan panas.",
+        "Makanan dan minuman memberi energi makhluk hidup.",
+        "Sumber adalah asal energi, bentuk adalah wujudnya."
+      ],
+      "contoh": [
+        "Panel surya mengubah sinar matahari menjadi listrik."
+      ],
+      "ideInteraksi": "Dara membeli baterai senter, Aga membeli gas. Anak memasang baterai dan gas ke alat yang tepat.",
+      "gambar": [
+        "Dara dan Aga di warung membeli baterai dan gas.",
+        "Panel surya di atap; buah dan sayur."
+      ]
+    },
+    {
+      "id": "bahan-bakar-baterai",
+      "judul": "Bahan bakar dan baterai",
+      "penjelasan": [
+        "Kayu bakar, minyak tanah, gas, bensin, dan batu bara adalah bahan bakar.",
+        "Bahan bakar mengandung energi kimia.",
+        "Saat dibakar, energinya berubah menjadi panas.",
+        "Panas dipakai untuk memasak dan menjalankan mesin.",
+        "Baterai memberi energi listrik untuk senter dan ponsel.",
+        "Energi baterai bisa habis, lalu diganti atau diisi ulang."
+      ],
+      "contoh": [
+        "Kompor memakai gas elpiji. Sepeda motor memakai bensin."
+      ],
+      "ideInteraksi": "Anak memilih bahan bakar untuk kompor dan sepeda motor, lalu mengganti baterai senter yang redup.",
+      "gambar": [
+        "Tabung gas elpiji, bensin, kayu bakar.",
+        "Berbagai jenis baterai."
+      ]
+    },
+    {
+      "id": "angin-air-panas-bumi",
+      "judul": "Angin, air, dan panas bumi",
+      "penjelasan": [
+        "Angin adalah udara yang bergerak.",
+        "Angin menerbangkan layang-layang dan menggerakkan kapal layar.",
+        "Air yang mengalir punya energi gerak.",
+        "Air dapat memutar turbin untuk membuat listrik (PLTA).",
+        "Panas dari dalam bumi juga diubah menjadi listrik (PLTP).",
+        "Tanpa sumber energi, banyak kegiatan kita terhenti."
+      ],
+      "contoh": [
+        "Kincir angin di Sidrap menghasilkan listrik.",
+        "Mobil mainan bergerak karena angin dari balon."
+      ],
+      "ideInteraksi": "Anak meniup kincir angin di layar; makin kencang tiupan, makin cepat putaran dan lampu makin terang.",
+      "gambar": [
+        "Layang-layang, kapal layar, kincir angin.",
+        "Air terjun dan bendungan PLTA.",
+        "Uap panas di kawah gunung."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak berburu energi di rumah: sebutkan bentuk energi dan sumbernya pada kompor, lampu, dan kipas.",
+      "belum-konsisten": "Buat Jurnal Energi sehari bersama anak. Tanyakan: bergerak, berbunyi, menyala, atau terasa panas?",
+      "perlu-didampingi": "Tunjukkan satu alat sederhana seperti senter: baterai sumbernya, cahaya bentuknya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: pengertian energi, bentuk energi dan cirinya (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Apa itu energi",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mobil mainan Ian berhenti. Apa sebabnya?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Warnanya pudar"
+                  },
+                  {
+                    "id": "baterai",
+                    "label": "Baterainya habis"
+                  },
+                  {
+                    "id": "kecil",
+                    "label": "Mobilnya terlalu kecil"
+                  }
+                ],
+                "kunci": "baterai",
+                "petunjuk": "Ingat cerita Ian di taman.",
+                "alasan": "Mainan berhenti karena energi dari baterainya habis."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang membuat benda bergerak, berbunyi, atau menyala?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  },
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk benda"
+                  },
+                  {
+                    "id": "energi",
+                    "label": "Energi"
+                  }
+                ],
+                "kunci": "energi",
+                "petunjuk": "Dalam sains, tenaga ini punya nama khusus.",
+                "alasan": "Energi adalah tenaga yang membuat benda bergerak, berbunyi, atau menyala."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Saat listrik padam, apa yang tidak bisa menyala?",
+                "pilihan": [
+                  {
+                    "id": "kipas",
+                    "label": "Kipas angin"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil"
+                  },
+                  {
+                    "id": "sapu",
+                    "label": "Sapu"
+                  }
+                ],
+                "kunci": "kipas",
+                "petunjuk": "Cari benda yang memakai listrik.",
+                "alasan": "Kipas angin butuh energi listrik untuk berputar."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Ciri bentuk energi",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bunyi muncul saat benda melakukan apa?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  },
+                  {
+                    "id": "getar",
+                    "label": "Bergetar"
+                  },
+                  {
+                    "id": "basah",
+                    "label": "Menjadi basah"
+                  }
+                ],
+                "kunci": "getar",
+                "petunjuk": "Pegang lehermu saat berbicara.",
+                "alasan": "Energi bunyi dihasilkan saat benda bergetar."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Energi apa yang membuat suhu benda naik?",
+                "pilihan": [
+                  {
+                    "id": "bunyi",
+                    "label": "Energi bunyi"
+                  },
+                  {
+                    "id": "gerak",
+                    "label": "Energi gerak"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Energi panas"
+                  }
+                ],
+                "kunci": "panas",
+                "petunjuk": "Kulit kita bisa merasakannya.",
+                "alasan": "Energi panas membuat suhu benda naik dan terasa hangat."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Energi gerak disebut juga energi apa?",
+                "pilihan": [
+                  {
+                    "id": "kimia",
+                    "label": "Energi kimia"
+                  },
+                  {
+                    "id": "kinetik",
+                    "label": "Energi kinetik"
+                  },
+                  {
+                    "id": "cahaya",
+                    "label": "Energi cahaya"
+                  }
+                ],
+                "kunci": "kinetik",
+                "petunjuk": "Namanya ada di kata kunci bab.",
+                "alasan": "Energi gerak disebut juga energi kinetik."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Benda dan bentuk energinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan energi yang dihasilkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Senter",
+                    "kanan": "energi cahaya"
+                  },
+                  {
+                    "kiri": "Gendang",
+                    "kanan": "energi bunyi"
+                  },
+                  {
+                    "kiri": "Api unggun",
+                    "kanan": "energi panas"
+                  }
+                ],
+                "petunjuk": "Apa yang kamu lihat, dengar, atau rasakan?",
+                "alasan": "Senter memberi cahaya, gendang bunyi, api unggun panas."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan energi yang tersimpan atau dihasilkan.",
+                "pasangan": [
+                  {
+                    "kiri": "Bola menggelinding",
+                    "kanan": "energi gerak"
+                  },
+                  {
+                    "kiri": "Nasi",
+                    "kanan": "energi kimia"
+                  },
+                  {
+                    "kiri": "Televisi",
+                    "kanan": "energi listrik"
+                  }
+                ],
+                "petunjuk": "Ingat enam bentuk energi.",
+                "alasan": "Bola bergerak, nasi menyimpan energi kimia, televisi memakai listrik."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: mengelompokkan benda dan aktivitas, satu benda banyak energi, energi dalam budaya (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Detektif Energi",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Layang-layang terbang tinggi. Energi apa yang terlihat?",
+                "pilihan": [
+                  {
+                    "id": "bunyi",
+                    "label": "Energi bunyi"
+                  },
+                  {
+                    "id": "kimia",
+                    "label": "Energi kimia"
+                  },
+                  {
+                    "id": "gerak",
+                    "label": "Energi gerak"
+                  }
+                ],
+                "kunci": "gerak",
+                "petunjuk": "Layang-layang berpindah tempat.",
+                "alasan": "Layang-layang bergerak, jadi menunjukkan energi gerak."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Peluit ditiup dengan nyaring. Energi apa yang muncul?",
+                "pilihan": [
+                  {
+                    "id": "cahaya",
+                    "label": "Energi cahaya"
+                  },
+                  {
+                    "id": "bunyi",
+                    "label": "Energi bunyi"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Energi panas"
+                  }
+                ],
+                "kunci": "bunyi",
+                "petunjuk": "Telingamu bisa mendengarnya.",
+                "alasan": "Peluit menghasilkan energi bunyi."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kamu sarapan agar kuat bergerak. Energi apa itu?",
+                "pilihan": [
+                  {
+                    "id": "listrik",
+                    "label": "Energi listrik"
+                  },
+                  {
+                    "id": "cahaya",
+                    "label": "Energi cahaya"
+                  },
+                  {
+                    "id": "kimia",
+                    "label": "Energi kimia"
+                  }
+                ],
+                "kunci": "kimia",
+                "petunjuk": "Lihat contoh di Jurnal Energi.",
+                "alasan": "Makanan menyimpan energi kimia yang memberi tenaga."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Lebih dari satu energi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kipas angin menyala. Energi apa saja yang ada?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "Listrik, gerak, dan bunyi"
+                  },
+                  {
+                    "id": "cahaya",
+                    "label": "Hanya cahaya"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Hanya panas"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Kipas berputar dan juga berbunyi.",
+                "alasan": "Kipas memakai listrik, bergerak, dan mengeluarkan bunyi."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Sinar matahari bisa dirasakan dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "lihat",
+                    "label": "Hanya dilihat"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dilihat dan terasa panas"
+                  },
+                  {
+                    "id": "dengar",
+                    "label": "Hanya didengar"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Cahaya matahari terang dan juga hangat.",
+                "alasan": "Cahaya matahari bisa dilihat dan terasa panas di kulit."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Energi dalam budaya",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Tari reog Ponorogo menunjukkan energi apa?",
+                "pilihan": [
+                  {
+                    "id": "listrik",
+                    "label": "Listrik saja"
+                  },
+                  {
+                    "id": "gerak-bunyi",
+                    "label": "Gerak dan bunyi"
+                  },
+                  {
+                    "id": "kimia",
+                    "label": "Kimia saja"
+                  }
+                ],
+                "kunci": "gerak-bunyi",
+                "petunjuk": "Penari bergerak, musik pengiring berbunyi.",
+                "alasan": "Reog menunjukkan energi gerak dan energi bunyi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Obor dalam upacara adat menghasilkan energi apa?",
+                "pilihan": [
+                  {
+                    "id": "bunyi",
+                    "label": "Energi bunyi"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Energi panas"
+                  },
+                  {
+                    "id": "listrik",
+                    "label": "Energi listrik"
+                  }
+                ],
+                "kunci": "panas",
+                "petunjuk": "Api terasa hangat bila didekati.",
+                "alasan": "Api obor menghasilkan energi panas (dan cahaya)."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Roket botol",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat roket botol.",
+                "butir": [
+                  "Isi botol dengan cuka",
+                  "Taruh soda kue di tutup",
+                  "Pasang tutup botol perlahan",
+                  "Balikkan botol di tanah lapang"
+                ],
+                "petunjuk": "Cuka masuk botol lebih dulu.",
+                "alasan": "Isi cuka, siapkan soda kue di tutup, pasang tutup, lalu balikkan botol."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kejadian pada mainan mobil Ian.",
+                "butir": [
+                  "Mobil berjalan dengan baterai",
+                  "Baterai makin lemah",
+                  "Mobil berhenti bergerak"
+                ],
+                "petunjuk": "Mulai saat mobil masih berjalan.",
+                "alasan": "Energi baterai terpakai sampai habis, lalu mobil berhenti."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: pengertian sumber energi, matahari, makanan, bahan bakar, baterai, dan hubungan sumber dengan bentuk energi (TP 1).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Sumber atau bentuk",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda yang menyimpan energi disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk energi"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "Alat musik"
+                  },
+                  {
+                    "id": "sumber",
+                    "label": "Sumber energi"
+                  }
+                ],
+                "kunci": "sumber",
+                "petunjuk": "Baterai dan gas termasuk di sini.",
+                "alasan": "Benda yang menyimpan energi disebut sumber energi."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang merupakan sumber energi?",
+                "pilihan": [
+                  {
+                    "id": "cahaya",
+                    "label": "Cahaya"
+                  },
+                  {
+                    "id": "baterai",
+                    "label": "Baterai"
+                  },
+                  {
+                    "id": "bunyi",
+                    "label": "Bunyi"
+                  }
+                ],
+                "kunci": "baterai",
+                "petunjuk": "Sumber adalah asal energi.",
+                "alasan": "Baterai adalah sumber; cahaya dan bunyi adalah bentuk energi."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Matahari dan makanan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa sumber energi terbesar di Bumi?",
+                "pilihan": [
+                  {
+                    "id": "bulan",
+                    "label": "Bulan"
+                  },
+                  {
+                    "id": "matahari",
+                    "label": "Matahari"
+                  },
+                  {
+                    "id": "lampu",
+                    "label": "Lampu"
+                  }
+                ],
+                "kunci": "matahari",
+                "petunjuk": "Ia memberi cahaya dan panas setiap hari.",
+                "alasan": "Matahari adalah sumber energi terbesar di Bumi."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang mengubah sinar matahari menjadi listrik?",
+                "pilihan": [
+                  {
+                    "id": "kompor",
+                    "label": "Kompor"
+                  },
+                  {
+                    "id": "panel",
+                    "label": "Panel surya"
+                  },
+                  {
+                    "id": "kipas",
+                    "label": "Kipas angin"
+                  }
+                ],
+                "kunci": "panel",
+                "petunjuk": "Alat ini biasanya dipasang di atap.",
+                "alasan": "Panel surya mengubah sinar matahari menjadi energi listrik."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Dari mana makhluk hidup mendapat energi untuk bergerak?",
+                "pilihan": [
+                  {
+                    "id": "baju",
+                    "label": "Pakaian"
+                  },
+                  {
+                    "id": "gawai",
+                    "label": "Bermain gawai"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Makanan dan minuman"
+                  }
+                ],
+                "kunci": "makan",
+                "petunjuk": "Setelah berolahraga, kita merasa lapar.",
+                "alasan": "Tubuh mengubah zat gizi makanan dan minuman menjadi energi."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Sumber dan bentuknya",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sumber energi dengan energi yang dihasilkan.",
+                "pasangan": [
+                  {
+                    "kiri": "Matahari",
+                    "kanan": "cahaya dan panas"
+                  },
+                  {
+                    "kiri": "Baterai senter",
+                    "kanan": "listrik lalu cahaya"
+                  },
+                  {
+                    "kiri": "Angin",
+                    "kanan": "gerak"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa yang terjadi bila sumber itu bekerja.",
+                "alasan": "Matahari memberi cahaya dan panas, baterai listrik, angin gerak."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan sumber energinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kompor",
+                    "kanan": "gas elpiji"
+                  },
+                  {
+                    "kiri": "Senter",
+                    "kanan": "baterai"
+                  },
+                  {
+                    "kiri": "Sepeda motor",
+                    "kanan": "bensin"
+                  }
+                ],
+                "petunjuk": "Apa yang dibeli supaya alat bisa dipakai lagi?",
+                "alasan": "Kompor memakai gas, senter baterai, sepeda motor bensin."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Satu sumber banyak bentuk",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Api menghasilkan energi apa saja?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "Panas dan cahaya"
+                  },
+                  {
+                    "id": "bunyi",
+                    "label": "Hanya bunyi"
+                  },
+                  {
+                    "id": "listrik",
+                    "label": "Hanya listrik"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Api terasa hangat dan juga terang.",
+                "alasan": "Satu sumber, misalnya api, bisa menghasilkan panas dan cahaya."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Bahan bakar yang dibakar berubah menjadi energi apa?",
+                "pilihan": [
+                  {
+                    "id": "bunyi",
+                    "label": "Energi bunyi"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Energi panas"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  }
+                ],
+                "kunci": "panas",
+                "petunjuk": "Panasnya dipakai untuk memasak.",
+                "alasan": "Energi kimia bahan bakar berubah menjadi panas saat dibakar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: angin, air, panas bumi, kehidupan tanpa energi, kincir angin, dan Uji Kompetensi (TP 1).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Mobil mainan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mobil tenaga balon bergerak karena apa?",
+                "pilihan": [
+                  {
+                    "id": "baterai",
+                    "label": "Baterai"
+                  },
+                  {
+                    "id": "bensin",
+                    "label": "Bensin"
+                  },
+                  {
+                    "id": "angin",
+                    "label": "Angin dari balon"
+                  }
+                ],
+                "kunci": "angin",
+                "petunjuk": "Udara keluar dari balon dan mendorong mobil.",
+                "alasan": "Mobil tenaga angin bergerak karena angin yang ditiupkan pada balon."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mobil tenaga karet bergerak karena apa?",
+                "pilihan": [
+                  {
+                    "id": "matahari",
+                    "label": "Sinar matahari"
+                  },
+                  {
+                    "id": "karet",
+                    "label": "Lontaran karet"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Gas elpiji"
+                  }
+                ],
+                "kunci": "karet",
+                "petunjuk": "Karet ditarik lalu dilepaskan.",
+                "alasan": "Mobil tenaga karet bergerak karena terdorong lontaran karet."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Angin, air, panas bumi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang memutar turbin di PLTA?",
+                "pilihan": [
+                  {
+                    "id": "asap",
+                    "label": "Asap"
+                  },
+                  {
+                    "id": "api",
+                    "label": "Api unggun"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air yang mengalir"
+                  }
+                ],
+                "kunci": "air",
+                "petunjuk": "PLTA ada di dekat bendungan atau air terjun.",
+                "alasan": "Air yang mengalir punya energi gerak untuk memutar turbin."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Angin dipakai untuk membuat listrik dengan alat apa?",
+                "pilihan": [
+                  {
+                    "id": "kincir",
+                    "label": "Kincir angin"
+                  },
+                  {
+                    "id": "senter",
+                    "label": "Senter"
+                  },
+                  {
+                    "id": "kompor",
+                    "label": "Kompor"
+                  }
+                ],
+                "kunci": "kincir",
+                "petunjuk": "Lihat gambar PLTB Sidrap.",
+                "alasan": "Kincir angin mengubah angin menjadi listrik."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Uap panas di kawah gunung adalah energi apa?",
+                "pilihan": [
+                  {
+                    "id": "angin",
+                    "label": "Angin"
+                  },
+                  {
+                    "id": "bumi",
+                    "label": "Panas bumi"
+                  },
+                  {
+                    "id": "baterai",
+                    "label": "Baterai"
+                  }
+                ],
+                "kunci": "bumi",
+                "petunjuk": "Panas itu datang dari dalam bumi.",
+                "alasan": "Uap panas dari kawah adalah energi panas bumi."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Tanpa energi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Senter Dara tidak menyala. Apa yang perlu dibeli?",
+                "pilihan": [
+                  {
+                    "id": "gas",
+                    "label": "Gas"
+                  },
+                  {
+                    "id": "bensin",
+                    "label": "Bensin"
+                  },
+                  {
+                    "id": "baterai",
+                    "label": "Baterai"
+                  }
+                ],
+                "kunci": "baterai",
+                "petunjuk": "Senter memakai energi dari benda kecil ini.",
+                "alasan": "Senter butuh baterai baru supaya menyala lagi."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Gas kompor habis. Kegiatan apa yang terhenti?",
+                "pilihan": [
+                  {
+                    "id": "baca",
+                    "label": "Membaca buku"
+                  },
+                  {
+                    "id": "masak",
+                    "label": "Memasak"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari"
+                  }
+                ],
+                "kunci": "masak",
+                "petunjuk": "Kompor dipakai di dapur.",
+                "alasan": "Tanpa gas, kompor tidak menyala dan ibu tidak bisa memasak."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Uji Kompetensi",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Pakaian dijemur cepat kering. Sumber energinya apa?",
+                "pilihan": [
+                  {
+                    "id": "baterai",
+                    "label": "Baterai"
+                  },
+                  {
+                    "id": "bensin",
+                    "label": "Bensin"
+                  },
+                  {
+                    "id": "matahari",
+                    "label": "Matahari"
+                  }
+                ],
+                "kunci": "matahari",
+                "petunjuk": "Energi panasnya terasa di siang hari.",
+                "alasan": "Matahari memancarkan panas yang mengeringkan pakaian."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Radio menyala memakai baterai. Energi apa yang terdengar?",
+                "pilihan": [
+                  {
+                    "id": "bunyi",
+                    "label": "Energi bunyi"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Energi panas"
+                  },
+                  {
+                    "id": "gerak",
+                    "label": "Energi gerak"
+                  }
+                ],
+                "kunci": "bunyi",
+                "petunjuk": "Radio mengeluarkan suara.",
+                "alasan": "Baterai menyimpan energi yang membuat radio berbunyi."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Anak mengayuh sepeda. Dari mana energinya?",
+                "pilihan": [
+                  {
+                    "id": "bensin",
+                    "label": "Bensin"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Makanan dan minuman"
+                  },
+                  {
+                    "id": "listrik",
+                    "label": "Listrik rumah"
+                  }
+                ],
+                "kunci": "makan",
+                "petunjuk": "Sepeda dikayuh dengan tenaga kaki.",
+                "alasan": "Makanan dan minuman memberi energi untuk tubuh bergerak."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Energi membuat benda bergerak, berbunyi, atau menyala.",
+    "Bentuk energi: gerak, cahaya, panas, bunyi, listrik, dan kimia.",
+    "Satu benda bisa punya lebih dari satu bentuk energi.",
+    "Sumber energi adalah asalnya, misalnya matahari, makanan, dan baterai.",
+    "Tanpa sumber energi, banyak kegiatan kita terhenti."
+  ],
+  "ideGame": "Detektif Energi: Kak Tata menampilkan kartu benda atau aktivitas (layang-layang, gendang, senter, kompor). Anak menyeret kartu ke kotak bentuk energi, lalu menghubungkannya ke sumber energinya (dari Detektif Energi BS hlm. 117, 123 dan permainan papan BS hlm. 135)."
+}

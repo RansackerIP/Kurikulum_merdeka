@@ -1,0 +1,1082 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-7",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 7,
+    "judul": "Jejak Penjelajah",
+    "konsep": "delapan arah mata angin, matahari terbit dan terbenam sebagai penentu arah, manfaat mengetahui arah mata angin, alat penunjuk arah (kompas, matahari, peta, GPS), denah sederhana ruangan dan perjalanan, kenampakan alam (bentang alam) dan kenampakan buatan, serta cara kerja kompas dan membuat kompas sederhana",
+    "tujuan": [
+      "Peserta didik dapat membuat denah sederhana yang menggambarkan tata letak lokasi lingkungan di sekitarnya."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 197-220; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 145-164.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 7.1 hlm. 198 (TP 3.10). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "arah mata angin",
+      "arti": "Petunjuk untuk mengetahui letak suatu tempat atau benda."
+    },
+    {
+      "kata": "utara, timur, selatan, barat",
+      "arti": "Empat arah mata angin utama."
+    },
+    {
+      "kata": "kompas",
+      "arti": "Alat dengan jarum magnet yang selalu menunjuk ke utara."
+    },
+    {
+      "kata": "denah",
+      "arti": "Gambar sederhana suatu ruangan, tempat, atau jalan."
+    },
+    {
+      "kata": "lokasi",
+      "arti": "Letak suatu tempat."
+    },
+    {
+      "kata": "bentang alam",
+      "arti": "Tempat yang terbentuk secara alami, disebut juga kenampakan alam."
+    },
+    {
+      "kata": "kenampakan buatan",
+      "arti": "Tempat yang dibuat oleh manusia, misalnya sekolah."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "arah-berubah",
+      "anggapan": "Arah mata angin bisa berubah saat aku berbalik badan.",
+      "pelurusan": "Arah mata angin selalu tetap. Yang berubah adalah posisi kita."
+    },
+    {
+      "id": "denah-sama-peta",
+      "anggapan": "Denah dan peta itu sama.",
+      "pelurusan": "Denah menggambarkan tempat kecil. Peta menggambarkan wilayah yang luas."
+    },
+    {
+      "id": "semua-di-alam-bentang-alam",
+      "anggapan": "Semua yang ada di luar rumah adalah bentang alam.",
+      "pelurusan": "Bentang alam terbentuk alami tanpa dibuat manusia. Sekolah dan jalan dibuat manusia."
+    },
+    {
+      "id": "hanya-kompas",
+      "anggapan": "Arah hanya bisa diketahui dengan kompas.",
+      "pelurusan": "Matahari, peta, dan GPS juga membantu menentukan arah."
+    }
+  ],
+  "materi": [
+    {
+      "id": "delapan-arah",
+      "judul": "Delapan arah mata angin",
+      "penjelasan": [
+        "Arah mata angin membantu kita agar tidak tersesat.",
+        "Ada empat arah utama: utara, timur, selatan, barat.",
+        "Di antaranya ada timur laut, tenggara, barat daya, dan barat laut.",
+        "Jadi, seluruhnya ada delapan arah mata angin.",
+        "Timur laut ada di antara utara dan timur.",
+        "Arah mata angin selalu tetap, posisi kitalah yang berubah."
+      ],
+      "contoh": [
+        "Papan tulis di utara, meja guru di timur laut."
+      ],
+      "ideInteraksi": "Mawar arah di layar. Anak memutar badan tokoh; arah utara tetap, hanya benda di depan tokoh yang berganti.",
+      "gambar": [
+        "Mawar arah delapan arah mata angin dengan label."
+      ]
+    },
+    {
+      "id": "arah-matahari",
+      "judul": "Matahari menunjukkan arah",
+      "penjelasan": [
+        "Matahari terbit di arah timur.",
+        "Matahari terbenam di arah barat.",
+        "Menghadap matahari terbit berarti kita menghadap timur.",
+        "Saat itu, belakang kita adalah barat.",
+        "Menghadap matahari terbenam berarti kita menghadap barat.",
+        "Saat itu, belakang kita adalah timur."
+      ],
+      "contoh": [
+        "Pagi hari, matahari ada di sebelah timur sekolah."
+      ],
+      "ideInteraksi": "Anak menggeser jam dari pagi ke sore; matahari bergerak dari timur ke barat dan anak memilih arah hadap tokoh.",
+      "gambar": [
+        "Anak menghadap matahari terbit, dengan label timur di depan dan barat di belakang."
+      ]
+    },
+    {
+      "id": "manfaat-arah",
+      "judul": "Manfaat arah mata angin",
+      "penjelasan": [
+        "Arah mata angin membantu kita mengetahui letak tempat.",
+        "Kita tidak tersesat saat bertualang di alam terbuka.",
+        "Kita bisa membaca denah atau peta.",
+        "Kita mengenali posisi kita di suatu tempat.",
+        "Kita mengenali arah matahari terbit dan terbenam."
+      ],
+      "contoh": [
+        "Nakhoda memakai arah mata angin saat berlayar."
+      ],
+      "ideInteraksi": "Tokoh tersesat di taman. Anak memberi petunjuk arah supaya tokoh sampai ke pintu keluar.",
+      "gambar": [
+        "Kapal laut dengan nakhoda memegang kompas."
+      ]
+    },
+    {
+      "id": "alat-penunjuk-arah",
+      "judul": "Alat penunjuk arah",
+      "penjelasan": [
+        "Kompas membantu menentukan arah mata angin.",
+        "Matahari terbit dan terbenam juga membantu.",
+        "Peta membantu menunjukkan arah.",
+        "GPS juga dapat menunjukkan arah.",
+        "Jadi, kompas bukan satu-satunya penunjuk arah."
+      ],
+      "contoh": [
+        "Kompas, matahari, peta, dan GPS."
+      ],
+      "ideInteraksi": "Empat kartu alat penunjuk arah. Anak memilih alat yang cocok untuk siang hari, malam hari, atau di kota.",
+      "gambar": [
+        "Kompas, matahari, peta, dan ponsel dengan GPS."
+      ]
+    },
+    {
+      "id": "denah-sederhana",
+      "judul": "Denah sederhana",
+      "penjelasan": [
+        "Denah adalah gambar sederhana ruangan, tempat, atau jalan.",
+        "Denah dilengkapi delapan arah mata angin.",
+        "Denah rumah menunjukkan letak kamar, dapur, dan ruang tamu.",
+        "Ada juga denah perjalanan dari rumah ke sekolah.",
+        "Denah menggambarkan tempat kecil, peta wilayah luas."
+      ],
+      "contoh": [
+        "Denah kamar: kasur, lemari baju, meja belajar, pintu, jendela."
+      ],
+      "ideInteraksi": "Anak menyeret kasur, lemari, meja, dan pintu ke kotak kamar, lalu menyebutkan arah tiap benda.",
+      "gambar": [
+        "Contoh denah kamar dengan mawar arah di sudut."
+      ]
+    },
+    {
+      "id": "alam-dan-buatan",
+      "judul": "Kenampakan alam dan buatan",
+      "penjelasan": [
+        "Tempat yang terbentuk alami disebut bentang alam.",
+        "Bentang alam juga disebut kenampakan alam.",
+        "Sungai, gumuk pasir, dan gunung adalah bentang alam.",
+        "Tempat yang dibuat manusia disebut kenampakan buatan.",
+        "Sekolah, kantor pos, dan rumah dibuat manusia."
+      ],
+      "contoh": [
+        "Sungai adalah aliran air besar yang bermuara di laut.",
+        "Kantor pos membantu mengirim surat."
+      ],
+      "ideInteraksi": "Anak memilah gambar tempat ke dua kotak: dibentuk alam atau dibangun manusia.",
+      "gambar": [
+        "Sungai, gumuk pasir, gunung.",
+        "Sekolah, kantor pos, rumah."
+      ]
+    },
+    {
+      "id": "denah-perjalanan",
+      "judul": "Denah perjalanan ke sekolah",
+      "penjelasan": [
+        "Denah membantu kita menuju suatu lokasi.",
+        "Denah perjalanan memuat jalan, rumah, dan sekolah.",
+        "Tempat yang dilewati juga digambar, misalnya sungai atau toko.",
+        "Arah mata angin ditulis di denah.",
+        "Lihat letak matahari untuk tahu arah berjalan."
+      ],
+      "contoh": [
+        "Matahari pagi di depanku, berarti aku berjalan ke timur."
+      ],
+      "ideInteraksi": "Penjelajah Arah: anak menggerakkan tokoh di denah dengan tombol arah sampai ke sekolah.",
+      "gambar": [
+        "Denah lingkungan rumah dengan jalan, sungai, toko, sekolah, dan mawar arah."
+      ]
+    },
+    {
+      "id": "kompas",
+      "judul": "Kompas, si kecil penjelajah arah",
+      "penjelasan": [
+        "Dahulu orang memakai rasi bintang untuk menentukan arah.",
+        "Bumi seperti magnet raksasa.",
+        "Jarum magnet kompas selalu menunjuk ke utara.",
+        "Kompas tidak perlu baterai atau listrik.",
+        "Kompas dipakai penjelajah, nakhoda, pilot, dan kurir paket.",
+        "Kompas sederhana bisa dibuat dari jarum, magnet, dan air."
+      ],
+      "contoh": [
+        "Walau kamu berputar, jarum kompas tetap menunjuk utara."
+      ],
+      "ideInteraksi": "Anak memutar kompas di layar; jarum tetap menunjuk utara. Lalu anak menggosok jarum dengan magnet satu arah.",
+      "gambar": [
+        "Kompas dengan jarum merah ke utara.",
+        "Jarum di atas kertas yang mengapung di mangkuk air."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menggambar denah rumah ke sekolah dan menunjuk arah tiap belokan.",
+      "belum-konsisten": "Pagi hari, ajak anak menghadap matahari terbit lalu sebutkan arah depan, belakang, kanan, dan kiri.",
+      "perlu-didampingi": "Tempel kertas bertuliskan utara, timur, selatan, barat di dinding rumah. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: delapan arah mata angin dan matahari sebagai penentu arah (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Delapan arah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa arah mata angin?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "Empat"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "Delapan"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "Enam"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Hitung arah utama dan arah di antaranya.",
+                "alasan": "Ada empat arah utama dan empat arah di antaranya, jadi delapan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Arah di antara utara dan timur disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "barat-laut",
+                    "label": "Barat laut"
+                  },
+                  {
+                    "id": "tenggara",
+                    "label": "Tenggara"
+                  },
+                  {
+                    "id": "timur-laut",
+                    "label": "Timur laut"
+                  }
+                ],
+                "kunci": "timur-laut",
+                "petunjuk": "Namanya memakai kata timur.",
+                "alasan": "Timur laut ada di antara utara dan timur."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Arah yang berlawanan dengan utara adalah?",
+                "pilihan": [
+                  {
+                    "id": "selatan",
+                    "label": "Selatan"
+                  },
+                  {
+                    "id": "timur",
+                    "label": "Timur"
+                  },
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  }
+                ],
+                "kunci": "selatan",
+                "petunjuk": "Lihat mawar arah dari atas ke bawah.",
+                "alasan": "Utara berhadapan dengan selatan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Arah dari matahari",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Matahari terbit di arah mana?",
+                "pilihan": [
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  },
+                  {
+                    "id": "timur",
+                    "label": "Timur"
+                  },
+                  {
+                    "id": "utara",
+                    "label": "Utara"
+                  }
+                ],
+                "kunci": "timur",
+                "petunjuk": "Ingat infografik arah mata angin.",
+                "alasan": "Matahari terbit di arah timur."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kamu menghadap matahari terbenam. Belakangmu arah apa?",
+                "pilihan": [
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  },
+                  {
+                    "id": "selatan",
+                    "label": "Selatan"
+                  },
+                  {
+                    "id": "timur",
+                    "label": "Timur"
+                  }
+                ],
+                "kunci": "timur",
+                "petunjuk": "Matahari terbenam di barat.",
+                "alasan": "Menghadap barat berarti belakang kita adalah timur."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Kamu menghadap matahari terbit. Kananmu arah apa?",
+                "pilihan": [
+                  {
+                    "id": "utara",
+                    "label": "Utara"
+                  },
+                  {
+                    "id": "selatan",
+                    "label": "Selatan"
+                  },
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  }
+                ],
+                "kunci": "selatan",
+                "petunjuk": "Kamu menghadap timur. Putar sedikit ke kanan.",
+                "alasan": "Menghadap timur, sebelah kanan kita adalah selatan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Urutan arah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan arah searah jarum jam, mulai dari utara.",
+                "butir": [
+                  "Utara",
+                  "Timur laut",
+                  "Timur",
+                  "Tenggara"
+                ],
+                "petunjuk": "Dari atas, bergerak ke kanan.",
+                "alasan": "Searah jarum jam: utara, timur laut, timur, tenggara."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan arah searah jarum jam, mulai dari selatan.",
+                "butir": [
+                  "Selatan",
+                  "Barat daya",
+                  "Barat",
+                  "Barat laut"
+                ],
+                "petunjuk": "Dari bawah, bergerak ke kiri atas.",
+                "alasan": "Searah jarum jam: selatan, barat daya, barat, barat laut."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: manfaat arah mata angin, alat penunjuk arah, dan denah (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Manfaat arah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa manfaat mengetahui arah mata angin?",
+                "pilihan": [
+                  {
+                    "id": "tersesat",
+                    "label": "Supaya tidak tersesat"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Supaya cepat lelah"
+                  },
+                  {
+                    "id": "gelap",
+                    "label": "Supaya hari gelap"
+                  }
+                ],
+                "kunci": "tersesat",
+                "petunjuk": "Ingat pertanyaan murid di taman hutan raya.",
+                "alasan": "Arah mata angin membantu kita agar tidak tersesat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Arah mata angin membantu kita membaca apa?",
+                "pilihan": [
+                  {
+                    "id": "komik",
+                    "label": "Buku komik"
+                  },
+                  {
+                    "id": "denah",
+                    "label": "Denah atau peta"
+                  },
+                  {
+                    "id": "jam",
+                    "label": "Jam dinding"
+                  }
+                ],
+                "kunci": "denah",
+                "petunjuk": "Gambar ini menunjukkan letak tempat.",
+                "alasan": "Arah mata angin membantu membaca denah atau peta."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Alat penunjuk arah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang membantu menentukan arah mata angin?",
+                "pilihan": [
+                  {
+                    "id": "kompas",
+                    "label": "Kompas"
+                  },
+                  {
+                    "id": "termometer",
+                    "label": "Termometer"
+                  },
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris"
+                  }
+                ],
+                "kunci": "kompas",
+                "petunjuk": "Jarumnya selalu menunjuk ke utara.",
+                "alasan": "Kompas membantu kita menentukan arah mata angin."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Selain kompas, apa yang membantu menunjukkan arah?",
+                "pilihan": [
+                  {
+                    "id": "awan",
+                    "label": "Warna awan"
+                  },
+                  {
+                    "id": "hujan",
+                    "label": "Suara hujan"
+                  },
+                  {
+                    "id": "matahari",
+                    "label": "Matahari terbit dan terbenam"
+                  }
+                ],
+                "kunci": "matahari",
+                "petunjuk": "Ia terbit di timur setiap pagi.",
+                "alasan": "Matahari, peta, dan GPS juga membantu menentukan arah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Denah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Gambar sederhana suatu ruangan atau jalan disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "denah",
+                    "label": "Denah"
+                  },
+                  {
+                    "id": "poster",
+                    "label": "Poster"
+                  },
+                  {
+                    "id": "komik",
+                    "label": "Komik"
+                  }
+                ],
+                "kunci": "denah",
+                "petunjuk": "Gambar ini dilengkapi arah mata angin.",
+                "alasan": "Denah adalah gambar sederhana ruangan, tempat, atau jalan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa beda denah dan peta?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Keduanya sama saja"
+                  },
+                  {
+                    "id": "luas",
+                    "label": "Denah kecil, peta luas"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Peta tidak berwarna"
+                  }
+                ],
+                "kunci": "luas",
+                "petunjuk": "Denah kamar dan peta pulau, mana yang lebih luas?",
+                "alasan": "Denah menggambarkan tempat kecil, peta wilayah luas."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Kamu berbalik badan. Apakah arah utara ikut berubah?",
+                "pilihan": [
+                  {
+                    "id": "tetap",
+                    "label": "Tidak, utara tetap"
+                  },
+                  {
+                    "id": "ikut",
+                    "label": "Ya, ikut berputar"
+                  },
+                  {
+                    "id": "hilang",
+                    "label": "Utara menghilang"
+                  }
+                ],
+                "kunci": "tetap",
+                "petunjuk": "Yang berubah hanya posisimu.",
+                "alasan": "Arah mata angin selalu tetap; posisi kita yang berubah."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Denah kamar",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda di denah kamar dengan arahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kasur",
+                    "kanan": "barat"
+                  },
+                  {
+                    "kiri": "Meja belajar",
+                    "kanan": "timur"
+                  },
+                  {
+                    "kiri": "Pintu",
+                    "kanan": "selatan"
+                  }
+                ],
+                "petunjuk": "Lihat mawar arah di sudut denah.",
+                "alasan": "Setiap benda di denah punya arah dari tengah ruangan."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda di kelas dengan arahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Papan tulis",
+                    "kanan": "utara"
+                  },
+                  {
+                    "kiri": "Meja guru",
+                    "kanan": "timur laut"
+                  },
+                  {
+                    "kiri": "Rak buku",
+                    "kanan": "barat"
+                  }
+                ],
+                "petunjuk": "Lihat denah kelas dan mawar arahnya.",
+                "alasan": "Tabel 'Tunjukkan Arahnya' menulis benda sesuai arahnya."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: kenampakan alam dan buatan, denah perjalanan (TP 1).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Alam atau buatan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Sungai termasuk kenampakan apa?",
+                "pilihan": [
+                  {
+                    "id": "alam",
+                    "label": "Kenampakan alam"
+                  },
+                  {
+                    "id": "buatan",
+                    "label": "Kenampakan buatan"
+                  },
+                  {
+                    "id": "rumah",
+                    "label": "Bangunan rumah"
+                  }
+                ],
+                "kunci": "alam",
+                "petunjuk": "Sungai terbentuk tanpa dibuat manusia.",
+                "alasan": "Sungai termasuk bentang alam atau kenampakan alam."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk kenampakan buatan?",
+                "pilihan": [
+                  {
+                    "id": "gunung",
+                    "label": "Gunung"
+                  },
+                  {
+                    "id": "gumuk",
+                    "label": "Gumuk pasir"
+                  },
+                  {
+                    "id": "sekolah",
+                    "label": "Sekolah"
+                  }
+                ],
+                "kunci": "sekolah",
+                "petunjuk": "Cari yang dibangun oleh manusia.",
+                "alasan": "Sekolah dibuat manusia untuk tujuan pendidikan."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Tempat yang terbentuk alami disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "buatan",
+                    "label": "Kenampakan buatan"
+                  },
+                  {
+                    "id": "bentang",
+                    "label": "Bentang alam"
+                  },
+                  {
+                    "id": "denah",
+                    "label": "Denah"
+                  }
+                ],
+                "kunci": "bentang",
+                "petunjuk": "Contohnya gunung dan sungai.",
+                "alasan": "Tempat yang terbentuk secara alami disebut bentang alam."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Tempat dan cirinya",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tempat dengan penjelasannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sungai",
+                    "kanan": "aliran air besar memanjang"
+                  },
+                  {
+                    "kiri": "Gumuk pasir",
+                    "kanan": "tumpukan pasir"
+                  },
+                  {
+                    "kiri": "Kantor pos",
+                    "kanan": "tempat mengirim surat"
+                  }
+                ],
+                "petunjuk": "Ingat infografik 'Alam Membentuk, Manusia Membangun'.",
+                "alasan": "Sungai aliran air, gumuk pasir tumpukan pasir, kantor pos untuk surat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tempat dengan pembuatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gunung",
+                    "kanan": "terbentuk oleh alam"
+                  },
+                  {
+                    "kiri": "Rumah",
+                    "kanan": "dibangun manusia untuk tinggal"
+                  },
+                  {
+                    "kiri": "Sekolah",
+                    "kanan": "dibangun manusia untuk belajar"
+                  }
+                ],
+                "petunjuk": "Mana yang dibuat manusia, mana yang alami?",
+                "alasan": "Gunung alami; rumah dan sekolah dibangun manusia."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Arah perjalanan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Pagi hari, matahari di depanmu. Kamu berjalan ke mana?",
+                "pilihan": [
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  },
+                  {
+                    "id": "timur",
+                    "label": "Timur"
+                  },
+                  {
+                    "id": "selatan",
+                    "label": "Selatan"
+                  }
+                ],
+                "kunci": "timur",
+                "petunjuk": "Matahari pagi ada di timur.",
+                "alasan": "Matahari pagi di depan berarti kita berjalan ke timur."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Sore hari, matahari di depanmu. Kamu berjalan ke mana?",
+                "pilihan": [
+                  {
+                    "id": "utara",
+                    "label": "Utara"
+                  },
+                  {
+                    "id": "timur",
+                    "label": "Timur"
+                  },
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  }
+                ],
+                "kunci": "barat",
+                "petunjuk": "Matahari sore menuju tempat terbenam.",
+                "alasan": "Matahari terbenam di barat, jadi kita berjalan ke barat."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Isi denah perjalanan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang perlu ada di denah rumah ke sekolah?",
+                "pilihan": [
+                  {
+                    "id": "arah",
+                    "label": "Jalan, tempat, dan arah"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Nama teman sekelas"
+                  },
+                  {
+                    "id": "jadwal",
+                    "label": "Jadwal pelajaran"
+                  }
+                ],
+                "kunci": "arah",
+                "petunjuk": "Denah membantu orang menuju lokasi.",
+                "alasan": "Denah perjalanan memuat jalan, tempat yang dilalui, dan arah mata angin."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Bentang alam di denah sebaiknya ditandai bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Sama dengan bangunan"
+                  },
+                  {
+                    "id": "beda",
+                    "label": "Dengan simbol atau warna berbeda"
+                  },
+                  {
+                    "id": "hapus",
+                    "label": "Tidak perlu digambar"
+                  }
+                ],
+                "kunci": "beda",
+                "petunjuk": "Supaya mudah dibedakan dari bangunan.",
+                "alasan": "Bentang alam dan kenampakan buatan diberi tanda berbeda."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: kompas, membuat kompas sederhana, dan rute pada denah (TP 1).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Kompas",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Jarum kompas selalu menunjuk ke arah mana?",
+                "pilihan": [
+                  {
+                    "id": "selatan",
+                    "label": "Selatan"
+                  },
+                  {
+                    "id": "timur",
+                    "label": "Timur"
+                  },
+                  {
+                    "id": "utara",
+                    "label": "Utara"
+                  }
+                ],
+                "kunci": "utara",
+                "petunjuk": "Jarumnya adalah magnet.",
+                "alasan": "Jarum magnet kompas selalu menunjuk ke utara."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Apakah kompas memerlukan baterai?",
+                "pilihan": [
+                  {
+                    "id": "perlu",
+                    "label": "Ya, perlu baterai"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak, cukup magnet"
+                  },
+                  {
+                    "id": "listrik",
+                    "label": "Perlu listrik rumah"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Kompas bekerja karena magnet bumi.",
+                "alasan": "Kompas tidak perlu baterai atau listrik."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Dahulu, apa yang dipakai sebelum ada kompas?",
+                "pilihan": [
+                  {
+                    "id": "rasi",
+                    "label": "Rasi bintang"
+                  },
+                  {
+                    "id": "ponsel",
+                    "label": "Ponsel"
+                  },
+                  {
+                    "id": "lampu",
+                    "label": "Lampu senter"
+                  }
+                ],
+                "kunci": "rasi",
+                "petunjuk": "Nakhoda melihat langit malam.",
+                "alasan": "Sebelum ada kompas, orang memakai rasi bintang."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Pemakai kompas",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang biasa memakai kompas?",
+                "pilihan": [
+                  {
+                    "id": "nakhoda",
+                    "label": "Nakhoda kapal"
+                  },
+                  {
+                    "id": "koki",
+                    "label": "Koki di dapur"
+                  },
+                  {
+                    "id": "penjahit",
+                    "label": "Penjahit baju"
+                  }
+                ],
+                "kunci": "nakhoda",
+                "petunjuk": "Pekerjaannya berlayar di laut.",
+                "alasan": "Kompas dipakai nakhoda, pilot, penjelajah, dan kurir paket."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kompas bisa menunjuk arah?",
+                "pilihan": [
+                  {
+                    "id": "baterai",
+                    "label": "Ada baterai kecil"
+                  },
+                  {
+                    "id": "magnet",
+                    "label": "Bumi seperti magnet raksasa"
+                  },
+                  {
+                    "id": "angin",
+                    "label": "Ditiup angin"
+                  }
+                ],
+                "kunci": "magnet",
+                "petunjuk": "Jarum kompas adalah magnet.",
+                "alasan": "Kompas bekerja karena merespons medan magnet bumi."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Kompas sederhana",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat kompas sederhana.",
+                "butir": [
+                  "Gosok jarum dengan magnet satu arah",
+                  "Isi mangkuk dengan air",
+                  "Taruh kertas kecil di atas air",
+                  "Letakkan jarum di atas kertas"
+                ],
+                "petunjuk": "Jarum dibuat menjadi magnet dulu.",
+                "alasan": "Jarum digosok magnet, lalu diapungkan di atas kertas di air."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan yang terjadi pada jarum di mangkuk.",
+                "butir": [
+                  "Jarum diletakkan di atas kertas",
+                  "Jarum bergerak berputar",
+                  "Jarum berhenti",
+                  "Jarum menunjuk utara dan selatan"
+                ],
+                "petunjuk": "Tunggu jarum diam.",
+                "alasan": "Setelah berhenti bergerak, jarum menunjuk utara-selatan."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Mari Berpetualang",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Di denah, rumah Ian ada di sebelah mana rumah Banu?",
+                "pilihan": [
+                  {
+                    "id": "selatan",
+                    "label": "Selatan"
+                  },
+                  {
+                    "id": "utara",
+                    "label": "Utara"
+                  },
+                  {
+                    "id": "barat",
+                    "label": "Barat"
+                  }
+                ],
+                "kunci": "utara",
+                "petunjuk": "Lihat kunci jawaban rute terakhir.",
+                "alasan": "Rumah Ian ada di sebelah utara rumah Banu."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Saat berjalan lurus ke barat, matahari pagi ada di mana?",
+                "pilihan": [
+                  {
+                    "id": "depan",
+                    "label": "Di depan kita"
+                  },
+                  {
+                    "id": "belakang",
+                    "label": "Di belakang kita"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Tepat di atas"
+                  }
+                ],
+                "kunci": "belakang",
+                "petunjuk": "Matahari pagi ada di timur.",
+                "alasan": "Berjalan ke barat, timur ada di belakang kita."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ada delapan arah mata angin, empat utama dan empat di antaranya.",
+    "Matahari terbit di timur dan terbenam di barat.",
+    "Arah mata angin membantu kita agar tidak tersesat.",
+    "Denah adalah gambar sederhana ruangan, tempat, atau jalan.",
+    "Bentang alam terbentuk alami; kenampakan buatan dibuat manusia."
+  ],
+  "ideGame": "Penjelajah Arah: Kak Tata memberi petunjuk ('dua langkah ke utara, lalu belok ke timur'). Anak menggerakkan tokoh di denah lingkungan sampai menemukan sekolah dan menandai bentang alam yang dilewati (dari permainan Penjelajah Arah BS hlm. 159 dan Uji Kompetensi hlm. 163)."
+}
