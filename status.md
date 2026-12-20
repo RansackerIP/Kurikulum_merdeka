@@ -136,7 +136,7 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pendidikan-agama-buddha | 1 | Ragam Budaya dan Tokoh Teladan | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-01-ragam-budaya-dan-tokoh-teladan/ |
 | 5 | pendidikan-agama-buddha | 2 | Bahasa dan Budaya dalam Agamaku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-02-bahasa-dan-budaya-dalam-agamaku/ |
-| 5 | pendidikan-agama-buddha | 3 | Meneladan Bodhisattva dan Buddha | mentah | 2026-12-20 | – |
+| 5 | pendidikan-agama-buddha | 3 | Meneladan Bodhisattva dan Buddha | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-03-meneladan-bodhisattva-dan-buddha/ |
 | 5 | pendidikan-agama-buddha | 4 | Aku Memuja | mentah | 2026-12-20 | – |
 | 5 | pendidikan-agama-buddha | 5 | Keragaman dalam Masyarakat | mentah | 2026-12-20 | – |
 | 5 | pendidikan-agama-buddha | 6 | Lestari Alamku | mentah | 2026-12-20 | – |
