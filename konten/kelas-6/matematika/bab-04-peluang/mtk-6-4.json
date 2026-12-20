@@ -1,0 +1,1124 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-6-4",
+    "kelas": 6,
+    "mapel": "mtk",
+    "nomor": 4,
+    "judul": "Peluang",
+    "konsep": "peluang sebagai ukuran seberapa mungkin suatu kejadian; skala peluang lima kategori; percobaan acak; permainan adil dan kurang adil; membandingkan peluang dua kejadian untuk mengambil keputusan (tanpa pecahan)",
+    "tujuan": [
+      "melihat kegunaan konsep peluang dalam kehidupan sehari-hari",
+      "mengenal apa itu peluang",
+      "membuat skala peluang",
+      "membandingkan peluang dari dua kejadian untuk membuat keputusan",
+      "menerapkan konsep peluang untuk memecahkan masalah dan mencoba memenangkan permainan"
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD Kelas VI (2022) hlm. 109-138; Buku Siswa Matematika untuk SD/MI Kelas VI (2022) hlm. 99-130.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 110. Sesuai BG hlm. 111-112, peluang belum dinyatakan sebagai pecahan; app memakai bahasa \"1 dari 6\", \"tidak mungkin\", \"kurang mungkin\", \"mungkin\", \"sangat mungkin\", \"pasti\"."
+  },
+  "kataKunci": [
+    {
+      "kata": "peluang",
+      "arti": "Ukuran seberapa mungkin suatu kejadian terjadi."
+    },
+    {
+      "kata": "skala peluang",
+      "arti": "Garis dengan kategori tidak mungkin, kurang mungkin, mungkin, sangat mungkin, dan pasti."
+    },
+    {
+      "kata": "acak",
+      "arti": "Dipilih tanpa melihat atau memilih-milih, misalnya mengambil permen dengan mata tertutup."
+    },
+    {
+      "kata": "permainan adil",
+      "arti": "Permainan yang setiap pemainnya punya peluang menang yang sama."
+    },
+    {
+      "kata": "permainan kurang adil",
+      "arti": "Permainan yang peluang menang para pemainnya tidak sama."
+    },
+    {
+      "kata": "prediksi",
+      "arti": "Perkiraan terbaik tentang apa yang akan terjadi berdasarkan informasi yang ada."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "besar-berarti-pasti",
+      "anggapan": "Peluang besar berarti pasti terjadi.",
+      "pelurusan": "Peluang besar masih bisa tidak terjadi. Pasti hanya untuk kejadian yang selalu terjadi."
+    },
+    {
+      "id": "kata-selalu",
+      "anggapan": "Banyak kejadian sehari-hari dianggap pasti atau tidak mungkin.",
+      "pelurusan": "Kebanyakan kejadian sehari-hari mungkin terjadi, hanya peluangnya besar atau kecil."
+    },
+    {
+      "id": "banyak-bukan-perbandingan",
+      "anggapan": "Kotak yang berisi lebih banyak barang yang diinginkan pasti lebih baik.",
+      "pelurusan": "Lihat juga jumlah semua barang di kotak. Bandingkan banyak barang yang diinginkan dengan seluruh isinya."
+    },
+    {
+      "id": "skala-harus-lima",
+      "anggapan": "Skala peluang harus selalu lima kategori.",
+      "pelurusan": "Kategori boleh ditambah atau dikurangi. Yang penting ujungnya tidak mungkin dan pasti."
+    }
+  ],
+  "materi": [
+    {
+      "id": "peluang-sehari-hari",
+      "judul": "Peluang di sekitar kita",
+      "penjelasan": [
+        "Setiap hari kita membuat perkiraan tentang apa yang akan terjadi.",
+        "Kita memperkirakan apakah hari ini hujan supaya membawa payung.",
+        "Perkiraan seperti ini dapat dihitung secara matematis dan disebut peluang.",
+        "Peluang adalah seberapa mungkin suatu kejadian terjadi.",
+        "Kata pasti, selalu, dan tidak pernah jarang benar-benar terjadi.",
+        "Matahari terbit besok pagi adalah kejadian yang pasti."
+      ],
+      "contoh": [
+        "Saat liburan tidak selalu turun hujan",
+        "Sisi gambar dan sisi angka uang logam sama mungkinnya",
+        "Bertemu presiden tidak mustahil, hanya peluangnya kecil"
+      ],
+      "ideInteraksi": "Kartu pernyataan muncul satu per satu. Anak memilih setuju atau tidak setuju, lalu melihat alasannya.",
+      "gambar": [
+        "Dhien dan Ayah menonton berita tentang waspada bencana alam di televisi."
+      ]
+    },
+    {
+      "id": "skala-peluang",
+      "judul": "Skala peluang",
+      "penjelasan": [
+        "Kejadian dapat dikelompokkan ke dalam lima kategori peluang.",
+        "Urutannya tidak mungkin, kurang mungkin, mungkin, sangat mungkin, dan pasti.",
+        "Kategori ini disusun pada sebuah garis yang disebut skala peluang.",
+        "Ujung kiri tidak mungkin dan ujung kanan pasti.",
+        "Kategori boleh ditambah atau dikurangi sesuai keperluan."
+      ],
+      "contoh": [
+        "Tidak mungkin: usia berkurang tahun depan",
+        "Mungkin: hujan di sekitar rumah",
+        "Pasti: matahari terbit besok pagi"
+      ],
+      "ideInteraksi": "Anak menyeret kartu kejadian ke titik yang cocok pada garis skala peluang.",
+      "gambar": [
+        "Garis skala peluang dengan lima label berwarna dan gambar kejadian di bawahnya."
+      ]
+    },
+    {
+      "id": "skala-dari-benda",
+      "judul": "Membuat skala peluang dari benda",
+      "penjelasan": [
+        "Rak buku Dhien berisi 3 buku putih, 6 buku merah, dan 1 buku kuning.",
+        "Dhien mengambil satu buku secara acak.",
+        "Buku merah paling banyak, jadi sangat mungkin terambil.",
+        "Buku kuning hanya satu, jadi kurang mungkin terambil.",
+        "Tidak ada buku hitam, jadi buku hitam tidak mungkin terambil.",
+        "Makin banyak bendanya, makin besar peluang terambil."
+      ],
+      "contoh": [
+        "Dadu 2, 2, 2, 4, 4, 1: angka 2 sangat mungkin",
+        "Dadu 8 sisi semuanya 8: pasti mendapat 8",
+        "10 bola: 6 putih, 3 merah, 1 kuning"
+      ],
+      "ideInteraksi": "Anak mengisi tas dengan bola berwarna. Penanda tiap warna bergeser di skala peluang sesuai banyaknya bola.",
+      "gambar": [
+        "Rak buku Dhien dengan 3 buku putih, 6 buku merah, dan 1 buku kuning."
+      ]
+    },
+    {
+      "id": "percobaan-roda-putar",
+      "judul": "Percobaan dengan roda putar",
+      "penjelasan": [
+        "Roda putar dapat dibuat dari kertas, pensil, dan klip kertas.",
+        "Sebelum memutar, buat skala peluang untuk setiap warna.",
+        "Warna dengan bagian paling luas paling mungkin terpilih.",
+        "Putar beberapa kali dan catat hasilnya di tabel.",
+        "Hasil percobaan belum tentu sama dengan perkiraan.",
+        "Peluang adalah perkiraan terbaik dari informasi yang ada."
+      ],
+      "contoh": [
+        "Catat 5 kali putaran",
+        "Bandingkan hasil dengan perkiraan"
+      ],
+      "ideInteraksi": "Anak menebak warna, memutar roda, dan mencatat hasil di tabel turus otomatis.",
+      "gambar": [
+        "Roda putar kertas dengan pensil di tengah dan klip kertas sebagai jarum."
+      ]
+    },
+    {
+      "id": "permainan-adil",
+      "judul": "Permainan adil dan kurang adil",
+      "penjelasan": [
+        "Melempar uang logam punya 2 kemungkinan, yaitu sisi gambar atau sisi angka.",
+        "Peluang mendapat sisi gambar adalah 1 dari 2 kemungkinan.",
+        "Melempar dadu punya 6 kemungkinan. Peluang mendapat angka 6 adalah 1 dari 6.",
+        "Bila semua pemain punya peluang menang sama, permainannya adil.",
+        "Bila peluang menang para pemain berbeda, permainannya kurang adil.",
+        "Pemain beruang logam melawan pemain berdadu adalah permainan kurang adil."
+      ],
+      "contoh": [
+        "Uang logam lawan uang logam: adil",
+        "Dadu lawan dadu: adil",
+        "Uang logam lawan dadu: kurang adil"
+      ],
+      "ideInteraksi": "Dua pemain memilih uang logam atau dadu dan melempar berkali-kali. Papan turus kemenangan menunjukkan siapa lebih sering menang.",
+      "gambar": [
+        "Dua anak berhadapan, masing-masing memegang uang logam dan dadu."
+      ]
+    },
+    {
+      "id": "membandingkan-dua-kejadian",
+      "judul": "Membandingkan peluang dua kejadian",
+      "penjelasan": [
+        "Kelompok Dhien punya 3 permen merah, 1 kuning, 1 jingga, dan 1 merah muda.",
+        "Permen merah paling banyak, jadi paling mungkin terambil acak.",
+        "Kotak Mantap berisi 4 bola biru dari 7 bola.",
+        "Kotak Spektakuler berisi 3 bola biru dari 7 bola.",
+        "Peluang bola biru lebih besar di Kotak Mantap.",
+        "Bila jumlah isinya berbeda, bandingkan juga dengan seluruh isi kotak."
+      ],
+      "contoh": [
+        "4 dari 7 lebih besar daripada 3 dari 7",
+        "Peluang besar belum tentu pasti"
+      ],
+      "ideInteraksi": "Dua kotak hadiah berdampingan. Anak menghitung isi tiap kotak, memilih kotak, lalu mencoba mengambil acak.",
+      "gambar": [
+        "Ibu Dhien di Toko Sukamaju di depan Kotak Hadiah Mantap dan Kotak Hadiah Spektakuler."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat permainan dadu atau uang logam di rumah dan memeriksa apakah permainannya adil.",
+      "belum-konsisten": "Masukkan kancing berwarna ke kantong. Minta anak menebak warna yang paling mungkin terambil, lalu coba ambil 10 kali.",
+      "perlu-didampingi": "Pakai benda nyata, misalnya 3 permen merah dan 1 permen kuning. Bicarakan mana yang lebih mungkin terambil. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A bagian 1: peluang dalam kehidupan sehari-hari dan kategori skala peluang (TP 1-3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kategori kejadian sehari-hari",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "\"Besok, matahari pasti terbit.\" Kejadian ini termasuk apa?",
+                "gambar": "Garis skala peluang: tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti.",
+                "pilihan": [
+                  {
+                    "id": "mungkin",
+                    "label": "Mungkin"
+                  },
+                  {
+                    "id": "pasti",
+                    "label": "Pasti"
+                  },
+                  {
+                    "id": "kurang-mungkin",
+                    "label": "Kurang mungkin"
+                  }
+                ],
+                "kunci": "pasti",
+                "petunjuk": "Pikirkan kejadian alam yang selalu terjadi.",
+                "alasan": "Matahari terbit adalah fenomena alam yang pasti terjadi."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kategori apa untuk \"usiaku berkurang tahun depan\"?",
+                "gambar": "Garis skala peluang: tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti.",
+                "pilihan": [
+                  {
+                    "id": "tidak-mungkin",
+                    "label": "Tidak mungkin"
+                  },
+                  {
+                    "id": "kurang-mungkin",
+                    "label": "Kurang mungkin"
+                  },
+                  {
+                    "id": "mungkin",
+                    "label": "Mungkin"
+                  }
+                ],
+                "kunci": "tidak-mungkin",
+                "petunjuk": "Bisakah usia seseorang berkurang?",
+                "alasan": "Usia selalu bertambah, jadi usia berkurang tidak mungkin terjadi."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Kategori apa untuk \"kami makan malam bersama-sama\"?",
+                "gambar": "Garis skala peluang: tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti.",
+                "pilihan": [
+                  {
+                    "id": "tidak-mungkin",
+                    "label": "Tidak mungkin"
+                  },
+                  {
+                    "id": "kurang-mungkin",
+                    "label": "Kurang mungkin"
+                  },
+                  {
+                    "id": "sangat-mungkin",
+                    "label": "Sangat mungkin"
+                  }
+                ],
+                "kunci": "sangat-mungkin",
+                "petunjuk": "Pikirkan seberapa sering keluarga makan malam bersama.",
+                "alasan": "Di contoh buku, makan malam bersama termasuk sangat mungkin."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menilai pernyataan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat melempar uang logam, sisi mana yang lebih mudah didapat?",
+                "pilihan": [
+                  {
+                    "id": "sisi-gambar",
+                    "label": "Sisi gambar"
+                  },
+                  {
+                    "id": "sama-mudahnya",
+                    "label": "Sama mudahnya"
+                  },
+                  {
+                    "id": "sisi-angka",
+                    "label": "Sisi angka"
+                  }
+                ],
+                "kunci": "sama-mudahnya",
+                "petunjuk": "Uang logam punya dua sisi dan lemparannya acak.",
+                "alasan": "Kedua sisi sama dan lemparannya acak, jadi peluangnya sama."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "\"Aku tidak mungkin bertemu presiden.\" Mana yang paling tepat?",
+                "pilihan": [
+                  {
+                    "id": "mungkin-bertemu-koma-tetapi-peluangnya-kecil",
+                    "label": "Mungkin bertemu, tetapi peluangnya kecil"
+                  },
+                  {
+                    "id": "pasti-tidak-akan-bertemu",
+                    "label": "Pasti tidak akan bertemu"
+                  },
+                  {
+                    "id": "pasti-akan-bertemu",
+                    "label": "Pasti akan bertemu"
+                  }
+                ],
+                "kunci": "mungkin-bertemu-koma-tetapi-peluangnya-kecil",
+                "petunjuk": "Apakah benar-benar mustahil?",
+                "alasan": "Masih ada kemungkinan bertemu presiden, hanya peluangnya kecil."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "\"Saat liburan sekolah, selalu turun hujan.\" Mana yang paling tepat?",
+                "pilihan": [
+                  {
+                    "id": "pasti-hujan-setiap-liburan",
+                    "label": "Pasti hujan setiap liburan"
+                  },
+                  {
+                    "id": "tidak-mungkin-hujan-saat-liburan",
+                    "label": "Tidak mungkin hujan saat liburan"
+                  },
+                  {
+                    "id": "hujan-tidak-selalu-turun-saat-liburan",
+                    "label": "Hujan tidak selalu turun saat liburan"
+                  }
+                ],
+                "kunci": "hujan-tidak-selalu-turun-saat-liburan",
+                "petunjuk": "Ingat liburan-liburan sebelumnya.",
+                "alasan": "Hujan tidak selalu turun saat liburan sekolah, jadi kata selalu kurang tepat."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Apakah Dhien benar-benar tidak punya peluang menang lomba menyanyi?",
+                "pilihan": [
+                  {
+                    "id": "dhien-pasti-kalah",
+                    "label": "Dhien pasti kalah"
+                  },
+                  {
+                    "id": "dhien-punya-peluang-menang",
+                    "label": "Dhien punya peluang menang"
+                  },
+                  {
+                    "id": "dhien-pasti-menang",
+                    "label": "Dhien pasti menang"
+                  }
+                ],
+                "kunci": "dhien-punya-peluang-menang",
+                "petunjuk": "Setiap peserta lomba bisa menjadi pemenang.",
+                "alasan": "Dhien tetap punya peluang menang. Ia hanya merasa tidak punya peluang."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Urutan skala peluang",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kategori peluang dari yang paling kecil.",
+                "butir": [
+                  "Tidak mungkin",
+                  "Kurang mungkin",
+                  "Mungkin",
+                  "Sangat mungkin",
+                  "Pasti"
+                ],
+                "petunjuk": "Mulai dari kejadian yang tidak bisa terjadi.",
+                "alasan": "Skala peluang dimulai dari tidak mungkin dan berakhir di pasti."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kejadian dari yang paling kecil peluangnya.",
+                "butir": [
+                  "Usiaku berkurang tahun depan",
+                  "Sekeluarga pindah rumah",
+                  "Hujan di sekitar rumah",
+                  "Makan malam bersama",
+                  "Matahari terbit besok pagi"
+                ],
+                "petunjuk": "Cocokkan tiap kejadian dengan skala peluang.",
+                "alasan": "Urutannya sama dengan contoh skala peluang di buku: tidak mungkin sampai pasti."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A bagian 2: membuat skala peluang dari benda dan data (TP 2-3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Skala peluang rak buku",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Buku warna apa yang sangat mungkin terambil acak?",
+                "gambar": "Rak buku Dhien: 3 buku putih, 6 buku merah, 1 buku kuning.",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "putih",
+                    "label": "Putih"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Cari warna buku yang paling banyak.",
+                "alasan": "Buku merah paling banyak, yaitu 6 buku, jadi sangat mungkin terambil."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Di mana buku hitam pada skala peluang?",
+                "gambar": "Rak buku Dhien: 3 buku putih, 6 buku merah, 1 buku kuning.",
+                "pilihan": [
+                  {
+                    "id": "kurang-mungkin",
+                    "label": "Kurang mungkin"
+                  },
+                  {
+                    "id": "mungkin",
+                    "label": "Mungkin"
+                  },
+                  {
+                    "id": "tidak-mungkin",
+                    "label": "Tidak mungkin"
+                  }
+                ],
+                "kunci": "tidak-mungkin",
+                "petunjuk": "Apakah ada buku hitam di rak?",
+                "alasan": "Tidak ada buku hitam di rak, jadi buku hitam tidak mungkin terambil."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Di mana buku kuning pada skala peluang?",
+                "gambar": "Rak buku Dhien: 3 buku putih, 6 buku merah, 1 buku kuning.",
+                "pilihan": [
+                  {
+                    "id": "pasti",
+                    "label": "Pasti"
+                  },
+                  {
+                    "id": "kurang-mungkin",
+                    "label": "Kurang mungkin"
+                  },
+                  {
+                    "id": "sangat-mungkin",
+                    "label": "Sangat mungkin"
+                  }
+                ],
+                "kunci": "kurang-mungkin",
+                "petunjuk": "Berapa banyak buku kuning dibanding buku lain?",
+                "alasan": "Hanya ada 1 buku kuning dari 10 buku, jadi kurang mungkin terambil."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Dari skala ke dadu dan bola",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Sisi dadu mana yang sesuai dengan skala peluang ini?",
+                "gambar": "Skala peluang dadu 6 sisi: angka 1 di kurang mungkin, angka 4 di mungkin, angka 2 di sangat mungkin.",
+                "pilihan": [
+                  {
+                    "id": "2-koma-2-koma-2-koma-4-koma-4-koma-1",
+                    "label": "2, 2, 2, 4, 4, 1"
+                  },
+                  {
+                    "id": "1-koma-2-koma-3-koma-4-koma-5-koma-6",
+                    "label": "1, 2, 3, 4, 5, 6"
+                  },
+                  {
+                    "id": "1-koma-1-koma-1-koma-4-koma-4-koma-2",
+                    "label": "1, 1, 1, 4, 4, 2"
+                  }
+                ],
+                "kunci": "2-koma-2-koma-2-koma-4-koma-4-koma-1",
+                "petunjuk": "Angka yang sangat mungkin muncul paling banyak di sisi dadu.",
+                "alasan": "Angka 2 sangat mungkin (3 sisi), angka 4 mungkin (2 sisi), angka 1 kurang mungkin (1 sisi)."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Dadu 8 sisi semuanya bertuliskan 8. Mendapat angka 8 termasuk apa?",
+                "pilihan": [
+                  {
+                    "id": "sangat-mungkin",
+                    "label": "Sangat mungkin"
+                  },
+                  {
+                    "id": "mungkin",
+                    "label": "Mungkin"
+                  },
+                  {
+                    "id": "pasti",
+                    "label": "Pasti"
+                  }
+                ],
+                "kunci": "pasti",
+                "petunjuk": "Angka berapa saja yang bisa muncul?",
+                "alasan": "Semua sisi bertuliskan 8, jadi pasti mendapat angka 8."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "cerita": "Ada 10 bola dalam tas.",
+                "tanya": "Isi tas mana yang sesuai dengan skala peluang ini?",
+                "gambar": "Skala peluang: bola kuning di kurang mungkin, bola merah di mungkin, bola putih di sangat mungkin.",
+                "pilihan": [
+                  {
+                    "id": "4-putih-koma-4-merah-koma-2-kuning",
+                    "label": "4 putih, 4 merah, 2 kuning"
+                  },
+                  {
+                    "id": "6-putih-koma-3-merah-koma-1-kuning",
+                    "label": "6 putih, 3 merah, 1 kuning"
+                  },
+                  {
+                    "id": "1-putih-koma-3-merah-koma-6-kuning",
+                    "label": "1 putih, 3 merah, 6 kuning"
+                  }
+                ],
+                "kunci": "6-putih-koma-3-merah-koma-1-kuning",
+                "petunjuk": "Warna yang sangat mungkin harus paling banyak.",
+                "alasan": "Putih sangat mungkin, merah mungkin, kuning kurang mungkin. Jadi putih paling banyak dan kuning paling sedikit."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "cerita": "Ada 15 bola dalam tas.",
+                "tanya": "Isi tas mana yang sesuai dengan skala peluang ini?",
+                "gambar": "Skala peluang: bola hijau dan bola biru di mungkin, bola merah di sangat mungkin.",
+                "pilihan": [
+                  {
+                    "id": "7-merah-koma-4-hijau-koma-4-biru",
+                    "label": "7 merah, 4 hijau, 4 biru"
+                  },
+                  {
+                    "id": "5-merah-koma-5-hijau-koma-5-biru",
+                    "label": "5 merah, 5 hijau, 5 biru"
+                  },
+                  {
+                    "id": "3-merah-koma-6-hijau-koma-6-biru",
+                    "label": "3 merah, 6 hijau, 6 biru"
+                  }
+                ],
+                "kunci": "7-merah-koma-4-hijau-koma-4-biru",
+                "petunjuk": "Merah sangat mungkin, hijau dan biru sama-sama mungkin.",
+                "alasan": "Merah harus paling banyak, sedangkan hijau dan biru kira-kira sama. 7 + 4 + 4 = 15."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Skala peluang dari data bencana",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Bencana apa yang sangat mungkin terjadi di Sulawesi Tengah?",
+                "gambar": "Tabel bencana per desa/kelurahan di Sulawesi Tengah: tanah longsor 133, banjir 567, gempa bumi 556, tsunami 0, gunung meletus 0.",
+                "pilihan": [
+                  {
+                    "id": "tsunami",
+                    "label": "Tsunami"
+                  },
+                  {
+                    "id": "gunung-meletus",
+                    "label": "Gunung meletus"
+                  },
+                  {
+                    "id": "banjir",
+                    "label": "Banjir"
+                  }
+                ],
+                "kunci": "banjir",
+                "petunjuk": "Cari angka terbesar di tabel.",
+                "alasan": "Banjir terjadi di 567 desa atau kelurahan, paling banyak di tabel."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Di mana gunung meletus pada skala peluang data ini?",
+                "gambar": "Tabel bencana per desa/kelurahan di Sulawesi Tengah: tanah longsor 133, banjir 567, gempa bumi 556, tsunami 0, gunung meletus 0.",
+                "pilihan": [
+                  {
+                    "id": "mungkin",
+                    "label": "Mungkin"
+                  },
+                  {
+                    "id": "tidak-mungkin",
+                    "label": "Tidak mungkin"
+                  },
+                  {
+                    "id": "sangat-mungkin",
+                    "label": "Sangat mungkin"
+                  }
+                ],
+                "kunci": "tidak-mungkin",
+                "petunjuk": "Lihat angka gunung meletus di tabel.",
+                "alasan": "Angkanya 0, jadi menurut data ini gunung meletus ada di tidak mungkin."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Di mana tanah longsor pada skala peluang data ini?",
+                "gambar": "Tabel bencana per desa/kelurahan di Sulawesi Tengah: tanah longsor 133, banjir 567, gempa bumi 556, tsunami 0, gunung meletus 0.",
+                "pilihan": [
+                  {
+                    "id": "mungkin",
+                    "label": "Mungkin"
+                  },
+                  {
+                    "id": "pasti",
+                    "label": "Pasti"
+                  },
+                  {
+                    "id": "tidak-mungkin",
+                    "label": "Tidak mungkin"
+                  }
+                ],
+                "kunci": "mungkin",
+                "petunjuk": "Bandingkan 133 dengan angka bencana lain.",
+                "alasan": "Tanah longsor terjadi di 133 desa, lebih sedikit dari banjir dan gempa. Kunci buku menaruhnya di mungkin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B bagian 1: membandingkan peluang dalam permainan, adil dan kurang adil (TP 4-5).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Banyak kemungkinan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "angka",
+                "tanya": "Peluang mendapat sisi garuda adalah 1 dari berapa kemungkinan?",
+                "gambar": "Uang logam 500 rupiah dengan sisi garuda dan sisi angka.",
+                "kunci": 2,
+                "satuan": "kemungkinan",
+                "petunjuk": "Hitung sisi uang logam.",
+                "alasan": "Uang logam punya 2 sisi: garuda dan angka. Jadi 1 dari 2 kemungkinan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "angka",
+                "tanya": "Peluang mendapat angka 6 adalah 1 dari berapa kemungkinan?",
+                "gambar": "Sebuah dadu biasa bersisi 1 sampai 6.",
+                "kunci": 6,
+                "satuan": "kemungkinan",
+                "petunjuk": "Hitung sisi dadu.",
+                "alasan": "Dadu punya 6 sisi, jadi peluang mendapat angka 6 adalah 1 dari 6."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "angka",
+                "cerita": "Lomba menyanyi kategori 1 untuk siswa SD kelas 4-6 punya 12 peserta. Dhien salah satunya.",
+                "tanya": "Ada berapa peserta lain yang menjadi lawan Dhien?",
+                "kunci": 11,
+                "satuan": "peserta",
+                "petunjuk": "Dhien juga termasuk peserta kategori 1.",
+                "alasan": "Kategori 1 punya 12 peserta. Tanpa Dhien ada 11 peserta lain."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Siapa paling mungkin menang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang punya peluang menang paling besar?",
+                "gambar": "Roda putar ketua kelas: bagian Maryam paling luas, lalu Abdillah, Tuti, dan bagian Reimon paling sempit.",
+                "pilihan": [
+                  {
+                    "id": "reimon",
+                    "label": "Reimon"
+                  },
+                  {
+                    "id": "tuti",
+                    "label": "Tuti"
+                  },
+                  {
+                    "id": "maryam",
+                    "label": "Maryam"
+                  }
+                ],
+                "kunci": "maryam",
+                "petunjuk": "Cari bagian roda yang paling luas.",
+                "alasan": "Bagian Maryam paling luas, jadi peluangnya menang paling besar."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "cerita": "Pemain 1 menang bila mendapat 4. Pemain 2 menang bila mendapat 1 atau 5. Pemain 3 menang bila mendapat 2, 3, atau 4.",
+                "tanya": "Pemain mana yang punya peluang menang paling besar?",
+                "pilihan": [
+                  {
+                    "id": "pemain-1",
+                    "label": "Pemain 1"
+                  },
+                  {
+                    "id": "pemain-3",
+                    "label": "Pemain 3"
+                  },
+                  {
+                    "id": "pemain-2",
+                    "label": "Pemain 2"
+                  }
+                ],
+                "kunci": "pemain-3",
+                "petunjuk": "Hitung banyak angka yang membuat tiap pemain menang.",
+                "alasan": "Pemain 3 menang dengan 3 angka, Pemain 2 dengan 2 angka, Pemain 1 hanya 1 angka."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Apakah sebaiknya roda putar ini dipakai memilih ketua kelas?",
+                "gambar": "Roda putar ketua kelas: bagian Maryam paling luas, lalu Abdillah, Tuti, dan bagian Reimon paling sempit.",
+                "pilihan": [
+                  {
+                    "id": "tidak-koma-karena-bagiannya-tidak-sama-besar",
+                    "label": "Tidak, karena bagiannya tidak sama besar"
+                  },
+                  {
+                    "id": "ya-koma-karena-semua-nama-ada",
+                    "label": "Ya, karena semua nama ada"
+                  },
+                  {
+                    "id": "ya-koma-karena-maryam-pantas",
+                    "label": "Ya, karena Maryam pantas"
+                  }
+                ],
+                "kunci": "tidak-koma-karena-bagiannya-tidak-sama-besar",
+                "petunjuk": "Apakah setiap calon punya peluang yang sama?",
+                "alasan": "Bagian tiap calon tidak sama besar, jadi kurang adil. Sebaiknya dibuat roda dengan bagian yang sama besar."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Adil atau kurang adil",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "cerita": "Pemain 1 memakai 1 dadu dan menang bila mendapat 3. Pemain 2 memakai 1 dadu dan menang bila mendapat 6.",
+                "tanya": "Permainan ini adil atau kurang adil?",
+                "pilihan": [
+                  {
+                    "id": "adil",
+                    "label": "Adil"
+                  },
+                  {
+                    "id": "kurang-adil",
+                    "label": "Kurang adil"
+                  }
+                ],
+                "kunci": "adil",
+                "petunjuk": "Hitung angka menang tiap pemain.",
+                "alasan": "Setiap pemain menang dengan 1 angka dari 6. Peluangnya sama, jadi adil."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "cerita": "Pemain 1 memakai 1 dadu dan menang bila mendapat 3. Pemain 2 memakai 2 dadu dan menang bila mendapat 6.",
+                "tanya": "Permainan ini adil atau kurang adil?",
+                "pilihan": [
+                  {
+                    "id": "adil",
+                    "label": "Adil"
+                  },
+                  {
+                    "id": "kurang-adil",
+                    "label": "Kurang adil"
+                  }
+                ],
+                "kunci": "kurang-adil",
+                "petunjuk": "Pemain mana yang punya lebih banyak kesempatan?",
+                "alasan": "Pemain 2 melempar 2 dadu, jadi peluangnya mendapat 6 lebih besar. Permainan kurang adil."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "cerita": "Pemain 1 menang bila mendapat 1 atau 3. Pemain 2 menang bila mendapat 5 atau 6. Keduanya memakai 1 dadu.",
+                "tanya": "Permainan ini adil atau kurang adil?",
+                "pilihan": [
+                  {
+                    "id": "adil",
+                    "label": "Adil"
+                  },
+                  {
+                    "id": "kurang-adil",
+                    "label": "Kurang adil"
+                  }
+                ],
+                "kunci": "adil",
+                "petunjuk": "Hitung angka menang tiap pemain.",
+                "alasan": "Setiap pemain menang dengan 2 angka dari 6. Peluangnya sama, jadi adil."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "cerita": "Pemain A menang bila uang logamnya sisi gambar. Pemain B menang bila dadunya angka 6.",
+                "tanya": "Pemain A memakai uang logam, pemain B memakai dadu. Permainan ini?",
+                "pilihan": [
+                  {
+                    "id": "adil",
+                    "label": "Adil"
+                  },
+                  {
+                    "id": "kurang-adil",
+                    "label": "Kurang adil"
+                  }
+                ],
+                "kunci": "kurang-adil",
+                "petunjuk": "Bandingkan 1 dari 2 dengan 1 dari 6.",
+                "alasan": "Pemain uang logam punya peluang 1 dari 2, pemain dadu 1 dari 6. Peluangnya berbeda, jadi kurang adil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B bagian 2: membandingkan peluang dua kejadian untuk mengambil keputusan (TP 4-5).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Warna paling mungkin terambil",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Warna permen apa yang paling mungkin terambil acak?",
+                "gambar": "Permen kelompok Dhien: 3 merah, 1 kuning, 1 jingga, 1 merah muda.",
+                "pilihan": [
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "jingga",
+                    "label": "Jingga"
+                  },
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Cari warna yang paling banyak.",
+                "alasan": "Ada 3 permen merah, sedangkan warna lain hanya 1. Merah paling mungkin terambil."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bungkus cokelat warna apa yang paling mungkin terambil acak?",
+                "gambar": "Kotak A berisi cokelat mini: 3 bungkus perak, 2 bungkus cokelat keemasan, 2 bungkus hitam.",
+                "pilihan": [
+                  {
+                    "id": "cokelat-keemasan",
+                    "label": "Cokelat keemasan"
+                  },
+                  {
+                    "id": "perak",
+                    "label": "Perak"
+                  },
+                  {
+                    "id": "hitam",
+                    "label": "Hitam"
+                  }
+                ],
+                "kunci": "perak",
+                "petunjuk": "Hitung bungkus tiap warna.",
+                "alasan": "Ada 3 bungkus perak, 2 cokelat keemasan, dan 2 hitam. Perak paling mungkin."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Sedotan warna apa yang paling mungkin terambil acak?",
+                "gambar": "Kotak B berisi sedotan: 4 biru, 3 kuning, 2 merah muda, 1 hijau.",
+                "pilihan": [
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "merah-muda",
+                    "label": "Merah muda"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Hitung sedotan tiap warna.",
+                "alasan": "Ada 4 sedotan biru, 3 kuning, 2 merah muda, dan 1 hijau. Biru paling mungkin."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Memilih kotak terbaik",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Ibu Dhien ingin piring, yaitu bola biru. Kotak Mantap: 4 biru dari 7 bola. Kotak Spektakuler: 3 biru dari 7 bola.",
+                "tanya": "Kotak mana yang sebaiknya dipilih Ibu Dhien?",
+                "pilihan": [
+                  {
+                    "id": "kotak-mantap",
+                    "label": "Kotak Mantap"
+                  },
+                  {
+                    "id": "kotak-spektakuler",
+                    "label": "Kotak Spektakuler"
+                  }
+                ],
+                "kunci": "kotak-mantap",
+                "petunjuk": "Bandingkan bola biru dari 7 bola di tiap kotak.",
+                "alasan": "Kotak Mantap punya 4 bola biru dari 7. Kotak Spektakuler hanya 3 dari 7."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Kotak mana yang dipilih anak yang ingin kotak pensil?",
+                "gambar": "Kotak 1: 2 kotak pensil, 3 pensil dan penghapus, 6 buku bacaan. Kotak 2: 4 kotak pensil, 4 pensil dan penghapus, 3 buku bacaan.",
+                "pilihan": [
+                  {
+                    "id": "kotak-1",
+                    "label": "Kotak 1"
+                  },
+                  {
+                    "id": "kotak-2",
+                    "label": "Kotak 2"
+                  }
+                ],
+                "kunci": "kotak-2",
+                "petunjuk": "Hitung kotak pensil di tiap kotak.",
+                "alasan": "Kotak 2 punya 4 kotak pensil, Kotak 1 hanya 2. Isi kedua kotak sama-sama 11 barang."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Kotak mana yang dipilih anak yang ingin buku bacaan?",
+                "gambar": "Kotak 1: 2 kotak pensil, 3 pensil dan penghapus, 6 buku bacaan. Kotak 2: 4 kotak pensil, 4 pensil dan penghapus, 3 buku bacaan.",
+                "pilihan": [
+                  {
+                    "id": "kotak-1",
+                    "label": "Kotak 1"
+                  },
+                  {
+                    "id": "kotak-2",
+                    "label": "Kotak 2"
+                  }
+                ],
+                "kunci": "kotak-1",
+                "petunjuk": "Hitung buku bacaan di tiap kotak.",
+                "alasan": "Kotak 1 punya 6 buku bacaan, Kotak 2 hanya 3. Jadi pilih Kotak 1."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "tanya": "Kotak mana yang dipilih anak yang ingin buku bacaan?",
+                "gambar": "Kotak X: 5 kotak pensil, 12 buku bacaan, 6 pensil dan penghapus. Kotak Y: 4 kotak pensil, 3 buku bacaan, 4 pensil dan penghapus.",
+                "pilihan": [
+                  {
+                    "id": "kotak-x",
+                    "label": "Kotak X"
+                  },
+                  {
+                    "id": "kotak-y",
+                    "label": "Kotak Y"
+                  }
+                ],
+                "kunci": "kotak-x",
+                "petunjuk": "Bandingkan buku bacaan dengan seluruh isi kotak.",
+                "alasan": "Di Kotak X, 12 dari 23 barang adalah buku, lebih dari separuh. Di Kotak Y hanya 3 dari 11."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Memilih dadu dan memahami peluang besar",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Dadu mana yang dipilih agar mudah mendapat angka 3?",
+                "pilihan": [
+                  {
+                    "id": "1-koma-1-koma-3-koma-3-koma-6-koma-6",
+                    "label": "1, 1, 3, 3, 6, 6"
+                  },
+                  {
+                    "id": "1-koma-2-koma-3-koma-4-koma-5-koma-6",
+                    "label": "1, 2, 3, 4, 5, 6"
+                  }
+                ],
+                "kunci": "1-koma-1-koma-3-koma-3-koma-6-koma-6",
+                "petunjuk": "Hitung angka 3 di tiap dadu.",
+                "alasan": "Dadu 1, 1, 3, 3, 6, 6 punya dua angka 3, dadu biasa hanya satu."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Dadu mana yang dipilih agar mudah mendapat angka 3?",
+                "pilihan": [
+                  {
+                    "id": "dadu-piramida-1-koma-2-koma-3-koma-4",
+                    "label": "Dadu piramida 1, 2, 3, 4"
+                  },
+                  {
+                    "id": "dadu-kubus-1-koma-2-koma-3-koma-4-koma-5-koma-6",
+                    "label": "Dadu kubus 1, 2, 3, 4, 5, 6"
+                  }
+                ],
+                "kunci": "dadu-piramida-1-koma-2-koma-3-koma-4",
+                "petunjuk": "Keduanya punya satu angka 3. Bandingkan banyak sisinya.",
+                "alasan": "Dadu piramida hanya punya 4 kemungkinan, jadi peluang angka 3 lebih besar daripada di dadu 6 sisi."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Apakah memilih Kotak Mantap pasti mendapat piring?",
+                "pilihan": [
+                  {
+                    "id": "ya-koma-pasti-mendapat-piring",
+                    "label": "Ya, pasti mendapat piring"
+                  },
+                  {
+                    "id": "tidak-mungkin-mendapat-piring",
+                    "label": "Tidak mungkin mendapat piring"
+                  },
+                  {
+                    "id": "belum-tentu-koma-peluangnya-besar-tetapi-tidak-pasti",
+                    "label": "Belum tentu, peluangnya besar tetapi tidak pasti"
+                  }
+                ],
+                "kunci": "belum-tentu-koma-peluangnya-besar-tetapi-tidak-pasti",
+                "petunjuk": "Ingat beda sangat mungkin dan pasti.",
+                "alasan": "Kotak Mantap masih berisi 3 bola yang bukan biru, jadi piring belum tentu didapat."
+              },
+              {
+                "id": "p4-c4",
+                "jenis": "pilihan",
+                "cerita": "Lomba menyanyi kategori SD punya 12 peserta. Kategori SMP punya 35 peserta.",
+                "tanya": "Bila Dhien sudah SMP, peluang menangnya lebih besar atau kecil?",
+                "pilihan": [
+                  {
+                    "id": "lebih-besar",
+                    "label": "Lebih besar"
+                  },
+                  {
+                    "id": "lebih-kecil",
+                    "label": "Lebih kecil"
+                  },
+                  {
+                    "id": "sama-saja",
+                    "label": "Sama saja"
+                  }
+                ],
+                "kunci": "lebih-kecil",
+                "petunjuk": "Bandingkan banyak peserta SD dan SMP.",
+                "alasan": "Kategori SMP punya 35 peserta, lebih banyak dari 12 peserta SD. Peluang menangnya lebih kecil."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Peluang adalah seberapa mungkin suatu kejadian terjadi.",
+    "Skala peluang: tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti.",
+    "Makin banyak benda yang diinginkan, makin besar peluang terambil acak.",
+    "Permainan adil memberi setiap pemain peluang menang yang sama.",
+    "Untuk memilih, bandingkan peluang dua kejadian; peluang besar belum tentu pasti."
+  ],
+  "ideGame": "Pasar Malam Peluang: anak menyusun kartu kejadian di skala peluang, mengisi tas bola sesuai skala, memilih dadu atau roda putar yang adil, dan memilih kotak hadiah dengan peluang terbesar (dari Eksplorasi 4.1-4.3 dan Uji Kompetensi)."
+}

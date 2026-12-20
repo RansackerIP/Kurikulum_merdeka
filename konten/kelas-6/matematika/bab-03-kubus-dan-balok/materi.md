@@ -11,7 +11,7 @@ Berkas data: `mtk-6-3.json` dan `rujukan.json`.
 
 > Geometri (Capaian Pembelajaran Kelas VI): Di akhir kelas VI, peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping). Mereka dapat membandingkan karakteristik antarbangun ruang, dan menentukan lokasi pada peta yang menggunakan sistem berpetak. (Buku Guru hlm. 6)
 
-> Geometri (Capaian berdasarkan domain, Fase C): Di akhir fase C, peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping). Mereka dapat membandingkan karakteristik antar bangun datar dan antar bangun ruang. Mereka dapat menentukan lokasi pada peta yang menggunakan sistem berpetak. (Buku Guru hlm. 5)
+> Geometri (Capaian berdasarkan domain, Fase C): Di akhir fase C, peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping). Mereka dapat membandingkan karakteristik antarbangun datar dan antarbangun ruang. Mereka dapat menentukan lokasi pada peta yang menggunakan sistem berpetak. (Buku Guru hlm. 5)
 
 ## Tujuan Pembelajaran (persis sesuai buku)
 

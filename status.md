@@ -137,3 +137,4 @@ Status:
 | 6 | matematika | 1 | Pecahan dan Desimal | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-01-pecahan-dan-desimal/` |
 | 6 | matematika | 2 | Rasio | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-02-rasio/` |
 | 6 | matematika | 3 | Kubus dan Balok | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-03-kubus-dan-balok/` |
+| 6 | matematika | 4 | Peluang | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-04-peluang/` |

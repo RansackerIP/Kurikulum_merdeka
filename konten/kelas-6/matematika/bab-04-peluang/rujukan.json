@@ -1,0 +1,767 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-6-4",
+  "fase": "C",
+  "elemen": [
+    "Analisis Data dan Peluang"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-5-8",
+    "mtk-6-2"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-900-4",
+      "file": "sumber/kelas-6/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-917-2",
+      "file": "sumber/kelas-6/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Di akhir kelas VI, peserta didik dapat menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "elemen": "Analisis Data dan Peluang",
+      "halaman": {
+        "bukuGuru": [
+          "6"
+        ]
+      }
+    },
+    {
+      "teks": "Di akhir fase C, peserta didik dapat mengurutkan, membandingkan, menyajikan, dan menganalisis data banyak benda dan data hasil pengukuran dalam bentuk gambar, piktogram, diagram batang, dan tabel frekuensi untuk mendapatkan informasi. Mereka dapat menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "elemen": "Analisis Data dan Peluang",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "melihat kegunaan konsep peluang dalam kehidupan sehari-hari",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "103"
+        ]
+      }
+    },
+    {
+      "teks": "mengenal apa itu peluang",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "103"
+        ]
+      }
+    },
+    {
+      "teks": "membuat skala peluang",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "103"
+        ]
+      }
+    },
+    {
+      "teks": "membandingkan peluang dari dua kejadian untuk membuat keputusan",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "103"
+        ]
+      }
+    },
+    {
+      "teks": "menerapkan konsep peluang untuk memecahkan masalah dan mencoba memenangkan permainan",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "103"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Skala Peluang",
+      "pembagian": "buku",
+      "materiId": [
+        "peluang-sehari-hari",
+        "skala-peluang",
+        "skala-dari-benda",
+        "percobaan-roda-putar"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2,
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "114-124"
+        ],
+        "bukuSiswa": [
+          "104-115"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Membandingkan Peluang Kejadian",
+      "pembagian": "buku",
+      "materiId": [
+        "permainan-adil",
+        "membandingkan-dua-kejadian"
+      ],
+      "tujuanPembelajaran": [
+        4,
+        5
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "124-135"
+        ],
+        "bukuSiswa": [
+          "115-130"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "117"
+        ],
+        "bukuSiswa": [
+          "106"
+        ]
+      },
+      "catatan": "Eksplorasi 4.1 pernyataan 5; kunci BG setuju."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "115-118"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Contoh skala peluang BS hlm. 108."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "115-118"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Contoh skala peluang BS hlm. 108."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "117"
+        ],
+        "bukuSiswa": [
+          "105"
+        ]
+      },
+      "catatan": "Eksplorasi 4.1 pernyataan 2; kunci BG tidak setuju."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "117-118"
+        ],
+        "bukuSiswa": [
+          "105"
+        ]
+      },
+      "catatan": "Eksplorasi 4.1 pernyataan 3; kunci BG tidak setuju."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "117"
+        ],
+        "bukuSiswa": [
+          "105"
+        ]
+      },
+      "catatan": "Eksplorasi 4.1 pernyataan 1; kunci BG tidak setuju."
+    },
+    {
+      "varianId": "p1-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "116"
+        ],
+        "bukuSiswa": [
+          "105"
+        ]
+      },
+      "catatan": "Permasalahan Subbab A; kunci BG."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "107-108"
+        ]
+      },
+      "catatan": "Lima kategori skala peluang."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Contoh skala peluang BS hlm. 108."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Contoh rak buku Dhien."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Contoh rak buku Dhien."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Contoh rak buku Dhien."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "122"
+        ],
+        "bukuSiswa": [
+          "111"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 3a; kunci BG."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "122"
+        ],
+        "bukuSiswa": [
+          "112"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 3d; kunci BG."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "122"
+        ],
+        "bukuSiswa": [
+          "112"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 3e; kunci BG (catatan guru: 4 putih, 4 merah, 2 kuning tidak sesuai)."
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "122"
+        ],
+        "bukuSiswa": [
+          "112-113"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 3f; salah satu kunci BG."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "121"
+        ],
+        "bukuSiswa": [
+          "110"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 1g; kunci BG (gempa bumi dan banjir sangat mungkin)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "121"
+        ],
+        "bukuSiswa": [
+          "110"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 1g; kunci BG."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "121"
+        ],
+        "bukuSiswa": [
+          "110"
+        ]
+      },
+      "catatan": "Latihan 4.1 no. 1g; kunci BG."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "127"
+        ],
+        "bukuSiswa": [
+          "119"
+        ]
+      },
+      "catatan": "Latihan 4.2 no. 1; kunci BG."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "126"
+        ],
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Pembahasan Eksplorasi 4.2."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "125"
+        ],
+        "bukuSiswa": [
+          "115-116"
+        ]
+      },
+      "catatan": "Permasalahan Subbab B."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "127"
+        ],
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Latihan 4.2 no. 2; kunci BG."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "132"
+        ],
+        "bukuSiswa": [
+          "126-127"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2a; kunci BG."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "127"
+        ],
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Latihan 4.2 no. 2 poin 2; kunci BG."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5a; kunci BG adil."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5b; kunci BG kurang adil."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5c; kunci BG adil."
+    },
+    {
+      "varianId": "p3-c4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "126-127"
+        ],
+        "bukuSiswa": [
+          "117-119"
+        ]
+      },
+      "catatan": "Eksplorasi 4.2 ronde 3 dan pembahasannya."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "128-129"
+        ],
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Pembahasan Eksplorasi 4.3."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "131"
+        ],
+        "bukuSiswa": [
+          "124"
+        ]
+      },
+      "catatan": "Latihan 4.3 no. 1a; kunci BG warna silver (jumlah dibaca dari gambar BS)."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "131"
+        ],
+        "bukuSiswa": [
+          "124"
+        ]
+      },
+      "catatan": "Latihan 4.3 no. 1b; kunci BG warna biru (jumlah dibaca dari gambar BS)."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "129-130"
+        ],
+        "bukuSiswa": [
+          "122-123"
+        ]
+      },
+      "catatan": "Cerita Toko Sukamaju."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "131"
+        ],
+        "bukuSiswa": [
+          "124-125"
+        ]
+      },
+      "catatan": "Latihan 4.3 no. 2a; kunci BG Kotak 2."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "131"
+        ],
+        "bukuSiswa": [
+          "124-125"
+        ]
+      },
+      "catatan": "Latihan 4.3 no. 2b; kunci BG Kotak 1."
+    },
+    {
+      "varianId": "p4-b4",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "131"
+        ],
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Latihan 4.3 no. 3b (soal tantangan); jawaban dihitung penyusun dari gambar BS karena kunci BG hanya menulis \"Kotak x\"."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "127"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4a; kunci BG pilihan 2."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4c (soal tantangan); jawaban pilihan 2 sesuai kunci BG, alasan diperbaiki."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "130"
+        ],
+        "bukuSiswa": [
+          "123"
+        ]
+      },
+      "catatan": "Ayo Bernalar; kunci BG hlm. 130."
+    },
+    {
+      "varianId": "p4-c4",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "125"
+        ],
+        "bukuSiswa": [
+          "116"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kritis Subbab B; jawaban disimpulkan penyusun (BG tidak memberi kunci)."
+    }
+  ],
+  "alatBantu": [
+    "alat-dadu-uang-logam",
+    "alat-kantong-acak",
+    "alat-roda-putar",
+    "alat-skala-peluang"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 6 bagian)",
+      "keterangan": "Subbab A-B dari buku; isi tiap subbab dibagi penyusun menjadi bagian materi."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 4.1-4.3, Ayo Mencoba, dan Uji Kompetensi."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal isian dan uraian buku dijadikan soal pilihan, urutkan, atau angka."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Disusun penyusun dari Diferensiasi BG dan kegiatan buku (permen, kancing, dadu)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab dan Kata Kunci BS hlm. 103."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "Dari bagian Miskonsepsi BG hlm. 118 dan 130 serta kesimpulan Eksplorasi 4.1 BG hlm. 117-118; dirumuskan ulang penyusun."
+    },
+    {
+      "bagian": "varian p4-b4, p4-c4",
+      "keterangan": "Jawaban disimpulkan penyusun (lihat catatan review)."
+    }
+  ],
+  "catatanReview": [
+    "Elemen Analisis Data dan Peluang dari CP Kelas VI BG hlm. 6 dan CP Fase C hlm. 5.",
+    "Prasyarat mtk-5-8 dan mtk-6-2 disimpulkan penyusun dari Ayo Mengingat Kembali BS hlm. 104 dan BS hlm. 123 (\"rasio peluang\").",
+    "TP diambil dari BG hlm. 110. ATP Unit 6.4 BG hlm. 7 berbeda isi (menyebut diagram pohon dan peluang sebagai bilangan antara 0 dan 1), padahal BG hlm. 111-112 menegaskan peluang belum dinyatakan sebagai pecahan. App mengikuti TP bab dan tidak memakai pecahan.",
+    "TP BS hlm. 103 sedikit berbeda dari BG (butir 2 \"dengan belajar membuat skala peluang\", ada butir \"melakukan percobaan\"). App memakai rumusan BG.",
+    "Kunci Latihan 4.3 no. 3 (soal tantangan) BG hlm. 131 hanya menulis \"Kotak x\" untuk ketiga pertanyaan. Dari gambar BS hlm. 125 (X: 5 kotak pensil, 12 buku, 6 pensil dan penghapus; Y: 4, 3, 4), jawaban penyusun: kotak pensil Y, buku bacaan X, pensil dan penghapus Y. App hanya memakai pertanyaan buku bacaan (perbedaannya jelas tanpa pecahan).",
+    "Kunci Uji Kompetensi no. 4c BG hlm. 133 memilih dadu piramida dengan alasan \"total kemungkinan kejadian lebih banyak\"; seharusnya lebih sedikit (4 sisi dibanding 6). App memakai jawaban yang sama dengan alasan yang diperbaiki.",
+    "Pengayaan BG hlm. 135 menulis sandi 1 digit punya 9 kemungkinan (1-9) dan 2 digit 99 variasi; bila angka 0 dihitung, jumlahnya 10 dan 100. Pengayaan sandi tidak dibuat soal.",
+    "Uji Kompetensi no. 2: Pemain 1 (angka 4) dan Pemain 3 (2, 3, atau 4) sama-sama menang bila keluar angka 4. Kunci BG tetap benar (Pemain 3 paling besar); guru dapat menjelaskan bila anak bertanya.",
+    "Isi Kotak A dan B (Latihan 4.3 no. 1) serta Kotak 1 dan 2 (no. 2) dihitung penyusun dari gambar BS hlm. 124; jawabannya sesuai kunci BG.",
+    "Ayo Berpikir Kritis Subbab B (peluang Dhien bila SMP) tidak berkunci di BG; jawaban \"lebih kecil\" disimpulkan penyusun dari banyak peserta (12 dan 35).",
+    "Latihan 4.1 no. 1a (lauk makan malam), no. 2 (data bencana lewat kode QR), teka-teki lemari Ayah, percobaan roda putar, dan permainan Penuhi Lingkaran bergantung pada data atau lembar anak; tidak dibuat soal tertutup.",
+    "Tautan situs luar (Ayo Menggunakan Teknologi BS hlm. 104 dan 115, video roda putar, situs keamanan sandi) tidak dimasukkan ke app.",
+    "Cerita pembuka menyebut gempa bumi dan perubahan iklim; app hanya memakai pesan menjaga lingkungan tanpa detail bencana yang menakutkan."
+  ]
+}
