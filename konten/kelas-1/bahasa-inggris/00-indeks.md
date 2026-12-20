@@ -17,7 +17,7 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 5 | I have four books | `big-1-5` | `bab-05-i-have-four-books/` | 43-53 / 28-35 | `big-1-4` | review-guru |
 | 6 | My garden is colorful | `big-1-6` | `bab-06-my-garden-is-colorful/` | 54-61 / 36-41 | `big-1-5` | review-guru |
 | 7 | It is a big circle | `big-1-7` | `bab-07-it-is-a-big-circle/` | 62-72 / 42-47 | `big-1-6` | review-guru |
-| 8 | I have two pencils | `big-1-8` | `bab-08-i-have-two-pencils/` | 73-77 / 48-52 | `big-1-5` | mentah |
+| 8 | I have two pencils | `big-1-8` | `bab-08-i-have-two-pencils/` | 73-77 / 48-52 | `big-1-5` | review-guru |
 | 9 | At Cici's farm | `big-1-9` | `bab-09-at-cicis-farm/` | 78-88 / 53-58 | `big-1-8` | mentah |
 | 10 | She is Cici and he is Made | `big-1-10` | `bab-10-she-is-cici-and-he-is-made/` | 89-95 / 59-62 | `big-1-2` | mentah |
 | 11 | Aisyah's family | `big-1-11` | `bab-11-aisyahs-family/` | 96-104 / 63-67 | `big-1-10` | mentah |
