@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pjok | 1 | Eksplorasi Gerak | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-01-eksplorasi-gerak/` |
 | 5 | pjok | 2 | Berpikir Cerdas, Bergerak Taktis | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-02-berpikir-cerdas-bergerak-taktis/` |
+| 5 | pjok | 3 | Aturan Baru, Permainan Seru | review-guru | 2026-12-20 | `konten/kelas-5/pjok/bab-03-aturan-baru-permainan-seru/` |

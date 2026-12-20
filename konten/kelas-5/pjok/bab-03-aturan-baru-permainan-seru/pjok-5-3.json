@@ -1,0 +1,933 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-5-3",
+    "kelas": 5,
+    "mapel": "pjok",
+    "nomor": 3,
+    "judul": "Aturan Baru, Permainan Seru",
+    "konsep": "konsep dasar permainan serta cara merancang dan menguji aturan baru supaya permainan adil dan inklusif",
+    "tujuan": [
+      "Peserta didik dapat merancang dan menguji aturan alternatif dan modifikasi permainan untuk permainan yang adil dan inklusif."
+    ],
+    "sumber": "Buku Siswa PJOK SD/MI Kelas V (2024) hlm. 83-106; Panduan Guru PJOK SD/MI Kelas V (2024) hlm. 13-16, 131-170",
+    "catatan": "Subbab A-C mengikuti Buku Siswa dan Panduan Guru. Lima soal pilihan ganda Uji Kompetensi (BS hlm. 104-105, kunci BG hlm. 157) dipakai; soal lain adaptasi atau usulan dari isi buku; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "bermain",
+      "arti": "Kegiatan bebas dan spontan untuk bersenang-senang."
+    },
+    {
+      "kata": "permainan",
+      "arti": "Kegiatan bermain yang punya aturan, tujuan, awal, dan akhir."
+    },
+    {
+      "kata": "konsep permainan",
+      "arti": "Dasar sebuah permainan: aturan, tujuan, pemain, dan alat."
+    },
+    {
+      "kata": "modifikasi permainan",
+      "arti": "Mengubah aturan, lapangan, alat, atau jumlah pemain supaya permainan cocok untuk semua."
+    },
+    {
+      "kata": "permainan inklusif",
+      "arti": "Permainan yang dirancang supaya semua anak bisa ikut, apa pun latar belakangnya."
+    },
+    {
+      "kata": "prinsip keadilan",
+      "arti": "Setiap pemain mendapat kesempatan yang sama tanpa dibeda-bedakan."
+    },
+    {
+      "kata": "prinsip keamanan",
+      "arti": "Aturan yang melindungi pemain dari cedera."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bermain-sama-permainan",
+      "anggapan": "Bermain dan permainan itu sama saja.",
+      "pelurusan": "Bermain lebih bebas dan spontan; permainan punya aturan dan tujuan yang jelas."
+    },
+    {
+      "id": "aturan-baku",
+      "anggapan": "Aturan permainan tidak boleh diubah sama sekali.",
+      "pelurusan": "Aturan permainan bisa diubah bersama-sama supaya cocok dengan pemain, lapangan, dan alat."
+    },
+    {
+      "id": "inklusif-mudah",
+      "anggapan": "Permainan inklusif berarti permainan yang dibuat paling mudah.",
+      "pelurusan": "Permainan inklusif membuat semua anak bisa ikut dan merasa tertantang sesuai kemampuannya."
+    },
+    {
+      "id": "modifikasi-sekali",
+      "anggapan": "Setelah aturan baru dibuat, permainan langsung selesai dirancang.",
+      "pelurusan": "Aturan baru perlu dicoba, diamati, dan didiskusikan, lalu diperbaiki."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bermain-permainan",
+      "judul": "Bermain dan permainan",
+      "penjelasan": [
+        "Teman-teman yang berbeda tetap bisa bermain bersama dengan gembira.",
+        "Bermain adalah kegiatan bebas dan spontan untuk bersenang-senang.",
+        "Contohnya anak-anak bermain di taman bersama teman.",
+        "Permainan lebih teratur: ada aturan, tujuan, awal, tengah, dan akhir.",
+        "Gobak sodor dan sepak bola dimainkan beregu, lompat tali bisa sendiri.",
+        "Aturan permainan tidak baku, jadi bisa diubah sesuai kebutuhan.",
+        "Bermain melatih gerak, kreativitas, kerja sama, dan kesehatan mental."
+      ],
+      "contoh": [
+        "Bermain bebas di taman.",
+        "Permainan gobak sodor."
+      ],
+      "ideInteraksi": "Anak memilah kartu kegiatan ke kotak \"bermain\" (bebas) atau \"permainan\" (ada aturan dan tujuan).",
+      "gambar": [
+        "Anak-anak beragam, termasuk anak berkursi roda, bermain bersama.",
+        "Anak bermain bebas di taman dan anak bermain gobak sodor."
+      ]
+    },
+    {
+      "id": "faktor-bermain",
+      "judul": "Hal yang memengaruhi bermain",
+      "penjelasan": [
+        "Ada beberapa hal yang memengaruhi kegiatan bermain.",
+        "Tubuh yang sehat membuat kita punya banyak tenaga untuk bermain.",
+        "Pengalaman gerak yang banyak memudahkan kita melakukan berbagai gerakan.",
+        "Lingkungan yang bersih dan punya lapangan membuat anak mudah bermain.",
+        "Ada anak yang waktu luangnya sedikit karena membantu orang tua.",
+        "Barang bekas bisa menjadi alat bermain, seperti kaleng untuk lempar boy.",
+        "Gawai dan kurangnya lahan bisa mengurangi waktu bermain di luar."
+      ],
+      "contoh": [
+        "Botol bekas untuk lempar target.",
+        "Kaleng bekas untuk lempar boy."
+      ],
+      "ideInteraksi": "Anak memilih alat bermain dari barang bekas di sekitar rumah untuk menggantikan alat yang mahal.",
+      "gambar": [
+        "Anak bermain lempar boy memakai kaleng bekas dan lempar target memakai botol bekas."
+      ]
+    },
+    {
+      "id": "prinsip-permainan",
+      "judul": "Prinsip merancang aturan permainan",
+      "penjelasan": [
+        "Aturan membuat permainan adil dan mengatur keterlibatan pemain.",
+        "Prinsip keadilan: semua pemain mendapat kesempatan sama tanpa dibeda-bedakan.",
+        "Tidak boleh membedakan jenis kelamin, ras, kemampuan fisik, atau latar belakang.",
+        "Prinsip keamanan: aturan menjaga pemain dari cedera, termasuk alat dan tempat bermain.",
+        "Prinsip keterlibatan aktif: semua anggota punya tugas dan ikut bermain.",
+        "Prinsip kemampuan: aturan disesuaikan dengan kemampuan pemain yang berbeda-beda."
+      ],
+      "contoh": [
+        "Semua pemain mendapat giliran melempar.",
+        "Bermain di lapangan yang rata dan bersih."
+      ],
+      "ideInteraksi": "Anak membaca usulan aturan, lalu menempelkannya ke prinsip yang cocok: keadilan, keamanan, keterlibatan, atau kemampuan.",
+      "gambar": [
+        "Empat ikon prinsip: timbangan (adil), helm atau tanda aman, tangan bergandengan (terlibat), anak tangga (kemampuan)."
+      ]
+    },
+    {
+      "id": "permainan-inklusif",
+      "judul": "Permainan inklusif",
+      "penjelasan": [
+        "Permainan inklusif dirancang untuk semua anak.",
+        "Permainan ini tidak memandang latar belakang dan jenis kelamin.",
+        "Bandingkan dua gambar: di gambar pertama ada anak yang tidak ikut bermain.",
+        "Di gambar kedua, jumlah pemain dan lapangan sudah diubah sehingga semua terlibat.",
+        "Kalau ada anak yang tidak terlibat, aturan dan bentuk permainan perlu diubah.",
+        "Perubahan dibuat berdasarkan kesepakatan bersama teman.",
+        "Permainan inklusif melatih kerja sama, empati, dan menghargai perbedaan."
+      ],
+      "contoh": [
+        "Anak berkursi roda ikut bermain lempar target.",
+        "Tim dibagi dengan kemampuan merata."
+      ],
+      "ideInteraksi": "Anak melihat dua adegan permainan dan mengetuk adegan yang membuat semua anak terlibat.",
+      "gambar": [
+        "Permainan tanpa modifikasi: beberapa anak hanya menonton.",
+        "Permainan yang dimodifikasi: lapangan dan jumlah pemain diubah, semua anak ikut."
+      ]
+    },
+    {
+      "id": "cara-modifikasi",
+      "judul": "Cara memodifikasi permainan",
+      "penjelasan": [
+        "Untuk memodifikasi, kamu harus paham dulu aturan dasar permainannya.",
+        "Tiga cara memodifikasi: menyusun aturan baru, menyederhanakan permainan, dan menyesuaikan dengan pemain.",
+        "Lapangan kecil? Kurangi jumlah pemain sepak bola.",
+        "Setelah aturan baru dibuat, mainkan permainan itu.",
+        "Amati dan minta pendapat pemain: apakah aturan berjalan baik dan menyenangkan?",
+        "Perubahan kecil bisa mengubah seluruh pengalaman bermain."
+      ],
+      "contoh": [
+        "Sepak bola di halaman sempit dengan sedikit pemain.",
+        "Net dibuat lebih rendah."
+      ],
+      "ideInteraksi": "Anak memilih satu perubahan (lapangan, alat, jumlah pemain, atau aturan) untuk permainan di layar, lalu melihat apakah semua tokoh bisa ikut.",
+      "gambar": [
+        "Papan tiga cara modifikasi: aturan baru, sederhanakan, sesuaikan pemain.",
+        "Sepak bola mini di lapangan kecil."
+      ]
+    },
+    {
+      "id": "bola-target-kasti",
+      "judul": "Bola target dan lempar tangkap bola kasti",
+      "penjelasan": [
+        "Di Bola Target, kelompok yang sama besar melempar bola plastik ke keranjang dari 5 meter.",
+        "Kelompok dibagi dengan kemampuan merata dan melempar bergantian selama satu menit.",
+        "Di Lempar Tangkap Bola Kasti, kelompok berdiri melingkar dan melempar bergiliran.",
+        "Arah lemparan diubah: ke kanan, ke kiri, lalu ke arah berlawanan.",
+        "Aturannya, bola tidak boleh jatuh.",
+        "Sesudah bermain, diskusikan kesulitan, keamanan, aturan, dan kesulitan anggota.",
+        "Tantangan bisa ditambah dengan jarak lebih jauh atau menangkap dengan satu tangan."
+      ],
+      "contoh": [
+        "Keranjang cucian sebagai target.",
+        "Bola kasti atau bola tenis."
+      ],
+      "ideInteraksi": "Anak mengatur jarak keranjang; bila semua tokoh mudah memasukkan bola, anak memilih cara menambah tantangan.",
+      "gambar": [
+        "Kelompok melempar bola plastik ke keranjang.",
+        "Anak-anak melingkar lempar tangkap bola kasti."
+      ]
+    },
+    {
+      "id": "bowling-pukul",
+      "judul": "Bowling sederhana dan pukul bola",
+      "penjelasan": [
+        "Bowling sederhana memakai kotak tantangan berbentuk bangunan dengan lubang.",
+        "Berpasangan, kamu menggelindingkan bola melewati lubang kotak tantangan.",
+        "Tantangan lanjutan: botol sasaran diletakkan di ujung lorong kotak.",
+        "Di Pukul Bola, bola plastik seukuran bola voli diikat tali sekitar 1 meter.",
+        "Ayunkan stik atau kayu ke arah bola sampai tepat sasaran.",
+        "Tantangan lanjutan: ganti dengan bola kasti dan pukul bola yang diumpan teman."
+      ],
+      "contoh": [
+        "Kotak tantangan dari kardus bekas.",
+        "Pemukul dari kayu."
+      ],
+      "ideInteraksi": "Anak mengatur arah gelindingan bola supaya masuk lubang kotak tantangan.",
+      "gambar": [
+        "Kotak tantangan berbentuk bangunan dengan lubang di antara dua anak.",
+        "Bola menggantung pada tali dan anak mengayunkan pemukul."
+      ]
+    },
+    {
+      "id": "lempar-net",
+      "judul": "Lempar tangkap melewati net dan merancang permainan",
+      "penjelasan": [
+        "Permainan ini mirip bola voli, tetapi bola boleh dipegang dulu sebelum dilempar.",
+        "Net dibuat lebih rendah dari net voli supaya mudah dimainkan.",
+        "Ukuran lapangan disesuaikan dengan jumlah pemain.",
+        "Kalau bola jatuh di area sendiri atau mengenai tubuh pemain, tim lawan mendapat angka.",
+        "Kamu bisa merancang permainan baru dari permainan yang sudah dicoba.",
+        "Tentukan aturan, alat, dan tingkat kesulitan, lalu uji bersama teman."
+      ],
+      "contoh": [
+        "Tali rafia sebagai net.",
+        "Lapangan voli mini."
+      ],
+      "ideInteraksi": "Anak menyusun permainan baru di papan aturan: memilih alat, jumlah pemain, lapangan, dan aturan, lalu mengujinya.",
+      "gambar": [
+        "Lempar tangkap bola melewati net rendah.",
+        "Papan rancangan permainan baru."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak merancang permainan baru bersama saudara atau teman, lalu minta ia menjelaskan aturannya dan cara menguji keadilannya.",
+      "belum-konsisten": "Mainkan satu permainan yang dikenal anak, lalu minta ia mengubah satu aturan supaya semua bisa ikut.",
+      "perlu-didampingi": "Bicarakan bersama anak bedanya bermain bebas dan permainan beraturan dengan contoh permainan di sekitar rumah."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Konsep dasar permainan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bermain dan permainan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa beda bermain dengan permainan?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Keduanya sama persis"
+                  },
+                  {
+                    "id": "aturan",
+                    "label": "Bermain punya aturan ketat; permainan bebas"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Bermain selalu sendirian"
+                  },
+                  {
+                    "id": "bebas",
+                    "label": "Bermain lebih bebas; permainan punya aturan dan tujuan"
+                  }
+                ],
+                "kunci": "bebas",
+                "petunjuk": "Ingat anak-anak di taman dan permainan gobak sodor.",
+                "alasan": "Bermain lebih bebas dan spontan, sedangkan permainan lebih terstruktur dan punya tujuan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh permainan yang punya aturan dan dimainkan beregu?",
+                "pilihan": [
+                  {
+                    "id": "taman",
+                    "label": "Berlarian bebas di taman"
+                  },
+                  {
+                    "id": "ayun",
+                    "label": "Bermain ayunan sendiri"
+                  },
+                  {
+                    "id": "pasir",
+                    "label": "Bermain pasir"
+                  },
+                  {
+                    "id": "gobak",
+                    "label": "Gobak sodor"
+                  }
+                ],
+                "kunci": "gobak",
+                "petunjuk": "Permainan beregu punya dua tim.",
+                "alasan": "Gobak sodor dimainkan beregu dengan aturan yang jelas."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Faktor yang memengaruhi bermain",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Anak yang sehat punya banyak energi untuk bermain dan bergerak maksimal. Ini termasuk faktor ...",
+                "pilihan": [
+                  {
+                    "id": "sehat",
+                    "label": "faktor kesehatan"
+                  },
+                  {
+                    "id": "ling",
+                    "label": "faktor lingkungan"
+                  },
+                  {
+                    "id": "sosek",
+                    "label": "faktor sosioekonomi"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "faktor peralatan"
+                  }
+                ],
+                "kunci": "sehat",
+                "petunjuk": "Perhatikan kata \"sehat\".",
+                "alasan": "Tubuh yang sehat memberi banyak tenaga untuk bermain, jadi termasuk faktor kesehatan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Anak memakai botol bekas sebagai sasaran lempar target. Ini contoh faktor ...",
+                "pilihan": [
+                  {
+                    "id": "sehat",
+                    "label": "faktor kesehatan"
+                  },
+                  {
+                    "id": "ling",
+                    "label": "faktor lingkungan"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "faktor peralatan permainan"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "faktor jumlah waktu luang"
+                  }
+                ],
+                "kunci": "alat",
+                "petunjuk": "Botol bekas dipakai sebagai alat bermain.",
+                "alasan": "Barang bekas seperti botol dan kaleng bisa menjadi peralatan bermain, jadi ini faktor peralatan permainan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Prinsip keadilan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Permainan tidak boleh membeda-bedakan jenis kelamin, ras, kemampuan fisik, atau latar belakang. Ini prinsip ...",
+                "pilihan": [
+                  {
+                    "id": "adil",
+                    "label": "prinsip keadilan"
+                  },
+                  {
+                    "id": "buka",
+                    "label": "prinsip keterbukaan"
+                  },
+                  {
+                    "id": "terampil",
+                    "label": "prinsip tingkat keterampilan"
+                  },
+                  {
+                    "id": "aman",
+                    "label": "prinsip keamanan"
+                  }
+                ],
+                "kunci": "adil",
+                "petunjuk": "Semua diperlakukan setara.",
+                "alasan": "Kesempatan yang sama dan perlakuan setara adalah prinsip keadilan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat bermain kasti, hanya anak yang larinya cepat yang boleh memukul. Prinsip apa yang dilanggar?",
+                "pilihan": [
+                  {
+                    "id": "aman",
+                    "label": "Prinsip keamanan"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "Prinsip peralatan"
+                  },
+                  {
+                    "id": "adil",
+                    "label": "Prinsip keadilan"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "Prinsip waktu"
+                  }
+                ],
+                "kunci": "adil",
+                "petunjuk": "Apakah semua mendapat kesempatan sama?",
+                "alasan": "Semua pemain harus mendapat kesempatan yang sama, jadi aturan itu melanggar prinsip keadilan."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Empat prinsip aturan",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan prinsip dengan maksudnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Keadilan",
+                    "kanan": "Semua mendapat kesempatan yang sama"
+                  },
+                  {
+                    "kiri": "Keamanan",
+                    "kanan": "Pemain terlindung dari cedera"
+                  },
+                  {
+                    "kiri": "Keterlibatan aktif",
+                    "kanan": "Semua anggota ikut punya tugas"
+                  },
+                  {
+                    "kiri": "Kemampuan dan keterampilan",
+                    "kanan": "Aturan sesuai kemampuan pemain"
+                  }
+                ],
+                "petunjuk": "Ada empat prinsip di buku.",
+                "alasan": "Empat prinsip merancang aturan: keadilan, keamanan, keterlibatan aktif, serta kemampuan dan tingkat keterampilan."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan aturan dengan prinsip yang dipenuhinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bermain di lapangan rata tanpa batu",
+                    "kanan": "Keamanan"
+                  },
+                  {
+                    "kiri": "Setiap anak dapat giliran melempar",
+                    "kanan": "Keadilan"
+                  },
+                  {
+                    "kiri": "Setiap anggota tim punya tugas",
+                    "kanan": "Keterlibatan aktif"
+                  },
+                  {
+                    "kiri": "Jarak lempar disesuaikan kemampuan",
+                    "kanan": "Kemampuan dan keterampilan"
+                  }
+                ],
+                "petunjuk": "Tanyakan: aturan ini melindungi, menyamakan kesempatan, melibatkan, atau menyesuaikan?",
+                "alasan": "Lapangan rata menjaga keamanan, giliran sama itu adil, tugas untuk semua membuat terlibat, jarak disesuaikan kemampuan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memodifikasi permainan yang inklusif",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arti permainan inklusif",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Permainan yang dirancang untuk semua anak, tanpa memandang latar belakang dan jenis kelamin, adalah prinsip dasar ...",
+                "pilihan": [
+                  {
+                    "id": "kompetitif",
+                    "label": "permainan kompetitif"
+                  },
+                  {
+                    "id": "tanding",
+                    "label": "latihan bertanding"
+                  },
+                  {
+                    "id": "inklusif",
+                    "label": "permainan inklusif"
+                  },
+                  {
+                    "id": "latihan",
+                    "label": "latihan bermain"
+                  }
+                ],
+                "kunci": "inklusif",
+                "petunjuk": "Inklusif artinya melibatkan semua.",
+                "alasan": "Permainan inklusif dirancang supaya semua anak bisa ikut dan senang."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Nilai apa yang dilatih lewat permainan inklusif?",
+                "pilihan": [
+                  {
+                    "id": "menang",
+                    "label": "Menang dengan segala cara"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Bermain sendiri tanpa teman"
+                  },
+                  {
+                    "id": "pilih",
+                    "label": "Memilih teman yang sama saja"
+                  },
+                  {
+                    "id": "empati",
+                    "label": "Kerja sama, empati, dan menghargai perbedaan"
+                  }
+                ],
+                "kunci": "empati",
+                "petunjuk": "Permainan untuk semua anak.",
+                "alasan": "Permainan inklusif mengajarkan kerja sama, empati, dan menghargai perbedaan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kapan perlu modifikasi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Dalam sebuah permainan, beberapa anak hanya menonton. Apa yang sebaiknya dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "biar",
+                    "label": "Membiarkan mereka menonton"
+                  },
+                  {
+                    "id": "pulang",
+                    "label": "Menyuruh mereka pulang"
+                  },
+                  {
+                    "id": "ubah",
+                    "label": "Mengubah aturan atau bentuk permainan bersama-sama"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Bermain lebih cepat supaya selesai"
+                  }
+                ],
+                "kunci": "ubah",
+                "petunjuk": "Semua anak berhak ikut bermain.",
+                "alasan": "Kalau ada anak yang tidak terlibat, aturan dan bentuk permainan perlu diubah sesuai kesepakatan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lapangan di daerahmu kecil, tetapi kalian ingin bermain sepak bola. Modifikasi yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "batal",
+                    "label": "Tidak jadi bermain"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Memakai dua bola sekaligus"
+                  },
+                  {
+                    "id": "tambah",
+                    "label": "Menambah jumlah pemain"
+                  },
+                  {
+                    "id": "pemain",
+                    "label": "Mengurangi jumlah pemain"
+                  }
+                ],
+                "kunci": "pemain",
+                "petunjuk": "Lapangan kecil tidak muat banyak orang.",
+                "alasan": "Dengan mengatur jumlah pemain, sepak bola tetap bisa dimainkan di lapangan kecil."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Jenis modifikasi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Futsal biasanya lima pemain per tim. Karena ada empat belas anak, tiap tim jadi tujuh pemain. Ini modifikasi ...",
+                "pilihan": [
+                  {
+                    "id": "lapangan",
+                    "label": "modifikasi ukuran lapangan"
+                  },
+                  {
+                    "id": "aturan",
+                    "label": "modifikasi peraturan bermain"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "modifikasi alat bermain"
+                  },
+                  {
+                    "id": "teknik",
+                    "label": "modifikasi teknik bermain"
+                  }
+                ],
+                "kunci": "aturan",
+                "petunjuk": "Jumlah pemain diatur dalam aturan permainan.",
+                "alasan": "Mengubah jumlah pemain berarti mengubah peraturan bermain."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Net dibuat lebih rendah dari net voli supaya mudah dimainkan. Ini modifikasi ...",
+                "pilihan": [
+                  {
+                    "id": "alat",
+                    "label": "modifikasi alat bermain"
+                  },
+                  {
+                    "id": "lapangan",
+                    "label": "modifikasi ukuran lapangan"
+                  },
+                  {
+                    "id": "aturan",
+                    "label": "modifikasi peraturan bermain"
+                  },
+                  {
+                    "id": "teknik",
+                    "label": "modifikasi teknik bermain"
+                  }
+                ],
+                "kunci": "alat",
+                "petunjuk": "Net adalah perlengkapan bermain.",
+                "alasan": "Net termasuk alat bermain, jadi menurunkan net adalah modifikasi alat."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Langkah menguji aturan baru",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah memodifikasi permainan.",
+                "butir": [
+                  "Pahami aturan dasar permainan",
+                  "Susun aturan baru",
+                  "Mainkan dengan aturan baru",
+                  "Amati dan minta pendapat pemain"
+                ],
+                "petunjuk": "Paham dulu, baru mengubah.",
+                "alasan": "Kita memahami aturan dasar, menyusun aturan baru, memainkannya, lalu mengevaluasi lewat pengamatan dan pendapat pemain."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah merancang dan menguji permainan baru.",
+                "butir": [
+                  "Buat kelompok dengan kemampuan merata",
+                  "Tentukan aturan dan alat",
+                  "Mainkan permainannya",
+                  "Diskusikan kesulitan dan keamanannya"
+                ],
+                "petunjuk": "Diskusi dilakukan sesudah bermain.",
+                "alasan": "Kelompok dibentuk merata, aturan dibuat, permainan dicoba, lalu didiskusikan untuk diperbaiki."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Merancang dan menguji permainan baru",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menambah tingkat kesulitan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Semua temanmu mudah memasukkan bola ke keranjang di Bola Target. Supaya lebih menantang, kamu ...",
+                "pilihan": [
+                  {
+                    "id": "jauh",
+                    "label": "mengubah jarak lemparan menjadi lebih jauh"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "mengganti keranjang dengan yang lebih besar"
+                  },
+                  {
+                    "id": "dekat",
+                    "label": "membuat jarak lemparan lebih dekat"
+                  }
+                ],
+                "kunci": "jauh",
+                "petunjuk": "Yang membuat lebih sulit, bukan lebih mudah.",
+                "alasan": "Jarak lempar yang lebih jauh membuat permainan lebih menantang."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lempar tangkap bola kasti terasa terlalu mudah. Cara menambah tantangan?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Menangkap dengan satu tangan"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Memakai bola yang lebih besar"
+                  },
+                  {
+                    "id": "dekat",
+                    "label": "Berdiri lebih dekat"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Tidak mengubah apa pun"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Buku memberi contoh jarak lebih jauh atau satu tangan.",
+                "alasan": "Menangkap dengan satu tangan atau menambah jarak membuat permainan lebih sulit."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Pertanyaan menguji permainan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Sesudah mencoba permainan baru, apa yang didiskusikan bersama teman?",
+                "pilihan": [
+                  {
+                    "id": "menang",
+                    "label": "Siapa yang paling sering menang"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Kesulitan, keamanan, aturan, dan kendala anggota"
+                  },
+                  {
+                    "id": "baju",
+                    "label": "Warna baju setiap tim"
+                  },
+                  {
+                    "id": "jajan",
+                    "label": "Jajanan sesudah bermain"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Ada empat pertanyaan diskusi di setiap permainan.",
+                "alasan": "Buku meminta kita membahas tingkat kesulitan, keamanan, aturan, dan kesulitan anggota."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa pendapat setiap pemain penting saat menguji aturan baru?",
+                "pilihan": [
+                  {
+                    "id": "hukum",
+                    "label": "Untuk menghukum pemain"
+                  },
+                  {
+                    "id": "lama",
+                    "label": "Supaya permainan berlangsung lama"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Supaya guru tidak perlu ikut"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Untuk menilai apakah aturan efektif dan menyenangkan"
+                  }
+                ],
+                "kunci": "nilai",
+                "petunjuk": "Aturan dibuat untuk semua pemain.",
+                "alasan": "Pengamatan dan umpan balik pemain dipakai untuk mengevaluasi efektivitas aturan dan rasa senang pemain."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Aturan permainan di buku",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Dalam Lempar Tangkap Melewati Net, apa bedanya dengan bola voli?",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "Bola hanya boleh ditendang"
+                  },
+                  {
+                    "id": "pegang",
+                    "label": "Bola boleh dipegang dulu sebelum dilempar"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Net dibuat lebih tinggi"
+                  },
+                  {
+                    "id": "tanpa",
+                    "label": "Tanpa lapangan"
+                  }
+                ],
+                "kunci": "pegang",
+                "petunjuk": "Lihat aturan f di buku.",
+                "alasan": "Bola boleh dipegang dulu sebelum dilempar ke area lawan, dan net dibuat lebih rendah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Dalam Bola Target, kenapa kelompok dibagi dengan kemampuan merata?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Supaya permainan cepat selesai"
+                  },
+                  {
+                    "id": "kuat",
+                    "label": "Supaya yang kuat satu kelompok"
+                  },
+                  {
+                    "id": "sedikit",
+                    "label": "Supaya pemainnya sedikit"
+                  },
+                  {
+                    "id": "adil",
+                    "label": "Supaya permainan adil untuk semua kelompok"
+                  }
+                ],
+                "kunci": "adil",
+                "petunjuk": "Ingat prinsip keadilan.",
+                "alasan": "Kelompok yang merata membuat setiap kelompok punya kesempatan yang sama."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Alat dan cara bermain",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan alatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bola target",
+                    "kanan": "Bola plastik dan keranjang"
+                  },
+                  {
+                    "kiri": "Bowling sederhana",
+                    "kanan": "Kotak tantangan berlubang"
+                  },
+                  {
+                    "kiri": "Pukul bola",
+                    "kanan": "Bola diikat tali dan stik"
+                  },
+                  {
+                    "kiri": "Lempar tangkap melewati net",
+                    "kanan": "Net rendah dan bola"
+                  }
+                ],
+                "petunjuk": "Ingat lima permainan di subbab C.",
+                "alasan": "Setiap permainan memakai alat sederhana yang mudah didapat."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan tantangan lanjutannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bola target",
+                    "kanan": "Jarak lempar dibuat lebih jauh"
+                  },
+                  {
+                    "kiri": "Bowling sederhana",
+                    "kanan": "Botol sasaran di ujung lorong kotak"
+                  },
+                  {
+                    "kiri": "Pukul bola",
+                    "kanan": "Memukul bola kasti yang diumpan teman"
+                  }
+                ],
+                "petunjuk": "Lihat saran menambah kesulitan setelah diskusi.",
+                "alasan": "Buku memberi cara menaikkan kesulitan yang berbeda untuk tiap permainan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Bermain itu bebas dan spontan; permainan punya aturan dan tujuan.",
+    "Kesehatan, lingkungan, peralatan, dan waktu luang memengaruhi kegiatan bermain.",
+    "Aturan permainan memakai prinsip keadilan, keamanan, keterlibatan aktif, dan kemampuan pemain.",
+    "Permainan inklusif dirancang supaya semua anak bisa ikut bermain.",
+    "Aturan baru dicoba, diamati, didiskusikan, lalu diperbaiki."
+  ]
+}
