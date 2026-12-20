@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | ipas | 1 | Makanan Bergizi untuk Kesehatan Pencernaanmu | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-01-makanan-bergizi-untuk-kesehatan-pencernaanmu/` |
 | 6 | ipas | 2 | Tarik dan Embuskan | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-02-tarik-dan-embuskan/` |
+| 6 | ipas | 3 | Jejak Sang Pahlawan | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-03-jejak-sang-pahlawan/` |
