@@ -138,3 +138,4 @@ Status:
 | 4 | pjok | 2 | Ayo, Bermain! | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-02-ayo-bermain/` |
 | 4 | pjok | 3 | Ayo, Merangkai Gerak! | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-03-ayo-merangkai-gerak/` |
 | 4 | pjok | 4 | Ayo, Bugarkan Tubuhmu! | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-04-ayo-bugarkan-tubuhmu/` |
+| 4 | pjok | 5 | Hidup yang Menyehatkan | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-05-hidup-yang-menyehatkan/` |
