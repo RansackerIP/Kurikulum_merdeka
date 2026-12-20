@@ -140,3 +140,4 @@ Status:
 | 2 | bahasa-indonesia | 4 | Keluargaku Unik | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-04-keluargaku-unik/ |
 | 2 | bahasa-indonesia | 5 | Berteman dalam Keragaman | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-05-berteman-dalam-keragaman/ |
 | 2 | bahasa-indonesia | 6 | Bijak Memakai Uang | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-06-bijak-memakai-uang/ |
+| 2 | bahasa-indonesia | 7 | Sayang Lingkungan | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-07-sayang-lingkungan/ |

@@ -14,5 +14,5 @@ Urutan mengikuti buku. Buku tidak memakai subbab A, B, C: subbab tiap bab = akti
 | 4 | Keluargaku Unik | `bin-2-4` | `bab-04-keluargaku-unik/` | 63-86 / 111-134 | `bin-2-2`, `bin-2-3` | review-guru |
 | 5 | Berteman dalam Keragaman | `bin-2-5` | `bab-05-berteman-dalam-keragaman/` | 87-110 / 135-160 | `bin-2-4` | review-guru |
 | 6 | Bijak Memakai Uang | `bin-2-6` | `bab-06-bijak-memakai-uang/` | 111-134 / 161-182 | `bin-2-5` | review-guru |
-| 7 | Sayang Lingkungan | `bin-2-7` | – | 135-154 / 183-208 | – | mentah |
+| 7 | Sayang Lingkungan | `bin-2-7` | `bab-07-sayang-lingkungan/` | 135-154 / 183-208 | `bin-2-6` | review-guru |
 | 8 | Hobi yang Jadi Prestasi | `bin-2-8` | – | 155-172 / 209-232 | – | mentah |
