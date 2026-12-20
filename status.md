@@ -138,3 +138,4 @@ Status:
 | 1 | pjok | 2 | Asyiknya Gerak Berpindah Tempat | review-guru | 2026-12-20 | `konten/kelas-1/pjok/bab-02-asyiknya-gerak-berpindah-tempat/` |
 | 1 | pjok | 3 | Bergerak Menggunakan Benda | review-guru | 2026-12-20 | `konten/kelas-1/pjok/bab-03-bergerak-menggunakan-benda/` |
 | 1 | pjok | 4 | Bermain Bersama | review-guru | 2026-12-20 | `konten/kelas-1/pjok/bab-04-bermain-bersama/` |
+| 1 | pjok | 5 | Sehat dan Bugar | review-guru | 2026-12-20 | `konten/kelas-1/pjok/bab-05-sehat-dan-bugar/` |
