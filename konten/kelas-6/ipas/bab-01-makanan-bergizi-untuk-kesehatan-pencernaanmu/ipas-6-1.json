@@ -1,0 +1,1250 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-6-1",
+    "kelas": 6,
+    "mapel": "ipas",
+    "nomor": 1,
+    "judul": "Makanan Bergizi untuk Kesehatan Pencernaanmu",
+    "konsep": "sistem pencernaan manusia: organ pencernaan dan prosesnya, zat gizi dan gizi seimbang (Isi Piringku), batas gula, garam, dan lemak, tren makanan, penyakit pencernaan, dan cara menjaga kesehatannya",
+    "tujuan": [
+      "Peserta didik mampu menerapkan cara menjaga kesehatan diri dengan menggunakan pemahamannya mengenai sistem pencernaan"
+    ],
+    "sumber": "Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI (Edisi Revisi) (2025) hlm. 17-54; Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI (Edisi Revisi) (2025) hlm. 1-32.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru hlm. 18 (TP 6.1). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "sistem pencernaan",
+      "arti": "Rangkaian organ yang mengolah makanan menjadi zat yang bisa diserap tubuh."
+    },
+    {
+      "kata": "pencernaan mekanis",
+      "arti": "Penghancuran makanan dengan bantuan gigi atau otot."
+    },
+    {
+      "kata": "pencernaan kimiawi",
+      "arti": "Penghancuran makanan dengan bantuan enzim, air liur, atau asam lambung."
+    },
+    {
+      "kata": "enzim",
+      "arti": "Zat dalam tubuh yang membantu memecah makanan."
+    },
+    {
+      "kata": "gerakan peristaltik",
+      "arti": "Gerakan meremas dan mendorong makanan di kerongkongan."
+    },
+    {
+      "kata": "kimus",
+      "arti": "Bubur makanan hasil olahan lambung."
+    },
+    {
+      "kata": "gizi seimbang",
+      "arti": "Makanan beragam yang memenuhi semua zat gizi dalam jumlah cukup."
+    },
+    {
+      "kata": "GGL",
+      "arti": "Singkatan gula, garam, dan lemak."
+    },
+    {
+      "kata": "makanan rekreasional",
+      "arti": "Makanan yang boleh dimakan sesekali saja, bukan untuk terus-menerus."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "makanan-langsung-energi",
+      "anggapan": "Makanan yang masuk ke tubuh langsung menjadi energi.",
+      "pelurusan": "Makanan harus dicerna dulu, dan itu butuh waktu cukup lama."
+    },
+    {
+      "id": "satu-jenis-lebih-sehat",
+      "anggapan": "Makan satu jenis makanan saja lebih menyehatkan.",
+      "pelurusan": "Tubuh butuh beragam zat gizi dari makanan yang beragam."
+    },
+    {
+      "id": "suplemen-cukup",
+      "anggapan": "Suplemen bisa menggantikan makanan.",
+      "pelurusan": "Makanan asli dan utuh punya banyak zat gizi dan serat yang tidak bisa diganti suplemen."
+    },
+    {
+      "id": "tidak-perlu-mengunyah",
+      "anggapan": "Makanan dikunyah atau tidak sama saja, nanti juga sampai di perut.",
+      "pelurusan": "Makanan yang tidak dikunyah sulit dicerna dan bisa membuat tersedak."
+    }
+  ],
+  "materi": [
+    {
+      "id": "makanan-sumber-energi",
+      "judul": "Makanan, bahan bakar tubuh",
+      "penjelasan": [
+        "Tubuh perlu tenaga untuk beraktivitas.",
+        "Makanan adalah sumber energi kimia bagi tubuh.",
+        "Tanpa makanan, lama-kelamaan tubuh lemas dan tidak bertenaga.",
+        "Tubuh tidak bisa langsung memakai makanan.",
+        "Makanan harus diolah dulu agar zat gizinya bisa diserap.",
+        "Proses ini butuh waktu cukup lama.",
+        "Lamanya dipengaruhi jenis makanan, jumlahnya, kondisi kesehatan, dan aktivitas tubuh."
+      ],
+      "contoh": [
+        "Seperti mesin yang perlu bahan bakar, tubuh perlu makanan.",
+        "Kakak lupa makan seharian karena main gim, lama-lama bisa lemas."
+      ],
+      "ideInteraksi": "Anak memasukkan roti ke kantong berisi air hangat lalu meremasnya. Roti berubah lembut, seperti saat dikunyah di mulut.",
+      "gambar": [
+        "Roti, biskuit, buah, dan kacang dalam kantong plastik berisi air hangat; tangan meremas kantong."
+      ]
+    },
+    {
+      "id": "mulut-sampai-lambung",
+      "judul": "Dari mulut ke lambung",
+      "penjelasan": [
+        "Mulut adalah pintu masuk makanan.",
+        "Di mulut, gigi menghancurkan makanan. Ini pencernaan mekanis.",
+        "Air liur mengandung enzim yang melunakkan makanan. Ini pencernaan kimiawi.",
+        "Lidah mendorong makanan agar bisa ditelan.",
+        "Kerongkongan (esofagus) adalah pipa elastis dari mulut ke lambung.",
+        "Kerongkongan meremas dan mendorong makanan dengan gerakan peristaltik.",
+        "Lambung berbentuk huruf J di perut kiri, di bawah rongga dada.",
+        "Otot, enzim, dan asam lambung mengubah makanan menjadi bubur (kimus)."
+      ],
+      "contoh": [
+        "Makanan yang dikunyah halus lebih mudah dicerna.",
+        "Lambung butuh 2 sampai 4 jam untuk kosong lagi."
+      ],
+      "ideInteraksi": "Anak menyeret potongan makanan dari mulut. Di tiap organ, anak memilih proses yang terjadi: dikunyah, didorong, atau diremas jadi bubur.",
+      "gambar": [
+        "Tubuh anak dengan saluran pencernaan berwarna; mulut, kerongkongan, dan lambung menyala bergantian."
+      ]
+    },
+    {
+      "id": "usus-sampai-anus",
+      "judul": "Dari usus sampai anus",
+      "penjelasan": [
+        "Usus halus adalah organ pencernaan terpanjang, sekitar 6 meter.",
+        "Di usus halus, kimus dicampur enzim dari pankreas dan empedu.",
+        "Hati membuat empedu untuk mencerna lemak.",
+        "Dinding usus halus menyerap sari makanan untuk diedarkan ke seluruh tubuh.",
+        "Usus besar panjangnya sekitar 1,5 meter.",
+        "Usus besar menyerap air dari sisa makanan dan menjadi rumah bakteri baik.",
+        "Rektum menyimpan sementara ampas makanan (tinja).",
+        "Anus adalah lubang untuk mengeluarkan tinja."
+      ],
+      "contoh": [
+        "Lactobacillus adalah bakteri baik di usus besar.",
+        "Nasi, lauk, dan buah yang kita makan berakhir menjadi tinja berwarna kuning kecokelatan."
+      ],
+      "ideInteraksi": "Kereta makanan berjalan di saluran pencernaan. Di usus halus, butiran sari makanan keluar dari dinding usus menuju darah.",
+      "gambar": [
+        "Usus halus berkelok panjang dan usus besar membingkainya; hati, empedu, dan pankreas di sampingnya."
+      ]
+    },
+    {
+      "id": "tujuh-zat-gizi",
+      "judul": "Tujuh zat gizi",
+      "penjelasan": [
+        "Ada tujuh zat gizi utama: karbohidrat, protein, lemak, vitamin, mineral, serat, dan air.",
+        "Karbohidrat adalah sumber utama energi tubuh.",
+        "Protein membantu pertumbuhan dan memperbaiki sel tubuh.",
+        "Lemak membantu menyerap vitamin, melindungi organ, dan menjaga suhu tubuh.",
+        "Vitamin menjaga daya tahan dan fungsi tubuh.",
+        "Mineral menjaga tulang, gigi, saraf, otot, dan cairan tubuh.",
+        "Serat melancarkan pencernaan dan buang air besar.",
+        "Air melarutkan makanan dan membawa nutrisi ke seluruh tubuh."
+      ],
+      "contoh": [
+        "Beras, jagung, sagu, dan umbi-umbian mengandung karbohidrat.",
+        "Ikan, daging, kacang tanah, dan polong-polongan mengandung protein.",
+        "Santan dan kacang-kacangan mengandung lemak."
+      ],
+      "ideInteraksi": "Anak menyeret bahan makanan (beras, ikan, santan, sayur, buah, air) ke kartu zat gizi yang dikandungnya.",
+      "gambar": [
+        "Infografik tujuh zat gizi dengan contoh bahan makanan di tiap kotak."
+      ]
+    },
+    {
+      "id": "isi-piringku",
+      "judul": "Isi Piringku dan gizi seimbang",
+      "penjelasan": [
+        "Satu jenis makanan saja tidak cukup memenuhi gizi tubuh.",
+        "Menu seimbang berisi makanan pokok, lauk-pauk, sayur, dan buah.",
+        "Isi Piringku adalah pedoman gizi seimbang dari Kementerian Kesehatan.",
+        "Setengah piring berisi sayur dan buah.",
+        "Setengah lagi berisi makanan pokok dan lauk-pauk.",
+        "Pedoman ini juga menganjurkan minum air 8 gelas sehari.",
+        "Juga aktivitas fisik 30 menit sehari dan cuci tangan pakai sabun.",
+        "Gizi seimbang juga penting untuk mencegah stunting."
+      ],
+      "contoh": [
+        "Sarapan nasi, telur dadar, sayur sawi, dan air putih termasuk gizi lengkap.",
+        "Sarapan mi goreng dan telur tanpa sayur belum lengkap."
+      ],
+      "ideInteraksi": "Anak mengisi piring kosong dengan menyeret makanan. Piring terbagi dua: sayur dan buah, serta makanan pokok dan lauk.",
+      "gambar": [
+        "Piring bulat terbagi: sayuran, buah, makanan pokok, lauk-pauk; segelas air di samping."
+      ]
+    },
+    {
+      "id": "label-gizi-ggl",
+      "judul": "Membaca label gizi dan batas GGL",
+      "penjelasan": [
+        "Kemasan makanan punya label informasi nilai gizi.",
+        "Label memuat takaran saji, bahan utama, dan tanggal kedaluwarsa.",
+        "Gula, garam, dan lemak (GGL) menambah rasa makanan.",
+        "Kementerian Kesehatan memberi batas konsumsi GGL per hari.",
+        "Gula paling banyak 4 sendok makan (50 gram) per orang per hari.",
+        "Garam paling banyak 1 sendok teh (5 gram) per orang per hari.",
+        "Lemak paling banyak 5 sendok makan (67 gram) per orang per hari.",
+        "Bacalah label gizi sebelum membeli makanan kemasan."
+      ],
+      "contoh": [
+        "Cokelat kemasan dengan 15 gram gula termasuk tinggi gula, dimakan sesekali saja.",
+        "Ingat singkatannya: G4 G1 L5."
+      ],
+      "ideInteraksi": "Anak memutar kemasan jajanan untuk menemukan label gizi, lalu mengetuk angka gula, garam, dan lemak.",
+      "gambar": [
+        "Label informasi nilai gizi pada botol minuman; ikon G4, G1, L5 berwarna."
+      ]
+    },
+    {
+      "id": "tren-makanan",
+      "judul": "Tren makanan dan makanan rekreasional",
+      "penjelasan": [
+        "Mokbang adalah tontonan orang makan dalam porsi sangat besar.",
+        "Tren seperti ini menggoda kita makan berlebihan.",
+        "Padahal tubuh hanya butuh makanan yang cukup dan bergizi.",
+        "Makanan super pedas juga bisa mengganggu lambung.",
+        "Makanan cepat saji (junk food) tinggi gula, garam, dan lemak.",
+        "Mi instan, minuman berkalori tinggi, dan makanan ringan termasuk makanan rekreasional.",
+        "Makanan rekreasional boleh dimakan sesekali, tetapi tidak terus-menerus."
+      ],
+      "contoh": [
+        "Burger, sosis bakar, dan mi instan termasuk makanan rekreasional.",
+        "Sup sayur, sup ikan, dan buah potong termasuk makanan sehat."
+      ],
+      "ideInteraksi": "Anak memilah kartu makanan ke dua keranjang: makanan sehat dan makanan rekreasional.",
+      "gambar": [
+        "Dua keranjang berlabel; kartu burger, mi instan, sup sayur, buah potong, nasi uduk, jus buah."
+      ]
+    },
+    {
+      "id": "penyakit-pencernaan",
+      "judul": "Penyakit pencernaan dan cara mencegahnya",
+      "penjelasan": [
+        "Pola makan yang buruk bisa menimbulkan penyakit pencernaan.",
+        "Maag terjadi karena iritasi dinding lambung dan naiknya asam lambung.",
+        "Gerd terjadi saat asam lambung naik ke kerongkongan karena ototnya melemah.",
+        "Obesitas adalah berat badan berlebih karena penumpukan lemak.",
+        "Diabetes terjadi karena kadar gula dalam darah menumpuk.",
+        "Diare membuat buang air besar lebih sering dan cair, biasanya karena kuman.",
+        "Cegah dengan makan teratur dan bergizi serta membatasi GGL.",
+        "Lakukan juga olahraga teratur dan jaga kebersihan makanan."
+      ],
+      "contoh": [
+        "Bu Aning terkena gerd; lambungnya perih seperti terbakar, ia menghindarinya dengan makan teratur porsi kecil.",
+        "Lingkungan kotor membuat anak mudah terkena diare."
+      ],
+      "ideInteraksi": "Anak mengetuk organ yang sakit pada gambar tubuh, lalu memilih kebiasaan yang membantu mencegahnya.",
+      "gambar": [
+        "Empat kartu penyakit: maag/gerd (lambung), obesitas, diabetes, diare, masing-masing dengan organ yang terkait."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyusun menu makan malam keluarga sesuai Isi Piringku dan membaca label gizi satu jajanan di rumah.",
+      "belum-konsisten": "Gambar bersama urutan organ pencernaan di kertas, lalu minta anak menceritakan perjalanan makanan yang baru dimakannya.",
+      "perlu-didampingi": "Pakai piring makan sungguhan untuk mengelompokkan makanan pokok, lauk, sayur, dan buah. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: organ pencernaan, urutan perjalanan makanan, dan proses di tiap organ (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Urutan perjalanan makanan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan perjalanan makanan di tubuh.",
+                "butir": [
+                  "Mulut",
+                  "Kerongkongan",
+                  "Lambung",
+                  "Usus halus",
+                  "Usus besar",
+                  "Anus"
+                ],
+                "petunjuk": "Mulai dari tempat makanan masuk.",
+                "alasan": "Makanan masuk dari mulut, lewat kerongkongan dan lambung, diserap di usus halus, lalu sisanya keluar lewat anus."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan bagian akhir perjalanan makanan.",
+                "butir": [
+                  "Lambung",
+                  "Usus halus",
+                  "Usus besar",
+                  "Rektum",
+                  "Anus"
+                ],
+                "petunjuk": "Ingat: ampas disimpan dulu sebelum dikeluarkan.",
+                "alasan": "Dari lambung ke usus halus, lalu usus besar. Ampas disimpan di rektum, lalu keluar lewat anus."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan yang terjadi pada sepotong roti.",
+                "butir": [
+                  "Dikunyah gigi dan dilunakkan air liur",
+                  "Didorong kerongkongan",
+                  "Diubah menjadi bubur di lambung",
+                  "Sari makanan diserap usus halus"
+                ],
+                "petunjuk": "Pikirkan organ yang dilewati roti satu per satu.",
+                "alasan": "Roti dikunyah di mulut, didorong kerongkongan, jadi bubur di lambung, lalu sarinya diserap usus halus."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Organ dan tugasnya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan organ dengan tugasnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kerongkongan",
+                    "kanan": "Mendorong makanan ke lambung"
+                  },
+                  {
+                    "kiri": "Usus halus",
+                    "kanan": "Menyerap sari makanan"
+                  },
+                  {
+                    "kiri": "Usus besar",
+                    "kanan": "Menyerap air dari sisa makanan"
+                  },
+                  {
+                    "kiri": "Anus",
+                    "kanan": "Mengeluarkan tinja"
+                  }
+                ],
+                "petunjuk": "Ingat apa yang terjadi di tiap organ.",
+                "alasan": "Kerongkongan mendorong, usus halus menyerap sari makanan, usus besar menyerap air, anus mengeluarkan tinja."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan organ dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lambung",
+                    "kanan": "Berbentuk huruf J"
+                  },
+                  {
+                    "kiri": "Usus halus",
+                    "kanan": "Terpanjang, sekitar 6 meter"
+                  },
+                  {
+                    "kiri": "Usus besar",
+                    "kanan": "Panjang sekitar 1,5 meter"
+                  },
+                  {
+                    "kiri": "Kerongkongan",
+                    "kanan": "Pipa elastis"
+                  }
+                ],
+                "petunjuk": "Lihat bentuk dan panjang tiap organ.",
+                "alasan": "Lambung seperti huruf J, usus halus sekitar 6 meter, usus besar sekitar 1,5 meter, kerongkongan seperti pipa elastis."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian dengan perannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hati",
+                    "kanan": "Membuat empedu"
+                  },
+                  {
+                    "kiri": "Rektum",
+                    "kanan": "Menyimpan tinja sementara"
+                  },
+                  {
+                    "kiri": "Gigi",
+                    "kanan": "Menghancurkan makanan"
+                  },
+                  {
+                    "kiri": "Lidah",
+                    "kanan": "Mendorong makanan untuk ditelan"
+                  }
+                ],
+                "petunjuk": "Pikirkan peran tiap bagian dalam pencernaan.",
+                "alasan": "Hati membuat empedu, rektum menyimpan tinja, gigi menghancurkan, lidah mendorong makanan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pencernaan mekanis dan kimiawi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Gigi menghancurkan makanan di mulut. Ini termasuk pencernaan apa?",
+                "pilihan": [
+                  {
+                    "id": "mekanis",
+                    "label": "Mekanis"
+                  },
+                  {
+                    "id": "kimiawi",
+                    "label": "Kimiawi"
+                  },
+                  {
+                    "id": "penyerapan",
+                    "label": "Penyerapan"
+                  }
+                ],
+                "kunci": "mekanis",
+                "petunjuk": "Mekanis berarti dibantu gerakan gigi atau otot.",
+                "alasan": "Penghancuran dengan gigi adalah pencernaan mekanis."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Air liur melunakkan makanan dengan enzim. Ini termasuk pencernaan apa?",
+                "pilihan": [
+                  {
+                    "id": "mekanis",
+                    "label": "Mekanis"
+                  },
+                  {
+                    "id": "kimiawi",
+                    "label": "Kimiawi"
+                  },
+                  {
+                    "id": "penyerapan",
+                    "label": "Penyerapan"
+                  }
+                ],
+                "kunci": "kimiawi",
+                "petunjuk": "Enzim adalah zat, bukan gerakan.",
+                "alasan": "Enzim dalam air liur membuat pencernaan kimiawi."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Di lambung, makanan diolah oleh otot, enzim, dan asam lambung. Apa hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "tinja",
+                    "label": "Tinja"
+                  },
+                  {
+                    "id": "sari-makanan-dalam-darah",
+                    "label": "Sari makanan dalam darah"
+                  },
+                  {
+                    "id": "bubur-makanan-kimus",
+                    "label": "Bubur makanan (kimus)"
+                  },
+                  {
+                    "id": "air-liur",
+                    "label": "Air liur"
+                  }
+                ],
+                "kunci": "bubur-makanan-kimus",
+                "petunjuk": "Lambung mengubah bentuk makanan sebelum ke usus halus.",
+                "alasan": "Lambung mengubah makanan menjadi bubur yang disebut kimus."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: alasan mengunyah, waktu pencernaan, dan peran sistem pencernaan (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pentingnya mengunyah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Banu makan cepat sekali tanpa mengunyah. Apa akibatnya?",
+                "pilihan": [
+                  {
+                    "id": "makanan-lebih-cepat-menjadi-energi",
+                    "label": "Makanan lebih cepat menjadi energi"
+                  },
+                  {
+                    "id": "tidak-ada-akibatnya",
+                    "label": "Tidak ada akibatnya"
+                  },
+                  {
+                    "id": "lambung-jadi-tidak-bekerja",
+                    "label": "Lambung jadi tidak bekerja"
+                  },
+                  {
+                    "id": "bisa-tersedak-dan-makanan-sulit-dicerna",
+                    "label": "Bisa tersedak dan makanan sulit dicerna"
+                  }
+                ],
+                "kunci": "bisa-tersedak-dan-makanan-sulit-dicerna",
+                "petunjuk": "Ingat komik di awal Subbab A.",
+                "alasan": "Makanan yang tidak dikunyah bisa membuat tersedak dan sulit dicerna."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa makanan perlu dikunyah sampai lembut?",
+                "pilihan": [
+                  {
+                    "id": "agar-mudah-masuk-ke-organ-pencernaan-ber",
+                    "label": "Agar mudah masuk ke organ pencernaan berikutnya"
+                  },
+                  {
+                    "id": "agar-rasanya-lebih-manis",
+                    "label": "Agar rasanya lebih manis"
+                  },
+                  {
+                    "id": "agar-tidak-perlu-minum",
+                    "label": "Agar tidak perlu minum"
+                  },
+                  {
+                    "id": "agar-lambung-tidak-perlu-bekerja",
+                    "label": "Agar lambung tidak perlu bekerja"
+                  }
+                ],
+                "kunci": "agar-mudah-masuk-ke-organ-pencernaan-ber",
+                "petunjuk": "Lihat percobaan meremas roti di kantong plastik.",
+                "alasan": "Makanan yang lembut lebih mudah ditelan dan dicerna organ berikutnya."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Dalam percobaan, roti diremas dalam kantong berisi air hangat. Bagian mulut mana yang ditiru air hangat?",
+                "pilihan": [
+                  {
+                    "id": "gigi",
+                    "label": "Gigi"
+                  },
+                  {
+                    "id": "air-liur",
+                    "label": "Air liur"
+                  },
+                  {
+                    "id": "bibir",
+                    "label": "Bibir"
+                  },
+                  {
+                    "id": "langit-langit",
+                    "label": "Langit-langit"
+                  }
+                ],
+                "kunci": "air-liur",
+                "petunjuk": "Air liur membuat makanan basah dan lunak.",
+                "alasan": "Air hangat meniru air liur yang membasahi dan melunakkan makanan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Makanan tidak langsung jadi energi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Dina makan siang. Apakah makanannya langsung menjadi energi?",
+                "pilihan": [
+                  {
+                    "id": "ya-langsung-saat-ditelan",
+                    "label": "Ya, langsung saat ditelan"
+                  },
+                  {
+                    "id": "ya-setelah-sampai-di-mulut",
+                    "label": "Ya, setelah sampai di mulut"
+                  },
+                  {
+                    "id": "tidak-harus-dicerna-dulu-cukup-lama",
+                    "label": "Tidak, harus dicerna dulu cukup lama"
+                  },
+                  {
+                    "id": "tidak-makanan-tidak-menghasilkan-energi",
+                    "label": "Tidak, makanan tidak menghasilkan energi"
+                  }
+                ],
+                "kunci": "tidak-harus-dicerna-dulu-cukup-lama",
+                "petunjuk": "Ingat perjalanan panjang makanan di tubuh.",
+                "alasan": "Makanan perlu dicerna dulu, dan prosesnya butuh waktu cukup lama."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa lama lambung mengolah makanan sampai kosong lagi?",
+                "pilihan": [
+                  {
+                    "id": "5-menit",
+                    "label": "5 menit"
+                  },
+                  {
+                    "id": "1-hari-penuh",
+                    "label": "1 hari penuh"
+                  },
+                  {
+                    "id": "1-minggu",
+                    "label": "1 minggu"
+                  },
+                  {
+                    "id": "2-sampai-4-jam",
+                    "label": "2 sampai 4 jam"
+                  }
+                ],
+                "kunci": "2-sampai-4-jam",
+                "petunjuk": "Lihat keterangan tentang lambung.",
+                "alasan": "Lambung butuh 2 sampai 4 jam untuk mengolah makanan dan mengirim kimus ke usus halus."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang TIDAK memengaruhi lamanya pencernaan?",
+                "pilihan": [
+                  {
+                    "id": "warna-baju-yang-dipakai",
+                    "label": "Warna baju yang dipakai"
+                  },
+                  {
+                    "id": "jenis-makanan",
+                    "label": "Jenis makanan"
+                  },
+                  {
+                    "id": "jumlah-makanan",
+                    "label": "Jumlah makanan"
+                  },
+                  {
+                    "id": "aktivitas-tubuh",
+                    "label": "Aktivitas tubuh"
+                  }
+                ],
+                "kunci": "warna-baju-yang-dipakai",
+                "petunjuk": "Cari yang tidak ada hubungannya dengan tubuh.",
+                "alasan": "Lama pencernaan dipengaruhi jenis dan jumlah makanan, kondisi kesehatan, dan aktivitas tubuh."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Tempat penyerapan sari makanan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Di organ mana sari makanan diserap untuk diedarkan ke seluruh tubuh?",
+                "pilihan": [
+                  {
+                    "id": "usus-besar",
+                    "label": "Usus besar"
+                  },
+                  {
+                    "id": "usus-halus",
+                    "label": "Usus halus"
+                  },
+                  {
+                    "id": "kerongkongan",
+                    "label": "Kerongkongan"
+                  },
+                  {
+                    "id": "rektum",
+                    "label": "Rektum"
+                  }
+                ],
+                "kunci": "usus-halus",
+                "petunjuk": "Organ ini paling panjang.",
+                "alasan": "Dinding usus halus menyerap sari makanan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Di organ mana air dari sisa makanan diserap?",
+                "pilihan": [
+                  {
+                    "id": "lambung",
+                    "label": "Lambung"
+                  },
+                  {
+                    "id": "mulut",
+                    "label": "Mulut"
+                  },
+                  {
+                    "id": "usus-besar",
+                    "label": "Usus besar"
+                  },
+                  {
+                    "id": "kerongkongan",
+                    "label": "Kerongkongan"
+                  }
+                ],
+                "kunci": "usus-besar",
+                "petunjuk": "Organ ini juga rumah bakteri baik.",
+                "alasan": "Usus besar menyerap air dari sisa makanan yang tidak tercerna."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa peran utama sistem pencernaan bagi manusia?",
+                "pilihan": [
+                  {
+                    "id": "mengedarkan-darah-ke-seluruh-tubuh",
+                    "label": "Mengedarkan darah ke seluruh tubuh"
+                  },
+                  {
+                    "id": "menukar-oksigen-dan-karbon-dioksida",
+                    "label": "Menukar oksigen dan karbon dioksida"
+                  },
+                  {
+                    "id": "menopang-dan-menggerakkan-tubuh",
+                    "label": "Menopang dan menggerakkan tubuh"
+                  },
+                  {
+                    "id": "mengubah-makanan-menjadi-energi-untuk-be",
+                    "label": "Mengubah makanan menjadi energi untuk beraktivitas"
+                  }
+                ],
+                "kunci": "mengubah-makanan-menjadi-energi-untuk-be",
+                "petunjuk": "Lihat peta konsep bab ini.",
+                "alasan": "Sistem pencernaan mengubah makanan menjadi energi untuk beraktivitas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: tujuh zat gizi, Isi Piringku, dan membaca label gizi serta batas GGL (TP 1).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Zat gizi dan manfaatnya",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan zat gizi dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Karbohidrat",
+                    "kanan": "Sumber utama energi"
+                  },
+                  {
+                    "kiri": "Protein",
+                    "kanan": "Pertumbuhan dan perbaikan sel"
+                  },
+                  {
+                    "kiri": "Serat",
+                    "kanan": "Melancarkan buang air besar"
+                  },
+                  {
+                    "kiri": "Vitamin",
+                    "kanan": "Menjaga daya tahan tubuh"
+                  }
+                ],
+                "petunjuk": "Ingat infografik zat gizi.",
+                "alasan": "Karbohidrat untuk energi, protein untuk tumbuh, serat untuk pencernaan, vitamin untuk daya tahan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan zat gizi dengan contoh sumbernya.",
+                "pasangan": [
+                  {
+                    "kiri": "Karbohidrat",
+                    "kanan": "Jagung dan sagu"
+                  },
+                  {
+                    "kiri": "Protein",
+                    "kanan": "Ikan dan kacang tanah"
+                  },
+                  {
+                    "kiri": "Lemak",
+                    "kanan": "Santan"
+                  },
+                  {
+                    "kiri": "Air",
+                    "kanan": "Air minum"
+                  }
+                ],
+                "petunjuk": "Pikirkan makanan yang paling banyak mengandung zat itu.",
+                "alasan": "Jagung dan sagu sumber karbohidrat, ikan dan kacang tanah sumber protein, santan sumber lemak."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan makanan di meja dengan zat gizinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Nasi dan roti",
+                    "kanan": "Karbohidrat"
+                  },
+                  {
+                    "kiri": "Ayam goreng dan selai kacang",
+                    "kanan": "Lemak dan protein"
+                  },
+                  {
+                    "kiri": "Tumis kangkung dan pisang",
+                    "kanan": "Vitamin dan mineral"
+                  },
+                  {
+                    "kiri": "Air putih",
+                    "kanan": "Air dan mineral"
+                  }
+                ],
+                "petunjuk": "Lihat jenis makanannya.",
+                "alasan": "Nasi dan roti berkarbohidrat, ayam dan selai kacang berlemak dan berprotein, sayur dan buah bervitamin dan bermineral."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Isi Piringku",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Menurut Isi Piringku, setengah piring sebaiknya berisi apa?",
+                "pilihan": [
+                  {
+                    "id": "sayur-dan-buah",
+                    "label": "Sayur dan buah"
+                  },
+                  {
+                    "id": "nasi-saja",
+                    "label": "Nasi saja"
+                  },
+                  {
+                    "id": "lauk-pauk-saja",
+                    "label": "Lauk-pauk saja"
+                  },
+                  {
+                    "id": "makanan-ringan",
+                    "label": "Makanan ringan"
+                  }
+                ],
+                "kunci": "sayur-dan-buah",
+                "petunjuk": "Bagian piring yang paling banyak berwarna hijau.",
+                "alasan": "Setengah piring berisi sayur dan buah, setengahnya makanan pokok dan lauk-pauk."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Sarapan Ali: mi goreng, telur ceplok, dan air putih. Apa yang kurang?",
+                "pilihan": [
+                  {
+                    "id": "makanan-pokok",
+                    "label": "Makanan pokok"
+                  },
+                  {
+                    "id": "sayur-atau-buah",
+                    "label": "Sayur atau buah"
+                  },
+                  {
+                    "id": "lauk-pauk",
+                    "label": "Lauk-pauk"
+                  },
+                  {
+                    "id": "minuman",
+                    "label": "Minuman"
+                  }
+                ],
+                "kunci": "sayur-atau-buah",
+                "petunjuk": "Cek empat kelompok: pokok, lauk, sayur-buah, minum.",
+                "alasan": "Sarapan Ali tidak memiliki sayur atau buah, jadi gizinya belum lengkap."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa gelas air yang dianjurkan diminum setiap hari?",
+                "pilihan": [
+                  {
+                    "id": "2-gelas",
+                    "label": "2 gelas"
+                  },
+                  {
+                    "id": "4-gelas",
+                    "label": "4 gelas"
+                  },
+                  {
+                    "id": "8-gelas",
+                    "label": "8 gelas"
+                  },
+                  {
+                    "id": "15-gelas",
+                    "label": "15 gelas"
+                  }
+                ],
+                "kunci": "8-gelas",
+                "petunjuk": "Lihat infografik Isi Piringku.",
+                "alasan": "Isi Piringku menganjurkan minum air putih minimal 8 gelas setiap hari."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Batas gula, garam, lemak",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa batas konsumsi gula per orang per hari?",
+                "pilihan": [
+                  {
+                    "id": "1-sendok-teh-5-gram",
+                    "label": "1 sendok teh (5 gram)"
+                  },
+                  {
+                    "id": "5-sendok-makan-67-gram",
+                    "label": "5 sendok makan (67 gram)"
+                  },
+                  {
+                    "id": "10-sendok-makan",
+                    "label": "10 sendok makan"
+                  },
+                  {
+                    "id": "4-sendok-makan-50-gram",
+                    "label": "4 sendok makan (50 gram)"
+                  }
+                ],
+                "kunci": "4-sendok-makan-50-gram",
+                "petunjuk": "Ingat G4 G1 L5.",
+                "alasan": "Batas gula adalah 4 sendok makan atau 50 gram per orang per hari."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapa batas konsumsi garam per orang per hari?",
+                "pilihan": [
+                  {
+                    "id": "1-sendok-teh-5-gram",
+                    "label": "1 sendok teh (5 gram)"
+                  },
+                  {
+                    "id": "4-sendok-makan-50-gram",
+                    "label": "4 sendok makan (50 gram)"
+                  },
+                  {
+                    "id": "5-sendok-makan-67-gram",
+                    "label": "5 sendok makan (67 gram)"
+                  },
+                  {
+                    "id": "3-sendok-makan",
+                    "label": "3 sendok makan"
+                  }
+                ],
+                "kunci": "1-sendok-teh-5-gram",
+                "petunjuk": "Ingat G4 G1 L5.",
+                "alasan": "Batas garam adalah 1 sendok teh atau 5 gram per orang per hari."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Label minuman Mira: gula 13 gram per sajian, satu botol 2 sajian. Berapa gula dalam satu botol?",
+                "pilihan": [
+                  {
+                    "id": "13-gram",
+                    "label": "13 gram"
+                  },
+                  {
+                    "id": "26-gram",
+                    "label": "26 gram"
+                  },
+                  {
+                    "id": "15-gram",
+                    "label": "15 gram"
+                  },
+                  {
+                    "id": "50-gram",
+                    "label": "50 gram"
+                  }
+                ],
+                "kunci": "26-gram",
+                "petunjuk": "Kalikan gula per sajian dengan jumlah sajian.",
+                "alasan": "13 gram dikali 2 sajian sama dengan 26 gram, lebih dari separuh batas gula sehari."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: makanan rekreasional, penyakit pencernaan, dan cara menjaga kesehatan pencernaan (TP 1).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Makanan sehat atau rekreasional",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk makanan rekreasional?",
+                "pilihan": [
+                  {
+                    "id": "sup-sayur",
+                    "label": "Sup sayur"
+                  },
+                  {
+                    "id": "buah-potong",
+                    "label": "Buah potong"
+                  },
+                  {
+                    "id": "mi-instan",
+                    "label": "Mi instan"
+                  },
+                  {
+                    "id": "sup-ikan",
+                    "label": "Sup ikan"
+                  }
+                ],
+                "kunci": "mi-instan",
+                "petunjuk": "Makanan rekreasional tinggi gula, garam, dan lemak.",
+                "alasan": "Mi instan tinggi GGL, jadi boleh dimakan sesekali saja."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk makanan sehat?",
+                "pilihan": [
+                  {
+                    "id": "burger",
+                    "label": "Burger"
+                  },
+                  {
+                    "id": "sosis-bakar",
+                    "label": "Sosis bakar"
+                  },
+                  {
+                    "id": "minuman-berkalori-tinggi",
+                    "label": "Minuman berkalori tinggi"
+                  },
+                  {
+                    "id": "sup-ikan",
+                    "label": "Sup ikan"
+                  }
+                ],
+                "kunci": "sup-ikan",
+                "petunjuk": "Cari makanan yang tidak tinggi GGL.",
+                "alasan": "Sup ikan termasuk makanan sehat; yang lain makanan rekreasional."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Minuman Mira tinggi gula. Bagaimana sebaiknya Mira meminumnya?",
+                "pilihan": [
+                  {
+                    "id": "sesekali-saja",
+                    "label": "Sesekali saja"
+                  },
+                  {
+                    "id": "setiap-hari",
+                    "label": "Setiap hari"
+                  },
+                  {
+                    "id": "tiga-kali-sehari",
+                    "label": "Tiga kali sehari"
+                  },
+                  {
+                    "id": "pengganti-air-putih",
+                    "label": "Pengganti air putih"
+                  }
+                ],
+                "kunci": "sesekali-saja",
+                "petunjuk": "Minuman rekreasional tidak untuk terus-menerus.",
+                "alasan": "Minuman tinggi gula termasuk rekreasional, jadi diminum sesekali saja."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Penyakit pencernaan",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan penyakit dengan penyebabnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Maag",
+                    "kanan": "Iritasi dinding lambung"
+                  },
+                  {
+                    "kiri": "Obesitas",
+                    "kanan": "Penumpukan lemak"
+                  },
+                  {
+                    "kiri": "Diabetes",
+                    "kanan": "Penumpukan gula dalam darah"
+                  },
+                  {
+                    "kiri": "Diare",
+                    "kanan": "Makanan tercemar kuman"
+                  }
+                ],
+                "petunjuk": "Baca lagi teks penyakit pencernaan.",
+                "alasan": "Maag karena iritasi lambung, obesitas karena lemak menumpuk, diabetes karena gula menumpuk, diare karena kuman."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan penyakit dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gerd",
+                    "kanan": "Dada dan kerongkongan terasa terbakar"
+                  },
+                  {
+                    "kiri": "Diare",
+                    "kanan": "Buang air besar sering dan cair"
+                  },
+                  {
+                    "kiri": "Obesitas",
+                    "kanan": "Berat badan melebihi batas normal"
+                  },
+                  {
+                    "kiri": "Diabetes",
+                    "kanan": "Mudah haus dan sering lapar"
+                  }
+                ],
+                "petunjuk": "Ingat gejala tiap penyakit.",
+                "alasan": "Gerd terasa terbakar, diare membuat BAB cair, obesitas berat badan berlebih, diabetes membuat mudah haus."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan penyakit dengan organ atau bagian yang terganggu.",
+                "pasangan": [
+                  {
+                    "kiri": "Maag",
+                    "kanan": "Lambung"
+                  },
+                  {
+                    "kiri": "Gerd",
+                    "kanan": "Kerongkongan (esofagus)"
+                  },
+                  {
+                    "kiri": "Diare",
+                    "kanan": "Usus"
+                  },
+                  {
+                    "kiri": "Diabetes",
+                    "kanan": "Kadar gula dalam darah"
+                  }
+                ],
+                "petunjuk": "Pikirkan bagian tubuh yang terasa sakit.",
+                "alasan": "Maag di lambung, gerd di kerongkongan, diare di usus, diabetes berhubungan dengan gula darah."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Menjaga kesehatan pencernaan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Bu Aning sering merasa lambungnya perih seperti terbakar. Apa yang sebaiknya ia lakukan?",
+                "pilihan": [
+                  {
+                    "id": "makan-makanan-super-pedas",
+                    "label": "Makan makanan super pedas"
+                  },
+                  {
+                    "id": "makan-teratur-dengan-porsi-kecil-dan-tid",
+                    "label": "Makan teratur dengan porsi kecil dan tidak stres"
+                  },
+                  {
+                    "id": "menunda-makan-sampai-malam",
+                    "label": "Menunda makan sampai malam"
+                  },
+                  {
+                    "id": "minum-minuman-bersoda",
+                    "label": "Minum minuman bersoda"
+                  }
+                ],
+                "kunci": "makan-teratur-dengan-porsi-kecil-dan-tid",
+                "petunjuk": "Lihat contoh tabel wawancara.",
+                "alasan": "Makan teratur dengan porsi kecil dan tidak stres membantu menghindari gerd."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana kebiasaan yang membantu mencegah diare?",
+                "pilihan": [
+                  {
+                    "id": "makan-porsi-sangat-besar",
+                    "label": "Makan porsi sangat besar"
+                  },
+                  {
+                    "id": "jajan-di-tempat-yang-kotor",
+                    "label": "Jajan di tempat yang kotor"
+                  },
+                  {
+                    "id": "menjaga-kebersihan-makanan-dan-lingkunga",
+                    "label": "Menjaga kebersihan makanan dan lingkungan"
+                  },
+                  {
+                    "id": "jarang-minum-air",
+                    "label": "Jarang minum air"
+                  }
+                ],
+                "kunci": "menjaga-kebersihan-makanan-dan-lingkunga",
+                "petunjuk": "Diare banyak disebabkan kuman.",
+                "alasan": "Lingkungan dan makanan yang bersih mengurangi kuman penyebab diare."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Dara alergi protein hewani seperti ikan. Apa pengganti proteinnya?",
+                "pilihan": [
+                  {
+                    "id": "nasi-dan-roti",
+                    "label": "Nasi dan roti"
+                  },
+                  {
+                    "id": "gula-dan-sirup",
+                    "label": "Gula dan sirup"
+                  },
+                  {
+                    "id": "minyak-goreng",
+                    "label": "Minyak goreng"
+                  },
+                  {
+                    "id": "tahu-dan-tempe",
+                    "label": "Tahu dan tempe"
+                  }
+                ],
+                "kunci": "tahu-dan-tempe",
+                "petunjuk": "Cari protein dari tumbuhan.",
+                "alasan": "Protein nabati seperti tahu, tempe, dan kacang-kacangan bisa mengganti protein hewani."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Sistem pencernaan mengolah makanan menjadi zat yang bisa diserap dan dipakai sebagai energi.",
+    "Makanan melewati mulut, kerongkongan, lambung, usus halus, usus besar, rektum, lalu anus.",
+    "Tubuh butuh tujuh zat gizi; Isi Piringku membantu kita makan dengan gizi seimbang.",
+    "Batasi gula, garam, dan lemak: G4 G1 L5 per hari, dan baca label gizi kemasan.",
+    "Makan teratur, bergizi, bersih, dan berolahraga mencegah maag, obesitas, diabetes, dan diare."
+  ],
+  "ideGame": "Petualangan Sepotong Biskuit: anak menjadi sepotong biskuit yang melewati saluran pencernaan. Di tiap organ anak memilih apa yang terjadi padanya (dikunyah, didorong, jadi bubur, diserap). Diturunkan dari Alternatif Apersepsi Bab I (BG hlm. 23)."
+}

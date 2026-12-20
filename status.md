@@ -134,3 +134,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 6 | ipas | 1 | Makanan Bergizi untuk Kesehatan Pencernaanmu | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-01-makanan-bergizi-untuk-kesehatan-pencernaanmu/` |
