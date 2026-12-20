@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | matematika | 1 | Bilangan Cacah sampai 1.000 | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-01-bilangan-cacah-sampai-1000/` |
 | 3 | matematika | 2 | Kalimat Matematika | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-02-kalimat-matematika/` |
+| 3 | matematika | 3 | Pengukuran Panjang dan Berat | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-03-pengukuran-panjang-dan-berat/` |

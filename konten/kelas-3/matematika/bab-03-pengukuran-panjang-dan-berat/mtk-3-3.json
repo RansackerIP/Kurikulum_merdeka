@@ -1,0 +1,1493 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-3-3",
+    "kelas": 3,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Pengukuran Panjang dan Berat",
+    "konsep": "mengukur panjang dengan penggaris dan meteran dalam sentimeter dan meter, mengukur berat dengan timbangan dalam gram dan kilogram, serta hubungan antarsatuan (100 cm = 1 m; 1 kg = 1.000 gram = 10 ons)",
+    "tujuan": [
+      "Mengukur panjang benda menggunakan satuan baku.",
+      "Menentukan hubungan antarsatuan baku panjang.",
+      "Mengukur berat benda menggunakan satuan baku.",
+      "Menentukan hubungan antarsatuan baku berat."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas III (2022) hlm. 119-142; Buku Siswa Matematika SD/MI Kelas III (2022) hlm. 103-142.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 119. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "satuan baku",
+      "arti": "Satuan ukur yang sama di mana-mana, misalnya cm dan kg."
+    },
+    {
+      "kata": "sentimeter",
+      "arti": "Satuan panjang pada penggaris, ditulis cm."
+    },
+    {
+      "kata": "meter",
+      "arti": "Satuan panjang, 1 m sama dengan 100 cm."
+    },
+    {
+      "kata": "penggaris",
+      "arti": "Alat ukur panjang untuk benda pendek."
+    },
+    {
+      "kata": "meteran",
+      "arti": "Alat ukur panjang untuk benda yang panjang."
+    },
+    {
+      "kata": "gram",
+      "arti": "Satuan berat untuk benda ringan."
+    },
+    {
+      "kata": "kilogram",
+      "arti": "Satuan berat, 1 kg sama dengan 1.000 gram."
+    },
+    {
+      "kata": "ons",
+      "arti": "Satuan berat, 1 ons sama dengan 100 gram."
+    },
+    {
+      "kata": "timbangan",
+      "arti": "Alat untuk mengukur berat benda."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ukur-bukan-dari-nol",
+      "anggapan": "Benda diukur dari angka 1 atau dari ujung penggaris.",
+      "pelurusan": "Ujung benda harus tepat di angka 0, atau kurangi angka ujung dengan angka awal."
+    },
+    {
+      "id": "timbang-bukan-dari-nol",
+      "anggapan": "Menimbang tanpa memeriksa jarum timbangan.",
+      "pelurusan": "Pastikan jarum atau angka timbangan di 0 sebelum menimbang."
+    },
+    {
+      "id": "ubah-satuan-kali-10",
+      "anggapan": "1 m dianggap 10 cm.",
+      "pelurusan": "1 m = 100 cm. 1 kg = 1.000 gram."
+    },
+    {
+      "id": "campur-satuan",
+      "anggapan": "4 m 37 cm ditambah 7 m 43 cm, lalu 4 dijumlahkan dengan 43.",
+      "pelurusan": "Jumlahkan meter dengan meter, sentimeter dengan sentimeter."
+    }
+  ],
+  "materi": [
+    {
+      "id": "satuan-baku-panjang",
+      "judul": "Mengukur panjang dengan penggaris",
+      "penjelasan": [
+        "Jengkal tangan tiap orang berbeda panjangnya.",
+        "Karena itu kita butuh satuan baku.",
+        "Satuan baku panjang adalah sentimeter (cm) dan meter (m).",
+        "Penggaris memakai satuan sentimeter.",
+        "Letakkan ujung benda tepat di angka 0.",
+        "Lihat angka di ujung benda yang lain.",
+        "Angka itu adalah panjang bendanya."
+      ],
+      "contoh": [
+        "Pensil dari angka 0 sampai 11 panjangnya 11 cm.",
+        "Penggaris 30 cm bisa mengukur buku tulis."
+      ],
+      "ideInteraksi": "Anak menggeser pensil di atas penggaris sampai ujungnya tepat di angka 0. Angka di ujung lain menyala dan dibacakan.",
+      "gambar": [
+        "Penggaris 30 cm dengan buku tulis di atasnya.",
+        "Meja tulis diukur dengan jengkal tangan dan pensil."
+      ]
+    },
+    {
+      "id": "alat-ukur-panjang",
+      "judul": "Penggaris atau meteran?",
+      "penjelasan": [
+        "Ada beberapa alat ukur panjang.",
+        "Penggaris untuk benda pendek, misalnya buku dan pulpen.",
+        "Meteran untuk benda yang lebih panjang dari penggaris.",
+        "Contohnya meja, pintu, lemari, dan televisi.",
+        "Pengukur tinggi badan untuk mengukur tinggi orang.",
+        "Meteran jahit bisa melingkar, misalnya untuk lingkar perut.",
+        "Cara memakai meteran sama dengan penggaris: mulai dari 0."
+      ],
+      "contoh": [
+        "Tinggi tanaman di pot 1 adalah 20 cm.",
+        "Meteran gulung dipakai untuk mengukur jarak."
+      ],
+      "ideInteraksi": "Anak menyeret benda ke alat ukur yang tepat. Bila benda lebih panjang dari penggaris, penggaris tampak tidak cukup.",
+      "gambar": [
+        "Penggaris, meteran jahit, meteran gulung, dan pengukur tinggi badan.",
+        "Alfa mengukur tinggi tanaman di tiga pot: 20 cm, 15 cm, 35 cm."
+      ]
+    },
+    {
+      "id": "cm-dan-m",
+      "judul": "Sentimeter dan meter",
+      "penjelasan": [
+        "Pada meteran, 100 sentimeter sama dengan 1 meter.",
+        "100 cm = 1 m.",
+        "Bapak Meutia mengukur pintu. Panjangnya 200 cm.",
+        "200 cm = 100 cm + 100 cm.",
+        "Jadi panjang pintu 2 m.",
+        "1 m 17 cm sama dengan 117 cm."
+      ],
+      "contoh": [
+        "900 cm = 9 m.",
+        "4 m = 400 cm."
+      ],
+      "ideInteraksi": "Meteran terbentang. Setiap 100 cm yang terlewati menyala dan berubah menjadi 1 m.",
+      "gambar": [
+        "Bapak Meutia mengukur tinggi pintu dengan meteran."
+      ]
+    },
+    {
+      "id": "hitung-panjang",
+      "judul": "Menjumlah dan mengurangi panjang",
+      "penjelasan": [
+        "Meutia menyambung dua pita.",
+        "Pita pertama 4 m 37 cm. Pita kedua 7 m 43 cm.",
+        "Jumlahkan meter dengan meter: 4 + 7 = 11 m.",
+        "Jumlahkan sentimeter dengan sentimeter: 37 + 43 = 80 cm.",
+        "Jadi panjang pita 11 m 80 cm.",
+        "Mengurangi juga sama: meter dengan meter, sentimeter dengan sentimeter."
+      ],
+      "contoh": [
+        "Kain 75 m 80 cm dijual 38 m 45 cm. Sisa 37 m 35 cm.",
+        "5.000 cm = 50 m."
+      ],
+      "ideInteraksi": "Dua pita disambung di layar. Angka meter dan sentimeter dijumlah di kolom terpisah.",
+      "gambar": [
+        "Dua utas pita warna berbeda disambung."
+      ]
+    },
+    {
+      "id": "satuan-baku-berat",
+      "judul": "Mengukur berat dengan timbangan",
+      "penjelasan": [
+        "Berat benda diukur dengan timbangan.",
+        "Satuan baku berat adalah gram dan kilogram.",
+        "Gram ditulis g atau gr. Kilogram ditulis kg.",
+        "Gram untuk benda ringan, misalnya gula, tepung, dan pensil.",
+        "Kilogram untuk benda berat, misalnya beras dan berat badan.",
+        "Sebelum menimbang, jarum atau angka timbangan harus di 0."
+      ],
+      "contoh": [
+        "Stroberi 100 gram ditambah lagi menjadi 500 gram.",
+        "Berat badan ditimbang di posyandu dalam kilogram."
+      ],
+      "ideInteraksi": "Anak menaruh buah di timbangan digital. Angka naik dari 0 sampai berat buah.",
+      "gambar": [
+        "Timbangan digital dengan apel; anak berdiri di timbangan badan."
+      ]
+    },
+    {
+      "id": "alat-ukur-berat",
+      "judul": "Macam-macam timbangan",
+      "penjelasan": [
+        "Meutia pergi ke pasar.",
+        "Penjual memakai bermacam timbangan.",
+        "Timbangan kodok memakai anak timbangan.",
+        "Timbangan kue punya jarum dan angka.",
+        "Timbangan digital menampilkan angka.",
+        "Timbangan badan untuk berat badan orang.",
+        "Timbangan duduk untuk benda besar seperti karung beras."
+      ],
+      "contoh": [
+        "Sayur dan buah bisa ditimbang dengan timbangan digital.",
+        "Karung beras ditimbang dengan timbangan duduk."
+      ],
+      "ideInteraksi": "Anak memilih timbangan yang cocok untuk tiap benda belanjaan Meutia.",
+      "gambar": [
+        "Pasar dengan penjual memakai timbangan kodok, timbangan kue, dan timbangan digital.",
+        "Timbangan digital, timbangan badan, dan timbangan duduk."
+      ]
+    },
+    {
+      "id": "kg-dan-gram",
+      "judul": "Kilogram, ons, dan gram",
+      "penjelasan": [
+        "Penjual menimbang telur dengan timbangan kodok: 1 kg.",
+        "Telur yang sama ditimbang dengan timbangan digital: 1.000 gram.",
+        "Jadi 1 kilogram = 1.000 gram.",
+        "1 kilogram = 10 ons.",
+        "1 ons = 100 gram.",
+        "Meutia menimbang tepung 1.753 gram.",
+        "1.753 gram = 1 kg 753 gram."
+      ],
+      "contoh": [
+        "20 kg = 20.000 gram.",
+        "3.000 gram = 3 kg."
+      ],
+      "ideInteraksi": "Telur yang sama dipindah dari timbangan kodok ke timbangan digital. Angka 1 kg dan 1.000 gram tampil berdampingan.",
+      "gambar": [
+        "Timbangan kodok dengan anak timbangan 1 kg dan timbangan digital, keduanya berisi telur."
+      ]
+    },
+    {
+      "id": "hitung-berat",
+      "judul": "Menjumlah dan mengurangi berat",
+      "penjelasan": [
+        "Meutia panen 8.000 gram mangga.",
+        "8.000 gram = 8 kg.",
+        "Meutia menjual 4 kg mangga.",
+        "Sisanya 8 kg - 4 kg = 4 kg.",
+        "Satuannya harus sama sebelum dihitung.",
+        "Dua kantong jeruk 500 gram jadi 1.000 gram."
+      ],
+      "contoh": [
+        "Beras 90 kg 460 g dan 25 kg 380 g. Jumlahnya 115 kg 840 g.",
+        "4 kg 150 gram = 4.150 gram."
+      ],
+      "ideInteraksi": "Anak menaruh anak timbangan 1 kg di timbangan kodok sampai seimbang dengan jeruk.",
+      "gambar": [
+        "Dua kantong jeruk berlabel 500 gram.",
+        "Timbangan kodok dengan anak timbangan dan jeruk."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengukur benda di rumah dengan penggaris atau meteran, lalu menimbang bahan dapur dalam gram dan kilogram.",
+      "belum-konsisten": "Latih anak menaruh ujung benda di angka 0 penggaris. Lalu ubah 100 cm menjadi 1 m bersama-sama.",
+      "perlu-didampingi": "Ukur dan timbang benda nyata bersama anak, satu per satu. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengukur panjang dengan satuan baku (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membaca hasil ukur",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ujung pensil di angka 0, ujung lain di angka 11. Berapa panjangnya?",
+                "gambar": "Pensil di atas penggaris, dari angka 0 sampai 11.",
+                "pilihan": [
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  },
+                  {
+                    "id": "11-cm",
+                    "label": "11 cm"
+                  },
+                  {
+                    "id": "12-cm",
+                    "label": "12 cm"
+                  }
+                ],
+                "kunci": "11-cm",
+                "petunjuk": "Mulai dari angka 0.",
+                "alasan": "Dari 0 sampai 11 adalah 11 cm."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Pensil dari angka 2 sampai angka 12. Berapa panjangnya?",
+                "gambar": "Pensil di atas penggaris, dari angka 2 sampai 12.",
+                "pilihan": [
+                  {
+                    "id": "12-cm",
+                    "label": "12 cm"
+                  },
+                  {
+                    "id": "14-cm",
+                    "label": "14 cm"
+                  },
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  }
+                ],
+                "kunci": "10-cm",
+                "petunjuk": "Ujungnya tidak di 0. Kurangi 12 dengan 2.",
+                "alasan": "12 - 2 = 10 cm."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "cerita": "Tinggi tanaman: pot 1 20 cm, pot 2 15 cm, pot 3 35 cm.",
+                "tanya": "Tanaman mana yang paling tinggi?",
+                "pilihan": [
+                  {
+                    "id": "pot-1",
+                    "label": "Pot 1"
+                  },
+                  {
+                    "id": "pot-3",
+                    "label": "Pot 3"
+                  },
+                  {
+                    "id": "pot-2",
+                    "label": "Pot 2"
+                  }
+                ],
+                "kunci": "pot-3",
+                "petunjuk": "Bandingkan 20, 15, dan 35.",
+                "alasan": "35 cm paling besar. Jadi pot 3 paling tinggi."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Memilih alat ukur panjang",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang tepat untuk mengukur tinggi pintu?",
+                "pilihan": [
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris"
+                  },
+                  {
+                    "id": "meteran",
+                    "label": "Meteran"
+                  },
+                  {
+                    "id": "timbangan",
+                    "label": "Timbangan"
+                  }
+                ],
+                "kunci": "meteran",
+                "petunjuk": "Pintu lebih panjang dari penggaris.",
+                "alasan": "Meteran dipakai untuk benda yang lebih panjang dari penggaris."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang tepat untuk mengukur panjang pulpen?",
+                "pilihan": [
+                  {
+                    "id": "meteran-gulung",
+                    "label": "Meteran gulung"
+                  },
+                  {
+                    "id": "pengukur-tinggi-badan",
+                    "label": "Pengukur tinggi badan"
+                  },
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris"
+                  }
+                ],
+                "kunci": "penggaris",
+                "petunjuk": "Pulpen pendek.",
+                "alasan": "Pulpen lebih pendek dari penggaris."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang tepat untuk mengukur lingkar perut?",
+                "pilihan": [
+                  {
+                    "id": "meteran-jahit",
+                    "label": "Meteran jahit"
+                  },
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris"
+                  },
+                  {
+                    "id": "timbangan",
+                    "label": "Timbangan"
+                  }
+                ],
+                "kunci": "meteran-jahit",
+                "petunjuk": "Alatnya harus bisa melingkar.",
+                "alasan": "Meteran jahit lentur dan bisa melingkari perut."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Benda yang diukur dengan meteran",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang tepat diukur dengan meteran?",
+                "pilihan": [
+                  {
+                    "id": "pensil",
+                    "label": "Pensil"
+                  },
+                  {
+                    "id": "lemari",
+                    "label": "Lemari"
+                  },
+                  {
+                    "id": "sendok",
+                    "label": "Sendok"
+                  }
+                ],
+                "kunci": "lemari",
+                "petunjuk": "Pilih benda yang lebih panjang dari penggaris.",
+                "alasan": "Lemari panjang. Pensil dan sendok cukup dengan penggaris."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang tepat diukur dengan meteran?",
+                "pilihan": [
+                  {
+                    "id": "buku-tulis",
+                    "label": "Buku tulis"
+                  },
+                  {
+                    "id": "garpu",
+                    "label": "Garpu"
+                  },
+                  {
+                    "id": "papan-tulis",
+                    "label": "Papan tulis"
+                  }
+                ],
+                "kunci": "papan-tulis",
+                "petunjuk": "Pilih benda yang paling panjang.",
+                "alasan": "Papan tulis lebih panjang dari penggaris."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang tepat diukur dengan meteran?",
+                "pilihan": [
+                  {
+                    "id": "pagar",
+                    "label": "Pagar"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil"
+                  },
+                  {
+                    "id": "buku-tulis",
+                    "label": "Buku tulis"
+                  }
+                ],
+                "kunci": "pagar",
+                "petunjuk": "Benda panjang diukur dengan meteran.",
+                "alasan": "Pagar sangat panjang. Penggaris tidak cukup."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Memasangkan benda dan alat ukur",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan alat ukurnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bolpoin",
+                    "kanan": "Penggaris"
+                  },
+                  {
+                    "kiri": "Tinggi badan",
+                    "kanan": "Pengukur tinggi badan"
+                  },
+                  {
+                    "kiri": "Lemari",
+                    "kanan": "Meteran"
+                  }
+                ],
+                "petunjuk": "Benda pendek pakai penggaris.",
+                "alasan": "Bolpoin pendek. Tinggi badan pakai pengukur tinggi badan. Lemari pakai meteran."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan alat ukurnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Buku tulis",
+                    "kanan": "Penggaris"
+                  },
+                  {
+                    "kiri": "Pintu",
+                    "kanan": "Meteran"
+                  },
+                  {
+                    "kiri": "Lingkar perut",
+                    "kanan": "Meteran jahit"
+                  }
+                ],
+                "petunjuk": "Pikirkan panjang dan bentuk bendanya.",
+                "alasan": "Buku pendek, pintu panjang, perut melingkar."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan alat ukurnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kursi",
+                    "kanan": "Meteran"
+                  },
+                  {
+                    "kiri": "Panjang jari",
+                    "kanan": "Penggaris"
+                  },
+                  {
+                    "kiri": "Tinggi badan",
+                    "kanan": "Pengukur tinggi badan"
+                  }
+                ],
+                "petunjuk": "Jari pendek, kursi lebih panjang dari penggaris.",
+                "alasan": "Jari pakai penggaris. Kursi pakai meteran."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: hubungan sentimeter dan meter (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Mengubah cm dan m",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "900 cm = ... m",
+                "pilihan": [
+                  {
+                    "id": "90",
+                    "label": "90"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "900",
+                    "label": "900"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "100 cm = 1 m.",
+                "alasan": "900 cm adalah 9 kali 100 cm. Jadi 9 m."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "4 m = ... cm",
+                "pilihan": [
+                  {
+                    "id": "40",
+                    "label": "40"
+                  },
+                  {
+                    "id": "4-000",
+                    "label": "4.000"
+                  },
+                  {
+                    "id": "400",
+                    "label": "400"
+                  }
+                ],
+                "kunci": "400",
+                "petunjuk": "1 m = 100 cm.",
+                "alasan": "4 m = 4 x 100 cm = 400 cm."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "... cm = 3 m",
+                "pilihan": [
+                  {
+                    "id": "300",
+                    "label": "300"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "300",
+                "petunjuk": "Satu meter sama dengan seratus sentimeter.",
+                "alasan": "3 m = 300 cm."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Meter dan sentimeter",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Tinggi Azizah 1 m 17 cm. Sama dengan ....",
+                "pilihan": [
+                  {
+                    "id": "117-cm",
+                    "label": "117 cm"
+                  },
+                  {
+                    "id": "17-cm",
+                    "label": "17 cm"
+                  },
+                  {
+                    "id": "1-017-cm",
+                    "label": "1.017 cm"
+                  }
+                ],
+                "kunci": "117-cm",
+                "petunjuk": "1 m = 100 cm. Lalu tambah 17 cm.",
+                "alasan": "100 cm + 17 cm = 117 cm."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Tinggi Lilik 1 m 5 cm. Sama dengan ....",
+                "pilihan": [
+                  {
+                    "id": "150-cm",
+                    "label": "150 cm"
+                  },
+                  {
+                    "id": "15-cm",
+                    "label": "15 cm"
+                  },
+                  {
+                    "id": "105-cm",
+                    "label": "105 cm"
+                  }
+                ],
+                "kunci": "105-cm",
+                "petunjuk": "100 cm + 5 cm.",
+                "alasan": "1 m 5 cm = 105 cm."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Tinggi Eri 115 cm. Sama dengan ....",
+                "pilihan": [
+                  {
+                    "id": "1-m-15-cm",
+                    "label": "1 m 15 cm"
+                  },
+                  {
+                    "id": "11-m-5-cm",
+                    "label": "11 m 5 cm"
+                  },
+                  {
+                    "id": "1-m-5-cm",
+                    "label": "1 m 5 cm"
+                  }
+                ],
+                "kunci": "1-m-15-cm",
+                "petunjuk": "Pisahkan 100 cm menjadi 1 m.",
+                "alasan": "115 cm = 100 cm + 15 cm. Jadi 1 m 15 cm."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Membandingkan tinggi badan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "cerita": "Azizah 1 m 17 cm. Ubay 1 m 20 cm. Lilik 1 m 5 cm.",
+                "tanya": "Siapa paling pendek?",
+                "pilihan": [
+                  {
+                    "id": "azizah",
+                    "label": "Azizah"
+                  },
+                  {
+                    "id": "lilik",
+                    "label": "Lilik"
+                  },
+                  {
+                    "id": "ubay",
+                    "label": "Ubay"
+                  }
+                ],
+                "kunci": "lilik",
+                "petunjuk": "Ubah semua ke cm dulu.",
+                "alasan": "Lilik 105 cm, Azizah 117 cm, Ubay 120 cm."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "cerita": "Azizah 117 cm. Ubay 120 cm. Lilik 105 cm. Eri 115 cm.",
+                "tanya": "Siapa lebih tinggi dari Azizah?",
+                "pilihan": [
+                  {
+                    "id": "ubay",
+                    "label": "Ubay"
+                  },
+                  {
+                    "id": "lilik",
+                    "label": "Lilik"
+                  },
+                  {
+                    "id": "eri",
+                    "label": "Eri"
+                  }
+                ],
+                "kunci": "ubay",
+                "petunjuk": "Azizah 117 cm. Cari yang lebih dari 117.",
+                "alasan": "Ubay 120 cm, lebih dari 117 cm."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "cerita": "Ubay 120 cm. Eri 115 cm. Sanam 130 cm.",
+                "tanya": "Urutkan dari yang paling tinggi.",
+                "pilihan": [
+                  {
+                    "id": "sanam-ubay-eri",
+                    "label": "Sanam, Ubay, Eri"
+                  },
+                  {
+                    "id": "eri-ubay-sanam",
+                    "label": "Eri, Ubay, Sanam"
+                  },
+                  {
+                    "id": "ubay-sanam-eri",
+                    "label": "Ubay, Sanam, Eri"
+                  }
+                ],
+                "kunci": "sanam-ubay-eri",
+                "petunjuk": "Bandingkan 130, 120, dan 115.",
+                "alasan": "Sanam 130 cm, Ubay 120 cm, Eri 115 cm."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Soal cerita panjang",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "cerita": "Pita pertama 4 m 37 cm. Pita kedua 7 m 43 cm.",
+                "tanya": "Berapa panjang pita setelah disambung?",
+                "pilihan": [
+                  {
+                    "id": "11-m-80-cm",
+                    "label": "11 m 80 cm"
+                  },
+                  {
+                    "id": "3-m-6-cm",
+                    "label": "3 m 6 cm"
+                  },
+                  {
+                    "id": "11-m-70-cm",
+                    "label": "11 m 70 cm"
+                  }
+                ],
+                "kunci": "11-m-80-cm",
+                "petunjuk": "Jumlahkan meter dengan meter, sentimeter dengan sentimeter.",
+                "alasan": "4 + 7 = 11 m. 37 + 43 = 80 cm."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "cerita": "Penjaga toko punya kain 75 m 80 cm. Terjual 38 m 45 cm.",
+                "tanya": "Berapa sisa kain katun?",
+                "pilihan": [
+                  {
+                    "id": "37-m-35-cm",
+                    "label": "37 m 35 cm"
+                  },
+                  {
+                    "id": "113-m-125-cm",
+                    "label": "113 m 125 cm"
+                  },
+                  {
+                    "id": "37-m-45-cm",
+                    "label": "37 m 45 cm"
+                  }
+                ],
+                "kunci": "37-m-35-cm",
+                "petunjuk": "Kurangi meter dengan meter, sentimeter dengan sentimeter.",
+                "alasan": "75 - 38 = 37 m. 80 - 45 = 35 cm."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "cerita": "Ibu Meutia punya kain 850 cm. Tiap seragam butuh 200 cm. Ada 3 seragam.",
+                "tanya": "Berapa sisa kain Ibu Meutia?",
+                "pilihan": [
+                  {
+                    "id": "50-cm",
+                    "label": "50 cm"
+                  },
+                  {
+                    "id": "250-cm",
+                    "label": "250 cm"
+                  },
+                  {
+                    "id": "650-cm",
+                    "label": "650 cm"
+                  }
+                ],
+                "kunci": "250-cm",
+                "petunjuk": "Tiga seragam butuh 200 + 200 + 200 cm.",
+                "alasan": "3 x 200 = 600 cm. 850 - 600 = 250 cm."
+              },
+              {
+                "id": "p2-d4",
+                "jenis": "pilihan",
+                "cerita": "Lintasan balap karung 900 cm. Peserta harus kembali ke tempat semula.",
+                "tanya": "Berapa meter seluruh lintasan pergi dan pulang?",
+                "pilihan": [
+                  {
+                    "id": "9-m",
+                    "label": "9 m"
+                  },
+                  {
+                    "id": "18-m",
+                    "label": "18 m"
+                  },
+                  {
+                    "id": "180-m",
+                    "label": "180 m"
+                  }
+                ],
+                "kunci": "18-m",
+                "petunjuk": "Lintasan dilalui dua kali.",
+                "alasan": "900 + 900 = 1.800 cm = 18 m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: mengukur berat dengan satuan baku (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Gram atau kilogram",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk berat sebuah pensil adalah ....",
+                "pilihan": [
+                  {
+                    "id": "kilogram",
+                    "label": "Kilogram"
+                  },
+                  {
+                    "id": "gram",
+                    "label": "Gram"
+                  },
+                  {
+                    "id": "meter",
+                    "label": "Meter"
+                  }
+                ],
+                "kunci": "gram",
+                "petunjuk": "Pensil sangat ringan.",
+                "alasan": "Benda ringan diukur dengan gram."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk satu karung beras adalah ....",
+                "pilihan": [
+                  {
+                    "id": "kilogram",
+                    "label": "Kilogram"
+                  },
+                  {
+                    "id": "sentimeter",
+                    "label": "Sentimeter"
+                  },
+                  {
+                    "id": "gram",
+                    "label": "Gram"
+                  }
+                ],
+                "kunci": "kilogram",
+                "petunjuk": "Karung beras berat.",
+                "alasan": "Benda berat diukur dengan kilogram."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk berat badanmu adalah ....",
+                "pilihan": [
+                  {
+                    "id": "meter",
+                    "label": "Meter"
+                  },
+                  {
+                    "id": "gram",
+                    "label": "Gram"
+                  },
+                  {
+                    "id": "kilogram",
+                    "label": "Kilogram"
+                  }
+                ],
+                "kunci": "kilogram",
+                "petunjuk": "Berat badan ditimbang di posyandu.",
+                "alasan": "Berat badan memakai kilogram."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memilih timbangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Timbangan apa yang tepat untuk satu karung beras?",
+                "pilihan": [
+                  {
+                    "id": "timbangan-duduk",
+                    "label": "Timbangan duduk"
+                  },
+                  {
+                    "id": "timbangan-kue",
+                    "label": "Timbangan kue"
+                  },
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris"
+                  }
+                ],
+                "kunci": "timbangan-duduk",
+                "petunjuk": "Karungnya besar dan berat.",
+                "alasan": "Timbangan duduk dipakai untuk benda besar."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Timbangan apa yang tepat untuk menimbang tomat?",
+                "pilihan": [
+                  {
+                    "id": "timbangan-badan",
+                    "label": "Timbangan badan"
+                  },
+                  {
+                    "id": "timbangan-digital",
+                    "label": "Timbangan digital"
+                  },
+                  {
+                    "id": "meteran",
+                    "label": "Meteran"
+                  }
+                ],
+                "kunci": "timbangan-digital",
+                "petunjuk": "Tomat ringan dan kecil.",
+                "alasan": "Sayur dan buah cocok ditimbang dengan timbangan digital."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Timbangan apa yang tepat untuk berat badan?",
+                "pilihan": [
+                  {
+                    "id": "timbangan-badan",
+                    "label": "Timbangan badan"
+                  },
+                  {
+                    "id": "timbangan-kue",
+                    "label": "Timbangan kue"
+                  },
+                  {
+                    "id": "timbangan-kodok",
+                    "label": "Timbangan kodok"
+                  }
+                ],
+                "kunci": "timbangan-badan",
+                "petunjuk": "Orang berdiri di atasnya.",
+                "alasan": "Berat badan diukur dengan timbangan badan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Membaca timbangan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Stroberi 100 gram ditambah sampai 500 gram. Berapa tambahannya?",
+                "gambar": "Dua timbangan digital: stroberi 100 gram dan stroberi 500 gram.",
+                "pilihan": [
+                  {
+                    "id": "500-gram",
+                    "label": "500 gram"
+                  },
+                  {
+                    "id": "400-gram",
+                    "label": "400 gram"
+                  },
+                  {
+                    "id": "600-gram",
+                    "label": "600 gram"
+                  }
+                ],
+                "kunci": "400-gram",
+                "petunjuk": "Kurangi berat akhir dengan berat awal.",
+                "alasan": "500 - 100 = 400 gram. Jadi tambahannya bukan 500 gram."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Jarum timbangan menunjuk 3 kg. Berapa berat buahnya?",
+                "gambar": "Timbangan kue berjarum menunjuk angka 3 kg dengan buah di atasnya.",
+                "pilihan": [
+                  {
+                    "id": "3-kg",
+                    "label": "3 kg"
+                  },
+                  {
+                    "id": "30-kg",
+                    "label": "30 kg"
+                  },
+                  {
+                    "id": "3-gram",
+                    "label": "3 gram"
+                  }
+                ],
+                "kunci": "3-kg",
+                "petunjuk": "Baca angka yang ditunjuk jarum.",
+                "alasan": "Jarum menunjuk 3, satuannya kg."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Sebelum menimbang, jarum timbangan harus di angka ....",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "0",
+                "petunjuk": "Timbangan kosong menunjuk angka berapa?",
+                "alasan": "Jarum harus di 0 supaya hasilnya tepat."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Memasangkan penjual dan timbangan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan barang dengan timbangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Karung beras",
+                    "kanan": "Timbangan duduk"
+                  },
+                  {
+                    "kiri": "Berat badan",
+                    "kanan": "Timbangan badan"
+                  },
+                  {
+                    "kiri": "Stroberi",
+                    "kanan": "Timbangan digital"
+                  }
+                ],
+                "petunjuk": "Lihat besar dan beratnya benda.",
+                "alasan": "Karung besar, badan berdiri di atas timbangan, stroberi ringan."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat ukur dengan satuannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Timbangan digital",
+                    "kanan": "gram"
+                  },
+                  {
+                    "kiri": "Penggaris",
+                    "kanan": "sentimeter"
+                  },
+                  {
+                    "kiri": "Meteran gulung",
+                    "kanan": "meter"
+                  }
+                ],
+                "petunjuk": "Timbangan untuk berat, penggaris dan meteran untuk panjang.",
+                "alasan": "Gram untuk berat. Sentimeter dan meter untuk panjang."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan barang dengan satuannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sebungkus gula",
+                    "kanan": "gram"
+                  },
+                  {
+                    "kiri": "Tinggi pintu",
+                    "kanan": "meter"
+                  },
+                  {
+                    "kiri": "Panjang pensil",
+                    "kanan": "sentimeter"
+                  }
+                ],
+                "petunjuk": "Berat atau panjang?",
+                "alasan": "Gula ditimbang. Pintu dan pensil diukur panjangnya."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: hubungan kilogram, ons, dan gram (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Mengubah kg dan gram",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "20 kg = ... gram",
+                "pilihan": [
+                  {
+                    "id": "2-000",
+                    "label": "2.000"
+                  },
+                  {
+                    "id": "20-000",
+                    "label": "20.000"
+                  },
+                  {
+                    "id": "200",
+                    "label": "200"
+                  }
+                ],
+                "kunci": "20-000",
+                "petunjuk": "1 kg = 1.000 gram.",
+                "alasan": "20 x 1.000 = 20.000 gram."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "... gram = 3 kg",
+                "pilihan": [
+                  {
+                    "id": "300",
+                    "label": "300"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30"
+                  },
+                  {
+                    "id": "3-000",
+                    "label": "3.000"
+                  }
+                ],
+                "kunci": "3-000",
+                "petunjuk": "Satu kilogram sama dengan seribu gram.",
+                "alasan": "3 kg = 3.000 gram."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "4 kg 150 gram = ... gram",
+                "pilihan": [
+                  {
+                    "id": "4-150",
+                    "label": "4.150"
+                  },
+                  {
+                    "id": "415",
+                    "label": "415"
+                  },
+                  {
+                    "id": "4-015",
+                    "label": "4.015"
+                  }
+                ],
+                "kunci": "4-150",
+                "petunjuk": "4 kg = 4.000 gram. Tambah 150.",
+                "alasan": "4.000 + 150 = 4.150 gram."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Ons dan gram",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "1 kilogram = ... ons",
+                "pilihan": [
+                  {
+                    "id": "100",
+                    "label": "100"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "1-000",
+                    "label": "1.000"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "1 ons = 100 gram.",
+                "alasan": "1.000 gram dibagi 100 gram = 10 ons."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "1 ons = ... gram",
+                "pilihan": [
+                  {
+                    "id": "100",
+                    "label": "100"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "1-000",
+                    "label": "1.000"
+                  }
+                ],
+                "kunci": "100",
+                "petunjuk": "Sepuluh ons sama dengan satu kilogram.",
+                "alasan": "1 ons = 100 gram."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "1.753 gram = ....",
+                "pilihan": [
+                  {
+                    "id": "17-kg-53-gram",
+                    "label": "17 kg 53 gram"
+                  },
+                  {
+                    "id": "1-kg-753-gram",
+                    "label": "1 kg 753 gram"
+                  },
+                  {
+                    "id": "175-kg-3-gram",
+                    "label": "175 kg 3 gram"
+                  }
+                ],
+                "kunci": "1-kg-753-gram",
+                "petunjuk": "Pisahkan 1.000 gram menjadi 1 kg.",
+                "alasan": "1.753 = 1.000 + 753. Jadi 1 kg 753 gram."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Berat jeruk di timbangan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan timbangan dengan berat jeruknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Anak timbangan 1 kg",
+                    "kanan": "1.000 gram"
+                  },
+                  {
+                    "kiri": "Tiga anak timbangan 1 kg",
+                    "kanan": "3.000 gram"
+                  },
+                  {
+                    "kiri": "Lima anak timbangan 1 kg",
+                    "kanan": "5.000 gram"
+                  }
+                ],
+                "petunjuk": "Hitung anak timbangan 1 kg.",
+                "alasan": "Tiap 1 kg sama dengan 1.000 gram."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan berat yang sama.",
+                "pasangan": [
+                  {
+                    "kiri": "2 kg",
+                    "kanan": "2.000 gram"
+                  },
+                  {
+                    "kiri": "5 ons",
+                    "kanan": "500 gram"
+                  },
+                  {
+                    "kiri": "1 kg 200 gram",
+                    "kanan": "1.200 gram"
+                  }
+                ],
+                "petunjuk": "1 kg = 1.000 gram, 1 ons = 100 gram.",
+                "alasan": "2 kg = 2.000 gram. 5 ons = 500 gram."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan berat yang sama.",
+                "pasangan": [
+                  {
+                    "kiri": "8.000 gram",
+                    "kanan": "8 kg"
+                  },
+                  {
+                    "kiri": "4.150 gram",
+                    "kanan": "4 kg 150 gram"
+                  },
+                  {
+                    "kiri": "1.753 gram",
+                    "kanan": "1 kg 753 gram"
+                  }
+                ],
+                "petunjuk": "Setiap 1.000 gram menjadi 1 kg.",
+                "alasan": "8.000 gram = 8 kg. Sisanya ditulis gram."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Soal cerita berat",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "cerita": "Meutia panen 8.000 gram mangga. Ia menjual 4 kg.",
+                "tanya": "Berapa sisa mangga yang belum terjual?",
+                "pilihan": [
+                  {
+                    "id": "4-kg",
+                    "label": "4 kg"
+                  },
+                  {
+                    "id": "7-996-gram",
+                    "label": "7.996 gram"
+                  },
+                  {
+                    "id": "12-kg",
+                    "label": "12 kg"
+                  }
+                ],
+                "kunci": "4-kg",
+                "petunjuk": "Ubah 8.000 gram menjadi kg dulu.",
+                "alasan": "8.000 gram = 8 kg. 8 - 4 = 4 kg."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "cerita": "Karung pertama 90 kg 460 gram. Karung kedua 25 kg 380 gram.",
+                "tanya": "Berapa berat beras kedua karung?",
+                "pilihan": [
+                  {
+                    "id": "115-kg-840-gram",
+                    "label": "115 kg 840 gram"
+                  },
+                  {
+                    "id": "65-kg-80-gram",
+                    "label": "65 kg 80 gram"
+                  },
+                  {
+                    "id": "115-kg-740-gram",
+                    "label": "115 kg 740 gram"
+                  }
+                ],
+                "kunci": "115-kg-840-gram",
+                "petunjuk": "Jumlahkan kg dengan kg, gram dengan gram.",
+                "alasan": "90 + 25 = 115 kg. 460 + 380 = 840 gram."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "cerita": "Drio punya 10 kantong apel. Tiap kantong 3 kg. Terjual 18 kg.",
+                "tanya": "Berapa sisa apel yang belum terjual?",
+                "pilihan": [
+                  {
+                    "id": "15-kg",
+                    "label": "15 kg"
+                  },
+                  {
+                    "id": "12-kg",
+                    "label": "12 kg"
+                  },
+                  {
+                    "id": "18-kg",
+                    "label": "18 kg"
+                  }
+                ],
+                "kunci": "12-kg",
+                "petunjuk": "10 kantong x 3 kg dulu.",
+                "alasan": "10 x 3 = 30 kg. 30 - 18 = 12 kg."
+              },
+              {
+                "id": "p4-d4",
+                "jenis": "pilihan",
+                "tanya": "Dua kantong jeruk masing-masing 500 gram. Berapa semuanya?",
+                "pilihan": [
+                  {
+                    "id": "1-000-gram",
+                    "label": "1.000 gram"
+                  },
+                  {
+                    "id": "500-gram",
+                    "label": "500 gram"
+                  },
+                  {
+                    "id": "5-000-gram",
+                    "label": "5.000 gram"
+                  }
+                ],
+                "kunci": "1-000-gram",
+                "petunjuk": "Jumlahkan 500 dan 500.",
+                "alasan": "500 + 500 = 1.000 gram, sama dengan 1 kg."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Panjang diukur dengan penggaris atau meteran, dalam sentimeter (cm) dan meter (m).",
+    "Ujung benda harus tepat di angka 0 saat mengukur.",
+    "100 cm = 1 m.",
+    "Berat diukur dengan timbangan, dalam gram dan kilogram (kg).",
+    "1 kg = 1.000 gram = 10 ons. 1 ons = 100 gram."
+  ],
+  "ideGame": "Hitung berat: Kak Tata menyebut berat barang dalam gram (misalnya 3.000 gram), anak menjawab dalam kilogram secepatnya dan mendapat bintang bila tepat (dari Aktivitas 3, BS hlm. 138-139)."
+}
