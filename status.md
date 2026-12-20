@@ -137,3 +137,4 @@ Status:
 | 2 | kepercayaan | 1 | Aku dan Keluargaku | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-01-aku-dan-keluargaku/` |
 | 2 | kepercayaan | 2 | Diriku Kebanggaanku | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-02-diriku-kebanggaanku/` |
 | 2 | kepercayaan | 3 | Aku dan Lingkunganku | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-03-aku-dan-lingkunganku/` |
+| 2 | kepercayaan | 4 | Sekolahku Tercinta | review-guru | 2026-12-20 | `konten/kelas-2/kepercayaan/bab-04-sekolahku-tercinta/` |
