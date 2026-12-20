@@ -19,5 +19,6 @@ Elemen per pelajaran adalah usulan penyusun: buku tidak menulisnya per pelajaran
 | 6 | Senangnya Selalu Bersyukur | `kepercayaan-6-6` | `bab-06-senangnya-selalu-bersyukur/` | 71-84 / 103-120 | `kepercayaan-5-10`, `kepercayaan-6-4` | Martabat Spiritual | review-guru |
 | 7 | Indahnya Hidup Rukun | `kepercayaan-6-7` | `bab-07-indahnya-hidup-rukun/` | 85-96 / 121-138 | `kepercayaan-5-7`, `kepercayaan-5-8` | Martabat Spiritual | review-guru |
 | 8 | Inspirasi Keterbatasan Diri | `kepercayaan-6-8` | `bab-08-inspirasi-keterbatasan-diri/` | 97-114 / 139-156 | `kepercayaan-5-9`, `kepercayaan-6-6` | Martabat Spiritual | review-guru |
+| 9 | Kemahakuasaan Tuhan | `kepercayaan-6-9` | `bab-09-kemahakuasaan-tuhan/` | 115-128 / 157-172 | `kepercayaan-5-6`, `kepercayaan-5-10` | Keagungan Tuhan | review-guru |
 
-Belum diolah (mentah): 9. Kemahakuasaan Tuhan; 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati
+Belum diolah (mentah): 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati

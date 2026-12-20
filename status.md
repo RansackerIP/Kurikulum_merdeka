@@ -142,3 +142,4 @@ Status:
 | 6 | kepercayaan | 6 | Senangnya Selalu Bersyukur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-06-senangnya-selalu-bersyukur/` |
 | 6 | kepercayaan | 7 | Indahnya Hidup Rukun | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-07-indahnya-hidup-rukun/` |
 | 6 | kepercayaan | 8 | Inspirasi Keterbatasan Diri | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-08-inspirasi-keterbatasan-diri/` |
+| 6 | kepercayaan | 9 | Kemahakuasaan Tuhan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-09-kemahakuasaan-tuhan/` |
