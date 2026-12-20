@@ -9,7 +9,7 @@ Urutan mengikuti buku. Kode bab = `mtk-1-<nomor>`.
 | No | Bab | Folder | Prasyarat | Status |
 |----|-----|--------|-----------|--------|
 | 1 | Ayo Membilang sampai dengan 10 | `bab-01-ayo-membilang-sampai-dengan-10/` | – | review-guru |
-| 2 | Penjumlahan sampai dengan 10 | `bab-02-penjumlahan-sampai-dengan-10/` | mtk-1-1 | mentah |
+| 2 | Penjumlahan sampai dengan 10 | `bab-02-penjumlahan-sampai-dengan-10/` | mtk-1-1 | review-guru |
 | 3 | Pengurangan sampai dengan 10 | `bab-03-pengurangan-sampai-dengan-10/` | mtk-1-1, mtk-1-2 | mentah |
 | 4 | Mengenal Bentuk | `bab-04-mengenal-bentuk/` | (ditentukan saat dikerjakan) | mentah |
 | 5 | Ayo Membilang sampai dengan 20 | `bab-05-ayo-membilang-sampai-dengan-20/` | (ditentukan saat dikerjakan) | mentah |
