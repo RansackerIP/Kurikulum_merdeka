@@ -142,3 +142,4 @@ Status:
 | 2 | pendidikan-agama-islam | 6 | Senang Bisa Membaca Al-Qur'an | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-06-senang-membaca-al-quran/ |
 | 2 | pendidikan-agama-islam | 7 | Mari Mengenal Malaikat-Malaikat Allah | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-07-mengenal-malaikat/ |
 | 2 | pendidikan-agama-islam | 8 | Aku Senang Bisa Berakhlak Terpuji | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-08-berakhlak-terpuji/ |
+| 2 | pendidikan-agama-islam | 9 | Ayo Zikir dan Doa Setelah Salat | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-09-zikir-dan-doa-setelah-salat/ |
