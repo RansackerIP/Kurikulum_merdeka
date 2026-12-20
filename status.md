@@ -140,3 +140,4 @@ Status:
 | 2 | pendidikan-agama-islam | 4 | Alhamdulillah, Aku Bisa Salat | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-04-aku-bisa-salat/ |
 | 2 | pendidikan-agama-islam | 5 | Asyiknya Belajar Kisah Nabi Nuh a.s. | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-05-kisah-nabi-nuh/ |
 | 2 | pendidikan-agama-islam | 6 | Senang Bisa Membaca Al-Qur'an | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-06-senang-membaca-al-quran/ |
+| 2 | pendidikan-agama-islam | 7 | Mari Mengenal Malaikat-Malaikat Allah | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-07-mengenal-malaikat/ |
