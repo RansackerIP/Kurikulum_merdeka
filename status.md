@@ -136,7 +136,7 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pendidikan-agama-buddha | 1 | Meneladan Sifat Buddha dalam Mengatasi Kesulitan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-01-meneladan-sifat-buddha-dalam-mengatasi-kesulitan/ |
 | 6 | pendidikan-agama-buddha | 2 | Meneladan Sifat-Sifat Luhur Bodhisattva | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-02-meneladan-sifat-sifat-luhur-bodhisattva/ |
-| 6 | pendidikan-agama-buddha | 3 | Menyelesaikan Masalah dengan Musyawarah | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 3 | Menyelesaikan Masalah dengan Musyawarah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-03-menyelesaikan-masalah-dengan-musyawarah/ |
 | 6 | pendidikan-agama-buddha | 4 | Menghargai Perbedaan Pendapat | mentah | 2026-12-20 | – |
 | 6 | pendidikan-agama-buddha | 5 | Menghormati Ibadah Berbagai Aliran dan Agama Lain | mentah | 2026-12-20 | – |
 | 6 | pendidikan-agama-buddha | 6 | Mendukung Kegiatan Puja | mentah | 2026-12-20 | – |
