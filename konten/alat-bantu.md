@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Bahasa Indonesia kelas 6
 
-Alat baru dari Bahasa Indonesia kelas 6. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-emotikon-perasaan`, `alat-jurnal-membaca`, `alat-kamus-mini`, `alat-kartu-konotasi`, `alat-kartu-tokoh`, `alat-lemari-cerita-rakyat`, `alat-rak-sastra`.
+Alat baru dari Bahasa Indonesia kelas 6. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-jurnal-membaca`, `alat-kamus-mini`, `alat-kartu-konotasi`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
@@ -19,3 +19,7 @@ Alat baru dari Bahasa Indonesia kelas 6. Alat yang dipakai ulang dari mapel atau
 | `alat-pohon-kata` | Pohon variasi kata | Bahasa Indonesia kelas 6 | Kata inti di batang pohon; kata bermakna serupa tumbuh sebagai cabang. Anak menyeret cabang ke kalimat untuk mengganti kata, lalu kalimat dibaca ulang. Dipakai untuk variasi kosakata dan sinonim. | bin-6-1 | BS hlm. 23-25; BG hlm. 42, 62 |
 | `alat-perluas-kalimat` | Kereta perluasan kalimat | Bahasa Indonesia kelas 6 | Kalimat dasar (lokomotif subjek dan gerbong predikat) bisa ditambah gerbong cara, alasan, tujuan, tempat, atau waktu. Kalimat utuh dibacakan setiap ada gerbong baru. | bin-6-1 | BS hlm. 25-27; BG hlm. 43, 62 |
 | `alat-kotak-kata-penghubung` | Kotak kata penghubung | Bahasa Indonesia kelas 6 | Kartu kata penghubung dipilah ke kotak berlabel (Sebab Akibat, Urutan, dan kotak lain sesuai bab). Kartu bisa diseret ke rumpang kalimat; kalimat yang tepat dibacakan utuh. | bin-6-1 | BS hlm. 30-31; BG hlm. 45, 63 |
+| `alat-rak-sastra` | Rak buku sastra dan nonsastra | Bahasa Indonesia kelas 6 | Rak dua bagian (Sastra dan Nonsastra). Anak memindahkan sampul buku (cerita bergambar, novel, cerita rakyat, buku pelajaran, panduan guru) ke rak yang tepat; buku sastra bisa dibuka untuk melihat cuplikan cerita. | bin-6-2 | BS hlm. 50-51; BG hlm. 84-85, 109-110 |
+| `alat-lemari-cerita-rakyat` | Lemari jenis cerita rakyat | Bahasa Indonesia kelas 6 | Lemari tujuh laci berikon: mite, legenda, fabel, epos, sage, cerita jenaka, dongeng. Kartu judul atau pengertian dimasukkan ke laci yang tepat; laci terbuka menampilkan pengertian dan contoh. | bin-6-2 | BS hlm. 58-60, 87; BG hlm. 89-92, 114 |
+| `alat-emotikon-perasaan` | Papan emotikon perasaan | Bahasa Indonesia kelas 6 | Lima wajah kosong yang bisa diberi ekspresi (senang, sedih, takut, kagum, lega, dll.) untuk bagian cerita yang dipilih, disertai kotak alasan. Dipakai untuk menyampaikan perasaan terhadap cerita. | bin-6-2 | BS hlm. 66-67; BG hlm. 94-95 |
+| `alat-kartu-tokoh` | Kartu identitas tokoh | Bahasa Indonesia kelas 6 | Kartu isian tokoh: nama, umur, ciri fisik, sifat, kelebihan, kekurangan, keinginan, masalah, penyelesaian. Kartu yang lengkap berubah menjadi kerangka cerita yang bisa ditulis anak. | bin-6-2 | BS hlm. 74-77; BG hlm. 97-100 |

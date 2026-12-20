@@ -9,6 +9,6 @@ Urutan mengikuti buku (4 bab). Buku kelas 6 memakai subbab berhuruf (A, B, C, ..
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Anak-Anak yang Mengubah Dunia | `bin-6-1` | `bab-01-anak-anak-yang-mengubah-dunia/` | 1-40 / 19-67 | – | review-guru |
-| 2 | Nusantara Berjuta Cerita | `bin-6-2` | `bab-02-nusantara-berjuta-cerita/` | 41-92 / 69-121 | `bin-6-1` | review-guru |
+| 2 | Nusantara Berjuta Cerita | `bin-6-2` | `bab-02-nusantara-berjuta-cerita/` | 41-92 / 69-121 | `bin-5-4` (kelas 5) | review-guru |
 | 3 | Temukan Minat, Tunjukkan Bakat | `bin-6-3` | `bab-03-temukan-minat-tunjukkan-bakat/` | 93-132 / 123-173 | `bin-6-1` | mentah |
 | 4 | Dari Hobi Menjadi Profesi | `bin-6-4` | `bab-04-dari-hobi-menjadi-profesi/` | 133-184 / 175-231 | `bin-6-3` | mentah |
