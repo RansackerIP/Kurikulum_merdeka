@@ -141,3 +141,4 @@ Status:
 | 5 | kepercayaan | 6 | Keagungan Tuhan Yang Maha Esa | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-06-keagungan-tuhan-yang-maha-esa/` |
 | 5 | kepercayaan | 7 | Alam Karunia Sang Pencipta | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-07-alam-karunia-sang-pencipta/` |
 | 5 | kepercayaan | 8 | Senangnya Menjadi Bangsa yang Beragam | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-08-senangnya-menjadi-bangsa-yang-beragam/` |
+| 5 | kepercayaan | 9 | Mengenali Kelemahan Diri | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-09-mengenali-kelemahan-diri/` |

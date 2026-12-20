@@ -20,3 +20,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa tidak dik
 | 6 | Keagungan Tuhan Yang Maha Esa | `kepercayaan-5-6` | `bab-06-keagungan-tuhan-yang-maha-esa/` | 91-106 / 105-122 | `kepercayaan-5-5`, `kepercayaan-4-3` | review-guru |
 | 7 | Alam Karunia Sang Pencipta | `kepercayaan-5-7` | `bab-07-alam-karunia-sang-pencipta/` | 107-120 / 123-140 | `kepercayaan-5-6`, `kepercayaan-4-7` | review-guru |
 | 8 | Senangnya Menjadi Bangsa yang Beragam | `kepercayaan-5-8` | `bab-08-senangnya-menjadi-bangsa-yang-beragam/` | 121-136 / 141-158 | `kepercayaan-5-7`, `kepercayaan-4-7` | review-guru |
+| 9 | Mengenali Kelemahan Diri | `kepercayaan-5-9` | `bab-09-mengenali-kelemahan-diri/` | 137-154 / 159-176 | `kepercayaan-5-5`, `kepercayaan-4-5` | review-guru |
