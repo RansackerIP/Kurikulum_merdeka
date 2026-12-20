@@ -140,3 +140,4 @@ Status:
 | 6 | pendidikan-agama-kristen | 4 | Aku, Pribadi yang Istimewa | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-04-aku-pribadi-yang-istimewa/ |
 | 6 | pendidikan-agama-kristen | 5 | Yesus Menyelamatkan Manusia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-05-yesus-menyelamatkan-manusia/ |
 | 6 | pendidikan-agama-kristen | 6 | Menjadi Manusia Baru | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-06-menjadi-manusia-baru/ |
+| 6 | pendidikan-agama-kristen | 7 | Aku Menyesal dan Bertobat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-07-aku-menyesal-dan-bertobat/ |
