@@ -1,0 +1,938 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-5-2",
+    "kelas": 5,
+    "mapel": "pjok",
+    "nomor": 2,
+    "judul": "Berpikir Cerdas, Bergerak Taktis",
+    "konsep": "konsep gerak (ruang, usaha, hubungan) serta cara memperkirakan dan menguji strategi gerak dalam permainan",
+    "tujuan": [
+      "Peserta didik dapat memeriksa konsep gerak serta memperkirakan dan menguji efektivitas strategi gerak. Hal tersebut untuk menemukan konsep yang lebih meningkatkan keterampilan sesuai potensi dan kreativitas yang dimiliki peserta didik dengan menunjukkan nilai-nilai Profil Pelajar Pancasila."
+    ],
+    "sumber": "Buku Siswa PJOK SD/MI Kelas V (2024) hlm. 41-82; Panduan Guru PJOK SD/MI Kelas V (2024) hlm. 13-16, 81-130",
+    "catatan": "Subbab A-D mengikuti Panduan Guru (judul subbab D di Buku Siswa hlm. 73 tercetak keliru). Buku Siswa tidak punya soal tertulis selain pertanyaan uji kompetensi terbuka; semua soal adalah adaptasi dari isi buku; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "konsep gerak",
+      "arti": "Hal yang kita perhatikan saat bergerak: ruang, usaha, dan hubungan."
+    },
+    {
+      "kata": "kesadaran ruang",
+      "arti": "Tahu posisimu, arah gerak, jalur, serta jarak dekat dan jauh dengan teman."
+    },
+    {
+      "kata": "ruang pribadi",
+      "arti": "Ruang di sekitar tubuhmu sendiri yang tidak dimasuki orang lain."
+    },
+    {
+      "kata": "kesadaran usaha",
+      "arti": "Tahu seberapa kuat dan seberapa cepat kamu harus bergerak."
+    },
+    {
+      "kata": "kesadaran hubungan",
+      "arti": "Tahu bagaimana tubuhmu bekerja dengan bagian tubuh lain, orang lain, dan benda."
+    },
+    {
+      "kata": "strategi gerak",
+      "arti": "Rencana cara bergerak atau bermain supaya tujuan tercapai."
+    },
+    {
+      "kata": "permainan invasi",
+      "arti": "Permainan menyerbu daerah lawan untuk mencetak gol, seperti sepak bola dan bola keranjang."
+    },
+    {
+      "kata": "permainan net",
+      "arti": "Permainan mengirim bola atau kok melewati net ke daerah lawan."
+    },
+    {
+      "kata": "permainan lapangan",
+      "arti": "Permainan memukul bola lalu berlari ke base, seperti kasti."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ruang-sempit-lari",
+      "anggapan": "Di ruang sempit aku tetap boleh berlari secepat-cepatnya.",
+      "pelurusan": "Di ruang sempit, kendalikan kecepatan dan arah supaya tidak menabrak teman."
+    },
+    {
+      "id": "lempar-kuat-terbaik",
+      "anggapan": "Lemparan paling kuat selalu paling baik.",
+      "pelurusan": "Lemparan kuat cocok untuk jarak jauh; operan pendek lebih tepat dengan lemparan lemah."
+    },
+    {
+      "id": "strategi-sekali",
+      "anggapan": "Kalau strategi belum berhasil, berarti kita kalah dan selesai.",
+      "pelurusan": "Lihat hasilnya, lalu perbaiki strategi sedikit dan coba lagi."
+    },
+    {
+      "id": "bertahan-kumpul",
+      "anggapan": "Saat bertahan, semua pemain berkumpul di dekat bola.",
+      "pelurusan": "Pemain bertahan disebar merata supaya setiap area lapangan terjaga."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kesadaran-ruang",
+      "judul": "Kesadaran ruang",
+      "penjelasan": [
+        "Kesadaran ruang membuatmu tahu posisimu di antara teman dan benda.",
+        "Kesadaran ruang meliputi lokasi, arah, jalur, serta dekat dan jauh.",
+        "Lokasi bisa berupa ruang pribadi atau ruang umum.",
+        "Di Jalan Lari dalam Zona, empat anak bergerak di kotak 3 x 3 meter tanpa bertabrakan.",
+        "Semakin banyak pemain, semakin perlu kamu mengatur jarak dan kecepatan.",
+        "Di Zona Aman, kamu segera pindah ke zona terdekat saat guru berseru \"Zona!\".",
+        "Kalau zona dipersempit, kamu harus lebih waspada pada ruang teman."
+      ],
+      "contoh": [
+        "Berjalan di lorong sekolah yang ramai.",
+        "Mencari tempat kosong saat bermain kejar-kejaran."
+      ],
+      "ideInteraksi": "Anak menggerakkan tokoh di kotak bermain; tokoh lain ikut bergerak, dan anak menjaga jarak supaya tidak bersenggolan.",
+      "gambar": [
+        "Kotak 3 x 3 meter dengan empat anak berjalan dan berlari.",
+        "Lapangan dengan tiga zona aman berukuran besar, sedang, dan kecil."
+      ]
+    },
+    {
+      "id": "ruang-bola",
+      "judul": "Kesadaran ruang dalam permainan bola",
+      "penjelasan": [
+        "Di Zona Lempar Bola, kamu melempar dan menangkap bola tanpa keluar dari zona.",
+        "Kekuatan lemparan dan kecepatan tangkapan diatur sesuai ruang.",
+        "Di Petak Bola Ruang, kamu menendang dan menghentikan bola di zona kecil, lalu pindah zona.",
+        "Ruang yang kecil membuatmu harus cepat memutuskan kekuatan tendangan.",
+        "Di sepak bola empat lawan empat, ada zona aman 2 meter di depan gawang tanpa penjaga.",
+        "Perhatikan posisi bola, teman, dan lawan, lalu cari celah kosong."
+      ],
+      "contoh": [
+        "Main oper bola di halaman yang sempit.",
+        "Mencari celah di antara pemain lawan."
+      ],
+      "ideInteraksi": "Anak memilih tempat kosong untuk tokoh menerima operan di lapangan tampak atas; tempat yang terhalang lawan ditandai redup.",
+      "gambar": [
+        "Empat zona lempar bola dari kerucut.",
+        "Lapangan sepak bola 4 lawan 4 dengan zona aman di depan gawang."
+      ]
+    },
+    {
+      "id": "kesadaran-usaha",
+      "judul": "Kesadaran usaha: tenaga dan waktu",
+      "penjelasan": [
+        "Kesadaran usaha adalah mengenali seberapa kuat dan seberapa cepat kamu bergerak.",
+        "Yang dipelajari: tenaga kuat-lemah dan waktu cepat-lambat.",
+        "Melompati kardus perlu tenaga lebih besar daripada berlari.",
+        "Semakin berat kardus, semakin besar tenaga untuk mendorongnya.",
+        "Saat lempar tangkap 7 meter, guru meminta lemparan cepat, lambat, atau melengkung.",
+        "Lemparan kuat sampai jauh tetapi lebih sulit ditangkap; lemparan lemah mudah ditangkap tetapi tidak jauh.",
+        "Lemparan lurus lebih mudah diperkirakan daripada lemparan melengkung."
+      ],
+      "contoh": [
+        "Mendorong kardus berisi buku.",
+        "Melempar bola melengkung ke teman."
+      ],
+      "ideInteraksi": "Anak menggeser pengatur tenaga dan kecepatan, lalu melihat lintasan bola lurus atau melengkung.",
+      "gambar": [
+        "Lomba lari, lompat, dan dorong kardus dari titik A ke titik B.",
+        "Lintasan lemparan lurus dan melengkung."
+      ]
+    },
+    {
+      "id": "usaha-berpasangan",
+      "judul": "Mengatur usaha bersama teman",
+      "penjelasan": [
+        "Saat menendang berpasangan, jarak yang berubah membuat waktu bola sampai ikut berubah.",
+        "Bola yang ditendang kuat perlu lebih banyak kontrol untuk dihentikan.",
+        "Di Gerobak Dorong, satu anak berjalan dengan tangan, pasangannya memegang kaki.",
+        "Pendorong menyesuaikan tenaga dengan berat tubuh pasangan.",
+        "Dorongan terlalu kuat membuat gerobak hilang keseimbangan; terlalu lemah membuatnya lambat.",
+        "Di Voli Lempar, bola ditangkap dua tangan dan dilempar balik melewati net dalam 3 detik.",
+        "Lemparan kuat untuk menyerang, lemparan lemah untuk operan pendek yang akurat."
+      ],
+      "contoh": [
+        "Permainan gerobak dorong di rumput.",
+        "Voli lempar memakai tali sebagai net."
+      ],
+      "ideInteraksi": "Anak mengatur tenaga dorongan pada gerobak dorong; tokoh tetap seimbang hanya bila tenaganya pas.",
+      "gambar": [
+        "Dua anak bermain gerobak dorong.",
+        "Voli lempar lima lawan lima dengan net."
+      ]
+    },
+    {
+      "id": "kesadaran-hubungan",
+      "judul": "Kesadaran hubungan",
+      "penjelasan": [
+        "Kesadaran hubungan adalah cara tubuh berinteraksi dengan benda dan orang lain.",
+        "Ada tiga hubungan: dengan bagian tubuh lain, dengan orang lain, dan dengan benda.",
+        "Di Hoki Bola, kamu mendorong bola dengan tongkat melewati kerucut zig-zag lalu ke gawang.",
+        "Saat melewati kerucut, pakai tenaga lembut supaya bola terkontrol.",
+        "Di Lempar Botol Plastik, lima botol disusun segitiga dan dilempar bola tenis dari 7 meter.",
+        "Lemparan harus cukup kuat menjatuhkan botol, tetapi tidak terlalu keras sampai meleset."
+      ],
+      "contoh": [
+        "Tongkat dari bambu atau kayu.",
+        "Botol plastik bekas sebagai sasaran."
+      ],
+      "ideInteraksi": "Anak mengarahkan tongkat tokoh melewati kerucut; bola keluar jalur bila tenaganya terlalu besar.",
+      "gambar": [
+        "Hoki bola melewati kerucut zig-zag menuju gawang.",
+        "Lima botol plastik disusun segitiga dan anak siap melempar."
+      ]
+    },
+    {
+      "id": "hubungan-tim",
+      "judul": "Hubungan dengan teman dan benda",
+      "penjelasan": [
+        "Di Bulu Tangkis Ceria, dua lawan dua memukul kok ke zona lawan tanpa net.",
+        "Bicaralah dengan pasangan untuk menentukan siapa yang memukul kok.",
+        "Atur posisi supaya tidak bertabrakan dengan teman setim.",
+        "Di permainan memindahkan cone, kamu menghimpit cone dengan kedua kaki ke garis.",
+        "Satu kaki menggerakkan cone, kaki lain menopang, lengan menjaga keseimbangan.",
+        "Permukaan licin atau tidak rata memengaruhi cara kamu memindahkan benda."
+      ],
+      "contoh": [
+        "Raket dan kok bulu tangkis.",
+        "Cone atau botol plastik."
+      ],
+      "ideInteraksi": "Anak memilih siapa yang memukul kok (tokoh kiri atau kanan) berdasarkan posisi kok yang datang.",
+      "gambar": [
+        "Bulu tangkis dua lawan dua di lapangan berzona.",
+        "Anak menghimpit cone dengan kedua kaki."
+      ]
+    },
+    {
+      "id": "perkirakan-uji",
+      "judul": "Memperkirakan dan menguji strategi",
+      "penjelasan": [
+        "Memperkirakan strategi berarti merencanakan cara bergerak sebelum melakukannya.",
+        "Caranya: lihat sekitar, pikirkan rencana, dan siap berubah.",
+        "Menguji strategi berarti mencoba rencana itu saat bermain.",
+        "Caranya: coba rencananya, lihat hasilnya, dan perbaiki kalau perlu.",
+        "Kalau rencana belum berhasil, tidak apa-apa, coba lagi dengan sedikit perubahan.",
+        "Seperti penonton sepak bola, kamu bisa menilai strategi sebuah tim."
+      ],
+      "contoh": [
+        "Merencanakan operan sebelum menendang.",
+        "Mengganti arah lari saat lawan mendekat."
+      ],
+      "ideInteraksi": "Anak menyusun rencana di papan strategi, menjalankannya, lalu memilih perubahan bila hasilnya belum berhasil.",
+      "gambar": [
+        "Anak-anak menonton sepak bola di televisi dan berkomentar.",
+        "Siklus: lihat sekitar, rencana, coba, lihat hasil, perbaiki."
+      ]
+    },
+    {
+      "id": "tiga-permainan",
+      "judul": "Strategi permainan invasi, lapangan, dan net",
+      "penjelasan": [
+        "Bola keranjang adalah permainan invasi: enam lawan enam, mencetak gol ke keranjang.",
+        "Pemain tidak boleh melewati batas aman satu meter di depan gawang.",
+        "Strategi invasi: serangan cepat, kerja sama, membaca gerak lawan, dan memakai seluruh lapangan.",
+        "Kasti adalah permainan lapangan: tim pemukul dan tim penjaga.",
+        "Pukul bola ke area yang tidak dijaga; penjaga disebar merata.",
+        "Lempar bola melewati net adalah permainan net: tim menangkap, empat kali operan, lalu melempar balik.",
+        "Strategi net: posisi yang menjangkau luas, pindah cepat, dan saling memberi tahu posisi bola."
+      ],
+      "contoh": [
+        "Keranjang dari ember atau keranjang sampah.",
+        "Kasti memakai papan kayu sebagai pemukul."
+      ],
+      "ideInteraksi": "Anak menempatkan pemain penjaga kasti atau pemain net di lapangan; bola yang jatuh di area kosong menunjukkan celah.",
+      "gambar": [
+        "Bola keranjang dengan batas aman di depan keranjang.",
+        "Lapangan kasti dengan empat base.",
+        "Lempar bola melewati net."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bermain bola bersama teman, lalu minta ia menjelaskan rencana timnya dan apakah rencana itu berhasil.",
+      "belum-konsisten": "Mainkan lempar tangkap dengan lemparan kuat, lemah, cepat, dan lambat, lalu tanyakan mana yang paling mudah ditangkap.",
+      "perlu-didampingi": "Dampingi anak bergerak di ruang sempit tanpa menyenggol, lalu bicarakan ruang pribadi dan ruang umum."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Kesadaran ruang",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bagian kesadaran ruang",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian kesadaran ruang dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lokasi",
+                    "kanan": "Ruang pribadi dan ruang umum"
+                  },
+                  {
+                    "kiri": "Arah",
+                    "kanan": "Depan, belakang, kanan, kiri"
+                  },
+                  {
+                    "kiri": "Jalur",
+                    "kanan": "Zig-zag, lurus, berkelok"
+                  },
+                  {
+                    "kiri": "Perluasan",
+                    "kanan": "Dekat dan jauh"
+                  }
+                ],
+                "petunjuk": "Lihat tabel kesadaran ruang di buku.",
+                "alasan": "Lokasi, arah, jalur, dan perluasan adalah bagian kesadaran ruang yang dicentang di setiap permainan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan contoh gerak dengan bagian kesadaran ruang.",
+                "pasangan": [
+                  {
+                    "kiri": "Berlari zig-zag melewati cone",
+                    "kanan": "Jalur"
+                  },
+                  {
+                    "kiri": "Bergerak ke kanan saat diminta",
+                    "kanan": "Arah"
+                  },
+                  {
+                    "kiri": "Tetap di ruang pribadimu",
+                    "kanan": "Lokasi"
+                  },
+                  {
+                    "kiri": "Menjaga jarak dengan teman",
+                    "kanan": "Perluasan"
+                  }
+                ],
+                "petunjuk": "Jalur itu bentuk lintasan, arah itu ke mana kamu bergerak.",
+                "alasan": "Zig-zag adalah jalur, kanan adalah arah, ruang pribadi adalah lokasi, jarak adalah perluasan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bergerak di ruang sempit",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Jumlah anak di kotak bermain bertambah. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "atur",
+                    "label": "Mengatur jarak dan kecepatan supaya tidak menabrak"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Berlari lebih cepat"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Berhenti dan duduk di tengah"
+                  },
+                  {
+                    "id": "keluar",
+                    "label": "Keluar dari kotak"
+                  }
+                ],
+                "kunci": "atur",
+                "petunjuk": "Semakin ramai, semakin perlu berhati-hati.",
+                "alasan": "Di ruang yang ramai, kamu menyesuaikan kecepatan dan arah supaya tidak mengganggu ruang teman."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Di Zona Aman, hanya zona kecil yang tersedia. Apa yang paling penting?",
+                "pilihan": [
+                  {
+                    "id": "dorong",
+                    "label": "Mendorong teman keluar zona"
+                  },
+                  {
+                    "id": "jauh",
+                    "label": "Memilih zona paling jauh"
+                  },
+                  {
+                    "id": "waspada",
+                    "label": "Waspada pada ruang teman dan batas zona"
+                  },
+                  {
+                    "id": "santai",
+                    "label": "Berjalan santai saja"
+                  }
+                ],
+                "kunci": "waspada",
+                "petunjuk": "Ruangnya sempit dan banyak yang masuk.",
+                "alasan": "Saat zona dipersempit, kamu harus sadar batas zona dan ruang teman supaya tidak bertabrakan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mencari celah di lapangan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Di sepak bola empat lawan empat, temanmu membawa bola. Kamu sebaiknya ...",
+                "pilihan": [
+                  {
+                    "id": "celah",
+                    "label": "Bergerak ke ruang kosong supaya mudah menerima operan"
+                  },
+                  {
+                    "id": "dekat",
+                    "label": "Berdiri tepat di belakang temanmu"
+                  },
+                  {
+                    "id": "zona",
+                    "label": "Masuk ke zona aman depan gawang"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam di tempat"
+                  }
+                ],
+                "kunci": "celah",
+                "petunjuk": "Operan butuh ruang terbuka.",
+                "alasan": "Bergerak ke ruang kosong membuka jalur operan dan menciptakan peluang."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa ruang kecil membuat pemain harus cepat memutuskan?",
+                "pilihan": [
+                  {
+                    "id": "bola",
+                    "label": "Bolanya lebih kecil"
+                  },
+                  {
+                    "id": "lama",
+                    "label": "Permainan berlangsung lebih lama"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "Waktu dan ruang untuk berpikir lebih sempit"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Guru meminta cepat"
+                  }
+                ],
+                "kunci": "waktu",
+                "petunjuk": "Lawan dan teman sangat dekat.",
+                "alasan": "Ruang yang kecil mempersempit waktu untuk berpikir, jadi kekuatan tendangan dan posisi tubuh harus segera ditentukan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Kesadaran usaha",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Tenaga dan waktu",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Dua hal yang dipelajari dalam kesadaran usaha adalah ...",
+                "pilihan": [
+                  {
+                    "id": "ra",
+                    "label": "Ruang dan arah"
+                  },
+                  {
+                    "id": "bt",
+                    "label": "Benda dan teman"
+                  },
+                  {
+                    "id": "tw",
+                    "label": "Tenaga dan waktu"
+                  },
+                  {
+                    "id": "jl",
+                    "label": "Jalur dan lokasi"
+                  }
+                ],
+                "kunci": "tw",
+                "petunjuk": "Kuat-lemah dan cepat-lambat.",
+                "alasan": "Kesadaran usaha meliputi tenaga (kuat-lemah) dan waktu (cepat-lambat)."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kardus yang didorong diisi barang berat. Apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "kecil",
+                    "label": "Tenaga yang dibutuhkan lebih kecil"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Tenaganya tetap sama"
+                  },
+                  {
+                    "id": "terbang",
+                    "label": "Kardus lebih mudah melompat"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Tenaga yang dibutuhkan lebih besar"
+                  }
+                ],
+                "kunci": "besar",
+                "petunjuk": "Benda berat lebih sulit digeser.",
+                "alasan": "Semakin berat kardus, semakin besar tenaga untuk mendorongnya."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Lemparan kuat dan lemah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa kelebihan lemparan lemah?",
+                "pilihan": [
+                  {
+                    "id": "jauh",
+                    "label": "Sampai paling jauh"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Paling cepat sampai"
+                  },
+                  {
+                    "id": "mudah",
+                    "label": "Lebih mudah ditangkap"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Paling tinggi"
+                  }
+                ],
+                "kunci": "mudah",
+                "petunjuk": "Pikirkan teman yang menangkap.",
+                "alasan": "Lemparan lemah lebih mudah ditangkap, tetapi tidak mencapai jarak jauh."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Di Voli Lempar, kapan lemparan kuat dipakai?",
+                "pilihan": [
+                  {
+                    "id": "pendek",
+                    "label": "Untuk operan pendek ke teman dekat"
+                  },
+                  {
+                    "id": "tangkap",
+                    "label": "Saat menangkap bola"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Saat menunggu giliran"
+                  },
+                  {
+                    "id": "jauh",
+                    "label": "Untuk mengirim bola jauh ke area lawan"
+                  }
+                ],
+                "kunci": "jauh",
+                "petunjuk": "Lemparan kuat sulit dijangkau lawan.",
+                "alasan": "Lemparan kuat dipakai untuk menyerang ke area lawan; operan pendek memakai lemparan lemah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Tenaga yang pas",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Di Gerobak Dorong, apa akibat dorongan yang terlalu kuat?",
+                "pilihan": [
+                  {
+                    "id": "lancar",
+                    "label": "Gerobak berjalan lebih lancar"
+                  },
+                  {
+                    "id": "jatuh",
+                    "label": "Gerobak kehilangan keseimbangan"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Gerobak berjalan sangat lambat"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Gerobak tidak bergerak"
+                  }
+                ],
+                "kunci": "jatuh",
+                "petunjuk": "Teman yang berjalan dengan tangan perlu waktu.",
+                "alasan": "Tenaga terlalu besar membuat gerobak hilang keseimbangan; terlalu kecil membuat gerakan lambat."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bola ditendang kuat ke arahmu. Apa yang kamu perlukan untuk menghentikannya?",
+                "pilihan": [
+                  {
+                    "id": "kontrol",
+                    "label": "Kontrol yang lebih baik"
+                  },
+                  {
+                    "id": "lompat",
+                    "label": "Melompat menghindar"
+                  },
+                  {
+                    "id": "tutup",
+                    "label": "Menutup mata"
+                  },
+                  {
+                    "id": "tumit",
+                    "label": "Menendang balik dengan tumit"
+                  }
+                ],
+                "kunci": "kontrol",
+                "petunjuk": "Bola cepat sulit diredam.",
+                "alasan": "Bola yang ditendang kuat membutuhkan lebih banyak kontrol untuk dihentikan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Kesadaran hubungan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Tiga macam hubungan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan contoh dengan macam hubungannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Mendorong bola dengan tongkat hoki",
+                    "kanan": "Hubungan dengan benda"
+                  },
+                  {
+                    "kiri": "Menentukan siapa memukul kok bersama pasangan",
+                    "kanan": "Hubungan dengan orang lain"
+                  },
+                  {
+                    "kiri": "Kaki menopang, lengan menjaga keseimbangan",
+                    "kanan": "Hubungan dengan bagian tubuh lain"
+                  }
+                ],
+                "petunjuk": "Siapa atau apa yang bekerja bersama tubuhmu?",
+                "alasan": "Tongkat dan bola adalah benda, pasangan adalah orang lain, kaki dan lengan adalah bagian tubuh lain."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan hubungan yang paling menonjol.",
+                "pasangan": [
+                  {
+                    "kiri": "Lempar botol plastik ke sasaran",
+                    "kanan": "Hubungan dengan benda"
+                  },
+                  {
+                    "kiri": "Bulu tangkis dua lawan dua",
+                    "kanan": "Hubungan dengan orang lain"
+                  },
+                  {
+                    "kiri": "Memindahkan cone dengan satu kaki",
+                    "kanan": "Hubungan dengan bagian tubuh lain"
+                  }
+                ],
+                "petunjuk": "Lihat bagian pembahasan mendalam tiap permainan.",
+                "alasan": "Lempar botol melatih arah ke benda dan bulu tangkis melatih kerja sama. Cone dengan satu kaki melatih kaki dan lengan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mengontrol benda",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Di Hoki Bola, tenaga seperti apa yang dipakai saat melewati cone?",
+                "pilihan": [
+                  {
+                    "id": "kuat",
+                    "label": "Tenaga sekuat mungkin"
+                  },
+                  {
+                    "id": "lembut",
+                    "label": "Tenaga lembut supaya bola terkontrol"
+                  },
+                  {
+                    "id": "tanpa",
+                    "label": "Tanpa tenaga sama sekali"
+                  },
+                  {
+                    "id": "pukul",
+                    "label": "Memukul bola tinggi-tinggi"
+                  }
+                ],
+                "kunci": "lembut",
+                "petunjuk": "Cone berdekatan dan berliku.",
+                "alasan": "Saat melewati cone, tenaga lembut menjaga bola tetap terkontrol; tenaga kuat dipakai saat menembak ke gawang."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Di Lempar Botol Plastik, bagaimana lemparan yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "keras",
+                    "label": "Sekeras mungkin tanpa membidik"
+                  },
+                  {
+                    "id": "pelan",
+                    "label": "Sangat pelan supaya aman"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Melambung setinggi mungkin"
+                  },
+                  {
+                    "id": "pas",
+                    "label": "Cukup kuat menjatuhkan botol dan terarah"
+                  }
+                ],
+                "kunci": "pas",
+                "petunjuk": "Terlalu keras bisa meleset.",
+                "alasan": "Lemparan harus cukup kuat untuk menjatuhkan botol tetapi tidak terlalu keras sehingga meleset."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Kerja sama dengan pasangan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Di Bulu Tangkis Ceria, bagaimana supaya tidak bertabrakan dengan pasangan?",
+                "pilihan": [
+                  {
+                    "id": "rebut",
+                    "label": "Saling berebut memukul kok"
+                  },
+                  {
+                    "id": "bicara",
+                    "label": "Berbicara menentukan siapa yang memukul"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam dan biarkan kok jatuh"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Hanya satu orang yang boleh bergerak"
+                  }
+                ],
+                "kunci": "bicara",
+                "petunjuk": "Komunikasi adalah kuncinya.",
+                "alasan": "Berkomunikasi dengan pasangan menentukan siapa memukul dan bagaimana mengatur posisi."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat satu kaki memindahkan cone, apa tugas kaki yang lain?",
+                "pilihan": [
+                  {
+                    "id": "tendang",
+                    "label": "Menendang cone lain"
+                  },
+                  {
+                    "id": "angkat",
+                    "label": "Ikut diangkat ke atas"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari ke garis"
+                  },
+                  {
+                    "id": "topang",
+                    "label": "Menopang tubuh"
+                  }
+                ],
+                "kunci": "topang",
+                "petunjuk": "Tubuh perlu tetap berdiri.",
+                "alasan": "Kaki yang lain menopang tubuh, dan lengan membantu menjaga keseimbangan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Memperkirakan dan menguji strategi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah merencanakan dan menguji",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah memperkirakan strategi gerak.",
+                "butir": [
+                  "Lihat sekitar",
+                  "Pikirkan rencana",
+                  "Siap berubah"
+                ],
+                "petunjuk": "Mulai dari melihat posisi teman dan lawan.",
+                "alasan": "Kita melihat sekitar, memikirkan rencana, lalu siap mengubahnya bila keadaan berubah."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menguji strategi gerak.",
+                "butir": [
+                  "Coba rencana yang sudah dipikirkan",
+                  "Lihat hasilnya",
+                  "Perbaiki kalau perlu"
+                ],
+                "petunjuk": "Uji dulu, baru nilai.",
+                "alasan": "Rencana dicoba saat bermain, hasilnya diperhatikan, lalu diperbaiki bila belum berhasil."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Jenis permainan",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bola keranjang",
+                    "kanan": "Permainan invasi"
+                  },
+                  {
+                    "kiri": "Kasti",
+                    "kanan": "Permainan lapangan"
+                  },
+                  {
+                    "kiri": "Lempar bola melewati net",
+                    "kanan": "Permainan net"
+                  }
+                ],
+                "petunjuk": "Invasi menyerbu daerah lawan; lapangan memakai base; net memakai jaring.",
+                "alasan": "Bola keranjang menyerbu area lawan, kasti memukul lalu berlari ke base, dan bola dilempar melewati net."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis permainan dengan tujuannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Permainan invasi",
+                    "kanan": "Menyerbu area lawan dan mencetak gol"
+                  },
+                  {
+                    "kiri": "Permainan lapangan",
+                    "kanan": "Memukul bola lalu berlari mengelilingi base"
+                  },
+                  {
+                    "kiri": "Permainan net",
+                    "kanan": "Mengirim bola ke area lawan sampai sulit dikembalikan"
+                  }
+                ],
+                "petunjuk": "Ingat bola keranjang, kasti, dan lempar bola melewati net.",
+                "alasan": "Tiap jenis permainan punya tujuan berbeda, jadi strateginya juga berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Strategi yang efektif",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Dalam kasti, ke mana pemukul sebaiknya memukul bola?",
+                "pilihan": [
+                  {
+                    "id": "penjaga",
+                    "label": "Tepat ke tangan penjaga"
+                  },
+                  {
+                    "id": "kosong",
+                    "label": "Ke area yang tidak dijaga lawan"
+                  },
+                  {
+                    "id": "base",
+                    "label": "Ke base pertama"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Lurus ke atas"
+                  }
+                ],
+                "kunci": "kosong",
+                "petunjuk": "Pelari butuh waktu untuk sampai ke base.",
+                "alasan": "Bola yang dipukul ke area tak terjaga memberi pelari lebih banyak waktu mencapai base."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Lawan terus melempar bola ke area yang sama di permainan net. Strategi timmu?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Tetap di posisi semula"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Semua pemain berdiri di satu sudut"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Membiarkan bola jatuh"
+                  },
+                  {
+                    "id": "tutup",
+                    "label": "Cepat menutup area itu sambil saling memberi tahu"
+                  }
+                ],
+                "kunci": "tutup",
+                "petunjuk": "Tutup celah yang diincar lawan.",
+                "alasan": "Tim yang bergerak cepat dan saling memberi informasi posisi bola dapat menutup celah."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kesadaran ruang meliputi lokasi, arah, jalur, serta dekat dan jauh.",
+    "Kesadaran usaha mengatur tenaga kuat-lemah dan waktu cepat-lambat.",
+    "Kesadaran hubungan adalah kerja sama tubuh dengan bagian tubuh lain, orang lain, dan benda.",
+    "Memperkirakan strategi: lihat sekitar, pikirkan rencana, dan siap berubah.",
+    "Menguji strategi: coba rencana, lihat hasilnya, dan perbaiki kalau perlu."
+  ]
+}

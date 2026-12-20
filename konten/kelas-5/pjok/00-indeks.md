@@ -9,3 +9,4 @@ Urutan mengikuti buku. Subbab A, B, C, ... mengikuti buku; bagian penutup tiap b
 | No | Bab | Id | Folder | Halaman BS | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Eksplorasi Gerak | `pjok-5-1` | `bab-01-eksplorasi-gerak/` | 1-40 | Terampil Bergerak | `pjok-4-1` | review-guru |
+| 2 | Berpikir Cerdas, Bergerak Taktis | `pjok-5-2` | `bab-02-berpikir-cerdas-bergerak-taktis/` | 41-82 | Terampil Bergerak, Belajar melalui Gerak | `pjok-5-1`, `pjok-4-2` | review-guru |
