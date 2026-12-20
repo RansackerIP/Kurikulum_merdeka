@@ -138,3 +138,4 @@ Status:
 | 4 | pendidikan-agama-kristen | 2 | Setiap Manusia Berharga di Mata Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-02-setiap-manusia-berharga-di-mata-allah/ |
 | 4 | pendidikan-agama-kristen | 3 | Allah Memeliharaku dan Semua Anak | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-03-allah-memeliharaku-dan-semua-anak/ |
 | 4 | pendidikan-agama-kristen | 4 | Allah adalah Gembalaku yang Baik | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-04-allah-adalah-gembalaku-yang-baik/ |
+| 4 | pendidikan-agama-kristen | 5 | Aku Mengasihi Sesamaku Seperti Diriku Sendiri | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-05-aku-mengasihi-sesamaku-seperti-diriku-sendiri/ |

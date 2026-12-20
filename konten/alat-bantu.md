@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Kristen kelas 4
 
-Alat yang dipakai ulang dari mapel/kelas lain: `alat-kartu-ayat` (kristen-4-1, kristen-4-2, kristen-4-3, kristen-4-4). Bab yang memakainya tercatat di `rujukan.json` masing-masing.
+Alat yang dipakai ulang dari mapel/kelas lain: `alat-kartu-ayat` (kristen-4-1, kristen-4-2, kristen-4-3, kristen-4-4, kristen-4-5), `alat-panggung-drama` (kristen-4-5). Bab yang memakainya tercatat di `rujukan.json` masing-masing.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
