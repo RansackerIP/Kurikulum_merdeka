@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | seni-teater | 1 | Bermain Peran Binatang dan Peristiwa Alam | review-guru | 2026-12-20 | `konten/kelas-4/seni-teater/bab-01-bermain-peran-binatang-dan-peristiwa-alam/` |
+| 4 | seni-teater | 2 | Bermain Peran dari Cerita Kehidupan Sehari-hari | review-guru | 2026-12-20 | `konten/kelas-4/seni-teater/bab-02-bermain-peran-dari-cerita-kehidupan-sehari-hari/` |
