@@ -138,3 +138,4 @@ Status:
 | 2 | seni-rupa | 2 | Berpendapat Mengenai Karya Seni Rupa | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-02-berpendapat-mengenai-karya-seni-rupa/` |
 | 2 | seni-rupa | 3 | Menggali Ide untuk Berkarya | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-03-menggali-ide-untuk-berkarya/` |
 | 2 | seni-rupa | 4 | Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-04-eksplorasi-teknik-alat-dan-bahan/` |
+| 2 | seni-rupa | 5 | Berkarya Seni Dua Dimensi dan Tiga Dimensi | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-05-berkarya-seni-dua-dimensi-dan-tiga-dimensi/` |
