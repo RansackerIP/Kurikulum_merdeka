@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pjok | 1 | Ayo, Bergerak! | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-01-ayo-bergerak/` |
 | 4 | pjok | 2 | Ayo, Bermain! | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-02-ayo-bermain/` |
+| 4 | pjok | 3 | Ayo, Merangkai Gerak! | review-guru | 2026-12-20 | `konten/kelas-4/pjok/bab-03-ayo-merangkai-gerak/` |
