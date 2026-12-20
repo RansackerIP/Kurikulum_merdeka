@@ -140,5 +140,5 @@ Status:
 | 2 | matematika | 4 | Posisi Benda dan Pola di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-04-posisi-benda-dan-pola-di-sekitar-kita/` |
 | 2 | matematika | 5 | Pecahan | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-05-pecahan/` |
 | 2 | matematika | 6 | Pengukuran | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-06-pengukuran/` |
-| 2 | matematika | 7 | Ayo Membilang sampai dengan 100 | mentah | 2026-12-20 | – |
+| 2 | matematika | 7 | Ayo Membilang sampai dengan 100 | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-07-ayo-membilang-sampai-dengan-100/` |
 | 2 | matematika | 8 | Berbagai Diagram | mentah | 2026-12-20 | – |

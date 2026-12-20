@@ -14,7 +14,7 @@ Urutan mengikuti buku. Kode bab = `mtk-2-<nomor>`. Halaman PDF: Buku Guru = hlm.
 | 4 | Posisi Benda dan Pola di Sekitar Kita | `bab-04-posisi-benda-dan-pola-di-sekitar-kita/` | – | review-guru |
 | 5 | Pecahan | `bab-05-pecahan/` | – | review-guru |
 | 6 | Pengukuran | `bab-06-pengukuran/` | – | review-guru |
-| 7 | Ayo Membilang sampai dengan 100 | – | – | mentah |
+| 7 | Ayo Membilang sampai dengan 100 | `bab-07-ayo-membilang-sampai-dengan-100/` | mtk-2-1 | review-guru |
 | 8 | Berbagai Diagram | – | – | mentah |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 2).
