@@ -1,0 +1,1235 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-3",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Pengurangan sampai dengan 10",
+    "konsep": "pengurangan sampai 10 dengan benda, gambar, dan cerita, memakai pasangan bilangan, menghitung mundur, pengurangan dari 10, serta hubungan penjumlahan dan pengurangan",
+    "tujuan": [
+      "menunjukkan konsep penjumlahan dan pengurangan sampai dengan 10 dengan benda konkret, gambar, cerita, atau manipulatif lainnya;",
+      "menggunakan berbagai strategi pengurangan (menghitung mundur, pasangan bilangan (number bond), pengurangan dengan 10);",
+      "menunjukkan fakta hubungan antara operasi penjumlahan dan pengurangan;",
+      "menyelesaikan masalah terkait pengurangan dengan satu langkah penyelesaian."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 83-114; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 75-114.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 84. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "pengurangan",
+      "arti": "Banyak benda yang berkurang karena diambil, pergi, dimakan, atau pecah."
+    },
+    {
+      "kata": "tanda -",
+      "arti": "Simbol pengurangan, dibaca dikurangi."
+    },
+    {
+      "kata": "sisa",
+      "arti": "Banyak benda yang masih ada setelah dikurangi."
+    },
+    {
+      "kata": "menghitung mundur",
+      "arti": "Mulai dari bilangan pertama, lalu melompat ke belakang sebanyak bilangan kedua."
+    },
+    {
+      "kata": "pengurangan dari 10",
+      "arti": "Mengurangi dari sepuluh dengan bingkai 10 atau sepuluh jari."
+    },
+    {
+      "kata": "kebalikan",
+      "arti": "Pengurangan adalah kebalikan dari penjumlahan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "kurang-dibalik",
+      "anggapan": "Bilangan kecil dikurangi bilangan besar, misalnya 2 - 6 untuk cerita 6 anak, 2 pulang.",
+      "pelurusan": "Tulis dulu banyak benda mula-mula, baru bilangan yang berkurang. 6 - 2."
+    },
+    {
+      "id": "mundur-hitung-awal",
+      "anggapan": "Saat menghitung mundur, bilangan awal ikut dihitung sebagai lompatan pertama.",
+      "pelurusan": "Berdiri di bilangan pertama, lalu hitung lompatan mundurnya. 5 - 3: empat, tiga, dua."
+    },
+    {
+      "id": "sisa-nol-tidak-ada-jawaban",
+      "anggapan": "Kalau semua benda pergi, soalnya tidak punya jawaban.",
+      "pelurusan": "Bila semua pergi, sisanya nol. 3 - 3 = 0."
+    },
+    {
+      "id": "kata-pergi-ditambah",
+      "anggapan": "Semua soal cerita dijawab dengan menjumlahkan bilangannya.",
+      "pelurusan": "Kata pulang, pergi, terbang, dimakan, pecah, diberikan berarti berkurang. Pakai pengurangan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "cerita-pengurangan",
+      "judul": "Cerita pengurangan",
+      "penjelasan": [
+        "Enam anak bermain tutup mata.",
+        "Malosi dan Tika harus pulang.",
+        "Apakah anaknya jadi lebih sedikit? Ya.",
+        "Sekarang tinggal 4 anak.",
+        "Pengurangan artinya jumlahnya berkurang."
+      ],
+      "contoh": [
+        "Pulang, pergi, dimakan, terbang, dan pecah berarti berkurang."
+      ],
+      "ideInteraksi": "Anak mengetuk dua anak yang harus pulang; keduanya melambai lalu keluar layar. Anak menghitung anak yang masih bermain.",
+      "gambar": [
+        "Enam anak bermain tutup mata di halaman, dua anak melambai pulang."
+      ]
+    },
+    {
+      "id": "kalimat-pengurangan",
+      "judul": "Menulis kalimat pengurangan",
+      "penjelasan": [
+        "Mula-mula ada 6 anak. Kita tulis 6.",
+        "Berkurang 2 anak. Kita tulis - 2.",
+        "Sisanya 4 anak. Kita tulis = 4.",
+        "Jadi, 6 - 2 = 4.",
+        "Dibaca: enam dikurangi dua hasilnya empat.",
+        "Ibu punya 6 kue. Upe makan 1. Sisanya 5.",
+        "Tiga orang turun dari mobil. Sisanya nol. 3 - 3 = 0."
+      ],
+      "contoh": [
+        "6 - 1 = 5. Dibaca enam dikurangi satu hasilnya lima."
+      ],
+      "ideInteraksi": "Anak menyusun kartu 6, tanda -, 2, tanda =, dan 4 sesuai cerita. Benda yang berkurang dicoret atau bergeser keluar.",
+      "gambar": [
+        "Piring berisi enam kue, satu kue diambil Upe.",
+        "Mobil dengan tiga orang turun satu per satu."
+      ]
+    },
+    {
+      "id": "kurang-pasangan-bilangan",
+      "judul": "Mengurangi dengan pasangan bilangan",
+      "penjelasan": [
+        "Ibu punya 6 telur. 2 telur pecah.",
+        "Enam adalah gabungan. Dua dan empat adalah bagian.",
+        "Kita tulis 6 - 2 = 4.",
+        "Kita juga bisa tulis 6 - 4 = 2.",
+        "Gabungan dikurangi satu bagian, hasilnya bagian lain."
+      ],
+      "contoh": [
+        "Tiga orang turun dari mobil. 3 - 3 = 0."
+      ],
+      "ideInteraksi": "Anak menarik telur pecah keluar dari lingkaran gabungan ke lingkaran bagian; sisa telur utuh tampil di bagian lain.",
+      "gambar": [
+        "Model pasangan bilangan 6 dengan bagian 4 telur utuh dan 2 telur pecah."
+      ]
+    },
+    {
+      "id": "kurang-menghitung-mundur",
+      "judul": "Mengurangi dengan menghitung mundur",
+      "penjelasan": [
+        "Kelinci berdiri di angka 5.",
+        "Kelinci melompat 3 langkah ke belakang.",
+        "Hitung lompatannya: empat, tiga, dua.",
+        "Kelinci sampai di angka 2.",
+        "Jadi, 5 - 3 = 2."
+      ],
+      "contoh": [
+        "3 - 2: dari 3 mundur dua kali, sampai di 1."
+      ],
+      "ideInteraksi": "Anak mengetuk kelinci untuk melompat mundur di petak bilangan 0 sampai 10, lalu memilih angka tempat kelinci mendarat.",
+      "gambar": [
+        "Petak bilangan 0 sampai 10, kelinci di angka 5 dengan busur lompatan ke 4, 3, 2."
+      ]
+    },
+    {
+      "id": "kurang-dari-10",
+      "judul": "Pengurangan dari 10",
+      "penjelasan": [
+        "Ada 10 bola di bingkai 10.",
+        "7 bola merah dan 3 bola biru.",
+        "10 - 7 = 3. Juga 10 - 3 = 7.",
+        "Buka 10 jari. Tutup 2 jari.",
+        "Sisa jari terbuka ada 8. Jadi 10 - 2 = 8."
+      ],
+      "contoh": [
+        "Bingkai 10 terisi 6. Kotak kosong ada 4. 10 - 6 = 4."
+      ],
+      "ideInteraksi": "Anak membuka sepuluh jari di layar lalu menutup jari sebanyak bilangan pengurang; Kak Tata menghitung jari yang masih terbuka.",
+      "gambar": [
+        "Bingkai 10 berisi 7 bola merah dan 3 bola biru.",
+        "Dua tangan, 8 jari terbuka dan 2 jari tertutup."
+      ]
+    },
+    {
+      "id": "hubungan-tambah-kurang",
+      "judul": "Hubungan penjumlahan dan pengurangan",
+      "penjelasan": [
+        "Ada 4 kelinci cokelat dan 3 kelinci hitam.",
+        "Semuanya 7. 4 + 3 = 7.",
+        "Kelinci hitam pergi. Sisanya 4. 7 - 3 = 4.",
+        "Kelinci cokelat pergi. Sisanya 3. 7 - 4 = 3.",
+        "Pengurangan adalah kebalikan dari penjumlahan.",
+        "3 + 4 = 7. Maka 7 - 3 = 4."
+      ],
+      "contoh": [
+        "2 + 3 = 5. Maka 5 - 2 = 3."
+      ],
+      "ideInteraksi": "Anak menggabungkan kelinci cokelat dan hitam, lalu menyuruh satu warna pergi. Empat kalimat hitung muncul berdampingan.",
+      "gambar": [
+        "Empat kelinci cokelat dan tiga kelinci hitam di padang rumput."
+      ]
+    },
+    {
+      "id": "soal-cerita-pengurangan",
+      "judul": "Soal cerita pengurangan",
+      "penjelasan": [
+        "Mula-mula ada 8 burung di pohon.",
+        "Sebanyak 2 burung terbang.",
+        "Berapa sisa burung sekarang?",
+        "Tandai bilangan pentingnya: 8 dan 2.",
+        "Tulis 8 - 2 = 6.",
+        "Jawabnya: ada 6 burung tersisa.",
+        "Cek lagi dengan menghitung gambarnya."
+      ],
+      "contoh": [
+        "Ada 10 kepik di daun. 2 kepik terbang. Sisanya 8."
+      ],
+      "ideInteraksi": "Anak mengetuk bilangan penting di cerita, mencoret gambar burung yang terbang, lalu memilih kalimat pengurangan.",
+      "gambar": [
+        "Pohon dengan 8 burung, 2 burung terbang menjauh."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat cerita pengurangan saat makan, misalnya 5 pisang, dimakan 2, sisa berapa.",
+      "belum-konsisten": "Taruh beberapa biji-bijian di piring. Minta anak mengambil sebagian lalu menghitung sisanya.",
+      "perlu-didampingi": "Pakai sepuluh jari bersama anak: buka semua, tutup beberapa, hitung yang terbuka. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: cerita pengurangan dan kalimat pengurangan (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menghitung sisa",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada 7 kelereng. Halim mengambil 2. Sisa berapa?",
+                "gambar": "Tujuh kelereng, dua diambil tangan anak.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Coret dua kelereng. Hitung yang masih ada.",
+                "alasan": "Tujuh dikurangi dua hasilnya lima."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 kupu-kupu di bunga. 2 terbang. Sisa berapa?",
+                "gambar": "Enam kupu-kupu, dua terbang menjauh dari bunga.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Kupu-kupu yang terbang tidak dihitung.",
+                "alasan": "Enam dikurangi dua hasilnya empat."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ibu punya 6 kue. Upe makan 1. Sisa berapa?",
+                "gambar": "Piring berisi enam kue, satu di tangan Upe.",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Kue yang dimakan berkurang.",
+                "alasan": "Enam dikurangi satu hasilnya lima."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Memilih kalimat pengurangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Enam anak bermain. Dua anak pulang. Kalimatnya yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "6 - 2 = 4"
+                  },
+                  {
+                    "id": "b",
+                    "label": "6 + 2 = 8"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 - 6 = 4",
+                    "kesalahan": "kurang-dibalik"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Mula-mula ada berapa? Berkurang berapa?",
+                "alasan": "Mula-mula 6, berkurang 2, sisanya 4."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 9 balon. 4 balon pecah. Kalimatnya yang mana?",
+                "gambar": "Sembilan balon, empat meletus.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "9 + 4 = 13"
+                  },
+                  {
+                    "id": "b",
+                    "label": "4 - 9 = 5",
+                    "kesalahan": "kurang-dibalik"
+                  },
+                  {
+                    "id": "c",
+                    "label": "9 - 4 = 5"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Balon pecah berarti berkurang.",
+                "alasan": "Sembilan dikurangi empat hasilnya lima."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada 8 ikan. 2 ikan diambil. Kalimatnya yang mana?",
+                "gambar": "Delapan ikan di ember, dua diambil.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "8 + 2 = 10"
+                  },
+                  {
+                    "id": "b",
+                    "label": "8 - 2 = 6"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 - 8 = 6",
+                    "kesalahan": "kurang-dibalik"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Tulis dulu banyak ikan mula-mula.",
+                "alasan": "Delapan dikurangi dua hasilnya enam."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sisa nol",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Tiga orang di mobil. Tiga orang turun. Sisa berapa?",
+                "gambar": "Mobil kosong, tiga orang berdiri di sampingnya.",
+                "pilihan": [
+                  {
+                    "id": "nol",
+                    "label": "0"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "nol",
+                "petunjuk": "Adakah orang yang masih di mobil?",
+                "alasan": "Semua turun. 3 - 3 = 0.",
+                "koreksi": {
+                  "enam": "Orangnya turun, jadi berkurang. Bukan bertambah."
+                }
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada 2 donat. Kedua donat dimakan. Sisa berapa?",
+                "gambar": "Piring kosong dengan remah donat.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "0"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "nol",
+                "petunjuk": "Donatnya masih ada?",
+                "alasan": "Semua dimakan. 2 - 2 = 0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: pasangan bilangan dan menghitung mundur (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pengurangan dari pasangan bilangan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Gabungannya 6. Satu bagian 2. Bagian lainnya berapa?",
+                "gambar": "Model pasangan bilangan: 6 telur, 2 telur pecah, satu bagian kosong.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Enam dikurangi dua.",
+                "alasan": "6 - 2 = 4. Bagian lainnya empat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gabungannya 8. Satu bagian 4. Bagian lainnya berapa?",
+                "gambar": "Model pasangan bilangan: 8, bagian 4 dan bagian kosong.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Delapan dikurangi empat.",
+                "alasan": "8 - 4 = 4."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 sepeda. 1 sepeda pergi. Berapa sepeda tersisa?",
+                "gambar": "Enam sepeda, satu dikayuh menjauh.",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Gabungannya enam. Satu bagian pergi.",
+                "alasan": "6 - 1 = 5. Tersisa lima sepeda."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kelinci melompat mundur",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kelinci di angka 5. Mundur 3 langkah. Sampai di angka berapa?",
+                "gambar": "Petak bilangan 0 sampai 10, kelinci di angka 5.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Jangan hitung angka 5. Hitung mundur: empat, tiga, ...",
+                "alasan": "Empat, tiga, dua. 5 - 3 = 2.",
+                "koreksi": {
+                  "tiga": "Angka 5 jangan dihitung. Mulai dari empat."
+                }
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Kelinci di angka 3. Mundur 2 langkah. Sampai di angka berapa?",
+                "gambar": "Petak bilangan 0 sampai 10, kelinci di angka 3.",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Hitung mundur: dua, satu.",
+                "alasan": "Dua, satu. 3 - 2 = 1."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Kelinci di angka 7. Mundur 3 langkah. Sampai di angka berapa?",
+                "gambar": "Petak bilangan 0 sampai 10, kelinci di angka 7.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Hitung mundur: enam, lima, ...",
+                "alasan": "Enam, lima, empat. 7 - 3 = 4."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengurangi dengan menghitung mundur",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa 6 - 3?",
+                "gambar": "Petak bilangan 0 sampai 10.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Mulai dari enam. Hitung mundur tiga kali.",
+                "alasan": "Lima, empat, tiga. 6 - 3 = 3."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapa 5 - 1?",
+                "gambar": "Petak bilangan 0 sampai 10.",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Mulai dari lima. Mundur satu kali.",
+                "alasan": "Mundur satu dari lima adalah empat."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa 6 - 2?",
+                "gambar": "Petak bilangan 0 sampai 10.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Mulai dari enam. Mundur dua kali.",
+                "alasan": "Lima, empat. 6 - 2 = 4."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Dikurangi nol",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Berapa 3 - 0?",
+                "pilihan": [
+                  {
+                    "id": "nol",
+                    "label": "0"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Dikurangi nol berarti tidak ada yang diambil.",
+                "alasan": "Tidak ada yang berkurang. 3 - 0 = 3."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Berapa 2 - 0?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "0"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Dikurangi nol berarti tidak ada yang diambil.",
+                "alasan": "Tidak ada yang berkurang. 2 - 0 = 2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B dan C: pengurangan dari 10 serta hubungan penjumlahan dan pengurangan (TP 2, 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pengurangan dari 10",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Bingkai 10 terisi 6. Berapa kotak yang kosong?",
+                "gambar": "Bingkai 10 dengan 6 kotak terisi bola.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Semua ada sepuluh kotak.",
+                "alasan": "10 - 6 = 4. Ada empat kotak kosong."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Buka 10 jari. Tutup 2 jari. Berapa jari terbuka?",
+                "gambar": "Dua tangan, dua jari tertutup.",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Hitung jari yang masih terbuka.",
+                "alasan": "10 - 2 = 8. Delapan jari terbuka."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa 10 - 7?",
+                "gambar": "Bingkai 10 berisi 7 bola merah dan 3 bola biru.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Bayangkan bingkai 10 dengan 7 bola merah.",
+                "alasan": "Sisanya tiga bola biru. 10 - 7 = 3."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kalimat yang berpasangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "4 + 3 = 7. Maka 7 - 3 = ...?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Pengurangan adalah kebalikan penjumlahan.",
+                "alasan": "Tujuh dikurangi tiga kembali ke empat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "2 + 3 = 5. Maka 5 - 2 = ...?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Pengurangan adalah kebalikan penjumlahan.",
+                "alasan": "Lima dikurangi dua kembali ke tiga."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "6 + 2 = 8. Maka 8 - 2 = ...?",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Pengurangan adalah kebalikan penjumlahan.",
+                "alasan": "Delapan dikurangi dua kembali ke enam."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Memilih yang hasilnya 5",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Operasi mana yang hasilnya 5?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "3 + 4"
+                  },
+                  {
+                    "id": "b",
+                    "label": "8 - 4"
+                  },
+                  {
+                    "id": "c",
+                    "label": "9 - 4"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Hitung satu per satu.",
+                "alasan": "Sembilan dikurangi empat hasilnya lima."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Operasi mana yang hasilnya 5?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "1 + 4"
+                  },
+                  {
+                    "id": "b",
+                    "label": "7 - 3"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 + 2"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Hitung satu per satu.",
+                "alasan": "Satu ditambah empat hasilnya lima."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Operasi mana yang hasilnya 5?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "9 - 5"
+                  },
+                  {
+                    "id": "b",
+                    "label": "7 - 2"
+                  },
+                  {
+                    "id": "c",
+                    "label": "3 + 3"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Hitung satu per satu.",
+                "alasan": "Tujuh dikurangi dua hasilnya lima."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Tanda tambah atau kurang",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "4 ... 4 = 8. Tanda apa yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "tambah",
+                    "label": "+"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "-"
+                  }
+                ],
+                "kunci": "tambah",
+                "petunjuk": "Hasilnya lebih besar atau lebih kecil?",
+                "alasan": "Hasilnya bertambah. 4 + 4 = 8."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "7 ... 3 = 4. Tanda apa yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "tambah",
+                    "label": "+"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "-"
+                  }
+                ],
+                "kunci": "kurang",
+                "petunjuk": "Hasilnya lebih besar atau lebih kecil?",
+                "alasan": "Hasilnya berkurang. 7 - 3 = 4."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "10 ... 4 = 6. Tanda apa yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "tambah",
+                    "label": "+"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "-"
+                  }
+                ],
+                "kunci": "kurang",
+                "petunjuk": "Hasilnya lebih besar atau lebih kecil?",
+                "alasan": "Hasilnya berkurang. 10 - 4 = 6."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: soal cerita pengurangan satu langkah (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Soal cerita: berapa sisanya",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "cerita": "Mula-mula ada 10 kepik di atas daun. Sebanyak 2 kepik terbang.",
+                "tanya": "Berapakah sisa kepik sekarang?",
+                "pilihan": [
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Kepik yang terbang berkurang.",
+                "alasan": "10 - 2 = 8. Sekarang tersisa 8 kepik."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "cerita": "Ibu mempunyai 6 telur. Sebanyak 2 telur pecah.",
+                "tanya": "Berapakah sisa telur Ibu sekarang?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Telur yang pecah berkurang.",
+                "alasan": "6 - 2 = 4. Sisa telur Ibu 4."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "cerita": "Mula-mula ada 8 burung di pohon. Sebanyak 2 burung terbang.",
+                "tanya": "Berapakah sisa burung sekarang?",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Burung yang terbang berkurang.",
+                "alasan": "8 - 2 = 6. Ada 6 burung tersisa."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Soal cerita: mencari yang pergi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Mula-mula ada 7 siswa di kelas. Sekarang ada 5 siswa.",
+                "tanya": "Berapa banyak siswa yang pergi?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Mula-mula tujuh. Sekarang lima. Berapa yang berkurang?",
+                "alasan": "7 - 5 = 2. Ada 2 siswa yang pergi."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "cerita": "Kira mempunyai 10 bola. Kira memberi Tika beberapa bola. Sisa bola Kira 6.",
+                "tanya": "Berapa bola yang diberikan kepada Tika?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Sepuluh dikurangi sisa bola Kira.",
+                "alasan": "10 - 6 = 4. Ada 4 bola untuk Tika."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "cerita": "Kira mempunyai 10 bola. Sebanyak 3 bola ada di luar kardus.",
+                "tanya": "Berapa bola di dalam kardus?",
+                "pilihan": [
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "tujuh",
+                "petunjuk": "Sepuluh dikurangi bola di luar kardus.",
+                "alasan": "10 - 3 = 7. Ada 7 bola di dalam kardus."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Soal cerita: tambah atau kurang",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "cerita": "Ada 5 kupu-kupu di bunga. Sebanyak 2 kupu-kupu terbang.",
+                "tanya": "Kalimat yang tepat yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "5 + 2 = 7",
+                    "kesalahan": "kata-pergi-ditambah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "5 - 2 = 3"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 - 5 = 3"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Kupu-kupu terbang berarti berkurang.",
+                "alasan": "5 - 2 = 3. Sekarang ada 3 kupu-kupu."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "cerita": "Ada 4 burung di pohon. Datang lagi 2 burung.",
+                "tanya": "Kalimat yang tepat yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "4 + 2 = 6"
+                  },
+                  {
+                    "id": "b",
+                    "label": "4 - 2 = 2"
+                  },
+                  {
+                    "id": "c",
+                    "label": "2 - 4 = 2"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Burung datang berarti bertambah.",
+                "alasan": "4 + 2 = 6. Sekarang ada 6 burung."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "cerita": "Ada 7 kelinci. Sebanyak 3 kelinci pergi.",
+                "tanya": "Kalimat yang tepat yang mana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "7 + 3 = 10",
+                    "kesalahan": "kata-pergi-ditambah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "3 - 7 = 4"
+                  },
+                  {
+                    "id": "c",
+                    "label": "7 - 3 = 4"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Kelinci pergi berarti berkurang.",
+                "alasan": "7 - 3 = 4. Tinggal 4 kelinci."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pengurangan artinya jumlahnya berkurang.",
+    "Tanda - dibaca dikurangi.",
+    "Kita bisa mengurangi dengan pasangan bilangan atau menghitung mundur.",
+    "Pengurangan dari 10 bisa memakai bingkai 10 atau jari.",
+    "Pengurangan adalah kebalikan dari penjumlahan."
+  ],
+  "ideGame": "Kelinci Pulang: kelinci melompat mundur di petak bilangan menuju lubangnya. Tiap soal memberi tempat awal dan banyak lompatan mundur; anak memilih angka tempat kelinci mendarat. Bonus: bingkai 10 berisi wortel, anak mengambil beberapa dan menebak sisanya."
+}

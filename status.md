@@ -128,7 +128,7 @@ Status:
 | 1 | bahasa-indonesia | 8 | Di Sekitar Rumah | mentah | 2026-12-19 | – |
 | 1 | matematika | 1 | Ayo Membilang sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-01-ayo-membilang-sampai-dengan-10/` |
 | 1 | matematika | 2 | Penjumlahan sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-02-penjumlahan-sampai-dengan-10/` |
-| 1 | matematika | 3 | Pengurangan sampai dengan 10 | mentah | 2026-12-19 | – |
+| 1 | matematika | 3 | Pengurangan sampai dengan 10 | review-guru | 2026-12-20 | `konten/kelas-1/matematika/bab-03-pengurangan-sampai-dengan-10/` |
 | 1 | matematika | 4 | Mengenal Bentuk | mentah | 2026-12-19 | – |
 | 1 | matematika | 5 | Ayo Membilang sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
