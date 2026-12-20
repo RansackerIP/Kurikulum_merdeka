@@ -13,6 +13,6 @@ Urutan mengikuti buku (8 bab, satu TP per bab). Subbab A, B, C mengikuti Kegiata
 | 3 | Menggali Ide untuk Berkarya | `rupa-2-3` | `bab-03-menggali-ide-untuk-berkarya/` | 83-100 | Berpikir dan Bekerja Artistik | `rupa-2-2` | review-guru |
 | 4 | Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya | `rupa-2-4` | `bab-04-eksplorasi-teknik-alat-dan-bahan/` | 101-124 | Berpikir dan Bekerja Artistik | `rupa-1-3` | review-guru |
 | 5 | Berkarya Seni Dua Dimensi dan Tiga Dimensi | `rupa-2-5` | `bab-05-berkarya-seni-dua-dimensi-dan-tiga-dimensi/` | 125-136 | Menciptakan | `rupa-2-4` | review-guru |
-| 6 | Berkreasi Karya Seni Rupa | `rupa-2-6` | – | 137-162 | – | – | mentah |
+| 6 | Berkreasi Karya Seni Rupa | `rupa-2-6` | `bab-06-berkreasi-karya-seni-rupa/` | 137-162 | Menciptakan | `rupa-2-1`, `rupa-2-4`, `rupa-2-5` | review-guru |
 | 7 | Pengalaman dan Perasaan Berkreasi Seni Rupa | `rupa-2-7` | – | 163-182 | – | – | mentah |
 | 8 | Hal Baik dari Sebuah Karya Seni | `rupa-2-8` | – | 183-196 | – | – | mentah |
