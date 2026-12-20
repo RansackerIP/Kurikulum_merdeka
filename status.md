@@ -142,3 +142,4 @@ Status:
 | 5 | kepercayaan | 7 | Alam Karunia Sang Pencipta | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-07-alam-karunia-sang-pencipta/` |
 | 5 | kepercayaan | 8 | Senangnya Menjadi Bangsa yang Beragam | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-08-senangnya-menjadi-bangsa-yang-beragam/` |
 | 5 | kepercayaan | 9 | Mengenali Kelemahan Diri | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-09-mengenali-kelemahan-diri/` |
+| 5 | kepercayaan | 10 | Wujud Bakti pada Tuhan | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-10-wujud-bakti-pada-tuhan/` |

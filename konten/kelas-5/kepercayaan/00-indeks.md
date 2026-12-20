@@ -21,3 +21,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa tidak dik
 | 7 | Alam Karunia Sang Pencipta | `kepercayaan-5-7` | `bab-07-alam-karunia-sang-pencipta/` | 107-120 / 123-140 | `kepercayaan-5-6`, `kepercayaan-4-7` | review-guru |
 | 8 | Senangnya Menjadi Bangsa yang Beragam | `kepercayaan-5-8` | `bab-08-senangnya-menjadi-bangsa-yang-beragam/` | 121-136 / 141-158 | `kepercayaan-5-7`, `kepercayaan-4-7` | review-guru |
 | 9 | Mengenali Kelemahan Diri | `kepercayaan-5-9` | `bab-09-mengenali-kelemahan-diri/` | 137-154 / 159-176 | `kepercayaan-5-5`, `kepercayaan-4-5` | review-guru |
+| 10 | Wujud Bakti pada Tuhan | `kepercayaan-5-10` | `bab-10-wujud-bakti-pada-tuhan/` | 155-168 / 177-194 | `kepercayaan-5-9`, `kepercayaan-4-4` | review-guru |
