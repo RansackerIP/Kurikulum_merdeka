@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-islam | 1 | Mari Mengaji dan Mengkaji Q.S. Al-Ḥujurāt/49:13 dan Hadis tentang Keragaman | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-01-mari-mengaji-dan-mengkaji-qs-al-hujurat-49-13/ |
 | 4 | pendidikan-agama-islam | 2 | Teladan Mulia Asmaulhusna | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-02-teladan-mulia-asmaulhusna/ |
+| 4 | pendidikan-agama-islam | 3 | Indahnya Saling Menghargai dalam Keragaman | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-03-indahnya-saling-menghargai-dalam-keragaman/ |
