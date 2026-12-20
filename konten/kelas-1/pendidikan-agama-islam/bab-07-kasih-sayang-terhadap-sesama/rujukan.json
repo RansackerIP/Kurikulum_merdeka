@@ -1,0 +1,441 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "islam-1-7",
+  "fase": "A",
+  "elemen": [
+    "Akidah"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "islam-1-2",
+    "islam-1-3"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I",
+      "penulis": "Muhammad Nurzakun, Joko Santoso",
+      "tahun": 2021,
+      "isbn": "978-602-244-545-6",
+      "file": "sumber/kelas-1/pendidikan-agama-islam/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I",
+      "penulis": "Muhammad Nurzakun, Joko Santoso",
+      "tahun": 2021,
+      "isbn": "978-602-244-424-4",
+      "file": "sumber/kelas-1/pendidikan-agama-islam/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Dalam aspek akidah, peserta didik mengenal rukun iman kepada Allah melalui nama-namanya yang agung (Asmaulhusna) dan mengenal para malaikat dan tugas yang diembannya.",
+      "elemen": "Akidah",
+      "halaman": {
+        "bukuGuru": [
+          "2"
+        ]
+      }
+    },
+    {
+      "teks": "Menyebutkan asmaulhusna Ar-Raḥmān dan Ar-Raḥīm beserta artinya dan peran Muhammad saw. sebagai rasul serta membuat karya berupa kaligrafi asmaulhusna Ar-Raḥmān dan Ar-Raḥīm beserta artinya dan kaligrafi lafaz Muhammad Rasulullah secara berkelompok sehingga menumbuhkan sikap kasih sayang kepada sesama manusia.",
+      "elemen": "Akidah",
+      "halaman": {
+        "bukuGuru": [
+          "4"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "meyakini Asmaulhusna;",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "menampilkan sikap kasih sayang terhadap sesama;",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan pengertian Asmaulhusna dengan benar;",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan arti Ar-Raḥmān dan Ar-Raḥīm dengan tepat;",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan bentuk kasih sayang Allah Swt. terhadap makhluk-Nya dengan benar;",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan bentuk kasih sayang Nabi Muhammad saw. dengan benar;",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan keteladanan Ar-Raḥmān dan Ar-Raḥīm; dan",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    },
+    {
+      "teks": "membuat kaligrafi Ar-Raḥmān, Ar-Raḥīm, dan lafal Muhammad.",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Mengenal Asmaulhusna",
+      "pembagian": "buku",
+      "materiId": [
+        "berbeda-sama",
+        "asmaulhusna"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "154-158"
+        ],
+        "bukuSiswa": [
+          "114-117"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Ar-Raḥmān",
+      "pembagian": "buku",
+      "materiId": [
+        "ar-rahman"
+      ],
+      "tujuanPembelajaran": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "158-162"
+        ],
+        "bukuSiswa": [
+          "117-118"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Ar-Raḥīm",
+      "pembagian": "buku",
+      "materiId": [
+        "ar-rahim"
+      ],
+      "tujuanPembelajaran": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "162-166"
+        ],
+        "bukuSiswa": [
+          "119-120"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Kasih Sayang Nabi Muhammad saw.",
+      "pembagian": "buku",
+      "materiId": [
+        "kasih-nabi"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        6,
+        8
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "166-170"
+        ],
+        "bukuSiswa": [
+          "121-125"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku A no. 2 (kunci BG: baik dan indah)."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "115",
+          "117"
+        ]
+      },
+      "catatan": "Dari Kuuji Kemampuanku A no. 1."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku A no. 3."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "115"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "115"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "115"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "118",
+          "120"
+        ]
+      },
+      "catatan": "Dari Kuuji Kemampuanku B no. 1 dan C no. 1."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "118",
+          "120"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku B no. 2."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku C no. 2 (kunci BG: semua makhluk dan orang yang beriman)."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "117-118"
+        ]
+      },
+      "catatan": "Dari Kuuji Kemampuanku B no. 3 (kunci BG: menyayangi sesama)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku C no. 3."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "123"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku D no. 1."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "123"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku D no. 3."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "123"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku D no. 2."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku akhir bab no. 3 (kunci BG hlm. 170)."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku akhir bab no. 1."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku akhir bab no. 2."
+    }
+  ],
+  "alatBantu": [
+    "alat-tokoh-pai",
+    "alat-kaligrafi-tebal"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Subbab A-D dari buku; bagian \"berbeda-sama\" dari gambar pembuka bab (BS hlm. 114-115) dimasukkan ke subbab A sebagai usulan penyusun."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Diringkas dari Rangkuman Buku Siswa hlm. 124."
+    },
+    {
+      "bagian": "konsep, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun; kesalahanUmum \"pengasih-penyayang\" dari Kesalahan Umum BG hlm. 160 dan 164."
+    },
+    {
+      "bagian": "ideInteraksi dan ideGame",
+      "keterangan": "Usulan penyusun; mewarnai kaligrafi dari Kegiatanku BS hlm. 118, 120, 122."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Usulan penyusun, mengacu ke Aku Ingin Tahu (BS hlm. 125) dan Aku Anak Saleh (BS hlm. 124)."
+    },
+    {
+      "bagian": "pilihan pengecoh",
+      "keterangan": "Soal isian dan uraian buku diubah menjadi pilihan; pengecoh dibuat penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Elemen: dipetakan ke aspek akidah (BG hlm. 2); CP per tahun dari Kelas 1 Semester 2 butir b (BG hlm. 4). Di BG, nama \"Ar-Raḥīm\" sekali tercetak dengan huruf î; disamakan menjadi Ar-Raḥīm.",
+    "TP dari BG hlm. 152. BS hlm. 112 sedikit berbeda (mis. \"menjalankan sikap kasih sayang\", \"membuat kaligrafi ... dengan rapi\").",
+    "Kunci BG Kuuji C no. 2 \"semua makhluk dan orang yang beriman\", sedangkan BS hlm. 119 hanya menyebut Allah menyayangi orang yang beriman. Soal p2-b2 mengikuti BS.",
+    "Pengayaan BS hlm. 126 (Nabi Muhammad saw. menyuapi pengemis buta di Madinah) tidak dijadikan soal. Ilustrasi kisah ini, bila dibuat, tidak boleh menampilkan sosok Nabi.",
+    "Teks kaligrafi Ar-Raḥmān, Ar-Raḥīm, dan lafal Muhammad untuk diwarnai belum diketik di berkas; tim kreatif menyalin dari BS hlm. 118, 120, 122 dan dicek guru.",
+    "Lagu \"Sayang Allah\" (nada Balonku Ada Lima, BS hlm. 123): cek izin nada lagu sebelum direkam."
+  ]
+}
