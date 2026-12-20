@@ -11,5 +11,6 @@ Halaman = nomor cetak. PDF Buku Guru = cetak + 16; PDF Buku Siswa = cetak + 14.
 | No | Bab | Id | Folder | Elemen | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Mengetahui Catur Weda sebagai Pedoman Hidup | `hindu-6-1` | `bab-01-mengetahui-catur-weda-sebagai-pedoman-hidup/` | Kitab Suci Weda | 1-24 / 57-94 | `hindu-4-1`, `hindu-5-1` | review-guru |
+| 2 | Memahami Karmaphala sebagai Hukum Sebab-Akibat | `hindu-6-2` | `bab-02-memahami-karmaphala-sebagai-hukum-sebab-akibat/` | Sraddha dan Bhakti | 25-50 / 95-126 | `hindu-4-3`, `hindu-6-1` | review-guru |
 
 Prasyarat ke bab kelas 4-6 disimpulkan penyusun (buku tidak menuliskannya); lihat `rujukan.json` tiap bab. Kesalahan dan keraguan isi buku dicatat di `catatanReview` tiap bab.

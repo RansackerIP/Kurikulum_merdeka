@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pendidikan-agama-hindu | 1 | Mengetahui Catur Weda sebagai Pedoman Hidup | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-hindu/bab-01-mengetahui-catur-weda-sebagai-pedoman-hidup/ |
+| 6 | pendidikan-agama-hindu | 2 | Memahami Karmaphala sebagai Hukum Sebab-Akibat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-hindu/bab-02-memahami-karmaphala-sebagai-hukum-sebab-akibat/ |
