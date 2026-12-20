@@ -1,7 +1,7 @@
 # Bab 02: I want an ice cream cone
 
 Kelas 5 · Fase C · Bahasa Inggris · Semester 1 · Elemen: Menyimak – Berbicara, Menulis – Mempresentasikan
-Sumber: Teacher's Book hlm. 13-22 · Student's Book hlm. 13-22
+Sumber: Teacher's Book hlm. 13-22 · Student's Book hlm. 13-21
 Status: review-guru
 
 **Prasyarat bab:** `big-5-1` Unit ini memakai nama makanan, minuman, dan kata rasa dari unit 1 (disimpulkan penyusun).
