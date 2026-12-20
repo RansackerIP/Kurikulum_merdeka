@@ -137,3 +137,4 @@ Status:
 | 6 | pendidikan-agama-islam | 2 | Allah Swt. Maha Segalanya | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-02-allah-swt-maha-segalanya/ |
 | 6 | pendidikan-agama-islam | 3 | Hidup Damai dengan Saling Memaafkan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-03-hidup-damai-dengan-saling-memaafkan/ |
 | 6 | pendidikan-agama-islam | 4 | Hukum Halal dan Haram | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-04-hukum-halal-dan-haram/ |
+| 6 | pendidikan-agama-islam | 5 | Jasa Khulafaurrasyidin untuk Dunia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-05-jasa-khulafaurrasyidin-untuk-dunia/ |

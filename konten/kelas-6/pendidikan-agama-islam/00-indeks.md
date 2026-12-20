@@ -13,3 +13,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 2 | Allah Swt. Maha Segalanya | `islam-6-2` | `bab-02-allah-swt-maha-segalanya/` | 35-40 / 37-42 | `islam-5-2` `islam-4-2` | review-guru |
 | 3 | Hidup Damai dengan Saling Memaafkan | `islam-6-3` | `bab-03-hidup-damai-dengan-saling-memaafkan/` | 49-55 / 47-53 | `islam-6-2` | review-guru |
 | 4 | Hukum Halal dan Haram | `islam-6-4` | `bab-04-hukum-halal-dan-haram/` | 65-73 / 59-66 | `islam-4-4` | review-guru |
+| 5 | Jasa Khulafaurrasyidin untuk Dunia | `islam-6-5` | `bab-05-jasa-khulafaurrasyidin-untuk-dunia/` | 83-93 / 73-77 | `islam-5-10` | review-guru |
