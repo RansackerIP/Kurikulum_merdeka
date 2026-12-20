@@ -138,3 +138,4 @@ Status:
 | 3 | bahasa-inggris | 2 | I don't like rice | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-02-i-dont-like-rice/ |
 | 3 | bahasa-inggris | 3 | I have fried chicken for breakfast | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-03-i-have-fried-chicken-for-breakfast/ |
 | 3 | bahasa-inggris | 4 | Do you like swimming? | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-04-do-you-like-swimming/ |
+| 3 | bahasa-inggris | 5 | I like riding a bike on Sunday | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-05-i-like-riding-a-bike-on-sunday/ |
