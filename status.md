@@ -64,7 +64,7 @@ Status:
 | 4 | matematika | ada (2022) | ada (2022) |
 | 4 | ipas | ada (Edisi Revisi 2023) | ada (Edisi Revisi 2023) |
 | 4 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
-| 4 | pjok | ada (2022) | ada (2024) |
+| 4 | pjok | ada (2024, Panduan Guru Tri Agus Prasetijo & Alda Indrawan; menggantikan edisi 2022 yang tidak sepasang) | ada (2024) |
 | 4 | bahasa-inggris | ada (2021) | ada (2021) |
 | 4 | seni-musik | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
 | 4 | seni-rupa | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |

@@ -75,7 +75,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 4 | matematika | `kelas-4/matematika/buku-guru.pdf` (2022, 264 hlm.) | `kelas-4/matematika/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
 | 4 | ipas | `kelas-4/ipas/buku-guru.pdf` (Edisi Revisi 2023, 280 hlm.) | `kelas-4/ipas/buku-siswa.pdf` (Edisi Revisi 2023, 208 hlm.) | lihat kolom |
 | 4 | pendidikan-pancasila | `kelas-4/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 208 hlm.) | `kelas-4/pendidikan-pancasila/buku-siswa.pdf` (2023, 176 hlm.) | lihat kolom |
-| 4 | pjok | `kelas-4/pjok/buku-guru.pdf` (2022, 280 hlm.) | `kelas-4/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
+| 4 | pjok | `kelas-4/pjok/buku-guru.pdf` (2024, 248 hlm., PJOK_R_BG_KLS_IV.pdf; menggantikan edisi 2022 yang tidak sepasang) | `kelas-4/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
 | 4 | bahasa-inggris | `kelas-4/bahasa-inggris/buku-guru.pdf` (2021, 88 hlm.) | `kelas-4/bahasa-inggris/buku-siswa.pdf` (2021, 152 hlm.) | lihat kolom |
 | 4 | seni-musik | `kelas-4/seni-musik/buku-guru.pdf` (Edisi Revisi 2023, 272 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 4 | seni-rupa | `kelas-4/seni-rupa/buku-guru.pdf` (Edisi Revisi 2023, 192 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
