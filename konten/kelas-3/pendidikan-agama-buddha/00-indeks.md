@@ -12,3 +12,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Mengenal Pangeran Siddharta | `buddha-3-1` | `bab-01-mengenal-pangeran-siddharta/` | 1-30 / 20-48 | `buddha-1-5` | review-guru |
 | 2 | Mengenal Guru Agung Buddha Gotama | `buddha-3-2` | `bab-02-mengenal-guru-agung-buddha-gotama/` | 31-64 / 49-73 | `buddha-3-1` | review-guru |
+| 3 | Menghargai Identitas Masyarakat di Lingkungan Terdekat | `buddha-3-3` | `bab-03-menghargai-identitas-masyarakat/` | 65-80 / 74-89 | `buddha-2-2` | review-guru |
