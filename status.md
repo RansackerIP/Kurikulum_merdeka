@@ -137,3 +137,4 @@ Status:
 | 6 | seni-teater | 1 | Dasar-Dasar Pemeranan | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-01-dasar-dasar-pemeranan/` |
 | 6 | seni-teater | 2 | Menulis Lakon | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-02-menulis-lakon/` |
 | 6 | seni-teater | 3 | Mewujudkan Tokoh | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-03-mewujudkan-tokoh/` |
+| 6 | seni-teater | 4 | Pementasan | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-04-pementasan/` |
