@@ -1,0 +1,851 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-5-3",
+    "kelas": 5,
+    "mapel": "rupa",
+    "nomor": 3,
+    "judul": "Menggambar Objek dengan Proporsi dan Komposisi",
+    "konsep": "mengenali proporsi sebagai perbandingan ukuran dan komposisi yang seimbang, lalu menggambar objek dengan ukuran dan susunan yang selaras",
+    "tujuan": [
+      "Peserta didik dapat menemukan prinsip proporsi dan komposisi dalam sebuah karya seni atau objek di sekitar.",
+      "Peserta didik dapat membandingkan sebuah karya seni atau objek di lingkungan sekitar berdasarkan prinsip proporsi dan komposisi di dalamnya.",
+      "Peserta didik dapat menyimpulkan sebuah karya seni atau sebuah objek di sekitar berdasarkan prinsip proposi dan komposisinya.",
+      "Peserta didik dapat menggambar objek/benda dengan memperhatikan prinsip proporsi dan komposisi dengan kreativitasnya sendiri."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 93-110 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pendahuluan, Kegiatan 1-2, materi esensial, uji kompetensi portofolio, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = uji kompetensi, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "proporsi",
+      "arti": "Perbandingan ukuran: hubungan bagian satu dengan bagian lain atau dengan keseluruhannya."
+    },
+    {
+      "kata": "komposisi",
+      "arti": "Susunan dan penempatan unsur dalam karya supaya tertata dan seimbang."
+    },
+    {
+      "kata": "keseimbangan",
+      "arti": "Kesan seimbang karena bagian-bagian selaras dari sisi satu ke sisi lainnya."
+    },
+    {
+      "kata": "simetris",
+      "arti": "Susunan yang sisi kiri dan kanannya sama."
+    },
+    {
+      "kata": "asimetris",
+      "arti": "Susunan yang kedua sisinya berbeda, tetapi tetap terasa seimbang."
+    },
+    {
+      "kata": "keseimbangan optik",
+      "arti": "Keseimbangan yang dirasakan mata di antara bagian-bagian karya."
+    },
+    {
+      "kata": "harmonis",
+      "arti": "Selaras dan enak dilihat."
+    },
+    {
+      "kata": "mendominasi",
+      "arti": "Terlalu menonjol sehingga menutupi bagian lain."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "proporsi-ukuran-besar",
+      "anggapan": "Proporsi berarti menggambar sebesar mungkin.",
+      "pelurusan": "Proporsi adalah perbandingan ukuran antarbagian, bukan besar kecilnya kertas."
+    },
+    {
+      "id": "seimbang-harus-simetris",
+      "anggapan": "Gambar seimbang harus selalu simetris.",
+      "pelurusan": "Keseimbangan bisa simetris, bisa juga asimetris."
+    },
+    {
+      "id": "ada-rumus-pasti",
+      "anggapan": "Ada satu rumus pasti untuk ukuran yang benar dalam seni.",
+      "pelurusan": "Tidak ada rumus tetap. Seniman memakai pertimbangan pribadi supaya tampak selaras."
+    },
+    {
+      "id": "warna-tidak-berpengaruh",
+      "anggapan": "Warna tidak memengaruhi keseimbangan.",
+      "pelurusan": "Warna dan gelap terang bisa membuat satu bagian terasa lebih berat."
+    },
+    {
+      "id": "asal-penuh",
+      "anggapan": "Komposisi baik berarti kertas penuh benda.",
+      "pelurusan": "Komposisi baik berarti unsur tertata dan tidak ada yang mendominasi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "apa-itu-proporsi",
+      "judul": "Apa itu proporsi?",
+      "penjelasan": [
+        "Proporsi artinya perbandingan ukuran.",
+        "Proporsi adalah hubungan bagian satu dengan bagian lain atau dengan keseluruhannya.",
+        "Ukuran yang sesuai membuat benda tampak serasi.",
+        "Proporsi bertujuan menciptakan tatanan yang tertib dan harmonis.",
+        "Proporsi dipakai untuk menilai keteraturan bentuk atau desain."
+      ],
+      "contoh": [
+        "Batang dan daun pohon yang ukurannya serasi."
+      ],
+      "ideInteraksi": "Anak menggeser ukuran bagian sebuah benda sampai tampak serasi dengan keseluruhannya.",
+      "gambar": [
+        "Pohon dengan batang dan tajuk yang serasi."
+      ]
+    },
+    {
+      "id": "proporsi-di-sekitar",
+      "judul": "Menemukan proporsi di sekitar",
+      "penjelasan": [
+        "Amati benda dan karya di sekitarmu.",
+        "Lihat ukuran tiap bagian yang membentuknya.",
+        "Bandingkan ukuran bagian satu dengan bagian lain.",
+        "Pada benda yang indah, ukuran bagian-bagiannya selaras.",
+        "Unsur-unsurnya saling mengisi sehingga tampak indah."
+      ],
+      "contoh": [
+        "Pintu rumah yang tingginya sesuai dengan dinding.",
+        "Gelas yang ukurannya sesuai dengan meja."
+      ],
+      "ideInteraksi": "Anak membandingkan dua gambar benda yang sama dan memilih yang ukurannya lebih serasi.",
+      "gambar": [
+        "Suasana lingkungan dengan rumah, pohon, dan orang yang ukurannya serasi."
+      ]
+    },
+    {
+      "id": "apa-itu-komposisi",
+      "judul": "Apa itu komposisi?",
+      "penjelasan": [
+        "Komposisi berhubungan dengan susunan unsur dalam karya.",
+        "Unsur seni rupa ditempatkan dengan baik.",
+        "Penempatannya bisa simetris atau asimetris.",
+        "Simetris berarti sisi kiri dan kanan sama.",
+        "Asimetris berarti kedua sisi berbeda, tetapi tetap seimbang.",
+        "Tidak ada unsur yang terlalu mendominasi."
+      ],
+      "contoh": [
+        "Vas di tengah meja dengan dua bunga sama di kiri dan kanan."
+      ],
+      "ideInteraksi": "Anak menata benda di atas meja virtual secara simetris, lalu secara asimetris.",
+      "gambar": [
+        "Dua susunan benda di meja: simetris dan asimetris."
+      ]
+    },
+    {
+      "id": "keseimbangan",
+      "judul": "Menemukan keseimbangan",
+      "penjelasan": [
+        "Keseimbangan adalah titik tengah di antara bagian-bagian komposisi.",
+        "Keseimbangan ditemukan bila bagian-bagian selaras dari sisi satu ke sisi lainnya.",
+        "Seniman memakai ukuran yang tampak seimbang dan berhubungan.",
+        "Tidak ada rumus pasti untuk ukuran yang benar.",
+        "Seniman memakai pertimbangan pribadinya."
+      ],
+      "contoh": [
+        "Satu pohon besar di kiri diimbangi dua rumah kecil di kanan."
+      ],
+      "ideInteraksi": "Timbangan visual: anak menambah benda di sisi kiri atau kanan sampai gambar terasa seimbang.",
+      "gambar": [
+        "Timbangan dengan gambar benda di kedua sisinya."
+      ]
+    },
+    {
+      "id": "berat-visual",
+      "judul": "Yang membuat bagian terasa berat",
+      "penjelasan": [
+        "Keseimbangan ditentukan oleh beberapa hal.",
+        "Hal itu adalah penampilan, ukuran, proporsi, kualitas, dan arah bagian.",
+        "Warna dan gelap terang bisa membuat bagian tertentu terasa lebih berat.",
+        "Bagian yang berat perlu diimbangi bagian lain.",
+        "Keseimbangan ini dirasakan oleh mata, disebut keseimbangan optik."
+      ],
+      "contoh": [
+        "Kotak hitam kecil bisa mengimbangi kotak putih yang lebih besar."
+      ],
+      "ideInteraksi": "Anak mengubah warna satu benda menjadi gelap dan melihat timbangan visual bergeser.",
+      "gambar": [
+        "Sekumpulan benda dengan warna terang dan gelap."
+      ]
+    },
+    {
+      "id": "bandingkan-simpulkan",
+      "judul": "Membandingkan dan menyimpulkan",
+      "penjelasan": [
+        "Amati karya berupa gambar, foto, atau patung.",
+        "Bandingkan proporsi dan komposisi dua karya atau benda.",
+        "Tanyakan: apakah ukuran bagian-bagiannya selaras?",
+        "Tanyakan juga: apakah susunannya seimbang?",
+        "Simpulkan apakah karya itu punya proporsi dan keseimbangan yang baik.",
+        "Sampaikan pendapatmu dengan kosakata seni rupa."
+      ],
+      "contoh": [
+        "Gambar ini seimbang karena kiri dan kanannya sama-sama terisi."
+      ],
+      "ideInteraksi": "Anak menilai dua karya dengan dua tombol: proporsi selaras atau belum, susunan seimbang atau belum.",
+      "gambar": [
+        "Dua gambar pemandangan berdampingan untuk dibandingkan."
+      ]
+    },
+    {
+      "id": "menggambar-proporsi",
+      "judul": "Menggambar dengan proporsi",
+      "penjelasan": [
+        "Perhatikan perbandingan antarbagian objek yang digambar.",
+        "Ukur panjang, lebar, dan tinggi tiap bagian.",
+        "Pastikan hubungan antarbagian terlihat alami dan realistis.",
+        "Gambar bisa berupa objek yang dilihat atau gambar bebas.",
+        "Pakai alat mewarnai yang tersedia di sekitarmu."
+      ],
+      "contoh": [
+        "Mengukur tinggi botol dengan pensil sebelum menggambarnya."
+      ],
+      "ideInteraksi": "Anak mengukur bagian objek dengan pensil virtual, lalu menyalin ukurannya ke kertas.",
+      "gambar": [
+        "Anak menggambar sekumpulan benda di meja sambil mengukur dengan pensil."
+      ]
+    },
+    {
+      "id": "menggambar-komposisi",
+      "judul": "Menata gambar supaya seimbang",
+      "penjelasan": [
+        "Atur sebaran ruang, gelap terang, tekstur, dan warna.",
+        "Dengan begitu gambar terasa harmonis dan seimbang.",
+        "Tunjukkan gambarmu dan ceritakan isinya.",
+        "Diskusikan hasilnya dan saling menanggapi.",
+        "Simpan karya di portofolio dan perhatikan catatan guru."
+      ],
+      "contoh": [
+        "Aku menaruh pohon di kiri dan rumah di kanan supaya seimbang."
+      ],
+      "ideInteraksi": "Anak memindahkan benda di gambarnya sampai penanda keseimbangan berwarna hijau.",
+      "gambar": [
+        "Anak menunjukkan gambar pemandangan yang seimbang."
+      ]
+    }
+  ],
+  "ideGame": "Juru Tata Galeri: anak menata benda di dinding galeri virtual. Timbangan di atas dinding miring bila satu sisi terlalu berat. Anak mengubah ukuran, letak, atau warna benda sampai timbangan datar, lalu memeriksa apakah ukuran setiap benda sudah serasi.",
+  "rangkuman": [
+    "Proporsi adalah perbandingan ukuran antarbagian dan keseluruhannya.",
+    "Komposisi adalah susunan unsur yang tertata dan tidak saling mendominasi.",
+    "Keseimbangan bisa simetris atau asimetris.",
+    "Ukuran, arah, warna, dan gelap terang memengaruhi berat suatu bagian.",
+    "Saat menggambar, ukur bagian objek dan atur letaknya supaya seimbang."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menggambar benda di meja makan dan membandingkan ukurannya dengan benda aslinya.",
+      "belum-konsisten": "Tanyakan, \"Mana yang lebih besar, ini atau itu?\" Bantu anak mengukur dengan pensil.",
+      "perlu-didampingi": "Mulai dari menata dua atau tiga benda supaya seimbang. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Proporsi",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Arti proporsi",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti proporsi?",
+                "pilihan": [
+                  {
+                    "id": "banding",
+                    "label": "Perbandingan ukuran"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Campuran warna"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "Garis tepi benda"
+                  },
+                  {
+                    "id": "cahaya",
+                    "label": "Arah cahaya"
+                  }
+                ],
+                "kunci": "banding",
+                "petunjuk": "Proporsi berhubungan dengan ukuran.",
+                "alasan": "Proporsi dapat diartikan secara singkat sebagai perbandingan ukuran."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Proporsi adalah hubungan bagian satu dengan bagian lain atau dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "keseluruhan",
+                    "label": "Keseluruhannya"
+                  },
+                  {
+                    "id": "pembuat",
+                    "label": "Pembuatnya"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harganya"
+                  }
+                ],
+                "kunci": "keseluruhan",
+                "petunjuk": "Bagian selalu dibandingkan dengan yang lebih utuh.",
+                "alasan": "Proporsi adalah hubungan bagian satu dengan yang lainnya atau dengan keseluruhannya."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Proporsi yang serasi",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Gambar pohon mana yang proporsinya serasi?",
+                "pilihan": [
+                  {
+                    "id": "serasi",
+                    "label": "Pohon pertama",
+                    "gambar": "Pohon dengan batang dan tajuk yang ukurannya serasi"
+                  },
+                  {
+                    "id": "daun",
+                    "label": "Pohon kedua",
+                    "gambar": "Batang sangat kecil dengan daun raksasa"
+                  },
+                  {
+                    "id": "batang",
+                    "label": "Pohon ketiga",
+                    "gambar": "Batang sangat besar dengan daun sangat kecil"
+                  }
+                ],
+                "kunci": "serasi",
+                "petunjuk": "Bandingkan batang dengan daunnya.",
+                "alasan": "Ukuran batang dan tajuk yang selaras membuat pohon tampak serasi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Gambar rumah mana yang proporsinya serasi?",
+                "pilihan": [
+                  {
+                    "id": "wajar",
+                    "label": "Rumah pertama",
+                    "gambar": "Rumah dengan pintu dan jendela berukuran wajar"
+                  },
+                  {
+                    "id": "pintu",
+                    "label": "Rumah kedua",
+                    "gambar": "Rumah dengan pintu lebih tinggi dari atap"
+                  },
+                  {
+                    "id": "jendela",
+                    "label": "Rumah ketiga",
+                    "gambar": "Rumah dengan jendela lebih besar dari dinding"
+                  }
+                ],
+                "kunci": "wajar",
+                "petunjuk": "Pintu dan jendela adalah bagian dari rumah.",
+                "alasan": "Pintu dan jendela yang ukurannya sesuai dengan dinding membuat rumah tampak serasi."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Guna dan cara proporsi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa tujuan proporsi?",
+                "pilihan": [
+                  {
+                    "id": "tertib",
+                    "label": "Menciptakan tatanan tertib dan harmonis"
+                  },
+                  {
+                    "id": "ramai",
+                    "label": "Membuat gambar seramai mungkin"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Membuat gambar cepat selesai"
+                  }
+                ],
+                "kunci": "tertib",
+                "petunjuk": "Ingat kata tertib dan harmonis.",
+                "alasan": "Proporsi bertujuan menciptakan suatu tatanan yang tertib dan harmonis."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat menggambar, apa yang diukur supaya proporsinya sesuai?",
+                "pilihan": [
+                  {
+                    "id": "plt",
+                    "label": "Panjang, lebar, dan tinggi bagian"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Berat kertas gambar"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "Waktu menggambar"
+                  }
+                ],
+                "kunci": "plt",
+                "petunjuk": "Ukuran bagian objek yang dibandingkan.",
+                "alasan": "Proporsi dijaga dengan pengukuran panjang, lebar, dan tinggi antarbagian."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Komposisi dan keseimbangan",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Penempatan unsur",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Dalam komposisi yang baik, bagaimana unsur ditempatkan?",
+                "pilihan": [
+                  {
+                    "id": "tertata",
+                    "label": "Tertata, tidak ada yang mendominasi"
+                  },
+                  {
+                    "id": "tumpuk",
+                    "label": "Bertumpuk di satu sudut"
+                  },
+                  {
+                    "id": "acak",
+                    "label": "Sebanyak-banyaknya tanpa diatur"
+                  }
+                ],
+                "kunci": "tertata",
+                "petunjuk": "Komposisi berhubungan dengan susunan.",
+                "alasan": "Unsur ditempatkan dengan baik sehingga tidak ada yang mendominasi atau terasa tidak seimbang."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Unsur dalam komposisi bisa ditempatkan dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "sa",
+                    "label": "Simetris maupun asimetris"
+                  },
+                  {
+                    "id": "sudut",
+                    "label": "Hanya di sudut kertas"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Hanya di satu sisi"
+                  }
+                ],
+                "kunci": "sa",
+                "petunjuk": "Ada dua cara penempatan.",
+                "alasan": "Unsur dapat ditempatkan dengan baik, baik secara simetris maupun asimetris."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Simetris dan asimetris",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Susunan mana yang simetris?",
+                "pilihan": [
+                  {
+                    "id": "vas",
+                    "label": "Vas di tengah",
+                    "gambar": "Vas di tengah, satu bunga sama di kiri dan kanan"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Semua di kiri",
+                    "gambar": "Semua benda berkumpul di sisi kiri meja"
+                  },
+                  {
+                    "id": "pojok",
+                    "label": "Satu di pojok",
+                    "gambar": "Satu benda kecil di pojok meja"
+                  }
+                ],
+                "kunci": "vas",
+                "petunjuk": "Simetris berarti kiri dan kanan sama.",
+                "alasan": "Vas di tengah dengan bunga yang sama di kiri dan kanan membentuk susunan simetris."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Susunan mana yang asimetris tetapi tetap seimbang?",
+                "pilihan": [
+                  {
+                    "id": "imbang",
+                    "label": "Besar di kiri, dua kecil di kanan",
+                    "gambar": "Satu pot besar di kiri, dua pot kecil di kanan"
+                  },
+                  {
+                    "id": "tumpuk",
+                    "label": "Bertumpuk di kanan",
+                    "gambar": "Semua pot bertumpuk di sisi kanan"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Dua pot sama",
+                    "gambar": "Dua pot sama besar di kiri dan kanan"
+                  }
+                ],
+                "kunci": "imbang",
+                "petunjuk": "Asimetris berarti kedua sisi berbeda.",
+                "alasan": "Satu pot besar diimbangi dua pot kecil. Sisinya berbeda, tetapi tetap terasa seimbang."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Arti keseimbangan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Kapan keseimbangan dapat ditemukan dalam karya?",
+                "pilihan": [
+                  {
+                    "id": "selaras",
+                    "label": "Bila bagian selaras dari sisi ke sisi"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Bila hanya ada satu warna"
+                  },
+                  {
+                    "id": "penuh",
+                    "label": "Bila kertas penuh gambar"
+                  }
+                ],
+                "kunci": "selaras",
+                "petunjuk": "Bandingkan sisi satu dengan sisi lainnya.",
+                "alasan": "Keseimbangan ditemukan dengan adanya bagian-bagian yang selaras dari sisi satu ke sisi lainnya."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Adakah rumus pasti untuk ukuran yang benar dalam seni?",
+                "pilihan": [
+                  {
+                    "id": "tidak",
+                    "label": "Tidak, perlu pertimbangan pribadi"
+                  },
+                  {
+                    "id": "ada",
+                    "label": "Ada, semua seniman memakai satu rumus"
+                  },
+                  {
+                    "id": "kertas",
+                    "label": "Ada, tergantung ukuran kertas"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Seniman memakai perasaannya juga.",
+                "alasan": "Menurut buku, tidak ada rumus untuk menetapkan ukuran yang benar. Perlu pertimbangan pribadi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menganalisis karya",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Berat visual",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dapat membuat satu bagian gambar terasa lebih berat?",
+                "pilihan": [
+                  {
+                    "id": "gelap",
+                    "label": "Warna dan gelap terang"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Judul gambar"
+                  },
+                  {
+                    "id": "tanggal",
+                    "label": "Tanggal pembuatan"
+                  }
+                ],
+                "kunci": "gelap",
+                "petunjuk": "Mata merasakan berat dari tampilan.",
+                "alasan": "Warna dan gelap terang dapat membuat bagian tertentu terasa lebih berat."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menentukan keseimbangan karya?",
+                "pilihan": [
+                  {
+                    "id": "uka",
+                    "label": "Ukuran, proporsi, dan arah bagian"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga cat yang dipakai"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Nama pelukisnya"
+                  }
+                ],
+                "kunci": "uka",
+                "petunjuk": "Pilih yang berhubungan dengan bagian karya.",
+                "alasan": "Keseimbangan ditentukan oleh penampilan, ukuran, proporsi, kualitas, dan arah dari bagian-bagian karya."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memperbaiki gambar",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "cerita": "Rani menggambar meja dengan sebuah gelas di atasnya. Gelasnya lebih besar dari meja.",
+                "tanya": "Apa yang perlu diperbaiki pada gambar Rani?",
+                "pilihan": [
+                  {
+                    "id": "proporsi",
+                    "label": "Proporsi gelas dan meja"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna latar belakang"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Tanda tangan di pojok"
+                  }
+                ],
+                "kunci": "proporsi",
+                "petunjuk": "Bandingkan ukuran gelas dengan meja.",
+                "alasan": "Gelas yang lebih besar dari meja membuat perbandingan ukurannya tidak serasi."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "cerita": "Semua benda di gambar Doni berkumpul di pojok kanan. Sisi kiri kosong.",
+                "tanya": "Apa yang kurang pada gambar Doni?",
+                "pilihan": [
+                  {
+                    "id": "seimbang",
+                    "label": "Keseimbangan komposisi"
+                  },
+                  {
+                    "id": "proporsi",
+                    "label": "Ukuran kertas"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Judul gambar"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Lihat sisi kiri dan kanannya.",
+                "alasan": "Semua benda berkumpul di satu sisi, sehingga komposisinya terasa tidak seimbang."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Langkah menilai karya",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menyimpulkan proporsi dan komposisi karya.",
+                "butir": [
+                  "Amati objek atau karya",
+                  "Bandingkan ukuran tiap bagian",
+                  "Lihat penempatan unsurnya",
+                  "Simpulkan proporsi dan komposisinya"
+                ],
+                "petunjuk": "Amati dulu, simpulkan paling akhir.",
+                "alasan": "Amati, bandingkan ukuran, lihat penempatan, lalu simpulkan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membandingkan dua karya.",
+                "butir": [
+                  "Pilih dua karya yang akan dibandingkan",
+                  "Amati proporsi tiap karya",
+                  "Amati keseimbangan tiap karya",
+                  "Sampaikan pendapat dengan kosakata seni"
+                ],
+                "petunjuk": "Karya dipilih lebih dulu.",
+                "alasan": "Pilih karya, amati proporsi, amati keseimbangan, lalu sampaikan pendapat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Menggambar dengan proporsi dan komposisi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah menggambar",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menggambar objek dengan proporsi.",
+                "butir": [
+                  "Amati objek yang akan digambar",
+                  "Bandingkan panjang, lebar, dan tinggi bagiannya",
+                  "Buat sketsa sesuai perbandingan itu",
+                  "Atur letak dan warna supaya seimbang"
+                ],
+                "petunjuk": "Mengukur dilakukan sebelum membuat sketsa.",
+                "alasan": "Amati objek, bandingkan ukuran, buat sketsa, lalu atur letak dan warna."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan setelah gambar selesai.",
+                "butir": [
+                  "Tunjukkan hasil gambar",
+                  "Ceritakan isi gambar",
+                  "Diskusikan dan saling menanggapi",
+                  "Perbaiki sesuai catatan guru"
+                ],
+                "petunjuk": "Gambar ditunjukkan lebih dulu.",
+                "alasan": "Tunjukkan, ceritakan, diskusikan, lalu perbaiki sesuai catatan guru."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Supaya gambar harmonis",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Supaya gambar harmonis dan seimbang, apa yang diatur?",
+                "pilihan": [
+                  {
+                    "id": "sebaran",
+                    "label": "Sebaran ruang, nilai, tekstur, dan warna"
+                  },
+                  {
+                    "id": "tebal",
+                    "label": "Tebal tipis kertas"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "Lama waktu menggambar"
+                  }
+                ],
+                "kunci": "sebaran",
+                "petunjuk": "Pilih yang termasuk unsur seni rupa.",
+                "alasan": "Distribusi ruang, nilai, tekstur, dan warna perlu diperhatikan agar karya terasa harmonis dan seimbang."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Hubungan antarbagian dalam gambar sebaiknya terlihat bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "alami",
+                    "label": "Alami dan realistis"
+                  },
+                  {
+                    "id": "aneh",
+                    "label": "Aneh dan saling bertabrakan"
+                  },
+                  {
+                    "id": "acak",
+                    "label": "Acak tanpa aturan"
+                  }
+                ],
+                "kunci": "alami",
+                "petunjuk": "Bayangkan benda aslinya.",
+                "alasan": "Hubungan antarbagian objek sebaiknya terlihat alami dan realistis."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Istilah dan rubrik",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan aspek penilaian dengan pertanyaannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Proporsi",
+                    "kanan": "Apakah ukuran bagiannya sebanding?"
+                  },
+                  {
+                    "kiri": "Keseimbangan",
+                    "kanan": "Apakah kedua sisi terasa seimbang?"
+                  },
+                  {
+                    "kiri": "Komposisi",
+                    "kanan": "Apakah unsur tertata rapi?"
+                  }
+                ],
+                "petunjuk": "Proporsi berhubungan dengan ukuran.",
+                "alasan": "Proporsi memeriksa ukuran, keseimbangan memeriksa kedua sisi, komposisi memeriksa susunan unsur."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan istilah dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Proporsi",
+                    "kanan": "Perbandingan ukuran"
+                  },
+                  {
+                    "kiri": "Simetris",
+                    "kanan": "Sisi kiri dan kanan sama"
+                  },
+                  {
+                    "kiri": "Asimetris",
+                    "kanan": "Sisi berbeda tetapi tetap seimbang"
+                  }
+                ],
+                "petunjuk": "Simetris dan asimetris adalah dua cara penempatan.",
+                "alasan": "Proporsi adalah perbandingan ukuran. Simetris sisinya sama. Asimetris sisinya berbeda tetapi tetap seimbang."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
