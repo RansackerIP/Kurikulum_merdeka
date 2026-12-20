@@ -137,7 +137,7 @@ Status:
 | 2 | matematika | 1 | Ayo Membilang sampai dengan 50 | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-01-ayo-membilang-sampai-dengan-50/` |
 | 2 | matematika | 2 | Penjumlahan dan Pengurangan | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-02-penjumlahan-dan-pengurangan/` |
 | 2 | matematika | 3 | Bentuk di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-03-bentuk-di-sekitar-kita/` |
-| 2 | matematika | 4 | Posisi Benda dan Pola di Sekitar Kita | mentah | 2026-12-20 | – |
+| 2 | matematika | 4 | Posisi Benda dan Pola di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-2/matematika/bab-04-posisi-benda-dan-pola-di-sekitar-kita/` |
 | 2 | matematika | 5 | Pecahan | mentah | 2026-12-20 | – |
 | 2 | matematika | 6 | Pengukuran | mentah | 2026-12-20 | – |
 | 2 | matematika | 7 | Ayo Membilang sampai dengan 100 | mentah | 2026-12-20 | – |
