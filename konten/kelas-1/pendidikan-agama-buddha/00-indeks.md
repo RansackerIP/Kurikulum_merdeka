@@ -1,0 +1,13 @@
+# Pendidikan Agama Buddha dan Budi Pekerti Kelas 1 — Indeks Bab
+
+Fase: A
+Buku Guru: Buku Panduan Guru Pendidikan Agama Buddha dan Budi Pekerti untuk SD Kelas I, cetakan pertama 2021 (`sumber/kelas-1/pendidikan-agama-buddha/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Buddha dan Budi Pekerti untuk SD Kelas I, cetakan pertama 2021 (`sumber/kelas-1/pendidikan-agama-buddha/buku-siswa.pdf`)
+
+Urutan mengikuti buku: 9 bab, 31 pembelajaran. Subbab tiap bab = Pembelajaran di buku (Tabel 1.4 BG hlm. 18-19 menyebutnya "Topik Sub Bab"), diberi kode A, B, C, D urut di dalam bab. Tokoh buku: Wirya dan Karuna.
+Kode mapel: `buddha`. Kutipan kitab suci (Dhammapada, Jataka) dan salam ditulis persis seperti Buku Siswa dan wajib dicocokkan guru.
+Offset halaman PDF: Buku Guru = halaman cetak + 10; Buku Siswa = halaman cetak + 8.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Diriku | `buddha-1-1` | `bab-01-diriku/` | 1-22 / 31-52 | – | review-guru |
