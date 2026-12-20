@@ -16,7 +16,7 @@ Prasyarat dari kelas 3 dan 4 disimpulkan penyusun dari bagian "Konsep dan Ketera
 | 2 | Majulah Daerahku! | `bab-02-majulah-daerahku/` | ipas-3-5, ipas-5-1 | review-guru |
 | 3 | Harmoni dalam Ekosistem | `bab-03-harmoni-dalam-ekosistem/` | – | review-guru |
 | 4 | Air Sumber Kehidupan | `bab-04-air-sumber-kehidupan/` | ipas-3-8, ipas-4-3 | review-guru |
-| 5 | Daerahku yang Bersejarah | – | – | mentah |
+| 5 | Daerahku yang Bersejarah | `bab-05-daerahku-yang-bersejarah/` | ipas-3-2, ipas-4-5 | review-guru |
 | 6 | Perubahan pada Diriku | – | – | mentah |
 | 7 | Bermain dengan Cahaya | – | – | mentah |
 | 8 | Ramai karena Bunyi | – | – | mentah |
