@@ -142,3 +142,4 @@ Status:
 | 4 | pendidikan-agama-islam | 6 | Mari Mengaji dan Mengkaji Q.S. At-Tīn dan Hadis tentang Silaturahmi | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-06-mari-mengaji-dan-mengkaji-qs-at-tin/ |
 | 4 | pendidikan-agama-islam | 7 | Beriman Kepada Rasul-Rasul Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-07-beriman-kepada-rasul-rasul-allah/ |
 | 4 | pendidikan-agama-islam | 8 | Aku Anak Saleh | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-08-aku-anak-saleh/ |
+| 4 | pendidikan-agama-islam | 9 | Mengenal Salat Jumat, Duha dan Tahajud | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-09-mengenal-salat-jumat-duha-dan-tahajud/ |

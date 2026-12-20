@@ -17,3 +17,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 6 | Mari Mengaji dan Mengkaji Q.S. At-Tīn dan Hadis tentang Silaturahmi | `islam-4-6` | `bab-06-mari-mengaji-dan-mengkaji-qs-at-tin/` | 97-116 / 140-165 | `islam-4-1` | review-guru |
 | 7 | Beriman Kepada Rasul-Rasul Allah | `islam-4-7` | `bab-07-beriman-kepada-rasul-rasul-allah/` | 119-127 / 170-184 | `islam-1-5` `islam-3-7` | review-guru |
 | 8 | Aku Anak Saleh | `islam-4-8` | `bab-08-aku-anak-saleh/` | 131-148 / 190-208 | `islam-3-3` `islam-4-7` | review-guru |
+| 9 | Mengenal Salat Jumat, Duha dan Tahajud | `islam-4-9` | `bab-09-mengenal-salat-jumat-duha-dan-tahajud/` | 151-168 / 215-239 | `islam-2-4` `islam-3-9` `islam-4-5` | review-guru |
