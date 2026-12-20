@@ -137,3 +137,4 @@ Status:
 | 2 | pendidikan-agama-hindu | 1 | Tokoh-Tokoh Dharma dalam Mahabharata | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-hindu/bab-01-tokoh-tokoh-dharma-dalam-mahabharata/ |
 | 2 | pendidikan-agama-hindu | 2 | Hyang Widhi Wasa sebagai Sumber Hidup | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-hindu/bab-02-hyang-widhi-wasa-sebagai-sumber-hidup/ |
 | 2 | pendidikan-agama-hindu | 3 | Orang Suci Agama Hindu | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-hindu/bab-03-orang-suci-agama-hindu/ |
+| 2 | pendidikan-agama-hindu | 4 | Sarana Persembahyangan | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-hindu/bab-04-sarana-persembahyangan/ |
