@@ -17,3 +17,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 10; Buku Siswa = halaman cetak +
 | 5 | Hidup Penuh Syukur | `buddha-2-5` | `bab-05-hidup-penuh-syukur/` | 83-108 / 127-156 | `buddha-2-4` | review-guru |
 | 6 | Senang Melaksanakan Kewajiban | `buddha-2-6` | `bab-06-senang-melaksanakan-kewajiban/` | 109-132 / 157-184 | `buddha-2-1` | review-guru |
 | 7 | Saling Menghormati dan Menghargai | `buddha-2-7` | `bab-07-saling-menghormati-dan-menghargai/` | 133-150 / 185-204 | `buddha-2-2` `buddha-2-4` | review-guru |
+| 8 | Berani Berterima Kasih | `buddha-2-8` | `bab-08-berani-berterima-kasih/` | 151-170 / 205-224 | `buddha-2-3` | review-guru |

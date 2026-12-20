@@ -141,3 +141,4 @@ Status:
 | 2 | pendidikan-agama-buddha | 5 | Hidup Penuh Syukur | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-05-hidup-penuh-syukur/ |
 | 2 | pendidikan-agama-buddha | 6 | Senang Melaksanakan Kewajiban | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-06-senang-melaksanakan-kewajiban/ |
 | 2 | pendidikan-agama-buddha | 7 | Saling Menghormati dan Menghargai | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-07-saling-menghormati-dan-menghargai/ |
+| 2 | pendidikan-agama-buddha | 8 | Berani Berterima Kasih | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-buddha/bab-08-berani-berterima-kasih/ |
