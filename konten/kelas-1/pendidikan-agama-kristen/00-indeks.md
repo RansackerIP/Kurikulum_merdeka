@@ -20,3 +20,4 @@ Buku tidak memuat soal tertulis maupun kunci jawaban; soal disusun dari kegiatan
 | 7 | Aku Sayang Keluargaku | `kristen-1-7` | `bab-07-aku-sayang-keluargaku/` | 77-96 / 87-100 | `kristen-1-1` | review-guru |
 | 8 | Mengasihi Teman dan Guru | `kristen-1-8` | `bab-08-mengasihi-teman-dan-guru/` | 97-114 / 101-114 | `kristen-1-7` | review-guru |
 | 9 | Aku Rajin ke Sekolah Minggu | `kristen-1-9` | `bab-09-aku-rajin-ke-sekolah-minggu/` | 115-132 / 115-128 | `kristen-1-8` | review-guru |
+| 10 | Keragaman Suku dan Agama | `kristen-1-10` | `bab-10-keragaman-suku-dan-agama/` | 133-150 / 129-142 | `kristen-1-8` | review-guru |
