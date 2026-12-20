@@ -142,3 +142,4 @@ Status:
 | 5 | matematika | 6 | Sudut | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-06-sudut/` |
 | 5 | matematika | 7 | Membandingkan Ciri-Ciri Bangun Datar | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-07-membandingkan-ciri-ciri-bangun-datar/` |
 | 5 | matematika | 8 | Data | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-08-data/` |
+| 5 | matematika | 9 | Bilangan Cacah Sampai 1.000.000 | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-09-bilangan-cacah-sampai-1000000/` |
