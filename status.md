@@ -137,3 +137,4 @@ Status:
 | 4 | pendidikan-pancasila | 1 | Mengenal Lingkungan Sekitar | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-01-mengenal-lingkungan-sekitar/ |
 | 4 | pendidikan-pancasila | 2 | Aku Anak yang Disiplin | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-02-aku-anak-yang-disiplin/ |
 | 4 | pendidikan-pancasila | 3 | Kerja Sama di Lingkunganku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-03-kerja-sama-di-lingkunganku/ |
+| 4 | pendidikan-pancasila | 4 | Pancasila dalam Diriku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-04-pancasila-dalam-diriku/ |
