@@ -1,0 +1,1239 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-3-2",
+    "kelas": 3,
+    "mapel": "musik",
+    "nomor": 2,
+    "judul": "Karakteristik Alat Musik dan Bunyi",
+    "konsep": "ragam alat musik melodis dan ritmis, bahan, cara memainkan, bunyi, dan asalnya, serta membuat pola bunyi dengan anggota tubuh",
+    "tujuan": [
+      "Menyebutkan karakteristik ragam alat musik dan bunyi yang dihasilkannya.",
+      "Membuat bunyi menggunakan anggota tubuh."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas III (Edisi Revisi 2025) hlm. 45-110 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kartu alat musik hlm. 58-62, sumatif hlm. 96-98, kunci LKPD dan pedoman penskoran hlm. 100-102, LKPD hlm. 105-110). Subbab A-B = Kegiatan Pembelajaran 1-2 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "alat musik melodis",
+      "arti": "Alat musik yang memiliki nada dan bisa memainkan melodi."
+    },
+    {
+      "kata": "alat musik ritmis",
+      "arti": "Alat musik tanpa nada yang menjaga irama."
+    },
+    {
+      "kata": "alat musik tradisional",
+      "arti": "Alat musik yang berasal dari daerah, misalnya angklung."
+    },
+    {
+      "kata": "perkusi",
+      "arti": "Alat musik yang dipukul."
+    },
+    {
+      "kata": "metronom",
+      "arti": "Alat untuk mengatur tempo dan ketukan."
+    },
+    {
+      "kata": "birama",
+      "arti": "Kelompok ketukan yang berulang, misalnya 4/4, 3/4, 2/4."
+    },
+    {
+      "kata": "konduktor",
+      "arti": "Pemimpin pertunjukan musik."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bunyi-alat-tertukar",
+      "anggapan": "Bunyi satu alat musik sama dengan alat lain.",
+      "pelurusan": "Bahan dan cara memainkan membuat bunyi tiap alat berbeda."
+    },
+    {
+      "id": "gamelan-ritmis-saja",
+      "anggapan": "Gamelan hanya alat musik ritmis.",
+      "pelurusan": "Gamelan berisi alat musik melodis dan ritmis."
+    },
+    {
+      "id": "musik-hanya-alat",
+      "anggapan": "Bunyi musik hanya berasal dari alat musik.",
+      "pelurusan": "Anggota tubuh juga bisa membuat bunyi musik."
+    },
+    {
+      "id": "alat-basah-biarkan",
+      "anggapan": "Alat musik yang basah boleh dibiarkan saja.",
+      "pelurusan": "Keringkan dengan lap, lalu jemur supaya tidak cepat rusak."
+    }
+  ],
+  "materi": [
+    {
+      "id": "ragam-alat-musik",
+      "judul": "Ragam alat musik",
+      "penjelasan": [
+        "Alat musik ada banyak macamnya.",
+        "Ada alat musik tradisional, seperti angklung dan kecapi.",
+        "Alat musik tradisional berasal dari daerah di Indonesia.",
+        "Ada alat musik konvensional, seperti gitar dan biola.",
+        "Ada juga alat musik elektronik, seperti keyboard.",
+        "Setiap alat musik punya nama, bentuk, dan bunyi khas."
+      ],
+      "contoh": [
+        "Tradisional: angklung, calung, kolintang, saluang, talempong.",
+        "Konvensional: gitar, biola, harmonika, trompet, drum set."
+      ],
+      "ideInteraksi": "Kartu alat musik beredar di layar seperti di kelas. Anak membalik kartu, membaca nama dan jenisnya, lalu menekan kartu untuk mendengar bunyinya.",
+      "gambar": [
+        "Deretan kartu alat musik: akordeon, angklung, biola, calung, konga, gitar, kolintang, ukulele."
+      ]
+    },
+    {
+      "id": "melodis-ritmis",
+      "judul": "Alat musik melodis dan ritmis",
+      "penjelasan": [
+        "Alat musik melodis memiliki nada.",
+        "Alat musik melodis bisa memainkan melodi lagu.",
+        "Contohnya piano, pianika, gitar, biola, dan angklung.",
+        "Alat musik ritmis tidak memiliki nada.",
+        "Alat musik ritmis menjaga irama lagu.",
+        "Contohnya rebana, tifa, gendang, drum, dan marakas.",
+        "Gamelan berisi alat melodis dan alat ritmis."
+      ],
+      "contoh": [
+        "Pianika termasuk melodis karena memiliki nada.",
+        "Rebana termasuk ritmis karena menjaga irama."
+      ],
+      "ideInteraksi": "Dua keranjang: Melodis (bergambar not) dan Ritmis (bergambar ketukan). Anak menyeret alat musik ke keranjang yang tepat, lalu alat itu berbunyi.",
+      "gambar": [
+        "Keranjang Melodis berisi piano, gitar, biola, angklung.",
+        "Keranjang Ritmis berisi rebana, tifa, gendang, marakas."
+      ]
+    },
+    {
+      "id": "cara-memainkan",
+      "judul": "Cara memainkan alat musik",
+      "penjelasan": [
+        "Alat musik dimainkan dengan cara berbeda.",
+        "Ditiup: seruling, flute, saluang, dan trompet.",
+        "Pianika ditiup sambil tutsnya ditekan.",
+        "Dipetik: gitar, kecapi, harpa, dan siter.",
+        "Digesek: biola dan rebab.",
+        "Dipukul: drum, kendang, kolintang, dan calung.",
+        "Digoyang: angklung dan marakas."
+      ],
+      "contoh": [
+        "Drum dan kendang sama-sama dipukul.",
+        "Suling dan trompet sama-sama ditiup."
+      ],
+      "ideInteraksi": "Anak memilih gerakan tiup, petik, gesek, pukul, atau goyang untuk tiap alat. Bila tepat, tangan tokoh memainkan alat itu dan bunyinya terdengar.",
+      "gambar": [
+        "Lima ikon cara memainkan: tiup, petik, gesek, pukul, goyang."
+      ]
+    },
+    {
+      "id": "bunyi-dan-bahan",
+      "judul": "Bunyi dan bahan alat musik",
+      "penjelasan": [
+        "Bunyi alat musik bisa ditirukan dengan mulut.",
+        "Angklung berbunyi klung klung.",
+        "Rebana dan konga berbunyi dung tak.",
+        "Gitar dipetik berbunyi teng, semua senar berbunyi jreng.",
+        "Biola digesek berbunyi ngek ngek.",
+        "Bahan alat musik juga berbeda-beda.",
+        "Angklung dari bambu, gendang dari kayu dan kulit."
+      ],
+      "contoh": [
+        "Marakas berbunyi cik cik cik, kastanyet tak tak.",
+        "Gitar dan biola terbuat dari kayu dan senar."
+      ],
+      "ideInteraksi": "Kak Tata menirukan bunyi, misalnya klung klung. Anak memilih alat musik yang cocok dari tiga kartu, lalu mendengar bunyi aslinya.",
+      "gambar": [
+        "Angklung bambu, gendang kayu berkulit, gitar kayu bersenar."
+      ]
+    },
+    {
+      "id": "asal-dan-rawat",
+      "judul": "Asal alat musik dan cara merawatnya",
+      "penjelasan": [
+        "Banyak alat musik berasal dari daerah di Indonesia.",
+        "Angklung dan kecapi dari Jawa Barat.",
+        "Kolintang dari Minahasa, Sulawesi Utara.",
+        "Saluang dan talempong dari Sumatra Barat.",
+        "Sasando dari NTT, tifa dari Papua.",
+        "Alat dari kayu dan kulit bunyinya sember bila basah.",
+        "Alat yang basah dikeringkan dengan lap, lalu dijemur."
+      ],
+      "contoh": [
+        "Gitar dari Spanyol, biola dari Italia, ukulele dari Hawaii.",
+        "Ukulele kehujanan: lap sampai kering, jemur saat cerah."
+      ],
+      "ideInteraksi": "Peta Indonesia menyala. Anak menyeret alat musik tradisional ke daerah asalnya. Di akhir, anak menolong ukulele yang kehujanan dengan memilih lap kering.",
+      "gambar": [
+        "Peta Indonesia dengan angklung, kolintang, saluang, sasando, dan tifa di daerahnya.",
+        "Anak mengelap ukulele dan ketipung yang basah."
+      ]
+    },
+    {
+      "id": "nilai-not-tubuh",
+      "judul": "Bunyi tubuh dan ketukan",
+      "penjelasan": [
+        "Tubuh kita bisa menjadi alat musik.",
+        "Ada petikan jari, tepukan tangan, dan pukulan dada.",
+        "Ada pukulan paha, entakan kaki, dan simbal mulut.",
+        "Not penuh dibunyikan empat ketuk.",
+        "Not setengah dibunyikan dua ketuk.",
+        "Not seperempat dibunyikan satu ketuk.",
+        "Metronom membantu ketukan kita tetap rata."
+      ],
+      "contoh": [
+        "Petikan jari tik, pukulan dada deg, entakan kaki dug.",
+        "Bersiul seperti seruling, entak kaki seperti drum."
+      ],
+      "ideInteraksi": "Metronom berayun di layar. Anak memilih not penuh, setengah, atau seperempat, lalu mengetuk meja sesuai ketukan bersama tokoh.",
+      "gambar": [
+        "Anak membuat bunyi tubuh: petik jari, tepuk tangan, pukul dada, pukul paha, entak kaki.",
+        "Not penuh, not setengah, not seperempat dengan hitungan 1 2 3 4."
+      ]
+    },
+    {
+      "id": "pola-bunyi-tubuh",
+      "judul": "Membuat pola bunyi tubuh",
+      "penjelasan": [
+        "Gabungkan bunyi tubuh menjadi pola irama.",
+        "Pola empat ketuk: entak kaki, tepuk tangan dua kali.",
+        "Lalu pukul paha dan petik jari.",
+        "Pola tiga ketuk: entak kaki, tepuk tangan, pukul paha.",
+        "Pola dua ketuk: pukul dada, pukul paha.",
+        "Bunyi tubuh bisa mengiringi lagu.",
+        "Kelompok pentas dipimpin seorang konduktor."
+      ],
+      "contoh": [
+        "Lagu Apuse dan Burung Kakak Tua diiringi bunyi tubuh.",
+        "Pentas Kreativitas Bunyi Anggota Tubuhku."
+      ],
+      "ideInteraksi": "Jalur pola berisi kotak kosong. Anak mengisi kotak dengan ikon bunyi tubuh, lalu tokoh memainkan pola itu mengiringi lagu. Anak bisa merekam polanya sendiri.",
+      "gambar": [
+        "Jalur pola empat ketuk dengan ikon entak kaki, tepuk tangan, pukul paha, petik jari.",
+        "Kelompok anak pentas dengan ikat kepala dan selendang, dipimpin konduktor."
+      ]
+    }
+  ],
+  "ideGame": "Barisan Semut: tiga semut berbaris di depan papan soal. Tiap semut bergiliran berlari ke papan dan menjawab satu soal alat musik dalam 15 detik. Bila tepat, semut kembali bersorak memberi semangat dan semut berikutnya berangkat.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bercerita tentang alat musik kesukaannya dan cara memainkannya.",
+      "belum-konsisten": "Tunjukkan gambar alat musik, lalu tanyakan melodis atau ritmis dan cara memainkannya.",
+      "perlu-didampingi": "Bermain tepuk tangan dan entak kaki bersama tiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Alat musik melodis dan ritmis",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pilih alat melodis",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "rebana",
+                    "label": "Rebana"
+                  },
+                  {
+                    "id": "pianika",
+                    "label": "Pianika"
+                  },
+                  {
+                    "id": "marakas",
+                    "label": "Marakas"
+                  }
+                ],
+                "kunci": "pianika",
+                "petunjuk": "Alat melodis memiliki nada.",
+                "alasan": "Pianika memiliki nada, jadi melodis."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "tifa",
+                    "label": "Tifa"
+                  },
+                  {
+                    "id": "konga",
+                    "label": "Konga"
+                  },
+                  {
+                    "id": "biola",
+                    "label": "Biola"
+                  }
+                ],
+                "kunci": "biola",
+                "petunjuk": "Alat melodis bisa memainkan lagu.",
+                "alasan": "Biola memiliki nada, jadi melodis."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "angklung",
+                    "label": "Angklung"
+                  },
+                  {
+                    "id": "gendang",
+                    "label": "Gendang"
+                  },
+                  {
+                    "id": "drum",
+                    "label": "Drum"
+                  }
+                ],
+                "kunci": "angklung",
+                "petunjuk": "Angklung punya bambu bernada.",
+                "alasan": "Angklung adalah alat musik melodis."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pilih alat ritmis",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "gitar",
+                    "label": "Gitar"
+                  },
+                  {
+                    "id": "piano",
+                    "label": "Piano"
+                  },
+                  {
+                    "id": "tifa",
+                    "label": "Tifa"
+                  }
+                ],
+                "kunci": "tifa",
+                "petunjuk": "Alat ritmis menjaga irama.",
+                "alasan": "Tifa tidak bernada, jadi ritmis."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "marakas",
+                    "label": "Marakas"
+                  },
+                  {
+                    "id": "seruling",
+                    "label": "Seruling"
+                  },
+                  {
+                    "id": "trompet",
+                    "label": "Trompet"
+                  }
+                ],
+                "kunci": "marakas",
+                "petunjuk": "Alat ritmis tidak memiliki nada.",
+                "alasan": "Marakas adalah alat musik ritmis."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "biola",
+                    "label": "Biola"
+                  },
+                  {
+                    "id": "rebana",
+                    "label": "Rebana"
+                  },
+                  {
+                    "id": "kecapi",
+                    "label": "Kecapi"
+                  }
+                ],
+                "kunci": "rebana",
+                "petunjuk": "Alat ini dipukul dengan tangan.",
+                "alasan": "Rebana adalah alat musik ritmis."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Ciri melodis dan ritmis",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Sasando dari NTT termasuk alat musik melodis karena ...",
+                "pilihan": [
+                  {
+                    "id": "petik",
+                    "label": "dipetik senarnya"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "memiliki nada"
+                  },
+                  {
+                    "id": "bahan",
+                    "label": "dari kayu dan senar"
+                  }
+                ],
+                "kunci": "nada",
+                "petunjuk": "Melodis artinya punya nada.",
+                "alasan": "Sasando melodis karena memiliki nada."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pianika termasuk melodis karena ...",
+                "pilihan": [
+                  {
+                    "id": "tiup",
+                    "label": "ditiup"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "memiliki nada"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "warnanya bagus"
+                  }
+                ],
+                "kunci": "nada",
+                "petunjuk": "Coba mainkan do, re, mi.",
+                "alasan": "Pianika melodis karena memiliki nada."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa beda alat musik ritmis dan melodis?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Ritmis menjaga irama, melodis bernada"
+                  },
+                  {
+                    "id": "terbalik",
+                    "label": "Ritmis bernada, melodis menjaga irama"
+                  }
+                ],
+                "kunci": "benar",
+                "petunjuk": "Ingat rebana dan piano.",
+                "alasan": "Ritmis menjaga irama, melodis menghasilkan nada."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Gamelan hanya alat musik ritmis. Benarkah?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Ingat kartu gamelan.",
+                "alasan": "Gamelan berisi alat melodis dan ritmis."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Cara memainkan alat musik",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pasangkan alat dan caranya",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gitar",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Biola",
+                    "kanan": "Digesek"
+                  },
+                  {
+                    "kiri": "Angklung",
+                    "kanan": "Digoyang"
+                  },
+                  {
+                    "kiri": "Seruling",
+                    "kanan": "Ditiup"
+                  }
+                ],
+                "petunjuk": "Bayangkan tangan memainkannya.",
+                "alasan": "Gitar dipetik, biola digesek, angklung digoyang, seruling ditiup."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kecapi",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Rebab",
+                    "kanan": "Digesek"
+                  },
+                  {
+                    "kiri": "Kendang",
+                    "kanan": "Dipukul"
+                  },
+                  {
+                    "kiri": "Trompet",
+                    "kanan": "Ditiup"
+                  }
+                ],
+                "petunjuk": "Rebab dimainkan seperti biola.",
+                "alasan": "Kecapi dipetik, rebab digesek, kendang dipukul, trompet ditiup."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Harpa",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Marakas",
+                    "kanan": "Digoyang"
+                  },
+                  {
+                    "kiri": "Kolintang",
+                    "kanan": "Dipukul"
+                  }
+                ],
+                "petunjuk": "Marakas berisi butiran.",
+                "alasan": "Harpa dipetik, marakas digoyang, kolintang dipukul."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Cara yang sama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pianika berbunyi bila ...",
+                "pilihan": [
+                  {
+                    "id": "tiup-tekan",
+                    "label": "ditiup dan ditekan"
+                  },
+                  {
+                    "id": "petik",
+                    "label": "dipetik"
+                  },
+                  {
+                    "id": "gesek",
+                    "label": "digesek"
+                  }
+                ],
+                "kunci": "tiup-tekan",
+                "petunjuk": "Pianika punya selang tiup dan tuts.",
+                "alasan": "Pianika ditiup sambil tutsnya ditekan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Alat mana yang dimainkan sama seperti drum?",
+                "pilihan": [
+                  {
+                    "id": "kendang",
+                    "label": "Kendang"
+                  },
+                  {
+                    "id": "suling",
+                    "label": "Suling"
+                  },
+                  {
+                    "id": "gitar",
+                    "label": "Gitar"
+                  }
+                ],
+                "kunci": "kendang",
+                "petunjuk": "Drum dimainkan dengan dipukul.",
+                "alasan": "Drum dan kendang sama-sama dipukul."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Alat mana yang dimainkan sama seperti suling?",
+                "pilihan": [
+                  {
+                    "id": "drum",
+                    "label": "Drum"
+                  },
+                  {
+                    "id": "terompet",
+                    "label": "Terompet"
+                  },
+                  {
+                    "id": "kecapi",
+                    "label": "Kecapi"
+                  }
+                ],
+                "kunci": "terompet",
+                "petunjuk": "Suling dimainkan dengan ditiup.",
+                "alasan": "Suling dan terompet sama-sama ditiup."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Dipukul atau digesek",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Rebana berbunyi ketika ... tangan.",
+                "pilihan": [
+                  {
+                    "id": "pukul",
+                    "label": "dipukul"
+                  },
+                  {
+                    "id": "tiup",
+                    "label": "ditiup"
+                  },
+                  {
+                    "id": "gesek",
+                    "label": "digesek"
+                  }
+                ],
+                "kunci": "pukul",
+                "petunjuk": "Rebana dimainkan dengan telapak tangan.",
+                "alasan": "Rebana berbunyi ketika dipukul tangan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Kolintang dimainkan dengan cara ...",
+                "pilihan": [
+                  {
+                    "id": "gesek",
+                    "label": "digesek"
+                  },
+                  {
+                    "id": "pukul",
+                    "label": "dipukul"
+                  },
+                  {
+                    "id": "tekan",
+                    "label": "ditekan"
+                  }
+                ],
+                "kunci": "pukul",
+                "petunjuk": "Kolintang terbuat dari bilah kayu.",
+                "alasan": "Kolintang dimainkan dengan dipukul."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Tehyan dimainkan dengan cara ...",
+                "pilihan": [
+                  {
+                    "id": "gesek",
+                    "label": "digesek"
+                  },
+                  {
+                    "id": "pukul",
+                    "label": "dipukul"
+                  },
+                  {
+                    "id": "tekan",
+                    "label": "ditekan"
+                  }
+                ],
+                "kunci": "gesek",
+                "petunjuk": "Tehyan mirip rebab dan biola.",
+                "alasan": "Tehyan dimainkan dengan digesek."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Bunyi, bahan, dan asal",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pasangkan alat dan bunyinya",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan bunyinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Angklung",
+                    "kanan": "klung klung"
+                  },
+                  {
+                    "kiri": "Marakas",
+                    "kanan": "cik cik cik"
+                  },
+                  {
+                    "kiri": "Kastanyet",
+                    "kanan": "tak tak"
+                  }
+                ],
+                "petunjuk": "Tirukan bunyinya pelan-pelan.",
+                "alasan": "Angklung klung klung, marakas cik cik, kastanyet tak tak."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan bunyinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gitar",
+                    "kanan": "jreng"
+                  },
+                  {
+                    "kiri": "Rebana",
+                    "kanan": "dung tak"
+                  },
+                  {
+                    "kiri": "Gendang dangdut",
+                    "kanan": "dang dut"
+                  }
+                ],
+                "petunjuk": "Gitar dipetik semua senarnya.",
+                "alasan": "Gitar jreng, rebana dung tak, gendang dang dut."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan bunyinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Biola digesek",
+                    "kanan": "ngek ngek"
+                  },
+                  {
+                    "kiri": "Ukulele",
+                    "kanan": "crong crong"
+                  },
+                  {
+                    "kiri": "Trompet",
+                    "kanan": "tet tet"
+                  }
+                ],
+                "petunjuk": "Ukulele dipakai di musik keroncong.",
+                "alasan": "Biola ngek ngek, ukulele crong crong, trompet tet tet."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Bahan alat musik",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Angklung terbuat dari ...",
+                "pilihan": [
+                  {
+                    "id": "bambu",
+                    "label": "bambu"
+                  },
+                  {
+                    "id": "logam",
+                    "label": "logam"
+                  },
+                  {
+                    "id": "plastik",
+                    "label": "plastik"
+                  }
+                ],
+                "kunci": "bambu",
+                "petunjuk": "Angklung berupa tabung-tabung.",
+                "alasan": "Angklung terbuat dari bambu."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Gendang terbuat dari ...",
+                "pilihan": [
+                  {
+                    "id": "kayu-kulit",
+                    "label": "kayu dan kulit"
+                  },
+                  {
+                    "id": "bambu",
+                    "label": "bambu"
+                  },
+                  {
+                    "id": "besi",
+                    "label": "besi dan plastik"
+                  }
+                ],
+                "kunci": "kayu-kulit",
+                "petunjuk": "Bagian yang dipukul adalah kulit.",
+                "alasan": "Gendang terbuat dari kayu dan kulit."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Gitar terbuat dari ...",
+                "pilihan": [
+                  {
+                    "id": "kulit",
+                    "label": "kulit sapi"
+                  },
+                  {
+                    "id": "kayu-senar",
+                    "label": "kayu dan senar"
+                  },
+                  {
+                    "id": "bambu",
+                    "label": "bambu"
+                  }
+                ],
+                "kunci": "kayu-senar",
+                "petunjuk": "Gitar dipetik senarnya.",
+                "alasan": "Gitar terbuat dari kayu dan senar."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Asal alat musik",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Angklung berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "jabar",
+                    "label": "Jawa Barat"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  },
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  }
+                ],
+                "kunci": "jabar",
+                "petunjuk": "Angklung dari tanah Sunda.",
+                "alasan": "Angklung berasal dari Sunda, Jawa Barat."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Tifa berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "jabar",
+                    "label": "Jawa Barat"
+                  },
+                  {
+                    "id": "sumbar",
+                    "label": "Sumatra Barat"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  }
+                ],
+                "kunci": "papua",
+                "petunjuk": "Tifa sejenis gendang dari timur Indonesia.",
+                "alasan": "Tifa berasal dari Papua."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kolintang berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "sulut",
+                    "label": "Sulawesi Utara"
+                  },
+                  {
+                    "id": "jateng",
+                    "label": "Jawa Tengah"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  }
+                ],
+                "kunci": "sulut",
+                "petunjuk": "Kolintang dari Minahasa.",
+                "alasan": "Kolintang berasal dari Minahasa, Sulawesi Utara."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "tanya": "Sasando berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "ntt",
+                    "label": "Nusa Tenggara Timur"
+                  },
+                  {
+                    "id": "sumbar",
+                    "label": "Sumatra Barat"
+                  },
+                  {
+                    "id": "jabar",
+                    "label": "Jawa Barat"
+                  }
+                ],
+                "kunci": "ntt",
+                "petunjuk": "Sasando dipetik dari Pulau Rote.",
+                "alasan": "Sasando berasal dari Nusa Tenggara Timur."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Merawat alat musik",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Gendang terkena air hujan. Bunyinya menjadi ...",
+                "pilihan": [
+                  {
+                    "id": "sember",
+                    "label": "sember"
+                  },
+                  {
+                    "id": "merdu",
+                    "label": "lebih merdu"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "lebih tinggi"
+                  }
+                ],
+                "kunci": "sember",
+                "petunjuk": "Kulit gendang menjadi lembap.",
+                "alasan": "Gendang yang basah bunyinya sember."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Bunyi gendang basah sember karena terbuat dari ...",
+                "pilihan": [
+                  {
+                    "id": "bambu-kulit",
+                    "label": "bambu dan kulit"
+                  },
+                  {
+                    "id": "besi",
+                    "label": "besi dan plastik"
+                  },
+                  {
+                    "id": "kayu-kulit",
+                    "label": "kayu dan kulit"
+                  }
+                ],
+                "kunci": "kayu-kulit",
+                "petunjuk": "Ingat bahan gendang.",
+                "alasan": "Gendang dari kayu dan kulit, jadi sember bila basah."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Ukulele Zahid kehujanan. Apa yang dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "lap",
+                    "label": "Keringkan dengan lap"
+                  },
+                  {
+                    "id": "biar",
+                    "label": "Biarkan basah"
+                  },
+                  {
+                    "id": "rendam",
+                    "label": "Rendam di ember"
+                  }
+                ],
+                "kunci": "lap",
+                "petunjuk": "Alat musik perlu dijaga supaya awet.",
+                "alasan": "Keringkan dengan lap, lalu jemur saat cerah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Bunyi anggota tubuh",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Nilai ketukan not",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "angka",
+                "tanya": "Not penuh dibunyikan berapa ketuk?",
+                "satuan": "ketuk",
+                "kunci": 4,
+                "petunjuk": "Pukul meja hanya di hitungan 1.",
+                "alasan": "Not penuh bernilai 4 ketuk."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "angka",
+                "tanya": "Not setengah dibunyikan berapa ketuk?",
+                "satuan": "ketuk",
+                "kunci": 2,
+                "petunjuk": "Pukul di hitungan 1 dan 3.",
+                "alasan": "Not setengah bernilai 2 ketuk."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "angka",
+                "tanya": "Not seperempat dibunyikan berapa ketuk?",
+                "satuan": "ketuk",
+                "kunci": 1,
+                "petunjuk": "Pukul di setiap hitungan.",
+                "alasan": "Not seperempat bernilai 1 ketuk."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Sumber bunyi tubuh",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Bunyi dug dibuat dengan ...",
+                "pilihan": [
+                  {
+                    "id": "entak",
+                    "label": "entakan kaki"
+                  },
+                  {
+                    "id": "jari",
+                    "label": "petikan jari"
+                  },
+                  {
+                    "id": "dada",
+                    "label": "pukulan dada"
+                  }
+                ],
+                "kunci": "entak",
+                "petunjuk": "Bunyinya rendah dari lantai.",
+                "alasan": "Bunyi dug dari entakan kaki."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Bunyi deg dibuat dengan ...",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "entakan kaki"
+                  },
+                  {
+                    "id": "dada",
+                    "label": "pukulan dada"
+                  },
+                  {
+                    "id": "jari",
+                    "label": "petikan jari"
+                  }
+                ],
+                "kunci": "dada",
+                "petunjuk": "Tangan memukul dada pelan.",
+                "alasan": "Bunyi deg dari pukulan dada."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Bunyi tik dibuat dengan ...",
+                "pilihan": [
+                  {
+                    "id": "jari",
+                    "label": "petikan jari"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "entakan kaki"
+                  },
+                  {
+                    "id": "dada",
+                    "label": "pukulan dada"
+                  }
+                ],
+                "kunci": "jari",
+                "petunjuk": "Bunyinya kecil dan pendek.",
+                "alasan": "Bunyi tik dari petikan jari."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Susun pola bunyi tubuh",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun pola birama 4/4 sesuai contoh guru.",
+                "butir": [
+                  "Entakan kaki",
+                  "Tepukan tangan",
+                  "Pukulan paha",
+                  "Petikan jari"
+                ],
+                "petunjuk": "Mulai dari kaki.",
+                "alasan": "Polanya entakan kaki, tepukan tangan, pukulan paha, petikan jari."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun pola birama 3/4 sesuai contoh guru.",
+                "butir": [
+                  "Entakan kaki",
+                  "Tepukan tangan",
+                  "Pukulan paha"
+                ],
+                "petunjuk": "Pola ini dug, tak, prak.",
+                "alasan": "Polanya entakan kaki, tepukan tangan, pukulan paha."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan bunyi tubuh sesuai latihan guru.",
+                "butir": [
+                  "Petikan jari",
+                  "Tepukan tangan",
+                  "Pukulan dada",
+                  "Pukulan paha",
+                  "Entakan kaki"
+                ],
+                "petunjuk": "Mulai dari jari, berakhir di kaki.",
+                "alasan": "Urutannya jari, tangan, dada, paha, lalu kaki."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Tubuh sebagai alat musik",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Bersiul bisa menghasilkan ...",
+                "pilihan": [
+                  {
+                    "id": "melodi",
+                    "label": "melodi sederhana"
+                  },
+                  {
+                    "id": "drum",
+                    "label": "bunyi drum"
+                  }
+                ],
+                "kunci": "melodi",
+                "petunjuk": "Siulan bisa naik turun nadanya.",
+                "alasan": "Siulan menghasilkan melodi seperti seruling."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Tepuk tangan dan entak kaki mirip bunyi ...",
+                "pilihan": [
+                  {
+                    "id": "drum",
+                    "label": "drum set"
+                  },
+                  {
+                    "id": "seruling",
+                    "label": "seruling"
+                  },
+                  {
+                    "id": "biola",
+                    "label": "biola"
+                  }
+                ],
+                "kunci": "drum",
+                "petunjuk": "Bunyinya untuk irama.",
+                "alasan": "Tepuk tangan dan entak kaki mirip irama drum set."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Pemimpin pentas bunyi tubuh disebut ...",
+                "pilihan": [
+                  {
+                    "id": "konduktor",
+                    "label": "konduktor"
+                  },
+                  {
+                    "id": "penyanyi",
+                    "label": "penyanyi"
+                  },
+                  {
+                    "id": "penonton",
+                    "label": "penonton"
+                  }
+                ],
+                "kunci": "konduktor",
+                "petunjuk": "Ia memberi aba-aba kepada kelompok.",
+                "alasan": "Pemimpin pertunjukan disebut konduktor."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Alat musik melodis memiliki nada, alat ritmis menjaga irama.",
+    "Alat musik dipetik, ditiup, digesek, dipukul, atau digoyang.",
+    "Tiap alat musik punya bunyi, bahan, dan asal yang khas.",
+    "Alat dari kayu dan kulit bunyinya sember bila basah.",
+    "Tubuh kita bisa membuat pola bunyi untuk mengiringi lagu."
+  ]
+}

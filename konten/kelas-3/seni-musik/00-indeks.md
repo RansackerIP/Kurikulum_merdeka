@@ -9,6 +9,6 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Nada, Bunyi dan Irama | `musik-3-1` | `bab-01-nada-bunyi-dan-irama/` | 17-44 | Mengalami; Merefleksikan | `musik-2-1`, `musik-2-4` | review-guru |
-| 2 | Karakteristik Alat Musik dan Bunyi | `musik-3-2` | `bab-02-karakteristik-alat-musik-dan-bunyi/` | 45-110 | Berpikir dan Bekerja Artistik; Menciptakan | `musik-3-1` | mentah |
+| 2 | Karakteristik Alat Musik dan Bunyi | `musik-3-2` | `bab-02-karakteristik-alat-musik-dan-bunyi/` | 45-110 | Berpikir dan Bekerja Artistik; Menciptakan | `musik-3-1` | review-guru |
 | 3 | Bermusik | `musik-3-3` | `bab-03-bermusik/` | 111-136 | Berpikir dan Bekerja Artistik; Menciptakan | `musik-3-1`, `musik-3-2` | mentah |
 | 4 | Aku Suka Musik | `musik-3-4` | `bab-04-aku-suka-musik/` | 137-190 | Berdampak; Merefleksikan | `musik-3-1`, `musik-3-2`, `musik-3-3` | mentah |
