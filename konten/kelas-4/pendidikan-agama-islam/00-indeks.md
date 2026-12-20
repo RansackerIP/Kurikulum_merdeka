@@ -18,3 +18,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 7 | Beriman Kepada Rasul-Rasul Allah | `islam-4-7` | `bab-07-beriman-kepada-rasul-rasul-allah/` | 119-127 / 170-184 | `islam-1-5` `islam-3-7` | review-guru |
 | 8 | Aku Anak Saleh | `islam-4-8` | `bab-08-aku-anak-saleh/` | 131-148 / 190-208 | `islam-3-3` `islam-4-7` | review-guru |
 | 9 | Mengenal Salat Jumat, Duha dan Tahajud | `islam-4-9` | `bab-09-mengenal-salat-jumat-duha-dan-tahajud/` | 151-168 / 215-239 | `islam-2-4` `islam-3-9` `islam-4-5` | review-guru |
+| 10 | Kisah Nabi Muhammad saw. Membangun Kota Madinah | `islam-4-10` | `bab-10-kisah-nabi-muhammad-saw-membangun-kota-madinah/` | 171-183 / 245-265 | `islam-4-5` | review-guru |

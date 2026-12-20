@@ -143,3 +143,4 @@ Status:
 | 4 | pendidikan-agama-islam | 7 | Beriman Kepada Rasul-Rasul Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-07-beriman-kepada-rasul-rasul-allah/ |
 | 4 | pendidikan-agama-islam | 8 | Aku Anak Saleh | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-08-aku-anak-saleh/ |
 | 4 | pendidikan-agama-islam | 9 | Mengenal Salat Jumat, Duha dan Tahajud | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-09-mengenal-salat-jumat-duha-dan-tahajud/ |
+| 4 | pendidikan-agama-islam | 10 | Kisah Nabi Muhammad saw. Membangun Kota Madinah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-10-kisah-nabi-muhammad-saw-membangun-kota-madinah/ |
