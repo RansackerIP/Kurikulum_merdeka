@@ -140,3 +140,4 @@ Status:
 | 1 | pendidikan-agama-buddha | 4 | Menghargai Sesama | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-04-menghargai-sesama/ |
 | 1 | pendidikan-agama-buddha | 5 | Identitas Agama Buddha | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-05-identitas-agama-buddha/ |
 | 1 | pendidikan-agama-buddha | 6 | Kita adalah Saudara | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-06-kita-adalah-saudara/ |
+| 1 | pendidikan-agama-buddha | 7 | Bersikap Sopan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-07-bersikap-sopan/ |

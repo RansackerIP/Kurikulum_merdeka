@@ -16,3 +16,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 10; Buku Siswa = halaman cetak +
 | 4 | Menghargai Sesama | `buddha-1-4` | `bab-04-menghargai-sesama/` | 75-96 / 85-102 | `buddha-1-2` | review-guru |
 | 5 | Identitas Agama Buddha | `buddha-1-5` | `bab-05-identitas-agama-buddha/` | 97-114 / 103-118 | `buddha-1-1` | review-guru |
 | 6 | Kita adalah Saudara | `buddha-1-6` | `bab-06-kita-adalah-saudara/` | 115-142 / 119-138 | `buddha-1-2` `buddha-1-4` | review-guru |
+| 7 | Bersikap Sopan | `buddha-1-7` | `bab-07-bersikap-sopan/` | 143-166 / 139-158 | `buddha-1-4` `buddha-1-5` | review-guru |
