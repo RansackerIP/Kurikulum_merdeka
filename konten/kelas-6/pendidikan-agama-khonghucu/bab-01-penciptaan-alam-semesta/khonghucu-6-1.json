@@ -1,0 +1,936 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "khonghucu-6-1",
+    "kelas": 6,
+    "mapel": "khonghucu",
+    "nomor": 1,
+    "judul": "Penciptaan Alam Semesta",
+    "konsep": "Tian menciptakan alam semesta melalui hukum Yin Yang, empat sifat Tian (Yuan, Heng, Li, Zhen), dan Lima Unsur (Wuxing) yang saling menghidupi dan membatasi, serta sembahyang Zhongyang, Jingheping, dan Zhongqiu",
+    "tujuan": [
+      "Menghayati dan mengimani hukum Yin Yang dalam semua ciptaan Tian di dunia.",
+      "Menggunakan panca indra, pikiran dan hati untuk merasakan aneka ciptaan Tian.",
+      "Menghayati dan mengimani sifat-sifat Tian yang Yuan, Heng, Li, Zhen.",
+      "Mengintegrasikan sifat-sifat Tian melalui fenomena kehidupan sehari-hari.",
+      "Menghayati dan mengimani lima unsur sebagai ciptaan Tian.",
+      "Menguraikan karakteristik dari lima unsur dan hubungan antar unsur.",
+      "Menghayati keberadaan Tian dan leluhur saat bersembahyang.",
+      "Menyanyi dan menghayati lagu rohani \"Huang Tian Besertaku\".",
+      "Menulis dan melafal 无极, 太极, 两仪, 阴阳 secara benar.",
+      "Menguraikan proses terbentuknya hukum Yin Yang berdasarkan ayat dari kitab Yijing.",
+      "Menguraikan karakteristik dari hukum Yin Yang.",
+      "Menjelaskan hukum Yin Yang sebagai dasar penciptaan alam semesta.",
+      "Mengkategorikan aneka ciptaan Tian ke dalam unsur Yin dan Yang.",
+      "Menjelaskan makna lambang Liangyi.",
+      "Memahami pentingnya keharmonisan hukum Yin Yang dalam kehidupan.",
+      "Menjelaskan makna dari sembahyang kepada Tian dan leluhur.",
+      "Menghayati tujuan bersembahyang berdasarkan ayat dari kitab Liji.",
+      "Mengintegrasikan sifat-sifat Tian yang Yuan, Heng, Li, Zhen melalui fenomena kehidupan sehari-hari.",
+      "Menyanyi dan menghayati lagu rohani \"Ke Hadirat Tian\".",
+      "Mempraktikkan cara membersihkan perlengkapan sembahyang dengan baik dan benar.",
+      "Menulis dan melafal 元, 亨, 利, 贞 secara benar.",
+      "Menguraikan sifat-sifat Tian yang Yuan, Heng, Li, Zhen berdasarkan kitab Yijing.",
+      "Mengintegrasikan sifat-sifat Tian yang Yuan, Heng, Li, Zhen melalui fenomena dalam kehidupan sehari-hari.",
+      "Membuktikan penciptaan alam semesta adalah karena sifat-sifat Tian yang Yuan, Heng, Li, Zhen.",
+      "Menjelaskan makna bersembahyang kepada arwah umum.",
+      "Mendukung pentingnya bersembahyang kepada arwah.",
+      "Menjelaskan tujuan bersembahyang yang benar berdasarkan kitab Liji.",
+      "Menghayati dan mengimani Lima Unsur sebagai ciptaan Tian.",
+      "Menghayati makna sembahyang Zhongqiu.",
+      "Mengelompokkan benda-benda di sekitarnya di lingkungan sekolah ke dalam Lima Unsur.",
+      "Menulis dan melafal 五行, 水, 火, 木, 金, 土 secara benar.",
+      "Menyanyi dan menghayati lagu rohani \"Api dan Air\".",
+      "Menyimpulkan materi Lima Unsur.",
+      "Menguraikan karakteristik dari Lima Unsur (Api, Tanah, Logam, Air, Kayu) berdasarkan kitab Shujing.",
+      "Menguraikan hubungan antara Lima Unsur yang saling menghidupi dan membatasi.",
+      "Menjelaskan makna sembahyang Zhongqiu."
+    ],
+    "sumber": "Buku Panduan Guru Pendidikan Agama Khonghucu dan Budi Pekerti SD Kelas VI (2022) hlm. 47-74; Buku Siswa hlm. 1-34",
+    "catatan": "Pelajaran 1 buku (semester 1). Subbab A-C sesuai buku. Tokoh: Wenshi Hadi, Zhenhui, Yongki, Rongxin, Melissa. Buku tidak memuat soal pilihan berkunci; soal disusun dari isi Buku Siswa dan Instrumen/Soal Buku Guru. Pembagian bagian materi, rangkuman, konsep, ideInteraksi, ideGame, saran adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "Yin Yang",
+      "arti": "Dua prinsip ciptaan Tian: Yin bersifat negatif, Yang bersifat positif."
+    },
+    {
+      "kata": "Liangyi",
+      "arti": "Lambang Yin Yang berwarna hitam dan putih yang terbagi rata."
+    },
+    {
+      "kata": "Wuji dan Taiji",
+      "arti": "Wuji artinya Maha Tiada. Taiji artinya Maha Ada."
+    },
+    {
+      "kata": "Yuan, Heng, Li, Zhen",
+      "arti": "Empat sifat Tian menurut Kitab Yijing."
+    },
+    {
+      "kata": "Wuxing",
+      "arti": "Lima unsur: api, tanah, logam, air, dan kayu."
+    },
+    {
+      "kata": "Jingheping",
+      "arti": "Sembahyang untuk segenap arwah yang telah mendahului."
+    },
+    {
+      "kata": "Zhongqiu",
+      "arti": "Sembahyang syukur tanggal 15 bulan ke-8 Kongzili dengan kue bulan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "yin-yang-terpisah",
+      "anggapan": "Yin dan Yang adalah dua hal yang terpisah dan saling bermusuhan.",
+      "pelurusan": "Yin Yang adalah satu kesatuan. Dalam Yang ada sedikit Yin, dalam Yin ada sedikit Yang."
+    },
+    {
+      "id": "sembahyang-meminta",
+      "anggapan": "Sembahyang hanya untuk meminta-minta kepada Tian.",
+      "pelurusan": "Menurut Kitab Liji, sembahyang bukan hanya untuk meminta-minta dan tidak dinilai dari banyaknya sajian."
+    },
+    {
+      "id": "unsur-tak-berhubungan",
+      "anggapan": "Lima unsur berdiri sendiri-sendiri.",
+      "pelurusan": "Lima unsur saling menghidupi dan saling membatasi agar tetap seimbang."
+    },
+    {
+      "id": "tian-tak-tahu",
+      "anggapan": "Perbuatan yang tidak dilihat orang tidak diketahui siapa pun.",
+      "pelurusan": "Tian bersifat Heng, Maha Menembusi. Semua perilaku kita diketahui Tian."
+    }
+  ],
+  "materi": [
+    {
+      "id": "tian-pencipta",
+      "judul": "Tian menciptakan melalui Yin Yang",
+      "penjelasan": [
+        "Agama Khonghucu mengajarkan bahwa alam semesta dan isinya diciptakan oleh Tian.",
+        "Kisah penciptaan ini dijelaskan di Kitab Yijing.",
+        "Mula-mula tidak ada apa pun, disebut Wuji atau Maha Tiada.",
+        "Lalu ada Taiji atau Maha Ada.",
+        "Dari Taiji muncul Liangyi, yaitu dua prinsip Yin dan Yang.",
+        "Yin Yang menjadi dasar terciptanya tanaman, hewan, manusia, dan benda lain.",
+        "Semua ciptaan Tian mengandung prinsip Yin Yang yang abadi."
+      ],
+      "contoh": [
+        "Matahari di pagi hari melambangkan Yang.",
+        "Bulan di malam hari melambangkan Yin.",
+        "Dalam matematika, tanda negatif bersifat Yin dan tanda positif bersifat Yang."
+      ],
+      "ideInteraksi": "Anak menyentuh bagan dari atas ke bawah: Tian, Wuji, Taiji, Liangyi. Tiap kotak terbuka dan menunjukkan artinya.",
+      "gambar": [
+        "Bagan penciptaan: Tian, Wuji, Taiji, Liangyi Yin Yang.",
+        "Wenshi Hadi menjelaskan kepada Zhenhui dan teman-teman."
+      ]
+    },
+    {
+      "id": "pasangan-yin-yang",
+      "judul": "Pasangan Yin dan Yang",
+      "penjelasan": [
+        "Hukum Yin Yang dilambangkan dengan gambar Liangyi.",
+        "Warna hitam melambangkan Yin dan warna putih melambangkan Yang.",
+        "Kedua warna terbagi rata menjadi dua bagian.",
+        "Di bagian putih ada titik hitam: dalam Yang ada sedikit Yin.",
+        "Di bagian hitam ada titik putih: dalam Yin ada sedikit Yang.",
+        "Yin dan Yang adalah satu kesatuan yang tak terpisahkan."
+      ],
+      "contoh": [
+        "Bulan (Yin) dan matahari (Yang).",
+        "Malam (Yin) dan pagi (Yang).",
+        "Dingin (Yin) dan panas (Yang).",
+        "Bawah (Yin) dan atas (Yang).",
+        "Lembut (Yin) dan keras (Yang)."
+      ],
+      "ideInteraksi": "Anak membalik Kartu Pasangan Yin Yang dan menyeret tiap separuh kartu ke sisi Yin atau Yang.",
+      "gambar": [
+        "Lambang Liangyi hitam putih dengan dua titik.",
+        "Kartu Pasangan Yin Yang bergambar bulan dan matahari."
+      ]
+    },
+    {
+      "id": "harmoni-yin-yang",
+      "judul": "Menjaga keharmonisan Yin Yang",
+      "penjelasan": [
+        "Yin Yang selalu bergerak dinamis mengikuti pola yang ditetapkan Tian.",
+        "Pagi, siang, sore, dan malam datang bergantian setiap hari.",
+        "Musim hujan dan musim kemarau juga datang bergantian.",
+        "Dalam pengobatan tradisional Tiongkok, tubuh manusia terdiri dari unsur Yin dan Yang.",
+        "Makanan yang pedas dan manis bersifat Yang, yang pahit dan asin bersifat Yin.",
+        "Menebang pohon sembarangan menyebabkan pemanasan global dan merusak keharmonisan Yin Yang.",
+        "Umat Khonghucu wajib menjaga kelestarian lingkungan dan kesehatan tubuh."
+      ],
+      "contoh": [
+        "Makan dan minum seimbang agar tubuh sehat.",
+        "Tidak menebang pohon sembarangan.",
+        "Sembahyang leluhur (Zhongyang) tanggal 15 bulan ke-7 Kongzili sebagai wujud laku bakti."
+      ],
+      "ideInteraksi": "Anak menggeser timbangan Yin Yang: memilih makanan atau kegiatan sampai kedua sisi seimbang.",
+      "gambar": [
+        "Hutan gundul dan bumi yang memanas.",
+        "Keluarga Zhenhui sembahyang kepada leluhur."
+      ]
+    },
+    {
+      "id": "sifat-sifat-tian",
+      "judul": "Empat sifat Tian",
+      "penjelasan": [
+        "Tian tidak dapat dilihat dengan mata dan tidak dapat didengar dengan telinga.",
+        "Namun kita meyakini bahwa setiap wujud adalah ciptaan-Nya.",
+        "Sifat-sifat Tian dapat diketahui dari Kitab Yijing.",
+        "Yuan artinya Maha Esa, Maha Besar, Maha Sempurna, Maha Awal; sifatnya khalik.",
+        "Heng artinya Maha Meliputi, Maha Menembusi, Maha Menjalin; sifatnya akbar.",
+        "Li artinya Maha Pemberkah, Maha Pengasih; sifatnya rahmat.",
+        "Zhen artinya Maha Bijak, Maha Abadi Hukum-Nya; sifatnya kekal."
+      ],
+      "contoh": [
+        "Karena Heng, semua perilaku kita diketahui Tian.",
+        "Karena Li, kita diberkahi makanan, minuman, dan udara.",
+        "Karena Zhen, perbuatan baik beroleh berkah, perbuatan buruk harus dipertanggungjawabkan."
+      ],
+      "ideInteraksi": "Anak membuka empat Kartu Sifat Tian dan memilih kejadian sehari-hari yang sesuai dengan tiap sifat.",
+      "gambar": [
+        "Empat kartu: Yuan 元, Heng 亨, Li 利, Zhen 贞.",
+        "Yongki membawa kertas bertuliskan sifat Tian."
+      ]
+    },
+    {
+      "id": "sembahyang-tulus",
+      "judul": "Sembahyang dengan sungguh-sungguh",
+      "penjelasan": [
+        "Sembahyang adalah salah satu cara berkomunikasi dengan Tian.",
+        "Kitab Zhongyong XV:3 menyebut umat berpuasa, membersihkan hati, dan berpakaian lengkap untuk sembahyang.",
+        "Kitab Liji mengingatkan bahwa sembahyang bukan hanya untuk meminta-minta.",
+        "Besarnya peralatan dan banyaknya sajian bukanlah yang dinilai.",
+        "Kitab Daxue X:11: yang berbuat baik akan mendapat, yang tidak baik akan kehilangan.",
+        "Sembahyang Jingheping ditujukan kepada segenap arwah yang telah mendahului.",
+        "Jingheping dilakukan tanggal 29 bulan 7 Kongzili disertai pembagian bahan pokok."
+      ],
+      "contoh": [
+        "Bersembahyang dengan khusyuk, tidak tergesa-gesa.",
+        "Membersihkan perlengkapan sembahyang dengan baik.",
+        "Berbagi bahan pokok kepada yang membutuhkan saat Jingheping."
+      ],
+      "ideInteraksi": "Anak membersihkan perlengkapan sembahyang di layar satu per satu, lalu memilih sikap sembahyang yang tepat.",
+      "gambar": [
+        "Umat bersembahyang dengan khusyuk di altar.",
+        "Pembagian bahan pokok saat Jingheping."
+      ]
+    },
+    {
+      "id": "lima-unsur",
+      "judul": "Watak Lima Unsur",
+      "penjelasan": [
+        "Semua ciptaan Tian dilengkapi lima unsur atau Wuxing.",
+        "Api berwatak naik dan menyala, menjadikan rasa pahit.",
+        "Tanah berwatak mengumpulkan dan menumbuhkan, menjadikan rasa manis.",
+        "Logam berwatak mengubah dan menurut, menjadikan rasa pedas.",
+        "Air berwatak menuju ke bawah dan membasahi, menjadikan rasa asin.",
+        "Kayu berwatak membengkok dan melurus, menjadikan rasa asam.",
+        "Setiap unsur punya sifat dan kegunaan yang berbeda bagi manusia."
+      ],
+      "contoh": [
+        "Api untuk memasak makanan.",
+        "Tanah tempat tumbuhnya tanaman.",
+        "Logam untuk peralatan memasak.",
+        "Air untuk minum dan membersihkan.",
+        "Kayu untuk bahan bangunan dan kerajinan."
+      ],
+      "ideInteraksi": "Anak menyeret benda di sekolah (meja kayu, keran air, pagar besi, pot tanah, lilin) ke kotak unsurnya.",
+      "gambar": [
+        "Lima ikon unsur: api, tanah, logam, air, kayu.",
+        "Benda-benda sekolah yang mewakili tiap unsur."
+      ]
+    },
+    {
+      "id": "hubungan-lima-unsur",
+      "judul": "Saling menghidupi dan membatasi",
+      "penjelasan": [
+        "Hubungan antar unsur disebut Hubungan Kehidupan.",
+        "Api menghidupi tanah, karena abu menjadi bahan pembentuk tanah.",
+        "Tanah menghidupi logam, logam menghidupi air, air menghidupi kayu, kayu menghidupi api.",
+        "Unsur juga saling membatasi.",
+        "Air membatasi api, tanah membatasi air, kayu membatasi tanah.",
+        "Logam membatasi kayu, dan api membatasi logam.",
+        "Bila seimbang tercipta keharmonisan; bila tidak terkendali, kehidupan terganggu."
+      ],
+      "contoh": [
+        "Air memadamkan api yang membesar.",
+        "Waduk dibuat untuk mengatur air banjir.",
+        "Gergaji logam memotong pohon yang hampir roboh."
+      ],
+      "ideInteraksi": "Anak memutar Roda Lima Unsur: panah hijau menunjukkan unsur yang menghidupi, panah merah unsur yang membatasi.",
+      "gambar": [
+        "Roda Lima Unsur dengan panah menghidupi dan membatasi.",
+        "Air memadamkan api; waduk menahan banjir."
+      ]
+    },
+    {
+      "id": "zhongqiu",
+      "judul": "Sembahyang Zhongqiu",
+      "penjelasan": [
+        "Sembahyang Zhongqiu dilaksanakan tanggal 15 bulan ke-8 Kongzili.",
+        "Saat itu pertengahan musim gugur di belahan bumi utara dan bulan purnama sangat cemerlang.",
+        "Para petani gembira karena musim panen.",
+        "Umat Khonghucu bersyukur kepada Malaikat Bumi atas berkah hasil bumi.",
+        "Sajian khasnya Zhongqiu yuebing, yaitu kue bulan.",
+        "Kue bulan melambangkan bulan yang bulat dan cemerlang."
+      ],
+      "contoh": [
+        "Keluarga menikmati kue bulan bersama.",
+        "Bersyukur atas biji-bijian dan buah-buahan hasil panen."
+      ],
+      "ideInteraksi": "Anak menghias kue bulan di layar, lalu memilih ucapan syukur atas berkah Tian melalui bumi.",
+      "gambar": [
+        "Keluarga Zhenhui merayakan Zhongqiu di bawah bulan purnama.",
+        "Aneka kue bulan berwarna."
+      ]
+    }
+  ],
+  "ideGame": "Roda Lima Unsur: kartu unsur dibuka di tengah meja. Anak memilih kartu yang menghidupi atau membatasinya sesuai giliran ganjil-genap seperti Kartu Lima Unsur di buku. Tiap pilihan tepat menyalakan satu bagian lambang Liangyi.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari pasangan Yin Yang di rumah, misalnya siang-malam, lalu bersyukur kepada Tian bersama.",
+      "belum-konsisten": "Mainkan Kartu Lima Unsur bersama keluarga. Anak menyebut unsur yang menghidupi dan membatasi.",
+      "perlu-didampingi": "Baca ulang bagan penciptaan dan tabel sifat Tian bersama anak pelan-pelan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: penciptaan, pasangan Yin Yang, dan Liangyi",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Urutan penciptaan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan bagan penciptaan dari yang paling atas.",
+                "butir": [
+                  "Tian, Tuhan Yang Maha Esa",
+                  "Wuji, Maha Tiada",
+                  "Taiji, Maha Ada",
+                  "Liangyi, Yin dan Yang"
+                ],
+                "petunjuk": "Mula-mula tidak ada apa pun.",
+                "alasan": "Begitulah bagan penciptaan hukum Yin Yang di Buku Siswa."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan proses penciptaan menurut Kitab Yijing.",
+                "butir": [
+                  "Wuji (Maha Tiada)",
+                  "Taiji (Maha Ada)",
+                  "Liangyi (Yin dan Yang)",
+                  "Tanaman, hewan, dan manusia"
+                ],
+                "petunjuk": "Yin Yang menjadi dasar segala ciptaan.",
+                "alasan": "Dari Maha Tiada menjadi Maha Ada, lalu Yin Yang, lalu segala ciptaan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pasangan Yin Yang",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan unsur Yin dengan pasangan Yang-nya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bulan",
+                    "kanan": "Matahari"
+                  },
+                  {
+                    "kiri": "Malam",
+                    "kanan": "Pagi"
+                  },
+                  {
+                    "kiri": "Dingin",
+                    "kanan": "Panas"
+                  },
+                  {
+                    "kiri": "Bawah",
+                    "kanan": "Atas"
+                  }
+                ],
+                "petunjuk": "Yang bersifat terang dan hangat.",
+                "alasan": "Begitulah pasangan dalam tabel Kartu Pasangan Yin Yang."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan unsur Yin dengan pasangan Yang-nya.",
+                "pasangan": [
+                  {
+                    "kiri": "Wanita",
+                    "kanan": "Pria"
+                  },
+                  {
+                    "kiri": "Pahit",
+                    "kanan": "Manis"
+                  },
+                  {
+                    "kiri": "Musim hujan",
+                    "kanan": "Musim kemarau"
+                  },
+                  {
+                    "kiri": "Lembut",
+                    "kanan": "Keras"
+                  }
+                ],
+                "petunjuk": "Musim hujan bersifat Yin.",
+                "alasan": "Begitulah pasangan dalam tabel Kartu Pasangan Yin Yang."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Makna lambang Liangyi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Pada lambang Liangyi, warna hitam melambangkan ...",
+                "pilihan": [
+                  {
+                    "id": "yin",
+                    "label": "Yin"
+                  },
+                  {
+                    "id": "yang",
+                    "label": "Yang"
+                  },
+                  {
+                    "id": "tian",
+                    "label": "Tian"
+                  }
+                ],
+                "kunci": "yin",
+                "petunjuk": "Putih melambangkan Yang.",
+                "alasan": "Hitam melambangkan Yin dan putih melambangkan Yang."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Titik hitam di bagian putih Liangyi bermakna ...",
+                "pilihan": [
+                  {
+                    "id": "ada-yin",
+                    "label": "Dalam Yang ada sedikit Yin"
+                  },
+                  {
+                    "id": "lebih-kuat",
+                    "label": "Yang lebih kuat dari Yin"
+                  },
+                  {
+                    "id": "terpisah",
+                    "label": "Yin dan Yang terpisah"
+                  }
+                ],
+                "kunci": "ada-yin",
+                "petunjuk": "Yin dan Yang tidak terpisahkan.",
+                "alasan": "Titik itu menunjukkan dalam Yang terdapat sedikit Yin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A-B: keharmonisan Yin Yang dan sifat-sifat Tian",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menjaga keharmonisan Yin Yang",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Perbuatan mana yang membuat hukum Yin Yang tidak harmonis?",
+                "pilihan": [
+                  {
+                    "id": "tebang",
+                    "label": "Menebang pohon sembarangan"
+                  },
+                  {
+                    "id": "tanam",
+                    "label": "Menanam pohon"
+                  },
+                  {
+                    "id": "seimbang",
+                    "label": "Makan dan minum seimbang"
+                  }
+                ],
+                "kunci": "tebang",
+                "petunjuk": "Pikirkan akibatnya bagi hutan dan bumi.",
+                "alasan": "Menebang pohon sembarangan menyebabkan pemanasan global."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Dalam pengobatan tradisional Tiongkok, makanan pahit dan asin bersifat ...",
+                "pilihan": [
+                  {
+                    "id": "yin",
+                    "label": "Yin"
+                  },
+                  {
+                    "id": "yang",
+                    "label": "Yang"
+                  },
+                  {
+                    "id": "netral",
+                    "label": "Tidak keduanya"
+                  }
+                ],
+                "kunci": "yin",
+                "petunjuk": "Pedas dan manis bersifat Yang.",
+                "alasan": "Makanan pahit dan asin bersifat Yin."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Sifat Tian dalam kehidupan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Semua perilaku kita diketahui Tian karena Tian Maha Menembusi. Ini sifat ...",
+                "pilihan": [
+                  {
+                    "id": "yuan",
+                    "label": "Yuan"
+                  },
+                  {
+                    "id": "heng",
+                    "label": "Heng"
+                  },
+                  {
+                    "id": "li",
+                    "label": "Li"
+                  },
+                  {
+                    "id": "zhen",
+                    "label": "Zhen"
+                  }
+                ],
+                "kunci": "heng",
+                "petunjuk": "Sifat ini juga berarti Maha Meliputi.",
+                "alasan": "Heng artinya Maha Meliputi, Maha Menembusi, Maha Menjalin."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Tian memberkahi kita dengan makanan, minuman, dan udara. Ini sifat ...",
+                "pilihan": [
+                  {
+                    "id": "yuan",
+                    "label": "Yuan"
+                  },
+                  {
+                    "id": "heng",
+                    "label": "Heng"
+                  },
+                  {
+                    "id": "li",
+                    "label": "Li"
+                  },
+                  {
+                    "id": "zhen",
+                    "label": "Zhen"
+                  }
+                ],
+                "kunci": "li",
+                "petunjuk": "Sifat ini berarti Maha Pengasih.",
+                "alasan": "Li artinya Maha Pemberkah, Maha Pengasih, bersifat rahmat."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sifat khalik, akbar, rahmat, kekal",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Yuan, sifat Tian yang Maha Esa dan Maha Awal, bersifat ...",
+                "pilihan": [
+                  {
+                    "id": "khalik",
+                    "label": "Khalik"
+                  },
+                  {
+                    "id": "rahmat",
+                    "label": "Rahmat"
+                  },
+                  {
+                    "id": "kekal",
+                    "label": "Kekal"
+                  }
+                ],
+                "kunci": "khalik",
+                "petunjuk": "Segala sesuatu bersumber dari Tian.",
+                "alasan": "Yuan menjadikan Tian bersifat khalik, pencipta."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Zhen, sifat Tian yang Maha Bijak dan Maha Abadi Hukum-Nya, bersifat ...",
+                "pilihan": [
+                  {
+                    "id": "kekal",
+                    "label": "Kekal"
+                  },
+                  {
+                    "id": "akbar",
+                    "label": "Akbar"
+                  },
+                  {
+                    "id": "khalik",
+                    "label": "Khalik"
+                  }
+                ],
+                "kunci": "kekal",
+                "petunjuk": "Hukum-Nya abadi.",
+                "alasan": "Zhen bersifat kekal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B-C: tujuan sembahyang, Jingheping, dan watak lima unsur",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Tujuan sembahyang",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Menurut Kitab Liji, upacara sembahyang bukan hanya untuk ...",
+                "pilihan": [
+                  {
+                    "id": "minta",
+                    "label": "Meminta-minta"
+                  },
+                  {
+                    "id": "syukur",
+                    "label": "Bersyukur"
+                  },
+                  {
+                    "id": "hayati",
+                    "label": "Menghayati kehadiran Tian"
+                  }
+                ],
+                "kunci": "minta",
+                "petunjuk": "Bacalah Renungan Junzi tentang sembahyang.",
+                "alasan": "Tujuan sembahyang bukan hanya untuk meminta-minta."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Menurut Kitab Daxue X:11, orang yang berbuat tidak baik akan ...",
+                "pilihan": [
+                  {
+                    "id": "hilang",
+                    "label": "Kehilangan"
+                  },
+                  {
+                    "id": "dapat",
+                    "label": "Mendapat berkah"
+                  },
+                  {
+                    "id": "tetap",
+                    "label": "Tidak berubah apa pun"
+                  }
+                ],
+                "kunci": "hilang",
+                "petunjuk": "Yang berbuat baik akan mendapat.",
+                "alasan": "Yang berbuat baik akan mendapat dan yang berbuat tidak baik akan kehilangan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Sembahyang Jingheping",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Sembahyang Jingheping ditujukan kepada ...",
+                "pilihan": [
+                  {
+                    "id": "arwah",
+                    "label": "Segenap arwah yang telah mendahului"
+                  },
+                  {
+                    "id": "bumi",
+                    "label": "Malaikat Bumi"
+                  },
+                  {
+                    "id": "nabi",
+                    "label": "Nabi Kongzi"
+                  }
+                ],
+                "kunci": "arwah",
+                "petunjuk": "Jingheping disebut juga Sembahyang Arwah Umum.",
+                "alasan": "Jingheping ditujukan kepada segenap arwah yang telah mendahului."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Sembahyang Jingheping diperingati setiap tanggal ...",
+                "pilihan": [
+                  {
+                    "id": "29-7",
+                    "label": "29 bulan 7 Kongzili"
+                  },
+                  {
+                    "id": "15-8",
+                    "label": "15 bulan 8 Kongzili"
+                  },
+                  {
+                    "id": "1-1",
+                    "label": "1 bulan 1 Kongzili"
+                  }
+                ],
+                "kunci": "29-7",
+                "petunjuk": "Saat itu dibagikan bahan kebutuhan pokok.",
+                "alasan": "Jingheping dilakukan setiap tanggal 29 bulan 7 Kongzili."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Watak lima unsur",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Unsur yang berwatak menuju ke bawah dan membasahi adalah ...",
+                "pilihan": [
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  },
+                  {
+                    "id": "api",
+                    "label": "Api"
+                  },
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  },
+                  {
+                    "id": "tanah",
+                    "label": "Tanah"
+                  }
+                ],
+                "kunci": "air",
+                "petunjuk": "Unsur ini menjadikan rasa asin.",
+                "alasan": "Watak air adalah menuju ke bawah dan membasahi."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Iwan makan terlalu pedas sampai sakit perut. Rasa pedas berasal dari unsur ...",
+                "pilihan": [
+                  {
+                    "id": "logam",
+                    "label": "Logam"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  },
+                  {
+                    "id": "tanah",
+                    "label": "Tanah"
+                  },
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  }
+                ],
+                "kunci": "logam",
+                "petunjuk": "Unsur ini berwatak mengubah dan menurut.",
+                "alasan": "Yang mengubah dan menurut, yaitu logam, menjadikan rasa pedas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: hubungan lima unsur dan sembahyang Zhongqiu",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Unsur yang menghidupi",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Unsur apa yang menghidupi api agar tetap menyala?",
+                "pilihan": [
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  },
+                  {
+                    "id": "logam",
+                    "label": "Logam"
+                  }
+                ],
+                "kunci": "kayu",
+                "petunjuk": "Api perlu bahan bakar.",
+                "alasan": "Kayu merupakan sumber bagi api untuk tetap menyala."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Pepohonan perlu unsur ini untuk tumbuh. Unsur apa yang menghidupi kayu?",
+                "pilihan": [
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  },
+                  {
+                    "id": "api",
+                    "label": "Api"
+                  },
+                  {
+                    "id": "logam",
+                    "label": "Logam"
+                  }
+                ],
+                "kunci": "air",
+                "petunjuk": "Tanaman perlu disiram.",
+                "alasan": "Air menghidupi kayu karena pepohonan perlu air untuk tumbuh."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Unsur yang membatasi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Banjir diatur dengan membuat waduk. Unsur yang membatasi air adalah ...",
+                "pilihan": [
+                  {
+                    "id": "tanah",
+                    "label": "Tanah"
+                  },
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  },
+                  {
+                    "id": "api",
+                    "label": "Api"
+                  }
+                ],
+                "kunci": "tanah",
+                "petunjuk": "Waduk dibangun dari tanah.",
+                "alasan": "Tanah membatasi air, contohnya waduk untuk mengatur banjir."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Agar api yang membesar dapat harmonis kembali, api dibatasi oleh ...",
+                "pilihan": [
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  },
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  },
+                  {
+                    "id": "tanah",
+                    "label": "Tanah"
+                  }
+                ],
+                "kunci": "air",
+                "petunjuk": "Api dipadamkan dengan sesuatu.",
+                "alasan": "Unsur api dibatasi oleh unsur air."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Sembahyang Zhongqiu",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Sajian khas sembahyang Zhongqiu adalah ...",
+                "pilihan": [
+                  {
+                    "id": "kue-bulan",
+                    "label": "Kue bulan"
+                  },
+                  {
+                    "id": "bakcang",
+                    "label": "Bak cang"
+                  },
+                  {
+                    "id": "hongbao",
+                    "label": "Hongbao"
+                  }
+                ],
+                "kunci": "kue-bulan",
+                "petunjuk": "Bentuknya bulat seperti bulan purnama.",
+                "alasan": "Zhongqiu dirayakan dengan persembahan kue bulan."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Sembahyang Zhongqiu dilaksanakan setiap tanggal ...",
+                "pilihan": [
+                  {
+                    "id": "15-8",
+                    "label": "15 bulan ke-8 Kongzili"
+                  },
+                  {
+                    "id": "1-1",
+                    "label": "1 bulan ke-1 Kongzili"
+                  },
+                  {
+                    "id": "5-5",
+                    "label": "5 bulan ke-5 Kongzili"
+                  }
+                ],
+                "kunci": "15-8",
+                "petunjuk": "Saat itu bulan purnama di pertengahan musim gugur.",
+                "alasan": "Zhongqiu jatuh pada tanggal 15 bulan ke-8 Kongzili."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Tian menciptakan alam semesta melalui hukum Yin Yang: Wuji, Taiji, lalu Liangyi.",
+    "Yin dan Yang adalah satu kesatuan yang harus dijaga keharmonisannya.",
+    "Sifat Tian: Yuan (khalik), Heng (akbar), Li (rahmat), Zhen (kekal).",
+    "Lima unsur api, tanah, logam, air, kayu saling menghidupi dan membatasi.",
+    "Sembahyang Zhongyang, Jingheping, dan Zhongqiu adalah wujud bakti dan syukur."
+  ]
+}
