@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | seni-tari | 1 | Keragaman Bentuk Tari Tradisi dan Unsur Pendukungnya | review-guru | 2026-12-20 | `konten/kelas-5/seni-tari/bab-01-keragaman-tari-tradisi-dan-unsur-pendukung/` |
+| 5 | seni-tari | 2 | Desain Kelompok dalam Tari Tradisi | review-guru | 2026-12-20 | `konten/kelas-5/seni-tari/bab-02-desain-kelompok-dalam-tari-tradisi/` |

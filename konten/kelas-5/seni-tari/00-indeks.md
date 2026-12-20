@@ -11,7 +11,6 @@ Elemen tiap bab mengikuti gambar Tujuan Pembelajaran di awal bab (Gambar 1.1 hlm
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Keragaman Bentuk Tari Tradisi dan Unsur Pendukungnya | `tari-5-1` | `bab-01-keragaman-tari-tradisi-dan-unsur-pendukung/` | 19-86 | Mengalami, Merefleksikan, Berdampak (Gambar 1.1) | `tari-4-3` (kelas 4, disimpulkan) | review-guru |
-
-Belum diolah: Bab 2 Desain Kelompok dalam Tari Tradisi (hlm. 87-154).
+| 2 | Desain Kelompok dalam Tari Tradisi | `tari-5-2` | `bab-02-desain-kelompok-dalam-tari-tradisi/` | 87-154 | Merefleksikan, Berpikir dan Bekerja Artistik, Berdampak (Gambar 2.1) | `tari-5-1` | review-guru |
 
 Setelah bab 2 berlanjut ke Seni Tari kelas 6 bab 1 (`tari-6-1`).
