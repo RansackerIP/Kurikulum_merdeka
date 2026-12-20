@@ -1,0 +1,22 @@
+# IPAS Kelas 3 — Indeks Bab
+
+Fase: B
+Buku Guru: Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III (Edisi Revisi), Aldilla Kusumawardhani, Kristianti Fatimah, Nur Ilmi Setianingsih, 2025 (`sumber/kelas-3/ipas/buku-guru.pdf`)
+Buku Siswa: Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III (Edisi Revisi), penulis sama, 2025 (`sumber/kelas-3/ipas/buku-siswa.pdf`)
+
+Urutan mengikuti buku. Kode bab = `ipas-3-<nomor>`. Halaman PDF: Buku Guru = hlm. cetak + 10, Buku Siswa = hlm. cetak + 8. Tiap bab punya Subbab A dan B dari buku. IPAS baru mulai di kelas III, jadi tidak ada bab prasyarat dari kelas I-II.
+
+Teks PDF Buku Guru kehilangan sebagian huruf (pemetaan glif rusak). Teks dipulihkan dengan `pdf2txt.py` (pdfminer) lalu kode `(cid:N)` diganti `chr(N+29)`.
+
+| No | Bab | Folder | Prasyarat | Status |
+|----|-----|--------|-----------|--------|
+| 1 | Keajaiban Tubuhku | `bab-01-keajaiban-tubuhku/` | – | review-guru |
+| 2 | Dahulu, Kini, dan Nanti | – | – | mentah |
+| 3 | Peduli dan Berbagi | – | – | mentah |
+| 4 | Siklus Hidup yang Menakjubkan | – | – | mentah |
+| 5 | Bijak Berbelanja Kebutuhan | – | – | mentah |
+| 6 | Energi, sang Pemberi Kekuatan | – | – | mentah |
+| 7 | Jejak Penjelajah | – | – | mentah |
+| 8 | Rahasia Tiga Wujud Zat | – | – | mentah |
+
+Alat bantu lintas bab: `konten/alat-bantu.md` (bagian IPAS kelas 3).

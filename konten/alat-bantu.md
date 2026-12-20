@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## IPAS kelas 3
+
+Alat bantu yang dipakai bab IPAS kelas 3 (Buku Siswa dan Panduan Guru Edisi Revisi 2025).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-kebiasaan` | Kartu pilah dua kotak | IPAS kelas 3 | Tumpukan kartu bergambar (kebiasaan, benda, atau kegiatan) dan dua kotak berlabel, mis. 'menjaga indra' dan 'perlu dihindari'. Kartu diseret ke kotak; kotak menghitung isinya dan bisa ditampilkan sebagai turus. Label kotak bisa diganti untuk bab lain. | ipas-3-1 | BS hlm. 18; BG hlm. 36-38 (Lampiran 1.4) |
+| `alat-peta-pancaindra` | Peta pancaindra | IPAS kelas 3 | Gambar wajah dan tubuh anak dengan lima indra (mata, telinga, hidung, lidah, kulit) yang bisa diketuk. Indra yang diketuk menyala, Kak Tata menyebut nama dan tugasnya, lalu garis pesan berjalan ke otak. Mode perbesar menampilkan bentuk khas (bola mata, lekuk daun telinga, dua lubang hidung, tonjolan lidah, rambut halus kulit) dan pelindung tambahannya. | ipas-3-1 | BS hlm. 5, 9-10, 15-17; BG hlm. 45-46 |
