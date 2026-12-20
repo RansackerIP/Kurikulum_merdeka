@@ -13,7 +13,8 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 1 | What are you doing? | `big-4-1` | `bab-01-what-are-you-doing/` | 1-13 / 1-5 | `big-3-8` | review-guru |
 | 2 | There are 67 English books | `big-4-2` | `bab-02-there-are-67-english-books/` | 14-20 / 6-10 | `big-3-10` | review-guru |
 | 3 | My living room is beside the kitchen | `big-4-3` | `bab-03-my-living-room-is-beside-the-kitchen/` | 21-33 / 11-16 | `big-3-7`, `big-3-9` | review-guru |
+| 4 | Cici cooks in the kitchen | `big-4-4` | `bab-04-cici-cooks-in-the-kitchen/` | 34-44 / 17-22 | `big-4-3` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 3 (buku tidak menuliskan prasyarat); mohon dicek guru.
 
-Unit 4-12 belum diolah.
+Unit 5-12 belum diolah.
