@@ -1,0 +1,14 @@
+# Pendidikan Agama Kristen dan Budi Pekerti Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas IV, Norita Yudiet Tompah dan Novy Amelia Elisabeth Sine, cetakan pertama 2021, ISBN 978-602-244-444-2 (`sumber/kelas-4/pendidikan-agama-kristen/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas IV, Norita Yudiet Tompah dan Novy Amelia Elisabeth Sine, cetakan pertama 2021, ISBN 978-602-244-442-8 (`sumber/kelas-4/pendidikan-agama-kristen/buku-siswa.pdf`)
+
+Urutan mengikuti buku (12 pelajaran). Tiap pelajaran di buku punya bagian A-G yang sama (Pengantar, Uraian Materi, Rangkuman, Refleksi, Penilaian, Pengayaan, Doa), bukan subbab bertema. Karena itu subbab di berkas = kegiatan bernomor di bagian B. Uraian Materi, dikelompokkan penyusun (usulan). Buku tidak memakai tokoh tetap.
+Kode mapel: `kristen`. Nomor halaman PDF = halaman cetak + 14 (Buku Guru dan Buku Siswa). Kedua PDF memuat teks.
+Elemen, subelemen, CP Fase B, CP Tahunan, alur konten, dan TP dari kotak pembuka tiap pelajaran di Buku Guru.
+Tiap pelajaran punya 5 soal pilihan ganda dengan kunci di Buku Guru; soal lain disusun dari isi buku. Kutipan ayat ditulis persis buku. Lirik lagu tidak diketik (cek izin).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|-----------------|--------|-----------|--------|
+| 1 | Allah Menciptakan Laki-laki dan Perempuan Sama Istimewa | `kristen-4-1` | `bab-01-allah-menciptakan-laki-laki-dan-perempuan-sama-istimewa/` | 1-10 / 37-46 | Allah Berkarya (subelemen Allah Pencipta) | `kristen-3-2` | review-guru |
