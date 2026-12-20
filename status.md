@@ -141,3 +141,4 @@ Status:
 | 6 | pendidikan-agama-islam | 6 | Mengaji Al-Qur’an Surah Al-A‘la | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-06-mengaji-al-quran-surah-al-ala/ |
 | 6 | pendidikan-agama-islam | 7 | Indahnya Ketetapan Allah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-07-indahnya-ketetapan-allah/ |
 | 6 | pendidikan-agama-islam | 8 | Peduli Lingkungan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-08-peduli-lingkungan/ |
+| 6 | pendidikan-agama-islam | 9 | Mengamalkan Puasa Sunah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-09-mengamalkan-puasa-sunah/ |
