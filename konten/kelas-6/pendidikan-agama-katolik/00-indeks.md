@@ -1,0 +1,14 @@
+# Pendidikan Agama Katolik dan Budi Pekerti Kelas 6 — Indeks Bab
+
+Fase: C
+Buku Guru: Buku Panduan Guru Pendidikan Agama Katolik dan Budi Pekerti untuk SD Kelas VI, FX. Dapiyanta & Marianus Didi Kasmudi, 2022 (`sumber/kelas-6/pendidikan-agama-katolik/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Katolik dan Budi Pekerti untuk SD Kelas VI, FX. Dapiyanta & Marianus Didi Kasmudi, 2022 (`sumber/kelas-6/pendidikan-agama-katolik/buku-siswa.pdf`)
+
+Urutan mengikuti buku (4 bab). Subbab A, B, C, D dari buku. Tiap subbab mengikuti alur katekese: membuka wawasan, berpikir kritis, menemukan kehendak Tuhan dari Kitab Suci atau ajaran Gereja, mengasah kepekaan hati.
+Kode mapel: `katolik`. Elemen tiap bab dari Materi Pokok di awal bab Buku Guru; tabel Konten/Materi Pokok di Buku Guru hlm. 15 hanya memuat kelas V.
+Buku hanya punya soal uraian; soal latihan app dibuat dari pertanyaan buku dengan kunci dari Beberapa Catatan Buku Guru.
+Halaman PDF: Buku Guru = halaman cetak + 14; Buku Siswa = halaman cetak + 18.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|-----------------|--------|-----------|--------|
+| 1 | Aku Warga Indonesia dan Warga Dunia | `katolik-6-1` | `bab-01-aku-warga-indonesia-dan-warga-dunia/` | 1-44 / 17-74 | Pribadi Peserta Didik | `katolik-5-1` (disimpulkan) | review-guru |
