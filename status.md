@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-kristen | 1 | Allah Menciptakan Laki-laki dan Perempuan Sama Istimewa | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-01-allah-menciptakan-laki-laki-dan-perempuan-sama-istimewa/ |
 | 4 | pendidikan-agama-kristen | 2 | Setiap Manusia Berharga di Mata Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-02-setiap-manusia-berharga-di-mata-allah/ |
+| 4 | pendidikan-agama-kristen | 3 | Allah Memeliharaku dan Semua Anak | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-03-allah-memeliharaku-dan-semua-anak/ |
