@@ -138,3 +138,4 @@ Status:
 | 3 | pendidikan-agama-katolik | 2 | Allah Menyelamatkan melalui Tokoh-tokoh Perjanjian Lama | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-02-allah-menyelamatkan-melalui-tokoh-tokoh-perjanjian-lama/ |
 | 3 | pendidikan-agama-katolik | 3 | Yesus Tampil di Depan Umum | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-03-yesus-tampil-di-depan-umum/ |
 | 3 | pendidikan-agama-katolik | 4 | Tanda dan Sarana Keselamatan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-04-tanda-dan-sarana-keselamatan-allah/ |
+| 3 | pendidikan-agama-katolik | 5 | Mewujudkan Iman dalam Masyarakat | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-05-mewujudkan-iman-dalam-masyarakat/ |
