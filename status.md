@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pjok | 1 | Gerakku Semakin Lincah | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-01-gerakku-semakin-lincah/` |
 | 3 | pjok | 2 | Ayo, Bermain Strategi! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-02-ayo-bermain-strategi/` |
+| 3 | pjok | 3 | Tim Hebat, Kompak Bergerak! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-03-tim-hebat-kompak-bergerak/` |

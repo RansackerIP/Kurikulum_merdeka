@@ -1,0 +1,835 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-3-3",
+    "kelas": 3,
+    "mapel": "pjok",
+    "nomor": 3,
+    "judul": "Tim Hebat, Kompak Bergerak!",
+    "konsep": "merangkai gerak dasar, gerak berirama, dan gerak senam lantai sederhana secara kompak bersama tim",
+    "tujuan": [
+      "memahami dan memperagakan gerak tubuh;",
+      "memahami dan memperagakan rangkaian gerak melalui senam irama;",
+      "memahami dan memperagakan rangkaian gerak melalui senam lantai; serta",
+      "bekerja sama dan berkomunikasi positif dalam tim."
+    ],
+    "sumber": "Buku Siswa PJOK SD/MI Kelas III (2025) hlm. 105-146; CP dari Buku Panduan Guru PJOK SD/MI Kelas III (2022) hlm. 19",
+    "catatan": "Subbab A-C mengikuti Buku Siswa 2025. TP dari Buku Siswa hlm. 106 karena Panduan Guru yang sepasang belum ada. Senam lantai (guling, split, kayang) di app hanya dikenalkan; praktik tetap di matras dengan pengawasan guru. Konsep, rangkuman, saran, ideInteraksi, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "gerak",
+      "arti": "Perubahan posisi tubuh atau bagian tubuh."
+    },
+    {
+      "kata": "merangkai",
+      "arti": "Menggabungkan beberapa gerak menjadi satu urutan."
+    },
+    {
+      "kata": "senam irama",
+      "arti": "Senam yang gerakannya mengikuti irama musik atau hitungan."
+    },
+    {
+      "kata": "senam lantai",
+      "arti": "Senam di atas matras, seperti berguling dan kayang."
+    },
+    {
+      "kata": "kerja sama",
+      "arti": "Saling membantu supaya gerakan lancar bersama."
+    },
+    {
+      "kata": "komunikasi",
+      "arti": "Saling memberi tahu, misalnya kapan bergerak ke kanan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "guling-kepala",
+      "anggapan": "Saat berguling, kepala menempel di matras.",
+      "pelurusan": "Dagu dekat dada. Berguling lewat punggung, bukan kepala."
+    },
+    {
+      "id": "split-paksa",
+      "anggapan": "Split harus langsung terbuka lebar.",
+      "pelurusan": "Buka kaki pelan-pelan. Kalau sakit, berhenti."
+    },
+    {
+      "id": "asal-gerak",
+      "anggapan": "Senam irama boleh bergerak sendiri-sendiri.",
+      "pelurusan": "Ikuti hitungan atau musik supaya semua bergerak bersama."
+    }
+  ],
+  "materi": [
+    {
+      "id": "pawai-budaya",
+      "judul": "Serunya pawai budaya",
+      "penjelasan": [
+        "Rafi, Mira, dan Ayu menonton pawai budaya di alun-alun.",
+        "Mayoret memutar tongkat dan memberi aba-aba.",
+        "Bunyi drumben membuat langkah semua orang serempak.",
+        "Barisan berpakaian monyet berguling ke depan dan meroda.",
+        "Semua bergerak kompak mengikuti musik.",
+        "Mereka ingin bergerak kompak seperti itu.",
+        "Kuncinya kerja sama yang baik."
+      ],
+      "contoh": [
+        "Barisan drumben di acara tujuh belasan.",
+        "Pawai budaya di kampung."
+      ],
+      "ideInteraksi": "Anak menonton adegan pawai, lalu mengetuk tokoh yang bergerak serempak mengikuti bunyi drum.",
+      "gambar": [
+        "Pawai budaya di alun-alun: mayoret berbaju merah dengan tongkat, barisan drumben, anak berpakaian monyet berguling."
+      ]
+    },
+    {
+      "id": "gerak-ceria",
+      "judul": "Pemanasan gerak ceria",
+      "penjelasan": [
+        "Sebelum beraktivitas, lakukan pemanasan dulu.",
+        "Buat lingkaran bersama teman.",
+        "Berjalan mengelilingi lingkaran sesuai irama.",
+        "Hitung satu sampai delapan seperti saat berbaris.",
+        "Berjalan sambil bertepuk tangan.",
+        "Melangkah ke kanan dan ke kiri.",
+        "Saat musik berhenti, diam seperti patung."
+      ],
+      "contoh": [
+        "Bermain patung-patungan.",
+        "Berbaris sambil berhitung."
+      ],
+      "ideInteraksi": "Musik berjalan, tokoh melangkah di lingkaran; saat musik berhenti, anak mengetuk tombol 'patung' tepat waktu.",
+      "gambar": [
+        "Anak-anak berjalan melingkar sambil bertepuk tangan; satu momen semua diam seperti patung."
+      ]
+    },
+    {
+      "id": "gabung-gerak",
+      "judul": "Menggabungkan gerak dasar",
+      "penjelasan": [
+        "Gerak mayoret menggabungkan gerak berpindah dan gerak dengan benda.",
+        "Kita bisa menggabungkan berjalan, melompat, dan mengayun tangan.",
+        "Si Lincah Berpose: lari kecil 8 hitungan, lalu berputar.",
+        "Putar ke kanan 4 hitungan, ke kiri 4 hitungan.",
+        "Jalan Bola Ajaib: lempar bola ke atas sambil berjalan.",
+        "Harta Karun: lari, lompat berputar, lalu lempar tangkap bola.",
+        "Jaga keseimbangan supaya tidak jatuh."
+      ],
+      "contoh": [
+        "Pose bebas dengan tangan ke atas.",
+        "Melempar dan menangkap bola sendiri."
+      ],
+      "ideInteraksi": "Anak menyusun kartu gerak (lari kecil, berputar, pose) menjadi rangkaian, lalu tokoh memperagakannya sesuai hitungan.",
+      "gambar": [
+        "Anak lari kecil lalu berputar dan berpose.",
+        "Anak berjalan sambil melempar bola ke atas.",
+        "Lintasan harta karun dengan rintangan dan keranjang."
+      ]
+    },
+    {
+      "id": "langkah-kaki",
+      "judul": "Langkah kaki berirama",
+      "penjelasan": [
+        "Senam irama menggabungkan gerakan dengan irama.",
+        "Jalan di tempat: angkat lutut kanan dan kiri bergantian.",
+        "Langkah ke samping: geser kaki, lalu rapatkan kaki lainnya.",
+        "Langkah ke depan dan ke belakang mengikuti hitungan.",
+        "Langkah huruf V: kaki melangkah serong, lalu mundur rapat.",
+        "Tangan di pinggang, badan tegak, pandangan ke depan.",
+        "Ikuti tepukan guru, hitungan, atau musik."
+      ],
+      "contoh": [
+        "Langkah V empat kali.",
+        "Jalan di tempat delapan kali."
+      ],
+      "ideInteraksi": "Anak mengetuk sesuai hitungan 1-4; tokoh melangkah kanan, rapat, kiri, rapat. Lalu jejak kaki membentuk huruf V.",
+      "gambar": [
+        "Empat langkah: jalan di tempat, ke kanan-kiri, depan-belakang, huruf V, dengan jejak kaki dan angka hitungan."
+      ]
+    },
+    {
+      "id": "ayun-lengan",
+      "judul": "Mengayun lengan dan kreasi musik",
+      "penjelasan": [
+        "Ayunkan kedua lengan ke depan dan belakang.",
+        "Ayunkan lengan bersilang di depan dada, lalu buka.",
+        "Ayunkan satu lengan ke samping, lengan lain ditekuk.",
+        "Gerakan lengan lembut dan tidak terburu-buru.",
+        "Lalu, buat kreasi kelompok bersama 3-4 teman.",
+        "Pilih lagu anak, gabungkan langkah dan ayunan lengan.",
+        "Susun gerakan dalam 8 atau 16 hitungan."
+      ],
+      "contoh": [
+        "Ayunan silang: silang, buka, silang, buka.",
+        "Tambah tepuk tangan atau pose akhir."
+      ],
+      "ideInteraksi": "Anak memilih satu langkah kaki dan satu ayunan lengan untuk tiap 8 hitungan; kelompok tokoh menampilkan kreasinya.",
+      "gambar": [
+        "Tiga ayunan lengan: depan-belakang, silang depan dada, satu lengan ke samping.",
+        "Kelompok empat anak tampil bersama."
+      ]
+    },
+    {
+      "id": "senam-lantai",
+      "judul": "Senam lantai: kaki tunggal dan guling",
+      "penjelasan": [
+        "Senam lantai melatih tubuh lentur, kuat, dan seimbang.",
+        "Gerakannya dilakukan di atas matras empuk.",
+        "Tidak ada matras? Pakai tikar yang dilapisi kain.",
+        "Si Kaki Tunggal: berdiri satu kaki, tahan 10 hitungan.",
+        "Guling Ceria: jongkok, tangan selebar bahu.",
+        "Dagu dekat dada, kepala menunduk.",
+        "Gulingkan tubuh lewat punggung, bukan kepala."
+      ],
+      "contoh": [
+        "Berguling di kasur dengan hati-hati.",
+        "Berdiri satu kaki sambil berhitung."
+      ],
+      "ideInteraksi": "Anak menyusun langkah guling ceria; Kak Tata mengingatkan posisi dagu sebelum tokoh berguling.",
+      "gambar": [
+        "Anak berdiri satu kaki di matras.",
+        "Urutan guling ceria: jongkok, dagu ke dada, berguling lewat punggung, berdiri tangan ke atas."
+      ]
+    },
+    {
+      "id": "split-kayang",
+      "judul": "Split dan kayang",
+      "penjelasan": [
+        "Split: duduk, buka kaki perlahan ke samping.",
+        "Jangan dipaksa kalau sakit.",
+        "Tutup kaki kembali pelan-pelan.",
+        "Kayang: berbaring telentang, lutut ditekuk.",
+        "Tangan di samping telinga, dorong tubuh ke atas.",
+        "Turunkan badan pelan-pelan, mulai dari kepala.",
+        "Setelah kayang, lemaskan otot dengan peregangan ringan."
+      ],
+      "contoh": [
+        "Split di atas tikar berlapis kain.",
+        "Kayang didampingi guru."
+      ],
+      "ideInteraksi": "Anak melihat tokoh melakukan split dan kayang pelan-pelan; saat tokoh merasa sakit, anak memilih 'berhenti'.",
+      "gambar": [
+        "Anak melakukan split di matras.",
+        "Anak melakukan kayang dengan tangan di samping telinga, guru mengawasi."
+      ]
+    },
+    {
+      "id": "kreasi-senam",
+      "judul": "Kreasi kelompok senam",
+      "penjelasan": [
+        "Rangkai gerak senam bersama pasangan.",
+        "Berjalan di atas garis lurus perlahan.",
+        "Lakukan guling ke depan, lalu split.",
+        "Akhiri dengan si kaki tunggal.",
+        "Saling membantu dan memberi aba-aba.",
+        "Gunakan matras empuk dan diawasi guru."
+      ],
+      "contoh": [
+        "Memberi aba-aba 'Siap, mulai!'.",
+        "Membantu teman berdiri seimbang."
+      ],
+      "ideInteraksi": "Anak menyusun empat kartu gerak senam sesuai urutan, lalu dua tokoh memperagakannya bersama.",
+      "gambar": [
+        "Dua anak berjalan di garis, berguling, split, lalu berdiri satu kaki di atas matras."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Putar lagu anak di rumah, lalu ajak anak membuat rangkaian langkah dan ayunan lengan 8 hitungan.",
+      "belum-konsisten": "Berlatih langkah kaki bersama anak sambil berhitung 1-4 pelan-pelan.",
+      "perlu-didampingi": "Dampingi anak berdiri satu kaki dan berhitung sampai 10. Gerak guling dan kayang hanya dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Gerak tubuh dan menggabungkan gerak",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kompak seperti pawai",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang membuat barisan pawai bisa kompak?",
+                "pilihan": [
+                  {
+                    "id": "sendiri",
+                    "label": "Bergerak sendiri-sendiri"
+                  },
+                  {
+                    "id": "musik",
+                    "label": "Bergerak bersama mengikuti musik"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Berlari paling cepat"
+                  }
+                ],
+                "kunci": "musik",
+                "petunjuk": "Ingat bunyi drumben.",
+                "alasan": "Bunyi drumben membuat langkah serempak, jadi semua bergerak bersama."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Supaya tim kompak bergerak, apa yang perlu?",
+                "pilihan": [
+                  {
+                    "id": "kerja",
+                    "label": "Kerja sama"
+                  },
+                  {
+                    "id": "rebut",
+                    "label": "Berebut di depan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  }
+                ],
+                "kunci": "kerja",
+                "petunjuk": "Ingat kata Rafi.",
+                "alasan": "Rafi berkata, 'Kita juga harus kerja sama.'"
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pemanasan gerak ceria",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat musik dimatikan, apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Terus berlari"
+                  },
+                  {
+                    "id": "patung",
+                    "label": "Diam seperti patung"
+                  },
+                  {
+                    "id": "duduk",
+                    "label": "Duduk di tanah"
+                  }
+                ],
+                "kunci": "patung",
+                "petunjuk": "Ingat permainan gerak ceria.",
+                "alasan": "Saat musik dimatikan, berhenti bergerak seperti patung."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dilakukan sebelum beraktivitas?",
+                "pilihan": [
+                  {
+                    "id": "makan",
+                    "label": "Makan banyak"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tidur sebentar"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Pemanasan"
+                  }
+                ],
+                "kunci": "panas",
+                "petunjuk": "Supaya tubuh siap bergerak.",
+                "alasan": "Sebelum beraktivitas, lakukan pemanasan dulu."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Si Lincah Berpose",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan gerak Si Lincah Berpose.",
+                "butir": [
+                  "Berdiri tegak, kaki rapat",
+                  "Lari kecil maju 8 hitungan",
+                  "Berputar ke kanan dan ke kiri",
+                  "Pose bebas"
+                ],
+                "petunjuk": "Mulai dari sikap awal.",
+                "alasan": "Berdiri tegak, lari kecil, berputar, lalu ditutup pose bebas."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan gerak Memindahkan Harta Karun.",
+                "butir": [
+                  "Berlari ke garis finis",
+                  "Melompat dan berputar",
+                  "Mengambil kartu",
+                  "Berjalan sambil melempar bola"
+                ],
+                "petunjuk": "Apa yang dilakukan setelah sampai garis finis?",
+                "alasan": "Lari ke finis, lompat berputar, ambil kartu, lalu berjalan sambil lempar bola."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Lempar tangkap sambil berjalan",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Di Jalan Bola Ajaib, bola ditangkap dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Satu tangan"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Kaki"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua tangan"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Supaya bola tidak jatuh.",
+                "alasan": "Pada hitungan 2, tangkap bola dengan dua tangan."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Berlari, melompat, dan berputar membantu kita apa?",
+                "pilihan": [
+                  {
+                    "id": "kontrol",
+                    "label": "Mengontrol tubuh"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Malas bergerak"
+                  },
+                  {
+                    "id": "ngantuk",
+                    "label": "Mengantuk"
+                  }
+                ],
+                "kunci": "kontrol",
+                "petunjuk": "Ingat kesimpulan subbab A.",
+                "alasan": "Gerak dasar membantu mengontrol tubuh dan menjaga keseimbangan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Senam irama",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arti senam irama",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Gerakan senam irama mengikuti apa?",
+                "pilihan": [
+                  {
+                    "id": "irama",
+                    "label": "Irama musik atau hitungan"
+                  },
+                  {
+                    "id": "angin",
+                    "label": "Arah angin"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Teman yang tercepat"
+                  }
+                ],
+                "kunci": "irama",
+                "petunjuk": "Dari namanya: senam irama.",
+                "alasan": "Pada senam irama, semua gerakan mengikuti irama musik."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Senam irama merangkai gerak seperti apa?",
+                "pilihan": [
+                  {
+                    "id": "guling",
+                    "label": "Berguling dan kayang"
+                  },
+                  {
+                    "id": "langkah",
+                    "label": "Melangkah dan mengayun"
+                  },
+                  {
+                    "id": "lempar",
+                    "label": "Melempar bola"
+                  }
+                ],
+                "kunci": "langkah",
+                "petunjuk": "Ingat gerakan di subbab B.",
+                "alasan": "Senam irama merangkai gerakan melangkah, mengayun, dan berputar."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Langkah kaki",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat jalan di tempat, tangan diletakkan di mana?",
+                "pilihan": [
+                  {
+                    "id": "pinggang",
+                    "label": "Di pinggang"
+                  },
+                  {
+                    "id": "kepala",
+                    "label": "Di atas kepala"
+                  },
+                  {
+                    "id": "saku",
+                    "label": "Di saku"
+                  }
+                ],
+                "kunci": "pinggang",
+                "petunjuk": "Lihat sikap awal langkah kaki.",
+                "alasan": "Saat jalan di tempat, tangan tetap di pinggang dan badan tegak."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Langkah huruf V: kaki kanan melangkah ke mana?",
+                "pilihan": [
+                  {
+                    "id": "belakang",
+                    "label": "Ke belakang"
+                  },
+                  {
+                    "id": "serong",
+                    "label": "Serong kanan"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Melompat ke atas"
+                  }
+                ],
+                "kunci": "serong",
+                "petunjuk": "Bayangkan bentuk huruf V.",
+                "alasan": "Hitungan 1, kaki kanan melangkah serong kanan. Kaki terbuka seperti huruf V."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Ayunan lengan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ayunan silang depan dada: hitungan 1 dan 2?",
+                "pilihan": [
+                  {
+                    "id": "silang",
+                    "label": "Silang, lalu buka"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Atas, lalu bawah"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk, lalu lompat"
+                  }
+                ],
+                "kunci": "silang",
+                "petunjuk": "Ingat namanya: silang depan dada.",
+                "alasan": "Hitungannya silang, buka, silang, buka."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana gerakan lengan yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "buru",
+                    "label": "Cepat dan terburu-buru"
+                  },
+                  {
+                    "id": "lembut",
+                    "label": "Lembut, tidak terburu-buru"
+                  },
+                  {
+                    "id": "kaku",
+                    "label": "Kaku dan keras"
+                  }
+                ],
+                "kunci": "lembut",
+                "petunjuk": "Lihat Ayo, Perhatikan! ayunan lengan.",
+                "alasan": "Gerakan lengan dibuat lembut dan tidak terburu-buru."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Kompak dalam kreasi",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Supaya kelompok kompak, apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "tahu",
+                    "label": "Beri tahu teman kapan bergerak"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa bicara"
+                  },
+                  {
+                    "id": "beda",
+                    "label": "Bergerak berbeda sendiri"
+                  }
+                ],
+                "kunci": "tahu",
+                "petunjuk": "Komunikasi itu penting.",
+                "alasan": "Beri tahu teman kapan bergerak ke kanan atau kiri supaya kompak."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Kreasi kelompok musik disusun dalam berapa hitungan?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2 atau 3 hitungan"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8 atau 16 hitungan"
+                  },
+                  {
+                    "id": "seratus",
+                    "label": "100 hitungan"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Seperti hitungan saat berbaris.",
+                "alasan": "Gerakan kreasi kelompok disusun dalam 8 atau 16 hitungan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Senam lantai dan kerja sama",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Guling ceria aman",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Saat guling ceria, posisi kepala bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "tegak",
+                    "label": "Tegak ke atas"
+                  },
+                  {
+                    "id": "tunduk",
+                    "label": "Menunduk, dagu dekat dada"
+                  },
+                  {
+                    "id": "miring",
+                    "label": "Miring ke samping"
+                  }
+                ],
+                "kunci": "tunduk",
+                "petunjuk": "Supaya leher aman.",
+                "alasan": "Dagu dekat dada dan kepala menunduk supaya tubuh berguling lewat punggung."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Saat guling ceria, tubuh berguling lewat apa?",
+                "pilihan": [
+                  {
+                    "id": "kepala",
+                    "label": "Lewat kepala"
+                  },
+                  {
+                    "id": "perut",
+                    "label": "Lewat perut"
+                  },
+                  {
+                    "id": "punggung",
+                    "label": "Lewat punggung"
+                  }
+                ],
+                "kunci": "punggung",
+                "petunjuk": "Bagian tubuh yang bulat dan aman.",
+                "alasan": "Gulingkan tubuh lewat punggung, bukan kepala, supaya leher aman."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Split dan kayang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat split, kakimu terasa sakit. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "paksa",
+                    "label": "Terus dipaksa lebar"
+                  },
+                  {
+                    "id": "lompat",
+                    "label": "Melompat berdiri"
+                  },
+                  {
+                    "id": "henti",
+                    "label": "Berhenti, jangan dipaksa"
+                  }
+                ],
+                "kunci": "henti",
+                "petunjuk": "Keselamatan tubuh nomor satu.",
+                "alasan": "Jika terasa sakit, hentikan dan jangan dipaksakan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Saat kayang, tangan diletakkan di mana?",
+                "pilihan": [
+                  {
+                    "id": "telinga",
+                    "label": "Di samping telinga"
+                  },
+                  {
+                    "id": "perut",
+                    "label": "Di atas perut"
+                  },
+                  {
+                    "id": "lutut",
+                    "label": "Di lutut"
+                  }
+                ],
+                "kunci": "telinga",
+                "petunjuk": "Lihat cara kayang.",
+                "alasan": "Letakkan tangan di samping telinga, lalu dorong tubuh ke atas."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Manfaat senam lantai",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Senam lantai melatih apa?",
+                "pilihan": [
+                  {
+                    "id": "lentur",
+                    "label": "Tubuh lentur, kuat, seimbang"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Tubuh malas bergerak"
+                  },
+                  {
+                    "id": "lapar",
+                    "label": "Perut cepat lapar"
+                  }
+                ],
+                "kunci": "lentur",
+                "petunjuk": "Ingat bacaan Ayo, Cermati!",
+                "alasan": "Senam lantai melatih tubuh lentur, kuat, dan seimbang."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Tidak punya matras. Senam lantai di atas apa?",
+                "pilihan": [
+                  {
+                    "id": "batu",
+                    "label": "Lantai berbatu"
+                  },
+                  {
+                    "id": "tikar",
+                    "label": "Tikar dilapisi kain"
+                  },
+                  {
+                    "id": "meja",
+                    "label": "Atas meja"
+                  }
+                ],
+                "kunci": "tikar",
+                "petunjuk": "Alasnya harus empuk dan aman.",
+                "alasan": "Tidak punya matras? Gunakan tikar yang dilapisi kain."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Rangkaian dan kerja sama",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kreasi kelompok senam.",
+                "butir": [
+                  "Berjalan di garis lurus",
+                  "Guling ke depan",
+                  "Split",
+                  "Si kaki tunggal"
+                ],
+                "petunjuk": "Ingat rangkaian bersama pasangan.",
+                "alasan": "Berjalan di garis, guling ke depan, split, lalu diakhiri si kaki tunggal."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah kayang.",
+                "butir": [
+                  "Berbaring telentang di matras",
+                  "Tekuk lutut, tangan di samping telinga",
+                  "Dorong tubuh ke atas",
+                  "Turunkan badan pelan-pelan"
+                ],
+                "petunjuk": "Mulai dari berbaring.",
+                "alasan": "Berbaring, siapkan kaki dan tangan, dorong ke atas, lalu turun pelan-pelan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Gerak dasar bisa digabung menjadi rangkaian yang indah.",
+    "Senam irama merangkai langkah dan ayunan lengan mengikuti irama.",
+    "Senam lantai melatih tubuh lentur, kuat, dan seimbang.",
+    "Saat berguling, dagu dekat dada. Jangan paksa split atau kayang.",
+    "Tim kompak saling memberi tahu dan bergerak bersama."
+  ]
+}
