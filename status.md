@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | pendidikan-agama-buddha | 1 | Diriku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-01-diriku/ |
 | 1 | pendidikan-agama-buddha | 2 | Aku dan Teman-Temanku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-02-aku-dan-teman-temanku/ |
+| 1 | pendidikan-agama-buddha | 3 | Menyayangi Diri Sendiri | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-03-menyayangi-diri-sendiri/ |
