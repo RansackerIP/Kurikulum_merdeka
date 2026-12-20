@@ -1,0 +1,15 @@
+# Bahasa Inggris Kelas 3 — Indeks Bab
+
+Fase: B
+Buku Guru: My Next Words Grade 3 – Teacher's Book, EYLC Team (penyadur Sunarsih dan Winarti), Cetakan Pertama 2022 (`sumber/kelas-3/bahasa-inggris/buku-guru.pdf`)
+Buku Siswa: My Next Words Grade 3 – Student's Book for Elementary School, EYLC Team (penyadur Sunarsih dan Winarti), Cetakan Pertama 2022 (`sumber/kelas-3/bahasa-inggris/buku-siswa.pdf`)
+
+Urutan mengikuti buku: 10 unit, semester 1 = unit 1-5, semester 2 = unit 6-10. Buku tidak memakai subbab A, B, C; tiap kegiatan di Prosedur Kegiatan Buku Guru dijadikan satu subbab (usulan penyusun). Kode mapel `big`. Halaman = nomor cetak (PDF Buku Guru = cetak + 14, PDF Buku Siswa = cetak + 12).
+
+Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | I like Mi Aceh | `big-3-1` | `bab-01-i-like-mi-aceh/` | 1-12 / 1-9 | – | review-guru |
+
+Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.

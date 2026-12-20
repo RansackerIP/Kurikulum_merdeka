@@ -7,3 +7,15 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Bahasa Inggris kelas 3
+
+Dipakai ulang dari bagian Bahasa Inggris kelas 1 (bila bagian itu belum ada di berkas ini, deskripsi singkatnya):
+
+- `alat-tokoh-my-next-words`: Tokoh buku My Next Words (Made, Joshua, Cici, Aisyah, kucing Kimi). Dibuat di Bahasa Inggris kelas 1; untuk kelas 3 tokoh yang sama tampil sedikit lebih besar (kelas 3). Diketuk: tokoh mengucapkan kalimat Inggrisnya.
+- `alat-tabel-survei`: Tabel survei centang/Yes-No dari Bahasa Inggris kelas 1. Kolom diganti per unit (mis. Name, Food and Drink, Yes, No).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-makanan-minuman` | Kartu makanan dan minuman | Bahasa Inggris kelas 3 | Foto/ilustrasi realistis: fried chicken, noodle, rice, meatball, bread, fried rice, tea, coffee, milk, ice cream, banana, juice, Mi Aceh; bisa ditambah makanan dari unit berikutnya. Diketuk: nama Inggris dibacakan. Bisa diseret ke piring tokoh atau ke kolom like / don't like. | big-3-1 | BS hlm. 2, 9, 11 |
+| `alat-cari-kata` | Teka-teki cari kata (deret huruf) | Bahasa Inggris kelas 3 | Deret huruf acak berisi satu kata tersembunyi. Anak menggeser jari di atas huruf; bila tepat, kata menyala dan dibacakan. Isi deret diganti per unit. | big-3-1 | BS hlm. 4-5 |
