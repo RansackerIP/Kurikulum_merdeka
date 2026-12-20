@@ -19,3 +19,4 @@ Buku tidak memuat kunci jawaban; soal pilihan disusun dari isi buku. Lirik lagu 
 | 6 | Menjadi Manusia Baru | `kristen-6-6` | `bab-06-menjadi-manusia-baru/` | 73-86 / 107-120 | Allah Berkarya | `kristen-6-5` | review-guru |
 | 7 | Aku Menyesal dan Bertobat | `kristen-6-7` | `bab-07-aku-menyesal-dan-bertobat/` | 87-98 / 121-134 | Manusia dan Nilai-Nilai Kristiani | `kristen-6-6` | review-guru |
 | 8 | Menolak Diskriminasi | `kristen-6-8` | `bab-08-menolak-diskriminasi/` | 99-110 / 135-148 | Manusia dan Nilai-Nilai Kristiani | `kristen-6-2` | review-guru |
+| 9 | Saling Melayani | `kristen-6-9` | `bab-09-saling-melayani/` | 111-124 / 149-162 | Gereja dan Masyarakat Majemuk | `kristen-6-5` | review-guru |

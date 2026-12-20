@@ -142,3 +142,4 @@ Status:
 | 6 | pendidikan-agama-kristen | 6 | Menjadi Manusia Baru | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-06-menjadi-manusia-baru/ |
 | 6 | pendidikan-agama-kristen | 7 | Aku Menyesal dan Bertobat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-07-aku-menyesal-dan-bertobat/ |
 | 6 | pendidikan-agama-kristen | 8 | Menolak Diskriminasi | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-08-menolak-diskriminasi/ |
+| 6 | pendidikan-agama-kristen | 9 | Saling Melayani | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-09-saling-melayani/ |
