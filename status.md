@@ -141,3 +141,4 @@ Status:
 | 2 | bahasa-indonesia | 5 | Berteman dalam Keragaman | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-05-berteman-dalam-keragaman/ |
 | 2 | bahasa-indonesia | 6 | Bijak Memakai Uang | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-06-bijak-memakai-uang/ |
 | 2 | bahasa-indonesia | 7 | Sayang Lingkungan | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-07-sayang-lingkungan/ |
+| 2 | bahasa-indonesia | 8 | Hobi yang Jadi Prestasi | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-08-hobi-yang-jadi-prestasi/ |
