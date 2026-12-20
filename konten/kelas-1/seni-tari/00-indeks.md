@@ -9,4 +9,4 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Bergerak dengan Rangsangan | `tari-1-1` | `bab-01-bergerak-dengan-rangsangan/` | 49-148 | Mengalami; Merefleksikan; Berpikir dan Bekerja Artistik; Menciptakan; Berdampak | – | review-guru |
-| 2 | Gerak Tari | `tari-1-2` | `bab-02-gerak-tari/` | 149-236 | Mengalami; Merefleksikan; Berpikir dan Bekerja Artistik; Menciptakan; Berdampak | – | mentah |
+| 2 | Gerak Tari | `tari-1-2` | `bab-02-gerak-tari/` | 149-236 | Mengalami; Merefleksikan; Menciptakan; Berpikir dan Bekerja Artistik; Berdampak | – (buku: tanpa prasyarat, hlm. 157) | review-guru |

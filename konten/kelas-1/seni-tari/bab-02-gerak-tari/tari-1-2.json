@@ -1,0 +1,1006 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "tari-1-2",
+    "kelas": 1,
+    "mapel": "tari",
+    "nomor": 2,
+    "judul": "Gerak Tari",
+    "konsep": "beda gerak sehari-hari dan gerak tari, membuat gerak tari sederhana, serta etika penari dan penonton",
+    "tujuan": [
+      "Mampu membedakan gerak sehari-hari dan gerak tari.",
+      "Mampu membuat kesimpulan perbedaan gerak sehari-hari dengan gerak tari.",
+      "Mampu membuat gerak tari sederhana dari gerak sehari-hari.",
+      "Mampu menunjukkan etika sebagai penampil dan penonton.",
+      "Mampu mengikuti proses pembelajaran dengan baik."
+    ],
+    "sumber": "Panduan Guru Seni Tari untuk SD/MI Kelas I (Edisi Revisi) hlm. 149-236 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; soal disusun dari LKPD (hlm. 198, 233), kesimpulan, tabel kemungkinan jawaban, dan Tabel 2.14 etika penari dan penonton di Panduan Guru. Buku tidak punya kunci jawaban. Subbab A-G = Kegiatan Pembelajaran 1-7 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "gerak sehari-hari",
+      "arti": "Gerak yang kita lakukan setiap hari untuk hidup."
+    },
+    {
+      "kata": "gerak tari",
+      "arti": "Gerak yang berirama dan dibentuk supaya indah."
+    },
+    {
+      "kata": "irama",
+      "arti": "Gerak atau bunyi yang teratur dan berturut-turut."
+    },
+    {
+      "kata": "hitungan",
+      "arti": "Angka satu sampai delapan untuk mengatur gerak tari."
+    },
+    {
+      "kata": "penari",
+      "arti": "Orang yang menampilkan tari."
+    },
+    {
+      "kata": "penonton",
+      "arti": "Orang yang menonton pertunjukan tari."
+    },
+    {
+      "kata": "etika",
+      "arti": "Sikap baik yang pantas dilakukan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "gerak-sama-saja",
+      "anggapan": "Gerak sehari-hari dan gerak tari sama saja.",
+      "pelurusan": "Gerak tari punya irama dan dibentuk supaya indah. Gerak sehari-hari untuk kebutuhan hidup."
+    },
+    {
+      "id": "tari-harus-persis",
+      "anggapan": "Menari harus persis sama dengan contoh.",
+      "pelurusan": "Kamu boleh menari dengan gerakmu sendiri. Yang penting kamu mau mencoba."
+    },
+    {
+      "id": "jawab-harus-tulisan",
+      "anggapan": "Lembar kerja harus diisi dengan tulisan.",
+      "pelurusan": "Kamu boleh menjawab dengan gambar, kartu, atau tulisan."
+    },
+    {
+      "id": "malu-berarti-tidak-bisa",
+      "anggapan": "Anak yang malu menari berarti tidak bisa menari.",
+      "pelurusan": "Setiap anak unik. Coba menari di tempat yang membuatmu nyaman dulu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bergerak-berhenti",
+      "judul": "Bergerak dan berhenti",
+      "penjelasan": [
+        "Ayo bermain bergerak dan berhenti!",
+        "Bergeraklah bebas sesuai imajinasimu.",
+        "Saat guru bertepuk tiga kali, berhenti!",
+        "Diam dengan posisi terakhirmu.",
+        "Sekarang ada lagu dan gambar.",
+        "Bergeraklah seperti gambar yang kamu lihat.",
+        "Misalnya pesawat terbang, ikan hiu, atau sepeda."
+      ],
+      "contoh": [
+        "Lagu berhenti, guru berkata freeze, semua diam berpose."
+      ],
+      "ideInteraksi": "Level 1: tokoh bergerak bebas tanpa musik lalu membeku saat ada tepukan. Level 2: musik dan kartu gambar muncul, tokoh bergerak seperti gambar itu.",
+      "gambar": [
+        "Kelas luas dengan meja digeser; anak-anak bergerak lalu membeku berpose.",
+        "Kartu gambar pesawat terbang, ikan hiu, dan sepeda."
+      ]
+    },
+    {
+      "id": "gerak-sehari-hari",
+      "judul": "Gerak sehari-hari",
+      "penjelasan": [
+        "Ayo amati orang di sekitar sekolah!",
+        "Ada yang berjalan dan menengok.",
+        "Ada yang menyapu dan memasak.",
+        "Ada yang melompat dan bermain bola.",
+        "Semua itu gerak sehari-hari.",
+        "Kita melakukannya untuk kebutuhan hidup."
+      ],
+      "contoh": [
+        "Petugas kebersihan menyapu halaman.",
+        "Teman bermain bola di lapangan."
+      ],
+      "ideInteraksi": "Lihat-Pikir-Bertanya: Kak Tata menunjukkan orang menyapu. Anak memilih kalimat 'Aku lihat...', 'Aku berpikir...', 'Aku ingin tahu...'.",
+      "gambar": [
+        "Guru mengajar, petugas kebersihan menyapu, petugas kantin memasak.",
+        "Anak-anak berolahraga dan bermain di halaman sekolah."
+      ]
+    },
+    {
+      "id": "gerak-tari",
+      "judul": "Gerak tari",
+      "penjelasan": [
+        "Sekarang amati orang menari.",
+        "Ada tari tentang hujan.",
+        "Jarinya bergerak seperti rintik hujan.",
+        "Ada tari tentang petani menanam jagung.",
+        "Gerak tari mengikuti lagu atau hitungan.",
+        "Gerak tari dibuat supaya indah.",
+        "Banyak gerak tari berasal dari gerak sehari-hari."
+      ],
+      "contoh": [
+        "Tari dengan lagu Tik Tik Tik Bunyi Hujan.",
+        "Tari dengan lagu Menanam Jagung: gerak mencangkul dan menanam."
+      ],
+      "ideInteraksi": "Tokoh menarikan gerak hujan dan gerak menanam jagung mengikuti lagu. Anak mengetuk bagian tari yang paling disukai, lalu menirukannya.",
+      "gambar": [
+        "Anak berseragam menari gerak hujan dengan jari.",
+        "Anak menari gerak mencangkul dan menanam jagung."
+      ]
+    },
+    {
+      "id": "anggota-tubuh",
+      "judul": "Bergerak dengan anggota tubuh",
+      "penjelasan": [
+        "Tubuh kita bisa bergerak ke segala arah.",
+        "Gerakkan kepala: menengok, ke atas, ke bawah.",
+        "Gerakkan alis, mata, hidung, dan mulut.",
+        "Gerakkan bahu, perut, tangan, dan jari.",
+        "Gerakkan pinggang, pinggul, kaki, dan jari kaki.",
+        "Bagian atas tubuh: kepala, bahu, tangan.",
+        "Bagian bawah tubuh: pinggang, pinggul, kaki."
+      ],
+      "contoh": [
+        "Gerak berjalan dan menyapu bisa dijadikan gerak tari."
+      ],
+      "ideInteraksi": "Tokoh berdiri di tengah lingkaran. Kak Tata menyebut bagian tubuh; anak mengetuk bagian itu di gambar tubuh, lalu tokoh menggerakkannya.",
+      "gambar": [
+        "Gambar tubuh anak dengan bagian atas dan bagian bawah diberi warna berbeda."
+      ]
+    },
+    {
+      "id": "beda-gerak",
+      "judul": "Beda gerak sehari-hari dan gerak tari",
+      "penjelasan": [
+        "Gerak sehari-hari kita lakukan untuk hidup.",
+        "Gerak tari punya irama.",
+        "Gerak tari juga dibentuk supaya indah.",
+        "Gerak sehari-hari bisa diolah menjadi gerak tari.",
+        "Caranya, beri hitungan dan ikuti lagunya.",
+        "Kelompokkan gambar gerak sehari-hari dan gerak tari."
+      ],
+      "contoh": [
+        "Menyapu lantai: gerak sehari-hari.",
+        "Menari gerak hujan mengikuti lagu: gerak tari."
+      ],
+      "ideInteraksi": "Dua keranjang berlabel Gerak Sehari-hari dan Gerak Tari. Anak menyeret kartu gambar ke keranjang yang cocok.",
+      "gambar": [
+        "Dua kolom lembar kerja: Gerak Sehari-hari dan Gerak Tari.",
+        "Kartu: menyapu, memasak, main bola, lompat, jongkok, dan anak-anak menari."
+      ]
+    },
+    {
+      "id": "etika-pertunjukan",
+      "judul": "Etika penari dan penonton",
+      "penjelasan": [
+        "Pertunjukan perlu penari dan penonton.",
+        "Penari menari dengan serius dan percaya diri.",
+        "Penari menari sesuai gerakan dan lagu.",
+        "Penonton duduk dengan rapi.",
+        "Penonton melihat ke arah penari dan diam memperhatikan.",
+        "Setelah tari selesai, penonton bertepuk tangan.",
+        "Kalau penonton berisik, penari jadi terganggu."
+      ],
+      "contoh": [
+        "Poster etika kelas dengan cap tangan semua anak."
+      ],
+      "ideInteraksi": "Anak memilah gambar sikap penonton: yang membuat pertunjukan nyaman ditempel di poster kelas.",
+      "gambar": [
+        "Penonton duduk rapi melihat penari dan bertepuk tangan.",
+        "Poster etika penari dan penonton dihias cap tangan anak-anak."
+      ]
+    },
+    {
+      "id": "membuat-gerak-tari",
+      "judul": "Membuat gerak tari sederhana",
+      "penjelasan": [
+        "Gerakkan tubuh bagian atas saja.",
+        "Lalu gerakkan tubuh bagian bawah saja.",
+        "Gabungkan atas dan bawah bersamaan.",
+        "Coba juga kanan saja, lalu kiri saja.",
+        "Tiru gerak memetik mangga selama delapan hitungan.",
+        "Pada hitungan delapan, berhenti dan berpose.",
+        "Hitungan tari biasanya satu sampai delapan."
+      ],
+      "contoh": [
+        "Gerak membersihkan jendela, satu kali delapan hitungan.",
+        "Gerak memindahkan mangga yang berat dari kanan ke kiri."
+      ],
+      "ideInteraksi": "Penghitung 1-8 menyala bergiliran. Tokoh memetik mangga tiap hitungan dan berpose di angka 8. Anak memilih gerak sehari-hari lain untuk dijadikan tari.",
+      "gambar": [
+        "Anak memetik mangga, lalu memindahkan keranjang mangga dari kanan ke kiri.",
+        "Penghitung angka satu sampai delapan."
+      ]
+    },
+    {
+      "id": "pentas-kelas",
+      "judul": "Menari di panggung kelas",
+      "penjelasan": [
+        "Kelas kita diubah menjadi panggung.",
+        "Ada bagian panggung dan bagian penonton.",
+        "Kamu menampilkan gerak tari buatanmu.",
+        "Teman-teman menjadi penonton yang baik.",
+        "Setelah itu, gantian kamu yang menonton.",
+        "Ceritakan bagian tari yang paling kamu suka."
+      ],
+      "ideInteraksi": "Tokoh tampil di panggung kelas. Anak menjadi penonton: memilih sikap yang baik, lalu mengetuk tombol tepuk tangan setelah tari selesai.",
+      "gambar": [
+        "Panggung sederhana di kelas; penari di depan, penonton duduk rapi di belakang."
+      ]
+    }
+  ],
+  "ideGame": "Keranjang Gerak: kartu gambar gerak jatuh pelan-pelan. Anak memasukkannya ke keranjang Gerak Sehari-hari atau Gerak Tari. Di akhir, tokoh menarikan satu gerak sehari-hari yang diberi hitungan dan lagu.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengulang gerak tari buatannya di rumah dan menunjukkannya kepada keluarga.",
+      "belum-konsisten": "Amati kegiatan di rumah bersama anak, misalnya menyapu. Ajak anak menirukannya dengan hitungan satu sampai delapan.",
+      "perlu-didampingi": "Bergerak bersama anak mengikuti lagu yang dikenalnya. Bila anak masih malu, beri tempat yang nyaman dan bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Gerak sehari-hari dan gerak tari",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bergerak lalu berhenti",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Guru bertepuk tiga kali. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Terus berlari"
+                  },
+                  {
+                    "id": "pose",
+                    "label": "Berhenti dan diam"
+                  },
+                  {
+                    "id": "nyanyi",
+                    "label": "Bernyanyi keras"
+                  }
+                ],
+                "kunci": "pose",
+                "petunjuk": "Ingat permainan bergerak dan berhenti.",
+                "alasan": "Saat guru bertepuk tiga kali, kita berhenti dengan posisi terakhir."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Guru menunjukkan gambar pesawat terbang. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "pesawat",
+                    "label": "Bergerak seperti pesawat",
+                    "gambar": "Anak merentangkan tangan seperti sayap"
+                  },
+                  {
+                    "id": "duduk",
+                    "label": "Duduk diam saja",
+                    "gambar": "Anak duduk diam"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tidur di lantai",
+                    "gambar": "Anak berbaring tidur"
+                  }
+                ],
+                "kunci": "pesawat",
+                "petunjuk": "Lihat gambarnya, lalu bergerak.",
+                "alasan": "Kita bergerak sesuai gambar yang ditunjukkan guru."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pilih gerak sehari-hari",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana gerak sehari-hari?",
+                "pilihan": [
+                  {
+                    "id": "hujan",
+                    "label": "Gerak hujan dengan lagu",
+                    "gambar": "Anak menari, jari bergerak seperti rintik hujan"
+                  },
+                  {
+                    "id": "menyapu",
+                    "label": "Menyapu lantai",
+                    "gambar": "Anak menyapu lantai dengan sapu"
+                  },
+                  {
+                    "id": "jagung",
+                    "label": "Gerak menanam jagung dengan lagu",
+                    "gambar": "Anak menari gerak menanam jagung"
+                  }
+                ],
+                "kunci": "menyapu",
+                "petunjuk": "Gerak yang biasa kita lakukan setiap hari.",
+                "alasan": "Menyapu adalah gerak sehari-hari."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana gerak sehari-hari?",
+                "pilihan": [
+                  {
+                    "id": "memasak",
+                    "label": "Memasak di dapur",
+                    "gambar": "Anak memasak di dapur"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Gerak tangan berirama",
+                    "gambar": "Anak menari dengan tangan terentang indah"
+                  },
+                  {
+                    "id": "hujan",
+                    "label": "Gerak hujan dengan lagu",
+                    "gambar": "Anak menari, jari bergerak seperti rintik hujan"
+                  }
+                ],
+                "kunci": "memasak",
+                "petunjuk": "Gerak yang biasa kita lakukan setiap hari.",
+                "alasan": "Memasak adalah gerak sehari-hari."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana gerak sehari-hari?",
+                "pilihan": [
+                  {
+                    "id": "jagung",
+                    "label": "Gerak menanam jagung dengan lagu",
+                    "gambar": "Anak menari gerak menanam jagung"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Gerak tangan berirama",
+                    "gambar": "Anak menari dengan tangan terentang indah"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bermain bola",
+                    "gambar": "Anak menendang bola"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Gerak yang biasa kita lakukan setiap hari.",
+                "alasan": "Bermain bola adalah gerak sehari-hari."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pilih gerak tari",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana gerak tari?",
+                "pilihan": [
+                  {
+                    "id": "menyapu",
+                    "label": "Menyapu lantai",
+                    "gambar": "Anak menyapu lantai dengan sapu"
+                  },
+                  {
+                    "id": "jongkok",
+                    "label": "Jongkok",
+                    "gambar": "Anak berjongkok"
+                  },
+                  {
+                    "id": "hujan",
+                    "label": "Gerak hujan dengan lagu",
+                    "gambar": "Anak menari, jari bergerak seperti rintik hujan"
+                  }
+                ],
+                "kunci": "hujan",
+                "petunjuk": "Cari gerak yang mengikuti lagu.",
+                "alasan": "Gerak hujan mengikuti lagu adalah gerak tari."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana gerak tari?",
+                "pilihan": [
+                  {
+                    "id": "jagung",
+                    "label": "Gerak menanam jagung dengan lagu",
+                    "gambar": "Anak menari gerak menanam jagung"
+                  },
+                  {
+                    "id": "memasak",
+                    "label": "Memasak di dapur",
+                    "gambar": "Anak memasak di dapur"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bermain bola",
+                    "gambar": "Anak menendang bola"
+                  }
+                ],
+                "kunci": "jagung",
+                "petunjuk": "Cari gerak yang mengikuti lagu.",
+                "alasan": "Gerak menanam jagung dengan lagu adalah gerak tari."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana gerak tari?",
+                "pilihan": [
+                  {
+                    "id": "jongkok",
+                    "label": "Jongkok",
+                    "gambar": "Anak berjongkok"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Gerak tangan berirama",
+                    "gambar": "Anak menari dengan tangan terentang indah"
+                  },
+                  {
+                    "id": "menyapu",
+                    "label": "Menyapu lantai",
+                    "gambar": "Anak menyapu lantai dengan sapu"
+                  }
+                ],
+                "kunci": "tangan",
+                "petunjuk": "Cari gerak yang berirama dan indah.",
+                "alasan": "Gerak tangan berirama adalah gerak tari."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Beda gerak sehari-hari dan gerak tari",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Ciri gerak tari",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Gerak tari dibuat supaya bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat selesai"
+                  },
+                  {
+                    "id": "indah",
+                    "label": "Berirama dan indah"
+                  },
+                  {
+                    "id": "capek",
+                    "label": "Membuat lelah"
+                  }
+                ],
+                "kunci": "indah",
+                "petunjuk": "Ingat kesimpulan kita tentang tari.",
+                "alasan": "Gerak tari punya irama dan dibentuk supaya indah."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gerak sehari-hari kita lakukan untuk apa?",
+                "pilihan": [
+                  {
+                    "id": "hidup",
+                    "label": "Untuk kebutuhan hidup"
+                  },
+                  {
+                    "id": "pentas",
+                    "label": "Untuk pentas di panggung"
+                  },
+                  {
+                    "id": "lomba",
+                    "label": "Untuk lomba menari"
+                  }
+                ],
+                "kunci": "hidup",
+                "petunjuk": "Ingat orang menyapu dan memasak.",
+                "alasan": "Gerak sehari-hari kita lakukan karena kebutuhan hidup."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mengolah gerak jadi tari",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Gerak menyapu mau dijadikan tari. Apa yang ditambahkan?",
+                "pilihan": [
+                  {
+                    "id": "hitungan",
+                    "label": "Hitungan dan lagu"
+                  },
+                  {
+                    "id": "sapu",
+                    "label": "Sapu yang baru"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam yang lama"
+                  }
+                ],
+                "kunci": "hitungan",
+                "petunjuk": "Tari punya irama.",
+                "alasan": "Gerak sehari-hari diberi hitungan dan diikuti lagu, jadi gerak tari."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara kita melakukan gerak tari?",
+                "pilihan": [
+                  {
+                    "id": "asal",
+                    "label": "Bergerak asal-asalan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Berdiri diam saja"
+                  },
+                  {
+                    "id": "ikut-lagu",
+                    "label": "Pakai hitungan, ikuti lagu"
+                  }
+                ],
+                "kunci": "ikut-lagu",
+                "petunjuk": "Tari punya irama.",
+                "alasan": "Gerak tari memakai hitungan dan mengikuti lagunya."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bagian tubuh atas dan bawah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana bagian tubuh atas?",
+                "pilihan": [
+                  {
+                    "id": "kaki",
+                    "label": "Kaki",
+                    "gambar": "Sepasang kaki"
+                  },
+                  {
+                    "id": "bahu",
+                    "label": "Bahu",
+                    "gambar": "Bahu anak"
+                  },
+                  {
+                    "id": "pinggul",
+                    "label": "Pinggul",
+                    "gambar": "Pinggul anak"
+                  }
+                ],
+                "kunci": "bahu",
+                "petunjuk": "Bagian atas dekat kepala.",
+                "alasan": "Bahu termasuk bagian tubuh atas."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana bagian tubuh bawah?",
+                "pilihan": [
+                  {
+                    "id": "kepala",
+                    "label": "Kepala",
+                    "gambar": "Kepala anak"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Tangan",
+                    "gambar": "Tangan anak"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Kaki",
+                    "gambar": "Sepasang kaki"
+                  }
+                ],
+                "kunci": "kaki",
+                "petunjuk": "Bagian bawah dekat lantai.",
+                "alasan": "Kaki termasuk bagian tubuh bawah."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana bagian tubuh atas?",
+                "pilihan": [
+                  {
+                    "id": "tangan",
+                    "label": "Tangan",
+                    "gambar": "Tangan anak"
+                  },
+                  {
+                    "id": "pinggang",
+                    "label": "Pinggang",
+                    "gambar": "Pinggang anak"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Kaki",
+                    "gambar": "Sepasang kaki"
+                  }
+                ],
+                "kunci": "tangan",
+                "petunjuk": "Bagian atas dekat kepala.",
+                "alasan": "Tangan termasuk bagian tubuh atas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membuat gerak tari sederhana",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Hitungan tari",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Hitungan tari biasanya sampai berapa?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "Sampai empat"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "Sampai sepuluh"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "Sampai delapan"
+                  }
+                ],
+                "kunci": "delapan",
+                "petunjuk": "Satu kali delapan.",
+                "alasan": "Hitungan tari biasanya satu sampai delapan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Sudah sampai hitungan delapan. Lalu mulai dari berapa?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Dari satu lagi"
+                  },
+                  {
+                    "id": "sembilan",
+                    "label": "Dari sembilan"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "Dari sepuluh"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Hitungan tari berulang.",
+                "alasan": "Setelah delapan, hitungan kembali ke satu."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Berpose di akhir hitungan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kamu memetik mangga delapan hitungan. Pada hitungan delapan?",
+                "pilihan": [
+                  {
+                    "id": "pose",
+                    "label": "Berhenti dan berpose"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari keluar"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Makan mangga"
+                  }
+                ],
+                "kunci": "pose",
+                "petunjuk": "Ingat latihan gerak mangga.",
+                "alasan": "Pada hitungan delapan, gerak berhenti dan berpose."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kamu membersihkan jendela delapan hitungan. Pada hitungan delapan?",
+                "pilihan": [
+                  {
+                    "id": "tidur",
+                    "label": "Tidur sebentar"
+                  },
+                  {
+                    "id": "pose",
+                    "label": "Berhenti dan berpose"
+                  },
+                  {
+                    "id": "teriak",
+                    "label": "Berteriak keras"
+                  }
+                ],
+                "kunci": "pose",
+                "petunjuk": "Ingat latihan gerak jendela.",
+                "alasan": "Pada hitungan delapan, gerak berhenti dan berpose."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Urutkan langkah gerak",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan latihan geraknya.",
+                "butir": [
+                  "Gerakkan tubuh bagian atas",
+                  "Gerakkan tubuh bagian bawah",
+                  "Gabungkan atas dan bawah"
+                ],
+                "petunjuk": "Mulai dari bagian atas.",
+                "alasan": "Atas dulu, lalu bawah, lalu keduanya digabung."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan gerak mangga.",
+                "butir": [
+                  "Memetik mangga",
+                  "Memindahkan mangga yang berat",
+                  "Gabungkan kedua gerak"
+                ],
+                "petunjuk": "Mangga dipetik dulu.",
+                "alasan": "Petik, pindahkan, lalu kedua gerak digabung bergantian."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Etika penari dan penonton",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Penonton yang baik",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap penonton yang baik?",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Berdiri dan berlari-lari",
+                    "gambar": "Anak berlari di depan panggung"
+                  },
+                  {
+                    "id": "rapi",
+                    "label": "Duduk dengan rapi",
+                    "gambar": "Anak duduk rapi menghadap panggung"
+                  },
+                  {
+                    "id": "canda",
+                    "label": "Bercanda dengan teman",
+                    "gambar": "Dua anak bercanda"
+                  }
+                ],
+                "kunci": "rapi",
+                "petunjuk": "Penonton membuat pertunjukan nyaman.",
+                "alasan": "Penonton yang baik duduk dengan rapi."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap penonton yang baik?",
+                "pilihan": [
+                  {
+                    "id": "lihat",
+                    "label": "Melihat ke arah penari",
+                    "gambar": "Anak menatap penari"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tidur di kursi",
+                    "gambar": "Anak tertidur"
+                  },
+                  {
+                    "id": "menoleh",
+                    "label": "Menoleh ke mana-mana",
+                    "gambar": "Anak menoleh ke belakang"
+                  }
+                ],
+                "kunci": "lihat",
+                "petunjuk": "Penonton memperhatikan penari.",
+                "alasan": "Penonton yang baik melihat ke arah penari."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Tari sudah selesai. Penonton yang baik melakukan apa?",
+                "pilihan": [
+                  {
+                    "id": "pergi",
+                    "label": "Langsung pergi"
+                  },
+                  {
+                    "id": "bengong",
+                    "label": "Bengong saja"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Memberikan tepuk tangan"
+                  }
+                ],
+                "kunci": "tepuk",
+                "petunjuk": "Hargai penari.",
+                "alasan": "Penonton yang baik memberikan tepuk tangan."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Penari yang baik",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap penari yang baik?",
+                "pilihan": [
+                  {
+                    "id": "canda",
+                    "label": "Menari sambil bercanda"
+                  },
+                  {
+                    "id": "percaya-diri",
+                    "label": "Menari dengan percaya diri"
+                  },
+                  {
+                    "id": "asal",
+                    "label": "Menari asal-asalan"
+                  }
+                ],
+                "kunci": "percaya-diri",
+                "petunjuk": "Penari tampil dengan berani.",
+                "alasan": "Penari yang baik menari dengan percaya diri."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap penari yang baik?",
+                "pilihan": [
+                  {
+                    "id": "sesuai",
+                    "label": "Menari sesuai gerak dan lagu"
+                  },
+                  {
+                    "id": "malu",
+                    "label": "Menari malu-malu"
+                  },
+                  {
+                    "id": "canda",
+                    "label": "Menari sambil bercanda"
+                  }
+                ],
+                "kunci": "sesuai",
+                "petunjuk": "Ingat gerak dan lagunya.",
+                "alasan": "Penari yang baik menari sesuai gerakan dan lagu."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap penari yang baik?",
+                "pilihan": [
+                  {
+                    "id": "asal",
+                    "label": "Menari asal-asalan"
+                  },
+                  {
+                    "id": "malu",
+                    "label": "Menari malu-malu"
+                  },
+                  {
+                    "id": "serius",
+                    "label": "Menari dengan serius"
+                  }
+                ],
+                "kunci": "serius",
+                "petunjuk": "Penari menari sungguh-sungguh.",
+                "alasan": "Penari yang baik menari dengan serius."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Penari dan penonton",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Pertunjukan tari perlu siapa saja?",
+                "pilihan": [
+                  {
+                    "id": "penari",
+                    "label": "Penari saja"
+                  },
+                  {
+                    "id": "keduanya",
+                    "label": "Penari dan penonton"
+                  },
+                  {
+                    "id": "penonton",
+                    "label": "Penonton saja"
+                  }
+                ],
+                "kunci": "keduanya",
+                "petunjuk": "Ada yang menari, ada yang menonton.",
+                "alasan": "Pertunjukan perlu penari dan penonton."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Penonton berisik dan berlari-lari. Apa akibatnya?",
+                "pilihan": [
+                  {
+                    "id": "terganggu",
+                    "label": "Penari jadi terganggu"
+                  },
+                  {
+                    "id": "bagus",
+                    "label": "Tarinya makin bagus"
+                  },
+                  {
+                    "id": "biasa",
+                    "label": "Tidak ada akibatnya"
+                  }
+                ],
+                "kunci": "terganggu",
+                "petunjuk": "Bayangkan kamu sedang menari.",
+                "alasan": "Penari dan penonton lain jadi terganggu."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Gerak sehari-hari kita lakukan untuk kebutuhan hidup.",
+    "Gerak tari punya irama dan dibentuk supaya indah.",
+    "Gerak sehari-hari bisa diolah menjadi gerak tari.",
+    "Hitungan tari biasanya satu sampai delapan.",
+    "Penari tampil percaya diri dan penonton menonton dengan baik."
+  ]
+}
