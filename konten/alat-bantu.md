@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## IPAS kelas 4
+
+Alat bantu yang dipakai bab IPAS kelas 4 (Edisi Revisi 2023).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-energi` | Kartu bentuk energi | IPAS kelas 4 | Set kartu bergambar bentuk energi: kimia, listrik, gerak, panas, cahaya, bunyi. Kartu bisa diseret ke benda untuk menyebut energi yang dibutuhkan dan dihasilkan; benda yang tepat menyala dan berbunyi pelan. Dipakai juga untuk menandai energi yang terbuang (panas, asap). | ipas-4-1 | BS hlm. 3-7, 20-21; BG hlm. 36, 48 (Kartu Transformasi Energi) |
+| `alat-panah-alur-energi` | Papan alur perubahan energi | IPAS kelas 4 | Deretan kotak kosong yang dihubungkan panah. Anak menyeret kartu benda atau kartu energi ke kotak secara berurutan (matahari, panel surya, listrik, radio). Bila urutannya lengkap, panah menyala satu per satu dan alat di ujung bekerja. Bisa memuat 3-7 kotak. | ipas-4-1 | BS hlm. 6-7, 13, 16, 21; BG hlm. 51 |

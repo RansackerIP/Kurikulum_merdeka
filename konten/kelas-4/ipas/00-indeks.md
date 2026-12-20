@@ -1,0 +1,20 @@
+# IPAS Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas IV (Edisi Revisi), Amalia Fitri dkk., 2023 (`sumber/kelas-4/ipas/buku-guru.pdf`)
+Buku Siswa: Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas IV (Edisi Revisi), Amalia Fitri dkk., 2023 (`sumber/kelas-4/ipas/buku-siswa.pdf`)
+
+Urutan mengikuti buku (8 bab). Kode bab = `ipas-4-<nomor>`. Subbab = Topik A, B, C di Buku Siswa. Halaman PDF: Buku Guru = hlm. cetak + 12, Buku Siswa = hlm. cetak + 8.
+
+| No | Bab | Folder | Prasyarat | Status |
+|----|-----|--------|-----------|--------|
+| 1 | Mengubah Bentuk Energi | `bab-01-mengubah-bentuk-energi/` | ipas-3-6, ipas-3-4 | review-guru |
+| 2 | Gaya di Sekitar Kita | – | – | mentah |
+| 3 | Di Sini Tempat Tinggalku! | – | – | mentah |
+| 4 | Iklim dan Perubahannya | – | – | mentah |
+| 5 | Ini Khas Daerahku! | – | – | mentah |
+| 6 | Peranku di Lingkungan Sekolah dan Masyarakat | – | – | mentah |
+| 7 | Keragaman Budaya dan Kearifan Lokal | – | – | mentah |
+| 8 | Menjadi Pahlawan Lingkungan | – | – | mentah |
+
+Alat bantu lintas bab: `konten/alat-bantu.md` (bagian IPAS kelas 4).
