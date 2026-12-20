@@ -141,4 +141,4 @@ Status:
 | 6 | pendidikan-agama-buddha | 5 | Menghormati Ibadah Berbagai Aliran dan Agama Lain | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-05-menghormati-ibadah-berbagai-aliran-dan-agama-lain/ |
 | 6 | pendidikan-agama-buddha | 6 | Mendukung Kegiatan Puja | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-06-mendukung-kegiatan-puja/ |
 | 6 | pendidikan-agama-buddha | 7 | Hak-Kewajiban Anak dan Peserta Didik | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-07-hak-kewajiban-anak-dan-peserta-didik/ |
-| 6 | pendidikan-agama-buddha | 8 | Hak dan Kewajiban Umat Buddha, Warga Negara, dan Masyarakat | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 8 | Hak dan Kewajiban Umat Buddha, Warga Negara, dan Masyarakat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-08-hak-dan-kewajiban-umat-buddha-warga-negara-dan-masyarakat/ |
