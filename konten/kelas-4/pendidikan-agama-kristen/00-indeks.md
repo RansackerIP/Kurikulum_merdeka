@@ -20,3 +20,4 @@ Tiap pelajaran punya 5 soal pilihan ganda dengan kunci di Buku Guru; soal lain d
 | 7 | Ibadah yang Sejati | `kristen-4-7` | `bab-07-ibadah-yang-sejati/` | 63-76 / 101-114 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-4-5` | review-guru |
 | 8 | Melayani dengan Segenap Hati | `kristen-4-8` | `bab-08-melayani-dengan-segenap-hati/` | 77-86 / 115-130 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-4-7` | review-guru |
 | 9 | Aku Bersedia Melayani | `kristen-4-9` | `bab-09-aku-bersedia-melayani/` | 87-98 / 131-144 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-4-8` | review-guru |
+| 10 | Mensyukuri Keberagaman dalam Masyarakat Indonesia | `kristen-4-10` | `bab-10-mensyukuri-keberagaman-dalam-masyarakat-indonesia/` | 99-108 / 145-158 | Gereja dan Masyarakat Majemuk (subelemen Masyarakat Majemuk) | `kristen-3-8`, `kristen-4-6` | review-guru |

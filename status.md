@@ -143,3 +143,4 @@ Status:
 | 4 | pendidikan-agama-kristen | 7 | Ibadah yang Sejati | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-07-ibadah-yang-sejati/ |
 | 4 | pendidikan-agama-kristen | 8 | Melayani dengan Segenap Hati | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-08-melayani-dengan-segenap-hati/ |
 | 4 | pendidikan-agama-kristen | 9 | Aku Bersedia Melayani | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-09-aku-bersedia-melayani/ |
+| 4 | pendidikan-agama-kristen | 10 | Mensyukuri Keberagaman dalam Masyarakat Indonesia | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-10-mensyukuri-keberagaman-dalam-masyarakat-indonesia/ |
