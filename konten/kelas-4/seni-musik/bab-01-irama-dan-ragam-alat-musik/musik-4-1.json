@@ -1,0 +1,1157 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-4-1",
+    "kelas": 4,
+    "mapel": "musik",
+    "nomor": 1,
+    "judul": "Irama dan Ragam Alat Musik",
+    "konsep": "alat musik ritmis dan melodis, tempo lambat-sedang-cepat, ketukan dan irama, pola irama dalam lagu anak, serta ensambel musik ritmis",
+    "tujuan": [
+      "Mengidentifikasi karakteristik ragam alat musik dan bunyi yang dihasilkannya.",
+      "Mengimitasi tempo alat musik ritmis atau melodis.",
+      "Mengimitasi pola irama alat musik ritmis dan melodis.",
+      "Mengimitasi pola bunyi, baik yang menggunakan anggota tubuh maupun menggunakan alat musik ritmis dan melodis."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas IV (Edisi Revisi 2023) hlm. 23-82 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (bahan bacaan hlm. 64-82, LKPD dan Penilaian Sumatif hlm. 57-63, kunci hlm. 243-244). Subbab A-D = Kegiatan Pembelajaran 1-4 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "alat musik ritmis",
+      "arti": "Alat musik untuk memainkan irama dan mengatur tempo, tidak memainkan melodi."
+    },
+    {
+      "kata": "alat musik melodis",
+      "arti": "Alat musik yang dapat memainkan rangkaian nada atau melodi."
+    },
+    {
+      "kata": "tempo",
+      "arti": "Kecepatan dalam memainkan musik: lambat, sedang, atau cepat."
+    },
+    {
+      "kata": "bpm",
+      "arti": "Beats per minute, jumlah ketukan dalam satu menit."
+    },
+    {
+      "kata": "ketukan",
+      "arti": "Denyut tetap dalam lagu, seperti detak jantung."
+    },
+    {
+      "kata": "irama",
+      "arti": "Pola bunyi, diam, dan tekanan dalam lagu; disebut juga ritme."
+    },
+    {
+      "kata": "pola irama",
+      "arti": "Susunan bunyi dan diam yang dimainkan berulang untuk mengiringi lagu."
+    },
+    {
+      "kata": "ensambel",
+      "arti": "Bermain musik bersama-sama oleh dua orang atau lebih."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "hafal-gambar-alat",
+      "anggapan": "Mengenal alat musik cukup dengan menghafal gambarnya.",
+      "pelurusan": "Kita juga perlu mengenali bunyi tiap alat musik."
+    },
+    {
+      "id": "ritmis-selalu-dipukul",
+      "anggapan": "Semua alat musik ritmis dimainkan dengan cara dipukul.",
+      "pelurusan": "Marakas dan tamborin dimainkan dengan cara digoyang."
+    },
+    {
+      "id": "tempo-boleh-berubah",
+      "anggapan": "Saat bermain bersama, tempo boleh berubah-ubah sesuka hati.",
+      "pelurusan": "Tempo yang tidak stabil membuat musik bersama tidak kompak."
+    },
+    {
+      "id": "ketukan-sama-irama",
+      "anggapan": "Ketukan dan irama itu sama.",
+      "pelurusan": "Ketukan tetap seperti detak jantung, irama mengikuti suku kata lirik."
+    },
+    {
+      "id": "iringan-sama-lirik",
+      "anggapan": "Pola irama iringan selalu sama dengan suku kata lirik.",
+      "pelurusan": "Pola iringan bisa berbeda dari irama lirik dan diulang-ulang."
+    },
+    {
+      "id": "titik-tidak-dihitung",
+      "anggapan": "Tanda titik dalam pola irama boleh dilewati.",
+      "pelurusan": "Tanda titik berarti bunyi ditahan satu ketuk lagi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "alat-ritmis",
+      "judul": "Alat musik ritmis",
+      "penjelasan": [
+        "Alat musik ritmis memainkan irama dalam suatu pola.",
+        "Alat ini tidak memainkan rangkaian nada atau melodi.",
+        "Tugasnya mengatur tempo dan irama saat bermain musik.",
+        "Bentuknya sederhana dan dimainkan dengan cara dipukul atau digoyang.",
+        "Yang dipukul: gendang, drum, tifa, rebana, triangle, dan ketipung.",
+        "Yang digoyang: marakas dan tamborin.",
+        "Kenali bunyinya juga, bukan hanya bentuknya."
+      ],
+      "contoh": [
+        "Gendang dipukul dengan telapak tangan.",
+        "Marakas dikocok sehingga isinya berbunyi."
+      ],
+      "ideInteraksi": "Kartu alat musik ritmis muncul satu per satu. Anak mengetuk kartu untuk mendengar bunyinya, lalu menggeser kartu ke kotak Dipukul atau Digoyang.",
+      "gambar": [
+        "Gendang, drum, kastanyet, tamborin, tifa, rebana, simbal tangan, triangle, ketipung, marakas."
+      ]
+    },
+    {
+      "id": "alat-melodis",
+      "judul": "Alat musik melodis",
+      "penjelasan": [
+        "Alat musik melodis dapat memainkan rangkaian nada atau melodi.",
+        "Alat ini juga bisa memainkan tangga nada.",
+        "Cara memainkannya bermacam-macam.",
+        "Dipukul: piano dan marimba.",
+        "Digesek: biola dan cello.",
+        "Ditiup: flute dan klarinet dari kelompok tiup kayu.",
+        "Ditiup: trompet dan tuba dari kelompok tiup logam.",
+        "Dipetik: gitar, harpa, dan kecapi."
+      ],
+      "contoh": [
+        "Tuba terbuat dari logam.",
+        "Biola dimainkan dengan cara digesek."
+      ],
+      "ideInteraksi": "Lima rak bertuliskan Pukul, Gesek, Tiup Kayu, Tiup Logam, dan Petik. Anak mendengar bunyi alat musik, lalu menaruh kartunya di rak yang cocok.",
+      "gambar": [
+        "Piano, marimba, biola, cello, flute, klarinet, trompet, tuba, gitar, harpa."
+      ]
+    },
+    {
+      "id": "tempo",
+      "judul": "Tempo lambat, sedang, dan cepat",
+      "penjelasan": [
+        "Tempo adalah kecepatan dalam memainkan musik.",
+        "Tempo bisa ditulis dengan angka bpm, artinya ketukan per menit.",
+        "Tempo juga ditulis dengan istilah bahasa Italia.",
+        "Lambat: largo (40-64 bpm) dan adagio (65-75 bpm).",
+        "Sedang: andante (76-89 bpm) dan moderato (90-115 bpm).",
+        "Cepat: allegro (120-129 bpm) dan vivace (130-169 bpm).",
+        "Andante artinya berjalan, sedang seperti langkah orang berjalan.",
+        "Metronom membantu kita menjaga tempo tetap stabil."
+      ],
+      "contoh": [
+        "Berjalan santai mengikuti tempo andante.",
+        "Bertepuk lebih cepat untuk tempo allegro."
+      ],
+      "ideInteraksi": "Metronom di layar berayun. Anak menggeser tombol tempo dari largo ke vivace dan berjalan di tempat mengikuti bunyinya. Kak Tata bertanya: tempo ini lambat, sedang, atau cepat?",
+      "gambar": [
+        "Metronom dengan bandul berayun dan angka bpm."
+      ]
+    },
+    {
+      "id": "ketukan-irama",
+      "judul": "Ketukan dan irama",
+      "penjelasan": [
+        "Ketukan adalah denyut tetap dalam lagu.",
+        "Detak jantung kita termasuk ketukan.",
+        "Irama disebut juga ritme.",
+        "Irama adalah pola bunyi, diam, dan tekanan dalam lagu.",
+        "Irama lirik mengikuti suku kata lagu.",
+        "Ketukan dan irama berbeda, tetapi dimainkan bersamaan.",
+        "Contoh: tepuk tangan untuk irama, entak kaki untuk ketukan."
+      ],
+      "contoh": [
+        "Lagu Anak Gembala: tepuk tiap suku kata, entak kaki tiap ketukan.",
+        "Ka-re-na A-ku Se-nang Be-ker-ja ditepuk sepuluh kali."
+      ],
+      "ideInteraksi": "Lirik lagu muncul per suku kata dengan tanda X (tepuk) dan baris T (entak kaki) di bawahnya. Anak mengetuk tombol Tepuk mengikuti X dan tombol Kaki mengikuti T.",
+      "gambar": [
+        "Tabel lirik Anak Gembala: baris suku kata, baris X untuk tepuk, baris T untuk ketukan."
+      ]
+    },
+    {
+      "id": "lagu-anak",
+      "judul": "Lagu anak dan penciptanya",
+      "penjelasan": [
+        "Lagu anak biasanya sederhana dan temanya sesuai dunia anak.",
+        "Liriknya pendek dan bahasanya mudah dimengerti.",
+        "Rentang nadanya tidak terlalu luas supaya mudah dinyanyikan.",
+        "Ibu Soed menciptakan Burung Kutilang, Kupu-Kupu, dan Becak.",
+        "Pak Kasur menciptakan Naik Delman, Kebunku, dan Bangun Tidur.",
+        "A.T. Mahmud menciptakan Anak Gembala, Pelangi, dan Paman Datang."
+      ],
+      "contoh": [
+        "Paman Datang hanya memakai nada do sampai la.",
+        "Pemandangan dan Anak Gembala karya A.T. Mahmud."
+      ],
+      "ideInteraksi": "Kartu lagu berisi judul dan potongan musik. Anak memutar lagu, lalu memasangkannya dengan foto ilustrasi penciptanya.",
+      "gambar": [
+        "Ilustrasi Ibu Soed bermain biola, Pak Kasur, dan A.T. Mahmud sebagai guru TK."
+      ]
+    },
+    {
+      "id": "simbol-pola-irama",
+      "judul": "Simbol ketukan dalam pola irama",
+      "penjelasan": [
+        "Pola irama bisa ditulis dengan simbol sederhana.",
+        "Huruf x berarti bunyi, dimainkan dengan bertepuk tangan.",
+        "Tanda titik berarti bunyi ditahan satu ketuk dengan tangan tertutup.",
+        "Angka 0 berarti diam atau istirahat dengan telapak tangan terbuka.",
+        "x . . . bernilai 4 ketuk, x . . bernilai 3 ketuk.",
+        "x . bernilai 2 ketuk, x bernilai 1 ketuk.",
+        "Dua x bergaris atas berarti dua bunyi dalam satu ketuk.",
+        "Pola iringan dimainkan berulang untuk mengiringi lagu."
+      ],
+      "contoh": [
+        "Iringan Menanam Jagung: x . x . | x . x . (tepuk tiap dua ketuk).",
+        "Iringan Menanam Jagung: x x x x | 0 . . . (empat tepuk lalu diam)."
+      ],
+      "ideInteraksi": "Papan pola irama berisi empat kotak ketukan. Anak menaruh kartu x, titik, atau 0, lalu menekan Putar. Tokoh menepuk, menggenggam, atau membuka tangan mengikuti pola sambil lagu diputar.",
+      "gambar": [
+        "Tabel simbol ketukan: x . . . = 4, x . . = 3, x . = 2, x = 1, dua x bergaris = 1/2."
+      ]
+    },
+    {
+      "id": "ensambel",
+      "judul": "Ensambel musik ritmis",
+      "penjelasan": [
+        "Ensambel berasal dari kata Prancis ensemble, artinya bersama-sama.",
+        "Ensambel adalah bermain musik bersama oleh dua orang atau lebih.",
+        "Contohnya band, paduan suara, dan orkestra.",
+        "Ensambel musik ritmis memadukan vokal, perkusi tubuh, dan alat musik ritmis.",
+        "Tiap pemain punya peran dan pola irama sendiri.",
+        "Lagunya sederhana, misalnya Paman Datang, Tokecang, atau Gundhul Pacul.",
+        "Bermain bersama melatih sikap tertib, kreatif, dan kerja sama."
+      ],
+      "contoh": [
+        "Penyanyi bernyanyi, satu teman mengentak kaki, teman lain memukul sendok.",
+        "Marakas dari botol berisi pasir atau beras."
+      ],
+      "ideInteraksi": "Panggung ensambel dengan tiga lajur: penyanyi, perkusi tubuh, dan alat ritmis. Anak memilih alat untuk tiap lajur, lalu semua lajur dimainkan bersama mengikuti metronom.",
+      "gambar": [
+        "Kelompok anak bermain ensambel: penyanyi, pengentak kaki, pemukul sendok, pemain marakas botol."
+      ]
+    },
+    {
+      "id": "tampil-ensambel",
+      "judul": "Berlatih dan tampil bersama",
+      "penjelasan": [
+        "Buat kelompok berisi 5-7 orang.",
+        "Musyawarahkan peran, alat musik, lagu, dan pola irama.",
+        "Tulis jadwal latihan di lembar portofolio.",
+        "Berlatih bersama, juga di luar jam pelajaran.",
+        "Saat tampil: perkenalan, penampilan, lalu salam penutup.",
+        "Penonton bertepuk tangan dan tertib selama kelompok lain tampil."
+      ],
+      "contoh": [
+        "Lembar portofolio berisi judul lagu, peran, nama, dan jadwal latihan."
+      ],
+      "ideInteraksi": "Anak menyusun kartu langkah persiapan ensambel menjadi urutan yang benar. Setelah itu tokoh kelompok tampil dan anak menekan tombol tepuk tangan saat salam penutup.",
+      "gambar": [
+        "Kelompok anak memberi salam penutup di depan kelas, teman lain bertepuk tangan."
+      ]
+    }
+  ],
+  "ideGame": "Pasar Bunyi: di pasar ada lapak alat musik. Anak mendengar bunyi, lalu membeli alat yang cocok dan memasukkannya ke keranjang Ritmis atau Melodis. Di babak akhir alat-alat itu dipakai bersama dalam ensambel; metronom harus dijaga stabil supaya semua pemain kompak.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengenal alat musik tradisional di daerahnya dan menirukan pola iramanya.",
+      "belum-konsisten": "Putar bunyi alat musik di rumah, lalu tebak bersama namanya dan cara memainkannya.",
+      "perlu-didampingi": "Bertepuk dan mengentak kaki mengikuti lagu anak bersama setiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal ragam alat musik",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Ritmis atau melodis",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Gendang termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "alat-musik-ritmis",
+                    "label": "Alat musik ritmis"
+                  },
+                  {
+                    "id": "alat-musik-melodis",
+                    "label": "Alat musik melodis"
+                  }
+                ],
+                "kunci": "alat-musik-ritmis",
+                "petunjuk": "Gendang dipukul untuk menjaga irama.",
+                "alasan": "Gendang tidak memainkan melodi, jadi termasuk alat musik ritmis."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Biola termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "alat-musik-ritmis",
+                    "label": "Alat musik ritmis"
+                  },
+                  {
+                    "id": "alat-musik-melodis",
+                    "label": "Alat musik melodis"
+                  }
+                ],
+                "kunci": "alat-musik-melodis",
+                "petunjuk": "Biola bisa memainkan lagu dengan banyak nada.",
+                "alasan": "Biola dapat memainkan rangkaian nada, jadi termasuk alat musik melodis."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Klarinet termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "alat-musik-melodis",
+                    "label": "Alat musik melodis"
+                  },
+                  {
+                    "id": "alat-musik-ritmis",
+                    "label": "Alat musik ritmis"
+                  }
+                ],
+                "kunci": "alat-musik-melodis",
+                "petunjuk": "Klarinet ditiup dan bisa memainkan melodi.",
+                "alasan": "Klarinet termasuk alat musik tiup kayu yang memainkan melodi."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Cara memainkan alat musik",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara memainkan marakas?",
+                "pilihan": [
+                  {
+                    "id": "dipetik",
+                    "label": "Dipetik"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  },
+                  {
+                    "id": "digesek",
+                    "label": "Digesek"
+                  },
+                  {
+                    "id": "digoyang",
+                    "label": "Digoyang"
+                  }
+                ],
+                "kunci": "digoyang",
+                "petunjuk": "Marakas berisi butiran kecil di dalamnya.",
+                "alasan": "Marakas dimainkan dengan cara digoyang sehingga isinya berbunyi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara memainkan biola?",
+                "pilihan": [
+                  {
+                    "id": "digesek",
+                    "label": "Digesek"
+                  },
+                  {
+                    "id": "digoyang",
+                    "label": "Digoyang"
+                  },
+                  {
+                    "id": "dipukul",
+                    "label": "Dipukul"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  }
+                ],
+                "kunci": "digesek",
+                "petunjuk": "Biola dimainkan dengan alat penggesek.",
+                "alasan": "Biola termasuk alat musik gesek."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara memainkan gitar?",
+                "pilihan": [
+                  {
+                    "id": "digesek",
+                    "label": "Digesek"
+                  },
+                  {
+                    "id": "dipetik",
+                    "label": "Dipetik"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  },
+                  {
+                    "id": "digoyang",
+                    "label": "Digoyang"
+                  }
+                ],
+                "kunci": "dipetik",
+                "petunjuk": "Jari menarik senar gitar lalu melepasnya.",
+                "alasan": "Gitar termasuk alat musik petik, seperti harpa dan kecapi."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bahan dan kelompok alat",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Tuba terbuat dari bahan apa?",
+                "pilihan": [
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  },
+                  {
+                    "id": "kulit-hewan",
+                    "label": "Kulit hewan"
+                  },
+                  {
+                    "id": "logam",
+                    "label": "Logam"
+                  },
+                  {
+                    "id": "bambu",
+                    "label": "Bambu"
+                  }
+                ],
+                "kunci": "logam",
+                "petunjuk": "Tuba termasuk kelompok tiup logam.",
+                "alasan": "Tuba terbuat dari logam."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Trompet dan tuba termasuk kelompok alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "tiup-kayu",
+                    "label": "Tiup kayu"
+                  },
+                  {
+                    "id": "gesek",
+                    "label": "Gesek"
+                  },
+                  {
+                    "id": "petik",
+                    "label": "Petik"
+                  },
+                  {
+                    "id": "tiup-logam",
+                    "label": "Tiup logam"
+                  }
+                ],
+                "kunci": "tiup-logam",
+                "petunjuk": "Keduanya ditiup dan berwarna logam mengilap.",
+                "alasan": "Trompet dan tuba termasuk alat musik tiup logam (brass)."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Piano dan marimba termasuk kelompok alat musik melodis apa?",
+                "pilihan": [
+                  {
+                    "id": "pukul-melodis",
+                    "label": "Pukul melodis"
+                  },
+                  {
+                    "id": "tiup-logam",
+                    "label": "Tiup logam"
+                  },
+                  {
+                    "id": "gesek",
+                    "label": "Gesek"
+                  },
+                  {
+                    "id": "petik",
+                    "label": "Petik"
+                  }
+                ],
+                "kunci": "pukul-melodis",
+                "petunjuk": "Tuts piano menggerakkan palu kecil yang memukul senar.",
+                "alasan": "Piano dan marimba termasuk alat musik pukul melodis (perkusif)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Tempo dan irama",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arti tempo",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa istilah untuk cepat lambatnya musik?",
+                "pilihan": [
+                  {
+                    "id": "irama",
+                    "label": "Irama"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Tempo"
+                  },
+                  {
+                    "id": "ensambel",
+                    "label": "Ensambel"
+                  },
+                  {
+                    "id": "melodi",
+                    "label": "Melodi"
+                  }
+                ],
+                "kunci": "tempo",
+                "petunjuk": "Istilah ini juga dipakai pada metronom.",
+                "alasan": "Tempo adalah kecepatan dalam memainkan musik."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti tempo andante?",
+                "pilihan": [
+                  {
+                    "id": "sangat-cepat-dan-lincah",
+                    "label": "Sangat cepat dan lincah"
+                  },
+                  {
+                    "id": "sedang-seperti-orang-berjalan",
+                    "label": "Sedang, seperti orang berjalan"
+                  },
+                  {
+                    "id": "sangat-lambat-dan-berat",
+                    "label": "Sangat lambat dan berat"
+                  }
+                ],
+                "kunci": "sedang-seperti-orang-berjalan",
+                "petunjuk": "Andante berasal dari kata Italia yang berarti berjalan.",
+                "alasan": "Andante adalah tempo sedang, seperti langkah orang berjalan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa arti bpm pada tempo?",
+                "pilihan": [
+                  {
+                    "id": "bunyi-per-meter",
+                    "label": "Bunyi per meter"
+                  },
+                  {
+                    "id": "birama-per-menit",
+                    "label": "Birama per menit"
+                  },
+                  {
+                    "id": "ketukan-per-menit",
+                    "label": "Ketukan per menit"
+                  }
+                ],
+                "kunci": "ketukan-per-menit",
+                "petunjuk": "Bpm singkatan dari beats per minute.",
+                "alasan": "Bpm menunjukkan jumlah ketukan dalam satu menit."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Lambat, sedang, atau cepat",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Largo dan adagio termasuk tempo apa?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  }
+                ],
+                "kunci": "lambat",
+                "petunjuk": "Largo sekitar 40-64 bpm.",
+                "alasan": "Largo dan adagio termasuk tempo lambat."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Allegro dan vivace termasuk tempo apa?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Vivace artinya hidup dan lincah.",
+                "alasan": "Allegro dan vivace termasuk tempo cepat."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Andante dan moderato termasuk tempo apa?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  }
+                ],
+                "kunci": "sedang",
+                "petunjuk": "Moderato artinya sedang.",
+                "alasan": "Andante dan moderato termasuk tempo sedang."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Ketukan atau irama",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Detak jantung manusia termasuk ketukan atau irama?",
+                "pilihan": [
+                  {
+                    "id": "irama",
+                    "label": "Irama"
+                  },
+                  {
+                    "id": "ketukan",
+                    "label": "Ketukan"
+                  }
+                ],
+                "kunci": "ketukan",
+                "petunjuk": "Detak jantung berdenyut tetap dan teratur.",
+                "alasan": "Detak jantung termasuk ketukan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bertepuk mengikuti setiap suku kata lirik disebut memainkan apa?",
+                "pilihan": [
+                  {
+                    "id": "ketukan",
+                    "label": "Ketukan"
+                  },
+                  {
+                    "id": "irama",
+                    "label": "Irama"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Tempo"
+                  }
+                ],
+                "kunci": "irama",
+                "petunjuk": "Suku kata lirik ada yang panjang dan ada yang pendek.",
+                "alasan": "Irama lirik dimainkan sesuai suku kata lagu."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Pada tabel lagu Anak Gembala, simbol T dimainkan dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "tepuk-tangan-tiap-suku-kata",
+                    "label": "Tepuk tangan tiap suku kata"
+                  },
+                  {
+                    "id": "bernyanyi-lebih-keras",
+                    "label": "Bernyanyi lebih keras"
+                  },
+                  {
+                    "id": "entak-kaki-atau-petik-jari",
+                    "label": "Entak kaki atau petik jari"
+                  }
+                ],
+                "kunci": "entak-kaki-atau-petik-jari",
+                "petunjuk": "Simbol T adalah ketukan tempo.",
+                "alasan": "Simbol T adalah ketukan tempo, dimainkan dengan entak kaki atau petik jari."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Pola irama dalam lagu anak",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Nilai ketukan simbol",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Simbol x . . . bernilai berapa ketuk?",
+                "pilihan": [
+                  {
+                    "id": "1-ketuk",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "2-ketuk",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "4-ketuk",
+                    "label": "4 ketuk"
+                  },
+                  {
+                    "id": "3-ketuk",
+                    "label": "3 ketuk"
+                  }
+                ],
+                "kunci": "4-ketuk",
+                "petunjuk": "Hitung x dan semua titik di belakangnya.",
+                "alasan": "x . . . bernilai 4 ketuk."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Simbol x . bernilai berapa ketuk?",
+                "pilihan": [
+                  {
+                    "id": "1-ketuk",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "3-ketuk",
+                    "label": "3 ketuk"
+                  },
+                  {
+                    "id": "4-ketuk",
+                    "label": "4 ketuk"
+                  },
+                  {
+                    "id": "2-ketuk",
+                    "label": "2 ketuk"
+                  }
+                ],
+                "kunci": "2-ketuk",
+                "petunjuk": "Satu x ditambah satu titik.",
+                "alasan": "x . bernilai 2 ketuk."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Simbol x . . bernilai berapa ketuk?",
+                "pilihan": [
+                  {
+                    "id": "3-ketuk",
+                    "label": "3 ketuk"
+                  },
+                  {
+                    "id": "1-ketuk",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "2-ketuk",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "4-ketuk",
+                    "label": "4 ketuk"
+                  }
+                ],
+                "kunci": "3-ketuk",
+                "petunjuk": "Satu x ditambah dua titik.",
+                "alasan": "x . . bernilai 3 ketuk."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Arti simbol pola irama",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti angka 0 dalam pola irama?",
+                "pilihan": [
+                  {
+                    "id": "diam-atau-istirahat",
+                    "label": "Diam atau istirahat"
+                  },
+                  {
+                    "id": "tepuk-tangan-dua-kali",
+                    "label": "Tepuk tangan dua kali"
+                  },
+                  {
+                    "id": "bunyi-paling-keras",
+                    "label": "Bunyi paling keras"
+                  }
+                ],
+                "kunci": "diam-atau-istirahat",
+                "petunjuk": "Angka 0 dipraktikkan dengan telapak tangan terbuka.",
+                "alasan": "Angka 0 adalah tanda istirahat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti tanda titik dalam pola irama?",
+                "pilihan": [
+                  {
+                    "id": "bunyi-dimainkan-cepat",
+                    "label": "Bunyi dimainkan cepat"
+                  },
+                  {
+                    "id": "bunyi-ditahan-satu-ketuk",
+                    "label": "Bunyi ditahan satu ketuk"
+                  },
+                  {
+                    "id": "lagu-sudah-selesai",
+                    "label": "Lagu sudah selesai"
+                  }
+                ],
+                "kunci": "bunyi-ditahan-satu-ketuk",
+                "petunjuk": "Titik dipraktikkan dengan kedua telapak tangan ditutup.",
+                "alasan": "Tanda titik menunjukkan ketukan yang harus ditahan."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Simbol x dalam pola irama dimainkan dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "diam-sejenak",
+                    "label": "Diam sejenak"
+                  },
+                  {
+                    "id": "menutup-mulut",
+                    "label": "Menutup mulut"
+                  },
+                  {
+                    "id": "bertepuk-tangan",
+                    "label": "Bertepuk tangan"
+                  }
+                ],
+                "kunci": "bertepuk-tangan",
+                "petunjuk": "Simbol x adalah tanda bunyi.",
+                "alasan": "Simbol x mewakili irama yang dimainkan dengan bertepuk tangan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pencipta lagu anak",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Siapa pencipta lagu Anak Gembala?",
+                "pilihan": [
+                  {
+                    "id": "a-t-mahmud",
+                    "label": "A.T. Mahmud"
+                  },
+                  {
+                    "id": "ibu-soed",
+                    "label": "Ibu Soed"
+                  },
+                  {
+                    "id": "pak-kasur",
+                    "label": "Pak Kasur"
+                  }
+                ],
+                "kunci": "a-t-mahmud",
+                "petunjuk": "Beliau pernah menjadi guru TK dan lahir di Palembang.",
+                "alasan": "Anak Gembala diciptakan oleh A.T. Mahmud."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Lagu mana yang diciptakan Ibu Soed?",
+                "pilihan": [
+                  {
+                    "id": "naik-delman",
+                    "label": "Naik Delman"
+                  },
+                  {
+                    "id": "burung-kutilang",
+                    "label": "Burung Kutilang"
+                  },
+                  {
+                    "id": "anak-gembala",
+                    "label": "Anak Gembala"
+                  }
+                ],
+                "kunci": "burung-kutilang",
+                "petunjuk": "Ibu Soed lahir di Sukabumi dan pandai bermain biola.",
+                "alasan": "Burung Kutilang adalah karya Ibu Soed."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Lagu mana yang diciptakan Pak Kasur?",
+                "pilihan": [
+                  {
+                    "id": "pelangi",
+                    "label": "Pelangi"
+                  },
+                  {
+                    "id": "burung-kutilang",
+                    "label": "Burung Kutilang"
+                  },
+                  {
+                    "id": "naik-delman",
+                    "label": "Naik Delman"
+                  }
+                ],
+                "kunci": "naik-delman",
+                "petunjuk": "Pak Kasur mengasuh acara anak di RRI dan TVRI.",
+                "alasan": "Naik Delman adalah karya Pak Kasur."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Ensambel musik ritmis",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Arti ensambel",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti ensambel?",
+                "pilihan": [
+                  {
+                    "id": "bermain-musik-bersama-sama",
+                    "label": "Bermain musik bersama-sama"
+                  },
+                  {
+                    "id": "bernyanyi-sendirian",
+                    "label": "Bernyanyi sendirian"
+                  },
+                  {
+                    "id": "mendengar-musik-di-radio",
+                    "label": "Mendengar musik di radio"
+                  }
+                ],
+                "kunci": "bermain-musik-bersama-sama",
+                "petunjuk": "Ensemble dalam bahasa Prancis artinya bersama-sama.",
+                "alasan": "Ensambel adalah bentuk permainan musik yang dilakukan bersama-sama."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Manakah yang termasuk permainan ensambel?",
+                "pilihan": [
+                  {
+                    "id": "menyanyi-sendiri-di-kamar",
+                    "label": "Menyanyi sendiri di kamar"
+                  },
+                  {
+                    "id": "paduan-suara",
+                    "label": "Paduan suara"
+                  },
+                  {
+                    "id": "bersiul-sendirian",
+                    "label": "Bersiul sendirian"
+                  }
+                ],
+                "kunci": "paduan-suara",
+                "petunjuk": "Ensambel dimainkan banyak orang bersama.",
+                "alasan": "Paduan suara, band, dan orkestra termasuk ensambel."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Ensambel dimainkan oleh paling sedikit berapa orang?",
+                "pilihan": [
+                  {
+                    "id": "satu-orang",
+                    "label": "Satu orang"
+                  },
+                  {
+                    "id": "sepuluh-orang",
+                    "label": "Sepuluh orang"
+                  },
+                  {
+                    "id": "dua-orang",
+                    "label": "Dua orang"
+                  }
+                ],
+                "kunci": "dua-orang",
+                "petunjuk": "Bermain bersama butuh teman.",
+                "alasan": "Ensambel dimainkan oleh dua orang atau lebih."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Isi ensambel musik ritmis",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Ensambel musik ritmis di bab ini terdiri atas apa saja?",
+                "pilihan": [
+                  {
+                    "id": "vokal-perkusi-tubuh-dan-alat-m",
+                    "label": "Vokal, perkusi tubuh, dan alat musik ritmis"
+                  },
+                  {
+                    "id": "hanya-piano-dan-biola",
+                    "label": "Hanya piano dan biola"
+                  },
+                  {
+                    "id": "hanya-suara-rekaman",
+                    "label": "Hanya suara rekaman"
+                  }
+                ],
+                "kunci": "vokal-perkusi-tubuh-dan-alat-m",
+                "petunjuk": "Alat musik melodis belum ditekankan di kegiatan ini.",
+                "alasan": "Ensambel ini terdiri atas vokal, perkusi tubuh, dan alat musik ritmis."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Marakas sederhana untuk ensambel bisa dibuat dari apa?",
+                "pilihan": [
+                  {
+                    "id": "kertas-yang-dilipat",
+                    "label": "Kertas yang dilipat"
+                  },
+                  {
+                    "id": "botol-berisi-pasir-atau-beras",
+                    "label": "Botol berisi pasir atau beras"
+                  },
+                  {
+                    "id": "benang-wol",
+                    "label": "Benang wol"
+                  }
+                ],
+                "kunci": "botol-berisi-pasir-atau-beras",
+                "petunjuk": "Marakas berbunyi karena isinya bergoyang.",
+                "alasan": "Buku menyarankan marakas dari botol berisi pasir atau beras."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Lagu mana yang dianjurkan untuk ensambel musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "hymne-guru",
+                    "label": "Hymne Guru"
+                  },
+                  {
+                    "id": "bagimu-negeri",
+                    "label": "Bagimu Negeri"
+                  },
+                  {
+                    "id": "tokecang",
+                    "label": "Tokecang"
+                  }
+                ],
+                "kunci": "tokecang",
+                "petunjuk": "Di partitur buku, lagu ini tertulis karya R.C. Hardjosubroto.",
+                "alasan": "Paman Datang, Tokecang, dan Gundhul Pacul dianjurkan untuk ensambel ini."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Urutan persiapan dan tampil",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara kelompok tampil di depan kelas.",
+                "butir": [
+                  "Perkenalan",
+                  "Penampilan",
+                  "Salam penutup"
+                ],
+                "petunjuk": "Mulailah dengan memperkenalkan kelompok.",
+                "alasan": "Kelompok tampil dengan pola perkenalan, penampilan, dan salam penutup."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menyiapkan ensambel sesuai lembar kerja.",
+                "butir": [
+                  "Membuat kelompok 5-7 orang",
+                  "Memusyawarahkan peran dan alat musik",
+                  "Memilih lagu",
+                  "Memilih pola irama"
+                ],
+                "petunjuk": "Kelompok harus terbentuk lebih dulu.",
+                "alasan": "Urutan ini sesuai petunjuk LKPD Kegiatan Pembelajaran 4."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap belajar ensambel.",
+                "butir": [
+                  "Menyimak contoh video ensambel",
+                  "Memilih lagu dan pola irama",
+                  "Berlatih bersama kelompok",
+                  "Tampil di depan kelas"
+                ],
+                "petunjuk": "Lihat contoh dulu sebelum berlatih.",
+                "alasan": "Ini urutan Tahap 2 sampai Tahap 5 Kegiatan Pembelajaran 4."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Alat musik ritmis memainkan irama; alat musik melodis memainkan melodi.",
+    "Tempo adalah kecepatan musik: lambat, sedang, atau cepat.",
+    "Ketukan tetap seperti detak jantung; irama mengikuti suku kata lirik.",
+    "Pola irama ditulis dengan x untuk bunyi, titik untuk ditahan, dan 0 untuk diam.",
+    "Ensambel adalah bermain musik bersama dengan tempo yang kompak."
+  ]
+}

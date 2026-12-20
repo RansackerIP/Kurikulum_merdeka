@@ -1,0 +1,1448 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-4-3",
+    "kelas": 4,
+    "mapel": "musik",
+    "nomor": 3,
+    "judul": "Melodi dan Notasi Angka",
+    "konsep": "simbol nada dalam notasi angka, interval, membaca dan menyanyikan melodi, intonasi, akor primer C-F-G, merawat alat musik melodis, dan harmonisasi lagu anak",
+    "tujuan": [
+      "Mengimitasi nada, baik yang menggunakan anggota tubuh maupun menggunakan alat musik melodis.",
+      "Memainkan instrumen musik yang digunakannya.",
+      "Merawat instrumen yang digunakannya."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas IV (Edisi Revisi 2023) hlm. 149-196 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (bahan bacaan hlm. 189-196, LKPD hlm. 185-188, kunci hlm. 246-247). Subbab A-D = Kegiatan Pembelajaran 1-4 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "notasi angka",
+      "arti": "Penulisan nada dengan angka: 1 do, 2 re, 3 mi, 4 fa, 5 sol, 6 la, 7 si."
+    },
+    {
+      "kata": "oktaf",
+      "arti": "Interval delapan nada, kembali ke nada asal yang lebih tinggi atau rendah."
+    },
+    {
+      "kata": "interval",
+      "arti": "Jarak antara satu nada dengan nada lainnya."
+    },
+    {
+      "kata": "melodi",
+      "arti": "Susunan tiga nada atau lebih yang membentuk gagasan musik."
+    },
+    {
+      "kata": "intonasi",
+      "arti": "Ketepatan mencapai tinggi rendah nada saat bernyanyi."
+    },
+    {
+      "kata": "harmoni",
+      "arti": "Susunan beberapa nada yang terdengar selaras bila dibunyikan serentak."
+    },
+    {
+      "kata": "akor",
+      "arti": "Gabungan tiga nada atau lebih yang dibunyikan bersama."
+    },
+    {
+      "kata": "akor primer",
+      "arti": "Akor I, IV, dan V; dalam do = C yaitu C, F, dan G mayor."
+    },
+    {
+      "kata": "harmonisasi",
+      "arti": "Upaya mencari keselarasan, misalnya melodi utama diiringi akor."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "baca-sambil-main-mudah",
+      "anggapan": "Membaca notasi sambil bermain tidak memengaruhi tempo.",
+      "pelurusan": "Membaca dan bermain bersamaan bisa membuat tempo goyah, jadi mulai dari pola sederhana."
+    },
+    {
+      "id": "nada-beda-nama-saja",
+      "anggapan": "Nada hanya berbeda nama solmisasinya.",
+      "pelurusan": "Tiap nada punya bunyi tinggi rendah yang berbeda, bukan hanya beda lafal."
+    },
+    {
+      "id": "merdu-hanya-bakat",
+      "anggapan": "Bernyanyi tepat nada hanya untuk anak berbakat.",
+      "pelurusan": "Kepekaan mendengar dan intonasi bisa dilatih dengan pemanasan."
+    },
+    {
+      "id": "akor-tiga-tuts",
+      "anggapan": "Untuk memainkan akor, setiap anak harus menekan tiga nada sekaligus.",
+      "pelurusan": "Dalam ensambel, tiap kelompok cukup memainkan satu nada akor."
+    },
+    {
+      "id": "harmoni-harus-hafal-teori",
+      "anggapan": "Bermain harmoni harus hafal teori akor dulu.",
+      "pelurusan": "Yang utama tempo stabil dan nada tepat bersama kelompok."
+    },
+    {
+      "id": "tempo-semua-kelompok-sama",
+      "anggapan": "Semua kelompok wajib memakai tempo yang sama.",
+      "pelurusan": "Tiap kelompok boleh memilih tempo yang nyaman asal tetap harmonis."
+    }
+  ],
+  "materi": [
+    {
+      "id": "simbol-nada",
+      "judul": "Simbol nada dalam notasi angka",
+      "penjelasan": [
+        "Notasi angka menulis nada dengan angka 1 sampai 7.",
+        "1 do, 2 re, 3 mi, 4 fa, 5 sol, 6 la, 7 si.",
+        "Titik di atas angka berarti nada satu oktaf lebih tinggi.",
+        "Titik di bawah angka berarti nada satu oktaf lebih rendah.",
+        "Dalam tangga nada C mayor, do tanpa titik adalah nada C.",
+        "Notasi angka berasal dari gagasan Jean-Jacques Rousseau.",
+        "Sistem ini disebut juga Sistem Galin-Paris-Cheve."
+      ],
+      "contoh": [
+        "1 dengan titik di atas dibaca do tinggi.",
+        "5 dengan titik di bawah dibaca sol rendah."
+      ],
+      "ideInteraksi": "Papan notasi angka menampilkan angka 1 sampai 7. Anak mengetuk angka untuk mendengar nadanya, lalu menyeret titik ke atas atau ke bawah angka dan mendengar nadanya berpindah oktaf.",
+      "gambar": [
+        "Angka 1 sampai 7 dengan nama solmisasi, contoh titik di atas dan di bawah angka."
+      ]
+    },
+    {
+      "id": "pola-nada",
+      "judul": "Membaca dan memainkan pola nada",
+      "penjelasan": [
+        "Pola nada adalah rangkaian nada pendek dalam notasi angka.",
+        "Nada melangkah bergerak ke nada sebelahnya, misalnya 1 2 3 4.",
+        "Nada melompat melewati satu nada, misalnya 1 3 atau 2 4.",
+        "Mulailah dari pola nada do sampai la dengan irama yang sama dan berulang.",
+        "Mainkan pola dengan alat musik melodis sambil mengikuti ketukan.",
+        "Membaca sambil bermain butuh konsentrasi, jadi berlatih pelan-pelan dulu."
+      ],
+      "contoh": [
+        "1 . 2 3 | 2 . 3 4 | 5 . 4 3 | 2 . 3 1",
+        "Pemanasan melompat: 1 3 2 4 | 3 5 4 6"
+      ],
+      "ideInteraksi": "Guru virtual menyanyikan pola nada dua birama. Anak menyusun kartu angka di papan sesuai yang didengar, lalu memainkan pola itu di pianika virtual.",
+      "gambar": [
+        "Anak membaca not angka di papan tulis sambil memainkan pianika."
+      ]
+    },
+    {
+      "id": "interval",
+      "judul": "Interval nada",
+      "penjelasan": [
+        "Interval adalah jarak antara satu nada dengan nada lainnya.",
+        "Prim atau unison: dari nada ke nada yang sama, misalnya do ke do.",
+        "Sekon: jarak dua, misalnya do ke re. Terts: jarak tiga, do ke mi.",
+        "Kuart: jarak empat, do ke fa. Kuint: jarak lima, do ke sol.",
+        "Sekt: jarak enam, do ke la. Septim: jarak tujuh, do ke si.",
+        "Oktaf: jarak delapan, kembali ke nada asal yang lebih tinggi.",
+        "Hitung nada pertama sebagai satu."
+      ],
+      "contoh": [
+        "Do ke la berjarak enam (sekt).",
+        "Fa ke sol berjarak dua (sekon)."
+      ],
+      "ideInteraksi": "Tangga nada bergambar delapan anak tangga. Anak menaruh tokoh di nada pertama dan bendera di nada kedua, lalu menghitung anak tangga untuk menemukan intervalnya.",
+      "gambar": [
+        "Tangga nada do sampai do tinggi dengan label interval prim sampai oktaf."
+      ]
+    },
+    {
+      "id": "membaca-partitur",
+      "judul": "Membaca partitur notasi angka",
+      "penjelasan": [
+        "Partitur notasi angka memuat judul, pencipta, tempo, birama, dan nada dasar.",
+        "Do = C berarti lagu memakai tangga nada C mayor.",
+        "Tanda 4/4 menunjukkan birama lagu.",
+        "Garis tegak di antara not adalah garis birama.",
+        "Garis lengkung di atas not disebut legato atau slur.",
+        "Ada juga tanda ulang dan tanda selesai di akhir lagu.",
+        "Lagu Aku Anak Indonesia karya A.T. Mahmud cocok untuk berlatih."
+      ],
+      "contoh": [
+        "Angka 100 di atas partitur menunjukkan tempo 100 bpm.",
+        "0 di dalam partitur adalah tanda istirahat."
+      ],
+      "ideInteraksi": "Partitur pendek tampil di layar. Kak Tata menyebut nama simbol, anak mengetuk simbol yang cocok. Setelah semua ditemukan, lagu diputar dan penanda berjalan di atas not.",
+      "gambar": [
+        "Partitur notasi angka dengan label: judul, pencipta, tempo, birama, do = C, garis birama, garis lengkung, tanda selesai."
+      ]
+    },
+    {
+      "id": "intonasi",
+      "judul": "Berlatih intonasi",
+      "penjelasan": [
+        "Intonasi adalah kemampuan mencapai tinggi rendah nada dengan tepat.",
+        "Intonasi yang baik membuat suara merdu dan tidak sumbang.",
+        "Sebelum bernyanyi, lakukan pemanasan.",
+        "Nyanyikan tangga nada sambil memperagakan kode tangan.",
+        "Nyanyikan pasangan interval: do-re, do-mi, sampai do-do tinggi.",
+        "Latihan ini membangun inner hearing, yaitu membayangkan bunyi nada dalam pikiran."
+      ],
+      "contoh": [
+        "Pemanasan lompatan dari do: 1 2, 1 3, 1 4, 1 5, 1 6, 1 7, 1 tinggi."
+      ],
+      "ideInteraksi": "Anak bernyanyi do-re-mi mengikuti nada contoh. Bila mikrofon tidak dipakai, anak cukup mendengar dua nada lalu memilih apakah keduanya sama atau berbeda tinggi.",
+      "gambar": [
+        "Anak bernyanyi sambil memperagakan kode tangan Kodaly."
+      ]
+    },
+    {
+      "id": "akor-primer",
+      "judul": "Harmoni dan akor primer",
+      "penjelasan": [
+        "Harmoni adalah susunan beberapa nada yang selaras bila dibunyikan serentak.",
+        "Gabungan tiga nada atau lebih disebut akor.",
+        "Notasi alfabet: C D E F G A B untuk do re mi fa sol la si.",
+        "Akor I = C mayor, berisi do, mi, dan sol.",
+        "Akor IV = F mayor, berisi fa, la, dan do.",
+        "Akor V = G mayor, berisi sol, si, dan re.",
+        "Nada-nada akor berjarak terts, yaitu interval tiga.",
+        "Dalam ensambel, empat kelompok masing-masing memainkan satu nada akor."
+      ],
+      "contoh": [
+        "Akor C: kelompok 1 do, kelompok 2 mi, kelompok 3 sol, kelompok 4 do tinggi.",
+        "Kadensa C - F - G - C."
+      ],
+      "ideInteraksi": "Tiga kartu akor C, F, G. Anak menyusun tiga nada ke dalam kartu yang tepat, lalu menekan Putar untuk mendengar akornya. Di mode ensambel, anak memilih satu kelompok dan memainkan nadanya saat akor berganti.",
+      "gambar": [
+        "Kartu akor C mayor, F mayor, G mayor dengan nada dan huruf alfabetnya."
+      ]
+    },
+    {
+      "id": "rawat-alat",
+      "judul": "Merawat alat musik melodis",
+      "penjelasan": [
+        "Alat musik yang dirawat menghasilkan bunyi yang baik.",
+        "Pianika: lap debu dengan kain halus.",
+        "Tekan tombol bulat di ujung pianika untuk mengeluarkan air liur.",
+        "Rekorder: bersihkan dengan kain lembut tanpa menggores labium.",
+        "Bagian dalam rekorder dibersihkan dengan batang pembersih berbalut kain kasa.",
+        "Angklung disimpan dengan digantung pada suhu 20-35 derajat Celsius.",
+        "Angklung yang terlalu dingin menyusut, terlalu panas memuai, lalu nadanya berubah."
+      ],
+      "contoh": [
+        "Setelah bermain, lap pianika dan buang air liurnya.",
+        "Mainkan angklung secara berkala agar suaranya tetap jernih."
+      ],
+      "ideInteraksi": "Pianika, rekorder, dan angklung yang kotor tampil di layar. Anak memilih alat pembersih yang tepat dan menggosok bagiannya. Angklung harus dipindah ke tempat yang suhunya pas.",
+      "gambar": [
+        "Anak mengelap pianika dan menekan tombol pembuang air liur.",
+        "Angklung digantung di rak kelas."
+      ]
+    },
+    {
+      "id": "harmonisasi",
+      "judul": "Harmonisasi lagu anak",
+      "penjelasan": [
+        "Harmonisasi adalah upaya mencari keselarasan atau harmoni.",
+        "Harmoni paling dasar: melodi utama diiringi akor tiga nada.",
+        "Kelompok 1, 2, dan 3 memainkan nada-nada akor.",
+        "Kelompok 4 memainkan melodi utama lagu.",
+        "Akor berganti mengikuti lagu, misalnya C, F, G, lalu C.",
+        "Semua pemain harus menjaga tempo agar tidak terdengar sumbang.",
+        "Kelompok boleh memilih tempo yang nyaman bagi semua anggota.",
+        "Lagu Bunda Piara cocok untuk berlatih harmonisasi."
+      ],
+      "contoh": [
+        "Akor F: kelompok 1 fa rendah, kelompok 2 la rendah, kelompok 3 do, kelompok 4 melodi."
+      ],
+      "ideInteraksi": "Lajur ensambel berisi empat kelompok. Anak memilih satu lajur dan memainkan nadanya saat lampu akor menyala, sementara lajur lain dimainkan app.",
+      "gambar": [
+        "Empat kelompok anak bermain pianika dan angklung, kelompok keempat memainkan melodi utama."
+      ]
+    }
+  ],
+  "ideGame": "Jembatan Nada: tokoh menyeberangi sungai lewat batu bernomor notasi angka. Anak memilih batu sesuai pola nada yang didengar dan menghitung interval lompatan. Di seberang, anak mengisi tiga menara akor C, F, G dengan nada yang tepat agar lampu harmoni menyala, lalu merawat alat musik sebelum konser.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membaca not angka lagu anak kesukaannya, lalu memainkan atau menyanyikannya.",
+      "belum-konsisten": "Nyanyikan do sampai do tinggi bersama sambil menunjuk angkanya, lalu coba pola melangkah dan melompat.",
+      "perlu-didampingi": "Latih satu pola nada pendek pelan-pelan setiap hari dengan alat yang ada atau bernyanyi. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Simbol nada dalam notasi angka",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama nada dari angka",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Angka 5 dalam notasi angka dibaca apa?",
+                "pilihan": [
+                  {
+                    "id": "sol",
+                    "label": "Sol"
+                  },
+                  {
+                    "id": "fa",
+                    "label": "Fa"
+                  },
+                  {
+                    "id": "la",
+                    "label": "La"
+                  },
+                  {
+                    "id": "mi",
+                    "label": "Mi"
+                  }
+                ],
+                "kunci": "sol",
+                "petunjuk": "Hitung: do, re, mi, fa, ...",
+                "alasan": "Angka 5 adalah nada sol."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Angka 6 dalam notasi angka dibaca apa?",
+                "pilihan": [
+                  {
+                    "id": "sol",
+                    "label": "Sol"
+                  },
+                  {
+                    "id": "la",
+                    "label": "La"
+                  },
+                  {
+                    "id": "si",
+                    "label": "Si"
+                  },
+                  {
+                    "id": "re",
+                    "label": "Re"
+                  }
+                ],
+                "kunci": "la",
+                "petunjuk": "Nada setelah sol.",
+                "alasan": "Angka 6 adalah nada la."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Angka 7 dalam notasi angka dibaca apa?",
+                "pilihan": [
+                  {
+                    "id": "la",
+                    "label": "La"
+                  },
+                  {
+                    "id": "do",
+                    "label": "Do"
+                  },
+                  {
+                    "id": "si",
+                    "label": "Si"
+                  },
+                  {
+                    "id": "re",
+                    "label": "Re"
+                  }
+                ],
+                "kunci": "si",
+                "petunjuk": "Nada terakhir sebelum do tinggi.",
+                "alasan": "Angka 7 adalah nada si."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Arti titik pada angka",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti titik di atas angka 1?",
+                "pilihan": [
+                  {
+                    "id": "do-tinggi-satu-oktaf-lebih-tin",
+                    "label": "Do tinggi, satu oktaf lebih tinggi"
+                  },
+                  {
+                    "id": "do-ditahan-satu-ketuk",
+                    "label": "Do ditahan satu ketuk"
+                  },
+                  {
+                    "id": "do-dimainkan-lebih-keras",
+                    "label": "Do dimainkan lebih keras"
+                  }
+                ],
+                "kunci": "do-tinggi-satu-oktaf-lebih-tin",
+                "petunjuk": "Titik di atas mengubah tinggi nada.",
+                "alasan": "Titik di atas angka berarti nada satu oktaf lebih tinggi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti titik di bawah angka 4?",
+                "pilihan": [
+                  {
+                    "id": "fa-ditahan-dua-ketuk",
+                    "label": "Fa ditahan dua ketuk"
+                  },
+                  {
+                    "id": "fa-satu-oktaf-lebih-rendah",
+                    "label": "Fa satu oktaf lebih rendah"
+                  },
+                  {
+                    "id": "fa-dimainkan-pelan",
+                    "label": "Fa dimainkan pelan"
+                  }
+                ],
+                "kunci": "fa-satu-oktaf-lebih-rendah",
+                "petunjuk": "Titik di bawah kebalikan dari titik di atas.",
+                "alasan": "Titik di bawah angka berarti nada satu oktaf lebih rendah."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Dalam tangga nada C mayor, do tanpa titik adalah nada apa?",
+                "pilihan": [
+                  {
+                    "id": "g",
+                    "label": "G"
+                  },
+                  {
+                    "id": "c",
+                    "label": "C"
+                  },
+                  {
+                    "id": "f",
+                    "label": "F"
+                  },
+                  {
+                    "id": "a",
+                    "label": "A"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Lihat tulisan do = C di partitur.",
+                "alasan": "Dalam tangga nada C mayor, do tanpa titik adalah nada C."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pola nada dan asal notasi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Pola 1 2 3 4 bergerak dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "melangkah",
+                    "label": "Melangkah"
+                  },
+                  {
+                    "id": "melompat",
+                    "label": "Melompat"
+                  },
+                  {
+                    "id": "tetap-di-satu-nada",
+                    "label": "Tetap di satu nada"
+                  }
+                ],
+                "kunci": "melangkah",
+                "petunjuk": "Setiap nada pindah ke nada sebelahnya.",
+                "alasan": "Pola nada melangkah berinterval 2, seperti 1 2 3 4."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Dari do langsung ke mi, nada bergerak dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "melangkah",
+                    "label": "Melangkah"
+                  },
+                  {
+                    "id": "melompat",
+                    "label": "Melompat"
+                  },
+                  {
+                    "id": "tetap-di-satu-nada",
+                    "label": "Tetap di satu nada"
+                  }
+                ],
+                "kunci": "melompat",
+                "petunjuk": "Nada re dilewati.",
+                "alasan": "Do ke mi melewati satu nada, jadi melompat (interval 3)."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Notasi angka berasal dari gagasan siapa?",
+                "pilihan": [
+                  {
+                    "id": "a-t-mahmud",
+                    "label": "A.T. Mahmud"
+                  },
+                  {
+                    "id": "carl-orff",
+                    "label": "Carl Orff"
+                  },
+                  {
+                    "id": "jean-jacques-rousseau",
+                    "label": "Jean-Jacques Rousseau"
+                  }
+                ],
+                "kunci": "jean-jacques-rousseau",
+                "petunjuk": "Ia seorang filsuf, penulis, dan penyalin musik.",
+                "alasan": "Notasi angka diciptakan Rousseau untuk memudahkan mempelajari melodi."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Urutan nada rendah ke tinggi",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nada dari yang paling rendah ke paling tinggi.",
+                "butir": [
+                  "Do",
+                  "Mi",
+                  "Sol",
+                  "Do tinggi"
+                ],
+                "petunjuk": "Do tinggi memakai titik di atas angka 1.",
+                "alasan": "Urutan naiknya do, mi, sol, lalu do tinggi."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nada dari yang paling rendah ke paling tinggi.",
+                "butir": [
+                  "Re",
+                  "Fa",
+                  "La",
+                  "Si"
+                ],
+                "petunjuk": "Ingat urutan do re mi fa sol la si.",
+                "alasan": "Dalam tangga nada, re di bawah fa, fa di bawah la, la di bawah si."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nada dari yang paling rendah ke paling tinggi.",
+                "butir": [
+                  "Sol rendah",
+                  "Do",
+                  "Mi",
+                  "Sol"
+                ],
+                "petunjuk": "Sol rendah memakai titik di bawah angka 5.",
+                "alasan": "Sol rendah berada satu oktaf di bawah sol, jadi paling rendah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Interval, partitur, dan intonasi",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menghitung interval",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa interval dari nada do ke la?",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "Lima"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "Enam"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "Tujuh"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung do sebagai satu: do, re, mi, fa, sol, la.",
+                "alasan": "Do ke la berjarak enam (sekt)."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa interval dari nada fa ke sol?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Satu"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Sol tepat di sebelah fa.",
+                "alasan": "Fa ke sol berjarak dua (sekon)."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa interval dari do tinggi turun ke sol?",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "Lima"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Hitung turun: do, si, la, sol.",
+                "alasan": "Do tinggi ke sol berjarak empat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Nama interval",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Jarak dari nada do ke do yang sama disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "unison-atau-prim",
+                    "label": "Unison atau prim"
+                  },
+                  {
+                    "id": "oktaf",
+                    "label": "Oktaf"
+                  },
+                  {
+                    "id": "terts",
+                    "label": "Terts"
+                  },
+                  {
+                    "id": "sekon",
+                    "label": "Sekon"
+                  }
+                ],
+                "kunci": "unison-atau-prim",
+                "petunjuk": "Nadanya sama persis.",
+                "alasan": "Interval dari nada ke nada yang sama disebut prim atau unison."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud interval oktaf?",
+                "pilihan": [
+                  {
+                    "id": "dua-nada-yang-sama-persis",
+                    "label": "Dua nada yang sama persis"
+                  },
+                  {
+                    "id": "dua-nada-berjarak-delapan-kemb",
+                    "label": "Dua nada berjarak delapan, kembali ke nada asal"
+                  },
+                  {
+                    "id": "dua-nada-berjarak-tiga",
+                    "label": "Dua nada berjarak tiga"
+                  }
+                ],
+                "kunci": "dua-nada-berjarak-delapan-kemb",
+                "petunjuk": "Do ke do tinggi.",
+                "alasan": "Oktaf adalah dua nada berjarak delapan atau kembali ke nada asal yang lebih tinggi atau rendah."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Interval dari do ke sol disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "kuart",
+                    "label": "Kuart"
+                  },
+                  {
+                    "id": "terts",
+                    "label": "Terts"
+                  },
+                  {
+                    "id": "kuint",
+                    "label": "Kuint"
+                  },
+                  {
+                    "id": "sekt",
+                    "label": "Sekt"
+                  }
+                ],
+                "kunci": "kuint",
+                "petunjuk": "Jaraknya lima nada.",
+                "alasan": "Do ke sol berjarak lima, disebut kuint."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Simbol dalam partitur",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti tanda 4/4 di awal partitur?",
+                "pilihan": [
+                  {
+                    "id": "birama-lagu",
+                    "label": "Birama lagu"
+                  },
+                  {
+                    "id": "tempo-lagu",
+                    "label": "Tempo lagu"
+                  },
+                  {
+                    "id": "nada-dasar-lagu",
+                    "label": "Nada dasar lagu"
+                  }
+                ],
+                "kunci": "birama-lagu",
+                "petunjuk": "Tanda ini menunjukkan jumlah ketukan tiap birama.",
+                "alasan": "4/4 adalah tanda birama lagu."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti angka 0 di dalam partitur?",
+                "pilihan": [
+                  {
+                    "id": "nada-do",
+                    "label": "Nada do"
+                  },
+                  {
+                    "id": "tanda-istirahat-1-ketuk",
+                    "label": "Tanda istirahat 1 ketuk"
+                  },
+                  {
+                    "id": "lagu-selesai",
+                    "label": "Lagu selesai"
+                  }
+                ],
+                "kunci": "tanda-istirahat-1-ketuk",
+                "petunjuk": "Saat bertemu 0, kita diam.",
+                "alasan": "0 adalah tanda istirahat 1 ketuk."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang menunjukkan lagu sudah berakhir?",
+                "pilihan": [
+                  {
+                    "id": "tanda-ulang",
+                    "label": "Tanda ulang"
+                  },
+                  {
+                    "id": "garis-birama",
+                    "label": "Garis birama"
+                  },
+                  {
+                    "id": "tanda-selesai",
+                    "label": "Tanda selesai"
+                  }
+                ],
+                "kunci": "tanda-selesai",
+                "petunjuk": "Letaknya di paling akhir partitur.",
+                "alasan": "Tanda selesai menunjukkan akhir lagu."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Intonasi",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud dengan intonasi?",
+                "pilihan": [
+                  {
+                    "id": "kemampuan-mencapai-tinggi-rend",
+                    "label": "Kemampuan mencapai tinggi rendah nada dengan tepat"
+                  },
+                  {
+                    "id": "kemampuan-bernyanyi-sangat-ker",
+                    "label": "Kemampuan bernyanyi sangat keras"
+                  },
+                  {
+                    "id": "kemampuan-menghafal-lirik",
+                    "label": "Kemampuan menghafal lirik"
+                  }
+                ],
+                "kunci": "kemampuan-mencapai-tinggi-rend",
+                "petunjuk": "Intonasi berhubungan dengan tinggi rendah nada.",
+                "alasan": "Intonasi adalah kemampuan vokal mencapai tinggi rendah nada secara tepat."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa akibat intonasi yang kurang tepat saat bernyanyi?",
+                "pilihan": [
+                  {
+                    "id": "lagu-menjadi-lebih-cepat",
+                    "label": "Lagu menjadi lebih cepat"
+                  },
+                  {
+                    "id": "suara-terdengar-sumbang",
+                    "label": "Suara terdengar sumbang"
+                  },
+                  {
+                    "id": "lirik-menjadi-lebih-pendek",
+                    "label": "Lirik menjadi lebih pendek"
+                  }
+                ],
+                "kunci": "suara-terdengar-sumbang",
+                "petunjuk": "Intonasi yang baik membuat suara merdu.",
+                "alasan": "Latihan intonasi membuat suara merdu dan tidak sumbang."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita melakukan pemanasan sebelum bernyanyi?",
+                "pilihan": [
+                  {
+                    "id": "supaya-lagu-cepat-selesai",
+                    "label": "Supaya lagu cepat selesai"
+                  },
+                  {
+                    "id": "supaya-tidak-perlu-membaca-par",
+                    "label": "Supaya tidak perlu membaca partitur"
+                  },
+                  {
+                    "id": "untuk-mengingat-intonasi-nada",
+                    "label": "Untuk mengingat intonasi nada yang tepat"
+                  }
+                ],
+                "kunci": "untuk-mengingat-intonasi-nada",
+                "petunjuk": "Pemanasan dilakukan dengan tangga nada dan interval.",
+                "alasan": "Pemanasan membantu mengingat intonasi yang tepat pada nada-nada lagu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Harmoni dan akor primer",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Komponen akor",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Nada apa saja yang membentuk akor F mayor?",
+                "pilihan": [
+                  {
+                    "id": "fa-la-do",
+                    "label": "Fa, la, do"
+                  },
+                  {
+                    "id": "do-mi-sol",
+                    "label": "Do, mi, sol"
+                  },
+                  {
+                    "id": "sol-si-re",
+                    "label": "Sol, si, re"
+                  }
+                ],
+                "kunci": "fa-la-do",
+                "petunjuk": "Akor F dimulai dari nada fa.",
+                "alasan": "Akor F mayor berisi fa, la, dan do."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Nada apa saja yang membentuk akor G mayor?",
+                "pilihan": [
+                  {
+                    "id": "fa-la-do",
+                    "label": "Fa, la, do"
+                  },
+                  {
+                    "id": "sol-si-re",
+                    "label": "Sol, si, re"
+                  },
+                  {
+                    "id": "do-mi-sol",
+                    "label": "Do, mi, sol"
+                  }
+                ],
+                "kunci": "sol-si-re",
+                "petunjuk": "Akor G dimulai dari nada sol.",
+                "alasan": "Akor G mayor berisi sol, si, dan re."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Akor apa yang terdiri atas nada 1-3-5?",
+                "pilihan": [
+                  {
+                    "id": "f-mayor",
+                    "label": "F mayor"
+                  },
+                  {
+                    "id": "g-mayor",
+                    "label": "G mayor"
+                  },
+                  {
+                    "id": "c-mayor",
+                    "label": "C mayor"
+                  }
+                ],
+                "kunci": "c-mayor",
+                "petunjuk": "1-3-5 adalah do, mi, sol.",
+                "alasan": "Akor C mayor berisi do, mi, dan sol."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Akor apa yang terdiri atas nada 5-7-2?",
+                "pilihan": [
+                  {
+                    "id": "g-mayor",
+                    "label": "G mayor"
+                  },
+                  {
+                    "id": "c-mayor",
+                    "label": "C mayor"
+                  },
+                  {
+                    "id": "f-mayor",
+                    "label": "F mayor"
+                  }
+                ],
+                "kunci": "g-mayor",
+                "petunjuk": "5-7-2 adalah sol, si, re.",
+                "alasan": "Akor G mayor berisi sol, si, dan re."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Nada tertentu dalam akor",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa nada pertama dari akor F mayor?",
+                "pilihan": [
+                  {
+                    "id": "la",
+                    "label": "La"
+                  },
+                  {
+                    "id": "fa",
+                    "label": "Fa"
+                  },
+                  {
+                    "id": "do",
+                    "label": "Do"
+                  }
+                ],
+                "kunci": "fa",
+                "petunjuk": "Nama akor sama dengan nada pertamanya.",
+                "alasan": "Nada pertama akor F mayor adalah fa."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa nada kelima dari akor C mayor?",
+                "pilihan": [
+                  {
+                    "id": "mi",
+                    "label": "Mi"
+                  },
+                  {
+                    "id": "do",
+                    "label": "Do"
+                  },
+                  {
+                    "id": "sol",
+                    "label": "Sol"
+                  }
+                ],
+                "kunci": "sol",
+                "petunjuk": "Hitung dari do: do, re, mi, fa, sol.",
+                "alasan": "Nada kelima dari do adalah sol."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa nada ketiga dari akor G mayor?",
+                "pilihan": [
+                  {
+                    "id": "si",
+                    "label": "Si"
+                  },
+                  {
+                    "id": "re",
+                    "label": "Re"
+                  },
+                  {
+                    "id": "sol",
+                    "label": "Sol"
+                  }
+                ],
+                "kunci": "si",
+                "petunjuk": "Hitung dari sol: sol, la, si.",
+                "alasan": "Nada ketiga dari sol adalah si."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Akor apa yang memiliki nada la di dalamnya?",
+                "pilihan": [
+                  {
+                    "id": "c-mayor",
+                    "label": "C mayor"
+                  },
+                  {
+                    "id": "f-mayor",
+                    "label": "F mayor"
+                  },
+                  {
+                    "id": "g-mayor",
+                    "label": "G mayor"
+                  }
+                ],
+                "kunci": "f-mayor",
+                "petunjuk": "Periksa fa-la-do, do-mi-sol, dan sol-si-re.",
+                "alasan": "Akor F mayor berisi fa, la, dan do."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Harmoni dan akor",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti harmoni dalam musik?",
+                "pilihan": [
+                  {
+                    "id": "nada-yang-dimainkan-sangat-cep",
+                    "label": "Nada yang dimainkan sangat cepat"
+                  },
+                  {
+                    "id": "lagu-tanpa-nada",
+                    "label": "Lagu tanpa nada"
+                  },
+                  {
+                    "id": "nada-nada-yang-selaras-bila-di",
+                    "label": "Nada-nada yang selaras bila dibunyikan serentak"
+                  }
+                ],
+                "kunci": "nada-nada-yang-selaras-bila-di",
+                "petunjuk": "Harmoni artinya keselarasan.",
+                "alasan": "Harmoni adalah susunan beberapa nada yang selaras jika dibunyikan serentak."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Akor dibentuk oleh paling sedikit berapa nada?",
+                "pilihan": [
+                  {
+                    "id": "tiga-nada",
+                    "label": "Tiga nada"
+                  },
+                  {
+                    "id": "satu-nada",
+                    "label": "Satu nada"
+                  },
+                  {
+                    "id": "dua-nada",
+                    "label": "Dua nada"
+                  }
+                ],
+                "kunci": "tiga-nada",
+                "petunjuk": "Akor triad berisi tiga nada.",
+                "alasan": "Harmoni yang terdiri atas tiga nada atau lebih membentuk akor."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Dalam notasi alfabet, nada sol ditulis dengan huruf apa?",
+                "pilihan": [
+                  {
+                    "id": "s",
+                    "label": "S"
+                  },
+                  {
+                    "id": "e",
+                    "label": "E"
+                  },
+                  {
+                    "id": "f",
+                    "label": "F"
+                  },
+                  {
+                    "id": "g",
+                    "label": "G"
+                  }
+                ],
+                "kunci": "g",
+                "petunjuk": "C D E F G: hitung dari do.",
+                "alasan": "C do, D re, E mi, F fa, G sol."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Pembagian nada per kelompok",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Saat akor C dimainkan, kelompok 2 memainkan nada apa?",
+                "pilihan": [
+                  {
+                    "id": "mi",
+                    "label": "Mi"
+                  },
+                  {
+                    "id": "do",
+                    "label": "Do"
+                  },
+                  {
+                    "id": "sol",
+                    "label": "Sol"
+                  },
+                  {
+                    "id": "fa",
+                    "label": "Fa"
+                  }
+                ],
+                "kunci": "mi",
+                "petunjuk": "Akor C: kelompok 1 do, kelompok 2 ..., kelompok 3 sol.",
+                "alasan": "Pada akor C, kelompok 2 memainkan nada mi."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Saat akor F dimainkan, kelompok 1 memainkan nada apa?",
+                "pilihan": [
+                  {
+                    "id": "do",
+                    "label": "Do"
+                  },
+                  {
+                    "id": "fa-rendah",
+                    "label": "Fa rendah"
+                  },
+                  {
+                    "id": "la-rendah",
+                    "label": "La rendah"
+                  },
+                  {
+                    "id": "sol",
+                    "label": "Sol"
+                  }
+                ],
+                "kunci": "fa-rendah",
+                "petunjuk": "Kelompok 1 memainkan nada pertama akor.",
+                "alasan": "Pada akor F, kelompok 1 memainkan nada fa rendah."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Saat akor G dimainkan, kelompok 3 memainkan nada apa?",
+                "pilihan": [
+                  {
+                    "id": "sol-rendah",
+                    "label": "Sol rendah"
+                  },
+                  {
+                    "id": "si-rendah",
+                    "label": "Si rendah"
+                  },
+                  {
+                    "id": "re",
+                    "label": "Re"
+                  },
+                  {
+                    "id": "mi",
+                    "label": "Mi"
+                  }
+                ],
+                "kunci": "re",
+                "petunjuk": "Kelompok 3 memainkan nada kelima akor.",
+                "alasan": "Pada akor G, kelompok 3 memainkan nada re."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Merawat alat dan harmonisasi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Merawat pianika dan rekorder",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membersihkan pianika dari debu?",
+                "pilihan": [
+                  {
+                    "id": "dicuci-dengan-sabun-di-bawah-k",
+                    "label": "Dicuci dengan sabun di bawah keran"
+                  },
+                  {
+                    "id": "dijemur-di-bawah-matahari",
+                    "label": "Dijemur di bawah matahari"
+                  },
+                  {
+                    "id": "dilap-dengan-kain-berbahan-hal",
+                    "label": "Dilap dengan kain berbahan halus"
+                  }
+                ],
+                "kunci": "dilap-dengan-kain-berbahan-hal",
+                "petunjuk": "Gunakan kain yang lembut.",
+                "alasan": "Pianika dibersihkan dari debu dengan kain berbahan halus."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana mengeluarkan air liur dari dalam pianika?",
+                "pilihan": [
+                  {
+                    "id": "menekan-tombol-bulat-di-ujung",
+                    "label": "Menekan tombol bulat di ujung pianika"
+                  },
+                  {
+                    "id": "mengocok-pianika-keras-keras",
+                    "label": "Mengocok pianika keras-keras"
+                  },
+                  {
+                    "id": "membuka-tuts-satu-per-satu",
+                    "label": "Membuka tuts satu per satu"
+                  }
+                ],
+                "kunci": "menekan-tombol-bulat-di-ujung",
+                "petunjuk": "Ada tombol khusus di ujung pianika.",
+                "alasan": "Menekan tombol bulat di ujung pianika mengeluarkan air liur yang mengendap."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagian rekorder mana yang tidak boleh tergores saat dibersihkan?",
+                "pilihan": [
+                  {
+                    "id": "ujung-bawah",
+                    "label": "Ujung bawah"
+                  },
+                  {
+                    "id": "labium",
+                    "label": "Labium"
+                  },
+                  {
+                    "id": "lubang-jari",
+                    "label": "Lubang jari"
+                  }
+                ],
+                "kunci": "labium",
+                "petunjuk": "Bagian tipis seperti buluh di bukaan jendela.",
+                "alasan": "Labium berperan penting menghasilkan suara, jadi tidak boleh tergores."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Merawat angklung",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Pada suhu berapa angklung sebaiknya disimpan?",
+                "pilihan": [
+                  {
+                    "id": "di-bawah-10-derajat-celsius",
+                    "label": "Di bawah 10 derajat Celsius"
+                  },
+                  {
+                    "id": "di-atas-50-derajat-celsius",
+                    "label": "Di atas 50 derajat Celsius"
+                  },
+                  {
+                    "id": "20-35-derajat-celsius",
+                    "label": "20-35 derajat Celsius"
+                  }
+                ],
+                "kunci": "20-35-derajat-celsius",
+                "petunjuk": "Suhu ruangan yang stabil.",
+                "alasan": "Angklung sebaiknya disimpan pada suhu ruangan stabil 20-35 derajat Celsius."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi pada angklung yang disimpan di atas 35 derajat?",
+                "pilihan": [
+                  {
+                    "id": "memuai-sehingga-nadanya-beruba",
+                    "label": "Memuai sehingga nadanya berubah"
+                  },
+                  {
+                    "id": "menjadi-lebih-keras-bunyinya",
+                    "label": "Menjadi lebih keras bunyinya"
+                  },
+                  {
+                    "id": "tidak-terjadi-apa-apa",
+                    "label": "Tidak terjadi apa-apa"
+                  }
+                ],
+                "kunci": "memuai-sehingga-nadanya-beruba",
+                "petunjuk": "Benda yang panas biasanya memuai.",
+                "alasan": "Angklung yang terlalu panas memuai dan nadanya berubah, sehingga perlu disetel ulang."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara menyimpan angklung yang dianjurkan?",
+                "pilihan": [
+                  {
+                    "id": "ditumpuk-di-lantai",
+                    "label": "Ditumpuk di lantai"
+                  },
+                  {
+                    "id": "digantung-dan-dimainkan-secara",
+                    "label": "Digantung dan dimainkan secara berkala"
+                  },
+                  {
+                    "id": "dibungkus-plastik-rapat-selama",
+                    "label": "Dibungkus plastik rapat selamanya"
+                  }
+                ],
+                "kunci": "digantung-dan-dimainkan-secara",
+                "petunjuk": "Agar suaranya tetap baik dan jernih.",
+                "alasan": "Angklung disimpan dengan cara digantung dan dimainkan berkala."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bermain harmonisasi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Dalam harmonisasi lagu Bunda Piara, kelompok 4 memainkan apa?",
+                "pilihan": [
+                  {
+                    "id": "nada-do-saja",
+                    "label": "Nada do saja"
+                  },
+                  {
+                    "id": "nada-akor-g-saja",
+                    "label": "Nada akor G saja"
+                  },
+                  {
+                    "id": "melodi-utama",
+                    "label": "Melodi utama"
+                  }
+                ],
+                "kunci": "melodi-utama",
+                "petunjuk": "Kelompok 1-3 sudah memainkan nada akor.",
+                "alasan": "Kelompok 4 memainkan melodi utama lagu."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Urutan akor dalam kadensa yang dilatih adalah apa?",
+                "pilihan": [
+                  {
+                    "id": "c-f-g-c",
+                    "label": "C - F - G - C"
+                  },
+                  {
+                    "id": "g-c-f-g",
+                    "label": "G - C - F - G"
+                  },
+                  {
+                    "id": "f-g-c-f",
+                    "label": "F - G - C - F"
+                  }
+                ],
+                "kunci": "c-f-g-c",
+                "petunjuk": "Kadensa I - IV - V - I.",
+                "alasan": "Kadensa I-IV-V-I dalam do = C adalah C, F, G, lalu C."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang paling penting agar harmoni dalam ensambel terdengar selaras?",
+                "pilihan": [
+                  {
+                    "id": "setiap-kelompok-bermain-secepa",
+                    "label": "Setiap kelompok bermain secepat mungkin"
+                  },
+                  {
+                    "id": "semua-bermain-dengan-tempo-sta",
+                    "label": "Semua bermain dengan tempo stabil dan nada tepat"
+                  },
+                  {
+                    "id": "setiap-kelompok-bermain-paling",
+                    "label": "Setiap kelompok bermain paling keras"
+                  }
+                ],
+                "kunci": "semua-bermain-dengan-tempo-sta",
+                "petunjuk": "Bunyi sumbang muncul bila ada yang tidak sesuai tempo atau nada.",
+                "alasan": "Harmoni terbentuk bila semua anggota bermain dengan tempo stabil dan nada tepat."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Notasi angka: 1 do sampai 7 si; titik atas lebih tinggi, titik bawah lebih rendah.",
+    "Interval adalah jarak antarnada, dari prim sampai oktaf.",
+    "Intonasi yang tepat membuat nyanyian merdu dan tidak sumbang.",
+    "Akor primer C mayor (do-mi-sol), F mayor (fa-la-do), dan G mayor (sol-si-re).",
+    "Rawat alat musik dan jaga tempo agar harmonisasi terdengar selaras."
+  ]
+}
