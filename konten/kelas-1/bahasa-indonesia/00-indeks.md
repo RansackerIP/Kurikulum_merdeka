@@ -9,7 +9,7 @@ Urutan mengikuti buku. Subbab tiap bab = baris kegiatan di tabel Materi Pembelaj
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Bunyi Apa? | `bin-1-1` | `bab-01-bunyi-apa/` | 1-26 / 43-66 | – | review-guru |
-| 2 | Ayo, Bermain! | `bin-1-2` | – | 27-54 / 67-94 | `bin-1-1` | mentah |
+| 2 | Ayo, Bermain! | `bin-1-2` | `bab-02-ayo-bermain/` | 27-54 / 67-94 | `bin-1-1` | review-guru |
 | 3 | Awas Kuman! | `bin-1-3` | – | 55-82 / 95-122 | `bin-1-2` | mentah |
 | 4 | Aku Bisa! | `bin-1-4` | – | 83-108 / 123-146 | `bin-1-3` | mentah |
 | 5 | Teman Baru | `bin-1-5` | – | 109-136 / 147-168 | `bin-1-4` | mentah |
