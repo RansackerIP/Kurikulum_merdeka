@@ -16,3 +16,4 @@ Buku memuat pertanyaan terbuka, kegiatan, dan sebagian kunci/alternatif jawaban 
 | 3 | Allah Memelihara Hidupku | `kristen-3-3` | `bab-03-allah-memelihara-hidupku/` | 33-52 / 57-76 | `kristen-3-2` | review-guru |
 | 4 | Tubuhku untuk Memuliakan Allah | `kristen-3-4` | `bab-04-tubuhku-untuk-memuliakan-allah/` | 53-68 / 77-94 | `kristen-3-2` | review-guru |
 | 5 | Bergaul dengan Semua Orang | `kristen-3-5` | `bab-05-bergaul-dengan-semua-orang/` | 69-86 / 95-114 | `kristen-3-2` | review-guru |
+| 6 | Hidup Disiplin | `kristen-3-6` | `bab-06-hidup-disiplin/` | 87-104 / 115-132 | `kristen-3-3`, `kristen-3-5` | review-guru |
