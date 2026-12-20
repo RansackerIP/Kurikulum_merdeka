@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | bahasa-inggris | 1 | What are you doing? | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-01-what-are-you-doing/ |
 | 4 | bahasa-inggris | 2 | There are 67 English books | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-02-there-are-67-english-books/ |
+| 4 | bahasa-inggris | 3 | My living room is beside the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-03-my-living-room-is-beside-the-kitchen/ |
