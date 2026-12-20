@@ -141,3 +141,4 @@ Status:
 | 1 | pendidikan-agama-kristen | 5 | Tanganku untuk Menolong | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-05-tanganku-untuk-menolong/ |
 | 1 | pendidikan-agama-kristen | 6 | Aku Merawat Tubuhku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-06-aku-merawat-tubuhku/ |
 | 1 | pendidikan-agama-kristen | 7 | Aku Sayang Keluargaku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-07-aku-sayang-keluargaku/ |
+| 1 | pendidikan-agama-kristen | 8 | Mengasihi Teman dan Guru | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-08-mengasihi-teman-dan-guru/ |
