@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | matematika | 1 | Bilangan Cacah sampai 10.000 | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-01-bilangan-cacah-sampai-10000/` |
 | 4 | matematika | 2 | Pecahan | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-02-pecahan/` |
+| 4 | matematika | 3 | Pola Gambar dan Pola Bilangan | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-03-pola-gambar-dan-pola-bilangan/` |

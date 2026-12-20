@@ -1,0 +1,1284 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-4-3",
+    "kelas": 4,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Pola Gambar dan Pola Bilangan",
+    "konsep": "pola gambar dan pola bilangan membesar dan mengecil yang memakai penjumlahan dan pengurangan bilangan cacah sampai 100",
+    "tujuan": [
+      "mengidentifikasi pola gambar membesar dan mengecil yang melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100",
+      "mengembangkan pola gambar membesar dan mengecil yang melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100",
+      "mengidentifikasi pola bilangan membesar dan mengecil yang melibatkan penjumlahan pengurangan pada bilangan cacah sampai 100",
+      "mengembangkan pola bilangan membesar dan mengecil yang melibatkan penjumlahan pengurangan pada bilangan cacah sampai 100"
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas IV (2022) hlm. 121-142; Buku Siswa Matematika SD/MI Kelas IV (2022) hlm. 85-102.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 121 (nomor 1.1-1.4 di buku). Soal pola gambar memakai kolom gambar; banyak benda di gambar harus tepat seperti tertulis."
+  },
+  "kataKunci": [
+    {
+      "kata": "pola",
+      "arti": "Susunan benda atau bilangan yang mengikuti aturan tertentu."
+    },
+    {
+      "kata": "pola gambar",
+      "arti": "Kumpulan gambar yang banyak bendanya berubah dengan aturan tetap."
+    },
+    {
+      "kata": "pola bilangan",
+      "arti": "Barisan bilangan yang disusun dengan aturan tetap."
+    },
+    {
+      "kata": "membesar",
+      "arti": "Bilangan atau benda berikutnya makin banyak; aturannya menambah."
+    },
+    {
+      "kata": "mengecil",
+      "arti": "Bilangan atau benda berikutnya makin sedikit; aturannya mengurangi."
+    },
+    {
+      "kata": "selisih",
+      "arti": "Beda antara dua bilangan yang berurutan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "selisih-tidak-dicek",
+      "anggapan": "Aturan pola ditebak dari dua bilangan pertama saja.",
+      "pelurusan": "Periksa selisih semua pasangan yang berurutan. Selisihnya harus selalu sama."
+    },
+    {
+      "id": "arah-terbalik",
+      "anggapan": "Pada pola mengecil, anak tetap menambah.",
+      "pelurusan": "Lihat dulu apakah bilangan makin besar atau makin kecil. Bila makin kecil, kurangi."
+    },
+    {
+      "id": "urutan-terlewat",
+      "anggapan": "Langsung menjawab bilangan ke-7 tanpa menulis bilangan ke-5 dan ke-6.",
+      "pelurusan": "Tulis tabel urutan satu per satu sampai urutan yang ditanya."
+    }
+  ],
+  "materi": [
+    {
+      "id": "pola-gambar-membesar",
+      "judul": "Pola gambar membesar",
+      "penjelasan": [
+        "Kumpulan pertama ada 2 jeruk, kumpulan kedua 4 jeruk, kumpulan ketiga 6 jeruk.",
+        "Setiap kumpulan bertambah 2 jeruk.",
+        "Pola yang makin banyak disebut pola gambar membesar.",
+        "Kumpulan keempat 6 + 2 = 8 jeruk.",
+        "Dengan tabel, kumpulan ketujuh 12 + 2 = 14 jeruk."
+      ],
+      "contoh": [
+        "2, 4, 6, 8, 10, 12, 14 jeruk",
+        "4, 8, 12, 16 semangka",
+        "1, 5, 9, 13 bola"
+      ],
+      "ideInteraksi": "Anak menyeret jeruk ke kotak kumpulan berikutnya. Tabel di samping mencatat banyak jeruk dan selisihnya +2.",
+      "gambar": [
+        "Tiga kumpulan jeruk berisi 2, 4, dan 6 buah, berjajar dari kiri."
+      ]
+    },
+    {
+      "id": "pola-gambar-mengecil",
+      "judul": "Pola gambar mengecil",
+      "penjelasan": [
+        "Kumpulan pertama ada 9 permen, lalu 7, lalu 5.",
+        "Setiap kumpulan berkurang 2 permen.",
+        "Pola yang makin sedikit disebut pola gambar mengecil.",
+        "Kumpulan keempat 5 - 2 = 3 permen.",
+        "Kumpulan kelima 3 - 2 = 1 permen."
+      ],
+      "contoh": [
+        "9, 7, 5, 3, 1 permen",
+        "7, 5, 3, 1 segitiga"
+      ],
+      "ideInteraksi": "Anak mengambil permen dari kumpulan satu per satu sampai sesuai pola. Penghitung menunjukkan -2 setiap kumpulan.",
+      "gambar": [
+        "Tiga kumpulan permen berisi 9, 7, dan 5 buah."
+      ]
+    },
+    {
+      "id": "pola-bilangan-membesar",
+      "judul": "Pola bilangan membesar",
+      "penjelasan": [
+        "Perhatikan 3, 5, 7, 9, 11.",
+        "Selisih tiap bilangan selalu +2.",
+        "Bilangan berikutnya 11 + 2 = 13.",
+        "Pada 1, 4, 7, 10, selisihnya selalu +3, jadi berikutnya 13.",
+        "Bila bilangan makin besar, itu pola bilangan membesar."
+      ],
+      "contoh": [
+        "3, 5, 7, 9, 11, 13",
+        "1, 4, 7, 10, 13",
+        "7, 19, 31, 43, 55"
+      ],
+      "ideInteraksi": "Barisan kotak bilangan di atas rak. Anak mengetuk celah antar kotak untuk memunculkan selisih, lalu mengisi kotak kosong di ujung.",
+      "gambar": [
+        "Kotak-kotak bilangan berjajar di atas rak kayu."
+      ]
+    },
+    {
+      "id": "pola-bilangan-mengecil",
+      "judul": "Pola bilangan mengecil",
+      "penjelasan": [
+        "Perhatikan 23, 18, 13, 8.",
+        "Selisih tiap bilangan selalu -5.",
+        "Bilangan berikutnya 8 - 5 = 3.",
+        "Bila bilangan makin kecil, itu pola bilangan mengecil.",
+        "Contoh lain: 32, 28, 24, 20, 16 berkurang 4 setiap langkah."
+      ],
+      "contoh": [
+        "23, 18, 13, 8, 3",
+        "32, 28, 24, 20, 16",
+        "96, 85, 74, 63, 52"
+      ],
+      "ideInteraksi": "Anak memilih tanda tambah atau kurang dan angka selisih, lalu melihat barisan bilangan terbentuk sendiri.",
+      "gambar": [
+        "Kotak bilangan dengan panah -5 di antara setiap pasangan."
+      ]
+    },
+    {
+      "id": "pola-dalam-cerita",
+      "judul": "Pola dalam kehidupan sehari-hari",
+      "penjelasan": [
+        "Peternak mencatat telur: hari pertama 20, hari kedua 28, hari ketiga 36.",
+        "Setiap hari bertambah 8 butir.",
+        "Buat tabel: hari keempat 44, hari kelima 52.",
+        "Jadi telur pada hari kelima ada 52 butir.",
+        "Pola juga ada pada kursi bioskop, rak buku, dan hasil panen."
+      ],
+      "contoh": [
+        "Telur: 20, 28, 36, 44, 52",
+        "Rak buku Ali: 5, 9, 13, 17, 21",
+        "Kelapa terjual: 36, 31, 26, 21, ..."
+      ],
+      "ideInteraksi": "Tabel hari dan hasil panen. Anak mengisi baris berikutnya; kolom selisih menyala bila angkanya tepat.",
+      "gambar": [
+        "Peternak ayam petelur mencatat hasil panen telur di buku."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari pola di rumah, misalnya susunan ubin atau tumpukan gelas, lalu menebak susunan berikutnya.",
+      "belum-konsisten": "Susun kerikil atau kelereng 2, 4, 6 di lantai. Minta anak menyusun kumpulan berikutnya sambil menyebut selisihnya.",
+      "perlu-didampingi": "Mulai dari pola bertambah 1 atau 2 dengan benda nyata. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengidentifikasi dan mengembangkan pola gambar membesar dan mengecil (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pola gambar membesar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa semangka di kumpulan berikutnya?",
+                "gambar": "Tiga kumpulan semangka berisi 4, 8, dan 12 buah, tersusun membentuk persegi.",
+                "pilihan": [
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "13",
+                    "label": "13"
+                  }
+                ],
+                "kunci": "16",
+                "petunjuk": "Hitung semangka tiap kumpulan. Berapa tambahnya?",
+                "alasan": "Semangka 4, 8, 12. Selalu bertambah 4, jadi berikutnya 16."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa bola di kumpulan berikutnya?",
+                "gambar": "Tiga kumpulan bola sepak berisi 1, 5, dan 9 bola.",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "13",
+                "petunjuk": "Hitung bola tiap kumpulan.",
+                "alasan": "Bola 1, 5, 9. Selalu bertambah 4, jadi berikutnya 13."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa titik di gambar berikutnya?",
+                "gambar": "Empat gambar titik berisi 1, 3, 5, dan 7 titik, makin panjang ke kanan.",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Hitung titik tiap gambar.",
+                "alasan": "Titik 1, 3, 5, 7. Selalu bertambah 2, jadi berikutnya 9."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Berapa segi enam di gambar berikutnya?",
+                "gambar": "Tiga gambar segi enam biru berisi 2, 4, dan 6 segi enam yang saling menempel.",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Hitung segi enam tiap gambar.",
+                "alasan": "Segi enam 2, 4, 6. Selalu bertambah 2, jadi berikutnya 8."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pola gambar mengecil",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa permen di kumpulan keempat?",
+                "gambar": "Tiga kumpulan permen berisi 9, 7, dan 5 permen.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Permen berkurang berapa setiap kumpulan?",
+                "alasan": "Permen 9, 7, 5. Selalu berkurang 2, jadi kumpulan keempat 3."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa segitiga di gambar berikutnya?",
+                "gambar": "Tiga deret segitiga kuning berisi 7, 5, dan 3 segitiga.",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Hitung segitiga tiap gambar.",
+                "alasan": "Segitiga 7, 5, 3. Selalu berkurang 2, jadi berikutnya 1."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa permen di kumpulan kelima?",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Teruskan pola 9, 7, 5 sampai kumpulan kelima.",
+                "alasan": "9, 7, 5, 3, 1. Jadi kumpulan kelima 1 permen."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melengkapi pola gambar",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan barisan apel dengan isi kotak kosongnya.",
+                "pasangan": [
+                  {
+                    "kiri": "2, ..., 6, 8 apel",
+                    "gambarKiri": "Empat kotak: 2 apel, kosong, 6 apel, 8 apel.",
+                    "kanan": "4 apel"
+                  },
+                  {
+                    "kiri": "3, 5, ..., 9 apel",
+                    "gambarKiri": "Empat kotak: 3 apel, 5 apel, kosong, 9 apel.",
+                    "kanan": "7 apel"
+                  },
+                  {
+                    "kiri": "..., 3, 5, 7 apel",
+                    "gambarKiri": "Empat kotak: kosong, 3 apel, 5 apel, 7 apel.",
+                    "kanan": "1 apel"
+                  },
+                  {
+                    "kiri": "8, 6, 4, ... apel",
+                    "gambarKiri": "Empat kotak: 8 apel, 6 apel, 4 apel, kosong.",
+                    "kanan": "2 apel"
+                  }
+                ],
+                "petunjuk": "Cari selisih kotak yang sudah terisi.",
+                "alasan": "Baris pertama bertambah 2, jadi 4. Baris kedua bertambah 2, jadi 7. Baris ketiga 1. Baris keempat berkurang 2, jadi 2."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan barisan jeruk dengan banyak jeruk berikutnya.",
+                "pasangan": [
+                  {
+                    "kiri": "2, 4, 6",
+                    "kanan": "8"
+                  },
+                  {
+                    "kiri": "6, 8, 10",
+                    "kanan": "12"
+                  },
+                  {
+                    "kiri": "10, 12, 14",
+                    "kanan": "16"
+                  }
+                ],
+                "petunjuk": "Setiap kumpulan bertambah 2 jeruk.",
+                "alasan": "Tambahkan 2 pada kumpulan terakhir: 6 + 2 = 8, 10 + 2 = 12, 14 + 2 = 16."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Membesar atau mengecil",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Pola gambar ini membesar atau mengecil?",
+                "gambar": "Kumpulan jeruk berisi 2, 4, dan 6 buah.",
+                "pilihan": [
+                  {
+                    "id": "mengecil",
+                    "label": "mengecil"
+                  },
+                  {
+                    "id": "membesar",
+                    "label": "membesar"
+                  },
+                  {
+                    "id": "tidak-berpola",
+                    "label": "tidak berpola"
+                  }
+                ],
+                "kunci": "membesar",
+                "petunjuk": "Bandingkan banyak benda dari kiri ke kanan.",
+                "alasan": "Jeruk makin banyak: 2, 4, 6. Jadi pola membesar."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Pola gambar ini membesar atau mengecil?",
+                "gambar": "Kumpulan permen berisi 9, 7, dan 5 buah.",
+                "pilihan": [
+                  {
+                    "id": "membesar",
+                    "label": "membesar"
+                  },
+                  {
+                    "id": "tidak-berpola",
+                    "label": "tidak berpola"
+                  },
+                  {
+                    "id": "mengecil",
+                    "label": "mengecil"
+                  }
+                ],
+                "kunci": "mengecil",
+                "petunjuk": "Apakah benda makin banyak atau makin sedikit?",
+                "alasan": "Permen makin sedikit: 9, 7, 5. Jadi pola mengecil."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Pola gambar ini membesar atau mengecil?",
+                "gambar": "Tiga deret segitiga berisi 7, 5, dan 3 segitiga.",
+                "pilihan": [
+                  {
+                    "id": "mengecil",
+                    "label": "mengecil"
+                  },
+                  {
+                    "id": "membesar",
+                    "label": "membesar"
+                  },
+                  {
+                    "id": "tidak-berpola",
+                    "label": "tidak berpola"
+                  }
+                ],
+                "kunci": "mengecil",
+                "petunjuk": "Hitung segitiga tiap deret.",
+                "alasan": "Segitiga 7, 5, 3 makin sedikit. Jadi pola mengecil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: mengidentifikasi dan mengembangkan pola bilangan membesar (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bilangan berikutnya (membesar)",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "7, 19, 31, 43, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "53",
+                    "label": "53"
+                  },
+                  {
+                    "id": "55",
+                    "label": "55"
+                  },
+                  {
+                    "id": "45",
+                    "label": "45"
+                  }
+                ],
+                "kunci": "55",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu +12. Jadi 43 + 12 = 55."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "12, 27, 42, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "52",
+                    "label": "52"
+                  },
+                  {
+                    "id": "47",
+                    "label": "47"
+                  },
+                  {
+                    "id": "57",
+                    "label": "57"
+                  }
+                ],
+                "kunci": "57",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu +15. Jadi 42 + 15 = 57."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "5, 9, 13, 17, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "22",
+                    "label": "22"
+                  }
+                ],
+                "kunci": "21",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu +4. Jadi 17 + 4 = 21."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "1, 4, 7, 10, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "13",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu +3. Jadi 10 + 3 = 13."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Aturan pola membesar",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa aturan pola 3, 5, 7, 9, 11?",
+                "pilihan": [
+                  {
+                    "id": "ditambah-3",
+                    "label": "ditambah 3"
+                  },
+                  {
+                    "id": "dikurangi-2",
+                    "label": "dikurangi 2"
+                  },
+                  {
+                    "id": "ditambah-2",
+                    "label": "ditambah 2"
+                  }
+                ],
+                "kunci": "ditambah-2",
+                "petunjuk": "Hitung 5 - 3, lalu 7 - 5.",
+                "alasan": "Selisihnya selalu 2 dan bilangannya makin besar. Aturannya ditambah 2."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa aturan pola 13, 22, 31, ..., 49?",
+                "pilihan": [
+                  {
+                    "id": "ditambah-9",
+                    "label": "ditambah 9"
+                  },
+                  {
+                    "id": "ditambah-11",
+                    "label": "ditambah 11"
+                  },
+                  {
+                    "id": "ditambah-8",
+                    "label": "ditambah 8"
+                  }
+                ],
+                "kunci": "ditambah-9",
+                "petunjuk": "Hitung 22 - 13 dan 31 - 22.",
+                "alasan": "22 - 13 = 9 dan 31 - 22 = 9. Aturannya ditambah 9."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa aturan pola 20, 28, 36, 44?",
+                "pilihan": [
+                  {
+                    "id": "ditambah-10",
+                    "label": "ditambah 10"
+                  },
+                  {
+                    "id": "ditambah-8",
+                    "label": "ditambah 8"
+                  },
+                  {
+                    "id": "dikurangi-8",
+                    "label": "dikurangi 8"
+                  }
+                ],
+                "kunci": "ditambah-8",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "28 - 20 = 8. Setiap langkah bertambah 8."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bilangan yang hilang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "13, 22, 31, ..., 49. Bilangan yang hilang?",
+                "pilihan": [
+                  {
+                    "id": "39",
+                    "label": "39"
+                  },
+                  {
+                    "id": "41",
+                    "label": "41"
+                  },
+                  {
+                    "id": "40",
+                    "label": "40"
+                  }
+                ],
+                "kunci": "40",
+                "petunjuk": "Aturannya ditambah 9.",
+                "alasan": "31 + 9 = 40, lalu 40 + 9 = 49."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "6, 12, ..., 24. Bilangan yang hilang?",
+                "pilihan": [
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "18",
+                "petunjuk": "Hitung 12 - 6.",
+                "alasan": "Selisihnya 6. 12 + 6 = 18, lalu 18 + 6 = 24."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "3, 5, 7, ..., 11. Bilangan yang hilang?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Aturannya ditambah 2.",
+                "alasan": "7 + 2 = 9, lalu 9 + 2 = 11."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Menyusun pola membesar",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pola membesar.",
+                "butir": [
+                  "20",
+                  "23",
+                  "26",
+                  "29",
+                  "32"
+                ],
+                "petunjuk": "Mulai dari yang terkecil. Selisihnya harus sama.",
+                "alasan": "20, 23, 26, 29, 32. Setiap langkah ditambah 3."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pola membesar.",
+                "butir": [
+                  "5",
+                  "9",
+                  "13",
+                  "17",
+                  "21"
+                ],
+                "petunjuk": "Selisih bilangan berurutan harus sama.",
+                "alasan": "5, 9, 13, 17, 21. Setiap langkah ditambah 4."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: mengidentifikasi dan mengembangkan pola bilangan mengecil (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bilangan berikutnya (mengecil)",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "96, 85, 74, 63, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "53",
+                    "label": "53"
+                  },
+                  {
+                    "id": "74",
+                    "label": "74"
+                  },
+                  {
+                    "id": "52",
+                    "label": "52"
+                  }
+                ],
+                "kunci": "52",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu -11. Jadi 63 - 11 = 52."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "91, 77, 63, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "49",
+                    "label": "49"
+                  },
+                  {
+                    "id": "51",
+                    "label": "51"
+                  },
+                  {
+                    "id": "77",
+                    "label": "77",
+                    "kesalahan": "arah-terbalik"
+                  }
+                ],
+                "kunci": "49",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu -14. Jadi 63 - 14 = 49."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "34, 27, 20, 13, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20",
+                    "kesalahan": "arah-terbalik"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu -7. Jadi 13 - 7 = 6."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "23, 18, 13, 8, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "13",
+                    "label": "13",
+                    "kesalahan": "arah-terbalik"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Cari selisih bilangan yang berurutan.",
+                "alasan": "Selisihnya selalu -5. Jadi 8 - 5 = 3."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Aturan pola mengecil",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa aturan pola 32, 28, 24, 20, 16?",
+                "pilihan": [
+                  {
+                    "id": "dikurangi-4",
+                    "label": "dikurangi 4"
+                  },
+                  {
+                    "id": "ditambah-4",
+                    "label": "ditambah 4",
+                    "kesalahan": "arah-terbalik"
+                  },
+                  {
+                    "id": "dikurangi-6",
+                    "label": "dikurangi 6"
+                  }
+                ],
+                "kunci": "dikurangi-4",
+                "petunjuk": "Bilangannya makin kecil. Berapa selisihnya?",
+                "alasan": "32 - 28 = 4. Setiap langkah dikurangi 4."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa aturan pola 91, 77, 63?",
+                "pilihan": [
+                  {
+                    "id": "dikurangi-16",
+                    "label": "dikurangi 16"
+                  },
+                  {
+                    "id": "dikurangi-14",
+                    "label": "dikurangi 14"
+                  },
+                  {
+                    "id": "ditambah-14",
+                    "label": "ditambah 14"
+                  }
+                ],
+                "kunci": "dikurangi-14",
+                "petunjuk": "Hitung 91 - 77.",
+                "alasan": "91 - 77 = 14 dan 77 - 63 = 14. Aturannya dikurangi 14."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa aturan pola 70, 64, 58, 52?",
+                "pilihan": [
+                  {
+                    "id": "dikurangi-4",
+                    "label": "dikurangi 4"
+                  },
+                  {
+                    "id": "ditambah-6",
+                    "label": "ditambah 6"
+                  },
+                  {
+                    "id": "dikurangi-6",
+                    "label": "dikurangi 6"
+                  }
+                ],
+                "kunci": "dikurangi-6",
+                "petunjuk": "Hitung 70 - 64.",
+                "alasan": "70 - 64 = 6. Setiap bulan berkurang 6."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bilangan yang hilang (mengecil)",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "40, 34, ..., 22, 16. Bilangan yang hilang?",
+                "pilihan": [
+                  {
+                    "id": "28",
+                    "label": "28"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30"
+                  },
+                  {
+                    "id": "26",
+                    "label": "26"
+                  }
+                ],
+                "kunci": "28",
+                "petunjuk": "Hitung 40 - 34.",
+                "alasan": "Selisihnya 6. 34 - 6 = 28, lalu 28 - 6 = 22."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "40, 34, 28, 22, 16, ... Bilangan berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "22",
+                    "label": "22"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Teruskan aturan dikurangi 6.",
+                "alasan": "16 - 6 = 10."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "9, 7, ..., 3, 1. Bilangan yang hilang?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Aturannya dikurangi 2.",
+                "alasan": "7 - 2 = 5, lalu 5 - 2 = 3."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Menyusun pola mengecil",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pola mengecil.",
+                "butir": [
+                  "36",
+                  "31",
+                  "26",
+                  "21",
+                  "16"
+                ],
+                "petunjuk": "Mulai dari yang terbesar. Selisihnya harus sama.",
+                "alasan": "36, 31, 26, 21, 16. Setiap langkah dikurangi 5."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pola mengecil.",
+                "butir": [
+                  "70",
+                  "64",
+                  "58",
+                  "52",
+                  "46"
+                ],
+                "petunjuk": "Mulai dari yang terbesar.",
+                "alasan": "70, 64, 58, 52, 46. Setiap langkah dikurangi 6."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab A-B: mengembangkan pola dalam soal cerita (TP 2, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Cerita pola membesar",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa buku yang ditata Ali di rak kelima?",
+                "cerita": "Ali menata buku. Rak pertama 5 buku, rak kedua 9, rak ketiga 13.",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "17",
+                    "label": "17",
+                    "kesalahan": "urutan-terlewat"
+                  },
+                  {
+                    "id": "25",
+                    "label": "25"
+                  }
+                ],
+                "kunci": "21",
+                "petunjuk": "Setiap rak bertambah 4 buku. Tulis sampai rak kelima.",
+                "alasan": "5, 9, 13, 17, 21. Jadi rak kelima 21 buku."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa kursi di baris ketujuh?",
+                "cerita": "Baris pertama gedung ada 20 kursi, baris kedua 23, baris ketiga 26.",
+                "pilihan": [
+                  {
+                    "id": "35",
+                    "label": "35",
+                    "kesalahan": "urutan-terlewat"
+                  },
+                  {
+                    "id": "38",
+                    "label": "38"
+                  },
+                  {
+                    "id": "41",
+                    "label": "41"
+                  }
+                ],
+                "kunci": "38",
+                "petunjuk": "Setiap baris bertambah 3 kursi.",
+                "alasan": "20, 23, 26, 29, 32, 35, 38. Jadi baris ketujuh 38 kursi."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada 10 baris kursi. Berapa kursi di baris terakhir?",
+                "cerita": "Bioskop punya 10 baris. Baris pertama 10 kursi, baris kedua 14, baris ketiga 18.",
+                "pilihan": [
+                  {
+                    "id": "42",
+                    "label": "42"
+                  },
+                  {
+                    "id": "50",
+                    "label": "50"
+                  },
+                  {
+                    "id": "46",
+                    "label": "46"
+                  }
+                ],
+                "kunci": "46",
+                "petunjuk": "Bertambah 4 setiap baris. Tulis sampai baris kesepuluh.",
+                "alasan": "10, 14, 18, 22, 26, 30, 34, 38, 42, 46. Baris kesepuluh 46 kursi."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Berapa telur pada hari kelima?",
+                "cerita": "Peternak mencatat telur: hari pertama 20, hari kedua 28, hari ketiga 36.",
+                "pilihan": [
+                  {
+                    "id": "52",
+                    "label": "52"
+                  },
+                  {
+                    "id": "44",
+                    "label": "44"
+                  },
+                  {
+                    "id": "60",
+                    "label": "60"
+                  }
+                ],
+                "kunci": "52",
+                "petunjuk": "Setiap hari bertambah 8 butir.",
+                "alasan": "20, 28, 36, 44, 52. Jadi hari kelima 52 butir."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Cerita pola mengecil",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa televisi pada bulan Juni?",
+                "cerita": "Pabrik membuat televisi: Januari 70, Februari 64, Maret 58, April 52.",
+                "pilihan": [
+                  {
+                    "id": "46",
+                    "label": "46",
+                    "kesalahan": "urutan-terlewat"
+                  },
+                  {
+                    "id": "40",
+                    "label": "40"
+                  },
+                  {
+                    "id": "34",
+                    "label": "34"
+                  }
+                ],
+                "kunci": "40",
+                "petunjuk": "Setiap bulan berkurang 6. Lanjutkan sampai Juni.",
+                "alasan": "Januari 70, Februari 64, Maret 58, April 52, Mei 46, Juni 40."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa televisi pada bulan Agustus?",
+                "cerita": "Pabrik membuat televisi: Januari 70, Februari 64, Maret 58, April 52.",
+                "pilihan": [
+                  {
+                    "id": "34",
+                    "label": "34"
+                  },
+                  {
+                    "id": "22",
+                    "label": "22"
+                  },
+                  {
+                    "id": "28",
+                    "label": "28"
+                  }
+                ],
+                "kunci": "28",
+                "petunjuk": "Lanjutkan sampai Agustus, berkurang 6 setiap bulan.",
+                "alasan": "Mei 46, Juni 40, Juli 34, Agustus 28."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa kelapa terjual pada hari ketujuh?",
+                "cerita": "Penjualan kelapa: hari pertama 36, kedua 31, ketiga 26, keempat 21.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Setiap hari berkurang 5. Tulis sampai hari ketujuh.",
+                "alasan": "36, 31, 26, 21, 16, 11, 6. Jadi hari ketujuh 6 buah."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Pola dari gambar ke bilangan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa jeruk di kumpulan ketujuh?",
+                "gambar": "Tiga kumpulan jeruk berisi 2, 4, dan 6 buah.",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12",
+                    "kesalahan": "urutan-terlewat"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "14",
+                "petunjuk": "Setiap kumpulan bertambah 2. Tulis tabel sampai kumpulan ketujuh.",
+                "alasan": "2, 4, 6, 8, 10, 12, 14. Jadi kumpulan ketujuh 14 jeruk."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Kumpulan semangka 4, 8, 12, 16. Berapa di kumpulan kelima?",
+                "pilihan": [
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "24",
+                    "label": "24"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "Bertambah 4 setiap kumpulan.",
+                "alasan": "16 + 4 = 20 semangka."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pola adalah susunan benda atau bilangan dengan aturan tetap.",
+    "Pola membesar memakai penjumlahan; benda atau bilangan berikutnya makin banyak.",
+    "Pola mengecil memakai pengurangan; benda atau bilangan berikutnya makin sedikit.",
+    "Cari selisih bilangan yang berurutan untuk menemukan aturan pola.",
+    "Tabel membantu menentukan bilangan pada urutan yang jauh, misalnya hari ketujuh."
+  ],
+  "ideGame": "Menara Kartu: anak menyusun tumpukan kartu bertingkat sesuai pola (dari gambar pembuka bab, BS hlm. 85). Setiap tingkat baru, anak memilih berapa kartu yang ditambah atau dikurangi supaya polanya tetap."
+}
