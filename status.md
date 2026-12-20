@@ -137,3 +137,4 @@ Status:
 | 5 | pendidikan-agama-hindu | 1 | Nilai-Nilai dalam Kitab Mahābhārata | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-01-nilai-nilai-dalam-kitab-mahabharata/ |
 | 5 | pendidikan-agama-hindu | 2 | Unsur-Unsur Pembentuk Alam Semesta | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-02-unsur-unsur-pembentuk-alam-semesta/ |
 | 5 | pendidikan-agama-hindu | 3 | Ajaran Catur Asrama dalam Kehidupan | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-03-ajaran-catur-asrama-dalam-kehidupan/ |
+| 5 | pendidikan-agama-hindu | 4 | Pañca Yajña dalam Kehidupan Sehari-Hari | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-hindu/bab-04-panca-yajna-dalam-kehidupan-sehari-hari/ |
