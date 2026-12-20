@@ -138,3 +138,4 @@ Status:
 | 6 | seni-rupa | 2 | Belajar dari Karya Orang Lain | review-guru | 2026-12-20 | `konten/kelas-6/seni-rupa/bab-02-belajar-dari-karya-orang-lain/` |
 | 6 | seni-rupa | 3 | Ideku, Gagasanku | review-guru | 2026-12-20 | `konten/kelas-6/seni-rupa/bab-03-ideku-gagasanku/` |
 | 6 | seni-rupa | 4 | Karya yang Mewakili Diriku | review-guru | 2026-12-20 | `konten/kelas-6/seni-rupa/bab-04-karya-yang-mewakili-diriku/` |
+| 6 | seni-rupa | 5 | Aku Seniman Cilik | review-guru | 2026-12-20 | `konten/kelas-6/seni-rupa/bab-05-aku-seniman-cilik/` |

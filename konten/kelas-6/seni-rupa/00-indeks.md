@@ -12,3 +12,4 @@ Urutan mengikuti buku (5 bab, masing-masing 9 JP). Buku ini memakai CP terbaru (
 | 2 | Belajar dari Karya Orang Lain | `rupa-6-2` | `bab-02-belajar-dari-karya-orang-lain/` | 69-104 | Merefleksikan, Berpikir dan Bekerja Artistik | `rupa-6-1`, `rupa-5-2` | review-guru |
 | 3 | Ideku, Gagasanku | `rupa-6-3` | `bab-03-ideku-gagasanku/` | 105-144 | Menciptakan, Merefleksikan | `rupa-6-1`, `rupa-6-2`, `rupa-4-3` | review-guru |
 | 4 | Karya yang Mewakili Diriku | `rupa-6-4` | `bab-04-karya-yang-mewakili-diriku/` | 145-180 | Berdampak, Berpikir dan Bekerja Artistik | `rupa-6-3`, `rupa-6-2`, `rupa-4-4` | review-guru |
+| 5 | Aku Seniman Cilik | `rupa-6-5` | `bab-05-aku-seniman-cilik/` | 181-214 | Berdampak, Merefleksikan | `rupa-6-4`, `rupa-6-3`, `rupa-6-2` | review-guru |
