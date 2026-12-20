@@ -12,7 +12,7 @@ Halaman PDF: Buku Guru = halaman cetak + 12; Buku Siswa = halaman cetak + 14.
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Aku dan Lingkunganku | `katolik-2-1` | `bab-01-aku-dan-lingkunganku/` | 1-18 / 13-32 | Pribadi siswa | `katolik-1-2` (disimpulkan) | review-guru |
-| 2 | Tokoh-tokoh Iman dalam Perjanjian Lama | `katolik-2-2` | – | 19-58 / 33-72 | Yesus Kristus | – | mentah |
+| 2 | Tokoh-tokoh Iman dalam Perjanjian Lama | `katolik-2-2` | `bab-02-tokoh-tokoh-iman-dalam-perjanjian-lama/` | 19-58 / 33-72 | Yesus Kristus | `katolik-1-3` (disimpulkan) | review-guru |
 | 3 | Masa Kanak-kanak Yesus | `katolik-2-3` | – | 59-84 / 73-104 | Yesus Kristus | – | mentah |
 | 4 | Beriman dan Berdoa kepada Allah | `katolik-2-4` | – | 85-114 / 105-136 | Gereja | – | mentah |
 | 5 | Mewujudkan Iman dalam Masyarakat | `katolik-2-5` | – | 115-132 / 137-155 | Masyarakat | – | mentah |
