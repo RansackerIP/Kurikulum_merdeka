@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | bahasa-inggris | 1 | I like Mi Aceh | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-01-i-like-mi-aceh/ |
 | 3 | bahasa-inggris | 2 | I don't like rice | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-02-i-dont-like-rice/ |
+| 3 | bahasa-inggris | 3 | I have fried chicken for breakfast | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-03-i-have-fried-chicken-for-breakfast/ |

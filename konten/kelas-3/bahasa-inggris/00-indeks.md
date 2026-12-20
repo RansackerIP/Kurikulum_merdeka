@@ -12,5 +12,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | I like Mi Aceh | `big-3-1` | `bab-01-i-like-mi-aceh/` | 1-12 / 1-9 | – | review-guru |
 | 2 | I don't like rice | `big-3-2` | `bab-02-i-dont-like-rice/` | 13-22 / 10-18 | `big-3-1` | review-guru |
+| 3 | I have fried chicken for breakfast | `big-3-3` | `bab-03-i-have-fried-chicken-for-breakfast/` | 23-44 / 19-29 | `big-3-1` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.
