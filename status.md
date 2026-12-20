@@ -142,3 +142,4 @@ Status:
 | 5 | bahasa-inggris | 6 | Parts of our body that work together | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-06-parts-of-our-body-that-work-together/ |
 | 5 | bahasa-inggris | 7 | How tall are you? | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-07-how-tall-are-you/ |
 | 5 | bahasa-inggris | 8 | The giraffe is taller than the deer | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-08-the-giraffe-is-taller-than-the-deer/ |
+| 5 | bahasa-inggris | 9 | The elephant is the biggest | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-09-the-elephant-is-the-biggest/ |
