@@ -1,0 +1,861 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-6",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 6,
+    "judul": "Is it the canteen?",
+    "konsep": "nama ruangan di sekolah serta bertanya dan menjawab What room is it? dan Is it ...?",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu menyebutkan dan mengidentifikasi nama-nama ruangan di sekolah dengan lancar dan tepat.",
+      "Students are able to name rooms at school.",
+      "Students are able to identify rooms at school.",
+      "Students are able to use it is and that is."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 50-59; Student's Book hlm. 75-89",
+    "catatan": "Unit 6 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "classroom",
+      "arti": "Ruang kelas."
+    },
+    {
+      "kata": "library",
+      "arti": "Perpustakaan."
+    },
+    {
+      "kata": "canteen",
+      "arti": "Kantin."
+    },
+    {
+      "kata": "schoolyard",
+      "arti": "Halaman sekolah."
+    },
+    {
+      "kata": "restroom",
+      "arti": "Toilet."
+    },
+    {
+      "kata": "What room is it?",
+      "arti": "Ruangan apa ini?"
+    },
+    {
+      "kata": "It is a classroom.",
+      "arti": "Ini ruang kelas."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "library-toko-buku",
+      "anggapan": "Library adalah toko buku.",
+      "pelurusan": "Library adalah perpustakaan, tempat membaca dan meminjam buku."
+    },
+    {
+      "id": "a-office",
+      "anggapan": "Kita bilang a office.",
+      "pelurusan": "Office diawali bunyi vokal, jadi pakai an: an office."
+    },
+    {
+      "id": "schoolyard-kelas",
+      "anggapan": "Schoolyard adalah ruang kelas.",
+      "pelurusan": "Schoolyard adalah halaman sekolah. Ruang kelas adalah classroom."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kantin-siang",
+      "judul": "Makan siang di kantin",
+      "penjelasan": [
+        "Joshua dan teman-teman ada di kantin.",
+        "Where are they? They are in the canteen.",
+        "Mereka makan siang di kantin.",
+        "Kantin adalah satu dari banyak ruangan di sekolah.",
+        "Apakah sekolahmu punya kantin?"
+      ],
+      "contoh": [
+        "They are in the canteen.",
+        "They have lunch in the canteen."
+      ],
+      "ideInteraksi": "Anak mengetuk tokoh di Kantin Bhineka. Kak Tata bertanya Where are they? dan anak memilih in the canteen.",
+      "gambar": [
+        "Joshua dan teman-teman makan siang di Kantin Bhineka."
+      ]
+    },
+    {
+      "id": "nama-ruangan",
+      "judul": "Rooms in the school",
+      "penjelasan": [
+        "Ini nama ruangan di sekolah.",
+        "Office kantor, classroom ruang kelas.",
+        "Library perpustakaan, prayer room ruang ibadah.",
+        "Canteen kantin, schoolyard halaman sekolah.",
+        "Laboratory laboratorium, restroom toilet.",
+        "Dengar, lalu tirukan namanya."
+      ],
+      "contoh": [
+        "office",
+        "library",
+        "schoolyard",
+        "restroom"
+      ],
+      "ideInteraksi": "Denah sekolah: anak mengetuk tiap ruangan, Kak Tata menyebut namanya, anak menirukan dan menekan tombol rekam.",
+      "gambar": [
+        "Delapan gambar ruangan: kantor, kelas, perpustakaan, ruang ibadah, kantin, halaman sekolah, laboratorium komputer, toilet."
+      ]
+    },
+    {
+      "id": "kegiatan-ruangan",
+      "judul": "Kegiatan di tiap ruangan",
+      "penjelasan": [
+        "Tiap ruangan punya kegiatan.",
+        "The students read books in the library.",
+        "Moslem students pray Dzuhur in the prayer room.",
+        "Joshua and friends play football at the schoolyard.",
+        "Bu Nina washes hand in the restroom.",
+        "Dengar kalimatnya, lalu tunjuk ruangannya."
+      ],
+      "contoh": [
+        "Cici goes to the canteen.",
+        "Pak Sholeh is in the office now."
+      ],
+      "ideInteraksi": "Kak Tata membacakan kalimat. Anak mengetuk ruangan yang tepat di gambar sekolah, lalu nomornya muncul di lingkaran.",
+      "gambar": [
+        "Gambar besar sekolah dengan delapan ruangan dan lingkaran nomor kosong."
+      ]
+    },
+    {
+      "id": "cocokkan-kartu",
+      "judul": "Matching game",
+      "penjelasan": [
+        "Ayo bermain mencocokkan.",
+        "Ada kartu gambar ruangan.",
+        "Ada kartu tulisan nama ruangan.",
+        "Cari pasangannya secepat mungkin.",
+        "Contoh: gambar ruang ibadah dengan kata prayer room."
+      ],
+      "contoh": [
+        "prayer room",
+        "laboratory"
+      ],
+      "ideInteraksi": "Kartu tertutup dibalik dua-dua. Bila gambar dan kata cocok, kartu tetap terbuka dan namanya dibacakan.",
+      "gambar": [
+        "Kartu gambar ruangan dan kartu kata nama ruangan."
+      ]
+    },
+    {
+      "id": "what-room",
+      "judul": "What room is it?",
+      "penjelasan": [
+        "Untuk bertanya nama ruangan: What room is it?",
+        "Jawabnya: It is a classroom.",
+        "Ambil satu kartu, lalu tanya temanmu.",
+        "Tulis jawabannya di tabel.",
+        "Untuk office, kita bilang an office."
+      ],
+      "contoh": [
+        "What room is it? It is a classroom.",
+        "It is an office."
+      ],
+      "ideInteraksi": "Tokoh memegang kartu ruangan dan bertanya What room is it? Anak memilih jawaban It is a/an ....",
+      "gambar": [
+        "Dua anak bertanya jawab memegang kartu gambar ruang kelas."
+      ]
+    },
+    {
+      "id": "is-it",
+      "judul": "Is it a restroom?",
+      "penjelasan": [
+        "Lihat gambar ruangannya.",
+        "Lalu dengar pertanyaannya: Is it a restroom?",
+        "Kalau cocok, jawab Yes.",
+        "Kalau tidak cocok, jawab No.",
+        "Ada rak buku? Itu library, bukan restroom."
+      ],
+      "contoh": [
+        "Is it a canteen? Yes.",
+        "Is it a classroom? No."
+      ],
+      "ideInteraksi": "Gambar ruangan muncul dengan pertanyaan Is it ...? Anak mengetuk Yes atau No.",
+      "gambar": [
+        "Gambar ruangan satu per satu dengan tombol Yes dan No."
+      ]
+    },
+    {
+      "id": "label-ruangan",
+      "judul": "Menempel label ruangan",
+      "penjelasan": [
+        "Gunting gambar ruangan.",
+        "Tempel di atas label namanya.",
+        "Lalu sebutkan nama ruangannya.",
+        "Contoh: This is the library."
+      ],
+      "contoh": [
+        "restroom",
+        "canteen",
+        "office"
+      ],
+      "ideInteraksi": "Anak menyeret gambar ruangan ke label nama yang tepat, lalu menyebut namanya.",
+      "gambar": [
+        "Delapan label nama ruangan dan delapan gambar ruangan terpisah."
+      ]
+    }
+  ],
+  "ideGame": "Jelajah sekolah: Kimi si kucing berlari ke satu ruangan. Kak Tata bertanya Is it the canteen? atau What room is it? Anak menjawab, lalu Kimi pindah ke ruangan berikutnya.",
+  "latihan": {
+    "saran": {
+      "baik": "Saat mengantar ke sekolah, tunjuk ruangan dan tanya: What room is it?",
+      "belum-konsisten": "Minta anak menggambar denah sekolahnya dan memberi nama ruangan dalam bahasa Inggris.",
+      "perlu-didampingi": "Main tebak ruangan di rumah: Is it the kitchen? Jawab Yes atau No bersama."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal nama ruangan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama ruangan dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ruangan apa ini?",
+                "gambar": "Ruangan berisi rak-rak buku dan meja baca.",
+                "pilihan": [
+                  {
+                    "id": "library",
+                    "label": "library"
+                  },
+                  {
+                    "id": "office",
+                    "label": "office"
+                  },
+                  {
+                    "id": "canteen",
+                    "label": "canteen"
+                  }
+                ],
+                "kunci": "library",
+                "petunjuk": "Ada banyak rak buku.",
+                "alasan": "Rak buku dan meja baca ada di library, perpustakaan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ruangan apa ini?",
+                "gambar": "Ruangan dengan sajadah, seorang anak sedang salat.",
+                "pilihan": [
+                  {
+                    "id": "classroom",
+                    "label": "classroom"
+                  },
+                  {
+                    "id": "prayer-room",
+                    "label": "prayer room"
+                  },
+                  {
+                    "id": "restroom",
+                    "label": "restroom"
+                  }
+                ],
+                "kunci": "prayer-room",
+                "petunjuk": "Ada sajadah dan orang berdoa.",
+                "alasan": "Tempat salat di sekolah disebut prayer room."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ruangan apa ini?",
+                "gambar": "Halaman sekolah terbuka dengan tiang bendera dan anak bermain bola.",
+                "pilihan": [
+                  {
+                    "id": "schoolyard",
+                    "label": "schoolyard"
+                  },
+                  {
+                    "id": "laboratory",
+                    "label": "laboratory"
+                  },
+                  {
+                    "id": "office",
+                    "label": "office"
+                  }
+                ],
+                "kunci": "schoolyard",
+                "petunjuk": "Tempatnya terbuka, ada lapangan.",
+                "alasan": "Halaman sekolah disebut schoolyard."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Dengar lalu pilih ruangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Di ruangan mana?",
+                "kutipan": "The students read books in the library.",
+                "pilihan": [
+                  {
+                    "id": "perpustakaan",
+                    "label": "Perpustakaan",
+                    "gambar": "Ruangan dengan rak buku"
+                  },
+                  {
+                    "id": "kantor",
+                    "label": "Kantor",
+                    "gambar": "Ruangan dengan meja guru dan lemari arsip"
+                  },
+                  {
+                    "id": "kantin",
+                    "label": "Kantin",
+                    "gambar": "Ruangan dengan meja makan dan etalase makanan"
+                  }
+                ],
+                "kunci": "perpustakaan",
+                "petunjuk": "Dengar kata terakhir: library.",
+                "alasan": "Library artinya perpustakaan. Di sana kita membaca buku."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Di ruangan mana?",
+                "kutipan": "Moslem students pray Dzuhur in the prayer room.",
+                "pilihan": [
+                  {
+                    "id": "ruang-kelas",
+                    "label": "Ruang kelas",
+                    "gambar": "Ruangan dengan papan tulis dan bangku"
+                  },
+                  {
+                    "id": "ruang-ibadah",
+                    "label": "Ruang ibadah",
+                    "gambar": "Ruangan dengan sajadah"
+                  },
+                  {
+                    "id": "toilet",
+                    "label": "Toilet",
+                    "gambar": "Ruangan dengan wastafel dan kloset"
+                  }
+                ],
+                "kunci": "ruang-ibadah",
+                "petunjuk": "Dengar kata terakhir: prayer room.",
+                "alasan": "Prayer room artinya ruang ibadah. Di sana siswa salat Zuhur."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Di ruangan mana?",
+                "kutipan": "Bu Nina washes hand in the restroom.",
+                "pilihan": [
+                  {
+                    "id": "laboratorium",
+                    "label": "Laboratorium",
+                    "gambar": "Ruangan dengan deretan komputer"
+                  },
+                  {
+                    "id": "toilet",
+                    "label": "Toilet",
+                    "gambar": "Ruangan dengan wastafel dan kloset"
+                  },
+                  {
+                    "id": "halaman",
+                    "label": "Halaman",
+                    "gambar": "Halaman sekolah terbuka"
+                  }
+                ],
+                "kunci": "toilet",
+                "petunjuk": "Dengar kata terakhir: restroom.",
+                "alasan": "Restroom artinya toilet. Bu Nina mencuci tangan di sana."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Kata dan artinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama ruangan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "office",
+                    "kanan": "kantor"
+                  },
+                  {
+                    "kiri": "classroom",
+                    "kanan": "ruang kelas"
+                  },
+                  {
+                    "kiri": "library",
+                    "kanan": "perpustakaan"
+                  }
+                ],
+                "petunjuk": "Class itu kelas.",
+                "alasan": "Office kantor, classroom ruang kelas, library perpustakaan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama ruangan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "canteen",
+                    "kanan": "kantin"
+                  },
+                  {
+                    "kiri": "schoolyard",
+                    "kanan": "halaman sekolah"
+                  },
+                  {
+                    "kiri": "restroom",
+                    "kanan": "toilet"
+                  }
+                ],
+                "petunjuk": "Yard itu halaman.",
+                "alasan": "Canteen kantin, schoolyard halaman sekolah, restroom toilet."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama ruangan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "laboratory",
+                    "kanan": "laboratorium"
+                  },
+                  {
+                    "kiri": "prayer room",
+                    "kanan": "ruang ibadah"
+                  },
+                  {
+                    "kiri": "canteen",
+                    "kanan": "kantin"
+                  }
+                ],
+                "petunjuk": "Pray itu berdoa.",
+                "alasan": "Laboratory laboratorium, prayer room ruang ibadah, canteen kantin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menjawab Is it ...? dan What room is it?",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Yes atau No (1)",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambarnya. Yes atau No?",
+                "kutipan": "Is it a laboratory?",
+                "gambar": "Anak laki-laki salat di atas sajadah, jam dinding di atasnya.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Lihat, ada sajadah. Bukan komputer.",
+                "alasan": "Ini ruang ibadah, bukan laboratorium. Jadi, No."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambarnya. Yes atau No?",
+                "kutipan": "Is it a restroom?",
+                "gambar": "Wastafel dan sabun di dinding berkeramik biru.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Ada wastafel dan sabun.",
+                "alasan": "Ini toilet. Jadi, Yes."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambarnya. Yes atau No?",
+                "kutipan": "Is it a classroom?",
+                "gambar": "Ruangan dengan papan tulis dan deretan bangku.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Ada papan tulis dan bangku.",
+                "alasan": "Ini ruang kelas. Jadi, Yes."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Yes atau No (2)",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambarnya. Yes atau No?",
+                "kutipan": "Is it a classroom?",
+                "gambar": "Gedung sekolah dari luar, tulisan School di atas pintu.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Lihat, ini gedung dari luar.",
+                "alasan": "Ini gedung sekolah dari luar, bukan ruang kelas. Jadi, No."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambarnya. Yes atau No?",
+                "kutipan": "Is it a canteen?",
+                "gambar": "Ruangan bertulisan Kantin Bhineka dengan meja dan etalase makanan.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Lihat tulisan di atasnya.",
+                "alasan": "Ada tulisan Kantin Bhineka. Ini kantin. Jadi, Yes."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambarnya. Yes atau No?",
+                "kutipan": "Is it a restroom?",
+                "gambar": "Ruangan dengan rak-rak buku dan meja baca.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Ada banyak rak buku.",
+                "alasan": "Ini perpustakaan, bukan toilet. Jadi, No."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "What room is it?",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What room is it?",
+                "gambar": "Kartu bergambar ruang kelas dengan papan tulis dan bangku.",
+                "pilihan": [
+                  {
+                    "id": "it-is-a-classroom",
+                    "label": "It is a classroom."
+                  },
+                  {
+                    "id": "it-is-a-canteen",
+                    "label": "It is a canteen."
+                  },
+                  {
+                    "id": "it-is-a-library",
+                    "label": "It is a library."
+                  }
+                ],
+                "kunci": "it-is-a-classroom",
+                "petunjuk": "Ada papan tulis dan bangku.",
+                "alasan": "Ruangan berpapan tulis adalah classroom."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What room is it?",
+                "gambar": "Ruangan dengan meja kerja, kalender, jam, dan lemari arsip.",
+                "pilihan": [
+                  {
+                    "id": "it-is-a-restroom",
+                    "label": "It is a restroom."
+                  },
+                  {
+                    "id": "it-is-an-office",
+                    "label": "It is an office."
+                  },
+                  {
+                    "id": "it-is-a-library",
+                    "label": "It is a library."
+                  }
+                ],
+                "kunci": "it-is-an-office",
+                "petunjuk": "Ada meja guru, kalender, dan lemari.",
+                "alasan": "Ruang guru dengan meja dan lemari adalah office."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What room is it?",
+                "gambar": "Ruangan dengan deretan komputer di meja.",
+                "pilihan": [
+                  {
+                    "id": "it-is-a-laboratory",
+                    "label": "It is a laboratory."
+                  },
+                  {
+                    "id": "it-is-a-classroom",
+                    "label": "It is a classroom."
+                  },
+                  {
+                    "id": "it-is-a-canteen",
+                    "label": "It is a canteen."
+                  }
+                ],
+                "kunci": "it-is-a-laboratory",
+                "petunjuk": "Ada deretan komputer.",
+                "alasan": "Ruang berisi komputer adalah laboratory."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Kalimat tentang ruangan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "A atau an",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Is it ___ office?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "an",
+                    "label": "an"
+                  }
+                ],
+                "kunci": "an",
+                "petunjuk": "Office diawali bunyi o.",
+                "alasan": "Sebelum bunyi vokal pakai an: an office."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "It is ___ classroom.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "an",
+                    "label": "an"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Classroom diawali bunyi k.",
+                "alasan": "Sebelum bunyi konsonan pakai a: a classroom."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Is it ___ laboratory?",
+                "pilihan": [
+                  {
+                    "id": "an",
+                    "label": "an"
+                  },
+                  {
+                    "id": "a",
+                    "label": "a"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Laboratory diawali bunyi l.",
+                "alasan": "Sebelum bunyi konsonan pakai a: a laboratory."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun pertanyaan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "room",
+                  "is",
+                  "it?"
+                ],
+                "petunjuk": "Mulai dari What.",
+                "alasan": "What room is it? Ruangan apa ini?"
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Is",
+                  "it",
+                  "the",
+                  "canteen?"
+                ],
+                "petunjuk": "Mulai dari Is.",
+                "alasan": "Is it the canteen? Apakah ini kantin?"
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "It",
+                  "is",
+                  "a",
+                  "classroom."
+                ],
+                "petunjuk": "Mulai dari It.",
+                "alasan": "It is a classroom. Ini ruang kelas."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Siapa di mana",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Di mana Joshua bermain bola?",
+                "kutipan": "Joshua and friends play football at the schoolyard.",
+                "pilihan": [
+                  {
+                    "id": "schoolyard",
+                    "label": "schoolyard"
+                  },
+                  {
+                    "id": "classroom",
+                    "label": "classroom"
+                  },
+                  {
+                    "id": "library",
+                    "label": "library"
+                  }
+                ],
+                "kunci": "schoolyard",
+                "petunjuk": "Dengar kata setelah at the.",
+                "alasan": "Joshua bermain bola di schoolyard, halaman sekolah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Di mana Pak Sholeh?",
+                "kutipan": "Pak Sholeh is in the office now.",
+                "pilihan": [
+                  {
+                    "id": "canteen",
+                    "label": "canteen"
+                  },
+                  {
+                    "id": "office",
+                    "label": "office"
+                  },
+                  {
+                    "id": "restroom",
+                    "label": "restroom"
+                  }
+                ],
+                "kunci": "office",
+                "petunjuk": "Dengar kata setelah in the.",
+                "alasan": "Pak Sholeh ada di office, kantor."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Di mana Made dan Joshua belajar komputer?",
+                "kutipan": "Made and Joshua study computer in the laboratory.",
+                "pilihan": [
+                  {
+                    "id": "laboratory",
+                    "label": "laboratory"
+                  },
+                  {
+                    "id": "prayer-room",
+                    "label": "prayer room"
+                  },
+                  {
+                    "id": "canteen",
+                    "label": "canteen"
+                  }
+                ],
+                "kunci": "laboratory",
+                "petunjuk": "Belajar komputer di ruang yang penuh komputer.",
+                "alasan": "Mereka belajar komputer di laboratory."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ruangan sekolah: office, classroom, library, prayer room.",
+    "Ruangan lain: canteen, schoolyard, laboratory, restroom.",
+    "What room is it? It is a classroom.",
+    "Is it a canteen? Jawab Yes atau No."
+  ]
+}

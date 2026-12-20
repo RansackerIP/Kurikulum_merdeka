@@ -1,0 +1,940 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-5",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 5,
+    "judul": "I like riding a bike on Sunday",
+    "konsep": "nama hari dalam seminggu, before dan after, serta hobi yang dilakukan pada hari tertentu (I like ... on ...)",
+    "tujuan": [
+      "Peserta didik mampu mengungkapkan hobi yang mereka sukai.",
+      "Peserta didik mampu berbicara tentang hobinya serta hobi temannya.",
+      "Peserta didik mampu merespon pertanyaan yes/no.",
+      "Students are able to mention names of day.",
+      "Students are able to talk about they like doing on certain day."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 40-49; Student's Book hlm. 61-72",
+    "catatan": "Unit 5 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "Sunday",
+      "arti": "Minggu."
+    },
+    {
+      "kata": "Monday",
+      "arti": "Senin."
+    },
+    {
+      "kata": "before",
+      "arti": "Sebelum."
+    },
+    {
+      "kata": "after",
+      "arti": "Sesudah."
+    },
+    {
+      "kata": "I like riding a bike on Sunday.",
+      "arti": "Aku suka bersepeda pada hari Minggu."
+    },
+    {
+      "kata": "What do you like doing on ...?",
+      "arti": "Kamu suka melakukan apa pada hari ...?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "before-after-tertukar",
+      "anggapan": "Before Saturday is Sunday.",
+      "pelurusan": "Before artinya sebelum. Sebelum Sabtu adalah Jumat: Before Saturday is Friday."
+    },
+    {
+      "id": "thursday-tuesday",
+      "anggapan": "Thursday adalah Selasa.",
+      "pelurusan": "Tuesday Selasa, Thursday Kamis. Ingat urutannya: Tuesday, Wednesday, Thursday."
+    },
+    {
+      "id": "on-hari",
+      "anggapan": "Kalimat hari ditulis I like swimming in Sunday.",
+      "pelurusan": "Sebelum nama hari pakai on: I like swimming on Sunday."
+    }
+  ],
+  "materi": [
+    {
+      "id": "hari-minggu-made",
+      "judul": "Hari Minggu Made dan Joshua",
+      "penjelasan": [
+        "Hari Minggu, Made dan Joshua bermain.",
+        "Made bilang: I like riding a bike on Sunday.",
+        "Made bertanya: What do you like doing on Sunday?",
+        "Joshua menjawab: I like playing badminton on Sunday.",
+        "Kamu suka melakukan apa pada hari Minggu?"
+      ],
+      "contoh": [
+        "I like riding a bike on Sunday.",
+        "I like playing badminton on Sunday."
+      ],
+      "ideInteraksi": "Anak mengetuk Made dan Joshua. Keduanya mengucapkan kalimatnya, lalu anak menjawab What do you like doing on Sunday? dengan memilih kartu hobi.",
+      "gambar": [
+        "Made bersepeda dan Joshua bermain bulu tangkis di taman hari Minggu."
+      ]
+    },
+    {
+      "id": "nama-hari",
+      "judul": "Days of the week",
+      "penjelasan": [
+        "Satu minggu ada tujuh hari.",
+        "Sunday Minggu, Monday Senin, Tuesday Selasa.",
+        "Wednesday Rabu, Thursday Kamis.",
+        "Friday Jumat, Saturday Sabtu.",
+        "Nama hari selalu diawali huruf besar.",
+        "Ayo susun huruf acak jadi nama hari."
+      ],
+      "contoh": [
+        "Sunday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "ideInteraksi": "Kalender bergerak: anak mengetuk tiap kolom hari untuk mendengar namanya. Lalu huruf acak diseret membentuk nama hari.",
+      "gambar": [
+        "Kalender satu bulan dengan nama hari di baris atas, Sunday paling kiri.",
+        "Huruf acak dalam lingkaran yang membentuk nama hari."
+      ]
+    },
+    {
+      "id": "before-after",
+      "judul": "Before dan after",
+      "penjelasan": [
+        "Before artinya sebelum. After artinya sesudah.",
+        "Lihat kalender. Before Saturday is Friday.",
+        "After Sunday is Monday.",
+        "Untuk bertanya: What day is after Sunday?",
+        "Jawab: It's Monday."
+      ],
+      "contoh": [
+        "Before Wednesday is Tuesday.",
+        "After Thursday is Friday.",
+        "What day is before Sunday? Saturday."
+      ],
+      "ideInteraksi": "Penunjuk di kalender bergeser ke kiri untuk before dan ke kanan untuk after. Anak memilih nama hari yang ditunjuk.",
+      "gambar": [
+        "Kalender dengan panah ke kiri bertulisan before dan panah ke kanan bertulisan after."
+      ]
+    },
+    {
+      "id": "hobi-pada-hari",
+      "judul": "Hobi pada hari tertentu",
+      "penjelasan": [
+        "Sekarang hobi dan hari digabung.",
+        "Cici likes cooking on Monday.",
+        "Made likes playing badminton on Tuesday.",
+        "Sebelum nama hari, pakai on.",
+        "Untuk dua orang: Made and Joshua like swimming on Saturday."
+      ],
+      "contoh": [
+        "Aisyah likes playing doll on Friday.",
+        "Joshua likes playing ball on Wednesday."
+      ],
+      "ideInteraksi": "Anak menyeret kartu hobi ke kotak hari di jadwal. App membacakan kalimat ... likes ... on ....",
+      "gambar": [
+        "Jadwal enam kotak hari dengan gambar tokoh melakukan hobi di tiap kotak."
+      ]
+    },
+    {
+      "id": "tanya-hobi-hari",
+      "judul": "What do you like doing on ...?",
+      "penjelasan": [
+        "Ayo tanya teman.",
+        "What do you like doing on Sunday?",
+        "Teman menjawab: I like swimming on Sunday.",
+        "Tulis nama, hari, dan kegiatannya di tabel.",
+        "Tanya sepuluh teman, ya."
+      ],
+      "contoh": [
+        "What do you like doing on Saturday?",
+        "I like playing football on Saturday."
+      ],
+      "ideInteraksi": "Survei: anak memilih hari, bertanya kepada tokoh, lalu tokoh menjawab dan anak mengisi kolom kegiatan dengan kartu hobi.",
+      "gambar": [
+        "Dua anak bertanya jawab, tabel survei Name, Days, Activity."
+      ]
+    },
+    {
+      "id": "foto-hobiku",
+      "judul": "Foto hobiku",
+      "penjelasan": [
+        "Tempel fotomu saat melakukan hobi.",
+        "Lalu ceritakan di depan kelas.",
+        "I like ....",
+        "I do my hobby on ....",
+        "I do my hobby with ...."
+      ],
+      "contoh": [
+        "I like swimming.",
+        "I do my hobby on Sunday.",
+        "I do my hobby with my father."
+      ],
+      "ideInteraksi": "Anak memilih gambar hobi, hari, dan teman, lalu menekan tombol rekam untuk menceritakannya.",
+      "gambar": [
+        "Bingkai foto kosong dengan tiga kalimat rumpang di bawahnya."
+      ]
+    }
+  ],
+  "ideGame": "Kalender hobi: hari di kalender menyala satu per satu. Anak mendengar petunjuk before atau after, memilih hari yang tepat, lalu memasang hobi tokoh pada hari itu.",
+  "latihan": {
+    "saran": {
+      "baik": "Sebut nama hari dalam bahasa Inggris setiap pagi: Today is Monday.",
+      "belum-konsisten": "Tanyakan: What day is after Monday? Ajak anak menjawab sambil melihat kalender di rumah.",
+      "perlu-didampingi": "Ceritakan kegiatan keluarga pada akhir pekan: We like cycling on Sunday."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal nama hari",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Urutan hari",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nama harinya.",
+                "butir": [
+                  "Sunday",
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday"
+                ],
+                "petunjuk": "Lihat kalender. Mulai dari Sunday.",
+                "alasan": "Sunday, Monday, Tuesday, Wednesday. Minggu, Senin, Selasa, Rabu."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nama harinya.",
+                "butir": [
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday"
+                ],
+                "petunjuk": "Sesudah Wednesday adalah Thursday.",
+                "alasan": "Wednesday, Thursday, Friday, Saturday. Rabu, Kamis, Jumat, Sabtu."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nama harinya.",
+                "butir": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "petunjuk": "Mulai dari Monday, hari Senin.",
+                "alasan": "Monday, Tuesday, Wednesday, Thursday, Friday. Senin sampai Jumat."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Susun huruf jadi hari",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf ini membentuk hari apa?",
+                "kutipan": "Y – M – N – D – O – A",
+                "pilihan": [
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  },
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  },
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  }
+                ],
+                "kunci": "monday",
+                "petunjuk": "Ada huruf M dan O.",
+                "alasan": "M-O-N-D-A-Y. Monday, hari Senin."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf ini membentuk hari apa?",
+                "kutipan": "I – R – F – Y – A – D",
+                "pilihan": [
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  },
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  }
+                ],
+                "kunci": "friday",
+                "petunjuk": "Ada huruf F, R, dan I.",
+                "alasan": "F-R-I-D-A-Y. Friday, hari Jumat."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf ini membentuk hari apa?",
+                "kutipan": "Y – S – T – R – D – A – U – A",
+                "pilihan": [
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  },
+                  {
+                    "id": "thursday",
+                    "label": "Thursday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  }
+                ],
+                "kunci": "saturday",
+                "petunjuk": "Ada dua huruf A dan huruf S.",
+                "alasan": "S-A-T-U-R-D-A-Y. Saturday, hari Sabtu."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Nama hari dan artinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hari dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sunday",
+                    "kanan": "Minggu"
+                  },
+                  {
+                    "kiri": "Monday",
+                    "kanan": "Senin"
+                  },
+                  {
+                    "kiri": "Tuesday",
+                    "kanan": "Selasa"
+                  }
+                ],
+                "petunjuk": "Ingat urutan di kalender.",
+                "alasan": "Sunday Minggu, Monday Senin, Tuesday Selasa."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hari dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Wednesday",
+                    "kanan": "Rabu"
+                  },
+                  {
+                    "kiri": "Thursday",
+                    "kanan": "Kamis"
+                  },
+                  {
+                    "kiri": "Friday",
+                    "kanan": "Jumat"
+                  }
+                ],
+                "petunjuk": "Thursday datang sesudah Wednesday.",
+                "alasan": "Wednesday Rabu, Thursday Kamis, Friday Jumat."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hari dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Saturday",
+                    "kanan": "Sabtu"
+                  },
+                  {
+                    "kiri": "Tuesday",
+                    "kanan": "Selasa"
+                  },
+                  {
+                    "kiri": "Thursday",
+                    "kanan": "Kamis"
+                  }
+                ],
+                "petunjuk": "Tuesday dan Thursday mirip. Hati-hati.",
+                "alasan": "Saturday Sabtu, Tuesday Selasa, Thursday Kamis."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Before dan after",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "What day is",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What day is after Sunday?",
+                "pilihan": [
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  },
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  }
+                ],
+                "kunci": "monday",
+                "petunjuk": "After artinya sesudah.",
+                "alasan": "Sesudah Minggu adalah Senin. It's Monday."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What day is before Saturday?",
+                "pilihan": [
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  },
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  },
+                  {
+                    "id": "thursday",
+                    "label": "Thursday"
+                  }
+                ],
+                "kunci": "friday",
+                "petunjuk": "Before artinya sebelum.",
+                "alasan": "Sebelum Sabtu adalah Jumat. Friday."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What day is before Thursday?",
+                "pilihan": [
+                  {
+                    "id": "wednesday",
+                    "label": "Wednesday"
+                  },
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  }
+                ],
+                "kunci": "wednesday",
+                "petunjuk": "Hari apa sebelum Kamis?",
+                "alasan": "Sebelum Kamis adalah Rabu. Wednesday."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Melengkapi before dan after",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Before Wednesday is ___.",
+                "pilihan": [
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  },
+                  {
+                    "id": "thursday",
+                    "label": "Thursday"
+                  },
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  }
+                ],
+                "kunci": "tuesday",
+                "petunjuk": "Before artinya sebelum. Sebelum Rabu?",
+                "alasan": "Before Wednesday is Tuesday. Sebelum Rabu adalah Selasa."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "After Thursday is ___.",
+                "pilihan": [
+                  {
+                    "id": "wednesday",
+                    "label": "Wednesday"
+                  },
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  },
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  }
+                ],
+                "kunci": "friday",
+                "petunjuk": "After artinya sesudah. Sesudah Kamis?",
+                "alasan": "After Thursday is Friday. Sesudah Kamis adalah Jumat."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Before Sunday is ___.",
+                "pilihan": [
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  },
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  },
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  }
+                ],
+                "kunci": "saturday",
+                "petunjuk": "Sebelum Minggu adalah hari terakhir di kalender.",
+                "alasan": "Before Sunday is Saturday. Sebelum Minggu adalah Sabtu."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Before atau after",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What day is after Monday?",
+                "pilihan": [
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  },
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  },
+                  {
+                    "id": "wednesday",
+                    "label": "Wednesday"
+                  }
+                ],
+                "kunci": "tuesday",
+                "petunjuk": "Sesudah Senin, hari apa?",
+                "alasan": "Sesudah Senin adalah Selasa. Tuesday."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What day is after Tuesday?",
+                "pilihan": [
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  },
+                  {
+                    "id": "wednesday",
+                    "label": "Wednesday"
+                  },
+                  {
+                    "id": "thursday",
+                    "label": "Thursday"
+                  }
+                ],
+                "kunci": "wednesday",
+                "petunjuk": "Sesudah Selasa, hari apa?",
+                "alasan": "Sesudah Selasa adalah Rabu. Wednesday."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "What day is before Friday?",
+                "pilihan": [
+                  {
+                    "id": "thursday",
+                    "label": "Thursday"
+                  },
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  }
+                ],
+                "kunci": "thursday",
+                "petunjuk": "Sebelum Jumat, hari apa?",
+                "alasan": "Sebelum Jumat adalah Kamis. Thursday."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Hobi pada hari tertentu",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Hobi di jadwal",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Cici likes ___ on Monday.",
+                "gambar": "Cici memasak di dapur, kotak bertulisan Monday.",
+                "pilihan": [
+                  {
+                    "id": "cooking",
+                    "label": "cooking"
+                  },
+                  {
+                    "id": "swimming",
+                    "label": "swimming"
+                  },
+                  {
+                    "id": "reading",
+                    "label": "reading"
+                  }
+                ],
+                "kunci": "cooking",
+                "petunjuk": "Lihat apa yang Cici lakukan di dapur.",
+                "alasan": "Cici memasak. Cici likes cooking on Monday."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Made likes ___ on Tuesday.",
+                "gambar": "Made memegang raket bulu tangkis, kotak bertulisan Tuesday.",
+                "pilihan": [
+                  {
+                    "id": "playing-doll",
+                    "label": "playing doll"
+                  },
+                  {
+                    "id": "playing-badminton",
+                    "label": "playing badminton"
+                  },
+                  {
+                    "id": "riding",
+                    "label": "riding"
+                  }
+                ],
+                "kunci": "playing-badminton",
+                "petunjuk": "Lihat apa yang Made pegang.",
+                "alasan": "Made memegang raket. Made likes playing badminton on Tuesday."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "Aisyah likes ___ on Friday.",
+                "gambar": "Aisyah bermain boneka di atas tikar, kotak bertulisan Friday.",
+                "pilihan": [
+                  {
+                    "id": "playing-doll",
+                    "label": "playing doll"
+                  },
+                  {
+                    "id": "cooking",
+                    "label": "cooking"
+                  },
+                  {
+                    "id": "swimming",
+                    "label": "swimming"
+                  }
+                ],
+                "kunci": "playing-doll",
+                "petunjuk": "Lihat mainan di dekat Aisyah.",
+                "alasan": "Aisyah bermain boneka. Aisyah likes playing doll on Friday."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Hari di jadwal",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Hari apa yang tepat?",
+                "kutipan": "Made and Joshua like swimming on ___.",
+                "gambar": "Made dan Joshua berenang, kotak bertulisan Saturday.",
+                "pilihan": [
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  },
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  },
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  }
+                ],
+                "kunci": "saturday",
+                "petunjuk": "Baca tulisan hari di atas gambar.",
+                "alasan": "Made and Joshua like swimming on Saturday."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Hari apa yang tepat?",
+                "kutipan": "Joshua likes playing ball on ___.",
+                "gambar": "Joshua bermain bola di halaman, kotak bertulisan Wednesday.",
+                "pilihan": [
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  },
+                  {
+                    "id": "wednesday",
+                    "label": "Wednesday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  }
+                ],
+                "kunci": "wednesday",
+                "petunjuk": "Baca tulisan hari di atas gambar.",
+                "alasan": "Joshua likes playing ball on Wednesday."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Hari apa yang tepat?",
+                "kutipan": "Aisyah likes cooking on ___.",
+                "gambar": "Aisyah dan ibu memasak di dapur, tulisan Tuesday di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "friday",
+                    "label": "Friday"
+                  },
+                  {
+                    "id": "tuesday",
+                    "label": "Tuesday"
+                  },
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  }
+                ],
+                "kunci": "tuesday",
+                "petunjuk": "Baca tulisan hari di atas gambar.",
+                "alasan": "Aisyah likes cooking on Tuesday."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Cerita hari Minggu",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "cerita": "Made: I like riding a bike on Sunday. What do you like doing on Sunday? Joshua: I like playing badminton on Sunday.",
+                "tanya": "Apa hobi Joshua pada hari Minggu?",
+                "pilihan": [
+                  {
+                    "id": "playing-badminton",
+                    "label": "playing badminton"
+                  },
+                  {
+                    "id": "riding-a-bike",
+                    "label": "riding a bike"
+                  },
+                  {
+                    "id": "swimming",
+                    "label": "swimming"
+                  }
+                ],
+                "kunci": "playing-badminton",
+                "petunjuk": "Dengar jawaban Joshua.",
+                "alasan": "Joshua bilang I like playing badminton on Sunday."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "cerita": "Made: I like riding a bike on Sunday. What do you like doing on Sunday? Joshua: I like playing badminton on Sunday.",
+                "tanya": "Apa hobi Made pada hari Minggu?",
+                "pilihan": [
+                  {
+                    "id": "playing-badminton",
+                    "label": "playing badminton"
+                  },
+                  {
+                    "id": "riding-a-bike",
+                    "label": "riding a bike"
+                  },
+                  {
+                    "id": "cooking",
+                    "label": "cooking"
+                  }
+                ],
+                "kunci": "riding-a-bike",
+                "petunjuk": "Dengar kalimat pertama Made.",
+                "alasan": "Made bilang I like riding a bike on Sunday."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "cerita": "Made: I like riding a bike on Sunday. What do you like doing on Sunday? Joshua: I like playing badminton on Sunday.",
+                "tanya": "Hari apa mereka bermain?",
+                "pilihan": [
+                  {
+                    "id": "sunday",
+                    "label": "Sunday"
+                  },
+                  {
+                    "id": "monday",
+                    "label": "Monday"
+                  },
+                  {
+                    "id": "saturday",
+                    "label": "Saturday"
+                  }
+                ],
+                "kunci": "sunday",
+                "petunjuk": "Dengar kata setelah on.",
+                "alasan": "Mereka bilang on Sunday, hari Minggu."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Menjawab pertanyaan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "What do you like doing on Sunday?",
+                "pilihan": [
+                  {
+                    "id": "i-like-swimming-on-sunday",
+                    "label": "I like swimming on Sunday."
+                  },
+                  {
+                    "id": "its-monday",
+                    "label": "It's Monday."
+                  },
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  }
+                ],
+                "kunci": "i-like-swimming-on-sunday",
+                "petunjuk": "Pertanyaannya tentang kegiatan yang disukai.",
+                "alasan": "Pertanyaan ini dijawab dengan kegiatan: I like swimming on Sunday."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "What day is after Sunday?",
+                "pilihan": [
+                  {
+                    "id": "i-like-swimming",
+                    "label": "I like swimming."
+                  },
+                  {
+                    "id": "its-monday",
+                    "label": "It's Monday."
+                  },
+                  {
+                    "id": "no-i-dont",
+                    "label": "No, I don't."
+                  }
+                ],
+                "kunci": "its-monday",
+                "petunjuk": "Pertanyaannya tentang nama hari.",
+                "alasan": "What day is after Sunday? dijawab nama hari: It's Monday."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "What do you like doing on Saturday?",
+                "pilihan": [
+                  {
+                    "id": "its-saturday",
+                    "label": "It's Saturday."
+                  },
+                  {
+                    "id": "i-like-playing-doll",
+                    "label": "I like playing doll."
+                  },
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  }
+                ],
+                "kunci": "i-like-playing-doll",
+                "petunjuk": "Pertanyaannya tentang kegiatan yang disukai.",
+                "alasan": "Rani menjawab dengan kegiatan: I like playing doll."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Hari: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+    "Before artinya sebelum. After artinya sesudah.",
+    "I like riding a bike on Sunday.",
+    "Tanya teman: What do you like doing on Sunday?"
+  ]
+}

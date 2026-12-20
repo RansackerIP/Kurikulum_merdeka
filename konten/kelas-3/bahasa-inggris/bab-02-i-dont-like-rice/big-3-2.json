@@ -1,0 +1,827 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-2",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 2,
+    "judul": "I don't like rice",
+    "konsep": "menyatakan makanan dan minuman yang disukai dan tidak disukai orang lain dengan likes dan doesn't like",
+    "tujuan": [
+      "Peserta didik mampu mengungkapkan makanan dan minuman yang disukai dan yang tidak disukai.",
+      "Peserta didik mampu merespon teks tertulis menggunakan like dan dislike.",
+      "Students are able to say food and drink using like and dislike.",
+      "Students are able to respond written text using likes and doesn’t like."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 10-18; Student's Book hlm. 13-22",
+    "catatan": "Unit 2 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "likes",
+      "arti": "Suka, untuk satu orang lain."
+    },
+    {
+      "kata": "doesn't like",
+      "arti": "Tidak suka, untuk satu orang lain."
+    },
+    {
+      "kata": "He likes pizza.",
+      "arti": "Dia (laki-laki) suka piza."
+    },
+    {
+      "kata": "She doesn't like coffee.",
+      "arti": "Dia (perempuan) tidak suka kopi."
+    },
+    {
+      "kata": "Alfonso is from Italy.",
+      "arti": "Alfonso berasal dari Italia."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "i-likes",
+      "anggapan": "Untuk diri sendiri kita bilang I likes.",
+      "pelurusan": "Untuk diri sendiri cukup I like. Likes untuk satu orang lain, seperti Cici likes."
+    },
+    {
+      "id": "dua-orang-likes",
+      "anggapan": "Untuk dua orang juga pakai likes.",
+      "pelurusan": "Dua orang atau lebih pakai like. Made and Joshua like water."
+    },
+    {
+      "id": "dont-untuk-dia",
+      "anggapan": "Untuk Cici kita bilang Cici don't like.",
+      "pelurusan": "Untuk satu orang lain pakai doesn't. Cici doesn't like fried chicken."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kenalan-alfonso",
+      "judul": "Alfonso dari Italia",
+      "penjelasan": [
+        "Ini Alfonso. Alfonso is Made's friend.",
+        "Alfonso berasal dari Italia. Alfonso is from Italy.",
+        "Ia tinggal di depan rumah Made.",
+        "Alfonso suka piza dan spageti.",
+        "He likes pizza and spaghetti.",
+        "Tapi ia tidak suka nasi. He doesn't like rice."
+      ],
+      "contoh": [
+        "Alfonso is from Italy.",
+        "He likes pizza and spaghetti.",
+        "He doesn't like rice."
+      ],
+      "ideInteraksi": "Empat panel cerita muncul satu per satu. Anak mengetuk panel untuk mendengar kalimatnya, lalu menjawab Does he like rice?",
+      "gambar": [
+        "Made dan Alfonso di depan rumah; Alfonso makan pizza dan spaghetti; Alfonso menolak sepiring nasi."
+      ]
+    },
+    {
+      "id": "i-like-i-dont",
+      "judul": "I like, I don't like",
+      "penjelasan": [
+        "Dengar kalimatnya baik-baik.",
+        "I don't like noodle. Aku tidak suka mi.",
+        "I like ice cream. Aku suka es krim.",
+        "Beri centang untuk yang disukai.",
+        "Beri silang untuk yang tidak disukai."
+      ],
+      "contoh": [
+        "I like fried rice, I don't like milk.",
+        "I like meatball, I don't like banana."
+      ],
+      "ideInteraksi": "Kak Tata membacakan kalimat. Anak menyeret tanda centang atau silang ke gambar makanan.",
+      "gambar": [
+        "Delapan gambar makanan dengan lingkaran kosong di pojok: noodle, ice cream, fried rice, milk, meatball, banana, tea, bread."
+      ]
+    },
+    {
+      "id": "tanya-teman",
+      "judul": "Bertanya kepada teman",
+      "penjelasan": [
+        "Ayo tanya teman. Do you like noodle?",
+        "Teman menjawab Yes, I do. atau No, I don't like it.",
+        "Tulis Yes atau No di tabel.",
+        "Tanya lima teman, ya."
+      ],
+      "contoh": [
+        "Do you like ice cream? No, I don't like it."
+      ],
+      "ideInteraksi": "Anak memilih teman di layar, bertanya, lalu mengisi Yes atau No di tabel survei.",
+      "gambar": [
+        "Dua anak bertanya jawab dengan tabel survei."
+      ]
+    },
+    {
+      "id": "likes-doesnt-like",
+      "judul": "Likes dan doesn't like",
+      "penjelasan": [
+        "Untuk orang lain, kita pakai likes.",
+        "Dina, do you like pizza? Yes, I do.",
+        "Jadi: Dina likes pizza.",
+        "Ali, do you like pizza? No, I don't like it.",
+        "Jadi: Ali doesn't like pizza.",
+        "Untuk dua orang, pakai like. Made and Joshua like water."
+      ],
+      "contoh": [
+        "Cici likes meatball.",
+        "Joshua doesn't like coffee.",
+        "Made and Joshua like water."
+      ],
+      "ideInteraksi": "Anak mendengar jawaban tokoh, lalu memilih kalimat likes atau doesn't like untuk tokoh itu.",
+      "gambar": [
+        "Cici makan bakso dengan senang; Joshua menolak secangkir kopi yang ditawarkan Made."
+      ]
+    },
+    {
+      "id": "makanan-daerah",
+      "judul": "Makanan dari banyak daerah",
+      "penjelasan": [
+        "Ada banyak makanan enak di Indonesia.",
+        "Aisyah likes Mi Aceh.",
+        "Made likes Ayam Betutu dari Bali.",
+        "Pak Johanes likes Papeda dari Papua.",
+        "My mother likes satay.",
+        "Cocokkan kalimat dengan gambarnya."
+      ],
+      "contoh": [
+        "Made likes Ayam Betutu.",
+        "Pak Johanes likes Papeda."
+      ],
+      "ideInteraksi": "Anak menarik garis dari kalimat ke gambar tokoh yang sedang makan.",
+      "gambar": [
+        "Tokoh-tokoh dengan makanannya: Aisyah dan Mi Aceh, Made dan Ayam Betutu, Pak Johanes dan Papeda, ibu dan sate."
+      ]
+    },
+    {
+      "id": "lagu-alfonso",
+      "judul": "Lagu Alfonso",
+      "penjelasan": [
+        "Ayo bernyanyi dengan irama If you're happy.",
+        "Alfonso likes pizza and spaghetti.",
+        "But Alfonso doesn't like rice, bread and tea.",
+        "He doesn't like rice, bread and tea."
+      ],
+      "contoh": [
+        "Alfonso likes pizza and spaghetti."
+      ],
+      "ideInteraksi": "Lirik muncul baris demi baris. Makanan yang disukai muncul bertanda centang, yang tidak disukai bertanda silang.",
+      "gambar": [
+        "Alfonso bernyanyi; pizza dan spaghetti bertanda centang; rice, bread, tea bertanda silang."
+      ]
+    },
+    {
+      "id": "tanya-orang-tua",
+      "judul": "Bertanya kepada orang tua",
+      "penjelasan": [
+        "Di rumah, tanya ayah dan ibu.",
+        "Do you like ...?",
+        "Tulis jawabannya: Yes atau No.",
+        "Besok ceritakan: My father likes coffee."
+      ],
+      "contoh": [
+        "My father likes coffee.",
+        "My mother likes satay."
+      ],
+      "ideInteraksi": "Anak mengisi tabel survei untuk My father dan My mother; app menyusun kalimat likes atau doesn't like dari jawabannya.",
+      "gambar": [
+        "Anak bertanya kepada ayah dan ibu di meja makan."
+      ]
+    }
+  ],
+  "ideGame": "Pesta makan siang: tokoh datang membawa piring. Anak mendengar Do you like ...? dan jawaban tokoh, lalu meletakkan makanan ke meja suka atau meja tidak suka dan memilih kalimat likes atau doesn't like.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bercerita tentang keluarga: My father likes coffee. My mother doesn't like ....",
+      "belum-konsisten": "Tanyakan Do you like ...? tentang makanan di rumah, lalu ubah jawabannya jadi kalimat likes atau doesn't like bersama.",
+      "perlu-didampingi": "Pakai dua kartu: senyum untuk likes, geleng untuk doesn't like. Tunjuk makanan, lalu anak memilih kartunya."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mendengar suka dan tidak suka",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Dengar lalu pilih",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang tidak disukai?",
+                "kutipan": "I don't like noodle, I like ice cream.",
+                "pilihan": [
+                  {
+                    "id": "mi",
+                    "label": "Mi",
+                    "gambar": "Semangkuk mi goreng"
+                  },
+                  {
+                    "id": "es-krim",
+                    "label": "Es krim",
+                    "gambar": "Es krim cone merah muda"
+                  }
+                ],
+                "kunci": "mi",
+                "petunjuk": "Dengar kata setelah don't like.",
+                "alasan": "I don't like noodle. Noodle artinya mi."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang tidak disukai?",
+                "kutipan": "I like fried rice, I don't like milk.",
+                "pilihan": [
+                  {
+                    "id": "nasi-goreng",
+                    "label": "Nasi goreng",
+                    "gambar": "Sepiring nasi goreng dengan telur"
+                  },
+                  {
+                    "id": "susu",
+                    "label": "Susu",
+                    "gambar": "Segelas susu putih"
+                  }
+                ],
+                "kunci": "susu",
+                "petunjuk": "Dengar kata setelah don't like.",
+                "alasan": "I don't like milk. Milk artinya susu."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang disukai?",
+                "kutipan": "I don't like tea, I like bread.",
+                "pilihan": [
+                  {
+                    "id": "teh",
+                    "label": "Teh",
+                    "gambar": "Secangkir teh"
+                  },
+                  {
+                    "id": "roti",
+                    "label": "Roti",
+                    "gambar": "Roti tawar beberapa iris"
+                  }
+                ],
+                "kunci": "roti",
+                "petunjuk": "Dengar kata setelah I like.",
+                "alasan": "I like bread. Bread artinya roti."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Cerita Alfonso",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "cerita": "Alfonso is Made's friend. Alfonso is from Italy. He likes pizza and spaghetti. He doesn't like rice.",
+                "tanya": "Apa yang tidak disukai Alfonso?",
+                "pilihan": [
+                  {
+                    "id": "pizza",
+                    "label": "pizza"
+                  },
+                  {
+                    "id": "rice",
+                    "label": "rice"
+                  },
+                  {
+                    "id": "spaghetti",
+                    "label": "spaghetti"
+                  }
+                ],
+                "kunci": "rice",
+                "petunjuk": "Dengar kalimat He doesn't like ....",
+                "alasan": "He doesn't like rice. Alfonso tidak suka nasi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "cerita": "Alfonso is Made's friend. Alfonso is from Italy. He likes pizza and spaghetti. He doesn't like rice.",
+                "tanya": "Alfonso berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "italy",
+                    "label": "Italy"
+                  },
+                  {
+                    "id": "aceh",
+                    "label": "Aceh"
+                  },
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  }
+                ],
+                "kunci": "italy",
+                "petunjuk": "Dengar kalimat Alfonso is from ....",
+                "alasan": "Alfonso is from Italy. Alfonso dari Italia."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "cerita": "Alfonso is Made's friend. Alfonso is from Italy. He likes pizza and spaghetti. He doesn't like rice.",
+                "tanya": "Alfonso teman siapa?",
+                "pilihan": [
+                  {
+                    "id": "made",
+                    "label": "Made"
+                  },
+                  {
+                    "id": "cici",
+                    "label": "Cici"
+                  },
+                  {
+                    "id": "aisyah",
+                    "label": "Aisyah"
+                  }
+                ],
+                "kunci": "made",
+                "petunjuk": "Dengar kalimat pertama.",
+                "alasan": "Alfonso is Made's friend. Alfonso teman Made."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menjawab Do you like",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Dina suka piza. Apa jawabannya?",
+                "kutipan": "Dina, do you like pizza?",
+                "pilihan": [
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  },
+                  {
+                    "id": "no-i-dont-like-it",
+                    "label": "No, I don't like it."
+                  }
+                ],
+                "kunci": "yes-i-do",
+                "petunjuk": "Dina suka. Jawabnya Yes.",
+                "alasan": "Kalau suka, jawab Yes, I do."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Ali tidak suka piza. Apa jawabannya?",
+                "kutipan": "Ali, do you like pizza?",
+                "pilihan": [
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  },
+                  {
+                    "id": "no-i-dont-like-it",
+                    "label": "No, I don't like it."
+                  }
+                ],
+                "kunci": "no-i-dont-like-it",
+                "petunjuk": "Ali tidak suka. Jawabnya No.",
+                "alasan": "Kalau tidak suka, jawab No, I don't like it."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kamu tidak suka es krim. Apa jawabanmu?",
+                "kutipan": "Do you like ice cream?",
+                "pilihan": [
+                  {
+                    "id": "no-i-dont-like-it",
+                    "label": "No, I don't like it."
+                  },
+                  {
+                    "id": "yes-i-do",
+                    "label": "Yes, I do."
+                  }
+                ],
+                "kunci": "no-i-dont-like-it",
+                "petunjuk": "Tidak suka. Jawabnya No.",
+                "alasan": "Kalau tidak suka, jawab No, I don't like it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Likes dan doesn't like untuk orang lain",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Kalimat dan gambar",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Aisyah tersenyum makan semangkuk Mi Aceh",
+                    "kanan": "Aisyah likes Mi Aceh."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Joshua menolak secangkir kopi",
+                    "kanan": "Joshua doesn't like coffee."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Alfonso makan sepotong pizza",
+                    "kanan": "Alfonso likes pizza."
+                  }
+                ],
+                "petunjuk": "Lihat wajahnya. Senang atau menolak?",
+                "alasan": "Aisyah senang makan Mi Aceh. Joshua menolak kopi. Alfonso makan pizza."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Cici makan bakso di meja",
+                    "kanan": "Cici likes bakso."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Made makan Ayam Betutu di meja",
+                    "kanan": "Made likes Ayam Betutu."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Seorang ibu membawa sepiring sate",
+                    "kanan": "My mother likes satay."
+                  }
+                ],
+                "petunjuk": "Lihat makanannya dulu.",
+                "alasan": "Cici dan bakso, Made dan Ayam Betutu, ibu dan sate."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Made menolak es krim",
+                    "kanan": "Made doesn't like ice cream."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Seorang ayah memegang secangkir kopi",
+                    "kanan": "My father likes coffee."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Pak Johanes makan sepiring Papeda",
+                    "kanan": "Pak Johanes likes Papeda."
+                  }
+                ],
+                "petunjuk": "Lihat siapa dan makanannya.",
+                "alasan": "Made menolak es krim. Ayah suka kopi. Pak Johanes suka Papeda."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Likes atau doesn't like",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Fahri ___ bread.",
+                "gambar": "Fahri tersenyum makan roti.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "doesnt-like",
+                    "label": "doesn't like"
+                  }
+                ],
+                "kunci": "likes",
+                "petunjuk": "Lihat wajah Fahri. Ia senang.",
+                "alasan": "Fahri senang makan roti. Fahri likes bread."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Aisyah ___ noodle.",
+                "gambar": "Cici menawarkan mi, Aisyah menolak dengan tangan.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "doesnt-like",
+                    "label": "doesn't like"
+                  }
+                ],
+                "kunci": "doesnt-like",
+                "petunjuk": "Lihat wajah Aisyah. Ia menolak.",
+                "alasan": "Aisyah menolak mi. Aisyah doesn't like noodle."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Cici ___ fried chicken.",
+                "gambar": "Aisyah menawarkan ayam goreng, Cici menolak.",
+                "pilihan": [
+                  {
+                    "id": "doesnt-like",
+                    "label": "doesn't like"
+                  },
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  }
+                ],
+                "kunci": "doesnt-like",
+                "petunjuk": "Lihat wajah Cici. Ia menolak.",
+                "alasan": "Cici menolak ayam goreng. Cici doesn't like fried chicken."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Like atau likes",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Made and Joshua ___ water.",
+                "gambar": "Made dan Joshua minum air dari botol.",
+                "pilihan": [
+                  {
+                    "id": "like",
+                    "label": "like"
+                  },
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  }
+                ],
+                "kunci": "like",
+                "petunjuk": "Ada dua orang: Made dan Joshua.",
+                "alasan": "Untuk dua orang pakai like. Made and Joshua like water."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Cici ___ meatball.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "like",
+                    "label": "like"
+                  }
+                ],
+                "kunci": "likes",
+                "petunjuk": "Cici satu orang.",
+                "alasan": "Untuk satu orang lain pakai likes. Cici likes meatball."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "I ___ fried rice.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "like",
+                    "label": "like"
+                  }
+                ],
+                "kunci": "like",
+                "petunjuk": "Kalimatnya tentang aku sendiri.",
+                "alasan": "Untuk aku pakai like. I like fried rice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Lagu dan menyusun kalimat",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Alfonso",
+                  "doesn't",
+                  "like",
+                  "rice."
+                ],
+                "petunjuk": "Mulai dari nama orangnya.",
+                "alasan": "Alfonso doesn't like rice. Alfonso tidak suka nasi."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "He",
+                  "likes",
+                  "pizza",
+                  "and",
+                  "spaghetti."
+                ],
+                "petunjuk": "Mulai dari He.",
+                "alasan": "He likes pizza and spaghetti. Dia suka piza dan spageti."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Joshua",
+                  "likes",
+                  "orange",
+                  "juice."
+                ],
+                "petunjuk": "Mulai dari nama orangnya.",
+                "alasan": "Joshua likes orange juice. Joshua suka jus jeruk."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi lirik lagu",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang hilang?",
+                "kutipan": "Alfonso likes pizza and ___.",
+                "pilihan": [
+                  {
+                    "id": "spaghetti",
+                    "label": "spaghetti"
+                  },
+                  {
+                    "id": "rice",
+                    "label": "rice"
+                  },
+                  {
+                    "id": "tea",
+                    "label": "tea"
+                  }
+                ],
+                "kunci": "spaghetti",
+                "petunjuk": "Alfonso suka makanan Italia.",
+                "alasan": "Liriknya: Alfonso likes pizza and spaghetti."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang hilang?",
+                "kutipan": "But Alfonso doesn't like rice, ___ and tea.",
+                "pilihan": [
+                  {
+                    "id": "bread",
+                    "label": "bread"
+                  },
+                  {
+                    "id": "pizza",
+                    "label": "pizza"
+                  },
+                  {
+                    "id": "spaghetti",
+                    "label": "spaghetti"
+                  }
+                ],
+                "kunci": "bread",
+                "petunjuk": "Yang tidak disukai: rice, ..., and tea.",
+                "alasan": "Liriknya: But Alfonso doesn't like rice, bread and tea."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang hilang?",
+                "kutipan": "He ___ like rice, bread and tea.",
+                "pilihan": [
+                  {
+                    "id": "doesnt",
+                    "label": "doesn't"
+                  },
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "do",
+                    "label": "do"
+                  }
+                ],
+                "kunci": "doesnt",
+                "petunjuk": "Alfonso tidak suka nasi.",
+                "alasan": "Liriknya: He doesn't like rice, bread and tea."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Dari jawaban ke kalimat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "cerita": "Ali: Dina, do you like pizza? Dina: Yes, I do.",
+                "tanya": "Kalimat mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "dina-likes-pizza",
+                    "label": "Dina likes pizza."
+                  },
+                  {
+                    "id": "dina-doesnt-like-pizza",
+                    "label": "Dina doesn't like pizza."
+                  }
+                ],
+                "kunci": "dina-likes-pizza",
+                "petunjuk": "Dina menjawab Yes.",
+                "alasan": "Dina bilang Yes, I do. Jadi, Dina likes pizza."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "cerita": "Dina: Ali, do you like pizza? Ali: No, I don't like it.",
+                "tanya": "Kalimat mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "ali-likes-pizza",
+                    "label": "Ali likes pizza."
+                  },
+                  {
+                    "id": "ali-doesnt-like-pizza",
+                    "label": "Ali doesn't like pizza."
+                  }
+                ],
+                "kunci": "ali-doesnt-like-pizza",
+                "petunjuk": "Ali menjawab No.",
+                "alasan": "Ali bilang No, I don't like it. Jadi, Ali doesn't like pizza."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "cerita": "Made: Cici, do you like noodle? Cici: No, I don't like it.",
+                "tanya": "Kalimat mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "cici-likes-noodle",
+                    "label": "Cici likes noodle."
+                  },
+                  {
+                    "id": "cici-doesnt-like-noodle",
+                    "label": "Cici doesn't like noodle."
+                  }
+                ],
+                "kunci": "cici-doesnt-like-noodle",
+                "petunjuk": "Cici menjawab No.",
+                "alasan": "Cici bilang No, I don't like it. Jadi, Cici doesn't like noodle."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Untuk diri sendiri: I like ... dan I don't like ....",
+    "Untuk satu orang lain: likes dan doesn't like.",
+    "Untuk dua orang: Made and Joshua like water.",
+    "Alfonso likes pizza. He doesn't like rice."
+  ]
+}

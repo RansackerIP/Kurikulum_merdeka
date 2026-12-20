@@ -1,0 +1,854 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-7",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 7,
+    "judul": "My class is behind the office",
+    "konsep": "kata letak in, on, under, beside, behind, in front of, between serta bertanya dan menjawab letak ruangan dengan Where is ...? It is ...",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu mengidentifikasi, menyebutkan dan merespon pertanyaan tentang letak ruangan yang ada di sekolah.",
+      "Students are able identify the preposition.",
+      "Students are able to mention the position of rooms at school.",
+      "Students are able to respond questions about position of rooms at school."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 60-68; Student's Book hlm. 90-97",
+    "catatan": "Unit 7 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "under",
+      "arti": "Di bawah."
+    },
+    {
+      "kata": "beside",
+      "arti": "Di samping."
+    },
+    {
+      "kata": "behind",
+      "arti": "Di belakang."
+    },
+    {
+      "kata": "in front of",
+      "arti": "Di depan."
+    },
+    {
+      "kata": "between",
+      "arti": "Di antara."
+    },
+    {
+      "kata": "Where is the canteen?",
+      "arti": "Di mana kantin?"
+    },
+    {
+      "kata": "It is beside the parking area.",
+      "arti": "Letaknya di samping tempat parkir."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "behind-depan",
+      "anggapan": "Behind artinya di depan.",
+      "pelurusan": "Behind artinya di belakang. Di depan adalah in front of."
+    },
+    {
+      "id": "between-satu-benda",
+      "anggapan": "Between dipakai dengan satu benda saja.",
+      "pelurusan": "Between perlu dua benda: between the chair and the table."
+    },
+    {
+      "id": "on-under",
+      "anggapan": "On dan under artinya sama.",
+      "pelurusan": "On di atas, under di bawah. Kucing on the table ada di atas meja."
+    }
+  ],
+  "materi": [
+    {
+      "id": "denah-sekolah",
+      "judul": "Denah sekolah",
+      "penjelasan": [
+        "Lihat gambar ini. Ini denah sekolah.",
+        "Is it a map? Yes, it is.",
+        "Ada kelas 1 sampai kelas 6.",
+        "Ada kantin, masjid, perpustakaan, dan kantor.",
+        "Denah membantu kita mencari letak ruangan.",
+        "Bisakah kamu menggambar denah sekolahmu?"
+      ],
+      "contoh": [
+        "Where is grade 3?",
+        "Is it a map?"
+      ],
+      "ideInteraksi": "Anak menggeser denah sekolah dan mengetuk tiap bangunan untuk mendengar namanya.",
+      "gambar": [
+        "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang."
+      ]
+    },
+    {
+      "id": "kata-letak",
+      "judul": "In, on, under",
+      "penjelasan": [
+        "Lihat kucing dan meja.",
+        "Kucing di dalam kardus: in the box.",
+        "Kucing di atas meja: on the table.",
+        "Kucing di bawah meja: under the table.",
+        "Kucing di samping meja: beside the table.",
+        "Kucing di belakang meja: behind the table."
+      ],
+      "contoh": [
+        "The cat is under the table.",
+        "The book is on the table."
+      ],
+      "ideInteraksi": "Anak menyeret kucing ke dalam kardus, ke atas meja, atau ke bawah meja. Kata letaknya menyala dan dibacakan.",
+      "gambar": [
+        "Kucing di dalam kardus, di atas meja, di bawah meja, di samping meja, di belakang meja."
+      ]
+    },
+    {
+      "id": "depan-antara",
+      "judul": "In front of dan between",
+      "penjelasan": [
+        "Kucing di depan meja: in front of the table.",
+        "Kucing di antara meja dan kursi: between the table and the chair.",
+        "Between selalu perlu dua benda.",
+        "Tanya: Where is the cat?",
+        "Jawab: The cat is between the table and the chair."
+      ],
+      "contoh": [
+        "The ball is in front of the chair.",
+        "The cat is between the chair and the table."
+      ],
+      "ideInteraksi": "Tokoh bertanya Where is the cat? Anak memilih kartu kata letak yang tepat.",
+      "gambar": [
+        "Kucing di depan meja; kucing di antara meja dan kursi."
+      ]
+    },
+    {
+      "id": "where-is-ruangan",
+      "judul": "Where is the laboratory?",
+      "penjelasan": [
+        "Lihat denah sekolah.",
+        "Where is the laboratory?",
+        "It is beside the parking area.",
+        "Where is the mosque?",
+        "It is between the canteen and the restroom.",
+        "Where is the flag pole? It is in front of the library."
+      ],
+      "contoh": [
+        "Where is the canteen?",
+        "It is beside the parking area."
+      ],
+      "ideInteraksi": "Kak Tata bertanya letak satu ruangan. Ruangan itu berkedip di denah, lalu anak memilih kata letaknya.",
+      "gambar": [
+        "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang."
+      ]
+    },
+    {
+      "id": "tanya-letak-teman",
+      "judul": "Bertanya letak ruangan",
+      "penjelasan": [
+        "Ayo keluar kelas dan lihat sekolahmu.",
+        "Tanya teman: Where is the canteen?",
+        "Teman menjawab: It's beside the parking area.",
+        "Tanya juga letak restroom, library, dan office.",
+        "Tulis jawabannya di tabel."
+      ],
+      "contoh": [
+        "Where is the office?",
+        "It's beside the parking area."
+      ],
+      "ideInteraksi": "Anak memilih ruangan di tabel, mengetuk tokoh untuk bertanya, lalu menyusun jawaban It is + kata letak + nama tempat.",
+      "gambar": [
+        "Lili dan Dimas bertanya jawab di halaman sekolah."
+      ]
+    }
+  ],
+  "ideGame": "Petak umpet Kimi: Kimi bersembunyi di dalam kardus, di bawah meja, atau di antara kursi dan meja. Anak mendengar Where is Kimi? lalu memilih jawaban The cat is ....",
+  "latihan": {
+    "saran": {
+      "baik": "Main petak umpet benda di rumah: sembunyikan bola, lalu tanya Where is the ball? Anak menjawab under the table atau behind the chair.",
+      "belum-konsisten": "Saat merapikan kamar, beri perintah: Put the book on the table.",
+      "perlu-didampingi": "Ajak anak menggambar denah rumah dan menyebut letak ruangan: The kitchen is behind the living room."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal kata letak",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "In, on, under",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Di mana kucingnya?",
+                "gambar": "Kucing duduk di dalam kardus terbuka.",
+                "pilihan": [
+                  {
+                    "id": "in",
+                    "label": "in"
+                  },
+                  {
+                    "id": "on",
+                    "label": "on"
+                  },
+                  {
+                    "id": "under",
+                    "label": "under"
+                  }
+                ],
+                "kunci": "in",
+                "petunjuk": "Kucingnya ada di dalam kardus.",
+                "alasan": "Di dalam artinya in. The cat is in the box."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Di mana kucingnya?",
+                "gambar": "Kucing duduk di atas meja.",
+                "pilihan": [
+                  {
+                    "id": "under",
+                    "label": "under"
+                  },
+                  {
+                    "id": "in",
+                    "label": "in"
+                  },
+                  {
+                    "id": "on",
+                    "label": "on"
+                  }
+                ],
+                "kunci": "on",
+                "petunjuk": "Kucingnya duduk di atas meja.",
+                "alasan": "Di atas artinya on. The cat is on the table."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Di mana kucingnya?",
+                "gambar": "Kucing berbaring di bawah meja.",
+                "pilihan": [
+                  {
+                    "id": "on",
+                    "label": "on"
+                  },
+                  {
+                    "id": "under",
+                    "label": "under"
+                  },
+                  {
+                    "id": "in",
+                    "label": "in"
+                  }
+                ],
+                "kunci": "under",
+                "petunjuk": "Kucingnya berbaring di bawah meja.",
+                "alasan": "Di bawah artinya under. The cat is under the table."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Beside, behind, in front of",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Di mana kucingnya?",
+                "gambar": "Kucing duduk di samping kiri meja.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "beside",
+                "petunjuk": "Kucingnya di sebelah meja.",
+                "alasan": "Di samping artinya beside. The cat is beside the table."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Di mana kucingnya?",
+                "gambar": "Kucing mengintip dari belakang meja.",
+                "pilihan": [
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  },
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  }
+                ],
+                "kunci": "behind",
+                "petunjuk": "Kucingnya mengintip dari balik meja.",
+                "alasan": "Di belakang artinya behind. The cat is behind the table."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Di mana kucingnya?",
+                "gambar": "Kucing duduk di depan meja, menghadap kita.",
+                "pilihan": [
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  },
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  }
+                ],
+                "kunci": "in-front-of",
+                "petunjuk": "Kucingnya duduk di depan meja.",
+                "alasan": "Di depan artinya in front of. The cat is in front of the table."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Kata letak dan artinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "in",
+                    "kanan": "di dalam"
+                  },
+                  {
+                    "kiri": "on",
+                    "kanan": "di atas"
+                  },
+                  {
+                    "kiri": "under",
+                    "kanan": "di bawah"
+                  }
+                ],
+                "petunjuk": "Ingat kucing di kardus dan meja.",
+                "alasan": "In di dalam, on di atas, under di bawah."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "beside",
+                    "kanan": "di samping"
+                  },
+                  {
+                    "kiri": "behind",
+                    "kanan": "di belakang"
+                  },
+                  {
+                    "kiri": "between",
+                    "kanan": "di antara"
+                  }
+                ],
+                "petunjuk": "Between perlu dua benda.",
+                "alasan": "Beside di samping, behind di belakang, between di antara."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "in front of",
+                    "kanan": "di depan"
+                  },
+                  {
+                    "kiri": "under",
+                    "kanan": "di bawah"
+                  },
+                  {
+                    "kiri": "beside",
+                    "kanan": "di samping"
+                  }
+                ],
+                "petunjuk": "Front artinya depan.",
+                "alasan": "In front of di depan, under di bawah, beside di samping."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Letak benda",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bola dan kursi",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "The ball is ___ the chair.",
+                "gambar": "Bola sepak di depan kursi kayu.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "in-front-of",
+                "petunjuk": "Bolanya ada di depan kursi.",
+                "alasan": "Bola di depan kursi. The ball is in front of the chair."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "The ball is ___ the chair.",
+                "gambar": "Bola sepak sebagian tertutup kaki kursi, ada di belakangnya.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "behind",
+                "petunjuk": "Bolanya tertutup kursi.",
+                "alasan": "Bola di belakang kursi. The ball is behind the chair."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "The cat is ___ the chair.",
+                "gambar": "Kucing duduk di depan kursi kayu.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "in-front-of",
+                "petunjuk": "Kucingnya di depan kursi.",
+                "alasan": "Kucing di depan kursi. The cat is in front of the chair."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Beside atau between",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "The ball is ___ the chair.",
+                "gambar": "Bola sepak di samping kanan kursi.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "beside",
+                "petunjuk": "Bolanya di sebelah kursi.",
+                "alasan": "Bola di samping kursi. The ball is beside the chair."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "The ball is ___ the chair and the table.",
+                "gambar": "Bola sepak di antara meja dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "between",
+                    "label": "between"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "between",
+                "petunjuk": "Ada dua benda: kursi dan meja.",
+                "alasan": "Bola di antara kursi dan meja. Between."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "The cat is ___ the chair and the table.",
+                "gambar": "Kucing duduk di antara meja dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  },
+                  {
+                    "id": "between",
+                    "label": "between"
+                  }
+                ],
+                "kunci": "between",
+                "petunjuk": "Ada dua benda: kursi dan meja.",
+                "alasan": "Kucing di antara kursi dan meja. Between."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Where is the cat?",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "Where is the cat?",
+                "gambar": "Kucing berbaring di bawah meja.",
+                "pilihan": [
+                  {
+                    "id": "under-the-table",
+                    "label": "Under the table."
+                  },
+                  {
+                    "id": "on-the-table",
+                    "label": "On the table."
+                  },
+                  {
+                    "id": "in-the-box",
+                    "label": "In the box."
+                  }
+                ],
+                "kunci": "under-the-table",
+                "petunjuk": "Lihat, kucingnya di bawah meja.",
+                "alasan": "Kucing di bawah meja. The cat is under the table."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "Where is the book?",
+                "gambar": "Sebuah buku di atas meja.",
+                "pilihan": [
+                  {
+                    "id": "under-the-table",
+                    "label": "Under the table."
+                  },
+                  {
+                    "id": "on-the-table",
+                    "label": "On the table."
+                  },
+                  {
+                    "id": "in-the-box",
+                    "label": "In the box."
+                  }
+                ],
+                "kunci": "on-the-table",
+                "petunjuk": "Lihat, bukunya di atas meja.",
+                "alasan": "Buku di atas meja. The book is on the table."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "Where is the cat?",
+                "gambar": "Kucing duduk di dalam kardus terbuka.",
+                "pilihan": [
+                  {
+                    "id": "on-the-table",
+                    "label": "On the table."
+                  },
+                  {
+                    "id": "in-the-box",
+                    "label": "In the box."
+                  },
+                  {
+                    "id": "under-the-table",
+                    "label": "Under the table."
+                  }
+                ],
+                "kunci": "in-the-box",
+                "petunjuk": "Lihat, kucingnya di dalam kardus.",
+                "alasan": "Kucing di dalam kardus. The cat is in the box."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Letak ruangan di denah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Melengkapi letak ruangan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Kata apa yang tepat?",
+                "kutipan": "Where is the flag pole? It is ___ the library.",
+                "gambar": "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang.",
+                "pilihan": [
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  },
+                  {
+                    "id": "under",
+                    "label": "under"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  }
+                ],
+                "kunci": "in-front-of",
+                "petunjuk": "Cari tiang bendera, lalu perpustakaan.",
+                "alasan": "Where is the flag pole? It is in front of the library."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Kata apa yang tepat?",
+                "kutipan": "Where is the teacher room? It is ___ the office.",
+                "gambar": "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "between",
+                    "label": "between"
+                  },
+                  {
+                    "id": "under",
+                    "label": "under"
+                  }
+                ],
+                "kunci": "beside",
+                "petunjuk": "Ruang guru bersebelahan dengan kantor.",
+                "alasan": "Where is the teacher room? It is beside the office."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Kata apa yang tepat?",
+                "kutipan": "Where is grade 5 classroom? It is ___ grade 6 and grade 4 classroom.",
+                "gambar": "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang.",
+                "pilihan": [
+                  {
+                    "id": "beside",
+                    "label": "beside"
+                  },
+                  {
+                    "id": "between",
+                    "label": "between"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  }
+                ],
+                "kunci": "between",
+                "petunjuk": "Kelas 5 ada di tengah kelas 6 dan kelas 4.",
+                "alasan": "Grade 5 classroom is between grade 6 and grade 4 classroom."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Nama tempat di denah",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Tempat mana yang tepat?",
+                "kutipan": "Where is the laboratory? It is beside the ___.",
+                "gambar": "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang.",
+                "pilihan": [
+                  {
+                    "id": "parking-area",
+                    "label": "parking area"
+                  },
+                  {
+                    "id": "canteen",
+                    "label": "canteen"
+                  },
+                  {
+                    "id": "mosque",
+                    "label": "mosque"
+                  }
+                ],
+                "kunci": "parking-area",
+                "petunjuk": "Cari laboratorium di denah.",
+                "alasan": "Where is the laboratory? It is beside the parking area."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Tempat mana yang tepat?",
+                "kutipan": "Where is the mosque? It is between the canteen and the ___.",
+                "gambar": "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang.",
+                "pilihan": [
+                  {
+                    "id": "office",
+                    "label": "office"
+                  },
+                  {
+                    "id": "restroom",
+                    "label": "restroom"
+                  },
+                  {
+                    "id": "library",
+                    "label": "library"
+                  }
+                ],
+                "kunci": "restroom",
+                "petunjuk": "Masjid ada di antara kantin dan satu tempat lagi.",
+                "alasan": "The mosque is between the canteen and the restroom."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Tempat mana yang tepat?",
+                "kutipan": "Where is the flag pole? It is in front of the ___.",
+                "gambar": "Denah sekolah: kelas 1 sampai 6 berderet, kantin, masjid, toilet, laboratorium, perpustakaan, tempat parkir, kantor, ruang guru, tiang bendera, gerbang.",
+                "pilihan": [
+                  {
+                    "id": "gate",
+                    "label": "gate"
+                  },
+                  {
+                    "id": "canteen",
+                    "label": "canteen"
+                  },
+                  {
+                    "id": "library",
+                    "label": "library"
+                  }
+                ],
+                "kunci": "library",
+                "petunjuk": "Cari tiang bendera di denah.",
+                "alasan": "Where is the flag pole? It is in front of the library."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun pertanyaan dan jawaban",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Where",
+                  "is",
+                  "the canteen?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan Where.",
+                "alasan": "Where is the canteen? Di mana kantin?"
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "It",
+                  "is",
+                  "beside",
+                  "the parking area."
+                ],
+                "petunjuk": "Mulai dari It is.",
+                "alasan": "It is beside the parking area. Letaknya di samping tempat parkir."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The cat",
+                  "is",
+                  "under",
+                  "the table."
+                ],
+                "petunjuk": "Mulai dari The cat.",
+                "alasan": "The cat is under the table. Kucing di bawah meja."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kata letak: in, on, under, beside.",
+    "Kata letak lain: behind, in front of, between.",
+    "Where is the cat? The cat is under the table.",
+    "Where is the laboratory? It is beside the parking area."
+  ]
+}
