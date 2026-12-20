@@ -37,7 +37,7 @@ TP diambil dari kolom Tujuan Pembelajaran Tabel 5.1 Skema Pembelajaran (Buku Gur
 
 ## Ringkasan bab
 
-Anak belajar bahwa bakat dan kemampuan adalah karunia Tuhan Yang Maha Kuasa. Agni, penghayat Ngudi Utomo, percaya diri bernyanyi karena giat berlatih dan berdoa. Dairo, penghayat Masade, bekerja keras dan belajar bersama Sinta sampai peringkatnya naik. Jordan, penghayat PAMU, belajar mandiri dan bertanggung jawab saat orang tuanya bekerja dari rumah.
+Anak belajar bahwa bakat dan kemampuan adalah karunia Tuhan Yang Maha Kuasa. Agni, penghayat Ngudi Utomo, percaya diri bernyanyi karena giat berlatih dan berdoa. Dairo, penghayat Masade, bekerja keras dan belajar bersama Sinta sampai nilainya naik. Jordan, penghayat PAMU, belajar mandiri dan bertanggung jawab saat orang tuanya bekerja dari rumah.
 
 ## Subbab A: Kekuatan Percaya pada Diri
 

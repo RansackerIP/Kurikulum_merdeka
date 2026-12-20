@@ -29,7 +29,7 @@ Gaya umum: ilustrasi kartun cerah seperti Buku Siswa, anak-anak SD kelas 5 berse
 
 | ID | Deskripsi gerak | Durasi kira-kira | Dipakai di |
 |----|-----------------|------------------|------------|
-| `kepercayaan-5-5-ast09` | Dairo naik tangga peringkat | 0,5 detik per anak tangga | `semangat-dairo` |
+| `kepercayaan-5-5-ast09` | Dairo naik tangga rapor | 0,5 detik per anak tangga | `semangat-dairo` |
 | `kepercayaan-5-5-ast10` | Barang di kamar Jordan melayang kembali ke tempatnya | 2 detik | `jordan-bertanggung-jawab` |
 | `kepercayaan-5-5-ast11` | Tirai panggung terbuka menampilkan bakat | 1 detik | ideGame |
 
