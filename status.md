@@ -137,3 +137,4 @@ Status:
 | 3 | bahasa-indonesia | 1 | Kawan Seiring | review-guru | 2026-12-20 | konten/kelas-3/bahasa-indonesia/bab-01-kawan-seiring/ |
 | 3 | bahasa-indonesia | 2 | Yuk, Berpendapat! | review-guru | 2026-12-20 | konten/kelas-3/bahasa-indonesia/bab-02-yuk-berpendapat/ |
 | 3 | bahasa-indonesia | 3 | Pribadi yang Hebat | review-guru | 2026-12-20 | konten/kelas-3/bahasa-indonesia/bab-03-pribadi-yang-hebat/ |
+| 3 | bahasa-indonesia | 4 | Menyelamatkan Lingkungan | review-guru | 2026-12-20 | konten/kelas-3/bahasa-indonesia/bab-04-menyelamatkan-lingkungan/ |
