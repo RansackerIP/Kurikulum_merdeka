@@ -1,0 +1,973 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-4",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 4,
+    "judul": "Mengenal Bentuk",
+    "konsep": "bentuk dasar segitiga, segi empat, dan bentuk lengkung, mengelompokkan benda menurut bentuk, warna, dan ukuran, serta menyusun dan mengurai bentuk",
+    "tujuan": [
+      "mendeskripsikan benda berdasarkan bentuknya;",
+      "mengenal bentuk dasar, yaitu segitiga, segi empat, dan bentuk lengkung;",
+      "memberi nama bentuk dasar, yaitu segitiga, segi empat, dan bentuk lengkung;",
+      "mengelompokkan benda berdasarkan bentuk, warna, dan ukurannya;",
+      "menyusun bentuk bangun;",
+      "mengurai bentuk bangun."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 109-126; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 115-144.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 110. Bab ini sangat visual: hampir semua soal memakai pilihan bergambar (perluasan). Nama bentuk mengikuti buku kelas I: segitiga, segi empat, bentuk lengkung (lingkaran baru dibahas di kelas lanjut, BG hlm. 113)."
+  },
+  "kataKunci": [
+    {
+      "kata": "segitiga",
+      "arti": "Bentuk dengan tiga sisi dan tiga sudut."
+    },
+    {
+      "kata": "segi empat",
+      "arti": "Bentuk dengan empat sisi."
+    },
+    {
+      "kata": "bentuk lengkung",
+      "arti": "Bentuk yang tepinya melengkung, tanpa sudut."
+    },
+    {
+      "kata": "mengelompokkan",
+      "arti": "Menaruh benda yang sama ke dalam satu kelompok."
+    },
+    {
+      "kata": "ukuran",
+      "arti": "Besar atau kecilnya benda."
+    },
+    {
+      "kata": "menyusun",
+      "arti": "Menggabungkan beberapa bentuk menjadi bentuk baru."
+    },
+    {
+      "kata": "mengurai",
+      "arti": "Memisahkan satu bentuk menjadi beberapa bentuk."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "segitiga-harus-tegak",
+      "anggapan": "Segitiga yang miring atau terbalik bukan segitiga.",
+      "pelurusan": "Diputar ke mana pun, bentuk dengan tiga sisi tetap segitiga."
+    },
+    {
+      "id": "segi-empat-harus-sama-sisi",
+      "anggapan": "Hanya kotak yang sisinya sama panjang yang disebut segi empat.",
+      "pelurusan": "Pintu, buku, dan jendela juga segi empat. Semua bentuk bersisi empat adalah segi empat."
+    },
+    {
+      "id": "lengkung-hanya-bulat",
+      "anggapan": "Bentuk lengkung hanya yang bulat sempurna.",
+      "pelurusan": "Bentuk lonjong seperti telur juga bentuk lengkung."
+    },
+    {
+      "id": "kelompok-satu-cara",
+      "anggapan": "Benda hanya bisa dikelompokkan dengan satu cara.",
+      "pelurusan": "Benda bisa dikelompokkan menurut bentuk, warna, atau ukuran."
+    }
+  ],
+  "materi": [
+    {
+      "id": "tiga-bentuk-dasar",
+      "judul": "Tiga bentuk dasar",
+      "penjelasan": [
+        "Enam sekawan piknik di taman.",
+        "Ada kue, semangka, dan donat.",
+        "Lihat bentuk-bentuknya.",
+        "Ini segitiga. Sisinya ada tiga.",
+        "Ini segi empat. Sisinya ada empat.",
+        "Ini bentuk lengkung. Tepinya melengkung."
+      ],
+      "contoh": [
+        "Kue risol dan potongan semangka berbentuk segitiga.",
+        "Kue lapis berbentuk segi empat.",
+        "Donat berbentuk lengkung."
+      ],
+      "ideInteraksi": "Anak mengetuk makanan di tikar piknik. Bentuk dasarnya muncul di atas makanan, lalu Kak Tata menyebut namanya.",
+      "gambar": [
+        "Enam anak piknik di tikar dengan kue lapis, risol, semangka, donat, dan kue kering.",
+        "Tiga bentuk dasar besar: segitiga, segi empat, bentuk lengkung."
+      ]
+    },
+    {
+      "id": "bentuk-di-sekitar",
+      "judul": "Bentuk di sekitar kita",
+      "penjelasan": [
+        "Bentuk ada di sekitar kita.",
+        "Pintu, buku, dan jendela berbentuk segi empat.",
+        "Penggaris segitiga dan kue lupis berbentuk segitiga.",
+        "Piring, telur, melon, dan jam dinding berbentuk lengkung.",
+        "Segitiga yang miring tetap segitiga."
+      ],
+      "contoh": [
+        "Lihat permukaan kardus. Bentuknya segi empat."
+      ],
+      "ideInteraksi": "Anak berkeliling ruangan di layar dan mengetuk benda; benda masuk ke keranjang segitiga, segi empat, atau bentuk lengkung.",
+      "gambar": [
+        "Ruangan kamar dengan jam dinding, jendela, pintu, buku, dan meja.",
+        "Beberapa segitiga, segi empat, dan bentuk lengkung dengan ukuran, warna, dan arah berbeda."
+      ]
+    },
+    {
+      "id": "kue-tradisional",
+      "judul": "Bentuk kue tradisional",
+      "penjelasan": [
+        "Indonesia punya banyak kue tradisional.",
+        "Kue lupis berbentuk segitiga.",
+        "Kue talam dan kue lapis berbentuk segi empat.",
+        "Kue cucur berbentuk lengkung.",
+        "Apa kue dari daerahmu? Apa bentuknya?"
+      ],
+      "contoh": [
+        "Kue lupis, kue cucur, kue talam, kue bolu lapis."
+      ],
+      "ideInteraksi": "Anak menarik foto kue tradisional ke bentuk dasarnya.",
+      "gambar": [
+        "Foto kue lupis, kue cucur, kue talam, dan kue bolu lapis."
+      ]
+    },
+    {
+      "id": "kelompok-bentuk-warna",
+      "judul": "Mengelompokkan menurut bentuk dan warna",
+      "penjelasan": [
+        "Kita bisa mengelompokkan benda.",
+        "Kelompokkan menurut bentuknya.",
+        "Segitiga dengan segitiga. Segi empat dengan segi empat.",
+        "Kita juga bisa kelompokkan menurut warnanya.",
+        "Kue cokelat dengan kue cokelat. Kue hijau dengan kue hijau."
+      ],
+      "contoh": [
+        "Kue cucur dan kue talam: lengkung. Kue lapis dan brownies: segi empat."
+      ],
+      "ideInteraksi": "Anak menarik kue ke kotak kelompok. Setelah selesai, anak mencoba mengelompokkan lagi dengan cara lain.",
+      "gambar": [
+        "Tabel tiga kolom: bentuk lengkung, segitiga, segi empat, berisi foto kue.",
+        "Tabel dua kolom: warna cokelat dan warna hijau."
+      ]
+    },
+    {
+      "id": "kelompok-ukuran",
+      "judul": "Mengelompokkan menurut ukuran",
+      "penjelasan": [
+        "Lihat semangka, melon, manggis, dan sawo.",
+        "Semangka dan melon besar.",
+        "Manggis dan sawo kecil.",
+        "Kita kelompokkan menurut ukuran.",
+        "Kelompok besar dan kelompok kecil."
+      ],
+      "contoh": [
+        "Bola sepak besar, kelereng kecil."
+      ],
+      "ideInteraksi": "Anak menarik buah ke keranjang besar atau keranjang kecil.",
+      "gambar": [
+        "Semangka, melon, manggis, dan sawo.",
+        "Dua keranjang berlabel gambar besar dan kecil."
+      ]
+    },
+    {
+      "id": "menyusun-bentuk",
+      "judul": "Menyusun bentuk",
+      "penjelasan": [
+        "Ada dua segitiga yang sama besar.",
+        "Gabungkan dua segitiga itu.",
+        "Bisa menjadi segitiga yang lebih besar.",
+        "Bisa juga menjadi segi empat.",
+        "Dua bentuk digabung menjadi bentuk baru."
+      ],
+      "contoh": [
+        "Kereta disusun dari segi empat, segitiga, dan bentuk lengkung."
+      ],
+      "ideInteraksi": "Anak memutar dan menggeser dua segitiga sampai menempel; app menunjukkan bentuk baru yang terbentuk.",
+      "gambar": [
+        "Dua segitiga siku-siku merah dan biru, lalu tergabung menjadi segi empat.",
+        "Kereta dari bentuk-bentuk dasar."
+      ]
+    },
+    {
+      "id": "mengurai-bentuk",
+      "judul": "Mengurai bentuk",
+      "penjelasan": [
+        "Satu bentuk bisa dipisah menjadi beberapa bentuk.",
+        "Kereta ini kita urai.",
+        "Ada segi empat, segitiga, dan bentuk lengkung.",
+        "Hitung setiap bentuknya.",
+        "Kereta tersusun dari 5 segi empat, 1 segitiga, dan 5 bentuk lengkung."
+      ],
+      "contoh": [
+        "Gambar anjing dari bentuk-bentuk: hitung segi empatnya."
+      ],
+      "ideInteraksi": "Anak mengetuk gambar kereta; tiap bagian terlepas dan masuk ke kotak bentuknya, lalu dihitung.",
+      "gambar": [
+        "Kereta yang terurai menjadi bagian-bagiannya."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari benda segitiga, segi empat, dan bentuk lengkung di rumah, lalu menyebut namanya.",
+      "belum-konsisten": "Potong kertas menjadi segitiga, segi empat, dan bentuk lengkung. Minta anak mengelompokkannya.",
+      "perlu-didampingi": "Tunjuk benda di rumah bersama anak dan sebut bentuknya pelan-pelan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengenal dan memberi nama bentuk dasar (TP 1-3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Memberi nama bentuk",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama bentuk ini?",
+                "gambar": "Satu segitiga ungu.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "segitiga",
+                "petunjuk": "Hitung sisinya.",
+                "alasan": "Sisinya ada tiga. Ini segitiga."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama bentuk ini?",
+                "gambar": "Satu segi empat biru memanjang.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "segi-empat",
+                "petunjuk": "Hitung sisinya.",
+                "alasan": "Sisinya ada empat. Ini segi empat."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa nama bentuk ini?",
+                "gambar": "Satu bentuk lonjong merah.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "lengkung",
+                "petunjuk": "Adakah sudutnya?",
+                "alasan": "Tepinya melengkung tanpa sudut. Ini bentuk lengkung."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Mencari bentuk yang diminta",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang segitiga?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bentuk merah muda",
+                    "gambar": "Segi empat merah muda."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bentuk hijau",
+                    "gambar": "Segitiga hijau yang miring."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk biru",
+                    "gambar": "Bentuk lonjong biru."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari yang sisinya tiga.",
+                "alasan": "Segitiga yang miring tetap segitiga.",
+                "koreksi": {
+                  "a": "Sisinya ada empat. Cari yang sisinya tiga."
+                }
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang segi empat?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bentuk ungu",
+                    "gambar": "Bentuk lengkung ungu kecil."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bentuk jingga",
+                    "gambar": "Segitiga jingga."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk merah muda",
+                    "gambar": "Segi empat merah muda diputar miring."
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Cari yang sisinya empat.",
+                "alasan": "Segi empat yang diputar tetap segi empat."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bentuk lengkung?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bentuk pertama",
+                    "gambar": "Bentuk lonjong hijau."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bentuk kedua",
+                    "gambar": "Segi empat hijau."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk ketiga",
+                    "gambar": "Segitiga hijau."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Cari yang tidak punya sudut.",
+                "alasan": "Bentuk lonjong tepinya melengkung."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Benda dan bentuknya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Jam dinding ini bentuknya apa?",
+                "gambar": "Jam dinding bundar.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "lengkung",
+                "petunjuk": "Lihat tepi jam dinding.",
+                "alasan": "Tepi jam dinding melengkung. Bentuknya lengkung."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pintu ini bentuknya apa?",
+                "gambar": "Pintu kayu.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "segi-empat",
+                "petunjuk": "Hitung sisi pintu.",
+                "alasan": "Pintu punya empat sisi. Bentuknya segi empat."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kue risol ini bentuknya apa?",
+                "gambar": "Kue risol goreng berbentuk segitiga.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "segitiga",
+                "petunjuk": "Hitung sisi kue risol.",
+                "alasan": "Kue risol punya tiga sisi. Bentuknya segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Pasangkan bentuk yang sama",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan bentuknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Semangka",
+                    "gambarKiri": "Potongan semangka segitiga.",
+                    "kanan": "Segitiga"
+                  },
+                  {
+                    "kiri": "Kue lapis",
+                    "gambarKiri": "Sepotong kue lapis.",
+                    "kanan": "Segi empat"
+                  },
+                  {
+                    "kiri": "Donat",
+                    "gambarKiri": "Donat bertabur meses.",
+                    "kanan": "Bentuk lengkung"
+                  }
+                ],
+                "petunjuk": "Lihat tepi bendanya. Hitung sisinya.",
+                "alasan": "Semangka segitiga. Kue lapis segi empat. Donat bentuk lengkung."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan bentuknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Telur",
+                    "gambarKiri": "Satu telur ayam.",
+                    "kanan": "Bentuk lengkung"
+                  },
+                  {
+                    "kiri": "Buku",
+                    "gambarKiri": "Buku tulis hijau.",
+                    "kanan": "Segi empat"
+                  },
+                  {
+                    "kiri": "Penggaris segitiga",
+                    "gambarKiri": "Penggaris segitiga kayu.",
+                    "kanan": "Segitiga"
+                  }
+                ],
+                "petunjuk": "Lihat tepi bendanya. Hitung sisinya.",
+                "alasan": "Telur bentuk lengkung. Buku segi empat. Penggaris segitiga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: mengelompokkan benda menurut bentuk, warna, dan ukuran (TP 4).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Satu kelompok bentuk",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang satu kelompok dengan segitiga-segitiga ini?",
+                "gambar": "Tiga segitiga berbeda warna dan ukuran.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bentuk pertama",
+                    "gambar": "Segitiga ungu terbalik."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bentuk kedua",
+                    "gambar": "Segi empat ungu."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk ketiga",
+                    "gambar": "Bentuk lonjong ungu."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Semua contoh berbentuk segitiga.",
+                "alasan": "Segitiga terbalik tetap segitiga. Jadi satu kelompok."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang satu kelompok dengan bentuk lengkung ini?",
+                "gambar": "Tiga bentuk lengkung: bulat besar, bulat kecil, lonjong.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bentuk pertama",
+                    "gambar": "Segitiga kuning."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bentuk kedua",
+                    "gambar": "Segi empat kuning."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk ketiga",
+                    "gambar": "Bentuk lonjong kuning."
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Semua contoh tidak punya sudut.",
+                "alasan": "Bentuk lonjong juga bentuk lengkung."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Satu kelompok warna",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang warnanya sama dengan kelompok ini?",
+                "gambar": "Tiga bentuk berwarna ungu muda: kotak, segitiga, persegi panjang.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bentuk lonjong",
+                    "gambar": "Bentuk lonjong hijau."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bentuk kotak",
+                    "gambar": "Segi empat ungu muda."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk segitiga",
+                    "gambar": "Segitiga merah muda."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat warnanya, bukan bentuknya.",
+                "alasan": "Kelompoknya berwarna ungu muda. Kotak ungu muda satu warna."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Kue mana yang satu kelompok warna dengan kue hijau?",
+                "gambar": "Kue lapis hijau dan kue lupis hijau.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kue talam",
+                    "gambar": "Kue talam hijau putih."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Brownies",
+                    "gambar": "Sepotong brownies cokelat."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kue cucur",
+                    "gambar": "Kue cucur cokelat."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Lihat warnanya, bukan bentuknya.",
+                "alasan": "Kue talam berwarna hijau, sama dengan kelompoknya."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Satu kelompok ukuran",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk kelompok kecil?",
+                "gambar": "Keranjang kecil berisi sawo.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Semangka",
+                    "gambar": "Satu semangka."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Manggis",
+                    "gambar": "Satu manggis."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Melon",
+                    "gambar": "Satu melon."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bandingkan besarnya buah.",
+                "alasan": "Manggis kecil. Semangka dan melon besar."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk kelompok besar?",
+                "gambar": "Keranjang besar berisi melon.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Sawo",
+                    "gambar": "Satu sawo."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Manggis",
+                    "gambar": "Satu manggis."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Semangka",
+                    "gambar": "Satu semangka."
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Bandingkan besarnya buah.",
+                "alasan": "Semangka besar. Sawo dan manggis kecil."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Yang paling besar dan kecil",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Mana segitiga yang paling besar?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Segitiga A",
+                    "gambar": "Segitiga ukuran sedang."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Segitiga B",
+                    "gambar": "Segitiga paling besar."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Segitiga C",
+                    "gambar": "Segitiga paling kecil."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bandingkan ketiganya.",
+                "alasan": "Segitiga B paling besar."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Mana bentuk lengkung yang paling kecil?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Lingkaran A",
+                    "gambar": "Bentuk bulat besar."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Lingkaran B",
+                    "gambar": "Bentuk bulat paling kecil."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Lingkaran C",
+                    "gambar": "Bentuk bulat sedang."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bandingkan ketiganya.",
+                "alasan": "Lingkaran B paling kecil."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Mana segi empat yang paling besar?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kotak A",
+                    "gambar": "Segi empat paling besar."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kotak B",
+                    "gambar": "Segi empat kecil memanjang."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kotak C",
+                    "gambar": "Segi empat sedang."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan ketiganya.",
+                "alasan": "Kotak A paling besar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: menyusun dan mengurai bentuk (TP 5, 6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menggabungkan dua segitiga",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Dua segitiga ini digabung. Jadi bentuk apa?",
+                "gambar": "Dua segitiga siku-siku merah dan biru menempel pada sisi miringnya.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "segi-empat",
+                "petunjuk": "Lihat hasil gabungannya. Hitung sisinya.",
+                "alasan": "Dua segitiga sama besar digabung menjadi segi empat."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Dua segitiga ini digabung. Jadi bentuk apa?",
+                "gambar": "Dua segitiga siku-siku merah dan biru menempel pada sisi tegaknya, membentuk segitiga besar.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Bentuk lengkung"
+                  }
+                ],
+                "kunci": "segitiga",
+                "petunjuk": "Lihat hasil gabungannya. Hitung sisinya.",
+                "alasan": "Dua segitiga digabung bisa menjadi segitiga yang lebih besar."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mencari potongan yang hilang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Potongan mana yang melengkapi kue ini?",
+                "gambar": "Kue bundar dengan satu bagian seperempat hilang.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Potongan pertama",
+                    "gambar": "Potongan kue seperempat bundar."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Potongan kedua",
+                    "gambar": "Potongan kue segitiga tinggi."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Potongan ketiga",
+                    "gambar": "Potongan kue persegi panjang."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Lihat bentuk bagian yang kosong.",
+                "alasan": "Bagian kosongnya seperti seperempat bundar."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Potongan mana yang melengkapi bentuk ini?",
+                "gambar": "Segi empat biru dengan satu sudut segitiga terpotong.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Potongan pertama",
+                    "gambar": "Potongan segi empat."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Potongan kedua",
+                    "gambar": "Potongan segitiga kecil."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Potongan ketiga",
+                    "gambar": "Potongan bulat."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat bentuk bagian yang kosong.",
+                "alasan": "Bagian kosongnya berbentuk segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menghitung bentuk penyusun",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kereta ini punya berapa segitiga?",
+                "gambar": "Kereta dari bentuk dasar: 5 segi empat, 1 segitiga, 5 bentuk lengkung.",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Cari bentuk bersisi tiga di kereta.",
+                "alasan": "Ada satu segitiga di depan kereta."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kereta ini punya berapa bentuk lengkung?",
+                "gambar": "Kereta dari bentuk dasar: 5 segi empat, 1 segitiga, 5 bentuk lengkung.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Hitung roda dan lingkaran kecilnya.",
+                "alasan": "Ada lima bentuk lengkung."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Gambar anjing ini punya berapa segitiga?",
+                "gambar": "Anjing dari bentuk dasar: 8 segi empat, 1 segitiga, 5 bentuk lengkung.",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Cari bentuk bersisi tiga.",
+                "alasan": "Ekornya berbentuk segitiga. Ada satu."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ada tiga bentuk dasar: segitiga, segi empat, dan bentuk lengkung.",
+    "Segitiga punya tiga sisi. Segi empat punya empat sisi.",
+    "Bentuk lengkung tepinya melengkung.",
+    "Benda bisa dikelompokkan menurut bentuk, warna, atau ukuran.",
+    "Bentuk bisa disusun dan diurai menjadi bentuk lain."
+  ],
+  "ideGame": "Piknik Bentuk: anak membantu enam sekawan menata bekal piknik. Kue dimasukkan ke kotak bekal sesuai bentuknya, lalu buah ke keranjang besar atau kecil. Di akhir, anak menyusun kereta mainan dari potongan bentuk."
+}
