@@ -1,0 +1,901 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-1",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 1,
+    "judul": "Do you like apple?",
+    "konsep": "menyebut nama buah dan bertanya Do you like ...? dengan jawaban Yes atau No",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu menggunakan kata tanya “do you like...?” kepada teman-teman, orang tua, dan guru menggunakan bahasa tubuh yang baik dengan ramah dan tepat.",
+      "Students are able to say “Do you like?”",
+      "Student are able to respond the question using “yes or no”.",
+      "Students are able to produce questions using “Do you like?”"
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 1-12; Student's Book hlm. 1-12",
+    "catatan": "Unit 1 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "I like ...",
+      "arti": "Aku suka ..."
+    },
+    {
+      "kata": "I don't like ...",
+      "arti": "Aku tidak suka ..."
+    },
+    {
+      "kata": "Do you like ...?",
+      "arti": "Apakah kamu suka ...?"
+    },
+    {
+      "kata": "What fruit do you like?",
+      "arti": "Buah apa yang kamu suka?"
+    },
+    {
+      "kata": "likes",
+      "arti": "suka, dipakai untuk orang lain: Made likes mango."
+    },
+    {
+      "kata": "Yes / No",
+      "arti": "Ya / Tidak"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "dont-like-artinya-suka",
+      "anggapan": "I don't like dianggap sama dengan I like.",
+      "pelurusan": "Ada kata don't. Artinya tidak suka."
+    },
+    {
+      "id": "like-untuk-orang-lain",
+      "anggapan": "Untuk teman tetap memakai like: Made like mango.",
+      "pelurusan": "Untuk satu orang lain, pakai likes. Made likes mango."
+    }
+  ],
+  "materi": [
+    {
+      "id": "lagu-buah",
+      "judul": "Lagu buah",
+      "penjelasan": [
+        "Ayo bernyanyi dengan irama Lihat Kebunku.",
+        "I like strawberry, apple and mango.",
+        "I like watermelon, durian and orange.",
+        "Rambutan, pear, grape, snakefruit, banana.",
+        "What fruit do you like? I like watermelon.",
+        "Ganti nama buahnya dengan buah kesukaanmu."
+      ],
+      "contoh": [
+        "I like strawberry.",
+        "What fruit do you like?"
+      ],
+      "ideInteraksi": "Lirik muncul baris demi baris mengikuti irama. Anak mengetuk gambar buah untuk mengganti buah di lagu.",
+      "gambar": [
+        "Kimi bernyanyi di samping papan lirik bergambar not balok."
+      ]
+    },
+    {
+      "id": "nama-buah",
+      "judul": "Nama-nama buah",
+      "penjelasan": [
+        "Lihat buah-buah ini. Ayo sebut namanya.",
+        "Apple, grapes, strawberry, banana.",
+        "Watermelon, rambutan, mango, snakefruit.",
+        "Durian, pear, orange, matoa.",
+        "Snakefruit artinya salak.",
+        "Matoa buah dari Papua."
+      ],
+      "contoh": [
+        "apple",
+        "snakefruit",
+        "matoa"
+      ],
+      "ideInteraksi": "Anak mengetuk tiap buah. Kak Tata menyebut namanya, anak menirukan. Kak Tata bertanya What fruit is this?",
+      "gambar": [
+        "Dua belas buah tersusun dalam empat baris dengan namanya."
+      ]
+    },
+    {
+      "id": "siapa-suka-apa",
+      "judul": "Siapa suka buah apa?",
+      "penjelasan": [
+        "Dengarkan Kak Tata.",
+        "Made likes mango.",
+        "Cici likes orange.",
+        "Aisyah likes banana.",
+        "Azam likes pineapple.",
+        "Joshua likes apple.",
+        "Untuk teman, kita bilang likes."
+      ],
+      "contoh": [
+        "Made likes mango.",
+        "Joshua likes apple."
+      ],
+      "ideInteraksi": "Anak menarik garis dari gambar buah ke nama anak yang menyukainya.",
+      "gambar": [
+        "Lima kotak buah (pisang, nanas, mangga, apel, jeruk) dan lima nama anak."
+      ]
+    },
+    {
+      "id": "what-fruit-do-you-like",
+      "judul": "What fruit do you like?",
+      "penjelasan": [
+        "Joshua memegang kartu semangka.",
+        "Temannya bertanya: What fruit do you like?",
+        "Joshua menjawab: I like watermelon.",
+        "Sekarang giliranmu. Buah apa yang kamu suka?",
+        "Jawab dengan I like, lalu nama buahnya."
+      ],
+      "contoh": [
+        "What fruit do you like?",
+        "I like watermelon."
+      ],
+      "ideInteraksi": "Anak mengambil kartu buah acak, lalu menekan tombol rekam dan berkata I like dan nama buahnya.",
+      "gambar": [
+        "Dua anak laki-laki memegang kartu buah dengan gelembung kata What fruit do you like? dan I like watermelon."
+      ]
+    },
+    {
+      "id": "main-kartu-warna",
+      "judul": "Main bola dan kartu warna",
+      "penjelasan": [
+        "Ayo main bola di kelas.",
+        "Bola dilempar sambil menyebut warna kartu.",
+        "Kartu kuning: sebut lima nama buah.",
+        "Kartu merah: sebut dua buah merah.",
+        "Kartu biru: sebut satu buah kuning.",
+        "Kartu hijau: nyanyikan lagu buah.",
+        "Kartu cokelat: sebut dua buah yang bulat."
+      ],
+      "contoh": [
+        "strawberry, apple",
+        "banana",
+        "orange, watermelon"
+      ],
+      "ideInteraksi": "Bola menggelinding ke kartu berwarna. Anak membaca tugas di kartu lalu mengetuk buah yang sesuai.",
+      "gambar": [
+        "Anak-anak berdiri melingkar di kelas, kartu warna di lantai."
+      ]
+    },
+    {
+      "id": "warnai-buah",
+      "judul": "Dengar dan warnai",
+      "penjelasan": [
+        "Siapkan krayonmu.",
+        "Dengarkan Kak Tata, lalu warnai buahnya.",
+        "Red for strawberry. Merah untuk stroberi.",
+        "Yellow for banana. Kuning untuk pisang.",
+        "Warnai sesuai yang kamu dengar."
+      ],
+      "contoh": [
+        "Red for strawberry."
+      ],
+      "ideInteraksi": "Gambar garis buah. Kak Tata menyebut warna dan buah, anak memilih krayon lalu mengetuk buahnya.",
+      "gambar": [
+        "Gambar garis sebelas buah untuk diwarnai."
+      ]
+    },
+    {
+      "id": "suka-tidak-suka",
+      "judul": "I like dan I don't like",
+      "penjelasan": [
+        "I like pineapple. Artinya aku suka nanas.",
+        "I don't like snakefruit. Artinya aku tidak suka salak.",
+        "Kata don't membuat artinya tidak suka.",
+        "Dengarkan kalimatnya, lalu lingkari buahnya."
+      ],
+      "contoh": [
+        "I like pineapple.",
+        "I don't like snakefruit."
+      ],
+      "ideInteraksi": "Dua buah muncul berdampingan. Kak Tata membaca kalimat, anak melingkari buah yang disebut.",
+      "gambar": [
+        "Kotak contoh: nanas dilingkari untuk I like pineapple, salak dilingkari untuk I don't like snakefruit."
+      ]
+    },
+    {
+      "id": "do-you-like",
+      "judul": "Do you like ...?",
+      "penjelasan": [
+        "Kita bisa bertanya: Do you like apple?",
+        "Kalau suka, jawab: Yes.",
+        "Kalau tidak suka, jawab: No.",
+        "Tanya lima teman. Beri centang untuk Yes, silang untuk No.",
+        "Lalu tulis laporan: Azzam likes banana."
+      ],
+      "contoh": [
+        "Do you like banana? Yes.",
+        "Do you like apple? No.",
+        "Azzam likes banana."
+      ],
+      "ideInteraksi": "Tabel survei: anak bertanya ke tokoh di layar, tokoh menjawab Yes atau No, anak mencentang atau menyilang.",
+      "gambar": [
+        "Tabel survei dengan gambar apel, anggur, semangka, pisang; baris pertama Azzam dengan centang di pisang."
+      ]
+    }
+  ],
+  "ideGame": "Pasar buah: Kak Tata bertanya Do you like mango? Anak mengetuk jempol ke atas (Yes) atau ke bawah (No). Buah yang dijawab Yes masuk keranjang, lalu anak menyebut I like dan nama buahnya.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bertanya Do you like ...? kepada anggota keluarga sambil makan buah.",
+      "belum-konsisten": "Main tebak buah di pasar atau dapur. Tunjuk buah, anak menyebut namanya dalam bahasa Inggris.",
+      "perlu-didampingi": "Nyanyikan lagu buah bersama. Pegang satu buah, ucapkan I like atau I don't like, anak menirukan."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal nama buah",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menyebut nama buah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama buah ini?",
+                "gambar": "Dua buah salak bersisik",
+                "pilihan": [
+                  {
+                    "id": "durian",
+                    "label": "durian"
+                  },
+                  {
+                    "id": "snakefruit",
+                    "label": "snakefruit"
+                  },
+                  {
+                    "id": "mango",
+                    "label": "mango"
+                  }
+                ],
+                "kunci": "snakefruit",
+                "petunjuk": "Buah bersisik cokelat ini salak.",
+                "alasan": "Salak dalam bahasa Inggris adalah snakefruit."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama buah ini?",
+                "gambar": "Semangka utuh dan sepotong",
+                "pilihan": [
+                  {
+                    "id": "watermelon",
+                    "label": "watermelon"
+                  },
+                  {
+                    "id": "orange",
+                    "label": "orange"
+                  },
+                  {
+                    "id": "pear",
+                    "label": "pear"
+                  }
+                ],
+                "kunci": "watermelon",
+                "petunjuk": "Buahnya besar, hijau bergaris.",
+                "alasan": "Semangka dalam bahasa Inggris adalah watermelon."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa nama buah ini?",
+                "gambar": "Buah matoa bulat cokelat",
+                "pilihan": [
+                  {
+                    "id": "grapes",
+                    "label": "grapes"
+                  },
+                  {
+                    "id": "rambutan",
+                    "label": "rambutan"
+                  },
+                  {
+                    "id": "matoa",
+                    "label": "matoa"
+                  }
+                ],
+                "kunci": "matoa",
+                "petunjuk": "Buah bulat cokelat dari Papua.",
+                "alasan": "Buah ini matoa. Namanya sama dalam bahasa Inggris."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Memilih gambar buah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: grapes. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Dua stroberi merah"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Setandan anggur ungu"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Buah pir hijau"
+                  }
+                ],
+                "kunci": "gambar-2",
+                "petunjuk": "Grapes artinya anggur.",
+                "alasan": "Grapes adalah anggur, buahnya kecil-kecil setandan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: pear. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Buah pir hijau"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Jeruk oranye"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Durian berduri dibelah"
+                  }
+                ],
+                "kunci": "gambar-1",
+                "petunjuk": "Pear artinya pir.",
+                "alasan": "Pear adalah buah pir."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: rambutan. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Sesisir pisang kuning"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Mangga hijau kekuningan"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Rambutan merah berambut"
+                  }
+                ],
+                "kunci": "gambar-3",
+                "petunjuk": "Buahnya merah dan berambut.",
+                "alasan": "Rambutan namanya sama dalam bahasa Inggris."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menjawab kartu permainan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kartu merah: sebut buah merah. Mana yang merah?",
+                "pilihan": [
+                  {
+                    "id": "banana",
+                    "label": "banana"
+                  },
+                  {
+                    "id": "strawberry",
+                    "label": "strawberry"
+                  },
+                  {
+                    "id": "pear",
+                    "label": "pear"
+                  }
+                ],
+                "kunci": "strawberry",
+                "petunjuk": "Ingat warna buahnya.",
+                "alasan": "Stroberi berwarna merah. Pisang kuning, pir hijau."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kartu biru: sebut buah kuning. Mana yang kuning?",
+                "pilihan": [
+                  {
+                    "id": "banana",
+                    "label": "banana"
+                  },
+                  {
+                    "id": "grapes",
+                    "label": "grapes"
+                  },
+                  {
+                    "id": "watermelon",
+                    "label": "watermelon"
+                  }
+                ],
+                "kunci": "banana",
+                "petunjuk": "Buah ini panjang dan kuning.",
+                "alasan": "Pisang berwarna kuning."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kartu cokelat: sebut buah bulat. Mana yang bulat?",
+                "pilihan": [
+                  {
+                    "id": "banana",
+                    "label": "banana"
+                  },
+                  {
+                    "id": "snakefruit",
+                    "label": "snakefruit"
+                  },
+                  {
+                    "id": "orange",
+                    "label": "orange"
+                  }
+                ],
+                "kunci": "orange",
+                "petunjuk": "Bentuknya seperti bola.",
+                "alasan": "Jeruk berbentuk bulat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menyebut buah yang disukai",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Siapa suka buah apa",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Dengar dan pasangkan nama dengan buahnya. Made likes mango. Cici likes orange. Aisyah likes banana.",
+                "pasangan": [
+                  {
+                    "kiri": "Made",
+                    "kanan": "Mangga",
+                    "gambarKanan": "Mangga hijau kekuningan"
+                  },
+                  {
+                    "kiri": "Cici",
+                    "kanan": "Jeruk",
+                    "gambarKanan": "Jeruk oranye"
+                  },
+                  {
+                    "kiri": "Aisyah",
+                    "kanan": "Pisang",
+                    "gambarKanan": "Sesisir pisang kuning"
+                  }
+                ],
+                "petunjuk": "Dengar nama dan buahnya.",
+                "alasan": "Made suka mangga. Cici suka jeruk. Aisyah suka pisang."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Dengar dan pasangkan nama dengan buahnya. Azam likes pineapple. Joshua likes apple. Made likes mango.",
+                "pasangan": [
+                  {
+                    "kiri": "Azam",
+                    "kanan": "Nanas",
+                    "gambarKanan": "Nanas berdaun"
+                  },
+                  {
+                    "kiri": "Joshua",
+                    "kanan": "Apel",
+                    "gambarKanan": "Apel merah"
+                  },
+                  {
+                    "kiri": "Made",
+                    "kanan": "Mangga",
+                    "gambarKanan": "Mangga hijau kekuningan"
+                  }
+                ],
+                "petunjuk": "Dengar nama dan buahnya.",
+                "alasan": "Azam suka nanas. Joshua suka apel. Made suka mangga."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pasangkan",
+                "tanya": "Dengar dan pasangkan nama dengan buahnya. Cici likes orange. Joshua likes apple. Azam likes pineapple.",
+                "pasangan": [
+                  {
+                    "kiri": "Cici",
+                    "kanan": "Jeruk",
+                    "gambarKanan": "Jeruk oranye"
+                  },
+                  {
+                    "kiri": "Joshua",
+                    "kanan": "Apel",
+                    "gambarKanan": "Apel merah"
+                  },
+                  {
+                    "kiri": "Azam",
+                    "kanan": "Nanas",
+                    "gambarKanan": "Nanas berdaun"
+                  }
+                ],
+                "petunjuk": "Dengar nama dan buahnya.",
+                "alasan": "Cici suka jeruk. Joshua suka apel. Azam suka nanas."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menjawab What fruit do you like",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Teman bertanya: What fruit do you like? Kamu suka semangka.",
+                "gambar": "Anak memegang kartu semangka.",
+                "pilihan": [
+                  {
+                    "id": "i-like-watermelon",
+                    "label": "I like watermelon."
+                  },
+                  {
+                    "id": "do-you-like-watermelon",
+                    "label": "Do you like watermelon?"
+                  },
+                  {
+                    "id": "what-fruit-do-you-like",
+                    "label": "What fruit do you like?"
+                  }
+                ],
+                "kunci": "i-like-watermelon",
+                "petunjuk": "Jawab dengan I like.",
+                "alasan": "Untuk menjawab, kita bilang I like, lalu nama buahnya."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Teman bertanya: What fruit do you like? Kamu suka mangga.",
+                "gambar": "Anak memegang kartu mangga.",
+                "pilihan": [
+                  {
+                    "id": "mango-is-yellow",
+                    "label": "Mango is yellow."
+                  },
+                  {
+                    "id": "i-like-mango",
+                    "label": "I like mango."
+                  },
+                  {
+                    "id": "do-you-like-mango",
+                    "label": "Do you like mango?"
+                  }
+                ],
+                "kunci": "i-like-mango",
+                "petunjuk": "Jawab dengan I like.",
+                "alasan": "Jawabannya I like mango."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin tahu buah kesukaan teman. Apa pertanyaanmu?",
+                "pilihan": [
+                  {
+                    "id": "i-like-durian",
+                    "label": "I like durian."
+                  },
+                  {
+                    "id": "durian-and-orange",
+                    "label": "Durian and orange."
+                  },
+                  {
+                    "id": "what-fruit-do-you-like",
+                    "label": "What fruit do you like?"
+                  }
+                ],
+                "kunci": "what-fruit-do-you-like",
+                "petunjuk": "Kalimat tanya diakhiri tanda tanya.",
+                "alasan": "What fruit do you like artinya buah apa yang kamu suka."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Suka atau tidak suka",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Dengar: I don't like snakefruit. Buah apa yang tidak disukai?",
+                "pilihan": [
+                  {
+                    "id": "pineapple",
+                    "label": "pineapple"
+                  },
+                  {
+                    "id": "snakefruit",
+                    "label": "snakefruit"
+                  },
+                  {
+                    "id": "mango",
+                    "label": "mango"
+                  }
+                ],
+                "kunci": "snakefruit",
+                "petunjuk": "Dengar kata setelah don't like.",
+                "alasan": "I don't like snakefruit artinya aku tidak suka salak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Dengar: I like pineapple. Buah apa yang disukai?",
+                "pilihan": [
+                  {
+                    "id": "pineapple",
+                    "label": "pineapple"
+                  },
+                  {
+                    "id": "strawberry",
+                    "label": "strawberry"
+                  },
+                  {
+                    "id": "apple",
+                    "label": "apple"
+                  }
+                ],
+                "kunci": "pineapple",
+                "petunjuk": "Dengar kata setelah I like.",
+                "alasan": "I like pineapple artinya aku suka nanas."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Kamu tidak suka durian. Apa katamu?",
+                "pilihan": [
+                  {
+                    "id": "i-like-durian",
+                    "label": "I like durian."
+                  },
+                  {
+                    "id": "i-dont-like-durian",
+                    "label": "I don't like durian."
+                  },
+                  {
+                    "id": "do-you-like-durian",
+                    "label": "Do you like durian?"
+                  }
+                ],
+                "kunci": "i-dont-like-durian",
+                "petunjuk": "Tidak suka memakai don't.",
+                "alasan": "Untuk tidak suka, kita bilang I don't like durian."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Bertanya Do you like dan membuat laporan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menyusun pertanyaan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Do",
+                  "you",
+                  "like",
+                  "apple?"
+                ],
+                "petunjuk": "Mulai dengan Do.",
+                "alasan": "Kalimatnya: Do you like apple?"
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Do",
+                  "you",
+                  "like",
+                  "grapes?"
+                ],
+                "petunjuk": "Mulai dengan Do.",
+                "alasan": "Kalimatnya: Do you like grapes?"
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "fruit",
+                  "do",
+                  "you",
+                  "like?"
+                ],
+                "petunjuk": "Mulai dengan What.",
+                "alasan": "Kalimatnya: What fruit do you like?"
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menjawab Yes atau No",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Do you like banana? Cici mengacungkan jempol ke atas. Apa jawabnya?",
+                "gambar": "Cici tersenyum mengacungkan jempol ke atas.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  },
+                  {
+                    "id": "banana",
+                    "label": "Banana."
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Jempol ke atas artinya suka.",
+                "alasan": "Cici suka pisang, jadi jawabnya Yes."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Do you like apple? Made menggeleng. Apa jawabnya?",
+                "gambar": "Made menggelengkan kepala di depan apel.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "apple",
+                    "label": "Apple."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Menggeleng artinya tidak suka.",
+                "alasan": "Made tidak suka apel, jadi jawabnya No."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Do you like watermelon? Aisyah menggeleng. Apa jawabnya?",
+                "gambar": "Aisyah menggelengkan kepala di depan semangka.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  },
+                  {
+                    "id": "i-like-watermelon",
+                    "label": "I like watermelon."
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Menggeleng artinya tidak suka.",
+                "alasan": "Aisyah tidak suka semangka, jadi jawabnya No."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Membaca hasil survei",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Lihat tabel. Apa laporannya?",
+                "gambar": "Tabel survei: baris Azzam, centang di gambar pisang, kosong di apel, anggur, semangka.",
+                "pilihan": [
+                  {
+                    "id": "azzam-likes-apple",
+                    "label": "Azzam likes apple."
+                  },
+                  {
+                    "id": "azzam-likes-banana",
+                    "label": "Azzam likes banana."
+                  },
+                  {
+                    "id": "azzam-likes-grapes",
+                    "label": "Azzam likes grapes."
+                  }
+                ],
+                "kunci": "azzam-likes-banana",
+                "petunjuk": "Cari tanda centang.",
+                "alasan": "Centang ada di pisang. Laporannya: Azzam likes banana."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Lihat tabel. Apa laporannya?",
+                "gambar": "Tabel survei: baris Cici, centang di anggur, silang di apel, semangka, pisang.",
+                "pilihan": [
+                  {
+                    "id": "cici-likes-grapes",
+                    "label": "Cici likes grapes."
+                  },
+                  {
+                    "id": "cici-likes-apple",
+                    "label": "Cici likes apple."
+                  },
+                  {
+                    "id": "cici-likes-banana",
+                    "label": "Cici likes banana."
+                  }
+                ],
+                "kunci": "cici-likes-grapes",
+                "petunjuk": "Cari tanda centang.",
+                "alasan": "Centang ada di anggur. Laporannya: Cici likes grapes."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Lihat tabel. Apa laporannya?",
+                "gambar": "Tabel survei: baris Joshua, centang di semangka, silang di apel, anggur, pisang.",
+                "pilihan": [
+                  {
+                    "id": "joshua-likes-banana",
+                    "label": "Joshua likes banana."
+                  },
+                  {
+                    "id": "joshua-likes-grapes",
+                    "label": "Joshua likes grapes."
+                  },
+                  {
+                    "id": "joshua-likes-watermelon",
+                    "label": "Joshua likes watermelon."
+                  }
+                ],
+                "kunci": "joshua-likes-watermelon",
+                "petunjuk": "Cari tanda centang.",
+                "alasan": "Centang ada di semangka. Laporannya: Joshua likes watermelon."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kita mengenal nama buah: apple, banana, mango, snakefruit, dan lainnya.",
+    "Untuk buah kesukaan, kita bilang I like, lalu nama buahnya.",
+    "Untuk buah yang tidak disukai, kita bilang I don't like.",
+    "Untuk bertanya, kita bilang Do you like apple? Jawabnya Yes atau No."
+  ]
+}
