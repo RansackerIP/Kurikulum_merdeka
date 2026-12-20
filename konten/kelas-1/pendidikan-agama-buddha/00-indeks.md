@@ -11,3 +11,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 10; Buku Siswa = halaman cetak +
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Diriku | `buddha-1-1` | `bab-01-diriku/` | 1-22 / 31-52 | – | review-guru |
+| 2 | Aku dan Teman-Temanku | `buddha-1-2` | `bab-02-aku-dan-teman-temanku/` | 23-48 / 53-68 | `buddha-1-1` | review-guru |

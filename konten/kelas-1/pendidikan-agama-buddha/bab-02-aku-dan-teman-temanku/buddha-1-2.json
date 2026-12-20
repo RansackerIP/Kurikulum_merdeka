@@ -1,0 +1,702 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "buddha-1-2",
+    "kelas": 1,
+    "mapel": "buddha",
+    "nomor": 2,
+    "judul": "Aku dan Teman-Temanku",
+    "konsep": "mengenal teman, menerima perbedaan, dan menghargai teman yang berbeda",
+    "tujuan": [
+      "Menguraikan identitas teman-teman di lingkungan terdekatnya.",
+      "Menerima teman-teman di lingkungan terdekatnya.",
+      "Menyajikan dengan kata-kata sendiri perbedaan identitas diri dengan identitas teman-teman di lingkungan terdekatnya.",
+      "Menerima perbedaan identitas diri dengan identitas teman-temannya.",
+      "Menunjukkan sikap dan perilaku menghargai perbedaan identitas diri dan identitas teman-temannya."
+    ],
+    "sumber": "Buku Panduan Guru Pendidikan Agama Buddha dan Budi Pekerti SD Kelas I (2021) hlm. 53-68; Buku Siswa hlm. 23-48",
+    "catatan": "Tokoh buku: Wirya, Karuna (Buddha), Putu (Hindu), Siti (Islam), Edo (Kristen), Rahel (Katolik), Leni (Khonghucu). Subbab A-C = Pembelajaran 4-6 buku. Kutipan kitab suci ditulis persis seperti Buku Siswa. Pembagian bagian materi, konsep, rangkuman, ideInteraksi, ideGame, saran, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "berbudi luhur",
+      "arti": "Berhati baik dan berperilaku baik."
+    },
+    {
+      "kata": "harmonis",
+      "arti": "Hidup rukun, tidak bertengkar."
+    },
+    {
+      "kata": "rukun",
+      "arti": "Hidup bersama dengan damai."
+    },
+    {
+      "kata": "tempat ibadah",
+      "arti": "Tempat orang berdoa sesuai agamanya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "teman-sama",
+      "anggapan": "Teman harus sama agama atau sukunya dengan kita.",
+      "pelurusan": "Bertemanlah dengan siapa pun, walaupun berbeda suku, agama, jenis kelamin, dan sifat."
+    },
+    {
+      "id": "ibadah-ganggu",
+      "anggapan": "Tidak apa-apa ramai di dekat teman yang berdoa.",
+      "pelurusan": "Teman yang berdoa kita hormati. Jaga ketenangan dan jangan mengganggu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "teman-baik",
+      "judul": "Bertemanlah dengan teman yang baik",
+      "penjelasan": [
+        "Buddha bersabda: Bertemanlah dengan teman yang baik.",
+        "Teman yang berbudi luhur.",
+        "Teman di rumah atau di sekolah.",
+        "Teman laki-laki atau perempuan.",
+        "Banyak teman banyak saudara."
+      ],
+      "contoh": [
+        "Bermain dengan teman sekelas.",
+        "Belajar bersama tetangga."
+      ],
+      "ideInteraksi": "Anak mengetuk teman-teman di halaman sekolah. Tiap teman melambai dan menyebut namanya.",
+      "gambar": [
+        "Wirya dan teman-teman di halaman sekolah."
+      ]
+    },
+    {
+      "id": "kenalan-teman",
+      "judul": "Ini temanku",
+      "penjelasan": [
+        "Aku Karuna. Aku beragama Buddha. Aku dari Banten.",
+        "Putu anak laki-laki. Putu beragama Hindu.",
+        "Siti beragama Islam. Siti dari Jawa Barat.",
+        "Edo beragama Kristen. Edo dari Maluku.",
+        "Rahel beragama Katolik. Rahel dari Papua.",
+        "Leni beragama Khonghucu. Leni dari Jakarta.",
+        "Kami semua berteman dan saling menyayangi."
+      ],
+      "contoh": [
+        "Teman untuk belajar.",
+        "Teman untuk bermain.",
+        "Teman untuk berbuat baik."
+      ],
+      "ideInteraksi": "Anak membuka kartu kenalan tiap teman: nama, laki-laki atau perempuan, agama, dan asal daerah.",
+      "gambar": [
+        "Kartu kenalan Karuna, Putu, Siti, Edo, Rahel, dan Leni.",
+        "Teman-teman saling merangkul."
+      ]
+    },
+    {
+      "id": "berbeda",
+      "judul": "Aku dan temanku berbeda",
+      "penjelasan": [
+        "Buddha bersabda: Hidup harmonis.",
+        "Jika tidak harmonis akan bertengkar karena perbedaan.",
+        "Kita harus rukun dalam berteman.",
+        "Walaupun berbeda suku, agama, jenis kelamin, dan sifat.",
+        "Bertemanlah dengan siapa pun."
+      ],
+      "contoh": [
+        "Wirya bersuku Sunda.",
+        "Karuna periang, Putu sopan."
+      ],
+      "ideInteraksi": "Anak membandingkan dirinya dengan teman: suku, agama, jenis kelamin, dan sifat. Tiap kolom terisi saat diketuk.",
+      "gambar": [
+        "Tabel Wirya dan teman-teman: suku, agama, jenis kelamin, sifat."
+      ]
+    },
+    {
+      "id": "tempat-ibadah",
+      "judul": "Agama dan tempat ibadah teman",
+      "penjelasan": [
+        "Karuna beragama Buddha, beribadah di Wihara.",
+        "Putu beragama Hindu, beribadah di Pura.",
+        "Siti beragama Islam, beribadah di masjid.",
+        "Edo beragama Kristen, beribadah di gereja.",
+        "Rahel beragama Katolik, beribadah di gereja.",
+        "Leni beragama Khonghucu, beribadah di Kelenteng.",
+        "Kami berbeda, tetapi kami bersaudara."
+      ],
+      "contoh": [
+        "Pura, masjid, gereja, Wihara, Kelenteng."
+      ],
+      "ideInteraksi": "Anak menyeret tiap teman ke tempat ibadahnya.",
+      "gambar": [
+        "Wihara, Pura, masjid, gereja, dan Kelenteng berjajar."
+      ]
+    },
+    {
+      "id": "tidak-bertengkar",
+      "judul": "Janganlah bertengkar",
+      "penjelasan": [
+        "Sabda Buddha: Dalam pertengkaran, mereka akan binasa.",
+        "Orang yang menyadari akan damai dan tenang.",
+        "Janganlah bertengkar.",
+        "Maka, kalian akan hidup damai dan tenang.",
+        "Karuna bertemu Siti dan bersalaman.",
+        "Menyapa penuh sukacita dan hormat."
+      ],
+      "contoh": [
+        "Halo, Siti. Apa kabar?",
+        "Kabar baik, Karuna."
+      ],
+      "ideInteraksi": "Anak mengetuk Karuna untuk menyapa Siti. Keduanya bersalaman dan tersenyum.",
+      "gambar": [
+        "Karuna dan Siti bersalaman dan saling menyapa."
+      ]
+    },
+    {
+      "id": "menghargai",
+      "judul": "Menghargai teman yang berbeda",
+      "penjelasan": [
+        "Wirya, Leni, dan Putu bermain sepeda.",
+        "Saling menjaga, penuh rasa bahagia.",
+        "Tidak mengejek walau Leni baru mencoba.",
+        "Hormatilah teman yang sedang berdoa.",
+        "Jaga ketenangan, tidak berisik.",
+        "Jangan mengganggu."
+      ],
+      "contoh": [
+        "Diam dan tenang saat teman berdoa.",
+        "Tidak mengejek teman yang baru belajar."
+      ],
+      "ideInteraksi": "Anak memilih sikap saat teman berdoa: diam tenang atau ramai. Sikap tenang membuat suasana damai.",
+      "gambar": [
+        "Wirya, Leni, dan Putu bermain sepeda.",
+        "Anak berbisik ssst di dekat teman yang berdoa."
+      ]
+    }
+  ],
+  "ideGame": "Kampung Rukun: anak mengantar teman-teman ke tempat ibadahnya masing-masing, lalu mengajak semuanya bermain bersama di lapangan. Tiap sapaan ramah membuat bunga bermekaran.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menceritakan satu teman yang berbeda dengannya dan hal baik dari teman itu.",
+      "belum-konsisten": "Saat melewati tempat ibadah, tanyakan kepada anak tempat ibadah siapa itu.",
+      "perlu-didampingi": "Bacakan kartu kenalan teman-teman Karuna bersama anak, lalu pasangkan dengan tempat ibadahnya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: teman yang baik dan identitas teman",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Teman yang baik",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Buddha bersabda: Bertemanlah dengan teman yang ...",
+                "pilihan": [
+                  {
+                    "id": "jahat",
+                    "label": "Suka mengejek"
+                  },
+                  {
+                    "id": "baik",
+                    "label": "Berbudi luhur"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Malas belajar"
+                  }
+                ],
+                "kunci": "baik",
+                "petunjuk": "Teman seperti apa yang Buddha anjurkan?",
+                "alasan": "Buddha bersabda: bertemanlah dengan teman yang baik, yang berbudi luhur."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Banyak teman, banyak ...",
+                "pilihan": [
+                  {
+                    "id": "saudara",
+                    "label": "Saudara"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Mainan"
+                  },
+                  {
+                    "id": "uang",
+                    "label": "Uang"
+                  }
+                ],
+                "kunci": "saudara",
+                "petunjuk": "Ingat kalimat terakhir sabda Buddha.",
+                "alasan": "Banyak teman banyak saudara."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Agama teman",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Hai, aku Siti. Aku beragama ...",
+                "pilihan": [
+                  {
+                    "id": "islam",
+                    "label": "Islam"
+                  },
+                  {
+                    "id": "hindu",
+                    "label": "Hindu"
+                  },
+                  {
+                    "id": "buddha",
+                    "label": "Buddha"
+                  }
+                ],
+                "kunci": "islam",
+                "petunjuk": "Ingat kartu kenalan Siti.",
+                "alasan": "Siti beragama Islam."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Hai, aku Putu. Aku beragama ...",
+                "pilihan": [
+                  {
+                    "id": "katolik",
+                    "label": "Katolik"
+                  },
+                  {
+                    "id": "hindu",
+                    "label": "Hindu"
+                  },
+                  {
+                    "id": "islam",
+                    "label": "Islam"
+                  }
+                ],
+                "kunci": "hindu",
+                "petunjuk": "Ingat kartu kenalan Putu.",
+                "alasan": "Putu beragama Hindu."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Hai, aku Leni. Aku beragama ...",
+                "pilihan": [
+                  {
+                    "id": "kristen",
+                    "label": "Kristen"
+                  },
+                  {
+                    "id": "buddha",
+                    "label": "Buddha"
+                  },
+                  {
+                    "id": "khonghucu",
+                    "label": "Khonghucu"
+                  }
+                ],
+                "kunci": "khonghucu",
+                "petunjuk": "Ingat percakapan Rahel dan Leni.",
+                "alasan": "Leni beragama Khonghucu."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Asal daerah teman",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Rahel berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  },
+                  {
+                    "id": "banten",
+                    "label": "Banten"
+                  },
+                  {
+                    "id": "jakarta",
+                    "label": "Jakarta"
+                  }
+                ],
+                "kunci": "papua",
+                "petunjuk": "Ingat kartu kenalan Rahel.",
+                "alasan": "Rahel berasal dari Papua."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Karuna berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "maluku",
+                    "label": "Maluku"
+                  },
+                  {
+                    "id": "banten",
+                    "label": "Banten"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  }
+                ],
+                "kunci": "banten",
+                "petunjuk": "Ingat kartu kenalan Karuna.",
+                "alasan": "Karuna berasal dari Banten."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Leni berasal dari ...",
+                "pilihan": [
+                  {
+                    "id": "jawa-barat",
+                    "label": "Jawa Barat"
+                  },
+                  {
+                    "id": "maluku",
+                    "label": "Maluku"
+                  },
+                  {
+                    "id": "jakarta",
+                    "label": "Jakarta"
+                  }
+                ],
+                "kunci": "jakarta",
+                "petunjuk": "Ingat kartu kenalan Leni.",
+                "alasan": "Leni berasal dari Jakarta."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: berbeda dan tempat ibadah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Agama dan tempat ibadah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan agama dengan tempat ibadahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Buddha",
+                    "kanan": "Wihara"
+                  },
+                  {
+                    "kiri": "Hindu",
+                    "kanan": "Pura"
+                  },
+                  {
+                    "kiri": "Islam",
+                    "kanan": "Masjid"
+                  }
+                ],
+                "petunjuk": "Ingat: Karuna ke Wihara, Putu ke Pura.",
+                "alasan": "Umat Buddha di Wihara, umat Hindu di Pura, umat Islam di masjid."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan agama dengan tempat ibadahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kristen",
+                    "kanan": "Gereja"
+                  },
+                  {
+                    "kiri": "Khonghucu",
+                    "kanan": "Kelenteng"
+                  },
+                  {
+                    "kiri": "Buddha",
+                    "kanan": "Wihara"
+                  }
+                ],
+                "petunjuk": "Ingat: Edo ke gereja, Leni ke Kelenteng.",
+                "alasan": "Umat Kristen di gereja, umat Khonghucu di Kelenteng, umat Buddha di Wihara."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Tempat ibadah umat Buddha",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Tempat ibadah agama Buddha adalah ...",
+                "pilihan": [
+                  {
+                    "id": "pura",
+                    "label": "Pura"
+                  },
+                  {
+                    "id": "wihara",
+                    "label": "Wihara"
+                  },
+                  {
+                    "id": "masjid",
+                    "label": "Masjid"
+                  }
+                ],
+                "kunci": "wihara",
+                "petunjuk": "Di mana Karuna beribadah?",
+                "alasan": "Umat Buddha beribadah di Wihara."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Rahel beragama Katolik. Rahel beribadah di ...",
+                "pilihan": [
+                  {
+                    "id": "gereja",
+                    "label": "Gereja"
+                  },
+                  {
+                    "id": "kelenteng",
+                    "label": "Kelenteng"
+                  },
+                  {
+                    "id": "pura",
+                    "label": "Pura"
+                  }
+                ],
+                "kunci": "gereja",
+                "petunjuk": "Ingat bacaan tentang Rahel.",
+                "alasan": "Rahel beribadah di gereja."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bersikap pada perbedaan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Temanmu berbeda agama. Apa sikapmu?",
+                "pilihan": [
+                  {
+                    "id": "jauhi",
+                    "label": "Menjauhinya"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Mengejeknya"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Tetap berteman"
+                  }
+                ],
+                "kunci": "teman",
+                "petunjuk": "Ingat sabda Buddha tentang hidup harmonis.",
+                "alasan": "Kita rukun dalam berteman walaupun berbeda agama."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Kalau tidak harmonis, kita akan ...",
+                "pilihan": [
+                  {
+                    "id": "bertengkar",
+                    "label": "Bertengkar"
+                  },
+                  {
+                    "id": "bahagia",
+                    "label": "Bahagia"
+                  },
+                  {
+                    "id": "tertawa",
+                    "label": "Tertawa"
+                  }
+                ],
+                "kunci": "bertengkar",
+                "petunjuk": "Harmonis artinya rukun.",
+                "alasan": "Jika tidak harmonis akan bertengkar karena perbedaan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: menghargai teman yang berbeda",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Saat bertemu teman",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Saat bertemu teman di jalan, kita ...",
+                "pilihan": [
+                  {
+                    "id": "menyapa",
+                    "label": "Menyapa"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Pura-pura tidak lihat"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Lari menjauh"
+                  }
+                ],
+                "kunci": "menyapa",
+                "petunjuk": "Ingat Karuna saat bertemu Siti.",
+                "alasan": "Saat bertemu teman, kita menyapa dengan sukacita dan hormat."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Karuna bertemu Siti. Apa yang Karuna lakukan?",
+                "pilihan": [
+                  {
+                    "id": "salam",
+                    "label": "Bersalaman dan menyapa"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Mengejek Siti"
+                  },
+                  {
+                    "id": "pergi",
+                    "label": "Langsung pergi"
+                  }
+                ],
+                "kunci": "salam",
+                "petunjuk": "Lihat gambar Karuna dan Siti.",
+                "alasan": "Karuna bersalaman dan menyapa Siti dengan hormat."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Teman sedang beribadah",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat teman berdoa, kita harus ...",
+                "pilihan": [
+                  {
+                    "id": "ramai",
+                    "label": "Bermain ramai"
+                  },
+                  {
+                    "id": "tenang",
+                    "label": "Tenang"
+                  },
+                  {
+                    "id": "panggil",
+                    "label": "Memanggilnya"
+                  }
+                ],
+                "kunci": "tenang",
+                "petunjuk": "Ingat gambar anak berbisik ssst.",
+                "alasan": "Saat teman berdoa, kita tenang dan tidak mengganggu."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Teman berbeda agama sedang beribadah. Kita ...",
+                "pilihan": [
+                  {
+                    "id": "tidak-ganggu",
+                    "label": "Tidak mengganggu"
+                  },
+                  {
+                    "id": "teriak",
+                    "label": "Berteriak"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Menertawakan"
+                  }
+                ],
+                "kunci": "tidak-ganggu",
+                "petunjuk": "Bagaimana menghormati teman yang berdoa?",
+                "alasan": "Kita menghormati teman yang beribadah dengan tidak mengganggu."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Hidup rukun",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Sesama umat beragama harus saling ...",
+                "pilihan": [
+                  {
+                    "id": "rukun",
+                    "label": "Rukun"
+                  },
+                  {
+                    "id": "bertengkar",
+                    "label": "Bertengkar"
+                  },
+                  {
+                    "id": "menjauh",
+                    "label": "Menjauh"
+                  }
+                ],
+                "kunci": "rukun",
+                "petunjuk": "Buddha meminta kita tidak bertengkar.",
+                "alasan": "Sesama umat beragama harus saling rukun."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Leni baru belajar naik sepeda. Wirya dan Putu ...",
+                "pilihan": [
+                  {
+                    "id": "ejek",
+                    "label": "Mengejek Leni"
+                  },
+                  {
+                    "id": "jaga",
+                    "label": "Menjaga Leni"
+                  },
+                  {
+                    "id": "tinggal",
+                    "label": "Meninggalkan Leni"
+                  }
+                ],
+                "kunci": "jaga",
+                "petunjuk": "Lihat gambar bermain sepeda bersama.",
+                "alasan": "Wirya dan Putu saling menjaga dan tidak mengejek Leni."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Bertemanlah dengan teman yang baik dan berbudi luhur.",
+    "Teman-teman kita berbeda suku, agama, jenis kelamin, dan sifat.",
+    "Kita tetap rukun dan berteman dengan siapa pun.",
+    "Umat Buddha beribadah di Wihara. Teman lain beribadah di Pura, masjid, gereja, dan Kelenteng.",
+    "Saat teman berdoa, kita tenang dan tidak mengganggu."
+  ]
+}
