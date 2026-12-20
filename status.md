@@ -93,7 +93,6 @@ Status:
 | 5 | pendidikan-agama-hindu | ada (2021) | ada (2021) |
 | 5 | pendidikan-agama-buddha | ada (2021) | ada (2021) |
 | 5 | pendidikan-agama-khonghucu | ada (2021) | ada (2021) |
-| 5 | kepercayaan | ada (2021) | ada (2021) |
 | 5 | koding-ka | ada (2025) | ada (2025) |
 | 6 | bahasa-indonesia | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 6 | matematika | ada (2022) | ada (2022) |
@@ -134,3 +133,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 5 | kepercayaan | 1 | Kepercayaan kepada Tuhan Yang Maha Esa | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-01-kepercayaan-kepada-tuhan-yang-maha-esa/` |

@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Kepercayaan kelas 5
+
+Alat baru dari Pendidikan Kepercayaan kelas 5. Kelas 5 juga memakai ulang alat dari mapel dan kelas lain: `alat-peta-indonesia` (dari Pendidikan Pancasila kelas 1, PR terpisah; dipakai di kepercayaan-5-1); `alat-salam-rahayu` (dari Kepercayaan kelas 1, PR 16; dipakai di kepercayaan-5-1).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-garis-waktu-sejarah-penghayat` | Garis waktu sejarah penghayat | Pendidikan Kepercayaan kelas 5 | Garis waktu mendatar dari masa sebelum merdeka sampai sekarang. Anak menyeret kartu peristiwa (mis. BPUPKI, kongres 1955, UUD Pasal 28E ayat 2, putusan MK 2017) ke tahunnya; kartu yang tepat membuka cerita singkat. Bisa dipakai juga untuk riwayat hidup tokoh penghayat. | kepercayaan-5-1 | BS hlm. 11; BG hlm. 18 |
+| `alat-kartu-ajaran-nusantara` | Kartu ajaran kepercayaan Nusantara | Pendidikan Kepercayaan kelas 5 | Kartu bolak-balik: depan nama ajaran dan daerahnya dengan gambar khas, belakang pesan ajarannya. Anak membalik kartu, lalu memasangkan nama ajaran dengan pesan atau daerahnya. Satu kartu per ajaran yang dibahas buku (mis. Adat Musi, Hardo Pusoro, Sedulur Sikep, Tri Sabda Tunggal Indonesia, Mappurondo). | kepercayaan-5-1 | BS hlm. 6, 14-16 |

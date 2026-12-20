@@ -1,0 +1,15 @@
+# Pendidikan Kepercayaan terhadap Tuhan Yang Maha Esa dan Budi Pekerti Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Guru: Buku Panduan Guru Pendidikan Kepercayaan Terhadap Tuhan Yang Maha Esa dan Budi Pekerti untuk SD Kelas V, Octama Dwitaningsih, I Gayes Mahestu, 2021, ISBN 978-602-244-713-9 (`sumber/kelas-5/kepercayaan/buku-guru.pdf`; PDF tanpa teks, dibaca dengan OCR dan dicek visual)
+Buku Siswa: Pendidikan Kepercayaan Terhadap Tuhan Yang Maha Esa dan Budi Pekerti untuk SD Kelas V, I Gayes Mahestu, Octama Dwitaningsih, 2021, ISBN 978-602-244-712-2 (`sumber/kelas-5/kepercayaan/buku-siswa.pdf`)
+
+Urutan mengikuti buku (10 pelajaran; semester gasal 1-5, semester genap 6-10). Tiap pelajaran punya 3 sub pelajaran (x.1-x.3) = subbab A-C.
+Elemen per pelajaran dari Petunjuk Penggunaan Buku Siswa (hlm. IX): 1-2 Sejarah, 3-4 Budi Pekerti, 5-6 Keagungan Tuhan, 7-8 Martabat Spiritual, 9-10 Larangan dan Kewajiban.
+Kode mapel: `kepercayaan`. Nomor halaman PDF = halaman cetak + 12 (Buku Guru) dan + 10 (Buku Siswa).
+Tujuan pembelajaran = kolom Tujuan Pembelajaran Tabel Skema Pembelajaran tiap pelajaran (Buku Guru; halaman tabel dicetak miring). CP Fase C di Buku Guru hlm. 4.
+Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa tidak diketik karena berbeda di tiap organisasi penghayat.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Kepercayaan kepada Tuhan Yang Maha Esa | `kepercayaan-5-1` | `bab-01-kepercayaan-kepada-tuhan-yang-maha-esa/` | 1-20 / 17-34 | `kepercayaan-4-8` | review-guru |
