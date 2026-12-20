@@ -108,10 +108,10 @@ Sumber: Buku Guru hlm. 91-96; Buku Siswa hlm. 79-92
 
 ## Kunci jawaban
 
-- Instrumen soal 2A (BG hlm. 74; kunci tidak tertulis, dari isi BS): 1 b Tian, 2 c menanam pohon, 3 a banjir, 4 b motor, 5 a barat.
+- Instrumen soal 2A (BG hlm. 77; kunci tidak tertulis, dari isi BS): 1 b Tian, 2 c menanam pohon, 3 a banjir, 4 b motor, 5 a barat.
 - Instrumen soal 2B (BG hlm. 81-82; kunci tidak tertulis): 1 a patuh dan tertib, 2 a menjaga kelestarian alam, 3 b menyiapkan kebutuhan sendiri, 4 b Zhongqiu, 5 c mandiri.
 - Soal isian 2C (BG hlm. 89): 1 membantunya dengan ikhlas, 2 menghormatinya, 3 permisi, 4 tanpa meminta imbalan, 5 tetap berteman.
-- Soal isian 2D (BG hlm. 95): 1 dan 2 kebijakan guru, 3 memecahkan gentong air dengan batu, 4 7 tahun, 5 sebuah batu besar.
+- Soal isian 2D (BG hlm. 94): 1 dan 2 kebijakan guru, 3 memecahkan gentong air dengan batu, 4 7 tahun, 5 sebuah batu besar.
 - Ayo Cari Tahu 2B (BS hlm. 60-61): mandi 2 kali - badan terasa segar; tidur tepat waktu - bersemangat sekolah; makan tepat waktu - bermain dengan semangat; menyiapkan keperluan malam hari - tidak ada barang tertinggal (dari isi gambar).
 - Kisi-kisi UTS 1 (BG hlm. 84) dan Ulangan Harian 2 (hlm. 96) dipakai sebagian; kuncinya ditentukan dari isi BS.
 - Asal tiap varian soal tercatat di `rujukan.json`.
