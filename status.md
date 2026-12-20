@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | koding-ka | 1 | Berpikir Komputasional: Menemukan Solusi | review-guru | 2026-12-20 | `konten/kelas-5/koding-ka/bab-01-berpikir-komputasional-menemukan-solusi/` |
+| 5 | koding-ka | 2 | Mengenal Teknologi Digital: Canggih, Seru, tetapi Harus Bijak! | review-guru | 2026-12-20 | `konten/kelas-5/koding-ka/bab-02-mengenal-teknologi-digital/` |

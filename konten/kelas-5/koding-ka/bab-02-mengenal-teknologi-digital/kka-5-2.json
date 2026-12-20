@@ -1,0 +1,1222 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kka-5-2",
+    "kelas": 5,
+    "mapel": "kka",
+    "nomor": 2,
+    "judul": "Mengenal Teknologi Digital: Canggih, Seru, tetapi Harus Bijak!",
+    "konsep": "teknologi digital dan bedanya dengan teknologi analog, perangkat keras dan perangkat lunak komputer, alur masukan-proses-luaran, serta cara menjaga keamanan informasi pribadi saat daring",
+    "tujuan": [
+      "Memahami konsep dasar teknologi digital.",
+      "Memahami perangkat keras dan perangkat lunak komputer.",
+      "Memahami keamanan informasi pribadi."
+    ],
+    "sumber": "Panduan Guru Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 73-122; Buku Siswa Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 53-92.",
+    "catatan": "Status review-guru. Tujuan persis Tabel 2.1 Buku Guru hlm. 74. Pembagian bagian materi dan sebagian besar varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "teknologi digital",
+      "arti": "Teknologi yang bekerja memakai alat elektronik, misalnya ponsel, komputer, dan televisi."
+    },
+    {
+      "kata": "teknologi analog",
+      "arti": "Teknologi yang bekerja secara manual, misalnya jam dengan jarum atau surat kertas."
+    },
+    {
+      "kata": "perangkat keras",
+      "arti": "Bagian komputer yang bisa dilihat dan disentuh, seperti layar dan papan ketik."
+    },
+    {
+      "kata": "perangkat lunak",
+      "arti": "Program atau aplikasi di dalam komputer yang memberi perintah kepada perangkat keras."
+    },
+    {
+      "kata": "sistem operasi",
+      "arti": "Program utama yang wajib ada di komputer atau ponsel, misalnya Windows atau Android."
+    },
+    {
+      "kata": "masukan, proses, luaran",
+      "arti": "Alur kerja komputer: menerima perintah, mengolahnya, lalu menampilkan hasilnya."
+    },
+    {
+      "kata": "informasi pribadi",
+      "arti": "Data tentang dirimu, seperti nama lengkap, alamat rumah, nomor telepon, dan kata sandi."
+    },
+    {
+      "kata": "kebocoran informasi pribadi",
+      "arti": "Informasi tentang dirimu menyebar tanpa izinmu, apalagi kepada orang yang tidak dikenal."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "digital-asal-baru",
+      "anggapan": "Semua alat baru pasti teknologi digital.",
+      "pelurusan": "Teknologi digital bekerja memakai alat elektronik. Lihat cara kerjanya, bukan barunya."
+    },
+    {
+      "id": "lunak-bisa-disentuh",
+      "anggapan": "Perangkat lunak bisa dipegang, seperti kabel atau tetikus.",
+      "pelurusan": "Perangkat lunak berupa program di dalam komputer. Ia tidak bisa disentuh."
+    },
+    {
+      "id": "komputer-berpikir-sendiri",
+      "anggapan": "Komputer tahu sendiri apa yang harus dilakukan.",
+      "pelurusan": "Komputer menunggu masukan dari kita, lalu memprosesnya menjadi luaran."
+    },
+    {
+      "id": "semua-boleh-dibagi",
+      "anggapan": "Semua informasi boleh dibagikan di media sosial.",
+      "pelurusan": "Nama lengkap, alamat, nomor telepon, dan kata sandi harus dijaga."
+    },
+    {
+      "id": "sandi-gampang",
+      "anggapan": "Kata sandi pendek yang mudah diingat seperti 123456 sudah aman.",
+      "pelurusan": "Kata sandi kuat minimal 8 karakter, campuran huruf besar, kecil, angka, dan simbol."
+    }
+  ],
+  "materi": [
+    {
+      "id": "analog-dan-digital",
+      "judul": "Teknologi analog dan digital",
+      "penjelasan": [
+        "Jam dengan jarum dan jam digital sama-sama menunjukkan waktu, tetapi cara kerjanya berbeda.",
+        "Dulu pesan ditulis di kertas, dimasukkan ke amplop, lalu dikirim lewat kantor pos.",
+        "Pesan itu butuh beberapa hari untuk sampai.",
+        "Sekarang kita cukup mengetik di ponsel dan menekan tombol kirim. Pesan sampai dalam hitungan detik.",
+        "Teknologi yang bekerja secara manual disebut teknologi analog.",
+        "Teknologi yang memakai alat elektronik disebut teknologi digital."
+      ],
+      "contoh": [
+        "Ular tangga papan dan dadu, kini ada ular tangga di tablet.",
+        "Radio atau kaset, kini musik dari aplikasi di ponsel.",
+        "Koran cetak, kini portal berita digital di internet."
+      ],
+      "ideInteraksi": "Dua kolom Analog dan Digital. Anak menyeret kartu alat ke kolom yang tepat, lalu pasangan alat lama dan barunya menyala.",
+      "gambar": [
+        "Jam dinding berjarum dan jam digital.",
+        "Rafi menulis surat, Alya mengetik pesan di ponsel."
+      ]
+    },
+    {
+      "id": "manfaat-teknologi-digital",
+      "judul": "Teknologi digital di sekitar kita",
+      "penjelasan": [
+        "Teknologi digital memakai alat elektronik seperti komputer, ponsel, atau televisi.",
+        "Alat-alat ini menyimpan, mengolah, dan mengirim informasi berupa teks, gambar, suara, atau video.",
+        "Teknologi digital bisa bekerja otomatis, sering lebih cepat dan praktis.",
+        "Di sekolah ada komputer, proyektor, laptop guru, dan printer.",
+        "Teknologi digital memudahkan kita, tetapi harus dipakai dengan bijak."
+      ],
+      "contoh": [
+        "Proyektor menampilkan materi pelajaran untuk seluruh kelas.",
+        "Printer mencetak lembar tugas dan pengumuman.",
+        "Mesin absensi sidik jari mencatat kehadiran guru."
+      ],
+      "ideInteraksi": "Berburu teknologi digital: anak menjelajah gambar ruang sekolah dan mengetuk alat digital untuk melihat manfaatnya.",
+      "gambar": [
+        "Ruang kelas dan ruang guru dengan komputer, proyektor, printer, dan jam digital."
+      ]
+    },
+    {
+      "id": "perangkat-keras",
+      "judul": "Perangkat keras",
+      "penjelasan": [
+        "Komputer itu seperti tubuh kita.",
+        "Tangan, mata, dan kaki bisa dilihat dan disentuh.",
+        "Bagian komputer yang bisa dilihat dan disentuh disebut perangkat keras.",
+        "Layar menampilkan gambar dan teks. Papan ketik dipakai untuk mengetik.",
+        "Tetikus menggerakkan kursor. CPU memproses semua informasi.",
+        "Ada juga printer, pemindai, dan kamera.",
+        "Ponsel dan tablet juga punya perangkat keras, seperti layar sentuh dan kamera."
+      ],
+      "contoh": [
+        "Pengeras suara mengeluarkan suara.",
+        "Mikrofon menangkap suara.",
+        "Diska lepas menyimpan dan memindahkan data."
+      ],
+      "ideInteraksi": "Komputer bongkar pasang: anak mengetuk tiap bagian komputer untuk mendengar nama dan fungsinya.",
+      "gambar": [
+        "Satu set komputer: layar, papan ketik, tetikus, dan kotak CPU berlabel."
+      ]
+    },
+    {
+      "id": "perangkat-lunak",
+      "judul": "Perangkat lunak",
+      "penjelasan": [
+        "Agar tubuh bisa bergerak, kita butuh otak yang mengatur.",
+        "Di komputer, yang mengatur adalah perangkat lunak.",
+        "Perangkat lunak adalah program atau aplikasi di dalam komputer. Ia tidak bisa disentuh.",
+        "Sistem operasi adalah program utama, contohnya Windows atau Android.",
+        "Aplikasi punya tugas khusus, misalnya mengetik, menjelajah internet, atau video konferensi.",
+        "Perangkat keras dan perangkat lunak harus bekerja sama. Tanpa salah satunya, komputer tidak bisa apa-apa."
+      ],
+      "contoh": [
+        "Aplikasi pengolah kata untuk menulis dokumen.",
+        "Peramban web untuk menjelajah internet.",
+        "Aplikasi navigasi untuk mencari arah di peta digital."
+      ],
+      "ideInteraksi": "Komputer dengan layar kosong: anak memasang sistem operasi dan aplikasi, lalu layar menyala dan bisa dipakai.",
+      "gambar": [
+        "Koka mengamati komputer yang belum menyala.",
+        "Ikon-ikon aplikasi umum tanpa merek di layar komputer dan ponsel."
+      ]
+    },
+    {
+      "id": "masukan-proses-luaran",
+      "judul": "Masukan, proses, luaran",
+      "penjelasan": [
+        "Bayangkan merebus telur: panaskan air, masukkan telur, tunggu sekitar 12 menit.",
+        "Kamu memberi perintah, terjadi proses, lalu kamu mendapat hasilnya.",
+        "Komputer juga bekerja seperti itu. Komputer tidak bisa berpikir sendiri.",
+        "Masukan adalah perintah atau data yang kita berikan, misalnya mengetik atau mengklik.",
+        "Proses terjadi di CPU dengan bantuan perangkat lunak.",
+        "Luaran adalah hasil yang bisa dilihat, didengar, atau dicetak.",
+        "Jika salah satu bagian tidak ada, komputer tidak bisa menyelesaikan tugas."
+      ],
+      "contoh": [
+        "Mengetik di aplikasi pengolah kata: masukan menekan huruf, proses di aplikasi, luaran teks muncul di layar.",
+        "Lampu: masukan menekan saklar, proses listrik mengalir, luaran lampu menyala.",
+        "Mencuci baju: masukan pakaian kotor, proses mesin cuci bekerja, luaran pakaian bersih."
+      ],
+      "ideInteraksi": "Pipa tiga ruang Masukan, Proses, Luaran. Anak menaruh kartu kejadian di ruang yang tepat, lalu hasilnya keluar di ujung pipa.",
+      "gambar": [
+        "Tiga langkah merebus telur.",
+        "Saklar ditekan, listrik mengalir, lampu menyala."
+      ]
+    },
+    {
+      "id": "informasi-pribadi",
+      "judul": "Informasi pribadi",
+      "penjelasan": [
+        "Nama lengkap, alamat rumah, nomor telepon, dan kata sandi adalah informasi rahasia.",
+        "Informasi ini seperti kunci rumahmu. Jaga baik-baik dan jangan berikan ke sembarang orang.",
+        "Orang yang tidak baik bisa berpura-pura menjadi dirimu.",
+        "Hobi, makanan favorit, dan warna kesukaan lebih aman untuk dibagikan.",
+        "Satu foto bisa membocorkan wajah, nama sekolah, dan letak rumahmu.",
+        "Informasi yang menyebar tanpa izinmu disebut kebocoran informasi pribadi.",
+        "Akibatnya bisa penipuan atau pencurian identitas."
+      ],
+      "contoh": [
+        "Orang asing menulis: \"Kamu sekolah di SD Taman, ya? Rumahmu dekat warung sayur itu, kan?\""
+      ],
+      "ideInteraksi": "Dua kotak Rahasia dan Boleh Dibagi. Anak memilah kartu informasi, lalu Koka menjelaskan alasannya.",
+      "gambar": [
+        "Kartu-kartu informasi: nama lengkap, kata sandi, alamat, nomor telepon, hobi, makanan favorit.",
+        "Foto anak berseragam di depan rumah dengan nama sekolah terlihat."
+      ]
+    },
+    {
+      "id": "menjaga-keamanan",
+      "judul": "Tip menjaga keamanan informasi",
+      "penjelasan": [
+        "Periksa situs: alamatnya diawali https dan ada gambar gembok terkunci.",
+        "Jangan bagikan nama lengkap, foto pribadi, nomor telepon, umur, atau alamat di situs yang tidak aman.",
+        "Jika ragu, tanyakan kepada orang tua, guru, atau orang dewasa yang kamu percaya.",
+        "Pakai nama panggilan khusus untuk interaksi daring.",
+        "Unduh dokumen hanya dari situs resmi.",
+        "Hormati privasi orang lain. Jangan unggah informasi pribadi mereka.",
+        "Jangan sembarangan klik tautan mencurigakan, karena bisa berisi virus.",
+        "Buat kata sandi minimal 8 karakter dengan huruf besar, huruf kecil, angka, dan simbol."
+      ],
+      "contoh": [
+        "Kata sandi lemah: andi1234, password.",
+        "Kata sandi kuat: S!ap4M4kan, bLjr@yuk2024."
+      ],
+      "ideInteraksi": "Pengukur kekuatan kata sandi: setiap anak menambah huruf besar, angka, atau simbol, batang pengukur makin penuh.",
+      "gambar": [
+        "Bilah alamat situs dengan gembok terkunci.",
+        "Enam kartu tip keamanan bergambar."
+      ]
+    },
+    {
+      "id": "janji-digital",
+      "judul": "Menghadapi risiko dan janji digital",
+      "penjelasan": [
+        "Orang asing meminta nomor teleponmu? Jangan berikan.",
+        "Kuis di media sosial meminta alamat rumah dan tanggal lahir? Jangan diisi.",
+        "Ada tautan hadiah gratis dari nomor tak dikenal? Jangan diklik, tanyakan orang dewasa.",
+        "Teman daring yang belum pernah kamu temui meminta foto pribadi? Tolak dengan sopan.",
+        "Janji digital adalah komitmen pribadi untuk berhati-hati dan bijak memakai teknologi."
+      ],
+      "contoh": [
+        "Aku tidak akan membagikan kata sandiku kepada siapa pun.",
+        "Aku akan bertanya kepada orang tua sebelum membagikan sesuatu di internet."
+      ],
+      "ideInteraksi": "Simulasi pesan masuk: anak memilih balasan untuk tiap skenario; Koka memberi alasan. Di akhir anak menyusun kartu janji digitalnya.",
+      "gambar": [
+        "Layar ponsel dengan pesan dari nomor tak dikenal berisi tautan hadiah.",
+        "Kertas Janji Digital Saya yang dihias."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak memeriksa pengaturan privasi aplikasi di rumah bersama, atau membuat poster tip keamanan informasi pribadi.",
+      "belum-konsisten": "Tunjuk alat di rumah, seperti ponsel atau televisi. Minta anak menyebut perangkat keras, perangkat lunak, dan masukan-proses-luarannya.",
+      "perlu-didampingi": "Pakai perbandingan komputer dengan tubuh manusia dan contoh nyata kata sandi atau nomor telepon. Bicarakan dengan guru bila masih sulit."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: teknologi analog dan digital (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Analog atau digital",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk teknologi digital?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pesan di ponsel"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Surat lewat pos"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Jam dengan jarum"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Koran cetak"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Teknologi digital memakai alat elektronik.",
+                "alasan": "Mengirim pesan di ponsel memakai alat elektronik dan jaringan internet."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk teknologi analog?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Musik dari aplikasi di ponsel"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Radio atau pemutar kaset"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Portal berita di internet"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Ular tangga di tablet"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Teknologi analog bekerja secara manual atau dengan alat lama.",
+                "alasan": "Radio dan kaset ada di kolom teknologi analog pada tabel buku."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bermain ular tangga di tablet termasuk teknologi ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "digital"
+                  },
+                  {
+                    "id": "b",
+                    "label": "analog"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Tablet adalah alat elektronik.",
+                "alasan": "Ular tangga di tablet atau ponsel adalah versi digital dari ular tangga papan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pasangan analog dan digital",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknologi analog dengan versi digitalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ular tangga papan dan dadu",
+                    "kanan": "Ular tangga di tablet"
+                  },
+                  {
+                    "kiri": "Radio atau kaset",
+                    "kanan": "Musik dari aplikasi di ponsel"
+                  },
+                  {
+                    "kiri": "Koran cetak",
+                    "kanan": "Portal berita digital"
+                  }
+                ],
+                "petunjuk": "Cari kegiatan yang sama.",
+                "alasan": "Kegiatannya sama, tetapi caranya berbeda: dulu manual, kini elektronik."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan cara lama dengan cara barunya.",
+                "pasangan": [
+                  {
+                    "kiri": "Surat di amplop lewat pos",
+                    "kanan": "Pesan di ponsel"
+                  },
+                  {
+                    "kiri": "Jam dengan jarum",
+                    "kanan": "Jam digital"
+                  },
+                  {
+                    "kiri": "Foto cetak",
+                    "kanan": "Foto digital"
+                  }
+                ],
+                "petunjuk": "Pikirkan kegiatan yang sama dengan alat berbeda.",
+                "alasan": "Teknologi digital menggantikan banyak alat analog karena lebih cepat dan praktis."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Ciri teknologi digital",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti teknologi digital?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Teknologi yang bekerja memakai alat elektronik"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Teknologi yang bekerja secara manual"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Teknologi yang hanya ada di kantor pos"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat contoh ponsel, komputer, dan televisi.",
+                "alasan": "Teknologi digital memakai alat elektronik untuk menyimpan, mengolah, dan mengirim informasi."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa pesan di ponsel lebih cepat sampai daripada surat?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Karena surat ditulis lebih panjang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Karena dikirim lewat alat elektronik dan internet"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Karena kantor pos tutup"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bandingkan alat yang dipakai.",
+                "alasan": "Pesan digital sampai dalam hitungan detik, surat butuh beberapa hari."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Teknologi digital bisa menyimpan dan mengirim informasi dalam bentuk ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "hanya tulisan tangan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "hanya surat kertas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "teks, gambar, suara, atau video"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Pikirkan apa saja yang bisa kamu kirim lewat ponsel.",
+                "alasan": "Alat digital bisa mengolah teks, gambar, suara, dan video."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Teknologi digital di sekolah",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknologi digital di sekolah dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Proyektor",
+                    "kanan": "Menampilkan materi untuk seluruh kelas"
+                  },
+                  {
+                    "kiri": "Printer",
+                    "kanan": "Mencetak lembar tugas"
+                  },
+                  {
+                    "kiri": "Mesin absensi sidik jari",
+                    "kanan": "Mencatat kehadiran guru"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa yang dihasilkan tiap alat.",
+                "alasan": "Setiap alat digital di sekolah punya manfaatnya sendiri."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknologi digital di sekolah dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Komputer",
+                    "kanan": "Mengetik tugas dan mencari informasi"
+                  },
+                  {
+                    "kiri": "Jam digital dinding",
+                    "kanan": "Menunjukkan waktu pergantian pelajaran"
+                  },
+                  {
+                    "kiri": "Kamera CCTV",
+                    "kanan": "Menjaga keamanan sekolah"
+                  }
+                ],
+                "petunjuk": "Bayangkan di mana alat itu dipasang.",
+                "alasan": "Teknologi digital membantu belajar, mengatur waktu, dan menjaga keamanan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: perangkat keras, perangkat lunak, dan alur masukan-proses-luaran (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Keras atau lunak",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk perangkat lunak?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Papan ketik"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Sistem operasi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tetikus"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Layar"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Perangkat lunak tidak bisa disentuh.",
+                "alasan": "Sistem operasi adalah program utama di dalam komputer."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk perangkat keras?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Aplikasi pengolah kata"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Peramban web"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kamera web"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Aplikasi navigasi"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Perangkat keras bisa dilihat dan disentuh.",
+                "alasan": "Kamera web adalah benda fisik untuk panggilan video atau mengambil gambar."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Perangkat lunak disebut seperti otak komputer karena ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "bisa dipegang dan diangkat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "memberi perintah kepada perangkat keras"
+                  },
+                  {
+                    "id": "c",
+                    "label": "selalu berwarna abu-abu"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Otak mengatur seluruh tubuh.",
+                "alasan": "Perangkat lunak mengatur perangkat keras agar bisa bekerja."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Fungsi perangkat keras",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perangkat keras dengan fungsinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tetikus",
+                    "kanan": "Menggerakkan kursor di layar"
+                  },
+                  {
+                    "kiri": "Printer",
+                    "kanan": "Mencetak tulisan atau gambar ke kertas"
+                  },
+                  {
+                    "kiri": "Mikrofon",
+                    "kanan": "Menangkap suara"
+                  },
+                  {
+                    "kiri": "Modem",
+                    "kanan": "Menghubungkan komputer ke internet"
+                  }
+                ],
+                "petunjuk": "Bayangkan saat kamu memakainya.",
+                "alasan": "Setiap perangkat keras punya tugas sendiri."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perangkat keras dengan fungsinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Layar",
+                    "kanan": "Menampilkan gambar, teks, dan video"
+                  },
+                  {
+                    "kiri": "Papan ketik",
+                    "kanan": "Mengetik huruf dan angka"
+                  },
+                  {
+                    "kiri": "Pengeras suara",
+                    "kanan": "Mengeluarkan suara"
+                  },
+                  {
+                    "kiri": "Cakram keras",
+                    "kanan": "Tempat menyimpan data di komputer"
+                  }
+                ],
+                "petunjuk": "Pikirkan bagian yang kamu lihat, ketik, dan dengar.",
+                "alasan": "Layar menampilkan, papan ketik memasukkan, pengeras suara mengeluarkan suara, cakram keras menyimpan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Fungsi perangkat lunak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perangkat lunak dengan kegunaannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Aplikasi pengolah kata",
+                    "kanan": "Menulis dan mengedit dokumen"
+                  },
+                  {
+                    "kiri": "Peramban web",
+                    "kanan": "Menjelajah internet"
+                  },
+                  {
+                    "kiri": "Aplikasi navigasi",
+                    "kanan": "Mencari lokasi dan arah di peta"
+                  }
+                ],
+                "petunjuk": "Lihat nama aplikasinya.",
+                "alasan": "Perangkat lunak dikelompokkan menurut kegunaannya."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perangkat lunak dengan kegunaannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Aplikasi presentasi",
+                    "kanan": "Menampilkan teks, gambar, dan grafik"
+                  },
+                  {
+                    "kiri": "Aplikasi komunikasi",
+                    "kanan": "Mengirim pesan atau panggilan video"
+                  },
+                  {
+                    "kiri": "Aplikasi edit video",
+                    "kanan": "Memotong dan memberi efek pada video"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa yang dihasilkan aplikasinya.",
+                "alasan": "Setiap aplikasi punya tugas khusus."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Masukan, proses, atau luaran",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Kamu mengetik kata Koka di papan ketik. Bagian ini disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "proses"
+                  },
+                  {
+                    "id": "b",
+                    "label": "luaran"
+                  },
+                  {
+                    "id": "c",
+                    "label": "masukan"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ini perintah yang kamu berikan.",
+                "alasan": "Mengetik di papan ketik adalah masukan untuk komputer."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Tulisan muncul di layar. Bagian ini disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "luaran"
+                  },
+                  {
+                    "id": "b",
+                    "label": "masukan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "proses"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ini hasil yang bisa kamu lihat.",
+                "alasan": "Luaran adalah hasil yang bisa dilihat, didengar, atau dicetak."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Di bagian mana komputer mengolah data?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Layar"
+                  },
+                  {
+                    "id": "b",
+                    "label": "CPU"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Papan ketik"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Bagian ini seperti otak yang berpikir.",
+                "alasan": "Proses terjadi di CPU dengan bantuan perangkat lunak."
+              },
+              {
+                "id": "p2-d4",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi jika tidak ada masukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Komputer bekerja sendiri"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hasilnya muncul lebih cepat"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Komputer tidak tahu apa yang harus dilakukan"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Komputer menunggu perintah.",
+                "alasan": "Tanpa masukan, proses tidak berjalan dan tidak ada luaran."
+              }
+            ]
+          },
+          {
+            "id": "p2-e",
+            "ringkas": "Menyusun alur masukan-proses-luaran",
+            "varian": [
+              {
+                "id": "p2-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kejadian menyalakan lampu dari masukan sampai luaran.",
+                "butir": [
+                  "Menekan saklar",
+                  "Listrik mengalir ke lampu",
+                  "Lampu menyala"
+                ],
+                "petunjuk": "Mulai dari yang kita lakukan.",
+                "alasan": "Masukan menekan saklar, proses listrik mengalir, luaran lampu menyala."
+              },
+              {
+                "id": "p2-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kejadian bermain puzzle dari masukan sampai luaran.",
+                "butir": [
+                  "Mengambil kepingan dari kotak",
+                  "Menyusun kepingan",
+                  "Puzzle bergambar kucing jadi"
+                ],
+                "petunjuk": "Kepingan disiapkan dulu.",
+                "alasan": "Masukan kepingan, proses menyusun, luaran gambar yang utuh."
+              },
+              {
+                "id": "p2-e3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kejadian menanam bunga dari masukan sampai luaran.",
+                "butir": [
+                  "Memasukkan biji ke pot",
+                  "Menyiram tanaman",
+                  "Bunga tumbuh dan mekar"
+                ],
+                "petunjuk": "Biji harus ditanam dulu.",
+                "alasan": "Masukan biji, proses menyiram dan merawat, luaran bunga mekar."
+              },
+              {
+                "id": "p2-e4",
+                "jenis": "urutkan",
+                "tanya": "Urutkan alur kerja komputer saat mengetik.",
+                "butir": [
+                  "Menekan huruf di papan ketik",
+                  "Aplikasi memproses ketikan di CPU",
+                  "Teks muncul di layar"
+                ],
+                "petunjuk": "Masukan, proses, lalu luaran.",
+                "alasan": "Komputer menerima masukan, memprosesnya, lalu menampilkan luaran."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: menjaga keamanan informasi pribadi (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Rahasia atau boleh dibagi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Informasi mana yang harus dijaga kerahasiaannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Hobi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Makanan favorit"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kata sandi"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Warna kesukaan"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Informasi ini seperti kunci rumahmu.",
+                "alasan": "Jika orang lain tahu kata sandimu, mereka bisa masuk ke akunmu."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Informasi mana yang lebih aman untuk dibagikan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Alamat rumah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Nomor telepon"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Nama lengkap"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Hobi"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Pilih yang tidak membahayakan bila orang lain tahu.",
+                "alasan": "Hobi tidak membahayakan, tetapi tetap hati-hati saat berbagi di media sosial."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa informasi pribadi harus dijaga?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Agar akun kita punya banyak teman"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Agar foto kita disukai banyak orang"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Agar tidak dipakai untuk penipuan atau pencurian identitas"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Pikirkan apa yang bisa dilakukan orang yang tidak baik.",
+                "alasan": "Orang tidak bertanggung jawab bisa berpura-pura menjadi kita dan menipu orang lain."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kebocoran dari satu foto",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Fotomu memperlihatkan seragam dengan nama sekolah dan depan rumahmu. Apa risikonya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Fotomu menjadi lebih terang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Orang asing tahu sekolah dan letak rumahmu"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak ada risiko apa pun"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat pesan dari orang tak dikenal tentang SD Taman.",
+                "alasan": "Satu foto bisa membocorkan banyak informasi pribadi tanpa kita sadari."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Informasi tentang dirimu menyebar tanpa izinmu. Ini disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "janji digital"
+                  },
+                  {
+                    "id": "b",
+                    "label": "sistem operasi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "kebocoran informasi pribadi"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Informasinya keluar tanpa kita kehendaki.",
+                "alasan": "Kebocoran informasi pribadi terjadi saat data kita menyebar tanpa izin."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Kata sandi dan situs aman",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kata sandi mana yang paling kuat?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "M4kin5erU"
+                  },
+                  {
+                    "id": "b",
+                    "label": "andi1234"
+                  },
+                  {
+                    "id": "c",
+                    "label": "password"
+                  },
+                  {
+                    "id": "d",
+                    "label": "sayasukaikan"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Cari campuran huruf besar, kecil, dan angka.",
+                "alasan": "Kata sandi kuat sulit ditebak karena campurannya dan bukan kata biasa."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Situs yang aman biasanya ditandai dengan ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "alamat https dan gambar gembok terkunci"
+                  },
+                  {
+                    "id": "b",
+                    "label": "banyak iklan hadiah gratis"
+                  },
+                  {
+                    "id": "c",
+                    "label": "tulisan berwarna merah"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Lihat bagian alamat situs.",
+                "alasan": "Gembok terkunci seperti pengaman pintu rumah."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kata sandi \"123456\" termasuk aman. Tepatkah pernyataan ini?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kata sandi pola angka berurutan mudah ditebak.",
+                "alasan": "Kata sandi yang mudah ditebak tidak aman."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Respon yang aman",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Orang yang tidak kamu kenal meminta nomor teleponmu di media sosial. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak memberikannya dan memberi tahu orang tua"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Memberikan nomor karena ingin berteman"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Memberikan nomor teman saja"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Jangan beri informasi pribadi ke orang asing.",
+                "alasan": "Nomor telepon adalah informasi pribadi. Orang tua bisa membantumu."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Kuis di media sosial meminta alamat rumah dan tanggal lahir. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mengisi agar bisa ikut kuis"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak mengisinya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mengisi alamat teman"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Kuis seru tidak perlu alamat rumahmu.",
+                "alasan": "Alamat dan tanggal lahir adalah informasi pribadi yang harus dijaga."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Pesan dari nomor tak dikenal berisi tautan hadiah gratis. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Langsung mengklik tautannya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Membagikan tautan ke teman"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak mengklik dan bertanya kepada orang dewasa"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Tautan mencurigakan bisa berisi virus.",
+                "alasan": "Tautan seperti itu bisa merusak atau mencuri data pribadimu."
+              },
+              {
+                "id": "p3-d4",
+                "jenis": "pilihan",
+                "tanya": "Seseorang di media sosial menanyakan kata sandimu. Apa yang sebaiknya kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Berhenti berkomunikasi dengan orang itu"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Memberikan kata sandi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mengganti kata sandi menjadi 123456"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kata sandi tidak boleh diberikan kepada siapa pun.",
+                "alasan": "Pernyataan ini benar di Uji Kompetensi: segera berhenti berkomunikasi."
+              }
+            ]
+          },
+          {
+            "id": "p3-e",
+            "ringkas": "Kebiasaan aman di internet",
+            "varian": [
+              {
+                "id": "p3-e1",
+                "jenis": "pilihan",
+                "tanya": "Membagikan lokasi rumah langsung di media sosial agar teman tahu. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Siapa saja bisa melihat media sosial.",
+                "alasan": "Lokasi rumah adalah informasi pribadi yang tidak boleh disebar."
+              },
+              {
+                "id": "p3-e2",
+                "jenis": "pilihan",
+                "tanya": "Meminta izin orang tua atau guru sebelum mengunduh aplikasi atau gim baru. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Orang dewasa bisa membantu memeriksa keamanannya.",
+                "alasan": "Meminta izin dulu adalah kebiasaan aman."
+              },
+              {
+                "id": "p3-e3",
+                "jenis": "pilihan",
+                "tanya": "Tidak masalah membagikan informasi apa pun secara daring. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat ada informasi rahasia dan ada yang boleh dibagi.",
+                "alasan": "Tidak semua informasi boleh dibagikan kepada sembarang orang."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Teknologi analog bekerja manual, teknologi digital memakai alat elektronik dan sering lebih cepat.",
+    "Perangkat keras bisa disentuh, perangkat lunak adalah program yang memberi perintah. Keduanya harus bekerja sama.",
+    "Komputer bekerja dengan alur masukan, proses, dan luaran.",
+    "Nama lengkap, alamat, nomor telepon, dan kata sandi adalah informasi pribadi yang harus dijaga.",
+    "Periksa keamanan situs, buat kata sandi kuat, jangan klik tautan mencurigakan, dan tanya orang dewasa bila ragu."
+  ],
+  "ideGame": "Petualangan Kode Rahasia (Pengayaan BS hlm. 90-91): peta kotak dengan titik START dan FINISH. Anak berperan sebagai perangkat keras yang memilih kartu perintah, perangkat lunak yang menerjemahkan, dan sprite yang bergerak. Rintangan bisa ditambah."
+}

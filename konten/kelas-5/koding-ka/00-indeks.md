@@ -11,7 +11,7 @@ Mapel ini baru dan dimulai di kelas 5; tidak ada bab prasyarat dari kelas sebelu
 | No | Bab | Folder | Prasyarat | Status |
 |----|-----|--------|-----------|--------|
 | 1 | Berpikir Komputasional: Menemukan Solusi | `bab-01-berpikir-komputasional-menemukan-solusi/` | – | review-guru |
-| 2 | Mengenal Teknologi Digital: Canggih, Seru, tetapi Harus Bijak! | – | kka-5-1 | mentah |
+| 2 | Mengenal Teknologi Digital: Canggih, Seru, tetapi Harus Bijak! | `bab-02-mengenal-teknologi-digital/` | kka-5-1 | review-guru |
 | 3 | Kecerdasan Artifisial: Teman Baru di Dunia Digital | – | kka-5-1, kka-5-2 | mentah |
 | 4 | Belajar Bersama Kecerdasan Artifisial: Si Cerdas yang Terus Belajar | – | kka-5-3 | mentah |
 

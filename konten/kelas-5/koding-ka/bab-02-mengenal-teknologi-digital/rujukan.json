@@ -1,0 +1,651 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "kka-5-2",
+  "fase": "C",
+  "elemen": [
+    "Literasi Digital"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "kka-5-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Koding dan Kecerdasan Artifisial untuk SD/MI Kelas V",
+      "penulis": "Cahaya Arifin, Fedora, Muhammad Muslim Machbub Sulthony",
+      "tahun": 2025,
+      "isbn": "978-634-00-2041-0 (jil.1 PDF)",
+      "file": "sumber/kelas-5/koding-ka/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Koding dan Kecerdasan Artifisial untuk SD/MI Kelas V",
+      "penulis": "Cahaya Arifin, Fedora, Muhammad Muslim Machbub Sulthony",
+      "tahun": 2025,
+      "isbn": "978-634-00-2037-3 (jil.1 PDF)",
+      "file": "sumber/kelas-5/koding-ka/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Memahami konsep dasar, manfaat, dan dampak teknologi digital, memahami sistem komputer tingkat pra dasar, menerapkan pengamanan informasi pribadi dalam komunikasi daring, memanfaatkan internet, dan memproduksi serta mendiseminasi konten digital dalam bentuk teks dan gambar.",
+      "elemen": "Literasi Digital",
+      "halaman": {
+        "bukuGuru": [
+          "8"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Memahami konsep dasar teknologi digital.",
+      "halaman": {
+        "bukuGuru": [
+          "74"
+        ]
+      }
+    },
+    {
+      "teks": "Memahami perangkat keras dan perangkat lunak komputer.",
+      "halaman": {
+        "bukuGuru": [
+          "74"
+        ]
+      }
+    },
+    {
+      "teks": "Memahami keamanan informasi pribadi.",
+      "halaman": {
+        "bukuGuru": [
+          "74"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Teknologi Digital",
+      "pembagian": "buku",
+      "materiId": [
+        "analog-dan-digital",
+        "manfaat-teknologi-digital"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "86-91"
+        ],
+        "bukuSiswa": [
+          "57-62"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Perangkat Keras dan Perangkat Lunak Komputer",
+      "pembagian": "buku",
+      "materiId": [
+        "perangkat-keras",
+        "perangkat-lunak",
+        "masukan-proses-luaran"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "92-99"
+        ],
+        "bukuSiswa": [
+          "63-75"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Keamanan Informasi Pribadi",
+      "pembagian": "buku",
+      "materiId": [
+        "informasi-pribadi",
+        "menjaga-keamanan",
+        "janji-digital"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "100-106"
+        ],
+        "bukuSiswa": [
+          "76-85"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "57-58"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "catatan": "Tabel jenis kegiatan analog dan digital.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "56-59"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "112"
+        ],
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 1.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "57"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 3 (perbedaan kecepatan).",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "usulan",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "109"
+        ],
+        "bukuSiswa": [
+          "60"
+        ]
+      },
+      "catatan": "Aktivitas 2; contoh jawaban BG.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "109"
+        ],
+        "bukuSiswa": [
+          "60"
+        ]
+      },
+      "catatan": "Aktivitas 2; contoh jawaban BG.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "65"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "63-64"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Uji Pemahaman no. 2; kunci BG hlm. 110.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Uji Pemahaman no. 2; kunci BG hlm. 110.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "110-111"
+        ],
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Uji Pemahaman no. 2; kunci BG hlm. 110-111.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "110-111"
+        ],
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Uji Pemahaman no. 2; kunci BG hlm. 110-111.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "70-71"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "71"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "71"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d4",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "112"
+        ],
+        "bukuSiswa": [
+          "73-74"
+        ]
+      },
+      "catatan": "Ayo, Renungkan dan Aktivitas 7 no. 1.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "111"
+        ],
+        "bukuSiswa": [
+          "70"
+        ]
+      },
+      "catatan": "Aktivitas 5 baris 1 (kunci 3-1-2).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "111"
+        ],
+        "bukuSiswa": [
+          "70"
+        ]
+      },
+      "catatan": "Aktivitas 5 baris 2 (kunci 3-2-1).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "111"
+        ],
+        "bukuSiswa": [
+          "70"
+        ]
+      },
+      "catatan": "Aktivitas 5 baris 3 (kunci 2-1-3).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "72"
+        ]
+      },
+      "catatan": "Contoh tabel Aktivitas 6.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "halaman": {
+        "bukuSiswa": [
+          "76"
+        ]
+      },
+      "catatan": "Ayo, Mengamati: tebak informasi aman dan rahasia.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "halaman": {
+        "bukuSiswa": [
+          "76"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "76"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "77-78"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "78"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "halaman": {
+        "bukuSiswa": [
+          "80"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 3 (Salah).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "82"
+        ]
+      },
+      "catatan": "Aktivitas 8 skenario 1.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "82"
+        ]
+      },
+      "catatan": "Aktivitas 8 skenario 2.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "80",
+          "83"
+        ]
+      },
+      "catatan": "Aktivitas 8 skenario 5.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 2 (Benar).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-e1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 4 (Salah).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-e2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 5 (Benar).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-e3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 1 (Salah).",
+      "subbab": "C"
+    }
+  ],
+  "alatBantu": [
+    "alat-kartu-perintah",
+    "alat-pipa-masukan-luaran",
+    "alat-pemilah-kartu"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-C dari buku. A dipecah 2 bagian, B 3 bagian, C 3 bagian. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun dari aktivitas buku (tabel analog-digital, berburu teknologi, tubuh dan otak, Aktivitas 5, tip keamanan, Petualangan Kode Rahasia)."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal esai dan skenario terbuka diubah menjadi pilihan dengan satu respons aman; soal benar/salah ditulis Tepat/Tidak tepat."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diturunkan dari Tindak Lanjut BG hlm. 114-117 (pengayaan dan pengenalan ulang materi)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi buku."
+    }
+  ],
+  "catatanReview": [
+    "Elemen dari Tabel 3 BG hlm. 9: TP bab ini masuk elemen Literasi Digital. CP Literasi Digital ditulis persis Tabel 2 BG hlm. 8; CP itu juga memuat internet dan konten digital yang baru diajarkan di kelas VI (ATP hlm. 11).",
+    "Prasyarat kka-5-1 disimpulkan penyusun; Buku Guru hlm. 76 tidak menyebut bab sebelumnya.",
+    "Saran periode BG hlm. 76 tertulis '... adalah JP' tanpa angka (kesalahan buku); jumlah JP bab 2 tidak diketahui.",
+    "Aktivitas 5 (gambar) dibaca dari BS hlm. 70 dan kunci BG hlm. 111 (1. 3-1-2, 2. 3-2-1, 3. 2-1-3). Isi gambar ditafsirkan penyusun: saklar dan lampu, kepingan puzzle, biji dan bunga. Mohon dicek.",
+    "BS menyebut merek aplikasi (Microsoft Word, Google Docs, Windows, Android, WhatsApp, YouTube, Canva, Minecraft, Roblox). Di app ditulis jenis aplikasinya tanpa merek; Windows dan Android disebut di materi karena buku memakainya sebagai contoh sistem operasi.",
+    "Kata sandi contoh 'S!ap4M4kan', 'M4kin5erU', 'bLjr@yuk2024' dari BS hlm. 80 memuat simbol yang bisa sulit dibaca anak; varian p3-c1 memakai 'M4kin5erU'.",
+    "Kunci Uji Kompetensi B menyebut aplikasi Canva, padahal soal BS hlm. 86 tidak menyebut aplikasi. Kunci Uji Kompetensi C (BG hlm. 113): 1 Salah, 2 Benar, 3 Salah, 4 Salah, 5 Benar; dipakai di p3-c3, p3-d4, p3-e.",
+    "BS hlm. 96 meminta melengkapi K-W-L 'lihat tabel pada Aktivitas 2', padahal tabel K-W-L ada di Aktivitas 1 (kesalahan buku).",
+    "Skenario Aktivitas 8 tidak punya kunci di BG; respons aman di p3-d diturunkan dari tip keamanan BS hlm. 79-80."
+  ]
+}
