@@ -13,3 +13,4 @@ Urutan mengikuti buku (8 bab). Buku kelas 4 tidak memakai subbab A, B, C: isinya
 | 3 | Lihat Sekitar | `bin-4-3` | `bab-03-lihat-sekitar/` | 47-68 / 97-122 | `bin-4-2`, `bin-3-2` | review-guru |
 | 4 | Meliuk dan Menerjang | `bin-4-4` | `bab-04-meliuk-dan-menerjang/` | 69-96 / 123-150 | `bin-3-1`, `bin-4-3` | review-guru |
 | 5 | Bertukar dan Membayar | `bin-4-5` | `bab-05-bertukar-dan-membayar/` | 97-124 / 151-176 | `bin-4-4` | review-guru |
+| 6 | Satu Titik | `bin-4-6` | `bab-06-satu-titik/` | 125-150 / 177-202 | `bin-4-4` | review-guru |
