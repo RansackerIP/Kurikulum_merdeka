@@ -141,3 +141,4 @@ Status:
 | 3 | pendidikan-agama-islam | 5 | Aku Suka Belajar Sejarah Islam | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-05-aku-suka-belajar-sejarah-islam/ |
 | 3 | pendidikan-agama-islam | 6 | Senangnya Belajar Hadis | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-06-senangnya-belajar-hadis/ |
 | 3 | pendidikan-agama-islam | 7 | Ayo Beriman Kepada Kitab-Kitab Allah Swt. | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-07-ayo-beriman-kepada-kitab-kitab-allah/ |
+| 3 | pendidikan-agama-islam | 8 | Aku Senang Berkalimah Ṭayyibah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-08-aku-senang-berkalimah-tayyibah/ |
