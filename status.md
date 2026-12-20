@@ -139,3 +139,4 @@ Status:
 | 4 | bahasa-inggris | 4 | Cici cooks in the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-04-cici-cooks-in-the-kitchen/ |
 | 4 | bahasa-inggris | 5 | Where is my pencil? | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-05-where-is-my-pencil/ |
 | 4 | bahasa-inggris | 6 | The stove is in the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-06-the-stove-is-in-the-kitchen/ |
+| 4 | bahasa-inggris | 7 | I can make fried egg in the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-07-i-can-make-fried-egg-in-the-kitchen/ |
