@@ -139,3 +139,4 @@ Status:
 | 5 | kepercayaan | 4 | Bakti pada Negeri | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-04-bakti-pada-negeri/` |
 | 5 | kepercayaan | 5 | Menelusuri Karunia Tuhan | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-05-menelusuri-karunia-tuhan/` |
 | 5 | kepercayaan | 6 | Keagungan Tuhan Yang Maha Esa | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-06-keagungan-tuhan-yang-maha-esa/` |
+| 5 | kepercayaan | 7 | Alam Karunia Sang Pencipta | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-07-alam-karunia-sang-pencipta/` |

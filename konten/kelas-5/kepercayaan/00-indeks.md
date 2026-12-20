@@ -18,3 +18,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa tidak dik
 | 4 | Bakti pada Negeri | `kepercayaan-5-4` | `bab-04-bakti-pada-negeri/` | 57-74 / 69-86 | `kepercayaan-5-3`, `kepercayaan-4-6` | review-guru |
 | 5 | Menelusuri Karunia Tuhan | `kepercayaan-5-5` | `bab-05-menelusuri-karunia-tuhan/` | 75-90 / 87-104 | `kepercayaan-5-1`, `kepercayaan-4-4` | review-guru |
 | 6 | Keagungan Tuhan Yang Maha Esa | `kepercayaan-5-6` | `bab-06-keagungan-tuhan-yang-maha-esa/` | 91-106 / 105-122 | `kepercayaan-5-5`, `kepercayaan-4-3` | review-guru |
+| 7 | Alam Karunia Sang Pencipta | `kepercayaan-5-7` | `bab-07-alam-karunia-sang-pencipta/` | 107-120 / 123-140 | `kepercayaan-5-6`, `kepercayaan-4-7` | review-guru |
