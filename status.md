@@ -142,3 +142,4 @@ Status:
 | 1 | pendidikan-agama-buddha | 6 | Kita adalah Saudara | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-06-kita-adalah-saudara/ |
 | 1 | pendidikan-agama-buddha | 7 | Bersikap Sopan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-07-bersikap-sopan/ |
 | 1 | pendidikan-agama-buddha | 8 | Bersikap Disiplin | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-08-bersikap-disiplin/ |
+| 1 | pendidikan-agama-buddha | 9 | Pandai Berteman | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-09-pandai-berteman/ |
