@@ -1,0 +1,728 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-1-3",
+    "kelas": 1,
+    "mapel": "big",
+    "nomor": 3,
+    "judul": "My name is Joshua",
+    "konsep": "menyebut nama sendiri dengan My name is dan nama teman dengan Your name is",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu menyebutkan nama mereka dan nama temannya dengan menggunakan kata my dan your.",
+      "Children are able to say their names using my and your.",
+      "Children are able to ask their friend’s names."
+    ],
+    "sumber": "My Next Words Grade I, Teacher's Book (2021) hlm. 17-21; Student's Book hlm. 29-34",
+    "catatan": "Unit 3 buku My Next Words. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi; guru Miss Rahma (Bu Rahma), Miss Nina, Mr. Togar (Pak Togar). Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "my name",
+      "arti": "namaku"
+    },
+    {
+      "kata": "your name",
+      "arti": "namamu"
+    },
+    {
+      "kata": "My name is ...",
+      "arti": "Namaku ..."
+    },
+    {
+      "kata": "Your name is ...",
+      "arti": "Namamu ..."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "my-your-tertukar",
+      "anggapan": "My name is dipakai untuk menyebut nama teman.",
+      "pelurusan": "My untuk diri sendiri. Untuk teman, pakai Your name is."
+    }
+  ],
+  "materi": [
+    {
+      "id": "my-name-is",
+      "judul": "My name is Joshua",
+      "penjelasan": [
+        "Lihat anak ini. Ia memegang papan nama.",
+        "Ia bilang: Hello, my name is Joshua.",
+        "My name is artinya namaku.",
+        "Sama seperti I am Joshua.",
+        "Sekarang sebut namamu: My name is, lalu namamu."
+      ],
+      "contoh": [
+        "My name is Joshua.",
+        "My name is Cici."
+      ],
+      "ideInteraksi": "Joshua menyapa dan bertanya What is your name? Anak menekan tombol rekam dan menjawab My name is lalu namanya.",
+      "gambar": [
+        "Joshua berambut keriting memegang papan bertuliskan My name is Joshua."
+      ]
+    },
+    {
+      "id": "my-dan-your",
+      "judul": "My dan your",
+      "penjelasan": [
+        "My untuk milikku.",
+        "Your untuk milikmu.",
+        "Made bilang: My name is Made.",
+        "Lalu Made bilang ke Joshua: Your name is Joshua.",
+        "My name untuk namaku. Your name untuk namamu."
+      ],
+      "contoh": [
+        "My name is Made. Your name is Joshua.",
+        "Your name is Made."
+      ],
+      "ideInteraksi": "Anak mengetuk ikon aku atau ikon kamu. Kak Tata membacakan My name is atau Your name is sesuai pilihan.",
+      "gambar": [
+        "Made dan Joshua duduk sebangku, gelembung My name is Made. Your name is Joshua."
+      ]
+    },
+    {
+      "id": "tulis-dan-survei",
+      "judul": "Tulis namamu dan tanya temanmu",
+      "penjelasan": [
+        "Tulis namamu di kotak: My name is, lalu namamu.",
+        "Lalu datangi lima teman.",
+        "Bilang: My name is, lalu namamu.",
+        "Lalu sebut nama temanmu: Your name is, lalu namanya.",
+        "Tulis nama temanmu di tabel."
+      ],
+      "contoh": [
+        "My name is Joshua.",
+        "Your name is Aisyah."
+      ],
+      "ideInteraksi": "Tabel survei: anak mengetuk lima tokoh. Tiap tokoh menyebut namanya, anak memilih kartu nama yang cocok ke kolom Your name is.",
+      "gambar": [
+        "Kotak tulisan My name is ____.",
+        "Tabel survei No. 1-5 dengan kolom Your name is ..."
+      ]
+    },
+    {
+      "id": "permainan-dadu",
+      "judul": "Permainan dadu nama",
+      "penjelasan": [
+        "Ayo main dadu bersama teman.",
+        "Lempar dadu, lalu jalankan pionmu.",
+        "Berhenti di My name is? Sebut namamu.",
+        "Berhenti di Your name is? Sebut nama temanmu.",
+        "Berhenti di gambar pagi? Bilang Good morning.",
+        "Yang sampai Finish lebih dulu, menang."
+      ],
+      "contoh": [
+        "Hello, how are you?",
+        "What is your name?"
+      ],
+      "ideInteraksi": "Papan permainan 16 petak. Anak mengetuk dadu, pion berjalan, lalu anak menjawab perintah di petak itu.",
+      "gambar": [
+        "Papan permainan berliku dari Start sampai Finish dengan petak gambar dan kalimat."
+      ]
+    }
+  ],
+  "ideGame": "Papan dadu nama: pion berjalan di 16 petak. Di petak kalimat anak memilih ucapan yang tepat; di petak gambar waktu anak memilih sapaan bab 1.",
+  "latihan": {
+    "saran": {
+      "baik": "Main tebak nama di rumah: anak berkata My name is, lalu Your name is sambil menunjuk anggota keluarga.",
+      "belum-konsisten": "Tempel kertas bertuliskan My name is dan nama anak di pintu kamarnya. Baca bersama setiap hari.",
+      "perlu-didampingi": "Ucapkan My name is pelan-pelan bersama anak sambil menunjuk dada. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Memakai My name is dan Your name is",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menyebut nama sendiri",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Joshua menyebut namanya. Kalimat mana yang tepat?",
+                "gambar": "Joshua memegang papan nama sambil tersenyum.",
+                "pilihan": [
+                  {
+                    "id": "my-name-is-joshua",
+                    "label": "My name is Joshua."
+                  },
+                  {
+                    "id": "your-name-is-joshua",
+                    "label": "Your name is Joshua."
+                  },
+                  {
+                    "id": "what-is-your-name",
+                    "label": "What is your name?"
+                  }
+                ],
+                "kunci": "my-name-is-joshua",
+                "petunjuk": "Joshua bicara tentang namanya sendiri.",
+                "alasan": "Untuk nama sendiri, kita bilang My name is."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Made menyebut namanya. Kalimat mana yang tepat?",
+                "gambar": "Made menunjuk dadanya sendiri.",
+                "pilihan": [
+                  {
+                    "id": "you-are-made",
+                    "label": "You are Made."
+                  },
+                  {
+                    "id": "my-name-is-made",
+                    "label": "My name is Made."
+                  },
+                  {
+                    "id": "your-name-is-made",
+                    "label": "Your name is Made."
+                  }
+                ],
+                "kunci": "my-name-is-made",
+                "petunjuk": "Made bicara tentang namanya sendiri.",
+                "alasan": "Untuk nama sendiri, kita bilang My name is."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Cici menyebut namanya. Kalimat mana yang tepat?",
+                "gambar": "Cici menunjuk dadanya sendiri.",
+                "pilihan": [
+                  {
+                    "id": "hello-cici",
+                    "label": "Hello, Cici."
+                  },
+                  {
+                    "id": "my-name-is-cici",
+                    "label": "My name is Cici."
+                  },
+                  {
+                    "id": "your-name-is-cici",
+                    "label": "Your name is Cici."
+                  }
+                ],
+                "kunci": "my-name-is-cici",
+                "petunjuk": "Cici bicara tentang namanya sendiri.",
+                "alasan": "Untuk nama sendiri, kita bilang My name is."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menyebut nama teman",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Made menunjuk Joshua. Apa kata Made?",
+                "gambar": "Made dan Joshua duduk sebangku. Made menunjuk Joshua.",
+                "pilihan": [
+                  {
+                    "id": "i-am-joshua",
+                    "label": "I am Joshua."
+                  },
+                  {
+                    "id": "your-name-is-joshua",
+                    "label": "Your name is Joshua."
+                  },
+                  {
+                    "id": "my-name-is-joshua",
+                    "label": "My name is Joshua."
+                  }
+                ],
+                "kunci": "your-name-is-joshua",
+                "petunjuk": "Made bicara tentang nama temannya.",
+                "alasan": "Untuk nama teman, kita bilang Your name is."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Joshua menunjuk Made. Apa kata Joshua?",
+                "gambar": "Joshua melambai dan menunjuk Made.",
+                "pilihan": [
+                  {
+                    "id": "my-name-is-made",
+                    "label": "My name is Made."
+                  },
+                  {
+                    "id": "i-am-made",
+                    "label": "I am Made."
+                  },
+                  {
+                    "id": "your-name-is-made",
+                    "label": "Your name is Made."
+                  }
+                ],
+                "kunci": "your-name-is-made",
+                "petunjuk": "Joshua bicara tentang nama temannya.",
+                "alasan": "Untuk nama teman, kita bilang Your name is."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Cici menunjuk Aisyah. Apa kata Cici?",
+                "gambar": "Cici menunjuk Aisyah sambil tersenyum.",
+                "pilihan": [
+                  {
+                    "id": "your-name-is-aisyah",
+                    "label": "Your name is Aisyah."
+                  },
+                  {
+                    "id": "my-name-is-aisyah",
+                    "label": "My name is Aisyah."
+                  },
+                  {
+                    "id": "i-am-aisyah",
+                    "label": "I am Aisyah."
+                  }
+                ],
+                "kunci": "your-name-is-aisyah",
+                "petunjuk": "Cici bicara tentang nama temannya.",
+                "alasan": "Untuk nama teman, kita bilang Your name is."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menjawab What is your name",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Joshua bertanya, What is your name? Apa jawaban Cici?",
+                "gambar": "Joshua bertanya kepada Cici.",
+                "pilihan": [
+                  {
+                    "id": "your-name-is-cici",
+                    "label": "Your name is Cici."
+                  },
+                  {
+                    "id": "good-morning",
+                    "label": "Good morning."
+                  },
+                  {
+                    "id": "my-name-is-cici",
+                    "label": "My name is Cici."
+                  }
+                ],
+                "kunci": "my-name-is-cici",
+                "petunjuk": "Cici menyebut namanya sendiri.",
+                "alasan": "Jawaban yang tepat: My name is Cici."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bu guru bertanya, What is your name? Apa jawaban Made?",
+                "gambar": "Guru perempuan bertanya kepada Made di kelas.",
+                "pilihan": [
+                  {
+                    "id": "my-name-is-made",
+                    "label": "My name is Made."
+                  },
+                  {
+                    "id": "your-name-is-made",
+                    "label": "Your name is Made."
+                  },
+                  {
+                    "id": "i-am-fine",
+                    "label": "I am fine."
+                  }
+                ],
+                "kunci": "my-name-is-made",
+                "petunjuk": "Made menyebut namanya sendiri.",
+                "alasan": "Jawaban yang tepat: My name is Made."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Made bertanya, What is your name? Apa jawaban Aisyah?",
+                "gambar": "Made bertanya kepada Aisyah di halaman sekolah.",
+                "pilihan": [
+                  {
+                    "id": "your-name-is-aisyah",
+                    "label": "Your name is Aisyah."
+                  },
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye."
+                  },
+                  {
+                    "id": "my-name-is-aisyah",
+                    "label": "My name is Aisyah."
+                  }
+                ],
+                "kunci": "my-name-is-aisyah",
+                "petunjuk": "Aisyah menyebut namanya sendiri.",
+                "alasan": "Jawaban yang tepat: My name is Aisyah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Melengkapi kalimat dan memahami percakapan nama",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Melengkapi my atau your",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Made bilang: ___ name is Made.",
+                "kutipan": "___ name is Made.",
+                "pilihan": [
+                  {
+                    "id": "i",
+                    "label": "I"
+                  },
+                  {
+                    "id": "my",
+                    "label": "My"
+                  },
+                  {
+                    "id": "your",
+                    "label": "Your"
+                  }
+                ],
+                "kunci": "my",
+                "petunjuk": "Made bicara tentang dirinya.",
+                "alasan": "Kalimatnya: My name is Made."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Made bilang ke Joshua: ___ name is Joshua.",
+                "kutipan": "___ name is Joshua.",
+                "pilihan": [
+                  {
+                    "id": "my",
+                    "label": "My"
+                  },
+                  {
+                    "id": "i",
+                    "label": "I"
+                  },
+                  {
+                    "id": "your",
+                    "label": "Your"
+                  }
+                ],
+                "kunci": "your",
+                "petunjuk": "Made bicara tentang Joshua.",
+                "alasan": "Kalimatnya: Your name is Joshua."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? My name ___ Cici.",
+                "kutipan": "My name ___ Cici.",
+                "pilihan": [
+                  {
+                    "id": "are",
+                    "label": "are"
+                  },
+                  {
+                    "id": "is",
+                    "label": "is"
+                  },
+                  {
+                    "id": "am",
+                    "label": "am"
+                  }
+                ],
+                "kunci": "is",
+                "petunjuk": "Name berpasangan dengan is.",
+                "alasan": "Kalimatnya: My name is Cici."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Memahami percakapan nama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Siapa nama teman Made?",
+                "cerita": "Made bilang: My name is Made. Your name is Joshua.",
+                "pilihan": [
+                  {
+                    "id": "made",
+                    "label": "Made"
+                  },
+                  {
+                    "id": "cici",
+                    "label": "Cici"
+                  },
+                  {
+                    "id": "joshua",
+                    "label": "Joshua"
+                  }
+                ],
+                "kunci": "joshua",
+                "petunjuk": "Dengar kalimat kedua.",
+                "alasan": "Made bilang Your name is Joshua. Jadi, temannya Joshua."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang bicara?",
+                "cerita": "Hi, my name is Joshua. Your name is Aisyah.",
+                "pilihan": [
+                  {
+                    "id": "joshua",
+                    "label": "Joshua"
+                  },
+                  {
+                    "id": "aisyah",
+                    "label": "Aisyah"
+                  },
+                  {
+                    "id": "kimi",
+                    "label": "Kimi"
+                  }
+                ],
+                "kunci": "joshua",
+                "petunjuk": "Dengar kalimat My name is.",
+                "alasan": "Ia bilang My name is Joshua. Jadi, yang bicara Joshua."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Siapa nama teman Joshua?",
+                "cerita": "Joshua melambai. Ia bilang: Your name is Made.",
+                "pilihan": [
+                  {
+                    "id": "cici",
+                    "label": "Cici"
+                  },
+                  {
+                    "id": "made",
+                    "label": "Made"
+                  },
+                  {
+                    "id": "joshua",
+                    "label": "Joshua"
+                  }
+                ],
+                "kunci": "made",
+                "petunjuk": "Dengar kalimat Your name is.",
+                "alasan": "Joshua bilang Your name is Made. Jadi, temannya Made."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Petak papan permainan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Pionmu berhenti di petak ini. Apa ucapanmu?",
+                "gambar": "Petak papan permainan: jalan dan taman dengan matahari terbit.",
+                "pilihan": [
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye"
+                  },
+                  {
+                    "id": "good-morning",
+                    "label": "Good morning"
+                  },
+                  {
+                    "id": "good-evening",
+                    "label": "Good evening"
+                  }
+                ],
+                "kunci": "good-morning",
+                "petunjuk": "Lihat mataharinya. Baru terbit.",
+                "alasan": "Gambarnya pagi hari. Jadi, Good morning."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Pionmu berhenti di petak Hello, how are you? Apa jawabanmu?",
+                "kutipan": "Hello, how are you?",
+                "pilihan": [
+                  {
+                    "id": "my-name-is-fine",
+                    "label": "My name is fine."
+                  },
+                  {
+                    "id": "goodbye",
+                    "label": "Goodbye."
+                  },
+                  {
+                    "id": "i-am-fine",
+                    "label": "I am fine."
+                  }
+                ],
+                "kunci": "i-am-fine",
+                "petunjuk": "How are you menanyakan kabar.",
+                "alasan": "How are you dijawab I am fine."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Pionmu berhenti di petak What is your name? Apa jawabanmu?",
+                "kutipan": "What is your name?",
+                "gambar": "Petak papan permainan bertuliskan What is your name? Kamu bermain sebagai Cici.",
+                "pilihan": [
+                  {
+                    "id": "your-name-is-cici",
+                    "label": "Your name is Cici."
+                  },
+                  {
+                    "id": "i-am-fine",
+                    "label": "I am fine."
+                  },
+                  {
+                    "id": "my-name-is-cici",
+                    "label": "My name is Cici."
+                  }
+                ],
+                "kunci": "my-name-is-cici",
+                "petunjuk": "Sebut namamu sendiri.",
+                "alasan": "What is your name dijawab dengan My name is."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menyusun dan menulis kalimat nama",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menyusun kalimat nama",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "My",
+                  "name",
+                  "is",
+                  "Joshua."
+                ],
+                "petunjuk": "Mulai dengan My.",
+                "alasan": "Kalimatnya: My name is Joshua."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Your",
+                  "name",
+                  "is",
+                  "Made."
+                ],
+                "petunjuk": "Mulai dengan Your.",
+                "alasan": "Kalimatnya: Your name is Made."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "What",
+                  "is",
+                  "your",
+                  "name?"
+                ],
+                "petunjuk": "Kalimat tanya diakhiri tanda tanya.",
+                "alasan": "Kalimatnya: What is your name?"
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi huruf",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? M_ name is Joshua.",
+                "kutipan": "M_ name is Joshua.",
+                "pilihan": [
+                  {
+                    "id": "y",
+                    "label": "y"
+                  },
+                  {
+                    "id": "i",
+                    "label": "i"
+                  },
+                  {
+                    "id": "e",
+                    "label": "e"
+                  }
+                ],
+                "kunci": "y",
+                "petunjuk": "My ditulis M dan y.",
+                "alasan": "My ditulis M, y."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? Yo_r name is Made.",
+                "kutipan": "Yo_r name is Made.",
+                "pilihan": [
+                  {
+                    "id": "u",
+                    "label": "u"
+                  },
+                  {
+                    "id": "o",
+                    "label": "o"
+                  },
+                  {
+                    "id": "a",
+                    "label": "a"
+                  }
+                ],
+                "kunci": "u",
+                "petunjuk": "Your ditulis Y, o, u, r.",
+                "alasan": "Your ditulis Y, o, u, r."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? My na_e is Cici.",
+                "kutipan": "My na_e is Cici.",
+                "pilihan": [
+                  {
+                    "id": "m",
+                    "label": "m"
+                  },
+                  {
+                    "id": "n",
+                    "label": "n"
+                  },
+                  {
+                    "id": "w",
+                    "label": "w"
+                  }
+                ],
+                "kunci": "m",
+                "petunjuk": "Name ditulis n, a, m, e.",
+                "alasan": "Name ditulis n, a, m, e."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Untuk namaku, kita bilang My name is.",
+    "Untuk nama teman, kita bilang Your name is.",
+    "My untuk aku. Your untuk kamu."
+  ]
+}
