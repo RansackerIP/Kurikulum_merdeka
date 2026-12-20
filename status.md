@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-katolik | 1 | Aku Dipanggil untuk Berkembang | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-01-aku-dipanggil-untuk-berkembang/ |
 | 4 | pendidikan-agama-katolik | 2 | Allah Membimbing Umat Israel | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-02-allah-membimbing-umat-israel/ |
+| 4 | pendidikan-agama-katolik | 3 | Yesus Kristus Wujud Kehadiran Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-03-yesus-kristus-wujud-kehadiran-allah/ |
