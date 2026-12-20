@@ -16,5 +16,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 4 | Do you like swimming? | `big-3-4` | `bab-04-do-you-like-swimming/` | 45-60 / 30-39 | `big-3-2` | review-guru |
 | 5 | I like riding a bike on Sunday | `big-3-5` | `bab-05-i-like-riding-a-bike-on-sunday/` | 61-72 / 40-49 | `big-3-4` | review-guru |
 | 6 | Is it the canteen? | `big-3-6` | `bab-06-is-it-the-canteen/` | 75-89 / 50-59 | – | review-guru |
+| 7 | My class is behind the office | `big-3-7` | `bab-07-my-class-is-behind-the-office/` | 90-97 / 60-68 | `big-3-6` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.
