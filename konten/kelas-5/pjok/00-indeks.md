@@ -1,0 +1,11 @@
+# PJOK Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Siswa: Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas V, Alda Indrawan dan Febriyan Dwi Cahyono, Cetakan Pertama 2024 (`sumber/kelas-5/pjok/buku-siswa.pdf`)
+Buku Guru: Panduan Guru Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas V, Febriyan Dwi Cahyono dan Alda Indrawan, 2024 (`sumber/kelas-5/pjok/buku-guru.pdf`). Sepasang dengan Buku Siswa (5 bab, subbab sama).
+
+Urutan mengikuti buku. Subbab A, B, C, ... mengikuti buku; bagian penutup tiap bab (uji kompetensi, refleksi) diberi huruf oleh penyusun. Nomor halaman = nomor cetak (PDF Buku Siswa = cetak + 12; PDF Buku Guru = cetak + 14). CP Fase C: Panduan Guru hlm. 13-14; TP Kelas V hlm. 14-15; ATP per bab hlm. 16.
+
+| No | Bab | Id | Folder | Halaman BS | Elemen | Prasyarat | Status |
+|----|-----|----|--------|------------|--------|-----------|--------|
+| 1 | Eksplorasi Gerak | `pjok-5-1` | `bab-01-eksplorasi-gerak/` | 1-40 | Terampil Bergerak | `pjok-4-1` | review-guru |
