@@ -137,3 +137,4 @@ Status:
 | 5 | seni-rupa | 1 | Unsur dan Prinsip Seni Rupa di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-01-unsur-dan-prinsip-seni-rupa-di-sekitar-kita/` |
 | 5 | seni-rupa | 2 | Mengeksplorasi Ritme dalam Objek di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-02-mengeksplorasi-ritme-dalam-objek-di-sekitar-kita/` |
 | 5 | seni-rupa | 3 | Menggambar Objek dengan Proporsi dan Komposisi | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-03-menggambar-objek-dengan-proporsi-dan-komposisi/` |
+| 5 | seni-rupa | 4 | Mengeksplorasi Simpul dan Berkarya Makrame | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-04-mengeksplorasi-simpul-dan-berkarya-makrame/` |
