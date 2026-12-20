@@ -1,0 +1,972 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-5",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 5,
+    "judul": "Luas Daerah Bangun Datar",
+    "konsep": "luas daerah sebagai banyaknya persegi satuan yang menutupi bangun, cara menghitung luas persegi panjang, persegi, segitiga, jajargenjang, trapesium, belah ketupat, layang-layang, dan bangun gabungan, serta hubungan keliling dan luas",
+    "tujuan": [
+      "5.1 mengenali situasi soal yang melibatkan luas bangun datar;",
+      "5.2 menemukan luas berbagai bangun datar;",
+      "5.2.1 menemukan cara menghitung luas persegi panjang, persegi, segitiga (dengan pendekatan luas persegi panjang), jajargenjang (dengan pendekatan luas persegi panjang), trapesium (dengan pendekatan jajargenjang), belah ketupat (dengan pendekatan luas persegi), dan layang-layang (dengan pendekatan luas persegi panjang);",
+      "5.2.2 mendekomposisi bangun datar gabungan, lalu menemukan cara menentukan luasnya; dan",
+      "5.3 mengenali hubungan keliling dan luas daerah bangun datar."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 177-246; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 131-162.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 177, nomor 5.1-5.3 ikut ditulis karena 5.2.1 dan 5.2.2 rincian TP 5.2. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "luas daerah",
+      "arti": "Ukuran besar kecilnya daerah yang dibatasi bangun datar."
+    },
+    {
+      "kata": "satuan luas",
+      "arti": "Satu kotak persegi satuan; bila sisinya 1 cm disebut 1 cm persegi."
+    },
+    {
+      "kata": "alas",
+      "arti": "Sisi bangun yang menjadi dasar untuk mengukur tinggi."
+    },
+    {
+      "kata": "tinggi",
+      "arti": "Jarak tegak lurus dari alas ke titik atau sisi di seberangnya."
+    },
+    {
+      "kata": "diagonal",
+      "arti": "Ruas garis yang menghubungkan dua titik sudut yang berhadapan."
+    },
+    {
+      "kata": "bangun gabungan",
+      "arti": "Bangun datar yang tersusun dari beberapa bangun datar."
+    },
+    {
+      "kata": "persegi satuan",
+      "arti": "Kotak persegi kecil untuk mengukur luas, misalnya 1 cm x 1 cm atau 1 m x 1 m."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bentuk-berubah-luas-berubah",
+      "anggapan": "Bila potongan bangun dipindah, luasnya dianggap berubah.",
+      "pelurusan": "Tidak ada bagian yang hilang atau bertambah, jadi luasnya tetap."
+    },
+    {
+      "id": "setengah-petak-beda",
+      "anggapan": "Dua potongan setengah petak yang bentuknya berbeda dianggap tidak sama luas.",
+      "pelurusan": "Setengah petak tetap setengah, walaupun bentuknya berbeda. Dua setengah petak sama dengan satu petak."
+    },
+    {
+      "id": "segitiga-lupa-setengah",
+      "anggapan": "Luas segitiga dihitung alas × tinggi tanpa dibagi dua.",
+      "pelurusan": "Segitiga hanya setengah persegi panjang, jadi luasnya 1/2 × alas × tinggi."
+    },
+    {
+      "id": "alas-tinggi-terbalik",
+      "anggapan": "Alas dan tinggi sulit dikenali bila bangun terbalik atau miring.",
+      "pelurusan": "Tinggi selalu tegak lurus terhadap alas, di mana pun letak bangunnya."
+    },
+    {
+      "id": "persegi-bukan-persegi-panjang",
+      "anggapan": "Persegi dianggap bukan persegi panjang.",
+      "pelurusan": "Persegi juga persegi panjang, yaitu yang panjang dan lebarnya sama."
+    },
+    {
+      "id": "keliling-sama-luas-sama",
+      "anggapan": "Bangun dengan keliling sama dianggap luasnya sama.",
+      "pelurusan": "Keliling sama bisa menghasilkan luas berbeda. Kawat 60 cm bisa menjadi 20 x 10 (200) atau 15 x 15 (225)."
+    }
+  ],
+  "materi": [
+    {
+      "id": "konsep-luas",
+      "judul": "Apa itu luas daerah?",
+      "penjelasan": [
+        "Menutupi Alun-Alun Utara dengan pasir perlu tahu luasnya.",
+        "Makin luas lantai, makin banyak ubin yang dibutuhkan.",
+        "Lantai yang sama luas membutuhkan ubin yang sama banyak.",
+        "Luas daerah adalah ukuran besar kecilnya daerah yang dibatasi bangun datar."
+      ],
+      "contoh": [
+        "Ruangan yang paling besar membutuhkan ubin paling banyak."
+      ],
+      "ideInteraksi": "Anak menaruh ubin 1 m x 1 m pada denah rumah sampai menutup rapat; penghitung ubin bertambah.",
+      "gambar": [
+        "Alun-Alun Utara Keraton Yogyakarta dengan truk pengangkut pasir.",
+        "Denah rumah dengan ruang tamu, dua kamar tidur, dapur, dan kamar mandi."
+      ]
+    },
+    {
+      "id": "persegi-satuan",
+      "judul": "Mengukur dengan persegi satuan",
+      "penjelasan": [
+        "Satu kotak persegi satuan disebut 1 satuan luas.",
+        "Kotak 1 cm x 1 cm bernilai 1 cm persegi, ditulis 1 cm2.",
+        "Kotak 1 m x 1 m bernilai 1 m persegi, ditulis 1 m2.",
+        "Kotak yang tidak utuh bisa dipotong dan dipindah agar menjadi kotak utuh."
+      ],
+      "contoh": [
+        "Bangun E pada kertas berpetak setelah dipindah bagian-bagiannya: 9 satuan luas.",
+        "Dua setengah petak sama dengan satu petak utuh."
+      ],
+      "ideInteraksi": "Kertas berpetak: anak memotong bagian petak yang tidak utuh lalu menempelkannya ke sisi lain hingga menjadi petak utuh.",
+      "gambar": [
+        "Kertas berpetak 1 cm x 1 cm dan potongan kotak satuan."
+      ]
+    },
+    {
+      "id": "luas-persegi-panjang",
+      "judul": "Persegi panjang dan persegi",
+      "penjelasan": [
+        "Hitung kotak satuan pada persegi panjang berbaris-baris.",
+        "Ternyata luasnya sama dengan panjang × lebar.",
+        "Persegi punya panjang dan lebar yang sama, disebut sisi.",
+        "Jadi luas persegi = sisi × sisi."
+      ],
+      "contoh": [
+        "Persegi panjang 5 satuan x 2 satuan: luas 10 satuan luas.",
+        "Persegi bersisi 2 satuan: luas 4 satuan luas."
+      ],
+      "ideInteraksi": "Anak menarik sudut persegi panjang pada kertas berpetak; panjang, lebar, dan luas berubah bersama di tabel."
+    },
+    {
+      "id": "luas-segitiga",
+      "judul": "Luas segitiga",
+      "penjelasan": [
+        "Dua segitiga yang sama bisa disusun menjadi persegi panjang.",
+        "Satu segitiga juga bisa dipotong dan dipindah menjadi persegi panjang setinggi setengahnya.",
+        "Jadi luas segitiga = 1/2 × alas × tinggi.",
+        "Tinggi segitiga tegak lurus terhadap alasnya."
+      ],
+      "contoh": [
+        "Segitiga beralas 4 dan tinggi 1: luas 1/2 × 4 × 1 = 2 satuan luas."
+      ],
+      "ideInteraksi": "Segitiga dipotong pada setengah tingginya, bagian atas diputar ke samping, dan menjadi persegi panjang."
+    },
+    {
+      "id": "luas-jajargenjang-trapesium",
+      "judul": "Jajargenjang dan trapesium",
+      "penjelasan": [
+        "Potong segitiga di ujung jajargenjang dan pindahkan ke ujung lain.",
+        "Jajargenjang berubah menjadi persegi panjang, jadi luasnya alas × tinggi.",
+        "Dua trapesium yang sama, salah satunya diputar, membentuk jajargenjang.",
+        "Jadi luas trapesium = 1/2 × (sisi atas + sisi bawah) × tinggi."
+      ],
+      "contoh": [
+        "Jajargenjang beralas 16 cm dan tinggi 8 cm: luas 128 cm2.",
+        "Trapesium sisi sejajar 4 dan 6, tinggi 4: luas 1/2 × 10 × 4 = 20 satuan luas."
+      ],
+      "ideInteraksi": "Anak menyeret segitiga di ujung jajargenjang ke ujung lain; bangun menjadi persegi panjang dengan luas yang sama."
+    },
+    {
+      "id": "luas-belah-ketupat",
+      "judul": "Belah ketupat dan layang-layang",
+      "penjelasan": [
+        "Belah ketupat dan layang-layang punya dua diagonal yang saling tegak lurus.",
+        "Bangunnya bisa dipotong dan disusun ulang menjadi persegi panjang.",
+        "Panjangnya diagonal pertama, lebarnya setengah diagonal kedua.",
+        "Jadi luasnya 1/2 × diagonal 1 × diagonal 2."
+      ],
+      "contoh": [
+        "Layang-layang berdiagonal 5 dan 4: luas 10 satuan luas.",
+        "Layang-layang berdiagonal 24 cm dan 18 cm: luas 216 cm2."
+      ],
+      "ideInteraksi": "Dua diagonal menyala; segitiga-segitiga kecil berpindah dan menyusun persegi panjang.",
+      "gambar": [
+        "Layang-layang dengan diagonal 24 cm dan 18 cm."
+      ]
+    },
+    {
+      "id": "luas-gabungan",
+      "judul": "Luas bangun gabungan",
+      "penjelasan": [
+        "Bangun gabungan dipecah menjadi bangun-bangun yang kita kenal.",
+        "Hitung luas tiap bagian, lalu jumlahkan.",
+        "Satu bangun bisa dipecah dengan cara yang berbeda, hasilnya tetap sama.",
+        "Yohana memecah menjadi layang-layang dan segitiga, Komang menjadi jajargenjang dan segitiga."
+      ],
+      "contoh": [
+        "Luas layang-layang 10 + segitiga 5 = 15 satuan luas.",
+        "Jajargenjang 16 x 8 ditambah segitiga 1/2 x 16 x 12: luas 224 cm2."
+      ],
+      "ideInteraksi": "Anak menggambar garis potong pada bangun gabungan; tiap bagian berwarna dan luasnya muncul.",
+      "gambar": [
+        "Bangun gabungan pada kertas berpetak dengan cara Yohana dan cara Komang."
+      ]
+    },
+    {
+      "id": "keliling-dan-luas",
+      "judul": "Keliling dan luas",
+      "penjelasan": [
+        "Bapak punya kawat 60 cm untuk kerangka persegi panjang.",
+        "Ukuran yang bisa dibuat: 20 x 10, 25 x 5, 15 x 15, 18 x 12, dan lainnya.",
+        "Kelilingnya sama-sama 60 cm, tetapi luasnya berbeda.",
+        "Yang paling luas adalah 15 x 15 = 225 cm2."
+      ],
+      "contoh": [
+        "20 cm x 10 cm: luas 200 cm2.",
+        "25 cm x 5 cm: luas 125 cm2."
+      ],
+      "ideInteraksi": "Kawat 60 cm berbentuk persegi panjang; anak menarik sisinya, keliling tetap 60 dan luasnya berubah.",
+      "gambar": [
+        "Kerangka kawat persegi panjang berbagai ukuran pada kertas berpetak."
+      ]
+    }
+  ],
+  "ideGame": "Tukang Ubin: anak menutup lantai ruangan di denah rumah dengan ubin 1 m x 1 m, memotong ubin yang tidak pas, lalu menghitung ubin yang dibeli (dari Eksplorasi 5.1A-5.1D).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung luas lantai kamar dengan menghitung ubin, lalu memeriksa dengan panjang × lebar memakai meteran.",
+      "belum-konsisten": "Gambar bangun di kertas berpetak bersama anak. Hitung kotaknya, lalu bandingkan dengan rumus luasnya.",
+      "perlu-didampingi": "Tutup permukaan meja dengan kertas atau buku berukuran sama, lalu hitung banyaknya bersama anak. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: konsep luas dan persegi satuan (TP 1-2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Situasi luas",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang perlu dihitung untuk tahu banyak ubin di lantai kamar?",
+                "pilihan": [
+                  {
+                    "id": "luas-lantai-kamar",
+                    "label": "Luas lantai kamar"
+                  },
+                  {
+                    "id": "keliling-lantai-kamar",
+                    "label": "Keliling lantai kamar"
+                  },
+                  {
+                    "id": "tinggi-dinding-kamar",
+                    "label": "Tinggi dinding kamar"
+                  }
+                ],
+                "kunci": "luas-lantai-kamar",
+                "petunjuk": "Ubin menutupi seluruh permukaan lantai.",
+                "alasan": "Banyak ubin bergantung pada luas lantai."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: makin luas lantainya, makin banyak ubin yang dibutuhkan?",
+                "pilihan": [
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  },
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  }
+                ],
+                "kunci": "benar",
+                "petunjuk": "Bayangkan dua ruangan, satu kecil dan satu besar.",
+                "alasan": "Lantai yang lebih luas perlu ubin lebih banyak untuk menutupinya."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: dua lantai yang sama luas membutuhkan ubin yang tidak sama banyak?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Ubinnya sama ukurannya, 1 m x 1 m.",
+                "alasan": "Lantai yang sama luas membutuhkan ubin yang sama banyak."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Satuan luas",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kotak satuan bersisi 1 cm bernilai ...",
+                "pilihan": [
+                  {
+                    "id": "1-cm",
+                    "label": "1 cm"
+                  },
+                  {
+                    "id": "4-cm",
+                    "label": "4 cm"
+                  },
+                  {
+                    "id": "1-cm-persegi",
+                    "label": "1 cm persegi"
+                  }
+                ],
+                "kunci": "1-cm-persegi",
+                "petunjuk": "Luas diukur dengan satuan persegi.",
+                "alasan": "Kotak 1 cm x 1 cm mewakili 1 cm2, dibaca satu sentimeter persegi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Ubin berukuran 1 m x 1 m. Ruang tamu ditutup rapat oleh 24 ubin. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "24-m",
+                    "label": "24 m"
+                  },
+                  {
+                    "id": "24-m-persegi",
+                    "label": "24 m persegi"
+                  },
+                  {
+                    "id": "12-m-persegi",
+                    "label": "12 m persegi"
+                  }
+                ],
+                "kunci": "24-m-persegi",
+                "petunjuk": "Satu ubin mewakili 1 m2.",
+                "alasan": "24 ubin x 1 m2 = 24 m2."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menghitung petak",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bangun G menutupi 8 petak utuh dan 2 setengah petak. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "10-satuan-luas",
+                    "label": "10 satuan luas"
+                  },
+                  {
+                    "id": "9-satuan-luas",
+                    "label": "9 satuan luas"
+                  },
+                  {
+                    "id": "8-satuan-luas",
+                    "label": "8 satuan luas"
+                  }
+                ],
+                "kunci": "9-satuan-luas",
+                "petunjuk": "Dua setengah petak sama dengan satu petak.",
+                "alasan": "8 + 1/2 + 1/2 = 9 satuan luas."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagian petak yang tidak utuh dipotong dan dipindah. Apakah luas bangun berubah?",
+                "pilihan": [
+                  {
+                    "id": "tidak-berubah",
+                    "label": "Tidak berubah"
+                  },
+                  {
+                    "id": "bertambah",
+                    "label": "Bertambah"
+                  },
+                  {
+                    "id": "berkurang",
+                    "label": "Berkurang"
+                  }
+                ],
+                "kunci": "tidak-berubah",
+                "petunjuk": "Apakah ada bagian yang hilang?",
+                "alasan": "Tidak ada bagian yang hilang atau bertambah, jadi luasnya tetap."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bangun E setelah bagian tak utuhnya dipindah menutupi 9 petak utuh. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "18-satuan-luas",
+                    "label": "18 satuan luas"
+                  },
+                  {
+                    "id": "9-satuan-luas",
+                    "label": "9 satuan luas"
+                  },
+                  {
+                    "id": "3-satuan-luas",
+                    "label": "3 satuan luas"
+                  }
+                ],
+                "kunci": "9-satuan-luas",
+                "petunjuk": "Hitung petak utuhnya.",
+                "alasan": "Bangun E menutupi 9 petak utuh, jadi 9 satuan luas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: luas persegi panjang, persegi, dan segitiga (TP 2-3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Persegi panjang dan persegi",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang 5 satuan x 2 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "7-satuan-luas",
+                    "label": "7 satuan luas"
+                  },
+                  {
+                    "id": "14-satuan-luas",
+                    "label": "14 satuan luas"
+                  },
+                  {
+                    "id": "10-satuan-luas",
+                    "label": "10 satuan luas"
+                  }
+                ],
+                "kunci": "10-satuan-luas",
+                "petunjuk": "Luas persegi panjang = panjang × lebar.",
+                "alasan": "5 × 2 = 10 satuan luas."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Persegi bersisi 2 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "8-satuan-luas",
+                    "label": "8 satuan luas"
+                  },
+                  {
+                    "id": "4-satuan-luas",
+                    "label": "4 satuan luas"
+                  },
+                  {
+                    "id": "2-satuan-luas",
+                    "label": "2 satuan luas"
+                  }
+                ],
+                "kunci": "4-satuan-luas",
+                "petunjuk": "Luas persegi = sisi × sisi.",
+                "alasan": "2 × 2 = 4 satuan luas."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kawat dibentuk persegi 15 cm x 15 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "60-cm-persegi",
+                    "label": "60 cm persegi"
+                  },
+                  {
+                    "id": "30-cm-persegi",
+                    "label": "30 cm persegi"
+                  },
+                  {
+                    "id": "225-cm-persegi",
+                    "label": "225 cm persegi"
+                  }
+                ],
+                "kunci": "225-cm-persegi",
+                "petunjuk": "Kalikan sisi dengan sisi.",
+                "alasan": "15 × 15 = 225 cm2."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Rumus luas",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan cara menghitung luasnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Persegi panjang",
+                    "kanan": "panjang × lebar"
+                  },
+                  {
+                    "kiri": "Segitiga",
+                    "kanan": "1/2 × alas × tinggi"
+                  },
+                  {
+                    "kiri": "Jajargenjang",
+                    "kanan": "alas × tinggi"
+                  },
+                  {
+                    "kiri": "Layang-layang",
+                    "kanan": "1/2 × diagonal 1 × diagonal 2"
+                  }
+                ],
+                "petunjuk": "Ingat bangun apa yang dipotong dan disusun ulang.",
+                "alasan": "Segitiga setengah persegi panjang; jajargenjang disusun menjadi persegi panjang; layang-layang memakai dua diagonal."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan pendekatan yang dipakai untuk menemukan luasnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segitiga",
+                    "kanan": "persegi panjang"
+                  },
+                  {
+                    "kiri": "Trapesium",
+                    "kanan": "jajargenjang"
+                  },
+                  {
+                    "kiri": "Belah ketupat",
+                    "kanan": "persegi"
+                  }
+                ],
+                "petunjuk": "Lihat TP 5.2.1 di buku.",
+                "alasan": "Segitiga lewat persegi panjang, trapesium lewat jajargenjang, belah ketupat lewat persegi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Luas segitiga",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga beralas 4 satuan dan tinggi 1 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "4-satuan-luas",
+                    "label": "4 satuan luas"
+                  },
+                  {
+                    "id": "5-satuan-luas",
+                    "label": "5 satuan luas"
+                  },
+                  {
+                    "id": "2-satuan-luas",
+                    "label": "2 satuan luas"
+                  }
+                ],
+                "kunci": "2-satuan-luas",
+                "petunjuk": "Luas segitiga = 1/2 × alas × tinggi.",
+                "alasan": "1/2 × 4 × 1 = 2 satuan luas."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Segitiga beralas 16 cm dan tinggi 12 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "192-cm-persegi",
+                    "label": "192 cm persegi"
+                  },
+                  {
+                    "id": "96-cm-persegi",
+                    "label": "96 cm persegi"
+                  },
+                  {
+                    "id": "28-cm-persegi",
+                    "label": "28 cm persegi"
+                  }
+                ],
+                "kunci": "96-cm-persegi",
+                "petunjuk": "Jangan lupa dibagi dua.",
+                "alasan": "1/2 × 16 × 12 = 8 × 12 = 96 cm2."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Segitiga beralas 6 cm dan tinggi 4 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "24-cm-persegi",
+                    "label": "24 cm persegi"
+                  },
+                  {
+                    "id": "12-cm-persegi",
+                    "label": "12 cm persegi"
+                  },
+                  {
+                    "id": "10-cm-persegi",
+                    "label": "10 cm persegi"
+                  }
+                ],
+                "kunci": "12-cm-persegi",
+                "petunjuk": "Hitung 1/2 × 6 × 4.",
+                "alasan": "1/2 × 6 × 4 = 12 cm2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: luas jajargenjang, trapesium, belah ketupat, layang-layang (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Jajargenjang dan trapesium",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Jajargenjang beralas 16 cm dan tinggi 8 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "128-cm-persegi",
+                    "label": "128 cm persegi"
+                  },
+                  {
+                    "id": "64-cm-persegi",
+                    "label": "64 cm persegi"
+                  },
+                  {
+                    "id": "48-cm-persegi",
+                    "label": "48 cm persegi"
+                  }
+                ],
+                "kunci": "128-cm-persegi",
+                "petunjuk": "Luas jajargenjang = alas × tinggi.",
+                "alasan": "16 × 8 = 128 cm2."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Trapesium bersisi sejajar 4 dan 6 satuan, tingginya 4 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "20-satuan-luas",
+                    "label": "20 satuan luas"
+                  },
+                  {
+                    "id": "40-satuan-luas",
+                    "label": "40 satuan luas"
+                  },
+                  {
+                    "id": "14-satuan-luas",
+                    "label": "14 satuan luas"
+                  }
+                ],
+                "kunci": "20-satuan-luas",
+                "petunjuk": "Luas trapesium = 1/2 × (sisi atas + sisi bawah) × tinggi.",
+                "alasan": "1/2 × (4 + 6) × 4 = 1/2 × 10 × 4 = 20 satuan luas."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Trapesium bersisi sejajar 2 dan 4 satuan, tingginya 4 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "24-satuan-luas",
+                    "label": "24 satuan luas"
+                  },
+                  {
+                    "id": "10-satuan-luas",
+                    "label": "10 satuan luas"
+                  },
+                  {
+                    "id": "12-satuan-luas",
+                    "label": "12 satuan luas"
+                  }
+                ],
+                "kunci": "12-satuan-luas",
+                "petunjuk": "Jumlahkan sisi sejajar, kalikan tinggi, lalu bagi dua.",
+                "alasan": "1/2 × (2 + 4) × 4 = 12 satuan luas."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Belah ketupat dan layang-layang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Layang-layang berdiagonal 24 cm dan 18 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "216-cm-persegi",
+                    "label": "216 cm persegi"
+                  },
+                  {
+                    "id": "432-cm-persegi",
+                    "label": "432 cm persegi"
+                  },
+                  {
+                    "id": "42-cm-persegi",
+                    "label": "42 cm persegi"
+                  }
+                ],
+                "kunci": "216-cm-persegi",
+                "petunjuk": "Luas = 1/2 × diagonal 1 × diagonal 2.",
+                "alasan": "1/2 × 24 × 18 = 12 × 18 = 216 cm2."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Layang-layang berdiagonal 5 dan 4 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "10-satuan-luas",
+                    "label": "10 satuan luas"
+                  },
+                  {
+                    "id": "20-satuan-luas",
+                    "label": "20 satuan luas"
+                  },
+                  {
+                    "id": "9-satuan-luas",
+                    "label": "9 satuan luas"
+                  }
+                ],
+                "kunci": "10-satuan-luas",
+                "petunjuk": "Kalikan kedua diagonal, lalu bagi dua.",
+                "alasan": "1/2 × 5 × 4 = 10 satuan luas."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Belah ketupat berdiagonal 8 cm dan 6 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "24-cm-persegi",
+                    "label": "24 cm persegi"
+                  },
+                  {
+                    "id": "48-cm-persegi",
+                    "label": "48 cm persegi"
+                  },
+                  {
+                    "id": "14-cm-persegi",
+                    "label": "14 cm persegi"
+                  }
+                ],
+                "kunci": "24-cm-persegi",
+                "petunjuk": "Luas belah ketupat = 1/2 × diagonal 1 × diagonal 2.",
+                "alasan": "1/2 × 8 × 6 = 24 cm2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C-D: luas bangun gabungan dan hubungan keliling-luas (TP 4-5).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Luas bangun gabungan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Bangun gabungan terdiri atas layang-layang seluas 10 satuan dan segitiga seluas 5 satuan. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "50-satuan-luas",
+                    "label": "50 satuan luas"
+                  },
+                  {
+                    "id": "5-satuan-luas",
+                    "label": "5 satuan luas"
+                  },
+                  {
+                    "id": "15-satuan-luas",
+                    "label": "15 satuan luas"
+                  }
+                ],
+                "kunci": "15-satuan-luas",
+                "petunjuk": "Luas gabungan = jumlah luas bagian-bagiannya.",
+                "alasan": "10 + 5 = 15 satuan luas."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Jajargenjang 128 cm persegi digabung dengan segitiga 96 cm persegi. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "32-cm-persegi",
+                    "label": "32 cm persegi"
+                  },
+                  {
+                    "id": "224-cm-persegi",
+                    "label": "224 cm persegi"
+                  },
+                  {
+                    "id": "128-cm-persegi",
+                    "label": "128 cm persegi"
+                  }
+                ],
+                "kunci": "224-cm-persegi",
+                "petunjuk": "Jumlahkan luas kedua bagian.",
+                "alasan": "128 + 96 = 224 cm2."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Yohana dan Komang memecah bangun yang sama dengan cara berbeda. Bagaimana luasnya?",
+                "pilihan": [
+                  {
+                    "id": "berbeda-tergantung-caranya",
+                    "label": "Berbeda, tergantung caranya"
+                  },
+                  {
+                    "id": "sama-15-satuan-luas",
+                    "label": "Sama, 15 satuan luas"
+                  }
+                ],
+                "kunci": "sama-15-satuan-luas",
+                "petunjuk": "Bangunnya tetap sama, hanya cara memotongnya yang berbeda.",
+                "alasan": "Cara Yohana 10 + 5 dan cara Komang 10 + 5, sama-sama 15 satuan luas."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Keliling sama, luas beda",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Kawat 60 cm dibentuk persegi panjang. Ukuran mana yang paling luas?",
+                "pilihan": [
+                  {
+                    "id": "20-cm-x-10-cm",
+                    "label": "20 cm x 10 cm"
+                  },
+                  {
+                    "id": "25-cm-x-5-cm",
+                    "label": "25 cm x 5 cm"
+                  },
+                  {
+                    "id": "15-cm-x-15-cm",
+                    "label": "15 cm x 15 cm"
+                  }
+                ],
+                "kunci": "15-cm-x-15-cm",
+                "petunjuk": "Hitung luas tiap ukuran: panjang × lebar.",
+                "alasan": "225 lebih besar dari 200 dan 125."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang 20 cm x 10 cm dan 18 cm x 12 cm. Bagaimana kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "berbeda",
+                    "label": "Berbeda"
+                  },
+                  {
+                    "id": "sama-60-cm",
+                    "label": "Sama, 60 cm"
+                  }
+                ],
+                "kunci": "sama-60-cm",
+                "petunjuk": "Keliling = 2 × (panjang + lebar).",
+                "alasan": "2 × (20 + 10) = 60 dan 2 × (18 + 12) = 60."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang 25 cm x 5 cm dibuat dari kawat 60 cm. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "60-cm-persegi",
+                    "label": "60 cm persegi"
+                  },
+                  {
+                    "id": "125-cm-persegi",
+                    "label": "125 cm persegi"
+                  },
+                  {
+                    "id": "30-cm-persegi",
+                    "label": "30 cm persegi"
+                  }
+                ],
+                "kunci": "125-cm-persegi",
+                "petunjuk": "Luas = panjang × lebar.",
+                "alasan": "25 × 5 = 125 cm2."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Keramik tepi kolam",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Kolam 15 m x 6 m dikelilingi jalan selebar 1 m, jadi ukuran luarnya 16 m x 7 m. Berapa luas jalannya?",
+                "pilihan": [
+                  {
+                    "id": "112-m-persegi",
+                    "label": "112 m persegi"
+                  },
+                  {
+                    "id": "90-m-persegi",
+                    "label": "90 m persegi"
+                  },
+                  {
+                    "id": "22-m-persegi",
+                    "label": "22 m persegi"
+                  }
+                ],
+                "kunci": "22-m-persegi",
+                "petunjuk": "Luas luar dikurangi luas kolam.",
+                "alasan": "(16 × 7) − (15 × 6) = 112 − 90 = 22 m2."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Jalan seluas 22 m persegi dipasang keramik 40 cm x 40 cm. Satu dus berisi 5 keramik. Berapa dus harus dibeli?",
+                "pilihan": [
+                  {
+                    "id": "27-dus",
+                    "label": "27 dus"
+                  },
+                  {
+                    "id": "28-dus",
+                    "label": "28 dus"
+                  },
+                  {
+                    "id": "22-dus",
+                    "label": "22 dus"
+                  }
+                ],
+                "kunci": "28-dus",
+                "petunjuk": "Perlu 137,5 keramik, atau 27,5 dus. Dus tidak bisa dibeli setengah.",
+                "alasan": "27,5 dibulatkan ke atas menjadi 28 dus agar cukup."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Luas daerah adalah ukuran besar kecilnya daerah yang dibatasi bangun datar, diukur dengan persegi satuan.",
+    "Persegi panjang: panjang × lebar. Persegi: sisi × sisi.",
+    "Segitiga: 1/2 × alas × tinggi. Jajargenjang: alas × tinggi. Trapesium: 1/2 × (atas + bawah) × tinggi.",
+    "Belah ketupat dan layang-layang: 1/2 × diagonal 1 × diagonal 2.",
+    "Luas bangun gabungan adalah jumlah luas bagian-bagiannya; keliling sama bisa menghasilkan luas berbeda."
+  ]
+}

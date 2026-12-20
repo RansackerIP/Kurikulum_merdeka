@@ -138,3 +138,4 @@ Status:
 | 5 | matematika | 2 | KPK dan FPB | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-02-kpk-dan-fpb/` |
 | 5 | matematika | 3 | Bilangan Pecahan | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-03-bilangan-pecahan/` |
 | 5 | matematika | 4 | Keliling Bangun Datar | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-04-keliling-bangun-datar/` |
+| 5 | matematika | 5 | Luas Daerah Bangun Datar | review-guru | 2026-12-20 | `konten/kelas-5/matematika/bab-05-luas-daerah-bangun-datar/` |
