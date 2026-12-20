@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Seni Tari kelas 6
+
+Alat baru dari Seni Tari kelas 6. Seni Tari kelas 6 juga memakai ulang `alat-hitungan-tari` (tari-6-1), `alat-panggung-kelas` (tari-6-1), `alat-sapu-tangan-warna` (tari-6-1); tambahannya ditulis di aset-brief tiap bab.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-gerak-tradisi` | Kartu gerak dasar tari tradisi | Seni Tari kelas 6 | Kartu per gerak dasar tari tradisi (Sunda: godeg, gilek, ukel tumpang tali, tepak bahu, nyawang, lontang kembar, duduk deku, adeg-adeg, trisi; Melayu: lenggang, inang, joget). Tiap kartu berisi nama, anggota tubuh, daerah, tempo, dan animasi pendek; kartu bisa diseret dan dirangkai menjadi urutan gerak dengan hitungan 1-8. | tari-6-1 | BG hlm. 23-36 |
+| `alat-peta-tari-nusantara` | Peta tari Nusantara | Seni Tari kelas 6 | Peta Indonesia interaktif. Mengetuk daerah menampilkan penari, nama tari, dan gerak khasnya (mis. seledet Bali, lentik jari Gendhing Sriwijaya, bulu enggang Dayak, Serampang 12, Kaulinan). | tari-6-1 | BG hlm. 17-18, 72-76 |
