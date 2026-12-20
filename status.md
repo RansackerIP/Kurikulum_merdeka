@@ -122,7 +122,7 @@ Status:
 | 1 | bahasa-indonesia | 2 | Ayo, Bermain! | review-guru | 2026-12-20 | konten/kelas-1/bahasa-indonesia/bab-02-ayo-bermain/ |
 | 1 | bahasa-indonesia | 3 | Awas Kuman! | review-guru | 2026-12-20 | konten/kelas-1/bahasa-indonesia/bab-03-awas-kuman/ |
 | 1 | bahasa-indonesia | 4 | Aku Bisa! | review-guru | 2026-12-20 | konten/kelas-1/bahasa-indonesia/bab-04-aku-bisa/ |
-| 1 | bahasa-indonesia | 5 | Teman Baru | mentah | 2026-12-19 | – |
+| 1 | bahasa-indonesia | 5 | Teman Baru | review-guru | 2026-12-20 | konten/kelas-1/bahasa-indonesia/bab-05-teman-baru/ |
 | 1 | bahasa-indonesia | 6 | Temanku Berbeda | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 7 | Aku Ingin | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 8 | Di Sekitar Rumah | mentah | 2026-12-19 | – |
