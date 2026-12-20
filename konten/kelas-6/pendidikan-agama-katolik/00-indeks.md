@@ -12,3 +12,4 @@ Halaman PDF: Buku Guru = halaman cetak + 14; Buku Siswa = halaman cetak + 18.
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Aku Warga Indonesia dan Warga Dunia | `katolik-6-1` | `bab-01-aku-warga-indonesia-dan-warga-dunia/` | 1-44 / 17-74 | Pribadi Peserta Didik | `katolik-5-1` (disimpulkan) | review-guru |
+| 2 | Umat Allah Merindukan Juruselamat | `katolik-6-2` | `bab-02-umat-allah-merindukan-juruselamat/` | 45-106 / 75-144 | Yesus Kristus | `katolik-5-2`, `katolik-5-3` (disimpulkan) | review-guru |
