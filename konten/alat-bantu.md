@@ -10,10 +10,11 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Kristen kelas 4
 
-Alat yang dipakai ulang dari mapel/kelas lain: `alat-jurnal-mingguan` (kristen-4-6), `alat-kartu-ayat` (kristen-4-1, kristen-4-2, kristen-4-3, kristen-4-4, kristen-4-5, kristen-4-6). Bab yang memakainya tercatat di `rujukan.json` masing-masing.
+Alat yang dipakai ulang dari mapel/kelas lain: `alat-jurnal-mingguan` (kristen-4-6, kristen-4-7), `alat-kartu-ayat` (kristen-4-1, kristen-4-2, kristen-4-3, kristen-4-4, kristen-4-5, kristen-4-6, kristen-4-7). Bab yang memakainya tercatat di `rujukan.json` masing-masing.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-susun-doa` | Susun doa | Pendidikan Agama Kristen kelas 4 | Kartu bagian doa (sapaan kepada Allah, ucapan syukur, permohonan, penutup dalam nama Tuhan Yesus) yang bisa diseret ke urutan yang tepat atau diganti kalimat tulisan anak. Hasil doa dibacakan Kak Tata dan disimpan di galeri. | kristen-4-1 | BS hlm. 6, 9; BG hlm. 43 |
 | `alat-garis-waktu-tumbuh` | Garis waktu tumbuh | Pendidikan Agama Kristen kelas 4 | Garis waktu bergambar: ibu mengandung, bayi, balita, anak sekolah. Tiap tahap punya slot kartu; anak menyeret kartu pemeliharaan Allah (orang tua merawat, sembuh dari sakit, bisa bersekolah) ke tahap yang cocok. | kristen-4-2 | BS hlm. 15; BG hlm. 52-53 |
 | `alat-panggung-drama` | Panggung drama kartu dialog | Pendidikan Agama Kristen kelas 4 | Panggung kelas dengan kartu tema, kartu tokoh, dan kartu dialog. Anak memilih tema (misalnya memaafkan teman, hidup rukun di rumah), menyusun adegan dari kartu dialog, lalu Kak Tata memerankan suara tokoh. Cerita selalu berakhir dengan tindakan kasih atau rukun. | kristen-4-5, kristen-4-6 | BS hlm. 49, 59; BG hlm. 86, 96 |
+| `alat-rencana-proyek` | Lembar rencana proyek pelayanan | Pendidikan Agama Kristen kelas 4 | Lembar isian bertahap: siapa yang dilayani, apa kebutuhannya, bentuk pelayanan, tahap-tahap kegiatan, dan siapa anggota kelompok. Anak memilih kartu atau mengetik; hasilnya menjadi kartu rencana yang bisa dicetak atau dibagikan ke guru. | kristen-4-7 | BS hlm. 72; BG hlm. 111 |

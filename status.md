@@ -140,3 +140,4 @@ Status:
 | 4 | pendidikan-agama-kristen | 4 | Allah adalah Gembalaku yang Baik | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-04-allah-adalah-gembalaku-yang-baik/ |
 | 4 | pendidikan-agama-kristen | 5 | Aku Mengasihi Sesamaku Seperti Diriku Sendiri | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-05-aku-mengasihi-sesamaku-seperti-diriku-sendiri/ |
 | 4 | pendidikan-agama-kristen | 6 | Aku Mau Hidup Rukun | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-06-aku-mau-hidup-rukun/ |
+| 4 | pendidikan-agama-kristen | 7 | Ibadah yang Sejati | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-07-ibadah-yang-sejati/ |
