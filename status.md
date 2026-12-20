@@ -47,7 +47,7 @@ Status:
 | 3 | matematika | ada (2022) | ada (2022) |
 | 3 | ipas | ada (Edisi Revisi 2025) | ada (Edisi Revisi 2025) |
 | 3 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
-| 3 | pjok | ada (2022) | ada (2025) |
+| 3 | pjok | ada (2022; tidak sepasang dengan Buku Siswa 2025, Panduan Guru 2025 belum ditemukan) | ada (2025) |
 | 3 | bahasa-inggris | ada (2022) | ada (2022) |
 | 3 | seni-musik | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
 | 3 | seni-rupa | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
