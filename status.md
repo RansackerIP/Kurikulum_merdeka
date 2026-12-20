@@ -140,3 +140,4 @@ Status:
 | 6 | bahasa-inggris | 4 | How did Cici feel yesterday? | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-04-how-did-cici-feel-yesterday/ |
 | 6 | bahasa-inggris | 5 | What did you do yesterday? | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-05-what-did-you-do-yesterday/ |
 | 6 | bahasa-inggris | 6 | My friend's experience | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-06-my-friends-experience/ |
+| 6 | bahasa-inggris | 7 | I will go to Bromo | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-07-i-will-go-to-bromo/ |

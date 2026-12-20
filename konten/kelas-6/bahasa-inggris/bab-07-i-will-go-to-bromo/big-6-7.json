@@ -1,0 +1,832 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-6-7",
+    "kelas": 6,
+    "mapel": "big",
+    "nomor": 7,
+    "judul": "I will go to Bromo",
+    "konsep": "will + kata kerja bentuk pertama untuk kegiatan yang akan datang (I will go to a bookstore. Cici will study Math tonight.), bertanya What will you do tomorrow? dan What will you buy?, serta menebak kegiatan dari gambar dengan I think Made will kick the ball.",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu mengidentifikasi dan mengungkapkan kegiatan di masa yang akan datang (future activity).",
+      "Students are able to identify future activities from thr use of will.",
+      "Students are able to talk about future activities using will."
+    ],
+    "sumber": "My Next Words Grade 6, Teacher's Book (2022) hlm. 46-52; Student's Book (2022) hlm. 63-73",
+    "catatan": "Unit 7 buku My Next Words Grade 6. Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Bu Neneng. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "will",
+      "arti": "akan"
+    },
+    {
+      "kata": "tomorrow",
+      "arti": "besok"
+    },
+    {
+      "kata": "tonight",
+      "arti": "nanti malam"
+    },
+    {
+      "kata": "next Sunday",
+      "arti": "Minggu depan"
+    },
+    {
+      "kata": "What will you do tomorrow?",
+      "arti": "Apa yang akan kamu lakukan besok?"
+    },
+    {
+      "kata": "I will go to a bookstore.",
+      "arti": "Aku akan pergi ke toko buku."
+    },
+    {
+      "kata": "I think Made will kick the ball.",
+      "arti": "Menurutku Made akan menendang bola."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "will-lampau",
+      "anggapan": "I will studied Math tonight.",
+      "pelurusan": "Setelah will, kata kerja bentuk pertama: I will study Math tonight."
+    },
+    {
+      "id": "will-s",
+      "anggapan": "Cici will studies Math tonight.",
+      "pelurusan": "Setelah will tidak ada akhiran -s, walau subjeknya Cici: Cici will study Math tonight."
+    },
+    {
+      "id": "will-hilang",
+      "anggapan": "I go to a bookstore tomorrow.",
+      "pelurusan": "Kegiatan yang akan datang memakai will: I will go to a bookstore tomorrow."
+    },
+    {
+      "id": "waktu-lampau",
+      "anggapan": "I will watch TV yesterday.",
+      "pelurusan": "Will dipakai dengan waktu yang akan datang: tomorrow, tonight, next Sunday."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kata-will",
+      "judul": "Will untuk kegiatan yang akan datang",
+      "penjelasan": [
+        "Will artinya akan.",
+        "Kegiatan yang akan datang memakai will lalu kata kerja bentuk pertama.",
+        "will wash, will talk, will kick, will paint, will cook.",
+        "will watch, will study, will listen, will call, will dance.",
+        "What will he do? He will play football.",
+        "Ingat: setelah will tidak ada -ed dan tidak ada -s."
+      ],
+      "contoh": [
+        "He will play football.",
+        "I will watch TV.",
+        "I will dance.",
+        "She will cook."
+      ],
+      "ideInteraksi": "Kartu kegiatan terbuka satu per satu. Anak mengetuk kartu, tokoh bersiap melakukan kegiatan dan kalimat will dibacakan.",
+      "gambar": [
+        "Kartu kegiatan: mencuci, berbicara, menendang bola, mengecat, memasak, menonton TV, belajar, mendengarkan musik, menelepon, menari."
+      ]
+    },
+    {
+      "id": "percakapan-toko-buku",
+      "judul": "Rencana ke toko buku",
+      "penjelasan": [
+        "Baca percakapan dua anak pramuka.",
+        "What will you do tomorrow?",
+        "I will go to a bookstore.",
+        "What will you buy?",
+        "I will buy some books and a pencil.",
+        "Tomorrow artinya besok."
+      ],
+      "contoh": [
+        "What will you do tomorrow?",
+        "I will go to a bookstore.",
+        "I will buy some books and a pencil."
+      ],
+      "ideInteraksi": "Anak memerankan salah satu anak pramuka dan memilih kalimat jawaban dari dua balon percakapan.",
+      "gambar": [
+        "Dua anak berseragam pramuka bercakap tentang rencana ke toko buku."
+      ]
+    },
+    {
+      "id": "tanya-nanti-malam",
+      "judul": "What will you do tonight?",
+      "penjelasan": [
+        "Tanyakan rencana temanmu: What will you do tonight?",
+        "Jawab: I will study Math.",
+        "Laporkan jawabannya: Cici will study Math tonight.",
+        "Tanyakan juga keluargamu: What will you do next Sunday?",
+        "Tulis jawabannya di tabel, lalu ceritakan di depan kelas."
+      ],
+      "contoh": [
+        "What will you do tonight?",
+        "I will study Math.",
+        "Cici will study Math tonight."
+      ],
+      "ideInteraksi": "Tabel wawancara terisi otomatis saat anak memilih jawaban teman. Laporan kalimat lengkap lalu dibacakan.",
+      "gambar": [
+        "Dua anak pramuka bertanya jawab; tabel berkolom Name, Activity, Time."
+      ]
+    },
+    {
+      "id": "menebak-kegiatan",
+      "judul": "Menebak dengan I think",
+      "penjelasan": [
+        "I think artinya menurutku.",
+        "Lihat gambar, lalu tebak apa yang akan dilakukan tokoh.",
+        "I think Made will kick the ball.",
+        "Cici berdiri di dekat mesin cuci. I think Cici will wash the clothes.",
+        "Bu Neneng berdiri di dekat kompor. I think Bu Neneng will cook."
+      ],
+      "contoh": [
+        "I think Made will kick the ball.",
+        "I think Bu Neneng will cook.",
+        "I think Cici and Aisyah will dance."
+      ],
+      "ideInteraksi": "Gambar tokoh berhenti sesaat sebelum kegiatan. Anak memilih tebakan, lalu animasi memperlihatkan kegiatannya.",
+      "gambar": [
+        "Made di depan bola, Cici di dekat mesin cuci, Bu Neneng di depan kompor, Cici dan Aisyah berpakaian tari, Lili di depan TV."
+      ]
+    }
+  ],
+  "ideGame": "Tebak rencana: tokoh menyiapkan benda (bola, kuas, panci, telepon). Anak menebak dengan I think ... will ... sebelum tokoh bergerak; tebakan yang tepat membuat tokoh langsung beraksi.",
+  "latihan": {
+    "saran": {
+      "baik": "Setiap malam tanyakan What will you do tomorrow? dan minta anak menjawab dengan I will ... .",
+      "belum-konsisten": "Buat daftar rencana besok bersama, tiap baris diawali I will, lalu centang yang sudah dikerjakan.",
+      "perlu-didampingi": "Latih dua kalimat dulu: I will study dan I will play. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Kegiatan dengan will",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kegiatan dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "What will he do?",
+                "gambar": "Anak laki-laki memegang telepon dan menekan tombol.",
+                "pilihan": [
+                  {
+                    "id": "he-will-paint",
+                    "label": "He will paint."
+                  },
+                  {
+                    "id": "he-will-kick",
+                    "label": "He will kick."
+                  },
+                  {
+                    "id": "he-will-call",
+                    "label": "He will call."
+                  }
+                ],
+                "kunci": "he-will-call",
+                "petunjuk": "Lihat benda yang dipegang.",
+                "alasan": "He will call. Dia akan menelepon."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "What will he do?",
+                "gambar": "Anak laki-laki berlari ke arah bola di lapangan.",
+                "pilihan": [
+                  {
+                    "id": "he-will-listen",
+                    "label": "He will listen."
+                  },
+                  {
+                    "id": "he-will-cook",
+                    "label": "He will cook."
+                  },
+                  {
+                    "id": "he-will-kick-the-ball",
+                    "label": "He will kick the ball."
+                  }
+                ],
+                "kunci": "he-will-kick-the-ball",
+                "petunjuk": "Ada bola di depannya.",
+                "alasan": "He will kick the ball."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "What will she do?",
+                "gambar": "Seorang ibu berdiri di depan kompor dengan wajan.",
+                "pilihan": [
+                  {
+                    "id": "she-will-study",
+                    "label": "She will study."
+                  },
+                  {
+                    "id": "she-will-cook",
+                    "label": "She will cook."
+                  },
+                  {
+                    "id": "she-will-dance",
+                    "label": "She will dance."
+                  }
+                ],
+                "kunci": "she-will-cook",
+                "petunjuk": "Ada kompor dan wajan.",
+                "alasan": "She will cook."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "What will he do?",
+                "gambar": "Anak laki-laki memakai headphone.",
+                "pilihan": [
+                  {
+                    "id": "he-will-wash",
+                    "label": "He will wash."
+                  },
+                  {
+                    "id": "he-will-paint",
+                    "label": "He will paint."
+                  },
+                  {
+                    "id": "he-will-listen-to-music",
+                    "label": "He will listen to music."
+                  }
+                ],
+                "kunci": "he-will-listen-to-music",
+                "petunjuk": "Lihat telinganya.",
+                "alasan": "He will listen to music."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Kata kerja setelah will",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi kalimatnya.",
+                "kutipan": "I will ___ Math tonight.",
+                "pilihan": [
+                  {
+                    "id": "studies",
+                    "label": "studies",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "studied",
+                    "label": "studied",
+                    "kesalahan": "will-lampau"
+                  },
+                  {
+                    "id": "study",
+                    "label": "study"
+                  }
+                ],
+                "kunci": "study",
+                "petunjuk": "Setelah will, kata kerja bentuk pertama.",
+                "alasan": "I will study Math tonight."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi kalimatnya.",
+                "kutipan": "Cici will ___ the clothes.",
+                "pilihan": [
+                  {
+                    "id": "washes",
+                    "label": "washes",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "wash",
+                    "label": "wash"
+                  },
+                  {
+                    "id": "washed",
+                    "label": "washed",
+                    "kesalahan": "will-lampau"
+                  }
+                ],
+                "kunci": "wash",
+                "petunjuk": "Setelah will tidak ada -s atau -ed.",
+                "alasan": "Cici will wash the clothes."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi kalimatnya.",
+                "kutipan": "He will ___ the house.",
+                "pilihan": [
+                  {
+                    "id": "painted",
+                    "label": "painted",
+                    "kesalahan": "will-lampau"
+                  },
+                  {
+                    "id": "paints",
+                    "label": "paints",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "paint",
+                    "label": "paint"
+                  }
+                ],
+                "kunci": "paint",
+                "petunjuk": "Pakai bentuk pertama.",
+                "alasan": "He will paint the house."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi kalimatnya.",
+                "kutipan": "They will ___ in front of the class.",
+                "pilihan": [
+                  {
+                    "id": "danced",
+                    "label": "danced",
+                    "kesalahan": "will-lampau"
+                  },
+                  {
+                    "id": "dances",
+                    "label": "dances",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "dance",
+                    "label": "dance"
+                  }
+                ],
+                "kunci": "dance",
+                "petunjuk": "Setelah will, kata kerja bentuk pertama.",
+                "alasan": "They will dance in front of the class."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Arti ungkapan will",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ungkapan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "will wash",
+                    "kanan": "akan mencuci"
+                  },
+                  {
+                    "kiri": "will talk",
+                    "kanan": "akan berbicara"
+                  },
+                  {
+                    "kiri": "will paint",
+                    "kanan": "akan mengecat"
+                  },
+                  {
+                    "kiri": "will cook",
+                    "kanan": "akan memasak"
+                  }
+                ],
+                "petunjuk": "Will artinya akan.",
+                "alasan": "will wash = akan mencuci, will talk = akan berbicara, will paint = akan mengecat, will cook = akan memasak."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ungkapan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "will watch",
+                    "kanan": "akan menonton"
+                  },
+                  {
+                    "kiri": "will study",
+                    "kanan": "akan belajar"
+                  },
+                  {
+                    "kiri": "will call",
+                    "kanan": "akan menelepon"
+                  },
+                  {
+                    "kiri": "will dance",
+                    "kanan": "akan menari"
+                  }
+                ],
+                "petunjuk": "Will artinya akan.",
+                "alasan": "will watch = akan menonton, will study = akan belajar, will call = akan menelepon, will dance = akan menari."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Percakapan rencana",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Percakapan toko buku",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "What will he do tomorrow?",
+                "cerita": "What will you do tomorrow? I will go to a bookstore.",
+                "pilihan": [
+                  {
+                    "id": "he-will-go-to-a-bookstore",
+                    "label": "He will go to a bookstore."
+                  },
+                  {
+                    "id": "he-will-go-to-bromo",
+                    "label": "He will go to Bromo."
+                  },
+                  {
+                    "id": "he-will-study-math",
+                    "label": "He will study Math."
+                  }
+                ],
+                "kunci": "he-will-go-to-a-bookstore",
+                "petunjuk": "Baca jawaban pertama.",
+                "alasan": "He will go to a bookstore."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "What will he buy?",
+                "cerita": "What will you buy? I will buy some books and a pencil.",
+                "pilihan": [
+                  {
+                    "id": "some-books-and-a-pencil",
+                    "label": "Some books and a pencil."
+                  },
+                  {
+                    "id": "some-fish",
+                    "label": "Some fish."
+                  },
+                  {
+                    "id": "a-jacket",
+                    "label": "A jacket."
+                  }
+                ],
+                "kunci": "some-books-and-a-pencil",
+                "petunjuk": "Baca jawaban kedua.",
+                "alasan": "He will buy some books and a pencil."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pilih pertanyaan yang tepat.",
+                "kutipan": "I will buy some books and a pencil.",
+                "pilihan": [
+                  {
+                    "id": "what-did-you-buy",
+                    "label": "What did you buy?"
+                  },
+                  {
+                    "id": "what-will-you-buy",
+                    "label": "What will you buy?"
+                  },
+                  {
+                    "id": "where-will-you-go",
+                    "label": "Where will you go?"
+                  }
+                ],
+                "kunci": "what-will-you-buy",
+                "petunjuk": "Jawabannya memakai will dan benda.",
+                "alasan": "What will you buy? I will buy some books and a pencil."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menjawab What will you do?",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "What will you do tonight?",
+                "gambar": "Anak membuka buku Matematika di meja belajar pada malam hari.",
+                "pilihan": [
+                  {
+                    "id": "i-will-study-math",
+                    "label": "I will study Math."
+                  },
+                  {
+                    "id": "i-studied-math",
+                    "label": "I studied Math.",
+                    "kesalahan": "will-hilang"
+                  },
+                  {
+                    "id": "i-will-studied-math",
+                    "label": "I will studied Math.",
+                    "kesalahan": "will-lampau"
+                  }
+                ],
+                "kunci": "i-will-study-math",
+                "petunjuk": "Tonight belum terjadi.",
+                "alasan": "I will study Math."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "What will you do tomorrow?",
+                "gambar": "Anak menyiapkan sepatu bola dan bola.",
+                "pilihan": [
+                  {
+                    "id": "i-will-play-football",
+                    "label": "I will play football."
+                  },
+                  {
+                    "id": "i-will-played-football",
+                    "label": "I will played football.",
+                    "kesalahan": "will-lampau"
+                  },
+                  {
+                    "id": "i-play-football-yesterday",
+                    "label": "I play football yesterday.",
+                    "kesalahan": "waktu-lampau"
+                  }
+                ],
+                "kunci": "i-will-play-football",
+                "petunjuk": "Pakai will dan bentuk pertama.",
+                "alasan": "I will play football."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "What will you do next Sunday?",
+                "gambar": "Ayah memegang kuas dan kaleng cat di depan pagar.",
+                "pilihan": [
+                  {
+                    "id": "i-will-paints-the-fence",
+                    "label": "I will paints the fence.",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "i-painted-the-fence",
+                    "label": "I painted the fence.",
+                    "kesalahan": "will-hilang"
+                  },
+                  {
+                    "id": "i-will-paint-the-fence",
+                    "label": "I will paint the fence."
+                  }
+                ],
+                "kunci": "i-will-paint-the-fence",
+                "petunjuk": "Next Sunday belum terjadi.",
+                "alasan": "I will paint the fence."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menyusun kalimat rencana",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "will",
+                  "you",
+                  "do",
+                  "tomorrow?"
+                ],
+                "petunjuk": "Mulai dengan What.",
+                "alasan": "What will you do tomorrow?"
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat laporan.",
+                "butir": [
+                  "Cici",
+                  "will",
+                  "study",
+                  "Math",
+                  "tonight."
+                ],
+                "petunjuk": "Mulai dari nama teman.",
+                "alasan": "Cici will study Math tonight."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "will",
+                  "you",
+                  "do",
+                  "next Sunday?"
+                ],
+                "petunjuk": "Mulai dengan What, lalu will.",
+                "alasan": "What will you do next Sunday?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menebak kegiatan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menebak dengan I think",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi tebakannya.",
+                "kutipan": "I think Cici will ___.",
+                "gambar": "Cici memasukkan baju ke mesin cuci.",
+                "pilihan": [
+                  {
+                    "id": "wash-the-clothes",
+                    "label": "wash the clothes"
+                  },
+                  {
+                    "id": "watch-tv",
+                    "label": "watch TV"
+                  },
+                  {
+                    "id": "cook",
+                    "label": "cook"
+                  }
+                ],
+                "kunci": "wash-the-clothes",
+                "petunjuk": "Lihat mesin cuci.",
+                "alasan": "I think Cici will wash the clothes."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi tebakannya.",
+                "kutipan": "I think Bu Neneng will ___.",
+                "gambar": "Bu Neneng berdiri di depan kompor dengan bahan masakan.",
+                "pilihan": [
+                  {
+                    "id": "dance",
+                    "label": "dance"
+                  },
+                  {
+                    "id": "cook",
+                    "label": "cook"
+                  },
+                  {
+                    "id": "call",
+                    "label": "call"
+                  }
+                ],
+                "kunci": "cook",
+                "petunjuk": "Lihat kompor dan bahan masakan.",
+                "alasan": "I think Bu Neneng will cook."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi tebakannya.",
+                "kutipan": "I think Cici and Aisyah will ___.",
+                "gambar": "Cici dan Aisyah memakai pakaian tari tradisional.",
+                "pilihan": [
+                  {
+                    "id": "wash",
+                    "label": "wash"
+                  },
+                  {
+                    "id": "dance",
+                    "label": "dance"
+                  },
+                  {
+                    "id": "study",
+                    "label": "study"
+                  }
+                ],
+                "kunci": "dance",
+                "petunjuk": "Lihat pakaian mereka.",
+                "alasan": "I think Cici and Aisyah will dance."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Lengkapi tebakannya.",
+                "kutipan": "I think Lili will ___.",
+                "gambar": "Lili duduk di sofa menghadap TV.",
+                "pilihan": [
+                  {
+                    "id": "kick-the-ball",
+                    "label": "kick the ball"
+                  },
+                  {
+                    "id": "watch-tv",
+                    "label": "watch TV"
+                  },
+                  {
+                    "id": "paint",
+                    "label": "paint"
+                  }
+                ],
+                "kunci": "watch-tv",
+                "petunjuk": "Lili menghadap ke mana?",
+                "alasan": "I think Lili will watch TV."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kalimat will yang tepat",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang tepat.",
+                "pilihan": [
+                  {
+                    "id": "made-will-kick-the-ball",
+                    "label": "Made will kick the ball."
+                  },
+                  {
+                    "id": "made-will-kicks-the-ball",
+                    "label": "Made will kicks the ball.",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "made-will-kicked-the-ball",
+                    "label": "Made will kicked the ball.",
+                    "kesalahan": "will-lampau"
+                  }
+                ],
+                "kunci": "made-will-kick-the-ball",
+                "petunjuk": "Setelah will, kata kerja bentuk pertama.",
+                "alasan": "I think Made will kick the ball."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang tepat.",
+                "pilihan": [
+                  {
+                    "id": "i-will-watch-tv-tonight",
+                    "label": "I will watch TV tonight."
+                  },
+                  {
+                    "id": "i-watched-tv-tomorrow",
+                    "label": "I watched TV tomorrow."
+                  },
+                  {
+                    "id": "i-will-watch-tv-yesterday",
+                    "label": "I will watch TV yesterday.",
+                    "kesalahan": "waktu-lampau"
+                  }
+                ],
+                "kunci": "i-will-watch-tv-tonight",
+                "petunjuk": "Will untuk waktu yang akan datang.",
+                "alasan": "I will watch TV tonight."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang tepat.",
+                "pilihan": [
+                  {
+                    "id": "she-will-talks-to-her-friend",
+                    "label": "She will talks to her friend.",
+                    "kesalahan": "will-s"
+                  },
+                  {
+                    "id": "she-talk-will-to-her-friend",
+                    "label": "She talk will to her friend."
+                  },
+                  {
+                    "id": "she-will-talk-to-her-friend",
+                    "label": "She will talk to her friend."
+                  }
+                ],
+                "kunci": "she-will-talk-to-her-friend",
+                "petunjuk": "Urutannya: siapa, will, kata kerja.",
+                "alasan": "She will talk to her friend."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Will artinya akan. Setelah will, kata kerja bentuk pertama.",
+    "What will you do tomorrow? I will go to a bookstore.",
+    "Laporan: Cici will study Math tonight.",
+    "Menebak: I think Made will kick the ball."
+  ]
+}
