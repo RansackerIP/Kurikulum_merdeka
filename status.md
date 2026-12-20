@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pendidikan-agama-katolik | 1 | Aku dan Lingkunganku | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-01-aku-dan-lingkunganku/ |
 | 2 | pendidikan-agama-katolik | 2 | Tokoh-tokoh Iman dalam Perjanjian Lama | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-02-tokoh-tokoh-iman-dalam-perjanjian-lama/ |
+| 2 | pendidikan-agama-katolik | 3 | Masa Kanak-kanak Yesus | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-03-masa-kanak-kanak-yesus/ |
