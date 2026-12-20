@@ -1,0 +1,1028 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-4-2",
+    "kelas": 4,
+    "mapel": "rupa",
+    "nomor": 2,
+    "judul": "Menelaah Karakteristik Alat dan Bahan",
+    "konsep": "menelaah ciri alat dan bahan dalam karya seni rupa dua dan tiga dimensi, termasuk bahan lunak dan keras serta pewarna kering dan basah",
+    "tujuan": [
+      "Menelaah karakteristik alat dan bahan untuk penciptaan karya berdasarkan ketersediaan di lingkungan sekitar/pilihannya."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas IV (Edisi Revisi 2023) hlm. 43-66 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (persiapan, apersepsi, penilaian awal, Aktivitas 1-5, miskonsepsi, LKPD, bahan bacaan). Subbab A-E mengikuti Aktivitas 1-5 buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "alat seni rupa",
+      "arti": "Benda yang dipakai untuk membuat karya, misalnya pensil, kuas, gunting, penggaris."
+    },
+    {
+      "kata": "bahan seni rupa",
+      "arti": "Benda yang diolah menjadi karya, misalnya kertas, cat, plastisin, tanah liat."
+    },
+    {
+      "kata": "karakteristik",
+      "arti": "Ciri khas yang membedakan satu benda dengan benda lain."
+    },
+    {
+      "kata": "bahan lunak",
+      "arti": "Bahan yang mudah dibentuk dengan tangan, misalnya plastisin dan tanah liat."
+    },
+    {
+      "kata": "pewarna kering",
+      "arti": "Pewarna yang dipakai tanpa air, misalnya pensil warna dan krayon."
+    },
+    {
+      "kata": "pewarna basah",
+      "arti": "Pewarna cair atau yang dipakai dengan air, misalnya cat air dan cat akrilik."
+    },
+    {
+      "kata": "transparan",
+      "arti": "Tembus pandang, sehingga warna di bawahnya atau kertasnya masih terlihat."
+    },
+    {
+      "kata": "jurnal visual",
+      "arti": "Catatan berisi gambar dan tulisan tentang hal yang kita amati."
+    },
+    {
+      "kata": "media campuran",
+      "arti": "Karya yang memakai lebih dari satu jenis alat dan bahan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "cat-air-pensil-warna",
+      "anggapan": "Lukisan pensil warna yang dibasahi lalu disapu kuas pasti berbeda jenis dengan lukisan cat air.",
+      "pelurusan": "Hasil keduanya mirip cat air. Bedanya hanya pada alat dan cara membuatnya."
+    },
+    {
+      "id": "semua-pewarna-sama",
+      "anggapan": "Semua pewarna memberi hasil yang sama.",
+      "pelurusan": "Krayon tebal dan mencolok, pensil warna tipis, cat air transparan."
+    },
+    {
+      "id": "alat-tak-terlihat",
+      "anggapan": "Alat yang dipakai tidak bisa diketahui dari karyanya.",
+      "pelurusan": "Lihat bekas potongan dan goresan. Dari situ kita bisa menebak alatnya."
+    },
+    {
+      "id": "tebak-gambar-lomba",
+      "anggapan": "Tebak gambar adalah lomba mencari pemenang.",
+      "pelurusan": "Tidak ada yang menang atau kalah. Tujuannya menelaah alat dan bahan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kartu-raba",
+      "judul": "Menebak bahan dengan meraba",
+      "penjelasan": [
+        "Guru menyiapkan lima kartu kardus yang ditaburi bahan berbeda.",
+        "Bahannya potongan plastik, potongan kertas, pasir, serbuk kopi, dan serbuk teh.",
+        "Tutup matamu, pilih satu kartu, lalu rabalah permukaannya.",
+        "Tebak bahannya dari tekstur yang terasa di tanganmu.",
+        "Kalau masih sulit, raba lagi semua kartu dengan mata terbuka.",
+        "Rasakan perbedaan tiap kartu, lalu coba tebak lagi dengan mata tertutup."
+      ],
+      "contoh": [
+        "Pasir terasa kasar dan berbutir.",
+        "Potongan plastik terasa licin."
+      ],
+      "ideInteraksi": "Kartu tertutup muncul satu per satu. Anak mengusap layar untuk \"meraba\", lalu memilih nama bahannya.",
+      "gambar": [
+        "Lima kartu kardus: plastik, kertas, pasir, serbuk kopi, serbuk teh."
+      ]
+    },
+    {
+      "id": "alat-sekitar",
+      "judul": "Alat menggambar, membentuk, memotong, dan mengukur",
+      "penjelasan": [
+        "Banyak benda di sekitar kita bisa menjadi alat dan bahan berkarya.",
+        "Ada alat untuk menggambar, misalnya pensil dan kuas.",
+        "Ada alat untuk membentuk tanah liat atau plastisin, yaitu butsir.",
+        "Ada alat untuk memotong, misalnya gunting dan cutter.",
+        "Ada juga alat untuk mengukur, yaitu penggaris.",
+        "Setiap alat meninggalkan ciri pada karya.",
+        "Potongan gunting biasanya rapi, sedangkan kertas yang disobek tepinya tidak rata."
+      ],
+      "contoh": [
+        "Gunting dan cutter untuk memotong.",
+        "Penggaris untuk mengukur."
+      ],
+      "ideInteraksi": "Anak menyeret gambar alat ke tiga kotak: menggambar, membentuk, memotong.",
+      "gambar": [
+        "Butsir, cutter, penggaris, dan gunting di atas meja."
+      ]
+    },
+    {
+      "id": "bahan-lunak-keras",
+      "judul": "Bahan lunak dan bahan keras",
+      "penjelasan": [
+        "Bahan berkarya ada yang lunak dan ada yang keras.",
+        "Plastisin dan tanah liat adalah bahan lunak.",
+        "Bahan lunak mudah dipencet dan dibentuk dengan tangan.",
+        "Bahan keras tidak bisa dibentuk hanya dengan tangan.",
+        "Patung dari batu, misalnya, harus dipahat dengan alat.",
+        "Karya dua dan tiga dimensi bisa dibuat dari bahan lunak atau bahan keras."
+      ],
+      "contoh": [
+        "Tanah liat bisa dibentuk menjadi pot kecil."
+      ],
+      "ideInteraksi": "Anak menekan dua benda di layar. Plastisin penyok, benda keras tetap.",
+      "gambar": [
+        "Balok plastisin warna-warni dan gumpalan tanah liat."
+      ]
+    },
+    {
+      "id": "pewarna-kering",
+      "judul": "Ciri karya pewarna kering",
+      "penjelasan": [
+        "Pensil warna dan krayon termasuk pewarna kering.",
+        "Karya pensil warna warnanya cenderung tipis.",
+        "Kertasnya masih agak terlihat dan goresan arsirannya kadang tampak.",
+        "Karya krayon warnanya tebal dan menutup semua permukaan.",
+        "Warna krayon tegas dan mencolok.",
+        "Remah-remah krayon biasanya masih tampak sebagian.",
+        "Krayon tidak luntur saat terkena air."
+      ],
+      "contoh": [
+        "Gambar pensil warna: tipis dan tampak arsiran.",
+        "Gambar krayon: tebal dan mencolok."
+      ],
+      "ideInteraksi": "Anak memperbesar gambar dengan kaca pembesar untuk mencari arsiran atau remah krayon.",
+      "gambar": [
+        "Dua gambar bunga: versi pensil warna dan versi krayon, dengan kaca pembesar."
+      ]
+    },
+    {
+      "id": "pewarna-basah",
+      "judul": "Ciri karya pewarna basah",
+      "penjelasan": [
+        "Cat air dan cat akrilik termasuk pewarna basah.",
+        "Karya cat air warnanya transparan.",
+        "Sering ada bercak cipratan warna dan sapuannya terasa bebas.",
+        "Lukisan cat air bisa luntur bila terkena air.",
+        "Cat akrilik menutup semua permukaan media gambar.",
+        "Warna akrilik bisa lembut sampai mencolok, dibuat rata atau bergradasi.",
+        "Karya media campuran menggabungkan beberapa ciri di atas."
+      ],
+      "contoh": [
+        "Langit cat air tampak tembus pandang.",
+        "Lukisan akrilik menutup seluruh kanvas."
+      ],
+      "ideInteraksi": "Anak meneteskan air pada dua gambar. Cat air melebar, krayon tetap.",
+      "gambar": [
+        "Lukisan cat air dengan cipratan dan lukisan akrilik yang rata."
+      ]
+    },
+    {
+      "id": "amati-lukisan-jurnal",
+      "judul": "Membandingkan lukisan dan membuat jurnal visual",
+      "penjelasan": [
+        "Duduklah berkelompok empat atau lima orang.",
+        "Pilih dua lukisan yang bahannya berbeda.",
+        "Perhatikan detailnya dari dekat.",
+        "Bandingkan bahan yang dipakai, lalu bandingkan alatnya.",
+        "Tanyakan: apakah warnanya menutupi semua permukaan atau transparan?",
+        "Catat perbedaannya, lalu presentasikan temuan kelompokmu.",
+        "Kamu juga bisa membuat jurnal visual dari satu lukisan pilihanmu."
+      ],
+      "contoh": [
+        "Lukisan A pakai krayon, tebal. Lukisan B pakai cat air, transparan."
+      ],
+      "ideInteraksi": "Anak membuka dua lukisan berdampingan lalu menempel kartu alat dan bahan pada tabel jurnal visual.",
+      "gambar": [
+        "Dua lukisan berdampingan dan tabel alat dan bahan."
+      ]
+    },
+    {
+      "id": "karya-tiga-dimensi",
+      "judul": "Alat dan bahan karya tiga dimensi",
+      "penjelasan": [
+        "Karya tiga dimensi juga dibuat dengan alat dan bahan tertentu.",
+        "Contohnya lukisan pada gerabah, pot, piring, caping, dan patung kecil.",
+        "Perhatikan detailnya, lalu catat alat dan bahan yang mungkin dipakai.",
+        "Kalau sekolah dekat sentra kerajinan, kita bisa belajar langsung dari senimannya.",
+        "Siapkan daftar pertanyaan sebelum berkunjung.",
+        "Amati seniman bekerja, bertanya, lalu catat hal penting.",
+        "Ceritakan pengalamanmu kepada adik kelas 3."
+      ],
+      "contoh": [
+        "Caping dari anyaman bambu yang dilukis.",
+        "Pot tanah liat yang dicat."
+      ],
+      "ideInteraksi": "Anak memutar karya tiga dimensi di layar untuk melihat semua sisi, lalu menandai bahan dan alatnya.",
+      "gambar": [
+        "Gerabah, pot, piring, caping, dan patung kecil di atas meja."
+      ]
+    },
+    {
+      "id": "tebak-gambar",
+      "judul": "Bermain tebak gambar",
+      "penjelasan": [
+        "Kelas dibagi menjadi dua tim.",
+        "Satu anak memegang gambar karya dan anak lain menebak bergiliran.",
+        "Tim penebak menyebutkan petunjuk ciri alat dan bahan.",
+        "Misalnya, \"warnanya tipis dan arsirannya terlihat\".",
+        "Tidak ada yang menang atau kalah dalam permainan ini.",
+        "Tujuannya melatih kita menelaah alat dan bahan dalam karya."
+      ],
+      "contoh": [
+        "Petunjuk: \"warnanya transparan dan ada cipratan.\" Tebakan: cat air."
+      ],
+      "ideInteraksi": "Kak Tata memberi petunjuk satu per satu. Anak menebak karya yang cocok dari beberapa kartu.",
+      "gambar": [
+        "Anak-anak bermain tebak gambar di depan kelas."
+      ]
+    }
+  ],
+  "ideGame": "Detektif Karya: anak menjadi detektif di museum mini. Tiap ruangan memamerkan karya dua atau tiga dimensi. Anak memakai kaca pembesar untuk mencari petunjuk (arsiran, remah krayon, cipratan, bekas potongan), lalu menyusun berkas jurnal visual berisi alat dan bahannya. Berkas yang lengkap membuka ruangan berikutnya.",
+  "rangkuman": [
+    "Alat ada untuk menggambar, membentuk, memotong, dan mengukur.",
+    "Plastisin dan tanah liat adalah bahan lunak yang mudah dibentuk tangan.",
+    "Pensil warna dan krayon pewarna kering; cat air dan cat akrilik pewarna basah.",
+    "Ciri karya menunjukkan alat dan bahannya: tipis, tebal, transparan, atau rata.",
+    "Hasil telaah bisa dicatat dalam jurnal visual dan dipresentasikan."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak ke pameran atau museum seni terdekat. Tanyakan alat dan bahan apa yang dipakai senimannya.",
+      "belum-konsisten": "Ajak anak meraba benda di rumah (pasir, kertas, plastik) lalu menebak bahannya dengan mata tertutup.",
+      "perlu-didampingi": "Bandingkan dua gambar sederhana di rumah, misalnya krayon dan pensil warna. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Meraba bahan dan mengenal alat",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kartu raba bahan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kamu meraba kartu dengan mata tertutup. Teksturnya kasar dan berbutir. Bahan apa itu?",
+                "pilihan": [
+                  {
+                    "id": "pasir",
+                    "label": "Pasir"
+                  },
+                  {
+                    "id": "potongan-plastik",
+                    "label": "Potongan plastik"
+                  },
+                  {
+                    "id": "potongan-kertas",
+                    "label": "Potongan kertas"
+                  }
+                ],
+                "kunci": "pasir",
+                "petunjuk": "Bayangkan bahan yang ada di pantai.",
+                "alasan": "Pasir terasa kasar dan berbutir saat diraba."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Saat menebak kartu bahan, apa yang dipakai untuk mengenali bahannya?",
+                "pilihan": [
+                  {
+                    "id": "warna-kartu",
+                    "label": "Warna kartu"
+                  },
+                  {
+                    "id": "tekstur-yang-diraba-tangan",
+                    "label": "Tekstur yang diraba tangan"
+                  },
+                  {
+                    "id": "bunyi-kartu",
+                    "label": "Bunyi kartu"
+                  }
+                ],
+                "kunci": "tekstur-yang-diraba-tangan",
+                "petunjuk": "Matamu sedang tertutup.",
+                "alasan": "Kartu ditebak berdasarkan tekstur yang diraba, karena mata tertutup."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Jenis alat",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana alat untuk memotong?",
+                "pilihan": [
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris",
+                    "gambar": "Penggaris besi"
+                  },
+                  {
+                    "id": "butsir",
+                    "label": "Butsir",
+                    "gambar": "Butsir kayu"
+                  },
+                  {
+                    "id": "cutter",
+                    "label": "Cutter",
+                    "gambar": "Cutter merah"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Sebatang krayon"
+                  }
+                ],
+                "kunci": "cutter",
+                "petunjuk": "Cari alat yang punya mata pisau.",
+                "alasan": "Cutter adalah alat untuk memotong, seperti gunting."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana alat untuk mengukur?",
+                "pilihan": [
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting hijau"
+                  },
+                  {
+                    "id": "butsir",
+                    "label": "Butsir",
+                    "gambar": "Butsir kayu"
+                  },
+                  {
+                    "id": "kuas",
+                    "label": "Kuas",
+                    "gambar": "Kuas cat"
+                  },
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris",
+                    "gambar": "Penggaris besi"
+                  }
+                ],
+                "kunci": "penggaris",
+                "petunjuk": "Cari alat yang punya garis-garis angka.",
+                "alasan": "Penggaris dipakai untuk mengukur."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bekas potongan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Tepi kertas pada sebuah kolase tidak rata dan berserabut. Kertas itu kemungkinan diapakan?",
+                "pilihan": [
+                  {
+                    "id": "dipotong-gunting",
+                    "label": "Dipotong gunting"
+                  },
+                  {
+                    "id": "disobek-dengan-tangan",
+                    "label": "Disobek dengan tangan"
+                  },
+                  {
+                    "id": "diukur-penggaris",
+                    "label": "Diukur penggaris"
+                  }
+                ],
+                "kunci": "disobek-dengan-tangan",
+                "petunjuk": "Lihat bekas potongannya dari dekat.",
+                "alasan": "Kertas yang disobek tepinya tidak rata, berbeda dengan potongan gunting."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pertanyaan mana yang membantu menebak alat pada sebuah karya?",
+                "pilihan": [
+                  {
+                    "id": "berapa-harga-karya-ini",
+                    "label": "Berapa harga karya ini?"
+                  },
+                  {
+                    "id": "siapa-teman-pembuatnya",
+                    "label": "Siapa teman pembuatnya?"
+                  },
+                  {
+                    "id": "apakah-karya-ini-dipotong-gunt",
+                    "label": "Apakah karya ini dipotong gunting atau disobek?"
+                  }
+                ],
+                "kunci": "apakah-karya-ini-dipotong-gunt",
+                "petunjuk": "Pikirkan bekas alat pada karya.",
+                "alasan": "Melihat bekas potongan membantu menebak alat yang dipakai."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Alat dan gunanya",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan gunanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Butsir",
+                    "kanan": "Membentuk"
+                  },
+                  {
+                    "kiri": "Gunting",
+                    "kanan": "Memotong"
+                  },
+                  {
+                    "kiri": "Penggaris",
+                    "kanan": "Mengukur"
+                  }
+                ],
+                "petunjuk": "Penggaris punya garis-garis angka.",
+                "alasan": "Butsir untuk membentuk, gunting untuk memotong, penggaris untuk mengukur."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan gunanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pensil",
+                    "kanan": "Menggambar"
+                  },
+                  {
+                    "kiri": "Cutter",
+                    "kanan": "Memotong"
+                  },
+                  {
+                    "kiri": "Butsir",
+                    "kanan": "Membentuk"
+                  }
+                ],
+                "petunjuk": "Butsir dipakai pada tanah liat.",
+                "alasan": "Pensil untuk menggambar, cutter untuk memotong, butsir untuk membentuk."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Bahan lunak dan pewarna",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bahan lunak",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk bahan lunak?",
+                "pilihan": [
+                  {
+                    "id": "plastisin",
+                    "label": "Plastisin",
+                    "gambar": "Balok plastisin warna"
+                  },
+                  {
+                    "id": "batu",
+                    "label": "Batu",
+                    "gambar": "Bongkahan batu"
+                  },
+                  {
+                    "id": "paku",
+                    "label": "Paku",
+                    "gambar": "Beberapa paku"
+                  }
+                ],
+                "kunci": "plastisin",
+                "petunjuk": "Bahan lunak mudah dibentuk dengan tangan.",
+                "alasan": "Plastisin mudah dipencet dan dibentuk dengan tangan, jadi termasuk bahan lunak."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Patung batu dibuat dengan cara apa?",
+                "pilihan": [
+                  {
+                    "id": "dipencet-dengan-jari",
+                    "label": "Dipencet dengan jari"
+                  },
+                  {
+                    "id": "dipahat-dengan-alat",
+                    "label": "Dipahat dengan alat"
+                  },
+                  {
+                    "id": "diremas-dengan-tangan",
+                    "label": "Diremas dengan tangan"
+                  }
+                ],
+                "kunci": "dipahat-dengan-alat",
+                "petunjuk": "Batu adalah bahan keras.",
+                "alasan": "Batu keras, jadi patung batu dibuat dengan dipahat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pewarna kering dan basah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pewarna dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Krayon",
+                    "kanan": "Pewarna kering"
+                  },
+                  {
+                    "kiri": "Cat air",
+                    "kanan": "Pewarna basah"
+                  }
+                ],
+                "petunjuk": "Pewarna basah dipakai dengan air.",
+                "alasan": "Krayon termasuk pewarna kering. Cat air termasuk pewarna basah."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pewarna dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pensil warna",
+                    "kanan": "Pewarna kering"
+                  },
+                  {
+                    "kiri": "Cat akrilik",
+                    "kanan": "Pewarna basah"
+                  }
+                ],
+                "petunjuk": "Cat dipakai dengan kuas dan air.",
+                "alasan": "Pensil warna pewarna kering. Cat akrilik pewarna basah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Pewarna dan air",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Sebuah lukisan terkena air dan warnanya luntur. Lukisan itu kemungkinan memakai apa?",
+                "pilihan": [
+                  {
+                    "id": "krayon",
+                    "label": "Krayon"
+                  },
+                  {
+                    "id": "pensil-biasa",
+                    "label": "Pensil biasa"
+                  },
+                  {
+                    "id": "cat-air",
+                    "label": "Cat air"
+                  }
+                ],
+                "kunci": "cat-air",
+                "petunjuk": "Ingat pertanyaan guru di awal pelajaran.",
+                "alasan": "Lukisan cat air bisa luntur bila terkena air, sedangkan krayon tidak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Gambar krayon terkena air. Apa yang terjadi pada warnanya?",
+                "pilihan": [
+                  {
+                    "id": "tidak-luntur",
+                    "label": "Tidak luntur"
+                  },
+                  {
+                    "id": "luntur-semua",
+                    "label": "Luntur semua"
+                  },
+                  {
+                    "id": "berubah-jadi-cat-air",
+                    "label": "Berubah jadi cat air"
+                  }
+                ],
+                "kunci": "tidak-luntur",
+                "petunjuk": "Krayon termasuk pewarna kering.",
+                "alasan": "Warna krayon tidak luntur saat terkena air."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Ciri karya dari alat dan bahannya",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Ciri pensil warna dan krayon",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Warnanya tipis, kertas masih agak terlihat, dan arsirannya tampak. Karya itu memakai apa?",
+                "pilihan": [
+                  {
+                    "id": "krayon",
+                    "label": "Krayon"
+                  },
+                  {
+                    "id": "cat-akrilik",
+                    "label": "Cat akrilik"
+                  },
+                  {
+                    "id": "pensil-warna",
+                    "label": "Pensil warna"
+                  },
+                  {
+                    "id": "cat-air",
+                    "label": "Cat air"
+                  }
+                ],
+                "kunci": "pensil-warna",
+                "petunjuk": "Pewarna ini digoreskan berulang-ulang dengan arsiran.",
+                "alasan": "Ciri karya pensil warna: warna tipis, kertas agak terlihat, arsiran tampak."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Warnanya tebal, mencolok, dan ada remah-remah kecil. Karya itu memakai apa?",
+                "pilihan": [
+                  {
+                    "id": "pensil-warna",
+                    "label": "Pensil warna"
+                  },
+                  {
+                    "id": "cat-air",
+                    "label": "Cat air"
+                  },
+                  {
+                    "id": "cat-akrilik",
+                    "label": "Cat akrilik"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon"
+                  }
+                ],
+                "kunci": "krayon",
+                "petunjuk": "Pewarna ini bisa meninggalkan remah.",
+                "alasan": "Ciri karya krayon: tebal, tegas, mencolok, dan ada remah krayon."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Ciri cat air dan akrilik",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Warnanya transparan dan ada bercak cipratan. Karya itu memakai apa?",
+                "pilihan": [
+                  {
+                    "id": "cat-air",
+                    "label": "Cat air"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon"
+                  },
+                  {
+                    "id": "pensil-warna",
+                    "label": "Pensil warna"
+                  },
+                  {
+                    "id": "cat-akrilik",
+                    "label": "Cat akrilik"
+                  }
+                ],
+                "kunci": "cat-air",
+                "petunjuk": "Transparan berarti tembus pandang.",
+                "alasan": "Ciri karya cat air: transparan, ada cipratan, sapuannya bebas."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Warnanya menutup seluruh kertas dan bisa dibuat rata atau bergradasi. Karya itu memakai apa?",
+                "pilihan": [
+                  {
+                    "id": "pensil-warna",
+                    "label": "Pensil warna"
+                  },
+                  {
+                    "id": "cat-akrilik",
+                    "label": "Cat akrilik"
+                  },
+                  {
+                    "id": "cat-air",
+                    "label": "Cat air"
+                  },
+                  {
+                    "id": "pensil-biasa",
+                    "label": "Pensil biasa"
+                  }
+                ],
+                "kunci": "cat-akrilik",
+                "petunjuk": "Cari cat yang menutup semua permukaan.",
+                "alasan": "Cat akrilik menutup semua permukaan dan bisa dibuat rata atau bergradasi."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pertanyaan pemantik bahan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Pertanyaan mana yang membantu menebak bahan pewarna?",
+                "pilihan": [
+                  {
+                    "id": "kapan-karya-ini-dibuat",
+                    "label": "Kapan karya ini dibuat?"
+                  },
+                  {
+                    "id": "di-mana-karya-ini-dijual",
+                    "label": "Di mana karya ini dijual?"
+                  },
+                  {
+                    "id": "warnanya-menutupi-permukaan-at",
+                    "label": "Warnanya menutupi permukaan atau transparan?"
+                  }
+                ],
+                "kunci": "warnanya-menutupi-permukaan-at",
+                "petunjuk": "Fokus pada tampilan warna.",
+                "alasan": "Melihat apakah warna menutupi permukaan atau transparan membantu menebak pewarnanya."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Karya memadukan ciri krayon dan cat air. Karya itu disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "karya-media-campuran",
+                    "label": "Karya media campuran"
+                  },
+                  {
+                    "id": "karya-pensil-warna",
+                    "label": "Karya pensil warna"
+                  },
+                  {
+                    "id": "karya-tanpa-bahan",
+                    "label": "Karya tanpa bahan"
+                  }
+                ],
+                "kunci": "karya-media-campuran",
+                "petunjuk": "Ada lebih dari satu jenis bahan.",
+                "alasan": "Karya media campuran menggabungkan beberapa ciri alat dan bahan."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Pensil warna dan cat air",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Rina mewarnai dengan pensil warna lalu menyapunya dengan kuas basah. Hasilnya seperti apa?",
+                "pilihan": [
+                  {
+                    "id": "mirip-karya-krayon",
+                    "label": "Mirip karya krayon"
+                  },
+                  {
+                    "id": "mirip-lukisan-cat-air",
+                    "label": "Mirip lukisan cat air"
+                  },
+                  {
+                    "id": "tidak-berubah-sama-sekali",
+                    "label": "Tidak berubah sama sekali"
+                  }
+                ],
+                "kunci": "mirip-lukisan-cat-air",
+                "petunjuk": "Air membuat warna melebar dan tipis.",
+                "alasan": "Hasilnya mirip cat air. Bedanya hanya pada alat dan cara membuatnya."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Dua lukisan tampak transparan. Yang satu cat air, yang lain pensil warna yang dibasahi. Apa bedanya?",
+                "pilihan": [
+                  {
+                    "id": "hasilnya-pasti-jauh-berbeda",
+                    "label": "Hasilnya pasti jauh berbeda"
+                  },
+                  {
+                    "id": "tidak-ada-yang-memakai-air",
+                    "label": "Tidak ada yang memakai air"
+                  },
+                  {
+                    "id": "alat-dan-cara-membuatnya",
+                    "label": "Alat dan cara membuatnya"
+                  }
+                ],
+                "kunci": "alat-dan-cara-membuatnya",
+                "petunjuk": "Keduanya memakai air.",
+                "alasan": "Keduanya sama-sama bergaya cat air. Perbedaannya pada alat dan alur pembuatannya."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Menelaah, mencatat, dan bermain",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah membandingkan lukisan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah Aktivitas 1.",
+                "butir": [
+                  "Pilih dua lukisan",
+                  "Perhatikan detail karya",
+                  "Bandingkan bahan dan alatnya",
+                  "Catat perbedaannya",
+                  "Presentasikan temuan"
+                ],
+                "petunjuk": "Presentasi dilakukan paling akhir.",
+                "alasan": "Pilih lukisan, amati detail, bandingkan, catat, lalu presentasikan."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat jurnal visual.",
+                "butir": [
+                  "Pilih satu karya",
+                  "Perhatikan detail karya",
+                  "Catat karakter alat dan bahan",
+                  "Buat jurnal visual"
+                ],
+                "petunjuk": "Jurnal dibuat dari catatan temuanmu.",
+                "alasan": "Pilih karya, amati, catat, lalu tuangkan ke jurnal visual."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Karya tiga dimensi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk karya tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "gerabah-berlukis",
+                    "label": "Gerabah berlukis",
+                    "gambar": "Gerabah berlukis"
+                  },
+                  {
+                    "id": "lukisan-di-kertas",
+                    "label": "Lukisan di kertas",
+                    "gambar": "Lukisan di kertas"
+                  },
+                  {
+                    "id": "poster-di-dinding",
+                    "label": "Poster di dinding",
+                    "gambar": "Poster di dinding"
+                  }
+                ],
+                "kunci": "gerabah-berlukis",
+                "petunjuk": "Karya tiga dimensi bisa dilihat dari banyak sisi.",
+                "alasan": "Gerabah berlukis punya panjang, lebar, dan tinggi, jadi tiga dimensi."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk karya tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "gambar-krayon",
+                    "label": "Gambar krayon",
+                    "gambar": "Gambar krayon"
+                  },
+                  {
+                    "id": "caping-berlukis",
+                    "label": "Caping berlukis",
+                    "gambar": "Caping berlukis"
+                  },
+                  {
+                    "id": "kartu-ucapan-datar",
+                    "label": "Kartu ucapan datar",
+                    "gambar": "Kartu ucapan datar"
+                  }
+                ],
+                "kunci": "caping-berlukis",
+                "petunjuk": "Bayangkan benda yang bisa diputar.",
+                "alasan": "Caping berlukis adalah karya tiga dimensi yang bisa dilihat dari berbagai arah."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Belajar dari seniman",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah belajar langsung dari seniman.",
+                "butir": [
+                  "Tulis daftar pertanyaan",
+                  "Amati seniman bekerja",
+                  "Tanya jawab dengan seniman",
+                  "Catat hal penting",
+                  "Ceritakan kepada adik kelas"
+                ],
+                "petunjuk": "Pertanyaan disiapkan sebelum berangkat.",
+                "alasan": "Siapkan pertanyaan, amati, bertanya, catat, lalu bercerita kepada adik kelas 3."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah Aktivitas 3.",
+                "butir": [
+                  "Duduk berkelompok",
+                  "Pilih satu karya tiga dimensi",
+                  "Perhatikan detail karya",
+                  "Catat hasil identifikasi",
+                  "Presentasikan temuan"
+                ],
+                "petunjuk": "Kelompok dibentuk lebih dulu.",
+                "alasan": "Berkelompok, pilih karya, amati, catat, lalu presentasikan."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Permainan tebak gambar",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Dalam permainan tebak gambar, siapa yang menang?",
+                "pilihan": [
+                  {
+                    "id": "tim-yang-paling-cepat",
+                    "label": "Tim yang paling cepat"
+                  },
+                  {
+                    "id": "tim-yang-paling-ramai",
+                    "label": "Tim yang paling ramai"
+                  },
+                  {
+                    "id": "tidak-ada-yang-menang-atau-kal",
+                    "label": "Tidak ada yang menang atau kalah"
+                  }
+                ],
+                "kunci": "tidak-ada-yang-menang-atau-kal",
+                "petunjuk": "Ingat tujuan permainan ini.",
+                "alasan": "Tidak ada pemenang. Tujuannya menelaah karakteristik alat dan bahan."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Petunjuk apa yang disebutkan tim penebak?",
+                "pilihan": [
+                  {
+                    "id": "ciri-alat-dan-bahan-karya",
+                    "label": "Ciri alat dan bahan karya"
+                  },
+                  {
+                    "id": "nama-pembuat-karya",
+                    "label": "Nama pembuat karya"
+                  },
+                  {
+                    "id": "harga-karya",
+                    "label": "Harga karya"
+                  }
+                ],
+                "kunci": "ciri-alat-dan-bahan-karya",
+                "petunjuk": "Permainan ini melatih menelaah alat dan bahan.",
+                "alasan": "Tim penebak menyebutkan petunjuk karakter bahan dan alat sebelum menebak."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

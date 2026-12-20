@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | seni-rupa | 1 | Menggambar Sketsa | review-guru | 2026-12-20 | `konten/kelas-4/seni-rupa/bab-01-menggambar-sketsa/` |
+| 4 | seni-rupa | 2 | Menelaah Karakteristik Alat dan Bahan | review-guru | 2026-12-20 | `konten/kelas-4/seni-rupa/bab-02-menelaah-karakteristik-alat-dan-bahan/` |

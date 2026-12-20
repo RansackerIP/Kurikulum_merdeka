@@ -9,7 +9,7 @@ Urutan mengikuti buku (6 bab, satu TP per bab dari Tabel Skema Pembelajaran tiap
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Menggambar Sketsa | `rupa-4-1` | `bab-01-menggambar-sketsa/` | 17-42 | Berpikir dan Bekerja Artistik | `rupa-3-1` | review-guru |
-| 2 | Menelaah Karakteristik Alat dan Bahan | `rupa-4-2` | – | 43-66 | Berpikir dan Bekerja Artistik | `rupa-3-2`, `rupa-1-3` | mentah |
+| 2 | Menelaah Karakteristik Alat dan Bahan | `rupa-4-2` | `bab-02-menelaah-karakteristik-alat-dan-bahan/` | 43-66 | Berpikir dan Bekerja Artistik | `rupa-3-2`, `rupa-1-3` | review-guru |
 | 3 | Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi | `rupa-4-3` | – | 67-100 | Menciptakan | `rupa-4-1`, `rupa-4-2` | mentah |
 | 4 | Membuat Konstruksi Sederhana | `rupa-4-4` | – | 101-118 | Berpikir dan Bekerja Artistik, Menciptakan | `rupa-4-3` | mentah |
 | 5 | Menanggapi Karya Seni Rupa | `rupa-4-5` | – | 119-134 | Berdampak | – | mentah |
