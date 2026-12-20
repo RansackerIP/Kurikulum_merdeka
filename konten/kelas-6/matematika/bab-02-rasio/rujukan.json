@@ -1,0 +1,904 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-6-2",
+  "fase": "C",
+  "elemen": [
+    "Aljabar",
+    "Pengukuran"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-5-2",
+    "mtk-6-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-900-4",
+      "file": "sumber/kelas-6/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-917-2",
+      "file": "sumber/kelas-6/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Di akhir kelas VI, peserta didik dapat bernalar secara proporsional untuk menyelesaikan masalah sehari-hari dengan rasio satuan. Mereka dapat menggunakan operasi perkalian dan pembagian dalam menyelesaikan masalah sehari-hari yang terkait dengan proporsi.",
+      "elemen": "Aljabar",
+      "halaman": {
+        "bukuGuru": [
+          "6"
+        ]
+      }
+    },
+    {
+      "teks": "Di akhir kelas VI, peserta didik dapat menghitung durasi waktu.",
+      "elemen": "Pengukuran",
+      "halaman": {
+        "bukuGuru": [
+          "6"
+        ]
+      }
+    },
+    {
+      "teks": "Di akhir fase C, peserta didik dapat mengisi nilai yang belum diketahui dalam sebuah kalimat matematika yang berkaitan dengan penjumlahan, pengurangan, perkalian, dan pembagian pada bilangan cacah sampai 1.000 (contoh: 10 x ... = 900, dan 900 : ... = 10) Peserta didik dapat mengidentifikasi, meniru, dan mengembangkan pola bilangan membesar dan mengecil yang melibatkan perkalian dan pembagian. Mereka dapat bernalar secara proporsional untuk menyelesaikan masalah sehari-hari dengan rasio satuan. Mereka dapat menggunakan operasi perkalian dan pembagian dalam menyelesaikan masalah sehari-hari yang terkait dengan proporsi.",
+      "elemen": "Aljabar",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "memahami konsep rasio dan menggunakan bahasa rasio untuk menjelaskan hubungan perbandingan antara dua besaran",
+      "halaman": {
+        "bukuGuru": [
+          "58",
+          "6"
+        ],
+        "bukuSiswa": [
+          "48"
+        ]
+      }
+    },
+    {
+      "teks": "menentukan kesamaan rasio dengan menggunakan tabel rasio",
+      "halaman": {
+        "bukuGuru": [
+          "58",
+          "6"
+        ],
+        "bukuSiswa": [
+          "48"
+        ]
+      }
+    },
+    {
+      "teks": "menentukan rasio satuan",
+      "halaman": {
+        "bukuGuru": [
+          "58",
+          "7"
+        ],
+        "bukuSiswa": [
+          "48"
+        ]
+      }
+    },
+    {
+      "teks": "menentukan rasio bagian terhadap bagian dan rasio bagian terhadap keseluruhan",
+      "halaman": {
+        "bukuGuru": [
+          "58",
+          "7"
+        ],
+        "bukuSiswa": [
+          "48"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Konsep Rasio",
+      "pembagian": "buku",
+      "materiId": [
+        "membandingkan-benda",
+        "pengertian-rasio"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "62-68"
+        ],
+        "bukuSiswa": [
+          "50-55"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Konsep Kesamaan Rasio",
+      "pembagian": "buku",
+      "materiId": [
+        "kesamaan-rasio",
+        "rasio-satuan"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "68-76"
+        ],
+        "bukuSiswa": [
+          "56-65"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Penerapan Rasio",
+      "pembagian": "buku",
+      "materiId": [
+        "bagian-dan-keseluruhan",
+        "rasio-durasi-waktu"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "76-81"
+        ],
+        "bukuSiswa": [
+          "66-71"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "52-53"
+        ]
+      },
+      "catatan": "Eksplorasi 2.2 bagian d."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "52-53"
+        ]
+      },
+      "catatan": "Eksplorasi 2.2 bagian e."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "67"
+        ],
+        "bukuSiswa": [
+          "54"
+        ]
+      },
+      "catatan": "Latihan 2.1 no. 2a."
+    },
+    {
+      "varianId": "p1-a4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ],
+        "bukuSiswa": [
+          "72"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 1a."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "64-65"
+        ],
+        "bukuSiswa": [
+          "50-51"
+        ]
+      },
+      "catatan": "Ayo Mencoba Eksplorasi 2.1; isi dan harga paket dari kunci BG."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "64"
+        ],
+        "bukuSiswa": [
+          "50-51"
+        ]
+      },
+      "catatan": "Eksplorasi 2.1 bagian c; Paket B dari Miskonsepsi BG hlm. 64."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "60"
+        ]
+      },
+      "catatan": "Contoh perbandingan multiplikatif pada Konsep Matematika BG."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "53"
+        ]
+      },
+      "catatan": "Ayo Bekerja Sama."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "67"
+        ],
+        "bukuSiswa": [
+          "54-55"
+        ]
+      },
+      "catatan": "Latihan 2.1 no. 2b."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "67"
+        ],
+        "bukuSiswa": [
+          "55"
+        ]
+      },
+      "catatan": "Latihan 2.1 no. 2c."
+    },
+    {
+      "varianId": "p1-c4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "67"
+        ],
+        "bukuSiswa": [
+          "55"
+        ]
+      },
+      "catatan": "Latihan 2.1 no. 3."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "71"
+        ],
+        "bukuSiswa": [
+          "58-59"
+        ]
+      },
+      "catatan": "Eksplorasi 2.3 bagian a dan Tahukah Kalian."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "59"
+        ]
+      },
+      "catatan": "Contoh Tahukah Kalian (pecahan senilai)."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "75-76"
+        ],
+        "bukuSiswa": [
+          "65"
+        ]
+      },
+      "catatan": "Ayo Berefleksi bagian a."
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "76"
+        ],
+        "bukuSiswa": [
+          "65"
+        ]
+      },
+      "catatan": "Ayo Berefleksi bagian a."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "71"
+        ],
+        "bukuSiswa": [
+          "57"
+        ]
+      },
+      "catatan": "Eksplorasi 2.3 bagian b."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "71"
+        ],
+        "bukuSiswa": [
+          "57"
+        ]
+      },
+      "catatan": "Eksplorasi 2.3 bagian c."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "74"
+        ],
+        "bukuSiswa": [
+          "64"
+        ]
+      },
+      "catatan": "Latihan 2.2 no. 1."
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "74-75"
+        ],
+        "bukuSiswa": [
+          "64-65"
+        ]
+      },
+      "catatan": "Latihan 2.2 no. 2."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "75"
+        ],
+        "bukuSiswa": [
+          "65"
+        ]
+      },
+      "catatan": "Latihan 2.2 no. 3."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ],
+        "bukuSiswa": [
+          "72"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "72"
+        ],
+        "bukuSiswa": [
+          "60"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kritis Subbab B.1."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "73"
+        ],
+        "bukuSiswa": [
+          "61-62"
+        ]
+      },
+      "catatan": "Eksplorasi 2.4 langkah 1."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "73"
+        ],
+        "bukuSiswa": [
+          "61-62"
+        ]
+      },
+      "catatan": "Eksplorasi 2.4 langkah 2."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "75"
+        ],
+        "bukuSiswa": [
+          "65"
+        ]
+      },
+      "catatan": "Latihan 2.2 no. 4a."
+    },
+    {
+      "varianId": "p3-a4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ],
+        "bukuSiswa": [
+          "72-73"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3; isi kemasan dari kunci BG."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "73"
+        ],
+        "bukuSiswa": [
+          "61-62"
+        ]
+      },
+      "catatan": "Eksplorasi 2.4 langkah 3."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ],
+        "bukuSiswa": [
+          "72-73"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3. BG menulis Rp35.000 untuk kemasan kedua; gambar BS Rp34.500 (34.500 : 15 = 2.300 sesuai kunci)."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "64-65"
+        ],
+        "bukuSiswa": [
+          "50-51"
+        ]
+      },
+      "catatan": "Eksplorasi 2.1."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "73"
+        ],
+        "bukuSiswa": [
+          "63"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kritis Subbab B.2 bagian a."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "73"
+        ],
+        "bukuSiswa": [
+          "63"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kritis Subbab B.2 bagian b."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "75"
+        ],
+        "bukuSiswa": [
+          "65"
+        ]
+      },
+      "catatan": "Latihan 2.2 no. 4b."
+    },
+    {
+      "varianId": "p3-c4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "83"
+        ],
+        "bukuSiswa": [
+          "73"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5a."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "77"
+        ],
+        "bukuSiswa": [
+          "66"
+        ]
+      },
+      "catatan": "Permasalahan Subbab C."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "78"
+        ],
+        "bukuSiswa": [
+          "67"
+        ]
+      },
+      "catatan": "Eksplorasi 2.5 bagian b. Kunci BG menulis 5 : 9 karena kolom tabelnya tertukar; menurut BS tanaman hias 4 bagian."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "78"
+        ],
+        "bukuSiswa": [
+          "67"
+        ]
+      },
+      "catatan": "Eksplorasi 2.5 bagian c (kunci BG 4 : 9, tertukar)."
+    },
+    {
+      "varianId": "p4-a4",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ],
+        "bukuSiswa": [
+          "73"
+        ]
+      },
+      "catatan": "Dari Uji Kompetensi no. 4 (tabel rasio BG)."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "78"
+        ],
+        "bukuSiswa": [
+          "67"
+        ]
+      },
+      "catatan": "Eksplorasi 2.5 bagian d."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "78"
+        ],
+        "bukuSiswa": [
+          "67"
+        ]
+      },
+      "catatan": "Eksplorasi 2.5 bagian d."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ],
+        "bukuSiswa": [
+          "73"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4."
+    },
+    {
+      "varianId": "p4-b4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "71"
+        ]
+      },
+      "catatan": "Latihan 2.3 no. 1. Kunci BG menulis 32 orang (tabel tersalin dari Eksplorasi 2.5); dengan pengali 30 hasilnya 270 anak dan 120 dewasa."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "79"
+        ],
+        "bukuSiswa": [
+          "69"
+        ]
+      },
+      "catatan": "Eksplorasi 2.6 bagian b."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "79"
+        ],
+        "bukuSiswa": [
+          "69"
+        ]
+      },
+      "catatan": "Eksplorasi 2.6 bagian c."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "80"
+        ],
+        "bukuSiswa": [
+          "70"
+        ]
+      },
+      "catatan": "Ayo Bekerja Sama Subbab C.2."
+    },
+    {
+      "varianId": "p4-c4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "80"
+        ],
+        "bukuSiswa": [
+          "69"
+        ]
+      },
+      "catatan": "Eksplorasi 2.6 bagian e."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "70",
+          "71"
+        ]
+      },
+      "catatan": "Latihan 2.3 no. 3 baris 1."
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "71"
+        ]
+      },
+      "catatan": "Latihan 2.3 no. 3 baris 3."
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "71"
+        ]
+      },
+      "catatan": "Latihan 2.3 no. 2b."
+    },
+    {
+      "varianId": "p4-d4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "71"
+        ]
+      },
+      "catatan": "Latihan 2.3 no. 2c."
+    }
+  ],
+  "alatBantu": [
+    "alat-tabel-rasio",
+    "alat-tangga-satuan-waktu",
+    "alat-uang-mainan"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 6 bagian)",
+      "keterangan": "Subbab A-C dari buku; tiap subbab dibagi 2 sesuai sub-subbab buku. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 2.1-2.6 dan Pembuka Bab."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal isian buku dijadikan soal pilihan."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Disusun penyusun dari Diferensiasi BG dan kegiatan buku (resep, harga)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab dan Kata Kunci BS hlm. 48."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "Dari bagian Miskonsepsi BG hlm. 64, 66, 71, 74, 80 dan Konsep Matematika BG hlm. 60; dirumuskan ulang penyusun."
+    },
+    {
+      "bagian": "elemen Pengukuran",
+      "keterangan": "Buku tidak menulis elemen per bab. Subbab C.2 (rasio pada durasi waktu) dipetakan penyusun ke CP Pengukuran kelas VI \"menghitung durasi waktu\"."
+    }
+  ],
+  "catatanReview": [
+    "Elemen Aljabar (rasio satuan, proporsi) dari CP Kelas VI BG hlm. 6; elemen Pengukuran (durasi waktu) ditambahkan penyusun untuk Subbab C.2.",
+    "Prasyarat mtk-5-2 dan mtk-6-1 disimpulkan penyusun dari Ayo Mengingat Kembali BS hlm. 49 dan Tahukah Kalian BS hlm. 59.",
+    "Skema Pembelajaran BG hlm. 61 menaruh rasio bagian terhadap bagian di Kesamaan Rasio dan rasio satuan di Penerapan Rasio, berbeda dengan isi BS dan Panduan Pembelajaran BG. App mengikuti urutan BS (rasio satuan di Subbab B, rasio bagian di Subbab C).",
+    "Kunci Eksplorasi 2.5 BG hlm. 78 menukar kolom tanaman hias dan tanaman obat (hias : seluruh = 5 : 9). Menurut BS rasio hias : obat = 4 : 5, jadi hias : seluruh = 4 : 9; jumlah sebenarnya di BG (32 hias, 40 obat) sudah sesuai BS.",
+    "Kunci Latihan 2.3 no. 1 BG hlm. 81 menulis 32 anak-anak dan 24 dewasa (angka tersalin dari tabel lain). Dengan total 390 dan rasio 9 : 4, pengalinya 30: 270 anak-anak dan 120 dewasa. App memakai 270.",
+    "Kunci Uji Kompetensi no. 3 BG hlm. 82 menulis Rp35.000 untuk kemasan 15 kotak; gambar BS menulis Rp34.500. 34.500 : 15 = 2.300 sesuai kunci, jadi app memakai Rp34.500. Isi kemasan (12 dan 15 kotak) hanya ada di kunci BG.",
+    "Isi dan harga Paket A dan B (Eksplorasi 2.1) dibaca dari kunci BG hlm. 65: Paket A 4 bibit Rp50.000, Paket B 3 bibit Rp40.000.",
+    "Ayo Bekerja Sama BS hlm. 70: pecahan waktu Tigor tidak terbaca di teks PDF; kunci BG (2/3 jam = 40 menit) dipakai.",
+    "Hubungan satuan waktu BS hlm. 70 memakai 1 bulan = 4 minggu dan 1 tahun = 365 hari sekaligus 12 bulan. App memakai hubungan buku (jahe merah 3 bulan = 12 minggu).",
+    "Latihan 2.1 no. 1 (bulan lahir teman sekelas) dan Pengayaan (resep makanan khas daerah) bergantung pada data anak sendiri; tidak dibuat soal.",
+    "Ayo Menggunakan Teknologi BS hlm. 60 berisi tautan situs luar; tidak dimasukkan ke app."
+  ]
+}

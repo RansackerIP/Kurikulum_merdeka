@@ -1,0 +1,1080 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-6-3",
+    "kelas": 6,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Kubus dan Balok",
+    "konsep": "mengonstruksi dan mengurai kubus, balok, dan gabungannya; tampak depan, kanan, dan atas susunan kubus; lokasi, jalur, dan jarak horizontal-vertikal pada sistem berpetak",
+    "tujuan": [
+      "menentukan hasil mengonstruksi dan mengurai kubus, balok, dan gabungannya",
+      "mengonstruksi bangun ruang berdasarkan representasi dua dimensi objek tersebut serta sebaliknya",
+      "Menggunakan sistem berpetak untuk menyatakan lokasi serta mendeskripsikan jalur dan menentukan jarak horizontal dan vertikal antara dua lokasi pada sistem berpetak"
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD Kelas VI (2022) hlm. 85-108; Buku Siswa Matematika untuk SD/MI Kelas VI (2022) hlm. 77-98.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 86 (sama dengan ATP Unit 6.3 hlm. 7). Lokasi di sistem berpetak ditulis (huruf,angka) tanpa spasi seperti buku, misalnya (B,4). Pada gambar isometrik, tampak depan = sisi kiri yang terlihat dan tampak kanan = sisi kanan yang terlihat."
+  },
+  "kataKunci": [
+    {
+      "kata": "mengonstruksi",
+      "arti": "Menyusun beberapa bangun ruang menjadi bangun ruang baru."
+    },
+    {
+      "kata": "mengurai",
+      "arti": "Memisahkan bangun ruang menjadi bangun-bangun ruang yang lebih kecil."
+    },
+    {
+      "kata": "tampak depan, kanan, atas",
+      "arti": "Bentuk bangun datar yang terlihat bila bangun ruang dilihat dari depan, kanan, atau atas."
+    },
+    {
+      "kata": "sistem berpetak",
+      "arti": "Kertas berpetak dengan garis berhuruf dan garis berangka untuk menyatakan lokasi."
+    },
+    {
+      "kata": "lokasi",
+      "arti": "Titik potong satu garis huruf dan satu garis angka, ditulis seperti (B,4)."
+    },
+    {
+      "kata": "jarak horizontal dan vertikal",
+      "arti": "Banyak petak ke kanan atau kiri dan banyak petak ke atas atau bawah antara dua lokasi."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "kubus-tersembunyi",
+      "anggapan": "Hanya kubus yang terlihat yang dihitung.",
+      "pelurusan": "Kubus di lantai atas pasti berdiri di atas kubus lain. Hitung juga kubus yang tertutup."
+    },
+    {
+      "id": "satu-sisi-saja",
+      "anggapan": "Saat menggambar tampak, anak hanya memperhatikan satu atau dua sisi.",
+      "pelurusan": "Lihat dari depan, kanan, dan atas satu per satu. Gambar tiap tampak sebagai bangun datar."
+    },
+    {
+      "id": "petak-bukan-garis",
+      "anggapan": "Lokasi ditulis dengan menunjuk kotak petak.",
+      "pelurusan": "Huruf dan angka menamai garis, bukan kotak. Lokasi ada di titik potong dua garis."
+    },
+    {
+      "id": "urutan-pasangan",
+      "anggapan": "Lokasi (B,4) ditulis (4,B).",
+      "pelurusan": "Tulis huruf dulu, lalu angka, seperti di buku."
+    },
+    {
+      "id": "jarak-diagonal",
+      "anggapan": "Jarak dua lokasi diukur miring lurus.",
+      "pelurusan": "Dalam sistem berpetak kita hanya bergerak mendatar dan tegak. Jumlahkan jarak horizontal dan vertikal."
+    }
+  ],
+  "materi": [
+    {
+      "id": "mengenal-bangun-ruang",
+      "judul": "Mengingat bangun ruang",
+      "penjelasan": [
+        "Kubus, balok, prisma, limas, tabung, kerucut, dan bola adalah bangun ruang.",
+        "Bola, tabung, dan kerucut dapat digelindingkan karena punya sisi lengkung.",
+        "Kubus dan balok mudah ditumpuk karena sisinya datar.",
+        "Prisma segitiga punya 5 sisi. Limas segi empat punya 5 titik sudut.",
+        "Balok punya 12 rusuk. Semua sisi kubus berbentuk persegi yang sama besar."
+      ],
+      "contoh": [
+        "Dadu berbentuk kubus",
+        "Kardus berbentuk balok",
+        "Kaleng susu berbentuk tabung"
+      ],
+      "ideInteraksi": "Anak memutar model bangun ruang 3D dan menyentuh sisinya. Sisi yang disentuh menyala dan dihitung.",
+      "gambar": [
+        "Deretan model bangun ruang: kubus, balok, prisma segitiga, limas segi empat, tabung, kerucut, dan bola."
+      ]
+    },
+    {
+      "id": "mengonstruksi",
+      "judul": "Menyusun kubus dan balok",
+      "penjelasan": [
+        "Beberapa kubus dapat disusun menjadi bangun ruang baru.",
+        "Tiga kubus yang disusun di satu lantai dapat berbentuk lurus atau berbentuk L.",
+        "Bentuk yang hanya diputar atau dibalik dianggap sama.",
+        "Dua kubus yang ditempel berjajar membentuk sebuah balok.",
+        "Tembok juga tersusun dari banyak batu bata yang berbentuk balok."
+      ],
+      "contoh": [
+        "3 kubus lurus",
+        "3 kubus berbentuk L",
+        "2 kubus berjajar = 1 balok"
+      ],
+      "ideInteraksi": "Anak menempel kubus satuan di papan isometrik. Bentuk yang sama setelah diputar diberi tanda sama.",
+      "gambar": [
+        "Kubus-kubus kecil berwarna disusun berbentuk lurus dan berbentuk L."
+      ]
+    },
+    {
+      "id": "mengurai",
+      "judul": "Mengurai dan menghitung penyusun",
+      "penjelasan": [
+        "Bangun ruang dapat diurai menjadi kubus atau balok yang lebih kecil.",
+        "Untuk menghitung, mulai dari lantai paling bawah, lalu naik satu per satu.",
+        "Ingat kubus yang tertutup kubus lain juga dihitung.",
+        "Angka di atas tumpukan menunjukkan banyak kardus di tumpukan itu.",
+        "Jumlahkan semua angka untuk mendapat banyak kardus."
+      ],
+      "contoh": [
+        "Tumpukan 1, 1, 1, 1, 2, 2 = 8 kardus",
+        "Susunan 4 kubus",
+        "Tiga balok bertumpuk"
+      ],
+      "ideInteraksi": "Anak mengetuk susunan kubus; susunan terurai per lantai dan angka tiap lantai muncul lalu dijumlahkan.",
+      "gambar": [
+        "Tumpukan kardus berbentuk kubus dengan angka banyak kardus di atas setiap tumpukan."
+      ]
+    },
+    {
+      "id": "menumpuk-hemat-lantai",
+      "judul": "Menumpuk kardus agar hemat lantai",
+      "penjelasan": [
+        "Pak Hasan punya 30 kardus berukuran 20 cm × 30 cm × 50 cm.",
+        "Supaya lantai hemat, kardus ditumpuk setinggi mungkin.",
+        "Sisi 50 cm dibuat tegak. Tinggi gudang 3,1 m atau 310 cm.",
+        "Satu tumpukan muat 6 kardus karena 6 × 50 cm = 300 cm.",
+        "30 kardus menjadi 5 tumpukan. Luas lantainya 5 × 20 × 30 = 3.000 cm²."
+      ],
+      "contoh": [
+        "6 × 50 cm = 300 cm",
+        "30 : 6 = 5 tumpukan",
+        "3.000 cm² = 0,3 m²"
+      ],
+      "ideInteraksi": "Anak memutar kardus dan menumpuknya di gudang. Penunjuk tinggi dan luas lantai berubah setiap kardus diletakkan.",
+      "gambar": [
+        "Gudang toko sembako Pak Hasan dengan tumpukan kardus berdiri tegak."
+      ]
+    },
+    {
+      "id": "tampak-tiga-arah",
+      "judul": "Tampak depan, kanan, dan atas",
+      "penjelasan": [
+        "Bangun ruang terlihat berbeda bila dilihat dari arah berbeda.",
+        "Tampak depan, kanan, dan atas digambar sebagai bangun datar di kertas berpetak.",
+        "Pada gambar miring, sisi kiri adalah depan dan sisi kanan adalah kanan.",
+        "Lihat satu arah sekali waktu. Hitung kotak yang terlihat dari arah itu.",
+        "Kubus yang tersembunyi di belakang tidak terlihat dari depan."
+      ],
+      "contoh": [
+        "Tampak depan",
+        "Tampak kanan",
+        "Tampak atas"
+      ],
+      "ideInteraksi": "Anak menggeser kamera ke depan, kanan, atau atas susunan kubus. Bayangan bangun datarnya muncul di kertas berpetak.",
+      "gambar": [
+        "Susunan kubus di meja dengan tiga mata kamera di depan, di kanan, dan di atas."
+      ]
+    },
+    {
+      "id": "dari-tampak-ke-bangun",
+      "judul": "Menyusun bangun dari tampaknya",
+      "penjelasan": [
+        "Sebaliknya, dari tiga tampak kita dapat menyusun bangun ruangnya.",
+        "Mulai dari tampak atas untuk mengetahui letak kubus di lantai.",
+        "Tampak depan dan kanan menunjukkan tinggi tiap deret kubus.",
+        "Kubus berwarna: tampak depan biru berarti sisi depan kubus berwarna biru.",
+        "Pada dadu, dua sisi yang berlawanan berjumlah 7 mata."
+      ],
+      "contoh": [
+        "Sisi 1 berhadapan dengan 6",
+        "Sisi 2 berhadapan dengan 5",
+        "Sisi 3 berhadapan dengan 4"
+      ],
+      "ideInteraksi": "Tiga kartu tampak ditunjukkan. Anak menaruh kubus di papan; tampak susunannya dibandingkan dengan kartu secara langsung.",
+      "gambar": [
+        "Sebuah dadu dilihat dari tiga arah berbeda."
+      ]
+    },
+    {
+      "id": "sistem-berpetak",
+      "judul": "Lokasi pada sistem berpetak",
+      "penjelasan": [
+        "Kertas berpetak punya garis tegak berhuruf A, B, C, dan seterusnya.",
+        "Garis mendatarnya diberi angka 1, 2, 3, dan seterusnya.",
+        "Huruf dan angka menamai garis, bukan kotak petak.",
+        "Lokasi adalah titik potong satu garis huruf dan satu garis angka.",
+        "Tanda X di titik potong garis B dan garis 4 ditulis (B,4)."
+      ],
+      "contoh": [
+        "X di (B,4)",
+        "O di (D,1)",
+        "Tenri di Fort Rotterdam (C2) pada peta Makassar"
+      ],
+      "ideInteraksi": "Permainan X dan O di papan berpetak: anak menyebut lokasi (huruf,angka) dan tanda muncul di titik potongnya.",
+      "gambar": [
+        "Kertas berpetak dengan garis A sampai F dan garis 1 sampai 5; tanda X di (B,4) dan O di (D,1)."
+      ]
+    },
+    {
+      "id": "jalur-dan-jarak",
+      "judul": "Jalur dan jarak",
+      "penjelasan": [
+        "Dari satu lokasi kita hanya boleh bergerak ke kanan, kiri, atas, atau bawah.",
+        "Tidak boleh bergerak miring atau diagonal.",
+        "Jarak horizontal adalah banyak petak ke kanan atau kiri.",
+        "Jarak vertikal adalah banyak petak ke atas atau bawah.",
+        "Jarak terpendek = jarak horizontal + jarak vertikal. Jalurnya bisa lebih dari satu."
+      ],
+      "contoh": [
+        "(D,5) ke (F,1): 2 + 4 = 6",
+        "P(B,5) ke Q(E,1): 3 ke kanan, 4 ke bawah",
+        "Pesan berantai di denah kelas"
+      ],
+      "ideInteraksi": "Anak menggambar jalur dengan menyeret jari di garis petak. Penghitung horizontal dan vertikal bertambah tiap langkah.",
+      "gambar": [
+        "Denah tempat duduk kelas di atas kertas berpetak; pesan berpindah dari bangku ke bangku tanpa diagonal."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menggambar denah kamar atau kelas di kertas berpetak dan menulis lokasi benda di dalamnya.",
+      "belum-konsisten": "Susun beberapa dadu atau kotak korek api di meja. Minta anak menggambar tampak depan, kanan, dan atas.",
+      "perlu-didampingi": "Pakai kubus mainan atau kardus kecil. Hitung bersama dari lantai bawah ke atas. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengingat bangun ruang, mengonstruksi dan mengurai kubus dan balok (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengingat ciri bangun ruang",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "angka",
+                "tanya": "Ada berapa rusuk pada balok?",
+                "gambar": "Sebuah balok dengan semua rusuknya digaris tebal.",
+                "kunci": 12,
+                "satuan": "rusuk",
+                "petunjuk": "Hitung rusuk di atas, di bawah, dan yang tegak.",
+                "alasan": "Ada 4 rusuk atas, 4 rusuk bawah, dan 4 rusuk tegak. Jumlahnya 12."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "angka",
+                "tanya": "Ada berapa sisi pada prisma segitiga?",
+                "gambar": "Sebuah prisma segitiga seperti tenda kemah.",
+                "kunci": 5,
+                "satuan": "sisi",
+                "petunjuk": "Hitung sisi segitiga dan sisi persegi panjangnya.",
+                "alasan": "Prisma segitiga punya 2 sisi segitiga dan 3 sisi persegi panjang. Jumlahnya 5."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "angka",
+                "tanya": "Limas segi empat memiliki berapa titik sudut?",
+                "gambar": "Sebuah limas segi empat seperti atap rumah joglo kecil.",
+                "kunci": 5,
+                "satuan": "titik sudut",
+                "petunjuk": "Hitung titik sudut alasnya, lalu tambah puncaknya.",
+                "alasan": "Alas segi empat punya 4 titik sudut, ditambah 1 puncak. Jumlahnya 5."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bangun yang dapat digelindingkan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bangun ruang mana yang dapat digelindingkan?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung"
+                  },
+                  {
+                    "id": "balok",
+                    "label": "Balok"
+                  }
+                ],
+                "kunci": "tabung",
+                "petunjuk": "Cari bangun yang punya sisi lengkung.",
+                "alasan": "Tabung punya sisi lengkung, jadi dapat menggelinding. Kubus dan balok semua sisinya datar."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bangun ruang mana yang semua sisinya sama?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus"
+                  },
+                  {
+                    "id": "balok",
+                    "label": "Balok"
+                  },
+                  {
+                    "id": "limas-segi-empat",
+                    "label": "Limas segi empat"
+                  }
+                ],
+                "kunci": "kubus",
+                "petunjuk": "Cari bangun yang semua sisinya persegi sama besar.",
+                "alasan": "Keenam sisi kubus berbentuk persegi yang sama besar."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Bangun ruang mana yang paling mudah ditumpuk?",
+                "pilihan": [
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  },
+                  {
+                    "id": "kerucut",
+                    "label": "Kerucut"
+                  },
+                  {
+                    "id": "balok",
+                    "label": "Balok"
+                  }
+                ],
+                "kunci": "balok",
+                "petunjuk": "Benda yang mudah ditumpuk punya sisi datar di atas dan bawah.",
+                "alasan": "Balok punya sisi atas dan bawah yang datar, jadi mudah ditumpuk seperti batu bata."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menghitung kubus dan balok penyusun",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "angka",
+                "tanya": "Berapa kardus yang ada pada tumpukan itu?",
+                "gambar": "Tumpukan kardus kubus identik; angka di atas tiap tumpukan: 1, 1, 1, 1, 2, 2.",
+                "kunci": 8,
+                "satuan": "kardus",
+                "petunjuk": "Jumlahkan semua angka di atas tumpukan.",
+                "alasan": "1 + 1 + 1 + 1 + 2 + 2 = 8. Ada 8 kardus."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "angka",
+                "tanya": "Berapa kubus yang dibutuhkan untuk bangun ini?",
+                "gambar": "Susunan kubus: 4 kubus di lantai bawah berbentuk persegi, 1 kubus di atas sudut kiri.",
+                "kunci": 5,
+                "satuan": "kubus",
+                "petunjuk": "Hitung lantai bawah dulu, lalu lantai atas.",
+                "alasan": "Lantai bawah 4 kubus dan lantai atas 1 kubus. Jumlahnya 5 kubus."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "angka",
+                "tanya": "Berapa kubus yang digunakan untuk menyusun bangun ini?",
+                "gambar": "Susunan kubus: 3 kubus berbentuk L di lantai bawah, 1 kubus di atas kubus sudut.",
+                "kunci": 4,
+                "satuan": "kubus",
+                "petunjuk": "Ingat kubus yang tertutup kubus lain.",
+                "alasan": "Ada 3 kubus di lantai bawah dan 1 kubus di atasnya. Jumlahnya 4 kubus."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "angka",
+                "tanya": "Berapa balok yang dibutuhkan untuk bangun ini?",
+                "gambar": "Tiga balok sama besar ditumpuk rata membentuk balok yang lebih tinggi.",
+                "kunci": 3,
+                "satuan": "balok",
+                "petunjuk": "Lihat garis batas antarbalok.",
+                "alasan": "Bangun itu tersusun dari 3 balok yang ditumpuk."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Menyusun dan menumpuk",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa bentuk berbeda dari 3 kubus di satu lantai?",
+                "gambar": "Tiga kubus kecil berwarna di atas meja, belum disusun.",
+                "pilihan": [
+                  {
+                    "id": "3-bentuk",
+                    "label": "3 bentuk"
+                  },
+                  {
+                    "id": "2-bentuk",
+                    "label": "2 bentuk"
+                  },
+                  {
+                    "id": "4-bentuk",
+                    "label": "4 bentuk"
+                  }
+                ],
+                "kunci": "2-bentuk",
+                "petunjuk": "Bentuk yang hanya diputar atau dibalik dianggap sama.",
+                "alasan": "Hanya ada bentuk lurus dan bentuk L. Jadi ada 2 bentuk."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "cerita": "Kardus Pak Hasan berukuran 20 cm × 30 cm × 50 cm. Tinggi gudang 3,1 m.",
+                "tanya": "Berapa kardus dalam satu tumpukan Pak Hasan?",
+                "pilihan": [
+                  {
+                    "id": "6-kardus",
+                    "label": "6 kardus"
+                  },
+                  {
+                    "id": "10-kardus",
+                    "label": "10 kardus"
+                  },
+                  {
+                    "id": "15-kardus",
+                    "label": "15 kardus"
+                  }
+                ],
+                "kunci": "6-kardus",
+                "petunjuk": "Sisi 50 cm dibuat tegak. Tinggi gudang 310 cm.",
+                "alasan": "6 × 50 cm = 300 cm, masih di bawah 310 cm. 7 kardus sudah 350 cm."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "cerita": "Pak Hasan menumpuk 6 kardus dalam satu tumpukan. Ada 30 kardus.",
+                "tanya": "Berapa tumpukan untuk 30 kardus Pak Hasan?",
+                "pilihan": [
+                  {
+                    "id": "6-tumpukan",
+                    "label": "6 tumpukan"
+                  },
+                  {
+                    "id": "3-tumpukan",
+                    "label": "3 tumpukan"
+                  },
+                  {
+                    "id": "5-tumpukan",
+                    "label": "5 tumpukan"
+                  }
+                ],
+                "kunci": "5-tumpukan",
+                "petunjuk": "Satu tumpukan berisi 6 kardus.",
+                "alasan": "30 : 6 = 5. Jadi ada 5 tumpukan."
+              },
+              {
+                "id": "p1-d4",
+                "jenis": "pilihan",
+                "cerita": "Alas tiap tumpukan kardus berukuran 20 cm × 30 cm. Ada 5 tumpukan.",
+                "tanya": "Berapa luas lantai yang dipakai 5 tumpukan kardus?",
+                "pilihan": [
+                  {
+                    "id": "1-koma-5-m2",
+                    "label": "1,5 m²"
+                  },
+                  {
+                    "id": "0-koma-3-m2",
+                    "label": "0,3 m²"
+                  },
+                  {
+                    "id": "3-m2",
+                    "label": "3 m²"
+                  }
+                ],
+                "kunci": "0-koma-3-m2",
+                "petunjuk": "Alas satu tumpukan 20 cm × 30 cm.",
+                "alasan": "5 × 20 × 30 = 3.000 cm². 3.000 cm² sama dengan 0,3 m²."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: visualisasi spasial, tampak depan, kanan, dan atas serta sebaliknya (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Warna sisi kubus dari tiga arah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa warna tampak depan kubus ini?",
+                "gambar": "Kubus digambar miring: sisi atas merah, sisi kiri biru, sisi kanan kuning.",
+                "pilihan": [
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Pada gambar miring, sisi kiri adalah sisi depan.",
+                "alasan": "Sisi kiri yang terlihat berwarna biru, jadi tampak depannya biru."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa warna tampak atas kubus ini?",
+                "gambar": "Kubus digambar miring: sisi atas merah, sisi kiri biru, sisi kanan kuning.",
+                "pilihan": [
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Bayangkan melihat kubus dari langit-langit.",
+                "alasan": "Sisi atas kubus berwarna merah."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kubus mana yang sesuai dengan tiga tampak ini?",
+                "gambar": "Tiga persegi berwarna: tampak depan merah, tampak kanan kuning, tampak atas hijau.",
+                "pilihan": [
+                  {
+                    "id": "atas-merah-koma-depan-hijau-koma-kanan-kuning",
+                    "label": "Atas merah, depan hijau, kanan kuning"
+                  },
+                  {
+                    "id": "atas-hijau-koma-depan-merah-koma-kanan-kuning",
+                    "label": "Atas hijau, depan merah, kanan kuning"
+                  },
+                  {
+                    "id": "atas-kuning-koma-depan-merah-koma-kanan-hijau",
+                    "label": "Atas kuning, depan merah, kanan hijau"
+                  }
+                ],
+                "kunci": "atas-hijau-koma-depan-merah-koma-kanan-kuning",
+                "petunjuk": "Cocokkan setiap tampak dengan sisi kubus.",
+                "alasan": "Tampak depan merah, kanan kuning, atas hijau. Jadi sisi atas kubusnya hijau."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Tampak susunan kubus",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa persegi yang terlihat pada tampak atas?",
+                "gambar": "Susunan kubus: 3 kubus berjajar ke kanan di lantai bawah, 1 kubus di atas kubus paling kiri.",
+                "pilihan": [
+                  {
+                    "id": "3-persegi",
+                    "label": "3 persegi"
+                  },
+                  {
+                    "id": "4-persegi",
+                    "label": "4 persegi"
+                  },
+                  {
+                    "id": "2-persegi",
+                    "label": "2 persegi"
+                  }
+                ],
+                "kunci": "3-persegi",
+                "petunjuk": "Dari atas, kubus yang bertumpuk hanya terlihat satu.",
+                "alasan": "Lantai bawah ada 3 kubus berjajar. Kubus di atasnya menutup satu kubus, jadi tampak atas tetap 3 persegi."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana tampak depan susunan ini?",
+                "gambar": "Susunan kubus: 3 kubus berjajar ke kanan di lantai bawah, 1 kubus di atas kubus paling kiri.",
+                "pilihan": [
+                  {
+                    "id": "tiga-persegi-berjajar",
+                    "label": "Tiga persegi berjajar"
+                  },
+                  {
+                    "id": "satu-persegi",
+                    "label": "Satu persegi"
+                  },
+                  {
+                    "id": "bentuk-l-terbalik",
+                    "label": "Bentuk L terbalik"
+                  }
+                ],
+                "kunci": "bentuk-l-terbalik",
+                "petunjuk": "Lihat dari depan: ada dua lantai di sisi kiri.",
+                "alasan": "Dari depan terlihat 3 persegi di bawah dan 1 persegi di atas kiri. Bentuknya seperti huruf L terbalik."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana tampak kanan susunan ini?",
+                "gambar": "Susunan kubus: 3 kubus berjajar ke kanan di lantai bawah, 1 kubus di atas kubus paling kiri.",
+                "pilihan": [
+                  {
+                    "id": "tiga-persegi-berjajar",
+                    "label": "Tiga persegi berjajar"
+                  },
+                  {
+                    "id": "dua-persegi-bertumpuk",
+                    "label": "Dua persegi bertumpuk"
+                  },
+                  {
+                    "id": "bentuk-l",
+                    "label": "Bentuk L"
+                  }
+                ],
+                "kunci": "dua-persegi-bertumpuk",
+                "petunjuk": "Dari kanan, kubus yang berjajar ke kanan saling menutupi.",
+                "alasan": "Dari kanan hanya terlihat satu deret: 1 persegi di bawah dan 1 persegi di atasnya."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Berpikir kritis dengan dadu",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "angka",
+                "tanya": "Ada berapa mata dadu pada sisi yang kosong?",
+                "gambar": "Dadu yang sama dilihat dari dua arah; sisi yang berhadapan dengan 4 mata dikosongkan.",
+                "kunci": 3,
+                "satuan": "mata",
+                "petunjuk": "Dua sisi yang berlawanan berjumlah 7.",
+                "alasan": "Sisi kosong berlawanan dengan sisi 4 mata. 7 - 4 = 3 mata dadu."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "angka",
+                "tanya": "Berapa mata dadu di sisi yang berhadapan dengan 2 mata?",
+                "gambar": "Sebuah dadu dengan sisi 2 mata di depan.",
+                "kunci": 5,
+                "satuan": "mata",
+                "petunjuk": "Dua sisi yang berlawanan berjumlah 7.",
+                "alasan": "7 - 2 = 5. Sisi di hadapan 2 mata punya 5 mata."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "angka",
+                "tanya": "Tampak depan dadu 4, kanan 5. Berapa mata di tampak atas?",
+                "gambar": "Dadu digambar miring: sisi kiri 4 mata, sisi kanan 5 mata, sisi atas 6 mata.",
+                "kunci": 6,
+                "satuan": "mata",
+                "petunjuk": "Lihat gambar dadu dari atas.",
+                "alasan": "Sisi atas dadu itu bermata 6, jadi tampak atasnya 6 mata."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C bagian 1: lokasi pada sistem berpetak (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Membaca lokasi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Di mana letak tanda X?",
+                "gambar": "Kertas berpetak A sampai F dan 1 sampai 5; X di titik potong B dan 4, O di titik potong D dan 1.",
+                "pilihan": [
+                  {
+                    "id": "b-koma-4",
+                    "label": "(B,4)"
+                  },
+                  {
+                    "id": "4-koma-b",
+                    "label": "(4,B)"
+                  },
+                  {
+                    "id": "d-koma-1",
+                    "label": "(D,1)"
+                  }
+                ],
+                "kunci": "b-koma-4",
+                "petunjuk": "Tulis huruf garis tegaknya dulu, lalu angka garis mendatarnya.",
+                "alasan": "X ada di titik potong garis B dan garis 4. Ditulis (B,4)."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Di mana letak tanda O?",
+                "gambar": "Kertas berpetak A sampai F dan 1 sampai 5; X di titik potong B dan 4, O di titik potong D dan 1.",
+                "pilihan": [
+                  {
+                    "id": "b-koma-4",
+                    "label": "(B,4)"
+                  },
+                  {
+                    "id": "1-koma-d",
+                    "label": "(1,D)"
+                  },
+                  {
+                    "id": "d-koma-1",
+                    "label": "(D,1)"
+                  }
+                ],
+                "kunci": "d-koma-1",
+                "petunjuk": "Cari garis huruf dan garis angka yang berpotongan di O.",
+                "alasan": "O ada di titik potong garis D dan garis 1. Ditulis (D,1)."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Di mana letak bola?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7. Kubus di (C,0), bola di (E,1), kerucut di (D,2).",
+                "pilihan": [
+                  {
+                    "id": "c-koma-0",
+                    "label": "(C,0)"
+                  },
+                  {
+                    "id": "e-koma-1",
+                    "label": "(E,1)"
+                  },
+                  {
+                    "id": "d-koma-2",
+                    "label": "(D,2)"
+                  }
+                ],
+                "kunci": "e-koma-1",
+                "petunjuk": "Turunkan jari dari bola ke garis huruf, lalu geser ke garis angka.",
+                "alasan": "Bola ada di titik potong garis E dan garis 1, yaitu (E,1)."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Di mana letak kerucut?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7. Kubus di (C,0), bola di (E,1), kerucut di (D,2).",
+                "pilihan": [
+                  {
+                    "id": "d-koma-2",
+                    "label": "(D,2)"
+                  },
+                  {
+                    "id": "e-koma-1",
+                    "label": "(E,1)"
+                  },
+                  {
+                    "id": "c-koma-0",
+                    "label": "(C,0)"
+                  }
+                ],
+                "kunci": "d-koma-2",
+                "petunjuk": "Cari garis huruf dan garis angka yang berpotongan di kerucut.",
+                "alasan": "Kerucut ada di titik potong garis D dan garis 2, yaitu (D,2)."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menentukan lokasi dari petunjuk",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "cerita": "Kinan duduk di (B,3). Angga duduk dua deret di kanan Kinan dan satu baris di belakangnya.",
+                "tanya": "Di mana posisi Angga?",
+                "pilihan": [
+                  {
+                    "id": "d-koma-2",
+                    "label": "(D,2)"
+                  },
+                  {
+                    "id": "c-koma-5",
+                    "label": "(C,5)"
+                  },
+                  {
+                    "id": "d-koma-4",
+                    "label": "(D,4)"
+                  }
+                ],
+                "kunci": "d-koma-4",
+                "petunjuk": "Dua deret ke kanan menambah 2 huruf. Satu baris ke belakang menambah 1 angka.",
+                "alasan": "Dari B maju 2 huruf menjadi D. Dari 3 mundur satu baris menjadi 4. Angga di (D,4)."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Teman mana yang tidak dapat langsung menerima pesan dari (B,3)?",
+                "gambar": "Denah tempat duduk kelas berpetak dengan Kinan di (B,3).",
+                "pilihan": [
+                  {
+                    "id": "a-koma-3",
+                    "label": "(A,3)"
+                  },
+                  {
+                    "id": "c-koma-2",
+                    "label": "(C,2)"
+                  },
+                  {
+                    "id": "b-koma-4",
+                    "label": "(B,4)"
+                  }
+                ],
+                "kunci": "c-koma-2",
+                "petunjuk": "Pesan hanya boleh ke kiri, kanan, depan, atau belakang.",
+                "alasan": "(C,2) letaknya diagonal dari (B,3), jadi pesan harus lewat teman lain dulu."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dinamai huruf dan angka pada sistem berpetak?",
+                "pilihan": [
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  },
+                  {
+                    "id": "kotak-petak",
+                    "label": "Kotak petak"
+                  },
+                  {
+                    "id": "bangku",
+                    "label": "Bangku"
+                  }
+                ],
+                "kunci": "garis",
+                "petunjuk": "Perhatikan letak huruf dan angka di tepi kertas.",
+                "alasan": "Huruf dan angka menamai garis. Lokasi ada di titik potong dua garis."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C bagian 2: jalur dan jarak horizontal dan vertikal (TP 3).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Jarak horizontal dan vertikal",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana gerak dari (A,3) ke (E,5)?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7.",
+                "pilihan": [
+                  {
+                    "id": "2-ke-kanan-koma-4-ke-atas",
+                    "label": "2 ke kanan, 4 ke atas"
+                  },
+                  {
+                    "id": "4-ke-kanan-koma-2-ke-bawah",
+                    "label": "4 ke kanan, 2 ke bawah"
+                  },
+                  {
+                    "id": "4-ke-kanan-koma-2-ke-atas",
+                    "label": "4 ke kanan, 2 ke atas"
+                  }
+                ],
+                "kunci": "4-ke-kanan-koma-2-ke-atas",
+                "petunjuk": "Hitung huruf dari A ke E, lalu angka dari 3 ke 5.",
+                "alasan": "A ke E ada 4 petak ke kanan. 3 ke 5 ada 2 petak ke atas."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana gerak dari (B,6) ke (D,3)?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7.",
+                "pilihan": [
+                  {
+                    "id": "3-ke-kanan-koma-2-ke-bawah",
+                    "label": "3 ke kanan, 2 ke bawah"
+                  },
+                  {
+                    "id": "2-ke-kanan-koma-3-ke-bawah",
+                    "label": "2 ke kanan, 3 ke bawah"
+                  },
+                  {
+                    "id": "2-ke-kanan-koma-3-ke-atas",
+                    "label": "2 ke kanan, 3 ke atas"
+                  }
+                ],
+                "kunci": "2-ke-kanan-koma-3-ke-bawah",
+                "petunjuk": "Hitung huruf dari B ke D, lalu angka dari 6 ke 3.",
+                "alasan": "B ke D ada 2 petak ke kanan. 6 ke 3 ada 3 petak ke bawah."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana gerak dari P(B,5) ke Q(E,1)?",
+                "gambar": "Kertas berpetak dengan titik P di (B,5) dan titik Q di (E,1).",
+                "pilihan": [
+                  {
+                    "id": "3-ke-kanan-koma-4-ke-bawah",
+                    "label": "3 ke kanan, 4 ke bawah"
+                  },
+                  {
+                    "id": "4-ke-kanan-koma-3-ke-bawah",
+                    "label": "4 ke kanan, 3 ke bawah"
+                  },
+                  {
+                    "id": "3-ke-kanan-koma-4-ke-atas",
+                    "label": "3 ke kanan, 4 ke atas"
+                  }
+                ],
+                "kunci": "3-ke-kanan-koma-4-ke-bawah",
+                "petunjuk": "Hitung huruf dari B ke E, lalu angka dari 5 ke 1.",
+                "alasan": "B ke E ada 3 petak ke kanan. 5 ke 1 ada 4 petak ke bawah."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Jarak terpendek",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "angka",
+                "tanya": "Berapa jarak dari (A,3) ke (E,5)?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7.",
+                "kunci": 6,
+                "satuan": "petak",
+                "petunjuk": "Jumlahkan jarak horizontal dan jarak vertikal.",
+                "alasan": "Jarak horizontal 4 dan jarak vertikal 2. 4 + 2 = 6 petak."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "angka",
+                "tanya": "Berapa jarak dari (B,6) ke (D,3)?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7.",
+                "kunci": 5,
+                "satuan": "petak",
+                "petunjuk": "Jumlahkan jarak horizontal dan jarak vertikal.",
+                "alasan": "Jarak horizontal 2 dan jarak vertikal 3. 2 + 3 = 5 petak."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "angka",
+                "tanya": "Berapa jarak terpendek dari (D,5) ke (F,1)?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7.",
+                "kunci": 6,
+                "satuan": "petak",
+                "petunjuk": "Jumlahkan jarak horizontal dan jarak vertikal.",
+                "alasan": "D ke F 2 petak dan 5 ke 1 ada 4 petak. 2 + 4 = 6 petak."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "angka",
+                "tanya": "Berapa jarak terpendek dari K(A,1) ke L(D,5)?",
+                "gambar": "Kertas berpetak: garis tegak A sampai H, garis mendatar 0 sampai 7.",
+                "kunci": 7,
+                "satuan": "petak",
+                "petunjuk": "Jumlahkan jarak horizontal dan jarak vertikal.",
+                "alasan": "A ke D 3 petak dan 1 ke 5 ada 4 petak. 3 + 4 = 7 petak."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Merebahkan kubus di petak",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "cerita": "Kubus di (F,1) dipindah ke (D,2) tanpa diangkat. Rusuknya sepanjang satu petak.",
+                "tanya": "Berapa kali kubus direbahkan sampai ke (D,2)?",
+                "pilihan": [
+                  {
+                    "id": "2-kali",
+                    "label": "2 kali"
+                  },
+                  {
+                    "id": "4-kali",
+                    "label": "4 kali"
+                  },
+                  {
+                    "id": "3-kali",
+                    "label": "3 kali"
+                  }
+                ],
+                "kunci": "3-kali",
+                "petunjuk": "Satu kali direbahkan, kubus pindah satu petak.",
+                "alasan": "Dari (F,1) ke (D,2): 2 petak ke kiri dan 1 petak ke atas. Jadi 3 kali."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Gerakan mana yang tidak boleh pada sistem berpetak?",
+                "pilihan": [
+                  {
+                    "id": "ke-kanan",
+                    "label": "Ke kanan"
+                  },
+                  {
+                    "id": "miring-diagonal",
+                    "label": "Miring diagonal"
+                  },
+                  {
+                    "id": "ke-bawah",
+                    "label": "Ke bawah"
+                  }
+                ],
+                "kunci": "miring-diagonal",
+                "petunjuk": "Ingat aturan pesan berantai.",
+                "alasan": "Kita hanya bergerak mendatar atau tegak. Gerak miring diagonal tidak boleh."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa jalur terpendek dari (A,1) ke (C,3)?",
+                "gambar": "Kertas berpetak dengan titik awal (A,1) dan titik akhir (C,3).",
+                "pilihan": [
+                  {
+                    "id": "6-jalur",
+                    "label": "6 jalur"
+                  },
+                  {
+                    "id": "4-jalur",
+                    "label": "4 jalur"
+                  },
+                  {
+                    "id": "2-jalur",
+                    "label": "2 jalur"
+                  }
+                ],
+                "kunci": "6-jalur",
+                "petunjuk": "Hitung banyak jalur ke tiap titik: (B,2) 2, (B,3) 3, (C,2) 3.",
+                "alasan": "Jalur ke (C,3) = jalur ke (B,3) + jalur ke (C,2) = 3 + 3 = 6."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kubus dan balok dapat disusun menjadi bangun baru dan diurai menjadi bangun yang lebih kecil.",
+    "Hitung kubus penyusun dari lantai bawah, termasuk kubus yang tertutup.",
+    "Bangun ruang tampak berbeda dari depan, kanan, dan atas.",
+    "Dari tiga tampak, kita dapat menyusun kembali bangun ruangnya.",
+    "Lokasi di sistem berpetak ditulis (huruf,angka); jarak = jarak horizontal + jarak vertikal."
+  ],
+  "ideGame": "Gudang dan Peta Kelas: anak menyusun kardus dari tiga tampak, menumpuk kardus Pak Hasan agar hemat lantai, lalu mengantar pesan berantai di denah kelas berpetak lewat jalur terpendek (dari Eksplorasi 3.1-3.4)."
+}
