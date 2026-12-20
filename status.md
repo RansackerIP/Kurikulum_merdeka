@@ -141,3 +141,4 @@ Status:
 | 4 | bahasa-inggris | 6 | The stove is in the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-06-the-stove-is-in-the-kitchen/ |
 | 4 | bahasa-inggris | 7 | I can make fried egg in the kitchen | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-07-i-can-make-fried-egg-in-the-kitchen/ |
 | 4 | bahasa-inggris | 8 | Be on time! | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-08-be-on-time/ |
+| 4 | bahasa-inggris | 9 | I go to school after having breakfast | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-09-i-go-to-school-after-having-breakfast/ |
