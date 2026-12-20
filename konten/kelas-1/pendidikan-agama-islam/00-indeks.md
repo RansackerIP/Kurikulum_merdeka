@@ -18,4 +18,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 7 | Kasih Sayang terhadap Sesama | `islam-1-7` | `bab-07-kasih-sayang-terhadap-sesama/` | 111-128 / 151-172 | `islam-1-2` `islam-1-3` | review-guru |
 | 8 | Aku Suka Berterima Kasih dan Disiplin | `islam-1-8` | `bab-08-berterima-kasih-dan-disiplin/` | 129-148 / 173-194 | `islam-1-3` `islam-1-4` | review-guru |
 | 9 | Membiasakan Hidup Bersih | `islam-1-9` | `bab-09-membiasakan-hidup-bersih/` | 149-166 / 195-216 | `islam-1-4` `islam-1-8` | review-guru |
-| 10 | Nabi Adam a.s. Manusia Pertama | `islam-1-10` | `bab-10-nabi-adam-manusia-pertama/` | 167-184 / 217-240 | – | mentah |
+| 10 | Nabi Adam a.s. Manusia Pertama | `islam-1-10` | `bab-10-nabi-adam-manusia-pertama/` | 167-184 / 217-240 | `islam-1-2` `islam-1-5` | review-guru |
