@@ -9,6 +9,6 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Irama dan Ragam Alat Musik | `musik-4-1` | `bab-01-irama-dan-ragam-alat-musik/` | 23-82 | Berpikir dan Bekerja Artistik; Mengalami | `musik-3-1`, `musik-3-2` | review-guru |
-| 2 | Birama dan Bunyi | `musik-4-2` | `bab-02-birama-dan-bunyi/` | 83-148 | – | – | mentah |
+| 2 | Birama dan Bunyi | `musik-4-2` | `bab-02-birama-dan-bunyi/` | 83-148 | Mengalami; Merefleksikan; Berpikir dan Bekerja Artistik | `musik-4-1` | review-guru |
 | 3 | Melodi dan Notasi Angka | `musik-4-3` | `bab-03-melodi-dan-notasi-angka/` | 149-196 | – | – | mentah |
 | 4 | Musik Kreasi | `musik-4-4` | `bab-04-musik-kreasi/` | 197-242 | – | – | mentah |

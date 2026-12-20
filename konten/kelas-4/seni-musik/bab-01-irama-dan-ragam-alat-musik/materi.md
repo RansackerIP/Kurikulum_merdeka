@@ -229,7 +229,7 @@ Contoh: Lembar portofolio berisi judul lagu, peran, nama, dan jadwal latihan.
 
 ## Latihan di app
 
-Empat putaran, satu per subbab, tiap putaran tiga slot dengan tiga varian setara. Asal tiap varian (buku/adaptasi/usulan) dan halamannya ada di `rujukan.json`.
+Empat putaran, satu per subbab; tiap slot berisi tiga varian setara. Asal tiap varian (buku/adaptasi/usulan) dan halamannya ada di `rujukan.json`.
 
 | Putaran | Fokus | Slot |
 |---|---|---|
