@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Katolik kelas 2
+
+Alat `alat-kisah-kitab-suci`, `alat-sudut-doa`, `alat-kartu-doa`, dan `alat-gerakan-tanda-salib` dari Pendidikan Agama Katolik kelas 1 dipakai ulang di kelas 2 (dicatat di PR Katolik kelas 1). Alat baru:
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-pohon-keluarga` | Pohon keluarga | Pendidikan Agama Katolik kelas 2 (bisa dipakai Pancasila/Bahasa Indonesia) | Pohon dalam pot dengan daun kosong. Anak menempelkan daun bernama dan berfoto (ayah, ibu, kakak, adik, aku). Daun yang ditempel menampilkan satu perbuatan baik orang itu. Di bawah pot ada kotak doa keluarga. | katolik-2-1 | BS hlm. 5 |
+| `alat-kartu-perbuatan-baik` | Kartu perbuatan baik dan tanda tangan orang tua | Pendidikan Agama Katolik (semua kelas SD) | Tabel 2-3 baris: perbuatan baik yang kulakukan, sasaran (orang tua, teman, tetangga), dan kolom tanda tangan orang tua. Anak memilih kartu bergambar perbuatan baik lalu menaruhnya di baris; kolom tanda tangan menyala setelah dikonfirmasi orang tua di rumah. | katolik-2-1 dst. | BS hlm. 8-9; BG hlm. 20 |
