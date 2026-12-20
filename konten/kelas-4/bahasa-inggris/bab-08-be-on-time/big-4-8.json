@@ -1,0 +1,819 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-4-8",
+    "kelas": 4,
+    "mapel": "big",
+    "nomor": 8,
+    "judul": "Be on time!",
+    "konsep": "menyebut waktu tepat (o'clock), setengah (half past), dan seperempat (quarter past, quarter to) pada jam analog, bertanya What time is it?, serta menyebut waktu kegiatan harian (What time does Joshua get up?)",
+    "tujuan": [
+      "Peserta didik mampu mengidentifikasi waktu dengan menggunakan jam analog.",
+      "Peserta mampu berdialog tentang penggunaan waktu.",
+      "Children are able to identify the time.",
+      "Children are able to talk about the time"
+    ],
+    "sumber": "My Next Words Grade 4, Teacher's Book (2021) hlm. 39-47; Student's Book (2021) hlm. 77-96",
+    "catatan": "Unit 8 buku My Next Words Grade 4. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "What time is it?",
+      "arti": "Jam berapa?"
+    },
+    {
+      "kata": "o'clock",
+      "arti": "Tepat pada jam itu (09.00)."
+    },
+    {
+      "kata": "half past",
+      "arti": "Lewat setengah jam (09.30)."
+    },
+    {
+      "kata": "quarter past",
+      "arti": "Lewat seperempat jam (08.15)."
+    },
+    {
+      "kata": "quarter to",
+      "arti": "Kurang seperempat jam (08.45)."
+    },
+    {
+      "kata": "get up",
+      "arti": "Bangun tidur."
+    },
+    {
+      "kata": "go to bed",
+      "arti": "Pergi tidur."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "half-past-bahasa",
+      "anggapan": "Half past nine sama dengan setengah sembilan.",
+      "pelurusan": "Half past nine artinya lewat setengah dari jam sembilan, yaitu 09.30 (setengah sepuluh)."
+    },
+    {
+      "id": "past-to",
+      "anggapan": "Quarter past dan quarter to sama.",
+      "pelurusan": "Quarter past = lewat 15 menit (08.15). Quarter to = kurang 15 menit (08.45 = quarter to nine)."
+    },
+    {
+      "id": "jarum-tertukar",
+      "anggapan": "Jarum panjang menunjuk jam.",
+      "pelurusan": "Jarum pendek menunjuk jam. Jarum panjang menunjuk menit."
+    }
+  ],
+  "materi": [
+    {
+      "id": "oclock",
+      "judul": "Jam tepat: o'clock",
+      "penjelasan": [
+        "What time is it? Jam berapa?",
+        "Lihat jarum panjang di angka 12.",
+        "Jarum pendek di angka 1.",
+        "It is one o'clock.",
+        "Jarum pendek di angka 9: It is nine o'clock.",
+        "Jarum pendek dan panjang di 12: It is twelve o'clock."
+      ],
+      "contoh": [
+        "It is one o'clock.",
+        "It is five o'clock.",
+        "It is twelve o'clock."
+      ],
+      "ideInteraksi": "Anak memutar jarum pendek jam. Setiap berhenti di angka, kalimat It is ... o'clock dibacakan.",
+      "gambar": [
+        "Empat jam dinding: pukul 1, 12, 5, dan 9."
+      ]
+    },
+    {
+      "id": "half-past",
+      "judul": "Setengah: half past",
+      "penjelasan": [
+        "Jarum panjang di angka 6.",
+        "Artinya sudah lewat setengah jam.",
+        "09.30: It is half past nine.",
+        "04.30: It is half past four.",
+        "Ingat: half past nine adalah setengah sepuluh.",
+        "What time is it? It is half past eight."
+      ],
+      "contoh": [
+        "It is half past nine.",
+        "It is half past six."
+      ],
+      "ideInteraksi": "Jam digital dan jam analog tampil berdampingan. Anak menggeser jarum panjang ke angka 6 dan mendengar half past.",
+      "gambar": [
+        "Empat jam dinding: pukul 9.30, 4.30, 1.30, dan 6.30."
+      ]
+    },
+    {
+      "id": "quarter",
+      "judul": "Seperempat: quarter",
+      "penjelasan": [
+        "Quarter artinya seperempat, yaitu 15 menit.",
+        "Jarum panjang di angka 3: quarter past.",
+        "08.15: It is quarter past eight.",
+        "Jarum panjang di angka 9: quarter to.",
+        "08.45: It is quarter to nine.",
+        "Quarter to nine artinya 15 menit lagi jam sembilan."
+      ],
+      "contoh": [
+        "It is quarter past three.",
+        "It is quarter to ten."
+      ],
+      "ideInteraksi": "Lingkaran jam dibagi empat warna. Anak menggeser jarum panjang ke 3 (past) atau 9 (to) dan mendengar kalimatnya.",
+      "gambar": [
+        "Jam pukul 8.15 dan jam pukul 8.45 dengan seperempat lingkaran berwarna."
+      ]
+    },
+    {
+      "id": "waktu-kegiatan",
+      "judul": "What time does Joshua get up?",
+      "penjelasan": [
+        "Kita melakukan kegiatan pada jam tertentu.",
+        "What time does Joshua get up?",
+        "He gets up at half past four.",
+        "What time does Joshua go to school?",
+        "He goes to school at half past six.",
+        "He plays football at half past three."
+      ],
+      "contoh": [
+        "What time does Joshua get up?",
+        "He plays football at half past three."
+      ],
+      "ideInteraksi": "Jadwal harian Joshua bergerak bersama jam. Anak memilih kegiatan yang cocok untuk jam yang ditunjukkan.",
+      "gambar": [
+        "Joshua bangun tidur, mandi, sarapan, berangkat sekolah, dan tidur; tiap gambar ada jam dindingnya."
+      ]
+    },
+    {
+      "id": "survei-waktu",
+      "judul": "Survei waktu kegiatan",
+      "penjelasan": [
+        "Tanya teman: Do you get up at 4 o'clock?",
+        "Teman menjawab: No. I get up at half past four.",
+        "Tanya juga: Do you have breakfast at six o'clock?",
+        "Do you go to bed at nine o'clock?",
+        "Tulis nama dan jawabannya di tabel."
+      ],
+      "contoh": [
+        "Do you get up at 4 o'clock?",
+        "No. I get up at half past four."
+      ],
+      "ideInteraksi": "Anak mewawancarai tiga tokoh. Tokoh menjawab dengan jam, anak mencatat di tabel survei."
+    }
+  ],
+  "ideGame": "Jangan terlambat! Joshua punya jadwal. Kak Tata menyebut waktu, lalu anak memutar jarum jam secepatnya supaya Joshua tidak terlambat ke sekolah.",
+  "latihan": {
+    "saran": {
+      "baik": "Tanyakan What time is it? beberapa kali sehari dan biarkan anak membaca jam dinding di rumah.",
+      "belum-konsisten": "Buat jadwal harian bergambar dengan jam (get up, take a bath, go to school) dan baca bersama.",
+      "perlu-didampingi": "Latih dulu jam tepat dan half past dengan jam mainan sebelum quarter."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Jam tepat dan half past",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membaca jam analog",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "What time is it?",
+                "gambar": "Jam dinding analog: jarum pendek di angka 1, jarum panjang di angka 12.",
+                "pilihan": [
+                  {
+                    "id": "it-is-twelve-oclock",
+                    "label": "It is twelve o'clock."
+                  },
+                  {
+                    "id": "it-is-half-past-one",
+                    "label": "It is half past one."
+                  },
+                  {
+                    "id": "it-is-one-oclock",
+                    "label": "It is one o'clock."
+                  }
+                ],
+                "kunci": "it-is-one-oclock",
+                "petunjuk": "Lihat jarum pendek. Jarum panjang di 12.",
+                "alasan": "Jarum pendek di 1, jarum panjang di 12. It is one o'clock."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "What time is it?",
+                "gambar": "Jam dinding analog: jarum pendek di antara angka 4 dan 5, jarum panjang di angka 6.",
+                "pilihan": [
+                  {
+                    "id": "it-is-half-past-four",
+                    "label": "It is half past four."
+                  },
+                  {
+                    "id": "it-is-four-oclock",
+                    "label": "It is four o'clock."
+                  },
+                  {
+                    "id": "it-is-half-past-five",
+                    "label": "It is half past five."
+                  }
+                ],
+                "kunci": "it-is-half-past-four",
+                "petunjuk": "Jarum panjang di 6 berarti half past.",
+                "alasan": "Jarum pendek di antara 4 dan 5, jarum panjang di 6. It is half past four."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "What time is it?",
+                "gambar": "Jam dinding analog: jarum pendek di angka 9, jarum panjang di angka 12.",
+                "pilihan": [
+                  {
+                    "id": "it-is-half-past-nine",
+                    "label": "It is half past nine."
+                  },
+                  {
+                    "id": "it-is-nine-oclock",
+                    "label": "It is nine o'clock."
+                  },
+                  {
+                    "id": "it-is-twelve-oclock",
+                    "label": "It is twelve o'clock."
+                  }
+                ],
+                "kunci": "it-is-nine-oclock",
+                "petunjuk": "Jarum pendek menunjuk jam.",
+                "alasan": "Jarum pendek di 9, jarum panjang di 12. It is nine o'clock."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Listen and Circle",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Dengarkan Kak Tata. Pilih jamnya.",
+                "kutipan": "It is half past nine.",
+                "pilihan": [
+                  {
+                    "id": "09-00",
+                    "label": "09.00"
+                  },
+                  {
+                    "id": "10-30",
+                    "label": "10.30"
+                  },
+                  {
+                    "id": "09-30",
+                    "label": "09.30"
+                  }
+                ],
+                "kunci": "09-30",
+                "petunjuk": "Half past berarti lewat 30 menit.",
+                "alasan": "It is half past nine = 09.30."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Dengarkan Kak Tata. Pilih jamnya.",
+                "kutipan": "It is twelve o'clock.",
+                "pilihan": [
+                  {
+                    "id": "12-00",
+                    "label": "12.00"
+                  },
+                  {
+                    "id": "11-30",
+                    "label": "11.30"
+                  },
+                  {
+                    "id": "12-30",
+                    "label": "12.30"
+                  }
+                ],
+                "kunci": "12-00",
+                "petunjuk": "O'clock berarti tepat, menit 00.",
+                "alasan": "It is twelve o'clock = 12.00."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Dengarkan Kak Tata. Pilih jamnya.",
+                "kutipan": "It is half past two.",
+                "pilihan": [
+                  {
+                    "id": "04-30",
+                    "label": "04.30"
+                  },
+                  {
+                    "id": "02-30",
+                    "label": "02.30"
+                  },
+                  {
+                    "id": "02-00",
+                    "label": "02.00"
+                  }
+                ],
+                "kunci": "02-30",
+                "petunjuk": "Half past two berarti lewat 30 menit dari jam 2.",
+                "alasan": "It is half past two = 02.30."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Look and Answer: Yes atau No",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Lihat jamnya. Pilih jawabannya.",
+                "kutipan": "Is it half past nine?",
+                "gambar": "Jam dinding analog: kedua jarum di angka 12.",
+                "pilihan": [
+                  {
+                    "id": "no",
+                    "label": "No"
+                  },
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Kedua jarum ada di angka 12.",
+                "alasan": "Jamnya pukul 12.00, bukan 09.30. Jadi No."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Lihat jamnya. Pilih jawabannya.",
+                "kutipan": "Is it half past seven?",
+                "gambar": "Jam dinding analog: jarum pendek di antara angka 7 dan 8, jarum panjang di angka 6.",
+                "pilihan": [
+                  {
+                    "id": "no",
+                    "label": "No"
+                  },
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Jarum panjang di 6, jarum pendek di antara 7 dan 8.",
+                "alasan": "Jamnya pukul 07.30. It is half past seven. Yes."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Lihat jamnya. Pilih jawabannya.",
+                "kutipan": "Is it half past one?",
+                "gambar": "Jam dinding analog: jarum pendek di angka 2, jarum panjang di angka 12.",
+                "pilihan": [
+                  {
+                    "id": "no",
+                    "label": "No"
+                  },
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Jarum panjang di 12, berarti jam tepat.",
+                "alasan": "Jamnya pukul 02.00, bukan 01.30. Jadi No."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Quarter past dan quarter to",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Membaca quarter",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "What time is it?",
+                "gambar": "Jam dinding analog: jarum pendek sedikit lewat angka 8, jarum panjang di angka 3.",
+                "pilihan": [
+                  {
+                    "id": "it-is-quarter-to-eight",
+                    "label": "It is quarter to eight."
+                  },
+                  {
+                    "id": "it-is-half-past-eight",
+                    "label": "It is half past eight."
+                  },
+                  {
+                    "id": "it-is-quarter-past-eight",
+                    "label": "It is quarter past eight."
+                  }
+                ],
+                "kunci": "it-is-quarter-past-eight",
+                "petunjuk": "Jarum panjang di 3 berarti quarter past.",
+                "alasan": "Jarum panjang di 3, jarum pendek lewat sedikit dari 8. It is quarter past eight."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "What time is it?",
+                "gambar": "Jam dinding analog: jarum pendek hampir di angka 9, jarum panjang di angka 9.",
+                "pilihan": [
+                  {
+                    "id": "it-is-quarter-to-nine",
+                    "label": "It is quarter to nine."
+                  },
+                  {
+                    "id": "it-is-quarter-past-nine",
+                    "label": "It is quarter past nine."
+                  },
+                  {
+                    "id": "it-is-nine-oclock",
+                    "label": "It is nine o'clock."
+                  }
+                ],
+                "kunci": "it-is-quarter-to-nine",
+                "petunjuk": "Jarum panjang di 9 berarti quarter to.",
+                "alasan": "Jarum panjang di 9, jarum pendek hampir di 9. It is quarter to nine."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "What time is it?",
+                "gambar": "Jam dinding analog: jarum pendek sedikit lewat angka 3, jarum panjang di angka 3.",
+                "pilihan": [
+                  {
+                    "id": "it-is-quarter-to-three",
+                    "label": "It is quarter to three."
+                  },
+                  {
+                    "id": "it-is-quarter-past-three",
+                    "label": "It is quarter past three."
+                  },
+                  {
+                    "id": "it-is-half-past-three",
+                    "label": "It is half past three."
+                  }
+                ],
+                "kunci": "it-is-quarter-past-three",
+                "petunjuk": "Jarum panjang di angka 3.",
+                "alasan": "Lewat seperempat dari jam 3. It is quarter past three."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kalimat waktu dan jam digital",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan jamnya.",
+                "pasangan": [
+                  {
+                    "kiri": "quarter past eight",
+                    "kanan": "08.15"
+                  },
+                  {
+                    "kiri": "quarter to eight",
+                    "kanan": "07.45"
+                  },
+                  {
+                    "kiri": "half past eight",
+                    "kanan": "08.30"
+                  }
+                ],
+                "petunjuk": "Past = lewat, to = kurang.",
+                "alasan": "Quarter past eight 08.15, quarter to eight 07.45, half past eight 08.30."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan jamnya.",
+                "pasangan": [
+                  {
+                    "kiri": "twelve o'clock",
+                    "kanan": "12.00"
+                  },
+                  {
+                    "kiri": "half past ten",
+                    "kanan": "10.30"
+                  },
+                  {
+                    "kiri": "quarter to twelve",
+                    "kanan": "11.45"
+                  }
+                ],
+                "petunjuk": "Quarter to twelve: 15 menit lagi jam 12.",
+                "alasan": "Twelve o'clock 12.00, half past ten 10.30, quarter to twelve 11.45."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan jamnya.",
+                "pasangan": [
+                  {
+                    "kiri": "quarter past seven",
+                    "kanan": "07.15"
+                  },
+                  {
+                    "kiri": "quarter to ten",
+                    "kanan": "09.45"
+                  },
+                  {
+                    "kiri": "six o'clock",
+                    "kanan": "06.00"
+                  }
+                ],
+                "petunjuk": "Ingat Listen and Draw.",
+                "alasan": "Quarter past seven 07.15, quarter to ten 09.45, six o'clock 06.00."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menulis waktu jam digital",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 11:30?",
+                "pilihan": [
+                  {
+                    "id": "it-is-eleven-oclock",
+                    "label": "It is eleven o'clock."
+                  },
+                  {
+                    "id": "it-is-half-past-twelve",
+                    "label": "It is half past twelve."
+                  },
+                  {
+                    "id": "it-is-half-past-eleven",
+                    "label": "It is half past eleven."
+                  }
+                ],
+                "kunci": "it-is-half-past-eleven",
+                "petunjuk": "Menit 30 berarti half past.",
+                "alasan": "11:30 = It is half past eleven."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 07:00?",
+                "pilihan": [
+                  {
+                    "id": "it-is-seven-oclock",
+                    "label": "It is seven o'clock."
+                  },
+                  {
+                    "id": "it-is-half-past-seven",
+                    "label": "It is half past seven."
+                  },
+                  {
+                    "id": "it-is-eleven-oclock",
+                    "label": "It is eleven o'clock."
+                  }
+                ],
+                "kunci": "it-is-seven-oclock",
+                "petunjuk": "Menit 00 berarti o'clock.",
+                "alasan": "07:00 = It is seven o'clock."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 08:30?",
+                "pilihan": [
+                  {
+                    "id": "it-is-half-past-nine",
+                    "label": "It is half past nine."
+                  },
+                  {
+                    "id": "it-is-half-past-eight",
+                    "label": "It is half past eight."
+                  },
+                  {
+                    "id": "it-is-eight-oclock",
+                    "label": "It is eight o'clock."
+                  }
+                ],
+                "kunci": "it-is-half-past-eight",
+                "petunjuk": "Menit 30 berarti half past.",
+                "alasan": "08:30 = It is half past eight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Waktu kegiatan harian",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Waktu kegiatan Joshua",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Lihat jam di gambar. Pilih jawabannya.",
+                "kutipan": "What time does Joshua get up?",
+                "gambar": "Joshua bangun tidur di kamar; jam dinding menunjukkan pukul 04.30.",
+                "pilihan": [
+                  {
+                    "id": "he-gets-up-at-four-oclock",
+                    "label": "He gets up at four o'clock."
+                  },
+                  {
+                    "id": "he-gets-up-at-half-past-six",
+                    "label": "He gets up at half past six."
+                  },
+                  {
+                    "id": "he-gets-up-at-half-past-four",
+                    "label": "He gets up at half past four."
+                  }
+                ],
+                "kunci": "he-gets-up-at-half-past-four",
+                "petunjuk": "Lihat jarum panjang di angka 6.",
+                "alasan": "Jam menunjukkan 04.30. He gets up at half past four."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lihat jam di gambar. Pilih jawabannya.",
+                "kutipan": "What time does he play football?",
+                "gambar": "Anak bermain sepak bola di lapangan; jam menunjukkan pukul 03.30.",
+                "pilihan": [
+                  {
+                    "id": "he-plays-football-at-half-past-three",
+                    "label": "He plays football at half past three."
+                  },
+                  {
+                    "id": "he-plays-football-at-three-oclock",
+                    "label": "He plays football at three o'clock."
+                  },
+                  {
+                    "id": "he-plays-football-at-half-past-four",
+                    "label": "He plays football at half past four."
+                  }
+                ],
+                "kunci": "he-plays-football-at-half-past-three",
+                "petunjuk": "Jarum panjang di 6, jarum pendek di antara 3 dan 4.",
+                "alasan": "He plays football at half past three."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Lihat jam di gambar. Pilih jawabannya.",
+                "kutipan": "What time does Joshua go to bed?",
+                "gambar": "Joshua naik ke tempat tidur; jam dinding menunjukkan pukul 09.00 malam.",
+                "pilihan": [
+                  {
+                    "id": "he-goes-to-bed-at-seven-oclock",
+                    "label": "He goes to bed at seven o'clock."
+                  },
+                  {
+                    "id": "he-goes-to-bed-at-nine-oclock",
+                    "label": "He goes to bed at nine o'clock."
+                  },
+                  {
+                    "id": "he-goes-to-bed-at-half-past-nine",
+                    "label": "He goes to bed at half past nine."
+                  }
+                ],
+                "kunci": "he-goes-to-bed-at-nine-oclock",
+                "petunjuk": "Jarum panjang di 12 berarti o'clock.",
+                "alasan": "He goes to bed at nine o'clock."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kegiatan dan artinya",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kegiatan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "get up",
+                    "kanan": "bangun tidur"
+                  },
+                  {
+                    "kiri": "take a bath",
+                    "kanan": "mandi"
+                  },
+                  {
+                    "kiri": "go to bed",
+                    "kanan": "pergi tidur"
+                  }
+                ],
+                "petunjuk": "Ingat gambar kegiatan Joshua.",
+                "alasan": "Get up bangun tidur, take a bath mandi, go to bed pergi tidur."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kegiatan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "have breakfast",
+                    "kanan": "sarapan"
+                  },
+                  {
+                    "kiri": "go to school",
+                    "kanan": "berangkat sekolah"
+                  },
+                  {
+                    "kiri": "go home",
+                    "kanan": "pulang"
+                  }
+                ],
+                "petunjuk": "Breakfast artinya sarapan.",
+                "alasan": "Have breakfast sarapan, go to school berangkat sekolah, go home pulang."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pertanyaan dengan jawabannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Do you get up at 4 o'clock?",
+                    "kanan": "No. I get up at half past four."
+                  },
+                  {
+                    "kiri": "What time is it?",
+                    "kanan": "It is one o'clock."
+                  }
+                ],
+                "petunjuk": "Do you dijawab Yes atau No.",
+                "alasan": "Do you ...? dijawab No/Yes. What time is it? dijawab It is ..."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat waktu",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "time",
+                  "is it?"
+                ],
+                "petunjuk": "Mulai dengan What.",
+                "alasan": "What time is it? Jam berapa?"
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "He",
+                  "plays football",
+                  "at",
+                  "half past three."
+                ],
+                "petunjuk": "Mulai dari He.",
+                "alasan": "He plays football at half past three. Dia bermain bola pukul 15.30."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi jawaban.",
+                "butir": [
+                  "No.",
+                  "I get up",
+                  "at",
+                  "half past four."
+                ],
+                "petunjuk": "Jawaban dimulai dengan No.",
+                "alasan": "No. I get up at half past four. Tidak, aku bangun pukul 04.30."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "O'clock: jarum panjang di 12. It is nine o'clock.",
+    "Half past: jarum panjang di 6. Half past nine = 09.30.",
+    "Quarter past = lewat 15 menit. Quarter to = kurang 15 menit.",
+    "What time does Joshua get up? He gets up at half past four."
+  ]
+}
