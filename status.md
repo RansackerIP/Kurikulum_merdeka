@@ -65,7 +65,6 @@ Status:
 | 4 | ipas | ada (Edisi Revisi 2023) | ada (Edisi Revisi 2023) |
 | 4 | pendidikan-pancasila | ada (Edisi Revisi 2023) | ada (2023) |
 | 4 | pjok | ada (2022) | ada (2024) |
-| 4 | bahasa-inggris | ada (2021) | ada (2021) |
 | 4 | seni-musik | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
 | 4 | seni-rupa | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
 | 4 | seni-tari | ada (Edisi Revisi 2023) | tidak ditemukan (hanya Panduan Guru) |
@@ -134,3 +133,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 4 | bahasa-inggris | 1 | What are you doing? | review-guru | 2026-12-20 | konten/kelas-4/bahasa-inggris/bab-01-what-are-you-doing/ |

@@ -1,0 +1,17 @@
+# Bahasa Inggris Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: My Next Words Grade 4 – Teacher's Book for Elementary School, EYLC Team (penyadur Lili Nailufary dan Lilin Rahmawati), Cetakan Pertama 2021 (`sumber/kelas-4/bahasa-inggris/buku-guru.pdf`)
+Buku Siswa: My Next Words Grade 4 – Student's Book for Elementary School, Lilin Rahmawati, Nur Fitria Angrisia, Lili Nailufary (penyadur Lili Nailufary dan Lilin Rahmawati), Cetakan Pertama 2021 (`sumber/kelas-4/bahasa-inggris/buku-siswa.pdf`)
+
+Urutan mengikuti buku: 12 unit, semester 1 = unit 1-7, semester 2 = unit 8-12. Buku tidak memakai subbab A, B, C; tiap kegiatan di Prosedur Kegiatan Buku Guru dijadikan satu subbab (usulan penyusun). Kode mapel `big`. Halaman = nomor cetak (PDF Buku Guru = cetak + 10, PDF Buku Siswa = cetak + 10).
+
+Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | What are you doing? | `big-4-1` | `bab-01-what-are-you-doing/` | 1-13 / 1-5 | `big-3-8` | review-guru |
+
+Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 3 (buku tidak menuliskan prasyarat); mohon dicek guru.
+
+Unit 2-12 belum diolah.
