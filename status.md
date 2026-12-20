@@ -142,3 +142,4 @@ Status:
 | 4 | pendidikan-agama-kristen | 6 | Aku Mau Hidup Rukun | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-06-aku-mau-hidup-rukun/ |
 | 4 | pendidikan-agama-kristen | 7 | Ibadah yang Sejati | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-07-ibadah-yang-sejati/ |
 | 4 | pendidikan-agama-kristen | 8 | Melayani dengan Segenap Hati | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-08-melayani-dengan-segenap-hati/ |
+| 4 | pendidikan-agama-kristen | 9 | Aku Bersedia Melayani | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-kristen/bab-09-aku-bersedia-melayani/ |
