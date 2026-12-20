@@ -143,3 +143,4 @@ Status:
 | 1 | bahasa-inggris | 7 | It is a big circle | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-07-it-is-a-big-circle/ |
 | 1 | bahasa-inggris | 8 | I have two pencils | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-08-i-have-two-pencils/ |
 | 1 | bahasa-inggris | 9 | At Cici's farm | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-09-at-cicis-farm/ |
+| 1 | bahasa-inggris | 10 | She is Cici and he is Made | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-10-she-is-cici-and-he-is-made/ |
