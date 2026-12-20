@@ -18,3 +18,4 @@ Buku memuat pertanyaan terbuka, kegiatan, dan sebagian kunci/alternatif jawaban 
 | 5 | Bergaul dengan Semua Orang | `kristen-3-5` | `bab-05-bergaul-dengan-semua-orang/` | 69-86 / 95-114 | `kristen-3-2` | review-guru |
 | 6 | Hidup Disiplin | `kristen-3-6` | `bab-06-hidup-disiplin/` | 87-104 / 115-132 | `kristen-3-3`, `kristen-3-5` | review-guru |
 | 7 | Melayani di Sekolah Minggu | `kristen-3-7` | `bab-07-melayani-di-sekolah-minggu/` | 105-124 / 133-150 | `kristen-3-6` | review-guru |
+| 8 | Menghargai Keragaman | `kristen-3-8` | `bab-08-menghargai-keragaman/` | 125-148 / 151-170 | `kristen-3-5` | review-guru |
