@@ -1,0 +1,530 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "ipas-5-4",
+  "fase": "C",
+  "elemen": [
+    "Pemahaman IPAS",
+    "Keterampilan Proses"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "ipas-3-8",
+    "ipas-4-3"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas V (Edisi Revisi)",
+      "penulis": "Amalia Fitri Ghaniem, Ati Haviati Oktora, Maria Jeanindya Wahyudi, Ekatannia Tresnasari",
+      "tahun": 2024,
+      "isbn": "978-623-388-162-3",
+      "file": "sumber/kelas-5/ipas/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas V (Edisi Revisi)",
+      "penulis": "Amalia Fitri Ghaniem, Ati Haviati Oktora, Maria Jeanindya Wahyudi, Ekatannia Tresnasari",
+      "tahun": 2024,
+      "isbn": "978-623-388-160-9",
+      "file": "sumber/kelas-5/ipas/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik memahami sistem organ tubuh manusia yang dikaitkan dengan cara menjaga kesehatan tubuhnya; hubungan antar komponen biotik dan abiotik serta pengaruhnya terhadap ekosistem; siklus air dan kaitannya dengan upaya menjaga ketersediaan air; fenomena gelombang bunyi dan cahaya dalam kehidupan sehari-hari; upaya penghematan energi serta pemanfaatan sumber energi alternatif dari sumber daya yang ada di sekitarnya sebagai upaya mitigasi perubahan iklim; sistem tata surya dan kaitannya dengan rotasi dan revolusi bumi; letak dan kondisi geografis negara Indonesia melalui peta konvensional/digital; sejarah perjuangan para pahlawan di lingkungan sekitar tempat tinggalnya; keragaman budaya nasional yang dikaitkan dengan konteks kebinekaan berdasarkan pemahamannya terhadap nilai-nilai kearifan lokal yang berlaku di wilayahnya; serta kegiatan ekonomi masyarakat dan ekonomi kreatif di lingkungan sekitar.",
+      "elemen": "Pemahaman IPAS",
+      "halaman": {
+        "bukuGuru": [
+          "7"
+        ]
+      }
+    },
+    {
+      "teks": "Mengamati: Peserta didik mengamati fenomena dan peristiwa secara sederhana, mencatat hasil pengamatannya, serta mencari persamaan dan perbedaannya. Mempertanyakan dan memprediksi: Dengan panduan, peserta didik mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya. Merencanakan dan melakukan penyelidikan: Secara mandiri, peserta didik merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Peserta didik melakukan observasi menggunakan alat bantu pengukuran sederhana. Memproses serta menganalisis data dan informasi: Peserta didik mengolah data dalam bentuk tabel dan grafik serta menjelaskan hasil pengamatan dan pola atau hubungan pada data. Peserta didik membandingkan data dengan prediksi dan memberikan alasan berdasarkan bukti. Mengevaluasi dan refleksi: Melakukan refleksi dan memberikan saran perbaikan terhadap penyelidikan yang sudah dilakukan. Mengomunikasikan hasil: Peserta didik mengomunikasikan hasil penyelidikan secara utuh yang ditunjang dengan argumen dalam berbagai media.",
+      "elemen": "Keterampilan Proses",
+      "halaman": {
+        "bukuGuru": [
+          "7-8"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Peserta didik dapat menjelaskan kembali pemahaman mereka tentang siklus air.",
+      "halaman": {
+        "bukuGuru": [
+          "8",
+          "20",
+          "113"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik dapat mengusulkan upaya menjaga ketersediaan air di lingkungan sekitarnya.",
+      "halaman": {
+        "bukuGuru": [
+          "8",
+          "20",
+          "113"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Ke mana Air Mengalir",
+      "pembagian": "buku",
+      "materiId": [
+        "air-di-bumi",
+        "arah-aliran-air"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "113-117"
+        ],
+        "bukuSiswa": [
+          "72-74"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Beginilah Terjadinya Siklus Air",
+      "pembagian": "buku",
+      "materiId": [
+        "tahapan-siklus-air",
+        "jumlah-air-tetap",
+        "manusia-dan-siklus-air"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "117-121"
+        ],
+        "bukuSiswa": [
+          "75-81"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Ke mana Air Bersih di Lingkunganku?",
+      "pembagian": "buku",
+      "materiId": [
+        "syarat-air-bersih",
+        "menjaga-air-bersih"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "121-126"
+        ],
+        "bukuSiswa": [
+          "81-87"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "114"
+        ],
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "73",
+          "74"
+        ]
+      },
+      "catatan": "Dari contoh tabel pengamatan Ayo, Menyelidiki."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "72",
+          "80"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "114"
+        ],
+        "bukuSiswa": [
+          "73"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "77"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "76"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "77"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "77"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "76-77",
+          "88"
+        ]
+      },
+      "catatan": "Uji Kompetensi B (menceritakan siklus air berurutan)."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "76-77",
+          "88"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "76",
+          "80"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "78-79"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "75"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "80"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 1."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "87"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 2."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "82"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "82",
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "111"
+        ],
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "111"
+        ],
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "111"
+        ],
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "86"
+        ]
+      },
+      "catatan": "Tabel 4.2 contoh Pak Anwar."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "71",
+          "81"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "84"
+        ]
+      },
+      "catatan": "Dari masalah 2 Ayo, Menyelidiki; solusi disusun penyusun dari kata kunci BG hlm. 129."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "80-81",
+          "86-87"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "88"
+        ]
+      },
+      "catatan": "Dari kata kunci kunci Uji Kompetensi C."
+    }
+  ],
+  "alatBantu": [
+    "alat-siklus-air",
+    "alat-saringan-air",
+    "alat-peta-indonesia",
+    "alat-kartu-kebiasaan"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 7 bagian)",
+      "keterangan": "Subbab A-C dari buku; pemecahan A menjadi 2 bagian, B menjadi 3, dan C menjadi 2 mengikuti urutan bacaan Buku Siswa, tetapi pengelompokannya usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari percobaan hujan di dalam gelas, gambar siklus air, dan saringan air."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan semua varian disusun penyusun dari isi Buku Siswa dan Uji Kompetensi; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari kegiatan wawancara penggunaan air (BS hlm. 85-86) dan percobaan hujan di dalam gelas (BS hlm. 78), disesuaikan penyusun untuk rumah."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab. Kata kunci buku: evaporasi, kondensasi, transpirasi, presipitasi, infiltrasi (BS hlm. 70; BG hlm. 20)."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "air-bisa-habis dari pertanyaan esensial dan BS hlm. 80; lainnya usulan penyusun dari BS hlm. 73-77, 82."
+    },
+    {
+      "bagian": "prasyaratBab",
+      "keterangan": "Id ipas-3-8 dan ipas-4-3 disimpulkan penyusun dari bagian Konsep dan Keterampilan Prasyarat (BG hlm. 109)."
+    }
+  ],
+  "catatanReview": [
+    "Teks PDF kehilangan huruf rangkaian \"fi\" dan \"fl\"; istilah \"iniltrasi\" di buku dipulihkan menjadi \"infiltrasi\". Mohon dicek ulang ejaannya.",
+    "BS hlm. 77 menulis \"semakin tinggi suhu di atmosfer semakin dingin\"; maksudnya semakin tinggi letaknya semakin dingin. Materi app memakai kalimat \"uap air mendingin\".",
+    "Urutan tahapan siklus air di BS dimulai dari transpirasi, sedangkan Materi Esensial BG dimulai dari evaporasi. Soal urutkan memakai alur evaporasi-kondensasi-presipitasi-infiltrasi; transpirasi dilatih terpisah.",
+    "Lembar Refleksi bab 4 di BS hlm. 88 berisi butir pengalaman belajar bab 3 (ekosistem, rantai makanan). Tampaknya tersalin; mohon dicek.",
+    "Rumus penilaian Uji Kompetensi bab 4 di BG hlm. 129 tertulis \"Bab II\". Kemungkinan salah ketik.",
+    "Gambar A-D di Siap-Siap Belajar (perubahan wujud) dan infografik Uji Kompetensi C tidak punya teks yang terbaca di PDF, sehingga tidak dijadikan soal.",
+    "Data jumlah penduduk 2023, akses air minum BPS 2022, dan banjir bandang Palopo Maret 2024 berasal dari buku. Materi app tidak memakai angka itu supaya tidak cepat usang.",
+    "Soal p3-c3 (solusi untuk masalah giliran air keluarga Ian) adalah usulan penyusun; buku hanya memberi masalahnya.",
+    "Survei sumber air, wawancara penggunaan air, percobaan hujan di dalam gelas, maket daerah resapan, dan presentasi solusi disarankan sebagai kegiatan luring."
+  ]
+}

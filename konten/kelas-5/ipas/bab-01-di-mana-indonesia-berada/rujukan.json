@@ -1,0 +1,603 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "ipas-5-1",
+  "fase": "C",
+  "elemen": [
+    "Pemahaman IPAS",
+    "Keterampilan Proses"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "ipas-4-3"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas V (Edisi Revisi)",
+      "penulis": "Amalia Fitri Ghaniem, Ati Haviati Oktora, Maria Jeanindya Wahyudi, Ekatannia Tresnasari",
+      "tahun": 2024,
+      "isbn": "978-623-388-162-3",
+      "file": "sumber/kelas-5/ipas/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas V (Edisi Revisi)",
+      "penulis": "Amalia Fitri Ghaniem, Ati Haviati Oktora, Maria Jeanindya Wahyudi, Ekatannia Tresnasari",
+      "tahun": 2024,
+      "isbn": "978-623-388-160-9",
+      "file": "sumber/kelas-5/ipas/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik memahami sistem organ tubuh manusia yang dikaitkan dengan cara menjaga kesehatan tubuhnya; hubungan antar komponen biotik dan abiotik serta pengaruhnya terhadap ekosistem; siklus air dan kaitannya dengan upaya menjaga ketersediaan air; fenomena gelombang bunyi dan cahaya dalam kehidupan sehari-hari; upaya penghematan energi serta pemanfaatan sumber energi alternatif dari sumber daya yang ada di sekitarnya sebagai upaya mitigasi perubahan iklim; sistem tata surya dan kaitannya dengan rotasi dan revolusi bumi; letak dan kondisi geografis negara Indonesia melalui peta konvensional/digital; sejarah perjuangan para pahlawan di lingkungan sekitar tempat tinggalnya; keragaman budaya nasional yang dikaitkan dengan konteks kebinekaan berdasarkan pemahamannya terhadap nilai-nilai kearifan lokal yang berlaku di wilayahnya; serta kegiatan ekonomi masyarakat dan ekonomi kreatif di lingkungan sekitar.",
+      "elemen": "Pemahaman IPAS",
+      "halaman": {
+        "bukuGuru": [
+          "7"
+        ]
+      }
+    },
+    {
+      "teks": "Mengamati: Peserta didik mengamati fenomena dan peristiwa secara sederhana, mencatat hasil pengamatannya, serta mencari persamaan dan perbedaannya. Mempertanyakan dan memprediksi: Dengan panduan, peserta didik mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya. Merencanakan dan melakukan penyelidikan: Secara mandiri, peserta didik merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Peserta didik melakukan observasi menggunakan alat bantu pengukuran sederhana. Memproses serta menganalisis data dan informasi: Peserta didik mengolah data dalam bentuk tabel dan grafik serta menjelaskan hasil pengamatan dan pola atau hubungan pada data. Peserta didik membandingkan data dengan prediksi dan memberikan alasan berdasarkan bukti. Mengevaluasi dan refleksi: Melakukan refleksi dan memberikan saran perbaikan terhadap penyelidikan yang sudah dilakukan. Mengomunikasikan hasil: Peserta didik mengomunikasikan hasil penyelidikan secara utuh yang ditunjang dengan argumen dalam berbagai media.",
+      "elemen": "Keterampilan Proses",
+      "halaman": {
+        "bukuGuru": [
+          "7-8"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Peserta didik dapat mengidentifikasi letak geografis Indonesia melalui pengamatan peta.",
+      "halaman": {
+        "bukuGuru": [
+          "8",
+          "17",
+          "34"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik dapat menganalisis pengaruh letak geografis Indonesia terhadap kehidupan masyarakatnya.",
+      "halaman": {
+        "bukuGuru": [
+          "8",
+          "17",
+          "34"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Daratan dan Lautan di Indonesia",
+      "pembagian": "buku",
+      "materiId": [
+        "membaca-peta",
+        "letak-indonesia",
+        "negara-kepulauan"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "34-38"
+        ],
+        "bukuSiswa": [
+          "4-9"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Indonesia, Zamrud di Khatulistiwa",
+      "pembagian": "buku",
+      "materiId": [
+        "zamrud-khatulistiwa",
+        "geografis-dan-pekerjaan",
+        "jalur-perdagangan"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "38-43"
+        ],
+        "bukuSiswa": [
+          "9-15"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Kehidupan Sebagai Negara Maritim dan Agraris",
+      "pembagian": "buku",
+      "materiId": [
+        "budaya-bahari",
+        "syukur-hasil-bumi"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "43-48"
+        ],
+        "bukuSiswa": [
+          "16-21"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30"
+        ],
+        "bukuSiswa": [
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "5",
+          "21"
+        ]
+      },
+      "catatan": "Dari Uji Kompetensi A kode D1-D2."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "21"
+        ]
+      },
+      "catatan": "Uji Kompetensi A kode B."
+    },
+    {
+      "varianId": "p1-b4",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "21"
+        ]
+      },
+      "catatan": "Uji Kompetensi A kode A."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "6"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "7",
+          "22"
+        ]
+      },
+      "catatan": "Dari bacaan negara kepulauan dan Uji Kompetensi B no. 1."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "6",
+          "22"
+        ]
+      },
+      "catatan": "Tabel 1.1 dan Uji Kompetensi A kode G."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "12"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "40",
+          "51"
+        ],
+        "bukuSiswa": [
+          "10",
+          "21"
+        ]
+      },
+      "catatan": "Uji Kompetensi A kode E."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "38-39"
+        ],
+        "bukuSiswa": [
+          "9",
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      },
+      "catatan": "Artikel Kampung Bajo Mola."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      },
+      "catatan": "Artikel Wonosobo."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      },
+      "catatan": "Artikel Pulau Sumba."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "12"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "13"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "13"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "14"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "42"
+        ],
+        "bukuSiswa": [
+          "13",
+          "14"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "31",
+          "42"
+        ],
+        "bukuSiswa": [
+          "13"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "17-18",
+          "22"
+        ]
+      },
+      "catatan": "Uji Kompetensi C gambar b."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "17-18"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "18"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "21",
+          "22-23"
+        ]
+      },
+      "catatan": "Dari Memilih Tantangan dan Uji Kompetensi C."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "48"
+        ],
+        "bukuSiswa": [
+          "18"
+        ]
+      },
+      "catatan": "Dari contoh topik penyelidikan dan catatan Memilih Tantangan di Panduan Guru."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "22"
+        ]
+      },
+      "catatan": "Uji Kompetensi B no. 3."
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "22"
+        ]
+      },
+      "catatan": "Uji Kompetensi B no. 1."
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "22"
+        ]
+      },
+      "catatan": "Uji Kompetensi B no. 4, disederhanakan (lihat catatanReview)."
+    }
+  ],
+  "alatBantu": [
+    "alat-peta-indonesia",
+    "alat-kartu-kebiasaan",
+    "alat-garis-waktu-dahulu-kini"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-C dari buku; pemecahan A dan B menjadi 3 bagian dan C menjadi 2 bagian mengikuti urutan bacaan Buku Siswa, tetapi pengelompokannya usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari kegiatan membaca peta, tabel Amati-Pikirkan-Ingin Tahu, dan debat ALKI."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan semua varian disusun penyusun dari isi Buku Siswa dan Uji Kompetensi; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari Interaksi dengan Orang Tua/Wali (BG hlm. 49) dan Remedial (BG hlm. 49)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab. Kata kunci buku: kepulauan, maritim, agraris, khatulistiwa, geografis (BS hlm. 3; BG hlm. 17)."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "laut-pemisah dan jalur-dagang-pasti-untung dari kunci Uji Kompetensi B (BG hlm. 52); lainnya usulan penyusun dari BS hlm. 4-6."
+    },
+    {
+      "bagian": "prasyaratBab",
+      "keterangan": "Id ipas-4-3 disimpulkan penyusun dari daftar isi Buku Siswa IPAS kelas IV (Bab 3, topik Mengenal Peta)."
+    }
+  ],
+  "catatanReview": [
+    "Teks PDF kedua buku kehilangan huruf rangkaian \"fi\" dan \"fl\" (mis. \"geograis\", \"Pasiik\", \"lora\"). Kutipan CP dan TP di berkas ini sudah dipulihkan (\"geografis\", \"Pasifik\", \"flora\"); mohon dicek ulang ejaannya.",
+    "Buku memakai pola TP dari ATP kelas V (5.1 dan 5.2). Indikator Tabel 1.1 ditulis di materi.md, bukan di bab.tujuan, supaya tujuan persis sesuai buku.",
+    "Angka berbeda antarbuku: luas perairan 6,32 juta km² dan garis pantai lebih dari 99.000 km (BS hlm. 12) vs 5,8 juta km² dan 95.161 km (BG hlm. 30). Materi app tidak memakai angka luas dan panjang pantai supaya tidak bertentangan.",
+    "Uji Kompetensi B no. 4 menyebut dua samudra \"di sisi utara dan sisi selatan\" Indonesia dan kunci BG menyatakannya benar, padahal BG hlm. 30 menulis Samudra Hindia di barat dan selatan, Samudra Pasifik di timur laut. Soal p3-d3 disederhanakan tanpa arah samudra.",
+    "Buku menyebut tiga pulau Indonesia masuk sepuluh pulau terbesar dunia; Tabel 1.1 menulis \"New Guinea\", sedangkan kunci BG menulis \"Papua\". Materi app menulis \"pulau Papua\".",
+    "Belajar Lebih Lanjut menyebut es abadi Puncak Jaya diperkirakan hilang pada 2026. Tidak dijadikan soal karena tahunnya sudah tiba; mohon guru memperbarui faktanya bila perlu.",
+    "Uji Kompetensi A memakai peta buta dan C meminta pernyataan bebas dengan rubrik skor. Keduanya diadaptasi menjadi soal pilihan dan pasangkan; penilaian rubrik tetap di luar app.",
+    "Infografik, debat ALKI, wawancara narasumber, Lihat di Lingkungan Sekitarmu, dan Memilih Tantangan tidak bisa dijadikan soal app; disarankan sebagai kegiatan luring.",
+    "Prasyarat lintas kelas (ipas-4-3) disimpulkan dari daftar isi Buku Siswa IPAS kelas IV; berkas bab kelas 4 mungkin belum ada di repo."
+  ]
+}

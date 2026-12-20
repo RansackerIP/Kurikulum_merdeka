@@ -1,0 +1,1280 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-5-7",
+    "kelas": 5,
+    "mapel": "ipas",
+    "nomor": 7,
+    "judul": "Bermain dengan Cahaya",
+    "konsep": "cahaya sebagai energi dari sumber cahaya, melihat karena cahaya dipantulkan benda ke mata, sifat cahaya (merambat lurus, dapat dipantulkan, menembus benda bening, tidak menembus benda gelap, dapat diuraikan), benda bening, buram, dan gelap, terbentuknya bayangan serta pengaruh jarak dan posisi sumber cahaya, pelangi dan roda warna, serta pemanfaatan cahaya dalam keseharian dan ragam profesi",
+    "tujuan": [
+      "Peserta didik mampu menjelaskan konsep dasar tentang cahaya dan aplikasinya dalam kehidupan sehari-hari."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas V Edisi Revisi (2024) hlm. 23, 181-204; Buku Siswa IPAS SD/MI Kelas V Edisi Revisi (2024) hlm. 133-154.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru tabel Tujuan Pembelajaran hlm. 187 (TP 5.11). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "cahaya",
+      "arti": "Energi yang dipancarkan dari sumber cahaya dan membuat kita bisa melihat."
+    },
+    {
+      "kata": "merambat",
+      "arti": "Bergerak menjalar; cahaya merambat lurus."
+    },
+    {
+      "kata": "dipantulkan",
+      "arti": "Dikembalikan atau dibelokkan arahnya saat mengenai benda."
+    },
+    {
+      "kata": "bayangan",
+      "arti": "Area gelap yang terbentuk saat cahaya terhalang benda."
+    },
+    {
+      "kata": "diuraikan",
+      "arti": "Dipisahkan; cahaya putih dapat diuraikan menjadi warna pelangi."
+    },
+    {
+      "kata": "benda bening",
+      "arti": "Benda yang dapat ditembus semua cahaya."
+    },
+    {
+      "kata": "benda buram",
+      "arti": "Benda yang hanya dapat ditembus sebagian cahaya."
+    },
+    {
+      "kata": "benda gelap",
+      "arti": "Benda yang sama sekali tidak dapat ditembus cahaya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "pantul-hanya-cermin",
+      "anggapan": "Hanya cermin yang memantulkan cahaya.",
+      "pelurusan": "Semua benda memantulkan cahaya sehingga kita bisa melihatnya; cermin memantulkan dengan teratur."
+    },
+    {
+      "id": "tidak-rata-tak-memantul",
+      "anggapan": "Permukaan yang tidak rata tidak memantulkan cahaya.",
+      "pelurusan": "Permukaan tidak rata tetap memantulkan cahaya, hanya arahnya tidak beraturan."
+    },
+    {
+      "id": "mata-memancarkan",
+      "anggapan": "Kita melihat karena mata memancarkan sinar.",
+      "pelurusan": "Kita melihat karena cahaya dipantulkan benda ke mata."
+    },
+    {
+      "id": "terang-bayangan-besar",
+      "anggapan": "Semakin terang sinar, semakin besar bayangan.",
+      "pelurusan": "Ukuran bayangan bergantung pada jarak sumber cahaya ke benda."
+    },
+    {
+      "id": "bulan-sumber-cahaya",
+      "anggapan": "Bulan adalah sumber cahaya.",
+      "pelurusan": "Cahaya bulan adalah pantulan cahaya matahari."
+    }
+  ],
+  "materi": [
+    {
+      "id": "melihat-karena-cahaya",
+      "judul": "Kita melihat karena cahaya",
+      "penjelasan": [
+        "Cahaya adalah bentuk energi yang dipancarkan dari sumber cahaya.",
+        "Matahari adalah sumber energi cahaya terbesar di bumi.",
+        "Pada malam hari, kita memakai lampu untuk penerangan.",
+        "Kita bisa melihat benda karena cahaya memantul dari benda ke mata kita.",
+        "Jika tidak ada cahaya, tidak ada pantulan yang diterima mata.",
+        "Itulah sebabnya kita sulit melihat saat gelap gulita."
+      ],
+      "contoh": [
+        "Di ruangan gelap, bola sulit ditemukan; setelah lampu menyala, bola terlihat.",
+        "Bulan tampak terang karena memantulkan cahaya matahari."
+      ],
+      "ideInteraksi": "Anak mematikan dan menyalakan lampu di kamar maya. Saat lampu menyala, garis cahaya terlihat memantul dari benda ke mata tokoh.",
+      "gambar": [
+        "Kamar gelap dengan anak memegang senter; sinar mengenai bola lalu panah pantulan menuju mata anak."
+      ]
+    },
+    {
+      "id": "merambat-lurus",
+      "judul": "Cahaya merambat lurus",
+      "penjelasan": [
+        "Cahaya merambat lurus, artinya bergerak dalam garis lurus.",
+        "Karena itu, cahaya matahari yang sangat jauh bisa sampai ke bumi.",
+        "Sinar lampu juga merambat lurus dan menerangi sekitarnya.",
+        "Lampu tidak seterang matahari, sehingga rambatannya terbatas.",
+        "Cahaya tidak bisa berbelok sendiri.",
+        "Jika mengenai benda gelap, cahaya tidak dapat melewatinya."
+      ],
+      "contoh": [
+        "Jalan di malam hari butuh banyak lampu jalan, tetapi siang hari cukup satu matahari.",
+        "Lampu mercusuar harus sangat terang agar terlihat kapal dari jauh."
+      ],
+      "ideInteraksi": "Anak mengarahkan senter maya di ruangan berdebu. Berkas sinar tampak lurus, dan berhenti saat dihalangi papan.",
+      "gambar": [
+        "Berkas sinar matahari lurus menembus celah pepohonan di hutan."
+      ]
+    },
+    {
+      "id": "cahaya-dipantulkan",
+      "judul": "Cahaya dapat dipantulkan",
+      "penjelasan": [
+        "Cahaya yang mengenai benda akan dipantulkan.",
+        "Pantulan cahaya bisa mengubah arah cahaya, seperti bola basket yang memantul.",
+        "Saat bercermin, cahaya dari lampu merambat ke cermin lalu dipantulkan ke mata kita.",
+        "Cermin, aluminium foil, dan air yang tenang memantulkan cahaya dengan teratur.",
+        "Permukaan yang tidak rata memantulkan cahaya ke arah yang tidak beraturan.",
+        "Sebenarnya semua benda memantulkan cahaya, sehingga kita bisa melihatnya."
+      ],
+      "contoh": [
+        "Sinar senter yang diarahkan ke cermin berbelok ke tembok lain.",
+        "Kertas dan papan kayu tidak mengubah arah sinar senter seperti cermin."
+      ],
+      "ideInteraksi": "Anak memutar cermin maya untuk memantulkan sinar senter ke sasaran bintang. Bila cermin diganti kertas, sinar tidak berbelok ke sasaran.",
+      "gambar": [
+        "Senter menyinari cermin; sinar memantul dengan sudut tertentu ke dinding."
+      ]
+    },
+    {
+      "id": "bening-buram-gelap",
+      "judul": "Benda bening, buram, dan gelap",
+      "penjelasan": [
+        "Cahaya bisa menembus benda bening atau transparan, seperti kaca.",
+        "Karena itu, kita bisa melihat jelas melalui kaca jendela.",
+        "Benda buram hanya bisa ditembus sebagian cahaya, jadi benda di baliknya tampak samar.",
+        "Benda gelap sama sekali tidak bisa ditembus cahaya, seperti tembok.",
+        "Kita tidak bisa melihat apa yang ada di balik benda gelap."
+      ],
+      "contoh": [
+        "Bening: kaca dan plastik bening. Buram: kain tipis dan plastik putih. Gelap: kayu dan tembok."
+      ],
+      "ideInteraksi": "Anak menaruh layar kaca, kain tipis, atau papan kayu di depan senter, lalu melihat apakah tokoh di baliknya tampak jelas, samar, atau tidak terlihat.",
+      "gambar": [
+        "Tiga layar berjajar: kaca bening, kertas buram, dan papan gelap, masing-masing disinari senter."
+      ]
+    },
+    {
+      "id": "manfaat-cahaya",
+      "judul": "Manusia memanfaatkan cahaya",
+      "penjelasan": [
+        "Cahaya dimanfaatkan terutama untuk penerangan.",
+        "Banyak bangunan memakai kaca bening agar sinar matahari menerangi ruangan dan menghemat energi.",
+        "Cahaya juga dipakai untuk berkomunikasi.",
+        "Lampu lalu lintas memberi tahu kapan kendaraan berhenti dan jalan.",
+        "Lampu sein memberi tahu kendaraan di belakang bahwa kita akan berbelok.",
+        "Sandi morse dapat dikirim dengan sinar untuk komunikasi jarak jauh.",
+        "Cermin spion dan cermin cembung di tikungan memberi informasi kondisi jalan demi keselamatan."
+      ],
+      "contoh": [
+        "Cermin cembung di tikungan menunjukkan kendaraan dari arah yang tidak terlihat pengemudi."
+      ],
+      "ideInteraksi": "Anak menjadi pengatur jalan: menyalakan lampu lalu lintas, menyalakan lampu sein, dan memutar cermin tikungan agar mobil melihat motor dari arah lain.",
+      "gambar": [
+        "Persimpangan jalan dengan lampu lalu lintas, mobil menyalakan lampu sein, dan cermin cembung di tikungan."
+      ]
+    },
+    {
+      "id": "bayangan",
+      "judul": "Bagaimana bayangan terbentuk dan berubah",
+      "penjelasan": [
+        "Bayangan terbentuk saat cahaya terhalang benda yang tidak bisa ditembus cahaya.",
+        "Semakin dekat sumber cahaya dengan benda, semakin besar bayangannya.",
+        "Semakin jauh sumber cahaya, semakin kecil bayangannya.",
+        "Arah dan bentuk bayangan berubah bila posisi sumber cahaya berubah.",
+        "Bayanganmu di luar ruangan berbeda saat pagi, siang, dan sore.",
+        "Bila cahaya tepat di atas benda, bayangan berada tepat di bawahnya.",
+        "Pada hari tanpa bayangan, matahari berada di posisi paling tinggi sehingga bayangan sangat pendek."
+      ],
+      "contoh": [
+        "Wayang kulit berasal dari kata wayangan yang berarti bayangan; lakon dipertontonkan lewat bayangan di layar.",
+        "Sebelum ada jam, manusia memperkirakan waktu dari posisi matahari dan arah bayangan."
+      ],
+      "ideInteraksi": "Anak menggeser senter maya mendekat, menjauh, ke kiri, ke kanan, dan ke atas kaleng. Ukuran dan arah bayangan berubah langsung, lengkap dengan penggaris.",
+      "gambar": [
+        "Senter menyinari kaleng di meja; bayangan kaleng memanjang di dinding, dengan penggaris di sampingnya."
+      ]
+    },
+    {
+      "id": "cahaya-diuraikan",
+      "judul": "Cahaya putih dapat diuraikan",
+      "penjelasan": [
+        "Cahaya putih adalah gabungan dari warna-warna pelangi.",
+        "Cahaya matahari adalah salah satu contoh cahaya putih.",
+        "Saat melewati benda transparan seperti prisma, cahaya putih diuraikan menjadi beberapa warna.",
+        "Warnanya merah, jingga, kuning, hijau, biru, nila, dan ungu.",
+        "Saat hujan, tetes air menguraikan cahaya matahari menjadi pelangi.",
+        "Roda warna yang diputar cepat tampak putih karena semua warnanya bercampur."
+      ],
+      "contoh": [
+        "Kita bisa membuat pelangi sendiri dengan bantuan kaca dan air."
+      ],
+      "ideInteraksi": "Anak mengarahkan berkas cahaya putih ke prisma maya dan melihatnya terurai menjadi tujuh warna. Lalu anak memutar roda warna dan mengatur kecepatannya sampai tampak putih.",
+      "gambar": [
+        "Berkas cahaya putih masuk ke prisma kaca dan keluar sebagai tujuh warna pelangi."
+      ]
+    },
+    {
+      "id": "cahaya-dalam-profesi",
+      "judul": "Cahaya dalam ragam profesi",
+      "penjelasan": [
+        "Selain untuk penerangan, cahaya dimanfaatkan dalam banyak pekerjaan.",
+        "Cermin dipakai untuk berhias dan untuk melihat area yang sulit dijangkau.",
+        "Periskop adalah teropong bercermin untuk melihat ke atas permukaan air dari bawah laut.",
+        "Sinar laser yang merambat lurus dipakai sebagai alat ukur.",
+        "Lampu teater dan fotografi memanfaatkan cahaya untuk seni.",
+        "Dokter gigi, fotografer, polisi, nelayan, dan pengemudi juga memanfaatkan cahaya."
+      ],
+      "contoh": [
+        "Pada periskop, cahaya dipantulkan dua kali oleh dua cermin hingga sampai ke mata pengamat."
+      ],
+      "ideInteraksi": "Anak menyusun dua cermin di dalam periskop maya dan menguji apakah sinar dari atas air sampai ke mata pengamat.",
+      "gambar": [
+        "Periskop berbentuk huruf Z dengan dua cermin miring; panah sinar dari atas air memantul ke mata pengamat di bawah."
+      ]
+    }
+  ],
+  "ideGame": "Laboratorium Cahaya: anak memecahkan teka-teki di setiap ruangan dengan memutar cermin, memilih layar bening, buram, atau gelap, menggeser senter untuk mengubah bayangan, dan menyusun cermin periskop agar sinar sampai ke sasaran (dari Ayo, Menyelidiki BS hlm. 138-148 dan Uji Kompetensi BS hlm. 151-153).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat pertunjukan bayangan sederhana dengan senter dan tangan, lalu menjelaskan cara membesarkan dan mengecilkan bayangan.",
+      "belum-konsisten": "Bersama anak, cari benda bening, buram, dan gelap di rumah dengan senter. Bicarakan apa yang terlihat di baliknya.",
+      "perlu-didampingi": "Di ruangan gelap, nyalakan dan matikan lampu bersama anak. Tanyakan kenapa benda baru terlihat saat ada cahaya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: melihat karena cahaya, merambat lurus, dan dipantulkan (TP 1, indikator sifat cahaya).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Melihat karena cahaya",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita bisa melihat benda?",
+                "pilihan": [
+                  {
+                    "id": "mata-kita-memancarkan-cahaya",
+                    "label": "Mata kita memancarkan cahaya"
+                  },
+                  {
+                    "id": "benda-selalu-bersinar-sendiri",
+                    "label": "Benda selalu bersinar sendiri"
+                  },
+                  {
+                    "id": "karena-kita-menutup-mata",
+                    "label": "Karena kita menutup mata"
+                  },
+                  {
+                    "id": "cahaya-memantul-dari-benda-ke-mata",
+                    "label": "Cahaya memantul dari benda ke mata"
+                  }
+                ],
+                "kunci": "cahaya-memantul-dari-benda-ke-mata",
+                "petunjuk": "Ingat komik mencari bola di ruangan gelap.",
+                "alasan": "Kita bisa melihat karena cahaya memantul dari benda ke mata kita."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Sumber energi cahaya terbesar di bumi adalah ...",
+                "pilihan": [
+                  {
+                    "id": "bulan",
+                    "label": "Bulan"
+                  },
+                  {
+                    "id": "lampu-jalan",
+                    "label": "Lampu jalan"
+                  },
+                  {
+                    "id": "cermin",
+                    "label": "Cermin"
+                  },
+                  {
+                    "id": "matahari",
+                    "label": "Matahari"
+                  }
+                ],
+                "kunci": "matahari",
+                "petunjuk": "Benda ini menerangi siang hari.",
+                "alasan": "Matahari adalah sumber energi cahaya terbesar di bumi."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bulan tampak terang di malam hari karena ...",
+                "pilihan": [
+                  {
+                    "id": "memancarkan-cahaya-sendiri",
+                    "label": "Memancarkan cahaya sendiri"
+                  },
+                  {
+                    "id": "memantulkan-cahaya-matahari",
+                    "label": "Memantulkan cahaya matahari"
+                  },
+                  {
+                    "id": "terbuat-dari-lampu",
+                    "label": "Terbuat dari lampu"
+                  },
+                  {
+                    "id": "menyerap-cahaya-lampu-kota",
+                    "label": "Menyerap cahaya lampu kota"
+                  }
+                ],
+                "kunci": "memantulkan-cahaya-matahari",
+                "petunjuk": "Bulan bukan sumber cahaya.",
+                "alasan": "Cahaya bulan sebenarnya merupakan pantulan cahaya matahari."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Merambat lurus",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Cahaya matahari yang sangat jauh bisa sampai ke bumi karena cahaya ...",
+                "pilihan": [
+                  {
+                    "id": "merambat-lurus",
+                    "label": "Merambat lurus"
+                  },
+                  {
+                    "id": "dapat-diuraikan",
+                    "label": "Dapat diuraikan"
+                  },
+                  {
+                    "id": "menembus-tembok",
+                    "label": "Menembus tembok"
+                  },
+                  {
+                    "id": "berbelok-sendiri",
+                    "label": "Berbelok sendiri"
+                  }
+                ],
+                "kunci": "merambat-lurus",
+                "petunjuk": "Cahaya bergerak dalam garis lurus.",
+                "alasan": "Cahaya merambat lurus, sehingga cahaya matahari bisa sampai ke bumi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa lampu mercusuar harus sangat terang?",
+                "pilihan": [
+                  {
+                    "id": "agar-bisa-menembus-tembok",
+                    "label": "Agar bisa menembus tembok"
+                  },
+                  {
+                    "id": "agar-bisa-membuat-pelangi",
+                    "label": "Agar bisa membuat pelangi"
+                  },
+                  {
+                    "id": "agar-terlihat-kapal-dari-jarak-jauh",
+                    "label": "Agar terlihat kapal dari jarak jauh"
+                  },
+                  {
+                    "id": "agar-bayangan-hilang",
+                    "label": "Agar bayangan hilang"
+                  }
+                ],
+                "kunci": "agar-terlihat-kapal-dari-jarak-jauh",
+                "petunjuk": "Kapal berada jauh di laut.",
+                "alasan": "Lampu tidak seterang matahari sehingga rambatannya terbatas; mercusuar harus terang agar terlihat dari jauh."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Sinar laser dipakai untuk membuat garis lurus yang panjang. Sifat cahaya apa yang dimanfaatkan?",
+                "pilihan": [
+                  {
+                    "id": "dapat-diuraikan",
+                    "label": "Dapat diuraikan"
+                  },
+                  {
+                    "id": "menembus-benda-gelap",
+                    "label": "Menembus benda gelap"
+                  },
+                  {
+                    "id": "membentuk-pelangi",
+                    "label": "Membentuk pelangi"
+                  },
+                  {
+                    "id": "merambat-lurus",
+                    "label": "Merambat lurus"
+                  }
+                ],
+                "kunci": "merambat-lurus",
+                "petunjuk": "Garisnya tidak berbelok.",
+                "alasan": "Kunci Uji Kompetensi no. 3: alat laser memanfaatkan sifat cahaya merambat lurus."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Cahaya dipantulkan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Benda apa yang bisa mengubah arah sinar senter?",
+                "pilihan": [
+                  {
+                    "id": "cermin",
+                    "label": "Cermin"
+                  },
+                  {
+                    "id": "papan-kayu",
+                    "label": "Papan kayu"
+                  },
+                  {
+                    "id": "kain-tebal",
+                    "label": "Kain tebal"
+                  },
+                  {
+                    "id": "kertas-karton",
+                    "label": "Kertas karton"
+                  }
+                ],
+                "kunci": "cermin",
+                "petunjuk": "Cari benda yang memantulkan dengan teratur.",
+                "alasan": "Cermin, aluminium foil, dan air tenang dapat mengubah arah cahaya dengan pantulan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat bercermin, bagaimana kita bisa melihat diri sendiri?",
+                "pilihan": [
+                  {
+                    "id": "cermin-menyimpan-gambar-kita",
+                    "label": "Cermin menyimpan gambar kita"
+                  },
+                  {
+                    "id": "mata-memancarkan-sinar-ke-cermin",
+                    "label": "Mata memancarkan sinar ke cermin"
+                  },
+                  {
+                    "id": "cahaya-dipantulkan-cermin-ke-mata-kita",
+                    "label": "Cahaya dipantulkan cermin ke mata kita"
+                  },
+                  {
+                    "id": "cahaya-menembus-cermin",
+                    "label": "Cahaya menembus cermin"
+                  }
+                ],
+                "kunci": "cahaya-dipantulkan-cermin-ke-mata-kita",
+                "petunjuk": "Ikuti jalan cahaya dari lampu.",
+                "alasan": "Cahaya dari lampu merambat ke cermin lalu dipantulkan ke mata kita."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Aluminium foil yang diremas memantulkan cahaya dengan cara ...",
+                "pilihan": [
+                  {
+                    "id": "sama-sekali-tidak-memantulkan",
+                    "label": "Sama sekali tidak memantulkan"
+                  },
+                  {
+                    "id": "ke-berbagai-arah-yang-tidak-beraturan",
+                    "label": "Ke berbagai arah yang tidak beraturan"
+                  },
+                  {
+                    "id": "sama-persis-seperti-cermin-datar",
+                    "label": "Sama persis seperti cermin datar"
+                  },
+                  {
+                    "id": "menyerap-semua-cahaya",
+                    "label": "Menyerap semua cahaya"
+                  }
+                ],
+                "kunci": "ke-berbagai-arah-yang-tidak-beraturan",
+                "petunjuk": "Permukaannya tidak rata lagi.",
+                "alasan": "Permukaan tidak rata tetap memantulkan cahaya, tetapi ke arah yang tidak beraturan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: benda bening, buram, gelap dan manfaat cahaya (TP 1, indikator sifat dan pemanfaatan cahaya).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bening, buram, gelap",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda yang dapat ditembus semua cahaya disebut benda ...",
+                "pilihan": [
+                  {
+                    "id": "buram",
+                    "label": "Buram"
+                  },
+                  {
+                    "id": "gelap",
+                    "label": "Gelap"
+                  },
+                  {
+                    "id": "bening",
+                    "label": "Bening"
+                  },
+                  {
+                    "id": "cembung",
+                    "label": "Cembung"
+                  }
+                ],
+                "kunci": "bening",
+                "petunjuk": "Contohnya kaca jendela.",
+                "alasan": "Benda bening atau transparan dapat ditembus semua cahaya."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita tidak bisa melihat apa yang ada di balik tembok?",
+                "pilihan": [
+                  {
+                    "id": "tembok-memantulkan-semua-warna",
+                    "label": "Tembok memantulkan semua warna"
+                  },
+                  {
+                    "id": "tembok-bersifat-bening",
+                    "label": "Tembok bersifat bening"
+                  },
+                  {
+                    "id": "tembok-menguraikan-cahaya",
+                    "label": "Tembok menguraikan cahaya"
+                  },
+                  {
+                    "id": "tembok-tidak-bisa-ditembus-cahaya",
+                    "label": "Tembok tidak bisa ditembus cahaya"
+                  }
+                ],
+                "kunci": "tembok-tidak-bisa-ditembus-cahaya",
+                "petunjuk": "Tembok termasuk benda gelap.",
+                "alasan": "Cahaya tidak dapat menembus benda gelap seperti tembok."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Dara dan Banu melihat mobil mainan dengan samar melalui sebuah layar. Layar itu kemungkinan dari ...",
+                "pilihan": [
+                  {
+                    "id": "kaca-bening",
+                    "label": "Kaca bening"
+                  },
+                  {
+                    "id": "kain-tipis",
+                    "label": "Kain tipis"
+                  },
+                  {
+                    "id": "papan-kayu",
+                    "label": "Papan kayu"
+                  },
+                  {
+                    "id": "tembok-bata",
+                    "label": "Tembok bata"
+                  }
+                ],
+                "kunci": "kain-tipis",
+                "petunjuk": "Samar berarti hanya sebagian cahaya menembus.",
+                "alasan": "Kunci Uji Kompetensi no. 1: layar 3 dari kain tipis, plastik putih, atau benda buram lain."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Memilah benda",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan sifatnya terhadap cahaya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kaca jendela",
+                    "kanan": "bening"
+                  },
+                  {
+                    "kiri": "Kain tipis",
+                    "kanan": "buram"
+                  },
+                  {
+                    "kiri": "Papan kayu",
+                    "kanan": "gelap"
+                  }
+                ],
+                "petunjuk": "Semua, sebagian, atau tidak ada cahaya yang menembus?",
+                "alasan": "Kaca bening, kain tipis buram, dan papan kayu gelap (Gambar 7.4 dan kunci UK no. 1)."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sifat benda dengan apa yang kita lihat di baliknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bening",
+                    "kanan": "tampak jelas"
+                  },
+                  {
+                    "kiri": "Buram",
+                    "kanan": "tampak samar"
+                  },
+                  {
+                    "kiri": "Gelap",
+                    "kanan": "tidak terlihat"
+                  }
+                ],
+                "petunjuk": "Bayangkan melihat temanmu dari balik benda itu.",
+                "alasan": "Melalui benda bening tampak jelas, benda buram samar, dan benda gelap tidak terlihat."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Cahaya untuk komunikasi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Lampu sein pada kendaraan dipakai untuk ...",
+                "pilihan": [
+                  {
+                    "id": "membuat-pelangi",
+                    "label": "Membuat pelangi"
+                  },
+                  {
+                    "id": "memberi-tahu-bahwa-kita-akan-berbelok",
+                    "label": "Memberi tahu bahwa kita akan berbelok"
+                  },
+                  {
+                    "id": "mengukur-jarak",
+                    "label": "Mengukur jarak"
+                  },
+                  {
+                    "id": "mengeringkan-jalan",
+                    "label": "Mengeringkan jalan"
+                  }
+                ],
+                "kunci": "memberi-tahu-bahwa-kita-akan-berbelok",
+                "petunjuk": "Lampu ini berkedip di sisi kiri atau kanan.",
+                "alasan": "Lampu sein memberi informasi kepada kendaraan di belakang bahwa kita akan berbelok."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Cermin cembung di tikungan jalan berguna untuk ...",
+                "pilihan": [
+                  {
+                    "id": "menunjukkan-kondisi-jalan-yang-tidak-ter",
+                    "label": "Menunjukkan kondisi jalan yang tidak terlihat"
+                  },
+                  {
+                    "id": "berhias-bagi-pejalan-kaki",
+                    "label": "Berhias bagi pejalan kaki"
+                  },
+                  {
+                    "id": "menerangi-jalan-di-malam-hari",
+                    "label": "Menerangi jalan di malam hari"
+                  },
+                  {
+                    "id": "mengirim-sandi-morse",
+                    "label": "Mengirim sandi morse"
+                  }
+                ],
+                "kunci": "menunjukkan-kondisi-jalan-yang-tidak-ter",
+                "petunjuk": "Tujuannya untuk keselamatan.",
+                "alasan": "Cermin cembung di tikungan memberi informasi kondisi jalan yang tidak terlihat mata pengemudi."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa banyak bangunan kini memakai banyak kaca bening?",
+                "pilihan": [
+                  {
+                    "id": "agar-ruangan-selalu-gelap",
+                    "label": "Agar ruangan selalu gelap"
+                  },
+                  {
+                    "id": "agar-sinar-matahari-menerangi-ruangan-da",
+                    "label": "Agar sinar matahari menerangi ruangan dan menghemat energi"
+                  },
+                  {
+                    "id": "agar-cahaya-tidak-bisa-masuk",
+                    "label": "Agar cahaya tidak bisa masuk"
+                  },
+                  {
+                    "id": "agar-bayangan-tidak-terbentuk",
+                    "label": "Agar bayangan tidak terbentuk"
+                  }
+                ],
+                "kunci": "agar-sinar-matahari-menerangi-ruangan-da",
+                "petunjuk": "Kaca bening dapat ditembus cahaya.",
+                "alasan": "Sinar matahari masuk melalui kaca bening sehingga siang hari tidak memerlukan lampu."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Sifat cahaya dalam keseharian",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kegiatan dengan sifat cahaya yang dimanfaatkan.",
+                "pasangan": [
+                  {
+                    "kiri": "Bercermin",
+                    "kanan": "cahaya dapat dipantulkan"
+                  },
+                  {
+                    "kiri": "Melihat keluar lewat jendela kaca",
+                    "kanan": "cahaya menembus benda bening"
+                  },
+                  {
+                    "kiri": "Senter menerangi lorong lurus",
+                    "kanan": "cahaya merambat lurus"
+                  }
+                ],
+                "petunjuk": "Ingat tiga sifat cahaya di Topik A.",
+                "alasan": "Cermin memantulkan, kaca bening ditembus, dan sinar senter merambat lurus."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan kegunaannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lampu lalu lintas",
+                    "kanan": "memberi tahu kapan berhenti dan jalan"
+                  },
+                  {
+                    "kiri": "Sandi morse dengan sinar",
+                    "kanan": "berkomunikasi jarak jauh"
+                  },
+                  {
+                    "kiri": "Kaca spion",
+                    "kanan": "melihat kendaraan di belakang"
+                  }
+                ],
+                "petunjuk": "Semua memanfaatkan cahaya untuk informasi.",
+                "alasan": "Lampu lalu lintas mengatur kendaraan, sandi morse untuk komunikasi jarak jauh, spion memberi informasi jalan di belakang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: bayangan dan pengaruh jarak serta posisi sumber cahaya (TP 1, indikator bayangan).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Terbentuknya bayangan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Bayangan terbentuk karena ...",
+                "pilihan": [
+                  {
+                    "id": "benda-memancarkan-warna-hitam",
+                    "label": "Benda memancarkan warna hitam"
+                  },
+                  {
+                    "id": "cahaya-menembus-benda-bening",
+                    "label": "Cahaya menembus benda bening"
+                  },
+                  {
+                    "id": "cahaya-diuraikan-menjadi-pelangi",
+                    "label": "Cahaya diuraikan menjadi pelangi"
+                  },
+                  {
+                    "id": "cahaya-terhalang-benda-yang-tidak-bisa-d",
+                    "label": "Cahaya terhalang benda yang tidak bisa ditembus"
+                  }
+                ],
+                "kunci": "cahaya-terhalang-benda-yang-tidak-bisa-d",
+                "petunjuk": "Bayangan adalah area yang tidak terkena cahaya.",
+                "alasan": "Cahaya tidak menembus benda gelap, sehingga terbentuk area tanpa cahaya yang disebut bayangan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Wayang kulit berasal dari kata \"wayangan\". Apa artinya?",
+                "pilihan": [
+                  {
+                    "id": "bayangan",
+                    "label": "Bayangan"
+                  },
+                  {
+                    "id": "cahaya",
+                    "label": "Cahaya"
+                  },
+                  {
+                    "id": "pelangi",
+                    "label": "Pelangi"
+                  },
+                  {
+                    "id": "cermin",
+                    "label": "Cermin"
+                  }
+                ],
+                "kunci": "bayangan",
+                "petunjuk": "Pertunjukannya dilihat lewat layar yang disinari lampu.",
+                "alasan": "Wayang berasal dari kata wayangan yang artinya bayangan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Jarak dan ukuran bayangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara membuat bayangan kaleng semakin besar?",
+                "pilihan": [
+                  {
+                    "id": "menjauhkan-senter-dari-kaleng",
+                    "label": "Menjauhkan senter dari kaleng"
+                  },
+                  {
+                    "id": "mendekatkan-senter-ke-kaleng",
+                    "label": "Mendekatkan senter ke kaleng"
+                  },
+                  {
+                    "id": "mematikan-senter",
+                    "label": "Mematikan senter"
+                  },
+                  {
+                    "id": "mengganti-kaleng-dengan-kaca",
+                    "label": "Mengganti kaleng dengan kaca"
+                  }
+                ],
+                "kunci": "mendekatkan-senter-ke-kaleng",
+                "petunjuk": "Bandingkan dengan gambar bola tenis.",
+                "alasan": "Semakin dekat sumber cahaya dengan benda, semakin besar bayangannya."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Senter dijauhkan dari bola. Apa yang terjadi pada bayangannya?",
+                "pilihan": [
+                  {
+                    "id": "menjadi-lebih-besar",
+                    "label": "Menjadi lebih besar"
+                  },
+                  {
+                    "id": "berubah-warna",
+                    "label": "Berubah warna"
+                  },
+                  {
+                    "id": "menjadi-bening",
+                    "label": "Menjadi bening"
+                  },
+                  {
+                    "id": "menjadi-lebih-kecil",
+                    "label": "Menjadi lebih kecil"
+                  }
+                ],
+                "kunci": "menjadi-lebih-kecil",
+                "petunjuk": "Ini kebalikan dari mendekatkan senter.",
+                "alasan": "Ketika senter dijauhkan, bayangan bola menjadi lebih kecil."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Seorang teman berkata, \"Semakin terang sinar, semakin besar bayangan.\" Menurut bacaan, apa yang mengubah ukuran bayangan?",
+                "pilihan": [
+                  {
+                    "id": "jarak-sumber-cahaya-ke-benda",
+                    "label": "Jarak sumber cahaya ke benda"
+                  },
+                  {
+                    "id": "warna-benda",
+                    "label": "Warna benda"
+                  },
+                  {
+                    "id": "jumlah-warna-pelangi",
+                    "label": "Jumlah warna pelangi"
+                  },
+                  {
+                    "id": "bahan-lantai",
+                    "label": "Bahan lantai"
+                  }
+                ],
+                "kunci": "jarak-sumber-cahaya-ke-benda",
+                "petunjuk": "Baca lagi \"Mengapa Bayangan Bisa Berubah Bentuk?\".",
+                "alasan": "Bacaan menjelaskan ukuran bayangan bergantung pada jarak sumber cahaya dengan benda."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Posisi dan arah bayangan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara mengubah arah bayangan kaleng?",
+                "pilihan": [
+                  {
+                    "id": "mewarnai-kaleng",
+                    "label": "Mewarnai kaleng"
+                  },
+                  {
+                    "id": "memindahkan-senter-ke-samping-atau-ke-at",
+                    "label": "Memindahkan senter ke samping atau ke atas"
+                  },
+                  {
+                    "id": "mengisi-kaleng-dengan-air",
+                    "label": "Mengisi kaleng dengan air"
+                  },
+                  {
+                    "id": "menutup-mata",
+                    "label": "Menutup mata"
+                  }
+                ],
+                "kunci": "memindahkan-senter-ke-samping-atau-ke-at",
+                "petunjuk": "Arah bayangan bergantung pada posisi sumber cahaya.",
+                "alasan": "Kunci UK no. 2b: ubah posisi senter ke kiri, kanan, atau atas."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana bayangan kaleng bisa berbentuk bulat?",
+                "pilihan": [
+                  {
+                    "id": "mematikan-senter",
+                    "label": "Mematikan senter"
+                  },
+                  {
+                    "id": "menjauhkan-kaleng-sejauh-mungkin",
+                    "label": "Menjauhkan kaleng sejauh mungkin"
+                  },
+                  {
+                    "id": "menyinari-dengan-cahaya-merah",
+                    "label": "Menyinari dengan cahaya merah"
+                  },
+                  {
+                    "id": "merebahkan-kaleng-sehingga-alasnya-mengh",
+                    "label": "Merebahkan kaleng sehingga alasnya menghadap senter"
+                  }
+                ],
+                "kunci": "merebahkan-kaleng-sehingga-alasnya-mengh",
+                "petunjuk": "Bentuk dasar kaleng adalah lingkaran.",
+                "alasan": "Kunci UK no. 2c: kaleng direbahkan sehingga bayangan mengikuti bentuk alasnya yang bulat."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kapan sebuah benda seolah-olah tidak punya bayangan?",
+                "pilihan": [
+                  {
+                    "id": "saat-cahaya-dari-samping",
+                    "label": "Saat cahaya dari samping"
+                  },
+                  {
+                    "id": "saat-benda-sangat-besar",
+                    "label": "Saat benda sangat besar"
+                  },
+                  {
+                    "id": "saat-benda-berwarna-gelap",
+                    "label": "Saat benda berwarna gelap"
+                  },
+                  {
+                    "id": "saat-cahaya-tepat-di-atas-benda",
+                    "label": "Saat cahaya tepat di atas benda"
+                  }
+                ],
+                "kunci": "saat-cahaya-tepat-di-atas-benda",
+                "petunjuk": "Ingat Hari Tanpa Bayangan.",
+                "alasan": "Bila cahaya tepat di atas benda pada jarak cukup jauh, bayangan berada tepat di bawahnya."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Bayangan sepanjang hari",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan peristiwa saat membuat bayangan di dinding.",
+                "butir": [
+                  "Senter dinyalakan",
+                  "Cahaya merambat lurus ke benda",
+                  "Benda menghalangi cahaya",
+                  "Bayangan tampak di dinding"
+                ],
+                "petunjuk": "Mulai dari sumber cahaya.",
+                "alasan": "Cahaya dari senter merambat lurus, terhalang benda, sehingga terbentuk bayangan di dinding."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat jam matahari sederhana.",
+                "butir": [
+                  "Merakit tongkat tegak dari barang bekas",
+                  "Meletakkan alat di tempat yang terkena matahari",
+                  "Menandai arah bayangan pada waktu tertentu",
+                  "Membandingkan arah bayangan dengan waktu setempat"
+                ],
+                "petunjuk": "Ikuti Memilih Tantangan Membuat Jam Matahari.",
+                "alasan": "Rakit alat, letakkan di bawah matahari, tandai arah bayangan, lalu bandingkan dengan jam."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: cahaya diuraikan dan pemanfaatan cahaya dalam profesi (TP 1, indikator pemanfaatan cahaya).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Pelangi dan prisma",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Cahaya putih sebenarnya adalah ...",
+                "pilihan": [
+                  {
+                    "id": "satu-warna-saja",
+                    "label": "Satu warna saja"
+                  },
+                  {
+                    "id": "gabungan-warna-warna-pelangi",
+                    "label": "Gabungan warna-warna pelangi"
+                  },
+                  {
+                    "id": "cahaya-tanpa-energi",
+                    "label": "Cahaya tanpa energi"
+                  },
+                  {
+                    "id": "bayangan-yang-terang",
+                    "label": "Bayangan yang terang"
+                  }
+                ],
+                "kunci": "gabungan-warna-warna-pelangi",
+                "petunjuk": "Baca Cahaya dapat Diuraikan.",
+                "alasan": "Cahaya putih merupakan gabungan dari warna-warna pelangi."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Pelangi terbentuk saat cahaya matahari diuraikan oleh ...",
+                "pilihan": [
+                  {
+                    "id": "awan-hitam",
+                    "label": "Awan hitam"
+                  },
+                  {
+                    "id": "bayangan-pohon",
+                    "label": "Bayangan pohon"
+                  },
+                  {
+                    "id": "tetesan-air-hujan",
+                    "label": "Tetesan air hujan"
+                  },
+                  {
+                    "id": "angin-kencang",
+                    "label": "Angin kencang"
+                  }
+                ],
+                "kunci": "tetesan-air-hujan",
+                "petunjuk": "Pelangi sering muncul setelah hujan.",
+                "alasan": "Saat hujan, tetesan air membiaskan dan menguraikan cahaya matahari menjadi warna pelangi."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Roda warna diputar dengan cepat. Warna apa yang terlihat?",
+                "pilihan": [
+                  {
+                    "id": "hitam",
+                    "label": "Hitam"
+                  },
+                  {
+                    "id": "merah-saja",
+                    "label": "Merah saja"
+                  },
+                  {
+                    "id": "ungu-saja",
+                    "label": "Ungu saja"
+                  },
+                  {
+                    "id": "putih",
+                    "label": "Putih"
+                  }
+                ],
+                "kunci": "putih",
+                "petunjuk": "Semua warna pada roda bercampur dengan cepat.",
+                "alasan": "Roda warna yang diputar cepat tampak putih karena semua warnanya bercampur."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Urutan warna pelangi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan warna pelangi seperti pada buku.",
+                "butir": [
+                  "Merah",
+                  "Jingga",
+                  "Kuning",
+                  "Hijau",
+                  "Biru",
+                  "Nila"
+                ],
+                "petunjuk": "Warna terakhir setelah nila adalah ungu.",
+                "alasan": "Urutan warna pelangi: merah, jingga, kuning, hijau, biru, nila, ungu."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan perjalanan cahaya yang membentuk pelangi.",
+                "butir": [
+                  "Cahaya matahari bersinar",
+                  "Cahaya mengenai tetes air hujan",
+                  "Cahaya diuraikan menjadi beberapa warna",
+                  "Pelangi tampak di langit"
+                ],
+                "petunjuk": "Mulai dari sumber cahaya.",
+                "alasan": "Cahaya matahari mengenai tetes air hujan, diuraikan, lalu tampak sebagai pelangi."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Periskop",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Periskop dipakai untuk melihat ke atas permukaan air dari bawah laut. Sifat cahaya apa yang dimanfaatkan?",
+                "pilihan": [
+                  {
+                    "id": "cahaya-dapat-diuraikan",
+                    "label": "Cahaya dapat diuraikan"
+                  },
+                  {
+                    "id": "cahaya-dapat-dipantulkan-cermin",
+                    "label": "Cahaya dapat dipantulkan cermin"
+                  },
+                  {
+                    "id": "cahaya-menembus-benda-gelap",
+                    "label": "Cahaya menembus benda gelap"
+                  },
+                  {
+                    "id": "cahaya-membentuk-bayangan",
+                    "label": "Cahaya membentuk bayangan"
+                  }
+                ],
+                "kunci": "cahaya-dapat-dipantulkan-cermin",
+                "petunjuk": "Periskop adalah teropong yang dilengkapi cermin.",
+                "alasan": "Cahaya dari atas dipantulkan cermin pertama ke cermin kedua lalu ke mata pengamat."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Pada periskop yang berfungsi, cermin pertama harus memantulkan cahaya ke ...",
+                "pilihan": [
+                  {
+                    "id": "langit",
+                    "label": "Langit"
+                  },
+                  {
+                    "id": "dasar-laut",
+                    "label": "Dasar laut"
+                  },
+                  {
+                    "id": "cermin-pertama-lagi",
+                    "label": "Cermin pertama lagi"
+                  },
+                  {
+                    "id": "cermin-kedua",
+                    "label": "Cermin kedua"
+                  }
+                ],
+                "kunci": "cermin-kedua",
+                "petunjuk": "Ada dua cermin di dalam periskop.",
+                "alasan": "Kunci UK no. 4: cermin 1 memantulkan sinar ke cermin 2, lalu ke ujung periskop dan mata pengamat."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Cahaya dan profesi",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pemanfaatan cahaya dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Seni",
+                    "kanan": "lampu teater dan fotografi"
+                  },
+                  {
+                    "kiri": "Alat ukur",
+                    "kanan": "sinar laser"
+                  },
+                  {
+                    "kiri": "Berhias",
+                    "kanan": "cermin"
+                  },
+                  {
+                    "kiri": "Melihat area sulit dijangkau",
+                    "kanan": "periskop"
+                  }
+                ],
+                "petunjuk": "Lihat Peta Konsep di awal bab.",
+                "alasan": "Peta Konsep: seni (lampu teater, fotografi), alat ukur (laser), berhias (cermin), melihat area sulit (spion, periskop)."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan profesi dengan cara memanfaatkan cahaya.",
+                "pasangan": [
+                  {
+                    "kiri": "Fotografer",
+                    "kanan": "mengatur cahaya saat memotret"
+                  },
+                  {
+                    "kiri": "Pengemudi",
+                    "kanan": "menyalakan lampu sein saat berbelok"
+                  },
+                  {
+                    "kiri": "Pekerja bangunan",
+                    "kanan": "memakai laser untuk garis lurus"
+                  }
+                ],
+                "petunjuk": "Pikirkan alat yang mereka pakai.",
+                "alasan": "Fotografer mengatur cahaya, pengemudi memakai lampu sein, dan pekerja bangunan dapat memakai laser yang merambat lurus."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kita bisa melihat karena cahaya dipantulkan benda ke mata.",
+    "Cahaya merambat lurus, dapat dipantulkan, menembus benda bening, dan tidak menembus benda gelap.",
+    "Bayangan terbentuk saat cahaya terhalang; ukuran dan arahnya bergantung pada jarak dan posisi sumber cahaya.",
+    "Cahaya putih dapat diuraikan menjadi warna pelangi, seperti pada prisma dan tetes air hujan.",
+    "Manusia memanfaatkan cahaya untuk penerangan, komunikasi, keselamatan, seni, dan alat ukur."
+  ]
+}
