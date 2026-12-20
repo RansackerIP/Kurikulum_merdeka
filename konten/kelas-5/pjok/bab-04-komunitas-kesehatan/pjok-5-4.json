@@ -1,0 +1,918 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-5-4",
+    "kelas": 5,
+    "mapel": "pjok",
+    "nomor": 4,
+    "judul": "Komunitas Kesehatan",
+    "konsep": "faktor yang memengaruhi partisipasi dalam komunitas kesehatan serta manfaatnya bagi kesehatan jantung dan kesehatan mental",
+    "tujuan": [
+      "Peserta didik dapat berpartisipasi dalam aktivitas di luar ruangan dan lingkungan alami serta mendeskripsikan faktor-faktor yang memengaruhi partisipasi. Selain itu, peserta didik terlibat dalam aktivitas fisik untuk menggambarkan dampak aktivitas rutin terhadap kesehatan."
+    ],
+    "sumber": "Buku Siswa PJOK SD/MI Kelas V (2024) hlm. 107-142; Panduan Guru PJOK SD/MI Kelas V (2024) hlm. 13-16, 171-210",
+    "catatan": "Subbab A-C mengikuti Buku Siswa dan Panduan Guru. Lima soal pilihan ganda Uji Kompetensi (BS hlm. 140, kunci BG hlm. 195) dipakai; soal lain adaptasi dari isi buku; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "komunitas",
+      "arti": "Kelompok orang yang berkumpul untuk melakukan kegiatan bersama, misalnya olahraga."
+    },
+    {
+      "kata": "partisipasi",
+      "arti": "Ikut serta secara aktif dalam sebuah kegiatan."
+    },
+    {
+      "kata": "aktivitas fisik",
+      "arti": "Kegiatan yang menggerakkan tubuh, seperti berlari, bersepeda, dan bermain bola."
+    },
+    {
+      "kata": "sistem kardiovaskular",
+      "arti": "Jantung, pembuluh darah, dan darah yang mengangkut oksigen dan zat gizi ke seluruh tubuh."
+    },
+    {
+      "kata": "denyut nadi",
+      "arti": "Detak jantung yang bisa dirasakan di leher atau pergelangan tangan."
+    },
+    {
+      "kata": "palpasi",
+      "arti": "Cara menghitung denyut nadi dengan menyentuh nadi memakai ujung jari telunjuk dan jari tengah."
+    },
+    {
+      "kata": "kesehatan mental",
+      "arti": "Keadaan perasaan dan pikiran yang sehat, tenang, dan bahagia."
+    },
+    {
+      "kata": "endorfin",
+      "arti": "Hormon kebahagiaan yang dihasilkan tubuh saat kita rutin bergerak."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "komunitas-orang-dewasa",
+      "anggapan": "Komunitas olahraga hanya untuk orang dewasa.",
+      "pelurusan": "Anak juga bisa ikut, misalnya ekstrakurikuler, komunitas bermain, atau bersepeda bersama keluarga."
+    },
+    {
+      "id": "nadi-sesudah-lari",
+      "anggapan": "Denyut nadi istirahat diukur sesudah berlari.",
+      "pelurusan": "Denyut nadi istirahat diukur saat tubuh tenang, sebelum beraktivitas."
+    },
+    {
+      "id": "olahraga-hanya-badan",
+      "anggapan": "Olahraga hanya bermanfaat untuk badan.",
+      "pelurusan": "Olahraga bersama juga mengurangi stres, menambah teman, dan membuat hati senang."
+    },
+    {
+      "id": "sungai-tanpa-pengawas",
+      "anggapan": "Berenang di sungai bersama teman tidak perlu orang dewasa.",
+      "pelurusan": "Mintalah pengawasan orang tua atau orang yang pandai berenang, dan periksa kedalaman air."
+    }
+  ],
+  "materi": [
+    {
+      "id": "ayo-berkomunitas",
+      "judul": "Bergerak bersama komunitas",
+      "penjelasan": [
+        "Komunitas adalah kelompok yang berkumpul untuk beraktivitas bersama.",
+        "Bersama komunitas, kamu bisa jelajah lingkungan, berlari, bersepeda keliling desa, atau berenang.",
+        "Terlalu lama bermain gawai membuat tubuh kurang gerak.",
+        "Kurang gerak bisa menyebabkan berat badan berlebih, mudah emosi, dan stres.",
+        "Karena itu, kurangi waktu bermain gawai dan mulailah bermain di luar ruangan.",
+        "Ekstrakurikuler di sekolah juga termasuk komunitas."
+      ],
+      "contoh": [
+        "Bermain sepak bola bersama teman di lapangan.",
+        "Bersepeda keliling desa."
+      ],
+      "ideInteraksi": "Anak memilih kegiatan luar ruangan yang ingin dilakukan bersama teman, lalu tokoh mengajak teman lain bergabung.",
+      "gambar": [
+        "Berbagai kegiatan komunitas: lari, jelajah alam, bersepeda, bermain di taman, berenang."
+      ]
+    },
+    {
+      "id": "faktor-partisipasi",
+      "judul": "Kenapa orang ikut komunitas",
+      "penjelasan": [
+        "Ada tiga faktor yang memengaruhi seseorang ikut komunitas.",
+        "Faktor individu: keinginan dan alasan dari diri sendiri, misalnya ingin sehat atau mengembangkan hobi.",
+        "Faktor sosial: dukungan dan ajakan keluarga atau teman.",
+        "Contohnya, keluarga yang suka bersepeda mendukung anaknya ikut komunitas bersepeda.",
+        "Faktor eksternal: alat, sarana, informasi, dan keadaan lingkungan.",
+        "Punya bola memudahkan bermain sepak bola; tinggal di pegunungan memudahkan mendaki."
+      ],
+      "contoh": [
+        "Ingin ikut gobak sodor karena tertarik.",
+        "Diajak ayah bergabung klub voli anak."
+      ],
+      "ideInteraksi": "Anak memilah kartu alasan ke tiga keranjang: individu, sosial, dan eksternal.",
+      "gambar": [
+        "Tiga ikon faktor: diri sendiri, keluarga dan teman, alat dan lingkungan.",
+        "Keluarga bersepeda bersama."
+      ]
+    },
+    {
+      "id": "manfaat-aktivitas",
+      "judul": "Manfaat aktivitas fisik dan sistem kardiovaskular",
+      "penjelasan": [
+        "Aktivitas fisik yang rutin melatih keseimbangan, koordinasi, kekuatan, dan kelenturan otot.",
+        "Aktivitas fisik juga menguatkan tulang, melatih konsentrasi, dan memperbaiki kualitas tidur.",
+        "Selain itu, kebugaran jantung dan paru meningkat, begitu pula kemampuan bergaul.",
+        "Saat berolahraga, jantung berdetak lebih kencang, badan berkeringat, dan napas lebih cepat.",
+        "Sistem kardiovaskular adalah jantung, pembuluh darah, dan darah.",
+        "Sistem ini mengangkut oksigen dan zat gizi ke seluruh tubuh.",
+        "Aktivitas rutin membuat jantung lebih kuat dan bekerja lebih efisien."
+      ],
+      "contoh": [
+        "Berkeringat setelah bermain bola.",
+        "Jantung berdebar setelah berlari cepat."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian tubuh tokoh yang sedang berlari; jantung, paru, dan otot menyala sambil Kak Tata menyebut manfaatnya.",
+      "gambar": [
+        "Poster manfaat aktivitas fisik untuk anak.",
+        "Gambar sederhana jantung dan aliran darah ke seluruh tubuh."
+      ]
+    },
+    {
+      "id": "lari-jelajah",
+      "judul": "Komunitas lari dan jelajah lingkungan",
+      "penjelasan": [
+        "Komunitas lari biasanya berlatih di alun-alun atau stadion pada waktu yang disepakati.",
+        "Berlari rutin menambah stamina, menjaga jantung, dan menjaga berat badan.",
+        "Berlari juga mengurangi stres dan membuat hati senang.",
+        "Di komunitas, kamu bertemu teman baru dan makin semangat berolahraga.",
+        "Komunitas jelajah lingkungan berkeliling alam sekitar bersama-sama.",
+        "Semboyannya: kesenangan, kebugaran, dan persahabatan."
+      ],
+      "contoh": [
+        "Lari pagi bersama di alun-alun.",
+        "Menjelajah jalan desa dan pematang sawah."
+      ],
+      "ideInteraksi": "Anak memilih rute jelajah di peta desa; di setiap pos tokoh menemukan satu manfaat bergabung dengan komunitas.",
+      "gambar": [
+        "Komunitas lari di alun-alun.",
+        "Anak dan keluarga menjelajah alam sekitar."
+      ]
+    },
+    {
+      "id": "renang-sepeda",
+      "judul": "Komunitas renang dan bersepeda",
+      "penjelasan": [
+        "Komunitas renang melatih kebersamaan, disiplin, dan rasa percaya diri.",
+        "Saat berenang di kolam atau sungai, perhatikan kedalaman dan kebersihan air.",
+        "Ban dalam bekas bisa menjadi pelampung, tetapi tetap minta orang dewasa mengawasi.",
+        "Komunitas bersepeda berkumpul di titik temu, lalu berkeliling desa dengan rute terencana.",
+        "Sebelum bersepeda, pastikan rem berfungsi dan ban cukup angin.",
+        "Pakai helm dan sarung tangan, bawa air minum, kuasai rute, dan tentukan jarak yang sesuai."
+      ],
+      "contoh": [
+        "Berenang di sungai yang tenang bersama orang dewasa.",
+        "Bersepeda ke sawah pada akhir pekan."
+      ],
+      "ideInteraksi": "Anak memeriksa sepeda tokoh sebelum berangkat: mengetuk rem, ban, helm, sarung tangan, dan botol minum.",
+      "gambar": [
+        "Anak berenang memakai ban dalam bekas dengan pengawasan orang dewasa.",
+        "Anak bersepeda berhelm bersama keluarga melewati sawah."
+      ]
+    },
+    {
+      "id": "senam-bola-tradisional",
+      "judul": "Komunitas senam, sepak bola, dan permainan tradisional",
+      "penjelasan": [
+        "Komunitas senam berlatih bersama, misalnya senam aerobik, senam jantung sehat, dan yoga.",
+        "Komunitas sepak bola mengajarkan sportivitas, kerja sama, dan persahabatan.",
+        "Komunitas bermain bisa memainkan permainan tradisional, seperti gobak sodor dan lempar boy.",
+        "Di gobak sodor, penjaga harus tetap di garisnya dan penyerang berusaha melewati semua garis.",
+        "Di lempar boy, penjaga melempar tumpukan batu, lalu pemain lain menyusunnya kembali.",
+        "Batu bisa diganti tutup botol, dan pelemparnya diganti bola kecil."
+      ],
+      "contoh": [
+        "Senam bersama setiap hari Minggu.",
+        "Lempar boy memakai tutup botol."
+      ],
+      "ideInteraksi": "Anak menyusun kembali tumpukan tutup botol sebelum penjaga menyentuh tokoh.",
+      "gambar": [
+        "Senam bersama di lapangan.",
+        "Lapangan gobak sodor dan lingkaran lempar boy dengan tumpukan batu."
+      ]
+    },
+    {
+      "id": "denyut-nadi",
+      "judul": "Mengukur denyut nadi",
+      "penjelasan": [
+        "Denyut nadi bisa dihitung dengan palpasi memakai ujung jari telunjuk dan jari tengah.",
+        "Rasakan nadi di leher atau pergelangan tangan.",
+        "Hitung denyut selama satu menit, atau sepuluh detik lalu kalikan enam.",
+        "Satuannya denyut per menit (bpm).",
+        "Denyut nadi istirahat diukur saat tenang, sebelum beraktivitas.",
+        "Denyut normal anak di bawah dua belas tahun sekitar 70-110 per menit.",
+        "Denyut nadi maksimal diperkirakan dengan rumus 220 dikurangi usia."
+      ],
+      "contoh": [
+        "Usia 12 tahun: 220 - 12 = 208 denyut per menit.",
+        "Menghitung nadi teman sebangku tiga kali."
+      ],
+      "ideInteraksi": "Anak meletakkan dua jari tokoh di pergelangan tangan, mengetuk setiap denyut selama sepuluh detik, lalu mengalikan hasilnya dengan enam.",
+      "gambar": [
+        "Posisi dua jari di pergelangan tangan dan di leher.",
+        "Grafik kisaran denyut normal menurut usia."
+      ]
+    },
+    {
+      "id": "kesehatan-mental",
+      "judul": "Komunitas olahraga dan kesehatan mental",
+      "penjelasan": [
+        "Berolahraga bersama komunitas juga baik untuk kesehatan mental.",
+        "Aktivitas rutin membuat tubuh menghasilkan endorfin, hormon kebahagiaan.",
+        "Endorfin membantu mengatasi cemas dan depresi.",
+        "Anggota komunitas saling mendukung, sehingga suasana hati membaik dan stres berkurang.",
+        "Ahmad yang dulu bermain bola sendirian ikut sekolah sepak bola.",
+        "Tubuhnya makin bugar, ia lebih percaya diri, dan punya teman untuk berbagi cerita."
+      ],
+      "contoh": [
+        "Bersorak gembira setelah timmu mencetak gol.",
+        "Bercerita bersama teman setelah latihan."
+      ],
+      "ideInteraksi": "Anak membaca cerita Ahmad, lalu memilah manfaat ke kolom \"manfaat fisik\" dan \"manfaat mental\".",
+      "gambar": [
+        "Pemain sepak bola merayakan gol bersama teman setim (tokoh umum, bukan pemain terkenal).",
+        "Ahmad berlatih di sekolah sepak bola bersama teman baru."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membentuk komunitas kecil bersama teman atau keluarga, misalnya bersepeda akhir pekan, lalu catat manfaat yang dirasakan.",
+      "belum-konsisten": "Hitung denyut nadi anak bersama sebelum dan sesudah bermain, lalu bicarakan kenapa angkanya berubah.",
+      "perlu-didampingi": "Ajak anak menyebut komunitas olahraga di sekitar rumah dan alasan orang ikut di dalamnya."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Faktor partisipasi dalam komunitas",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Faktor individu",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kamu melihat anak-anak bermain gobak sodor, lalu kamu sendiri ingin bergabung. Keinginan ini termasuk ...",
+                "pilihan": [
+                  {
+                    "id": "ling",
+                    "label": "faktor lingkungan"
+                  },
+                  {
+                    "id": "sosial",
+                    "label": "faktor sosial"
+                  },
+                  {
+                    "id": "sarana",
+                    "label": "faktor sarana"
+                  },
+                  {
+                    "id": "individu",
+                    "label": "faktor individu"
+                  }
+                ],
+                "kunci": "individu",
+                "petunjuk": "Keinginan itu datang dari dirimu sendiri.",
+                "alasan": "Keinginan dari diri sendiri untuk bergabung adalah faktor individu."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Rina ikut komunitas senam karena ingin tubuhnya lebih sehat. Ini faktor ...",
+                "pilihan": [
+                  {
+                    "id": "sosial",
+                    "label": "faktor sosial"
+                  },
+                  {
+                    "id": "eksternal",
+                    "label": "faktor eksternal"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "faktor peralatan"
+                  },
+                  {
+                    "id": "individu",
+                    "label": "faktor individu"
+                  }
+                ],
+                "kunci": "individu",
+                "petunjuk": "Siapa yang punya alasan itu?",
+                "alasan": "Alasan ingin sehat datang dari diri sendiri, jadi termasuk faktor individu."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Faktor sosial",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Setelah pertandingan voli, ayah Andi mengajaknya bergabung dengan klub voli anak. Ini faktor ...",
+                "pilihan": [
+                  {
+                    "id": "sosial",
+                    "label": "faktor sosial"
+                  },
+                  {
+                    "id": "ling",
+                    "label": "faktor lingkungan"
+                  },
+                  {
+                    "id": "sarana",
+                    "label": "faktor sarana"
+                  },
+                  {
+                    "id": "individu",
+                    "label": "faktor individu"
+                  }
+                ],
+                "kunci": "sosial",
+                "petunjuk": "Ajakan datang dari keluarga.",
+                "alasan": "Dukungan dan ajakan keluarga atau teman termasuk faktor sosial."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Banyak temanmu ikut komunitas senam dan mengajakmu bergabung. Ini faktor ...",
+                "pilihan": [
+                  {
+                    "id": "eksternal",
+                    "label": "faktor eksternal"
+                  },
+                  {
+                    "id": "individu",
+                    "label": "faktor individu"
+                  },
+                  {
+                    "id": "sosial",
+                    "label": "faktor sosial"
+                  },
+                  {
+                    "id": "sarana",
+                    "label": "faktor sarana"
+                  }
+                ],
+                "kunci": "sosial",
+                "petunjuk": "Ajakan teman.",
+                "alasan": "Rekomendasi dan ajakan teman termasuk faktor sosial."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Tiga faktor partisipasi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan contoh dengan faktornya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ingin mengembangkan hobi",
+                    "kanan": "Faktor individu"
+                  },
+                  {
+                    "kiri": "Diajak keluarga yang suka bersepeda",
+                    "kanan": "Faktor sosial"
+                  },
+                  {
+                    "kiri": "Punya bola dan lapangan di dekat rumah",
+                    "kanan": "Faktor eksternal"
+                  }
+                ],
+                "petunjuk": "Diri sendiri, orang lain, atau sarana dan lingkungan?",
+                "alasan": "Hobi datang dari diri sendiri, ajakan keluarga adalah faktor sosial, bola dan lapangan adalah faktor eksternal."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan contoh dengan faktornya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tinggal di pegunungan, jadi suka mendaki",
+                    "kanan": "Faktor eksternal"
+                  },
+                  {
+                    "kiri": "Teman merekomendasikan klub senam",
+                    "kanan": "Faktor sosial"
+                  },
+                  {
+                    "kiri": "Merasa senang saat berlari",
+                    "kanan": "Faktor individu"
+                  }
+                ],
+                "petunjuk": "Lingkungan tempat tinggal termasuk faktor dari luar.",
+                "alasan": "Keadaan lingkungan adalah faktor eksternal, rekomendasi teman adalah faktor sosial, rasa senang adalah faktor individu."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Memilih komunitas",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Desamu punya banyak lapangan dan taman bermain. Komunitas apa yang cocok kamu bentuk?",
+                "pilihan": [
+                  {
+                    "id": "bola",
+                    "label": "Komunitas sepak bola atau permainan tradisional"
+                  },
+                  {
+                    "id": "selam",
+                    "label": "Komunitas menyelam di laut"
+                  },
+                  {
+                    "id": "gunung",
+                    "label": "Komunitas mendaki gunung"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak perlu komunitas"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Pilih kegiatan yang memakai lapangan dan taman.",
+                "alasan": "Lapangan dan taman cocok untuk komunitas sepak bola, gobak sodor, atau lempar boy."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Sebelum ikut sebuah komunitas, apa yang sebaiknya kamu lakukan menurut buku?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Bergabung diam-diam"
+                  },
+                  {
+                    "id": "ortu",
+                    "label": "Meminta persetujuan dan saran orang tua"
+                  },
+                  {
+                    "id": "bolos",
+                    "label": "Bolos sekolah untuk latihan"
+                  },
+                  {
+                    "id": "beli",
+                    "label": "Membeli alat paling mahal"
+                  }
+                ],
+                "kunci": "ortu",
+                "petunjuk": "Ingat kegiatan Ayo, Diskusi.",
+                "alasan": "Buku meminta kita memperlihatkan komunitas pilihan kepada orang tua dan meminta persetujuan serta sarannya."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Aktivitas komunitas dan jantung sehat",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Sistem kardiovaskular",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kemampuan jantung, pembuluh darah, dan darah mengangkut zat gizi dan oksigen ke seluruh tubuh disebut ...",
+                "pilihan": [
+                  {
+                    "id": "cerna",
+                    "label": "sistem pencernaan"
+                  },
+                  {
+                    "id": "napas",
+                    "label": "sistem pernapasan"
+                  },
+                  {
+                    "id": "kardio",
+                    "label": "sistem kardiovaskular"
+                  },
+                  {
+                    "id": "nutrisi",
+                    "label": "sistem nutrisi"
+                  }
+                ],
+                "kunci": "kardio",
+                "petunjuk": "Kardio berhubungan dengan jantung.",
+                "alasan": "Jantung, pembuluh darah, dan darah membentuk sistem kardiovaskular."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi pada tubuh saat kamu berlari cepat?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Jantung berdetak lebih lambat"
+                  },
+                  {
+                    "id": "dingin",
+                    "label": "Badan menjadi dingin dan kering"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tubuh terasa ingin tidur"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Jantung berdetak lebih kencang dan badan berkeringat"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Ingat yang kamu rasakan setelah berlari.",
+                "alasan": "Saat beraktivitas, jantung bekerja lebih keras memompa darah, sehingga detaknya cepat dan badan berkeringat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Manfaat aktivitas fisik",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan manfaat aktivitas fisik?",
+                "pilihan": [
+                  {
+                    "id": "motorik",
+                    "label": "Meningkatkan kemampuan motorik"
+                  },
+                  {
+                    "id": "ingat",
+                    "label": "Melatih konsentrasi dan daya ingat"
+                  },
+                  {
+                    "id": "lelah",
+                    "label": "Membuat tubuh cepat lelah"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Memperbaiki kualitas tidur"
+                  }
+                ],
+                "kunci": "lelah",
+                "petunjuk": "Cari yang tidak ada di poster manfaat.",
+                "alasan": "Aktivitas fisik rutin justru membuat tubuh lebih bugar, bukan cepat lelah."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Manfaat bergabung dengan komunitas lari adalah ...",
+                "pilihan": [
+                  {
+                    "id": "gawai",
+                    "label": "Lebih lama bermain gawai"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Selalu berlatih sendirian"
+                  },
+                  {
+                    "id": "lelah",
+                    "label": "Mudah lelah sepanjang hari"
+                  },
+                  {
+                    "id": "stamina",
+                    "label": "Stamina naik, hati senang, dan teman bertambah"
+                  }
+                ],
+                "kunci": "stamina",
+                "petunjuk": "Buku menyebut empat manfaat komunitas lari.",
+                "alasan": "Komunitas lari memberi manfaat kesehatan fisik, kesehatan mental, sosialisasi, dan motivasi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Aman bersama komunitas",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perlengkapan dengan gunanya saat bersepeda.",
+                "pasangan": [
+                  {
+                    "kiri": "Helm",
+                    "kanan": "Melindungi kepala dari cedera"
+                  },
+                  {
+                    "kiri": "Sarung tangan",
+                    "kanan": "Genggaman aman dan mencegah lecet"
+                  },
+                  {
+                    "kiri": "Botol air minum",
+                    "kanan": "Mencegah kekurangan cairan"
+                  },
+                  {
+                    "kiri": "Rem yang berfungsi",
+                    "kanan": "Sepeda bisa berhenti dengan aman"
+                  }
+                ],
+                "petunjuk": "Lihat tip aman bersepeda.",
+                "alasan": "Helm, sarung tangan, air minum, dan rem yang baik membuat bersepeda aman dan nyaman."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan komunitas dengan hal yang perlu diperhatikan.",
+                "pasangan": [
+                  {
+                    "kiri": "Komunitas renang di sungai",
+                    "kanan": "Kedalaman air dan pengawasan orang dewasa"
+                  },
+                  {
+                    "kiri": "Komunitas bersepeda",
+                    "kanan": "Rem, ban, helm, dan rute"
+                  },
+                  {
+                    "kiri": "Gobak sodor",
+                    "kanan": "Penjaga tetap di garisnya"
+                  }
+                ],
+                "petunjuk": "Setiap kegiatan punya aturan aman sendiri.",
+                "alasan": "Berenang perlu cek kedalaman dan pengawas, bersepeda perlu sepeda dan helm yang baik, gobak sodor punya aturan garis."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Menghitung denyut nadi",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Kamu menghitung 15 denyut dalam sepuluh detik. Berapa denyut nadimu per menit?",
+                "pilihan": [
+                  {
+                    "id": "25",
+                    "label": "25 denyut per menit"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90 denyut per menit"
+                  },
+                  {
+                    "id": "60",
+                    "label": "60 denyut per menit"
+                  },
+                  {
+                    "id": "150",
+                    "label": "150 denyut per menit"
+                  }
+                ],
+                "kunci": "90",
+                "petunjuk": "Kalikan dengan enam.",
+                "alasan": "Sepuluh detik dikali enam menjadi satu menit: 15 x 6 = 90 denyut per menit."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Usia Ahmad 12 tahun. Berapa denyut nadi maksimalnya menurut rumus 220 dikurangi usia?",
+                "pilihan": [
+                  {
+                    "id": "232",
+                    "label": "232 denyut per menit"
+                  },
+                  {
+                    "id": "208",
+                    "label": "208 denyut per menit"
+                  },
+                  {
+                    "id": "110",
+                    "label": "110 denyut per menit"
+                  },
+                  {
+                    "id": "198",
+                    "label": "198 denyut per menit"
+                  }
+                ],
+                "kunci": "208",
+                "petunjuk": "220 - 12 = ?",
+                "alasan": "Denyut nadi maksimal = 220 - 12 = 208 denyut per menit. Angka ini hanya perkiraan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Mengukur nadi dan kesehatan mental",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Cara palpasi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah mengukur denyut nadi istirahat.",
+                "butir": [
+                  "Duduk tenang sebelum beraktivitas",
+                  "Letakkan jari telunjuk dan tengah di nadi",
+                  "Hitung denyut selama sepuluh detik",
+                  "Kalikan hasilnya dengan enam"
+                ],
+                "petunjuk": "Mulai dari kondisi istirahat.",
+                "alasan": "Ukur saat tenang, rasakan nadi dengan dua jari, hitung sepuluh detik, lalu kalikan enam."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan Belajar Berkomunitas dan Menghitung Nadi.",
+                "butir": [
+                  "Hitung denyut nadi istirahat",
+                  "Beraktivitas bersama komunitas sepuluh menit",
+                  "Segera hitung denyut nadi aktivitas",
+                  "Bandingkan kedua hasilnya"
+                ],
+                "petunjuk": "Ukur sebelum dan sesudah bergerak.",
+                "alasan": "Nadi istirahat diukur dulu, lalu beraktivitas, segera diukur lagi, dan hasilnya dibandingkan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Nadi normal dan istirahat",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa kisaran denyut jantung normal anak usia di bawah dua belas tahun saat istirahat?",
+                "pilihan": [
+                  {
+                    "id": "20",
+                    "label": "20-40 denyut per menit"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70-110 denyut per menit"
+                  },
+                  {
+                    "id": "150",
+                    "label": "150-200 denyut per menit"
+                  },
+                  {
+                    "id": "220",
+                    "label": "Tepat 220 denyut per menit"
+                  }
+                ],
+                "kunci": "70",
+                "petunjuk": "Lihat grafik denyut nadi menurut usia.",
+                "alasan": "Buku menyebut kisaran normal anak di bawah dua belas tahun 70-110 detak per menit."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kapan denyut nadi istirahat sebaiknya diukur?",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Tepat setelah berlari"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Saat sedang bermain bola"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Saat sedang makan"
+                  },
+                  {
+                    "id": "tenang",
+                    "label": "Saat tenang, sebelum beraktivitas"
+                  }
+                ],
+                "kunci": "tenang",
+                "petunjuk": "Namanya nadi istirahat.",
+                "alasan": "Nadi istirahat diukur saat tubuh tenang, bukan saat atau setelah beraktivitas."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Endorfin dan perasaan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Aktivitas fisik teratur membuat tubuh menghasilkan hormon endorfin. Manfaatnya adalah ...",
+                "pilihan": [
+                  {
+                    "id": "cemas",
+                    "label": "meningkatkan kecemasan"
+                  },
+                  {
+                    "id": "depresi",
+                    "label": "mengatasi depresi"
+                  },
+                  {
+                    "id": "lapar",
+                    "label": "mengatasi rasa lapar"
+                  },
+                  {
+                    "id": "debar",
+                    "label": "membuat jantung berdebar-debar"
+                  }
+                ],
+                "kunci": "depresi",
+                "petunjuk": "Endorfin disebut hormon kebahagiaan.",
+                "alasan": "Endorfin adalah hormon kebahagiaan yang membantu mengatasi depresi dan kecemasan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa berolahraga bersama komunitas bisa mengurangi stres?",
+                "pilihan": [
+                  {
+                    "id": "sepi",
+                    "label": "Kita jadi lebih sering sendirian"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Kita boleh marah kepada teman"
+                  },
+                  {
+                    "id": "gawai",
+                    "label": "Kita bisa bermain gawai lebih lama"
+                  },
+                  {
+                    "id": "dukung",
+                    "label": "Anggota saling mendukung dan hati jadi senang"
+                  }
+                ],
+                "kunci": "dukung",
+                "petunjuk": "Pikirkan teman-teman di komunitas.",
+                "alasan": "Di komunitas, anggota saling mendukung dan merasa senang saat mencapai target, sehingga stres berkurang."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Manfaat fisik dan mental",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Dari cerita Ahmad, pasangkan manfaat dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Manfaat fisik",
+                    "kanan": "Daya tahan tubuh dan kecepatan meningkat"
+                  },
+                  {
+                    "kiri": "Manfaat mental",
+                    "kanan": "Lebih percaya diri dan punya teman berbagi cerita"
+                  }
+                ],
+                "petunjuk": "Badan atau perasaan?",
+                "alasan": "Daya tahan dan kecepatan adalah manfaat fisik; percaya diri dan teman berbagi cerita adalah manfaat kesehatan mental."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kegiatan komunitas dengan manfaat mentalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Merayakan gol bersama tim",
+                    "kanan": "Meluapkan perasaan gembira"
+                  },
+                  {
+                    "kiri": "Latihan rutin sesuai jadwal",
+                    "kanan": "Lebih disiplin dan termotivasi"
+                  },
+                  {
+                    "kiri": "Bertemu anggota baru",
+                    "kanan": "Keterampilan bergaul berkembang"
+                  }
+                ],
+                "petunjuk": "Buku menyebut beberapa dampak positif bagi kesehatan mental.",
+                "alasan": "Berkomunitas membuat kita meluapkan perasaan secara positif, lebih disiplin, dan pandai bergaul."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Orang ikut komunitas karena faktor individu, sosial, dan eksternal.",
+    "Aktivitas fisik rutin menguatkan otot, tulang, jantung, dan paru, serta memperbaiki tidur.",
+    "Sistem kardiovaskular adalah jantung, pembuluh darah, dan darah yang mengangkut oksigen dan zat gizi.",
+    "Denyut nadi diukur dengan palpasi; nadi istirahat diukur saat tenang.",
+    "Berolahraga bersama komunitas menghasilkan endorfin dan membuat hati lebih senang."
+  ]
+}
