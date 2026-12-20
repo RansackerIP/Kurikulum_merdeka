@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | bahasa-inggris | 1 | I studied last night, but my sister didn't | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-01-i-studied-last-night-but-my-sister-didnt/ |
+| 6 | bahasa-inggris | 2 | We went to a museum last week | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-02-we-went-to-a-museum-last-week/ |

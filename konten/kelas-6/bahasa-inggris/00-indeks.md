@@ -11,5 +11,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | I studied last night, but my sister didn't | `big-6-1` | `bab-01-i-studied-last-night-but-my-sister-didnt/` | 1-13 / 1-10 | `big-4-4`, `big-4-10` | review-guru |
+| 2 | We went to a museum last week | `big-6-2` | `bab-02-we-went-to-a-museum-last-week/` | 14-27 / 11-18 | `big-6-1` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 4-5 (buku tidak menuliskan prasyarat); mohon dicek guru.
