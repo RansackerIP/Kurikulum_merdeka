@@ -1,0 +1,14 @@
+# Seni Musik Kelas 1 — Indeks Bab
+
+Fase: A
+Buku Guru: Panduan Guru Seni Musik untuk SD/MI Kelas I, Edisi Revisi 2023 (`sumber/kelas-1/seni-musik/buku-guru.pdf`)
+Buku Siswa: tidak ada (Seni Musik kelas 1 hanya punya Panduan Guru). Soal disusun dari LKPD, kunci jawaban, kegiatan, dan lampiran lagu di Panduan Guru.
+
+Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajaran dijadikan satu subbab (A, B, C, ...) sesuai urutan buku dan ditandai usulan. Prasyarat ditentukan penyusun (buku tidak menyebutnya).
+
+| No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|------------|--------|-----------|--------|
+| 1 | Bermain dan Bernyanyi | `musik-1-1` | `bab-01-bermain-dan-bernyanyi/` | 34-62 | Mengalami | – | review-guru |
+| 2 | Tepuk Tangan dan Entakkan Kakimu | `musik-1-2` | – | 64-98 | Mengalami; Berpikir dan Bekerja Artistik | – | mentah |
+| 3 | Dengarkan dan Bunyikan | `musik-1-3` | – | 100-138 | Mengalami; Berpikir dan Bekerja Artistik | – | mentah |
+| 4 | Mari Bermain Musik | `musik-1-4` | – | 140-169 | Mengalami; Merefleksikan; Menciptakan; Berdampak | – | mentah |

@@ -4,6 +4,7 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
-| – | – | – | – | – | – |
+| `alat-kartu-lagu` | Kartu lagu | Seni Musik kelas 1 | Satu kartu satu lagu: judul, gambar penanda, cuplikan audio (diputar saat diketuk), label lagu nasional/daerah, asal daerah dan birama bila disebut buku. Bisa dipilah ke kotak (nasional/daerah, birama 2/4, 3/4, 4/4). | musik-1-1, musik-1-3, musik-1-4 | BG hlm. 38, 44, 61, 160, 170 |
+| `alat-refleksi-ya-tidak` | Lembar refleksi Ya/Tidak | Seni Musik kelas 1 | Beberapa pernyataan refleksi (ikut berpartisipasi, paham materi, ingin tahu lebih banyak) dibacakan Kak Tata; anak mengetuk Ya atau Tidak. Isi pernyataan berbeda per bab. Muncul di akhir tiap bab. | musik-1-1 dst. | BG hlm. 58, 89-90, 131-132, 166-167 |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
