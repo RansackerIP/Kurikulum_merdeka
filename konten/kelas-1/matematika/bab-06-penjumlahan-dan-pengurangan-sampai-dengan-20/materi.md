@@ -95,7 +95,7 @@ Sumber: Buku Guru hlm. 156-159, Buku Siswa hlm. 189-193. Waktu: 4 × 30 menit. T
 | p1 | A | lebihnya, kurangnya, selisih, "2 lebihnya" lalu berapa | pilihan |
 | p2 | B (satuan) | hitung maju, dengan 10, berulang, cerita jumlah | pilihan |
 | p3 | B (puluhan) | hitung maju, pasangan bilangan, nilai tempat, cerita | pilihan |
-| p4 | C | hitung mundur, pasangan bilangan, nilai tempat, cerita sisa, pasangkan soal-hasil | pilihan, pasangkan |
+| p4 | C | hitung mundur, pasangan bilangan, nilai tempat, cerita sisa, cara termudah | pilihan |
 
 ## Catatan untuk guru penasihat
 

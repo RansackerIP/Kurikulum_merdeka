@@ -1510,49 +1510,73 @@
           },
           {
             "id": "p4-e",
-            "ringkas": "Pasangkan soal dan hasil",
+            "ringkas": "Cara yang paling mudah",
             "varian": [
               {
                 "id": "p4-e1",
-                "jenis": "pasangkan",
-                "tanya": "Pasangkan pengurangan dengan hasilnya.",
-                "pasangan": [
+                "jenis": "pilihan",
+                "tanya": "18 - 5 = ...? Pakai cara yang paling mudah.",
+                "pilihan": [
                   {
-                    "kiri": "18 - 5",
-                    "kanan": "13"
+                    "id": "tiga-belas",
+                    "label": "13"
                   },
                   {
-                    "kiri": "17 - 6",
-                    "kanan": "11"
+                    "id": "dua-belas",
+                    "label": "12"
                   },
                   {
-                    "kiri": "16 - 4",
-                    "kanan": "12"
+                    "id": "n23",
+                    "label": "23"
                   }
                 ],
-                "petunjuk": "Pakai cara yang paling mudah untukmu.",
-                "alasan": "Hasilnya berturut-turut 13, 11, dan 12."
+                "kunci": "tiga-belas",
+                "petunjuk": "Satuannya 8 - 5. Puluhannya tetap 1.",
+                "alasan": "8 - 5 = 3. Jadi 18 - 5 = 13."
               },
               {
                 "id": "p4-e2",
-                "jenis": "pasangkan",
-                "tanya": "Pasangkan penjumlahan dengan hasilnya.",
-                "pasangan": [
+                "jenis": "pilihan",
+                "tanya": "17 - 6 = ...? Pakai cara yang paling mudah.",
+                "pilihan": [
                   {
-                    "kiri": "15 + 3",
-                    "kanan": "18"
+                    "id": "sebelas",
+                    "label": "11"
                   },
                   {
-                    "kiri": "16 + 3",
-                    "kanan": "19"
+                    "id": "dua-belas",
+                    "label": "12"
                   },
                   {
-                    "kiri": "12 + 5",
-                    "kanan": "17"
+                    "id": "n23",
+                    "label": "23"
                   }
                 ],
-                "petunjuk": "Pakai cara yang paling mudah untukmu.",
-                "alasan": "Hasilnya berturut-turut 18, 19, dan 17."
+                "kunci": "sebelas",
+                "petunjuk": "Satuannya 7 - 6. Puluhannya tetap 1.",
+                "alasan": "7 - 6 = 1. Jadi 17 - 6 = 11."
+              },
+              {
+                "id": "p4-e3",
+                "jenis": "pilihan",
+                "tanya": "13 - 2 = ...? Pakai cara yang paling mudah.",
+                "pilihan": [
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "sebelas",
+                "petunjuk": "Mulai di 13, hitung mundur dua kali.",
+                "alasan": "12, 11. Jadi 13 - 2 = 11."
               }
             ]
           }
