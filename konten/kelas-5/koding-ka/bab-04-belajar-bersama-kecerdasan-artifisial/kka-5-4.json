@@ -1,0 +1,1579 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kka-5-4",
+    "kelas": 5,
+    "mapel": "kka",
+    "nomor": 4,
+    "judul": "Belajar Bersama Kecerdasan Artifisial: Si Cerdas yang Terus Belajar",
+    "konsep": "klasifikasi dalam kehidupan sehari-hari dan kaitannya dengan berpikir logis, cara KA belajar dari data dan pola untuk mengelompokkan, aturan klasifikasi sederhana, perbedaan klasifikasi manual dan klasifikasi oleh KA, serta pengaruh data input (termasuk data bias) terhadap hasil klasifikasi KA",
+    "tujuan": [
+      "Menerapkan konsep klasifikasi dalam kehidupan sehari-hari.",
+      "Memahami bagaimana Kecerdasan Artifisial melakukan klasifikasi.",
+      "Menerapkan eksperimen klasifikasi manual vs. klasifikasi oleh Kecerdasan Artifisial.",
+      "Memahami pengaruh data input terhadap hasil klasifikasi Kecerdasan Artifisial."
+    ],
+    "sumber": "Panduan Guru Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 175-226; Buku Siswa Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 135-176.",
+    "catatan": "Status review-guru. Tujuan persis Tabel 4.1 Buku Guru hlm. 176. Pembagian bagian materi dan sebagian besar varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "klasifikasi",
+      "arti": "Cara mengelompokkan benda atau informasi berdasarkan ciri-ciri tertentu."
+    },
+    {
+      "kata": "ciri",
+      "arti": "Sifat yang bisa diamati, misalnya warna, bentuk, ukuran, bahan, atau fungsi."
+    },
+    {
+      "kata": "aturan klasifikasi",
+      "arti": "Ciri yang dipilih untuk dasar mengelompokkan, misalnya berdasarkan warna."
+    },
+    {
+      "kata": "pola",
+      "arti": "Persamaan ciri yang berulang dan dikenali dari banyak contoh."
+    },
+    {
+      "kata": "data",
+      "arti": "Contoh yang diberikan kepada KA untuk dipelajari."
+    },
+    {
+      "kata": "data input",
+      "arti": "Data yang dimasukkan ke KA, berupa gambar, suara, teks, atau angka."
+    },
+    {
+      "kata": "prediksi",
+      "arti": "Tebakan KA tentang kelompok untuk data baru berdasarkan pola yang dipelajari."
+    },
+    {
+      "kata": "klasifikasi manual",
+      "arti": "Pengelompokan oleh manusia dengan pengamatan langsung."
+    },
+    {
+      "kata": "data bias",
+      "arti": "Keadaan saat KA hanya belajar dari sebagian kecil informasi sehingga tidak mengenali variasi lain."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "satu-benda-satu-kelompok",
+      "anggapan": "Setiap benda hanya bisa masuk ke satu kelompok.",
+      "pelurusan": "Satu benda bisa masuk banyak kelompok tergantung aturannya. Apel bisa masuk kelompok buah, benda merah, atau benda bulat."
+    },
+    {
+      "id": "cara-beda-berarti-keliru",
+      "anggapan": "Cara mengelompokkan yang berbeda dari teman pasti tidak benar.",
+      "pelurusan": "Ada banyak cara mengelompokkan. Selama alasannya logis, cara itu bisa diterima."
+    },
+    {
+      "id": "ka-langsung-pintar",
+      "anggapan": "KA langsung pintar mengenali benda sejak awal.",
+      "pelurusan": "KA perlu dilatih dengan banyak contoh data dulu, baru bisa mengenali pola."
+    },
+    {
+      "id": "data-sedikit-cukup",
+      "anggapan": "Satu jenis contoh sudah cukup untuk melatih KA.",
+      "pelurusan": "Jika hanya diberi apel merah, KA bisa tidak mengenali apel hijau. Data perlu beragam."
+    },
+    {
+      "id": "ka-pakai-indra",
+      "anggapan": "KA mengelompokkan dengan indra dan logika seperti manusia.",
+      "pelurusan": "KA memakai sensor dan data. Manusia memakai indra, logika, dan pengalaman."
+    },
+    {
+      "id": "rekomendasi-manual",
+      "anggapan": "Saran video di aplikasi dipilih manual oleh manusia.",
+      "pelurusan": "Saran video dibuat KA dari pola tontonan di akun itu, jadi termasuk klasifikasi oleh KA."
+    }
+  ],
+  "materi": [
+    {
+      "id": "apa-itu-klasifikasi",
+      "judul": "Apa itu klasifikasi?",
+      "penjelasan": [
+        "Di perpustakaan, buku dikelompokkan menurut topiknya: buku cerita, buku pelajaran, dan buku bergambar.",
+        "Di supermarket, barang ditata di rak makanan, minuman, dan perlengkapan mandi.",
+        "Tujuannya agar barang yang dicari cepat ditemukan.",
+        "Cara mengelompokkan benda berdasarkan ciri-ciri tertentu disebut klasifikasi.",
+        "Kalau semua benda dicampur jadi satu, benda akan sulit ditemukan.",
+        "Dengan klasifikasi, hidup lebih teratur dan mudah."
+      ],
+      "contoh": [
+        "Berdasarkan warna: baju merah, biru, dan putih ditumpuk terpisah.",
+        "Berdasarkan ukuran: buku kecil dan buku besar dipisah di rak.",
+        "Berdasarkan fungsi: pensil, penghapus, dan penggaris dikelompokkan sesuai kegunaannya.",
+        "Memisahkan mainan mobil dari boneka."
+      ],
+      "ideInteraksi": "Rak ajaib: anak menyeret barang ke rak perpustakaan atau supermarket yang tepat, lalu rak menyala rapi.",
+      "gambar": [
+        "Rak perpustakaan berlabel buku cerita, buku pelajaran, dan buku bergambar.",
+        "Rak supermarket berisi makanan, minuman, dan perlengkapan mandi."
+      ]
+    },
+    {
+      "id": "klasifikasi-berganda",
+      "judul": "Satu benda, banyak kelompok",
+      "penjelasan": [
+        "Klasifikasi juga melatih cara berpikir logis.",
+        "Saat mengelompokkan, kamu melihat persamaan, perbedaan, dan alasan benda masuk ke suatu kelompok.",
+        "Apel dan tomat sama-sama bulat dan merah, tetapi jenisnya berbeda.",
+        "Hewan bisa dikelompokkan menurut tempat hidupnya: air, darat, atau udara.",
+        "Hewan juga bisa dikelompokkan menurut makanannya: pemakan tumbuhan dan pemakan daging.",
+        "Jadi, satu benda atau makhluk bisa masuk ke lebih dari satu kelompok.",
+        "Cara kelompokmu boleh berbeda dari teman, asalkan alasannya logis.",
+        "KA juga belajar dengan mengenali pola dari berbagai ciri."
+      ],
+      "contoh": [
+        "Apel bisa masuk kelompok buah, benda berwarna merah, atau benda berbentuk bulat.",
+        "Kartu benda dikelompokkan menurut warna, lalu diacak dan dikelompokkan lagi menurut bahan."
+      ],
+      "ideInteraksi": "Klasifikasi berganda: anak mengelompokkan satu set kartu dengan aturan pertama, lalu menekan Acak dan mengelompokkan lagi dengan aturan lain.",
+      "gambar": [
+        "Satu apel di tengah dengan tiga label: buah, merah, bulat.",
+        "Hewan air, darat, dan udara di satu sisi; hewan pemakan tumbuhan dan daging di sisi lain."
+      ]
+    },
+    {
+      "id": "ka-belajar-mengelompokkan",
+      "judul": "KA belajar mengelompokkan",
+      "penjelasan": [
+        "Komputer dan robot juga bisa mengklasifikasi dengan bantuan KA.",
+        "Aplikasi yang menebak gambar kucing atau kelinci belajar dari data dan pola.",
+        "Mula-mula KA belajar dari contoh, lalu mempelajari ciri yang berbeda, misalnya bentuk telinga.",
+        "Jika hanya diberi gambar kucing putih, KA bisa bingung melihat kucing hitam.",
+        "KA mungkin berpikir: ini bukan kucing, karena warnanya hitam.",
+        "KA tidak bisa menebak sesuatu yang belum pernah ia pelajari.",
+        "Makin beragam contoh yang diberikan, makin tepat hasil klasifikasi KA."
+      ],
+      "contoh": [
+        "Koka mengelompokkan jeruk, stroberi, apel, dan semangka sebagai buah; wortel dan brokoli sebagai sayur.",
+        "Agar KA mengenali semua kucing, beri contoh kucing dengan warna dan bentuk beragam."
+      ],
+      "ideInteraksi": "Latih robot: anak memberi kartu kucing satu per satu; robot meleset saat hanya tahu kucing putih, lalu tepat setelah diberi kucing beragam warna.",
+      "gambar": [
+        "Enam panel: KA belajar dari contoh, melihat bentuk telinga, bingung melihat kucing hitam, lalu paham kucing beragam warna.",
+        "Enam makanan sehat dibagi dua kelompok: buah dan sayur."
+      ]
+    },
+    {
+      "id": "langkah-ka-klasifikasi",
+      "judul": "Langkah KA mengklasifikasi",
+      "penjelasan": [
+        "Pertama, KA belajar dari data, misalnya gambar hewan beserta cirinya.",
+        "Kedua, KA mencari persamaan ciri pada data yang diterimanya.",
+        "Ketiga, KA membuat kelompok, misalnya hewan darat, udara, dan air.",
+        "Keempat, KA memprediksi kelompok untuk data baru.",
+        "Kelinci berkaki empat dan hidup di darat, jadi KA memasukkannya ke kelompok hewan darat.",
+        "Bebek hidup di darat, bersayap, dan bisa berenang, sehingga KA mungkin bingung.",
+        "Setelah belajar banyak data tentang bebek, KA paham bebek bisa masuk beberapa kelompok sekaligus."
+      ],
+      "contoh": [
+        "Kucing dan gajah: berkaki empat, hidup di darat.",
+        "Burung dan kelelawar: bersayap, bisa terbang.",
+        "Ikan dan lumba-lumba: bersirip, hidup di air."
+      ],
+      "ideInteraksi": "Tiga kandang darat, udara, dan air: anak mengamati KA mengelompokkan hewan, lalu menebak ke mana KA menaruh hewan baru.",
+      "gambar": [
+        "Koka, Rafi, dan Alya mengamati layar berisi gambar hewan.",
+        "Bebek di tepi kolam dengan tanda tanya di atas kepala robot."
+      ]
+    },
+    {
+      "id": "aturan-klasifikasi",
+      "judul": "Membuat aturan klasifikasi",
+      "penjelasan": [
+        "Klasifikasi butuh aturan agar hasilnya teratur.",
+        "Contoh aturan kelas: buku di rak, alat tulis di kotak pensil, alat peraga di lemari.",
+        "Langkah 1: pilih benda yang ingin dikelompokkan.",
+        "Langkah 2: amati cirinya, seperti bentuk, warna, ukuran, suara, atau fungsi.",
+        "Langkah 3: pilih satu atau dua ciri sebagai aturan.",
+        "Langkah 4: buat kelompok berdasarkan aturan itu.",
+        "Tanpa aturan, kita tidak tahu dasar pengelompokan dan hasilnya bisa tidak teratur."
+      ],
+      "contoh": [
+        "Aturan warna: kelompok merah (bola merah, mobil mainan merah), biru (bola biru, mobil mainan biru), lainnya (boneka beruang, boneka kelinci).",
+        "Aturan jenis: bola, mobil, dan boneka."
+      ],
+      "ideInteraksi": "Pembuat aturan: anak memilih tombol aturan Warna atau Jenis, lalu enam mainan berpindah ke kotak yang sesuai.",
+      "gambar": [
+        "Enam mainan: bola merah, bola biru, mobil mainan merah, mobil mainan biru, boneka beruang, boneka kelinci.",
+        "Ruang kelas rapi dengan rak buku, kotak pensil, lemari alat peraga, dan lemari seni."
+      ]
+    },
+    {
+      "id": "manual-dan-ka",
+      "judul": "Klasifikasi manual dan oleh KA",
+      "penjelasan": [
+        "Klasifikasi manual adalah pengelompokan oleh manusia dengan pengamatan langsung.",
+        "Klasifikasi oleh KA dilakukan komputer yang belajar dari data lalu mengelompokkan menurut pola.",
+        "Manusia memakai indra dan logika. KA memakai sensor dan data.",
+        "Manusia fleksibel dan memahami konteks, tetapi lambat jika bendanya sangat banyak.",
+        "Hasil manusia juga bisa berbeda-beda antarorang.",
+        "KA sangat cepat memproses data dalam jumlah besar dan hasilnya konsisten jika datanya bagus.",
+        "Tetapi KA tidak fleksibel dan bisa meleset jika datanya kurang lengkap."
+      ],
+      "contoh": [
+        "Manual: ibu memisahkan cucian putih dan berwarna.",
+        "Manual: guru mengelompokkan anak yang suka olahraga dan yang suka seni.",
+        "Oleh KA: aplikasi video menyarankan video yang kamu sukai.",
+        "Oleh KA: kamera ponsel mengenali wajah pemiliknya.",
+        "Oleh KA: mengelompokkan lagu dari pola irama khasnya."
+      ],
+      "ideInteraksi": "Lomba memilah: anak memilah 12 kartu dengan tangan, lalu robot KA memilah ratusan kartu dalam sekejap; keduanya dibandingkan.",
+      "gambar": [
+        "Anak memilah kartu gambar di meja; di sebelahnya laptop memilah ikan dan bukan ikan.",
+        "Tabel dua kolom: manusia dengan mata dan otak, komputer dengan kamera dan data."
+      ]
+    },
+    {
+      "id": "ka-bisa-meleset",
+      "judul": "Saat KA meleset",
+      "penjelasan": [
+        "Bayangkan kamu ingin menonton video lucu tentang hewan.",
+        "Aplikasi video malah menampilkan video pertandingan sepak bola.",
+        "Ternyata adikmu sebelumnya memakai akunmu untuk menonton sepak bola.",
+        "KA mengira kamu juga suka sepak bola karena datanya tercampur.",
+        "Cara memperbaikinya: latih ulang KA dengan data yang benar atau pakai akun sendiri.",
+        "Manusia juga bisa meleset, misalnya kurang memperhatikan benda.",
+        "Manusia lebih tepat saat menghadapi situasi baru atau butuh penilaian sosial dan budaya."
+      ],
+      "contoh": [
+        "Ide aplikasi klasifikasi: memilah sampah organik, anorganik, dan berbahaya.",
+        "Ide aplikasi: mengelompokkan makanan sehat dan tidak sehat.",
+        "Ide aplikasi: menyarankan pakaian sesuai cuaca."
+      ],
+      "ideInteraksi": "Rancang aplikasi pintar: anak memilih benda yang dikelompokkan, kategori, dan data yang dibutuhkan, lalu melihat kartu ringkasan rancangannya.",
+      "gambar": [
+        "Anak heran melihat layar penuh video sepak bola, adiknya tersenyum di belakang.",
+        "Tempat sampah pintar dengan tiga kotak: organik, anorganik, berbahaya."
+      ]
+    },
+    {
+      "id": "data-input-dan-bias",
+      "judul": "Data input dan data bias",
+      "penjelasan": [
+        "Data yang kita berikan kepada KA disebut data input.",
+        "Data input bisa berupa gambar, suara, teks, atau angka.",
+        "Dari data input, KA mempelajari pola untuk membuat klasifikasi atau prediksi.",
+        "Jika KA hanya melihat apel merah, ia bisa tidak mengenali apel hijau.",
+        "Keadaan ini disebut data bias: KA hanya belajar dari sebagian kecil informasi.",
+        "Jika KA hanya diberi gambar mobil, ia bisa tidak mengenali motor atau bus sebagai kendaraan.",
+        "Makin lengkap dan beragam data input, makin akurat hasil klasifikasi KA.",
+        "Kamu juga begitu: setelah melihat banyak anjing, kamu tahu anjing punya beragam warna."
+      ],
+      "contoh": [
+        "Data sedikit: hanya apel merah, KA bingung melihat apel hijau.",
+        "Data beragam: apel merah, hijau, dan kuning, KA mengenali semuanya sebagai apel."
+      ],
+      "ideInteraksi": "Uji data bias: anak melatih robot hanya dengan satu jenis gambar, melihat tebakannya meleset, lalu menambah data beragam sampai tebakannya tepat.",
+      "gambar": [
+        "Robot bingung di depan apel hijau, padahal di kotak datanya hanya apel merah.",
+        "Kotak data berisi mobil saja, lalu motor dan bus datang dengan tanda tanya."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengelompokkan isi lemari atau dapur dengan dua aturan berbeda, lalu menceritakan alasan tiap kelompok.",
+      "belum-konsisten": "Pakai benda nyata seperti kancing atau balok warna-warni. Minta anak mengelompokkan menurut warna, lalu menurut ukuran, sambil menyebut alasannya.",
+      "perlu-didampingi": "Mainkan peran menjadi KA: beri anak kartu gambar dan sebut aturannya, misalnya warna. Bicarakan dengan guru bila masih sulit."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: klasifikasi dalam kehidupan sehari-hari (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pengertian klasifikasi",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mengelompokkan benda berdasarkan ciri-ciri tertentu disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "pengacakan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "klasifikasi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "penghitungan"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat buku di perpustakaan yang dikelompokkan.",
+                "alasan": "Klasifikasi adalah cara mengelompokkan benda berdasarkan ciri tertentu."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Manakah contoh kegiatan mengelompokkan benda berdasarkan jenisnya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Menyimpan semua barang di dalam tas"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Memisahkan buku dan alat tulis"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Meletakkan semua benda di satu meja"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Mengacak semua benda ke dalam satu kotak"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari kegiatan yang memisahkan menurut kategori.",
+                "alasan": "Buku dan alat tulis dipisah menurut jenisnya; pilihan lain hanya merapikan atau mengacak."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa barang di supermarket ditata di rak masing-masing?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Agar pembeli mudah menemukan barang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Agar barang cepat habis"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Agar rak terlihat penuh"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Pikirkan saat kamu mencari barang di toko.",
+                "alasan": "Pengelompokan memudahkan pembeli menemukan barang yang perlu dibeli."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Dasar mengelompokkan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kamu punya apel, jeruk, dan pisang. Cara terbaik mengelompokkannya berdasarkan ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "warna kulitnya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "jenis makanannya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "tempat membelinya"
+                  },
+                  {
+                    "id": "d",
+                    "label": "waktu kamu memakannya"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Warnanya berbeda-beda.",
+                "alasan": "Ketiganya sama-sama buah, jadi jenis makanan menyatukan ketiganya."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Memisahkan buku kecil dan buku besar di rak adalah klasifikasi berdasarkan ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "ukuran"
+                  },
+                  {
+                    "id": "b",
+                    "label": "warna"
+                  },
+                  {
+                    "id": "c",
+                    "label": "fungsi"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kecil dan besar menunjukkan apa?",
+                "alasan": "Kecil dan besar adalah ciri ukuran."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mengelompokkan pensil, penghapus, dan penggaris sesuai kegunaannya adalah klasifikasi berdasarkan ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "ukuran"
+                  },
+                  {
+                    "id": "b",
+                    "label": "fungsi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "warna"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Kegunaan sama dengan fungsi.",
+                "alasan": "Alat tulis dikelompokkan menurut kegunaannya, yaitu fungsi."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Satu benda, banyak kelompok",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Saat dikelompokkan, semua benda hanya bisa masuk ke satu kelompok. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat apel yang merah dan bulat.",
+                "alasan": "Satu benda bisa masuk banyak kelompok, misalnya apel masuk kelompok buah, merah, dan bulat."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Hewan dikelompokkan menurut tempat hidup dan menurut makanannya. Artinya ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "hewan hanya punya satu kelompok"
+                  },
+                  {
+                    "id": "b",
+                    "label": "satu hewan bisa masuk lebih dari satu kelompok"
+                  },
+                  {
+                    "id": "c",
+                    "label": "pengelompokan kedua pasti tidak benar"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ada dua cara mengelompokkan.",
+                "alasan": "Cara mengelompokkan tergantung ciri yang diamati, jadi satu hewan bisa masuk beberapa kelompok."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Cara temanmu mengelompokkan berbeda denganmu, tetapi alasannya logis. Bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Cara teman pasti tidak benar"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hanya caramu yang boleh dipakai"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Cara teman juga bisa diterima"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat diskusi Permainan Klasifikasi Berganda.",
+                "alasan": "Selama alasannya logis, ada banyak cara mengelompokkan yang benar."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Apel dan tomat",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Apel dan tomat sama-sama bulat dan merah. Apa bedanya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Warnanya berbeda"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Jenisnya berbeda"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuknya berbeda"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat ciri selain bentuk dan warna.",
+                "alasan": "Apel dan tomat punya bentuk dan warna sama, tetapi jenisnya berbeda."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa klasifikasi penting dalam kehidupan sehari-hari?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Membuat benda tercampur jadi satu"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Membuat barang lebih mahal"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Membantu menemukan sesuatu lebih cepat dan teratur"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Bayangkan semua benda dicampur.",
+                "alasan": "Klasifikasi membuat segala sesuatu teratur dan mudah ditemukan."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Saat mengelompokkan, kemampuan apa yang kamu latih?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Berpikir logis"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Menghafal cepat"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Menggambar indah"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kamu melihat persamaan, perbedaan, dan alasan.",
+                "alasan": "Klasifikasi melatih berpikir logis karena kita mencari persamaan, perbedaan, dan alasan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: cara KA melakukan klasifikasi dan aturan klasifikasi (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "KA butuh data",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dibutuhkan KA untuk bisa mengenali benda?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Guru yang sabar"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Banyak data contoh"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Koneksi internet"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Warna benda yang sama"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA belajar dari contoh.",
+                "alasan": "KA mengenali pola dari banyak data contoh yang diberikan."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kecerdasan artifisial bisa belajar mengenali pola dari data. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat cara KA belajar.",
+                "alasan": "Ini dasar cara kerja KA dalam melakukan klasifikasi."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "KA hanya pernah diberi gambar kucing putih. Saat melihat kucing hitam, KA mungkin ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "langsung tahu itu kucing"
+                  },
+                  {
+                    "id": "b",
+                    "label": "mengira itu bukan kucing"
+                  },
+                  {
+                    "id": "c",
+                    "label": "mengubah warnanya jadi putih"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA tidak bisa menebak yang belum dipelajari.",
+                "alasan": "KA bingung karena belum pernah melihat kucing selain putih."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Mengapa KA mungkin bingung saat diberi gambar bebek?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bebek tidak punya ciri apa pun"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bebek hanya hidup di udara"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bebek hidup di darat, bersayap, dan bisa berenang"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Bebek punya ciri dari beberapa kelompok.",
+                "alasan": "Bebek cocok dengan beberapa kelompok sekaligus, jadi KA perlu banyak data tentang bebek."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Persamaan ciri kelompok",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Koka mengelompokkan jeruk, stroberi, apel, dan semangka. Apa persamaannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Semua termasuk buah-buahan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Semua berwarna merah"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Semua termasuk sayuran"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Lihat jenis makanannya.",
+                "alasan": "Keempatnya adalah buah-buahan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Koka mengelompokkan wortel dan brokoli. Apa persamaannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Keduanya berwarna oranye"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Keduanya termasuk sayuran"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Keduanya termasuk buah"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Wortel dan brokoli biasanya dimasak.",
+                "alasan": "Wortel dan brokoli adalah sayuran."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Apakah komputer bisa mengelompokkan makanan seperti Koka?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tidak bisa sama sekali"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bisa tanpa diberi contoh apa pun"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bisa, jika diberi contoh dan aturan dulu"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Komputer perlu belajar dulu.",
+                "alasan": "Komputer bisa mengelompokkan berdasarkan ciri, tetapi harus diberi contoh dan aturan terlebih dahulu."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "KA diberi gambar kelinci yang berkaki empat dan hidup di darat. KA memasukkannya ke kelompok ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "hewan darat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "hewan udara"
+                  },
+                  {
+                    "id": "c",
+                    "label": "hewan air"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan dengan kucing dan gajah.",
+                "alasan": "Ciri kelinci sama dengan kelompok hewan darat."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Buah menurut warna",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Buah Alya dikelompokkan menurut warna. Buah mana yang masuk kelompok merah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pisang dan nanas"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Apel dan stroberi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Semangka dan melon"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat warna kulit tiap buah.",
+                "alasan": "Apel dan stroberi berwarna merah."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Buah mana yang masuk kelompok kuning?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Apel dan stroberi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Semangka dan melon"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Pisang dan nanas"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat warna kulit tiap buah.",
+                "alasan": "Pisang dan nanas berwarna kuning."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Jika ada buah naga, masuk kelompok warna apa?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Hijau"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Lihat warna kulit luarnya.",
+                "alasan": "Sama seperti buah lain, warna dilihat dari kulitnya, dan kulit buah naga merah."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Urutan langkah",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah KA belajar melakukan klasifikasi.",
+                "butir": [
+                  "Belajar dari data yang diberikan",
+                  "Mencari persamaan ciri",
+                  "Membuat kelompok klasifikasi",
+                  "Memprediksi kelompok data baru"
+                ],
+                "petunjuk": "Mulai dari menerima data.",
+                "alasan": "KA belajar dari data, mencari persamaan, membuat kelompok, lalu memprediksi."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat aturan klasifikasi.",
+                "butir": [
+                  "Pilih benda yang ingin dikelompokkan",
+                  "Amati ciri-cirinya",
+                  "Pilih satu atau dua ciri sebagai aturan",
+                  "Buat kelompok berdasarkan aturan itu"
+                ],
+                "petunjuk": "Mulai dari memilih benda.",
+                "alasan": "Aturan dibuat dari ciri yang diamati, lalu dipakai untuk membuat kelompok."
+              }
+            ]
+          },
+          {
+            "id": "p2-e",
+            "ringkas": "Aturan klasifikasi mainan",
+            "varian": [
+              {
+                "id": "p2-e1",
+                "jenis": "pilihan",
+                "tanya": "Arif mengelompokkan mainan menurut warna. Bola biru masuk kelompok ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "biru"
+                  },
+                  {
+                    "id": "b",
+                    "label": "bola"
+                  },
+                  {
+                    "id": "c",
+                    "label": "merah"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Aturannya warna, bukan jenis.",
+                "alasan": "Menurut aturan warna, bola biru masuk kelompok biru."
+              },
+              {
+                "id": "p2-e2",
+                "jenis": "pilihan",
+                "tanya": "Menurut jenis mainan, mobil mainan merah masuk kelompok ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "merah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "mobil"
+                  },
+                  {
+                    "id": "c",
+                    "label": "boneka"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Aturannya jenis mainan.",
+                "alasan": "Menurut jenis, mobil mainan merah masuk kelompok mobil."
+              },
+              {
+                "id": "p2-e3",
+                "jenis": "pilihan",
+                "tanya": "Menurut jenis mainan, boneka kelinci masuk kelompok ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "bola"
+                  },
+                  {
+                    "id": "b",
+                    "label": "mobil"
+                  },
+                  {
+                    "id": "c",
+                    "label": "boneka"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Aturannya jenis mainan.",
+                "alasan": "Boneka kelinci dan boneka beruang sama-sama boneka."
+              },
+              {
+                "id": "p2-e4",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi jika kita mengelompokkan tanpa membuat aturan dulu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bingung dan hasilnya bisa tidak teratur"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hasilnya pasti lebih rapi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Benda langsung terkelompok sendiri"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Aturan menjadi dasar pengelompokan.",
+                "alasan": "Tanpa aturan, kita tidak tahu dasar mengelompokkan sehingga hasilnya tidak teratur."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: klasifikasi manual dan klasifikasi oleh KA (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Manual atau oleh KA",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Klasifikasi manual adalah pengelompokan oleh manusia dengan pengamatan langsung. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Manual berarti dilakukan manusia.",
+                "alasan": "Klasifikasi manual dilakukan manusia dengan pengamatan langsung."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Aplikasi video yang menyarankan video sesuai minat adalah contoh klasifikasi manual. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Siapa yang memilih saran videonya?",
+                "alasan": "Saran video dibuat KA dari data, jadi termasuk klasifikasi oleh KA."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh klasifikasi oleh KA?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Ibu memisahkan cucian putih dan berwarna"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Guru mengelompokkan anak yang suka olahraga"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kamera ponsel mengenali wajah pemiliknya"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Cari yang dilakukan mesin.",
+                "alasan": "Pengenalan wajah dilakukan KA yang belajar dari data."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh klasifikasi manual?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kamu memisahkan mobil-mobilan dan robot"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aplikasi video menyarankan video"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kamera membuka ponsel dengan wajah"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Cari yang dilakukan manusia.",
+                "alasan": "Memisahkan mainan dengan tangan adalah klasifikasi manual."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Indra dan logika, sensor dan data",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Dalam klasifikasi oleh KA, komputer memakai logika dan pengamatan langsung seperti manusia. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat tabel perbedaan.",
+                "alasan": "KA memakai sensor dan data, bukan indra seperti manusia."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "KA melakukan klasifikasi berdasarkan pola yang dipelajarinya dari data. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat cara KA belajar.",
+                "alasan": "KA belajar dari data lalu mengelompokkan menurut pola."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Klasifikasi manual memakai indra dan logika. Klasifikasi oleh KA memakai ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "sensor dan data"
+                  },
+                  {
+                    "id": "b",
+                    "label": "indra dan perasaan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "tangan dan kertas"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Komputer tidak punya indra.",
+                "alasan": "Tabel BS: KA dilakukan komputer dengan sensor dan data."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Kelebihan dan kekurangan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa kelebihan KA dalam klasifikasi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Memahami konteks sosial dan budaya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Fleksibel menghadapi hal baru"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Memproses data dalam jumlah besar dengan cepat"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "KA unggul dalam kecepatan.",
+                "alasan": "KA unggul dalam kecepatan dan jumlah data."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa kekurangan klasifikasi manual?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Lambat jika bendanya sangat banyak"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak bisa memahami konteks"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak pernah berbeda antarorang"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bayangkan memilah ribuan kartu.",
+                "alasan": "Klasifikasi manual butuh waktu lama untuk banyak benda dan hasilnya bisa berbeda-beda."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa KA bisa meleset saat mengelompokkan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "KA sedang lelah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Data yang diberikan sedikit atau tidak beragam"
+                  },
+                  {
+                    "id": "c",
+                    "label": "KA tidak suka bendanya"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA hanya bekerja dari data input.",
+                "alasan": "KA tidak mengenali pola di luar data yang pernah ia pelajari."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "tanya": "Manusia unggul dalam fleksibilitas. KA unggul dalam ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "memahami perasaan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "menilai budaya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "kecepatan dan jumlah data"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat kesimpulan eksperimen.",
+                "alasan": "Manusia hebat dalam konteks, KA unggul dalam kecepatan dan volume data."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Studi kasus video",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Adik menonton sepak bola di akunmu, lalu aplikasi menyarankan video sepak bola. Penyebabnya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Data tontonan di akun tercampur"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aplikasinya rusak"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Video hewan sudah habis"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "KA belajar dari kebiasaan di akun itu.",
+                "alasan": "KA belajar dari data; data yang tercampur membuat sarannya tidak akurat."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana memperbaiki saran video yang meleset itu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Matikan ponsel selamanya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Latih ulang KA dengan data benar"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tonton lebih banyak sepak bola"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA perlu data yang tepat.",
+                "alasan": "KA perlu dilatih ulang dengan data benar atau akun dipersonalisasi."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Kapan klasifikasi oleh manusia bisa lebih akurat?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Saat datanya sangat banyak"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Saat harus sangat cepat"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Saat menghadapi situasi baru atau soal budaya"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Manusia memahami konteks.",
+                "alasan": "Manusia lebih tepat di situasi baru atau saat butuh penilaian sosial dan budaya."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: pengaruh data input terhadap hasil klasifikasi KA (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Situasi dan dampak",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan situasi dengan dampaknya.",
+                "pasangan": [
+                  {
+                    "kiri": "KA hanya diberi gambar mobil",
+                    "kanan": "Bisa mengira motor bukan kendaraan"
+                  },
+                  {
+                    "kiri": "KA hanya belajar kucing putih",
+                    "kanan": "Bisa mengira kucing hitam bukan kucing"
+                  },
+                  {
+                    "kiri": "KA diberi contoh beragam",
+                    "kanan": "Klasifikasinya lebih akurat"
+                  },
+                  {
+                    "kiri": "KA hanya belajar apel merah",
+                    "kanan": "Bisa mengira apel hijau bukan apel"
+                  }
+                ],
+                "petunjuk": "Cari data apa yang kurang.",
+                "alasan": "Data yang kurang membuat KA tidak mengenali variasi; data beragam membuatnya akurat."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan data yang diberikan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hanya apel merah",
+                    "kanan": "Bingung melihat apel hijau"
+                  },
+                  {
+                    "kiri": "Apel merah, hijau, dan kuning",
+                    "kanan": "Mengenali semua sebagai apel"
+                  },
+                  {
+                    "kiri": "Hanya sepeda",
+                    "kanan": "Bingung melihat motor"
+                  }
+                ],
+                "petunjuk": "Bandingkan data sedikit dan beragam.",
+                "alasan": "Makin beragam data input, makin baik KA mengenali variasi."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Data input",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Data yang kita berikan kepada KA disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "data bias"
+                  },
+                  {
+                    "id": "b",
+                    "label": "data luaran"
+                  },
+                  {
+                    "id": "c",
+                    "label": "data input"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Input artinya masukan.",
+                "alasan": "Data yang diberikan kepada KA disebut data input."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bisa menjadi data input KA?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Gambar, suara, teks, atau angka"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hanya gambar"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Hanya angka"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ada empat bentuk.",
+                "alasan": "Data input bisa berupa gambar, suara, teks, atau angka."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Agar hasil klasifikasi KA akurat, data input sebaiknya ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "sedikit dan mirip"
+                  },
+                  {
+                    "id": "b",
+                    "label": "lengkap dan beragam"
+                  },
+                  {
+                    "id": "c",
+                    "label": "satu jenis saja"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat contoh apel merah.",
+                "alasan": "Makin lengkap dan beragam data, makin akurat klasifikasi KA."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Data bias",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "KA hanya belajar dari sebagian kecil informasi dan tidak mengenali variasi lain. Ini disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "data bias"
+                  },
+                  {
+                    "id": "b",
+                    "label": "data input"
+                  },
+                  {
+                    "id": "c",
+                    "label": "klasifikasi manual"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Istilah ini muncul di subbab D.",
+                "alasan": "Data bias terjadi saat KA hanya belajar dari sebagian kecil informasi."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "KA hanya diberi kucing putih. Apa yang terjadi saat melihat kucing belang?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "KA langsung mengenalinya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "KA bingung dan bisa mengira itu bukan kucing"
+                  },
+                  {
+                    "id": "c",
+                    "label": "KA mengubahnya jadi kucing putih"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA hanya tahu yang ia pelajari.",
+                "alasan": "Karena data bias, KA tidak mengenali variasi kucing lain."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana supaya KA mengenali semua jenis kucing?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Beri lebih banyak kucing putih saja"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Jangan beri contoh apa pun"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Beri contoh kucing beragam warna, bentuk, dan ukuran"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Data perlu bervariasi.",
+                "alasan": "Data yang lengkap dan bervariasi membuat klasifikasi KA lebih akurat."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Data beragam",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Jika kartu data hanya berisi benda berwarna biru, apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "KA mengenali semua warna"
+                  },
+                  {
+                    "id": "b",
+                    "label": "KA hanya mengenali benda biru"
+                  },
+                  {
+                    "id": "c",
+                    "label": "KA jadi lebih akurat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Hanya ada satu pola.",
+                "alasan": "KA hanya mengenali satu pola, sehingga bingung melihat benda merah."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Saat data yang diberikan lebih bervariasi, hasil klasifikasi menjadi ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "lebih kacau"
+                  },
+                  {
+                    "id": "b",
+                    "label": "tidak berubah sama sekali"
+                  },
+                  {
+                    "id": "c",
+                    "label": "lebih akurat dan fleksibel"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat apel hijau.",
+                "alasan": "Data bervariasi membuat KA mengenali benda yang sebelumnya tidak dikenali."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Kamu hanya pernah melihat anjing cokelat. Mengapa kamu bisa ragu melihat anjing putih?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Contoh yang pernah kamu lihat kurang beragam"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Anjing putih bukan anjing"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Warna tidak pernah berbeda"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Sama seperti KA.",
+                "alasan": "Manusia dan KA sama-sama butuh contoh beragam agar mengenali lebih baik."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Klasifikasi adalah cara mengelompokkan benda berdasarkan ciri, misalnya warna, ukuran, atau fungsi.",
+    "Satu benda bisa masuk lebih dari satu kelompok, tergantung aturan yang dipakai.",
+    "KA belajar dari data, mencari persamaan ciri, membuat kelompok, lalu memprediksi data baru.",
+    "Manusia mengklasifikasi dengan indra dan logika; KA dengan sensor dan data. Keduanya punya kelebihan dan kekurangan.",
+    "Makin lengkap dan beragam data input, makin akurat klasifikasi KA; data yang sedikit atau mirip menimbulkan data bias."
+  ],
+  "ideGame": "Si Cerdas Belajar (dari Permainan Si Cerdas dan Aktivitas 10): anak bergantian berperan sebagai Data, KA, dan Guru KA. Robot menebak kelompok kartu gambar; tiap umpan balik menambah data, dan meteran ketepatan robot naik. Di akhir, kartu baru yang sangat berbeda menguji apakah data robot sudah cukup beragam."
+}
