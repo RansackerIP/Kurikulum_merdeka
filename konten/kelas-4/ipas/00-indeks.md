@@ -12,7 +12,7 @@ Urutan mengikuti buku (8 bab). Kode bab = `ipas-4-<nomor>`. Subbab = Topik A, B,
 | 2 | Gaya di Sekitar Kita | `bab-02-gaya-di-sekitar-kita/` | – | review-guru |
 | 3 | Di Sini Tempat Tinggalku! | `bab-03-di-sini-tempat-tinggalku/` | ipas-3-7 | review-guru |
 | 4 | Iklim dan Perubahannya | `bab-04-iklim-dan-perubahannya/` | ipas-3-4, ipas-4-3 | review-guru |
-| 5 | Ini Khas Daerahku! | – | – | mentah |
+| 5 | Ini Khas Daerahku! | `bab-05-ini-khas-daerahku/` | ipas-4-3, ipas-4-4 | review-guru |
 | 6 | Peranku di Lingkungan Sekolah dan Masyarakat | – | – | mentah |
 | 7 | Keragaman Budaya dan Kearifan Lokal | – | – | mentah |
 | 8 | Menjadi Pahlawan Lingkungan | – | – | mentah |

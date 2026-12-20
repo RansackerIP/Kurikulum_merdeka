@@ -138,3 +138,4 @@ Status:
 | 4 | ipas | 2 | Gaya di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-02-gaya-di-sekitar-kita/` |
 | 4 | ipas | 3 | Di Sini Tempat Tinggalku! | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-03-di-sini-tempat-tinggalku/` |
 | 4 | ipas | 4 | Iklim dan Perubahannya | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-04-iklim-dan-perubahannya/` |
+| 4 | ipas | 5 | Ini Khas Daerahku! | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-05-ini-khas-daerahku/` |
