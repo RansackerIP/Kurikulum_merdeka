@@ -140,3 +140,4 @@ Status:
 | 2 | seni-rupa | 4 | Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-04-eksplorasi-teknik-alat-dan-bahan/` |
 | 2 | seni-rupa | 5 | Berkarya Seni Dua Dimensi dan Tiga Dimensi | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-05-berkarya-seni-dua-dimensi-dan-tiga-dimensi/` |
 | 2 | seni-rupa | 6 | Berkreasi Karya Seni Rupa | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-06-berkreasi-karya-seni-rupa/` |
+| 2 | seni-rupa | 7 | Pengalaman dan Perasaan Berkreasi Seni Rupa | review-guru | 2026-12-20 | `konten/kelas-2/seni-rupa/bab-07-pengalaman-dan-perasaan-berkreasi/` |
