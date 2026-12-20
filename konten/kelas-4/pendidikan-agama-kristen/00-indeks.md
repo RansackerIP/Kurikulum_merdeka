@@ -14,3 +14,4 @@ Tiap pelajaran punya 5 soal pilihan ganda dengan kunci di Buku Guru; soal lain d
 | 1 | Allah Menciptakan Laki-laki dan Perempuan Sama Istimewa | `kristen-4-1` | `bab-01-allah-menciptakan-laki-laki-dan-perempuan-sama-istimewa/` | 1-10 / 37-46 | Allah Berkarya (subelemen Allah Pencipta) | `kristen-3-2` | review-guru |
 | 2 | Setiap Manusia Berharga di Mata Allah | `kristen-4-2` | `bab-02-setiap-manusia-berharga-di-mata-allah/` | 11-22 / 47-56 | Allah Berkarya (subelemen Allah Pencipta) | `kristen-4-1` | review-guru |
 | 3 | Allah Memeliharaku dan Semua Anak | `kristen-4-3` | `bab-03-allah-memeliharaku-dan-semua-anak/` | 23-32 / 57-66 | Allah Berkarya (subelemen Allah Pemelihara) | `kristen-4-2` | review-guru |
+| 4 | Allah adalah Gembalaku yang Baik | `kristen-4-4` | `bab-04-allah-adalah-gembalaku-yang-baik/` | 33-42 / 67-78 | Allah Berkarya (subelemen Allah Pemelihara) | `kristen-4-3` | review-guru |
