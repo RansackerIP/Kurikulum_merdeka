@@ -17,3 +17,4 @@ Buku tidak memuat soal pilihan ganda; kunci hanya untuk teka-teki/permainan tert
 | 4 | Tubuhku untuk Berbuat Baik | `kristen-2-4` | `bab-04-tubuhku-untuk-berbuat-baik/` | 55-72 / 73-88 | Manusia dan Nilai-nilai Kristiani (subelemen Hakikat Manusia) | `kristen-1-1`, `kristen-1-6` | review-guru |
 | 5 | Hidup Rukun di Rumah | `kristen-2-5` | `bab-05-hidup-rukun-di-rumah/` | 73-90 / 89-104 | Manusia dan Nilai-nilai Kristiani (subelemen Nilai-nilai Kristiani) | `kristen-2-1` | review-guru |
 | 6 | Hidup Rukun di Sekolah | `kristen-2-6` | `bab-06-hidup-rukun-di-sekolah/` | 91-112 / 105-122 | Manusia dan Nilai-nilai Kristiani (subelemen Nilai-nilai Kristiani) | `kristen-2-5` | review-guru |
+| 7 | Aku Rajin ke Gereja | `kristen-2-7` | `bab-07-aku-rajin-ke-gereja/` | 113-134 / 123-142 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-1-9` | review-guru |
