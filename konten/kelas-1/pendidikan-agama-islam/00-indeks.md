@@ -15,7 +15,7 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 4 | Mengenal Rukun Islam | `islam-1-4` | `bab-04-mengenal-rukun-islam/` | 53-72 / 81-104 | `islam-1-2` | review-guru |
 | 5 | Nabi dan Rasul Panutanku | `islam-1-5` | `bab-05-nabi-dan-rasul-panutanku/` | 73-92 / 105-126 | `islam-1-2` | review-guru |
 | 6 | Al-Qur'an Pedoman Hidupku | `islam-1-6` | `bab-06-al-quran-pedoman-hidupku/` | 97-110 / 129-150 | `islam-1-1` | review-guru |
-| 7 | Kasih Sayang terhadap Sesama | `islam-1-7` | `bab-07-kasih-sayang-terhadap-sesama/` | 111-128 / 151-172 | – | mentah |
+| 7 | Kasih Sayang terhadap Sesama | `islam-1-7` | `bab-07-kasih-sayang-terhadap-sesama/` | 111-128 / 151-172 | `islam-1-2` `islam-1-3` | review-guru |
 | 8 | Aku Suka Berterima Kasih dan Disiplin | `islam-1-8` | `bab-08-berterima-kasih-dan-disiplin/` | 129-148 / 173-194 | – | mentah |
 | 9 | Membiasakan Hidup Bersih | `islam-1-9` | `bab-09-membiasakan-hidup-bersih/` | 149-166 / 195-216 | – | mentah |
 | 10 | Nabi Adam a.s. Manusia Pertama | `islam-1-10` | `bab-10-nabi-adam-manusia-pertama/` | 167-184 / 217-240 | – | mentah |

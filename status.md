@@ -140,3 +140,4 @@ Status:
 | 1 | pendidikan-agama-islam | 4 | Mengenal Rukun Islam | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-04-mengenal-rukun-islam/ |
 | 1 | pendidikan-agama-islam | 5 | Nabi dan Rasul Panutanku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-05-nabi-dan-rasul-panutanku/ |
 | 1 | pendidikan-agama-islam | 6 | Al-Qur'an Pedoman Hidupku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-06-al-quran-pedoman-hidupku/ |
+| 1 | pendidikan-agama-islam | 7 | Kasih Sayang terhadap Sesama | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-07-kasih-sayang-terhadap-sesama/ |
