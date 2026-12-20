@@ -1,0 +1,487 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "pancasila-1-1",
+  "fase": "A",
+  "elemen": [
+    "Bhinneka Tunggal Ika",
+    "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Pendidikan Pancasila untuk SD/MI Kelas I",
+      "penulis": "Elisa Seftriyana, Etika Indah Febriani, Canny Ilmiati",
+      "tahun": 2023,
+      "isbn": "978-623-194-611-9",
+      "file": "sumber/kelas-1/pendidikan-pancasila/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas I",
+      "penulis": "Canny Ilmiati, Etika Indah Febriani, Elisa Seftriyana",
+      "tahun": 2023,
+      "isbn": "978-623-194-615-7",
+      "file": "sumber/kelas-1/pendidikan-pancasila/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik mampu mengidentifikasi dan menghargai identitas dirinya sesuai dengan jenis kelamin, hobi, bahasa, serta agama dan kepercayaan di lingkungan rumah dan sekolah.",
+      "elemen": "Bhinneka Tunggal Ika",
+      "halaman": {
+        "bukuGuru": [
+          "11"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu mengenal aturan di lingkungan keluarga; menceritakan contoh sikap mematuhi aturan di lingkungan keluarga; dan menunjukkan perilaku mematuhi aturan di lingkungan keluarga.",
+      "elemen": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "halaman": {
+        "bukuGuru": [
+          "11"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Mengenal dan menerima identitas diri.",
+      "halaman": {
+        "bukuGuru": [
+          "37"
+        ]
+      }
+    },
+    {
+      "teks": "Menemukenali perbedaan identitas dirinya sesuai dengan jenis kelamin.",
+      "halaman": {
+        "bukuGuru": [
+          "43"
+        ]
+      }
+    },
+    {
+      "teks": "Mengenal dan menerapkan aturan di lingkungan bermain.",
+      "halaman": {
+        "bukuGuru": [
+          "48"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Aku Mengenal Diriku",
+      "pembagian": "buku",
+      "materiId": [
+        "halo-namaku",
+        "rapi-dan-bersih",
+        "anggota-tubuhku",
+        "topi-nama"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "37-43"
+        ],
+        "bukuSiswa": [
+          "3-12"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Aku Mengenal Teman-Temanku",
+      "pembagian": "buku",
+      "materiId": [
+        "laki-laki-perempuan",
+        "bekerja-sama"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "43-48"
+        ],
+        "bukuSiswa": [
+          "13-20"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Aku Mengenal Aturan Main Bersama Teman",
+      "pembagian": "buku",
+      "materiId": [
+        "teman-berbeda",
+        "aturan-bermain"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "48-52"
+        ],
+        "bukuSiswa": [
+          "20-29"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "30"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "35"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "4"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "33"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "6"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "16"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "16"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "14"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "20"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "14"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "20"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "27"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "27"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "23"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "22"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "23"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "26"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "28"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "29"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "36"
+        ],
+        "bukuSiswa": [
+          "30"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "21-22"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "22"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "32"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "64"
+        ],
+        "bukuSiswa": [
+          "12"
+        ]
+      },
+      "catatan": "Warna topi Bina dan Sila adalah usulan; buku hanya memastikan Panca bertopi kuning (kunci BG hlm. 64)."
+    }
+  ],
+  "alatBantu": [
+    "alat-tokoh-pancasila"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Subbab A-C dari buku; pemecahan tiap subbab menjadi bagian materi adalah usulan penyusun."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Ditulis penyusun dari isi bab."
+    },
+    {
+      "bagian": "konsep",
+      "keterangan": "Ditulis penyusun."
+    },
+    {
+      "bagian": "ideInteraksi dan ideGame",
+      "keterangan": "Usulan penyusun; ideGame diambil dari permainan Memindahkan Bendera (BS hlm. 22-23)."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Usulan penyusun, mengacu ke Pengayaan (BS hlm. 35) dan Interaksi dengan Orang Tua (BG hlm. 53-54)."
+    },
+    {
+      "bagian": "kataKunci dan kesalahanUmum",
+      "keterangan": "Arti kata dan anggapan keliru ditulis penyusun."
+    },
+    {
+      "bagian": "pilihan pengecoh",
+      "keterangan": "Pada soal adaptasi dan usulan, sebagian pengecoh dibuat penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Elemen dan CP: Buku Guru tidak menulis elemen per bab. Subbab A-B dipetakan ke Bhinneka Tunggal Ika (BG hlm. 67 menyebut ruang lingkup Bab 1 = Bhinneka Tunggal Ika); subbab C dipetakan ke elemen UUD 1945 karena TP \"Mengenal dan menerapkan aturan di lingkungan bermain\" tercantum di elemen itu (Tabel 7, BG hlm. 11). Mohon dicek.",
+    "Teks TP diambil dari kalimat \"Tujuan pembelajaran pada Subbab ... adalah ...\" (BG hlm. 37, 43, 48); huruf pertama dijadikan kapital.",
+    "BG menulis aktivitas Subbab B hampir sama dengan Subbab A (Mari Memperkenalkan, Mari Memahami, Mari Meneladani diulang di BG hlm. 44-47), padahal BS menaruhnya di Subbab A. Penyusun mengikuti urutan Buku Siswa.",
+    "BG hlm. 34 mengingatkan agar perbedaan laki-laki dan perempuan tidak dijelaskan lewat pakaian, warna, atau hobi. Soal p2-a hanya memakai pernyataan tokoh (\"Aku anak laki-laki\"), dan ilustrasi perlu menghindari stereotip.",
+    "Soal BS hlm. 29 no. 4 (jumlah aturan tata tertib = 8) dan Uji Kemampuanku no. 8 tidak dipakai karena butuh membaca daftar panjang.",
+    "Soal p4-a2 diambil dari Asesmen Awal BG hlm. 36 (Gambar A/B/C); gambar aslinya perlu dicocokkan oleh ilustrator."
+  ]
+}
