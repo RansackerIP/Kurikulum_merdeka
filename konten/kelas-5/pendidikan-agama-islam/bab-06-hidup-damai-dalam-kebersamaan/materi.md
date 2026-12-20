@@ -8,7 +8,7 @@ Status: review-guru
 
 ## Capaian Pembelajaran (persis sesuai buku)
 
-**CP kelas V per tahun** (Buku Guru hlm. 4)
+**CP kelas V per tahun** (Buku Guru hlm. 5)
 > a. Membaca Q.S. Ali Imran/3: 64 dan Q.S. al-Baqarah/2: 256 dengan benar, dapat menulis Q.S. Ali Imran/3: 64 dan Q.S. al-Baqarah/2: 256 dengan benar, menghafal Q.S. Ali Imran/3: 64 dan Q.S. al-Baqarah/2: 256 dengan lancar, dan mampu menjelaskan pesan pokok Q.S. Ali Imran/3: 64 tentang seruan Allah untuk mencari persamaan dan Q.S. al-Baqarah/2: 256 tentang toleransi, sehingga menumbuhkan sikap menghargai perbedaan dan toleran, serta terbiasa membaca Al-Qur’an dengan tartil.
 
 CP Fase C utuh ada di Buku Guru hlm. 3 dan dikutip di `rujukan.json`.
