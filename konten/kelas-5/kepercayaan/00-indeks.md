@@ -16,3 +16,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa tidak dik
 | 2 | Belajar Keteladanan dari Sang Tokoh | `kepercayaan-5-2` | `bab-02-belajar-keteladanan-dari-sang-tokoh/` | 21-36 / 35-50 | `kepercayaan-5-1`, `kepercayaan-4-9` | review-guru |
 | 3 | Bahagia Menjadi Kebanggaan Keluarga | `kepercayaan-5-3` | `bab-03-bahagia-menjadi-kebanggaan-keluarga/` | 37-56 / 51-68 | `kepercayaan-4-1`, `kepercayaan-4-2` | review-guru |
 | 4 | Bakti pada Negeri | `kepercayaan-5-4` | `bab-04-bakti-pada-negeri/` | 57-74 / 69-86 | `kepercayaan-5-3`, `kepercayaan-4-6` | review-guru |
+| 5 | Menelusuri Karunia Tuhan | `kepercayaan-5-5` | `bab-05-menelusuri-karunia-tuhan/` | 75-90 / 87-104 | `kepercayaan-5-1`, `kepercayaan-4-4` | review-guru |

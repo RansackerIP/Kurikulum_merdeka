@@ -137,3 +137,4 @@ Status:
 | 5 | kepercayaan | 2 | Belajar Keteladanan dari Sang Tokoh | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-02-belajar-keteladanan-dari-sang-tokoh/` |
 | 5 | kepercayaan | 3 | Bahagia Menjadi Kebanggaan Keluarga | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-03-bahagia-menjadi-kebanggaan-keluarga/` |
 | 5 | kepercayaan | 4 | Bakti pada Negeri | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-04-bakti-pada-negeri/` |
+| 5 | kepercayaan | 5 | Menelusuri Karunia Tuhan | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-05-menelusuri-karunia-tuhan/` |
