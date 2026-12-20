@@ -4,7 +4,7 @@ Fase: C
 Buku Guru: Buku Panduan Guru Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas VI, Nazirwan dan Kholili Abdullah, cetakan pertama 2022 (ISBN 978-602-244-675-0) (`sumber/kelas-6/pendidikan-agama-islam/buku-guru.pdf`)
 Buku Siswa: Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas VI, Nazirwan dan Kholili Abdullah, cetakan pertama 2022 (ISBN 978-602-244-676-7) (`sumber/kelas-6/pendidikan-agama-islam/buku-siswa.pdf`)
 
-Urutan mengikuti buku. Bab 1-5 semester 1, bab 6-10 semester 2 (Alur Capaian Pembelajaran, Buku Guru hlm. 5-7). Subbab A, B, C, ... mengikuti Buku Siswa (bagian ḥadiṡ di bab 1 dan 6 diberi huruf dari Skema Pembelajaran Buku Guru). Offset halaman PDF: Buku Guru = halaman cetak + 18, Buku Siswa = halaman cetak + 18.
+Urutan mengikuti buku. Bab 1-5 semester 1, bab 6-10 semester 2 (Alur Capaian Pembelajaran, Buku Guru hlm. 5-7). Subbab A, B, C, ... mengikuti Buku Siswa (bagian ḥadiṡ di bab 1 diberi huruf dari Skema Pembelajaran Buku Guru). Offset halaman PDF: Buku Guru = halaman cetak + 18, Buku Siswa = halaman cetak + 18.
 Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dicocokkan guru dengan buku. Elemen per bab dipetakan penyusun dari aspek PAI (Buku Guru hlm. 3; Buku Guru tidak menulis elemen per bab). Kolom halaman = rentang halaman subbab.
 
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
