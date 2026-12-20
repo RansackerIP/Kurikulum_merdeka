@@ -1,0 +1,14 @@
+# Pendidikan Agama Kristen dan Budi Pekerti Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Guru: Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas V, Norita Yudiet Tompah, cetakan pertama 2021, ISBN 978-602-244-664-4 (`sumber/kelas-5/pendidikan-agama-kristen/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas V, Norita Yudiet Tompah, cetakan pertama 2021, ISBN 978-602-244-668-4 (`sumber/kelas-5/pendidikan-agama-kristen/buku-siswa.pdf`)
+
+Urutan mengikuti buku (12 pelajaran). Tiap pelajaran Buku Siswa punya bagian tetap A-G (Pengantar, Uraian Materi, Rangkuman, Refleksi, Penilaian, Pengayaan, Doa) tanpa subbab bertema; isi dibagi menjadi Kegiatan bernomor. Subbab di berkas = Kegiatan (kode A, B, C, ... urut kegiatan, diberikan penyusun). Buku tidak memakai tokoh tetap.
+Kode mapel: `kristen`. Nomor halaman PDF = halaman cetak + 16 (Buku Guru) dan + 14 (Buku Siswa). Kedua PDF berteks.
+Elemen, subelemen, CP Fase C, CP Tahunan, alur konten, dan TP diambil dari tabel di awal tiap pelajaran Buku Guru.
+Buku Guru tidak memuat kunci jawaban; semua pertanyaan buku terbuka. Soal pilihan disusun dari isi bacaan Buku Siswa. Kutipan ayat ditulis persis buku. Lirik lagu tidak diketik (cek izin).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|-----------------|--------|-----------|--------|
+| 1 | Keluarga adalah Tempat Pertama dan Utama Aku Belajar | `kristen-5-1` | `bab-01-keluarga-tempat-pertama-dan-utama-belajar/` | 1-12 / 47-60 | Allah Berkarya | `kristen-2-1` | review-guru |

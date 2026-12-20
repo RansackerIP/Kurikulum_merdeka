@@ -7,3 +7,11 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Kristen kelas 5
+
+Alat yang dipakai ulang dari mapel/kelas lain: `alat-kartu-ayat` (Kristen kelas 1). Bab Kristen kelas 5 yang memakainya tercatat di `rujukan.json` masing-masing.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-komitmen` | Kartu komitmen | Pendidikan Agama Kristen kelas 5 | Kartu berbingkai dengan judul tekad (mis. "Taat kepada Orang Tua"); anak menghias, memilih atau menulis kalimat tekad, lalu "menandatangani" dengan jari. Kartu disimpan di galeri dan bisa dibuka lagi sebagai pengingat. Tidak dinilai benar atau tidak. | kristen-5-1 | BS hlm. 9; BG hlm. 58 |
