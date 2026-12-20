@@ -141,3 +141,4 @@ Status:
 | 4 | bahasa-indonesia | 5 | Bertukar dan Membayar | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-05-bertukar-dan-membayar/ |
 | 4 | bahasa-indonesia | 6 | Satu Titik | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-06-satu-titik/ |
 | 4 | bahasa-indonesia | 7 | Asal-Usul | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-07-asal-usul/ |
+| 4 | bahasa-indonesia | 8 | Sehatlah Ragaku | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-08-sehatlah-ragaku/ |

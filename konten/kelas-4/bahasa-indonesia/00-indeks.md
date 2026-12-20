@@ -15,3 +15,4 @@ Urutan mengikuti buku (8 bab). Buku kelas 4 tidak memakai subbab A, B, C: isinya
 | 5 | Bertukar dan Membayar | `bin-4-5` | `bab-05-bertukar-dan-membayar/` | 97-124 / 151-176 | `bin-4-4` | review-guru |
 | 6 | Satu Titik | `bin-4-6` | `bab-06-satu-titik/` | 125-150 / 177-202 | `bin-4-4` | review-guru |
 | 7 | Asal-Usul | `bin-4-7` | `bab-07-asal-usul/` | 151-176 / 203-232 | `bin-4-3`, `bin-4-4` | review-guru |
+| 8 | Sehatlah Ragaku | `bin-4-8` | `bab-08-sehatlah-ragaku/` | 177-202 / 233-259 | `bin-4-4`, `bin-4-6` | review-guru |
