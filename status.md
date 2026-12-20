@@ -142,3 +142,4 @@ Status:
 | 1 | pendidikan-agama-kristen | 6 | Aku Merawat Tubuhku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-06-aku-merawat-tubuhku/ |
 | 1 | pendidikan-agama-kristen | 7 | Aku Sayang Keluargaku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-07-aku-sayang-keluargaku/ |
 | 1 | pendidikan-agama-kristen | 8 | Mengasihi Teman dan Guru | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-08-mengasihi-teman-dan-guru/ |
+| 1 | pendidikan-agama-kristen | 9 | Aku Rajin ke Sekolah Minggu | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-09-aku-rajin-ke-sekolah-minggu/ |
