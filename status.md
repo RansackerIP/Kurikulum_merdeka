@@ -138,3 +138,4 @@ Status:
 | 4 | bahasa-indonesia | 2 | Di Bawah Atap | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-02-di-bawah-atap/ |
 | 4 | bahasa-indonesia | 3 | Lihat Sekitar | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-03-lihat-sekitar/ |
 | 4 | bahasa-indonesia | 4 | Meliuk dan Menerjang | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-04-meliuk-dan-menerjang/ |
+| 4 | bahasa-indonesia | 5 | Bertukar dan Membayar | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-05-bertukar-dan-membayar/ |
