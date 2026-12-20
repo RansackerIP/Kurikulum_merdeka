@@ -143,3 +143,4 @@ Status:
 | 3 | bahasa-inggris | 7 | My class is behind the office | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-07-my-class-is-behind-the-office/ |
 | 3 | bahasa-inggris | 8 | I drink orange juice in the canteen | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-08-i-drink-orange-juice-in-the-canteen/ |
 | 3 | bahasa-inggris | 9 | My classroom is clean | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-09-my-classroom-is-clean/ |
+| 3 | bahasa-inggris | 10 | There are twenty books on the shelf | review-guru | 2026-12-20 | konten/kelas-3/bahasa-inggris/bab-10-there-are-twenty-books-on-the-shelf/ |

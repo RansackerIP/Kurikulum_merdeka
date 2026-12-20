@@ -19,5 +19,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 7 | My class is behind the office | `big-3-7` | `bab-07-my-class-is-behind-the-office/` | 90-97 / 60-68 | `big-3-6` | review-guru |
 | 8 | I drink orange juice in the canteen | `big-3-8` | `bab-08-i-drink-orange-juice-in-the-canteen/` | 98-114 / 69-78 | `big-3-6` | review-guru |
 | 9 | My classroom is clean | `big-3-9` | `bab-09-my-classroom-is-clean/` | 115-127 / 79-87 | `big-3-6`, `big-3-7` | review-guru |
+| 10 | There are twenty books on the shelf | `big-3-10` | `bab-10-there-are-twenty-books-on-the-shelf/` | 128-139 / 88-97 | `big-3-7` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.
