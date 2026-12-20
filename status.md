@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pendidikan-agama-kristen | 1 | Keluarga adalah Tempat Pertama dan Utama Aku Belajar | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-01-keluarga-tempat-pertama-dan-utama-belajar/ |
 | 5 | pendidikan-agama-kristen | 2 | Bersyukur untuk Sekolah, Tempatku Belajar | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-02-bersyukur-untuk-sekolah-tempatku-belajar/ |
+| 5 | pendidikan-agama-kristen | 3 | Allah Memelihara Hidupku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-kristen/bab-03-allah-memelihara-hidupku/ |
