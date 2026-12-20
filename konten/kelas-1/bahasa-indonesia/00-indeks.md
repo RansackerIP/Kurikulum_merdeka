@@ -11,7 +11,7 @@ Urutan mengikuti buku. Subbab tiap bab = baris kegiatan di tabel Materi Pembelaj
 | 1 | Bunyi Apa? | `bin-1-1` | `bab-01-bunyi-apa/` | 1-26 / 43-66 | – | review-guru |
 | 2 | Ayo, Bermain! | `bin-1-2` | `bab-02-ayo-bermain/` | 27-54 / 67-94 | `bin-1-1` | review-guru |
 | 3 | Awas Kuman! | `bin-1-3` | `bab-03-awas-kuman/` | 55-82 / 95-122 | `bin-1-2` | review-guru |
-| 4 | Aku Bisa! | `bin-1-4` | – | 83-108 / 123-146 | `bin-1-3` | mentah |
+| 4 | Aku Bisa! | `bin-1-4` | `bab-04-aku-bisa/` | 83-108 / 123-146 | `bin-1-3` | review-guru |
 | 5 | Teman Baru | `bin-1-5` | – | 109-136 / 147-168 | `bin-1-4` | mentah |
 | 6 | Temanku Berbeda | `bin-1-6` | – | 139-164 / 169-192 | `bin-1-5` | mentah |
 | 7 | Aku Ingin | `bin-1-7` | – | 165-194 / 193-218 | `bin-1-6` | mentah |
