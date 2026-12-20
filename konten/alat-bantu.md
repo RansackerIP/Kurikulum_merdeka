@@ -7,3 +7,13 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Kepercayaan kelas 6
+
+Alat baru dari Pendidikan Kepercayaan kelas 6. Kelas 6 juga memakai ulang alat dari mapel dan kelas lain: `alat-peta-salam` (dari Kepercayaan kelas 4, PR 54; dipakai di kepercayaan-6-1); `alat-salam-rahayu` (dari Kepercayaan kelas 1, PR 16; dipakai di kepercayaan-6-1); `alat-teka-teki-silang` (dari Pendidikan Agama Kristen kelas 2, PR 29; dipakai di kepercayaan-6-1).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|----|----|----|----|----|
+| `alat-peta-konsep` | Peta konsep interaktif | Pendidikan Kepercayaan kelas 6 | Kotak pusat bertuliskan topik dengan cabang-cabang yang masih tertutup. Anak mengetuk cabang untuk membukanya atau menyeret kartu ke cabang yang tepat; garis penghubung menyala bila tepat. Dipakai untuk peta konsep sejarah Kepercayaan (Kelompok, Nenek Moyang, Undang-Undang, Pancasila) dan peta konsep lain di buku. | kepercayaan-6-1 | BS hlm. 2; BG hlm. 16 |
+| `alat-peta-sebaran-kepercayaan` | Peta sebaran organisasi Kepercayaan | Pendidikan Kepercayaan kelas 6 | Peta Indonesia dengan 15 provinsi bertanda. Diketuk: muncul jumlah kabupaten/kota dan organisasi, serta contoh nama organisasi. Kartu nama organisasi bisa diseret ke provinsinya. | kepercayaan-6-1 | BS hlm. 5-6; BG hlm. 19-20 |
+| `alat-kertas-surat` | Kertas surat pribadi | Pendidikan Kepercayaan kelas 6 | Kertas surat kosong dengan tempat bagian surat: tempat dan tanggal, pengirim, yang dituju, salam pembuka, isi, salam penutup, nama. Anak menyeret potongan surat ke tempatnya; bisa juga untuk surat terima kasih. | kepercayaan-6-1 | BS hlm. 7; BG hlm. 20-21 |

@@ -1,0 +1,16 @@
+# Pendidikan Kepercayaan terhadap Tuhan Yang Maha Esa dan Budi Pekerti Kelas 6 — Indeks Bab
+
+Fase: C
+Buku Guru: Buku Panduan Guru Pendidikan Kepercayaan Terhadap Tuhan Yang Maha Esa dan Budi Pekerti untuk SD Kelas VI, Reing, 2022, ISBN 978-602-244-625-5 (`sumber/kelas-6/kepercayaan/buku-guru.pdf`)
+Buku Siswa: Pendidikan Kepercayaan Terhadap Tuhan Yang Maha Esa dan Budi Pekerti untuk SD Kelas VI, Andri Hernandi, 2022, ISBN 978-602-244-695-8 (`sumber/kelas-6/kepercayaan/buku-siswa.pdf`)
+
+Urutan mengikuti buku (11 pelajaran; semester 1: pelajaran 1-6, semester 2: pelajaran 7-11). Subbab = sub pelajaran A-E buku (2-5 per pelajaran).
+Kode mapel: `kepercayaan`. Nomor halaman PDF = halaman cetak + 10 (Buku Guru dan Buku Siswa).
+Tujuan pembelajaran = daftar "Guru menyampaikan tujuan pembelajaran" di awal tiap subbab Buku Guru, dicocokkan dengan kolom Tujuan Pembelajaran Tabel Skema Pembelajaran tiap pelajaran. CP = Capaian Pembelajaran di halaman pembuka pelajaran, ditambah CP Fase C per elemen (Tabel 1.1, BG hlm. 5-6) dan Alur Capaian kelas VI (BG hlm. 6).
+Elemen per pelajaran adalah usulan penyusun: buku tidak menulisnya per pelajaran. Prasyarat antarbab juga usulan penyusun. Doa tidak diketik karena berbeda di tiap organisasi penghayat.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Elemen (usulan) | Status |
+|----|----|----|----|----|----|----|----|
+| 1 | Senangnya Bercerita tentang Kepercayaan | `kepercayaan-6-1` | `bab-01-senangnya-bercerita-tentang-kepercayaan/` | 1-10 / 13-28 | `kepercayaan-5-1`, `kepercayaan-4-8` | Sejarah | review-guru |
+
+Belum diolah (mentah): 2. Keteladanan Tokoh Kepercayaan; 3. Indahnya Berbudi Pekerti Luhur; 4. Rendah Hati dan Berjiwa Besar; 5. Bangsa Berkarakter Luhur; 6. Senangnya Selalu Bersyukur; 7. Indahnya Hidup Rukun; 8. Inspirasi Keterbatasan Diri; 9. Kemahakuasaan Tuhan; 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati
