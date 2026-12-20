@@ -1,0 +1,937 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-3-4",
+    "kelas": 3,
+    "mapel": "rupa",
+    "nomor": 4,
+    "judul": "Kisah Gunting dan Tempel",
+    "konsep": "mengenali alat potong, alat tempel, alat tulis, dan pewarna kering, lalu memakainya dengan aman untuk membuat kolase dari bahan di sekitar",
+    "tujuan": [
+      "Mengenali karakteristik alat dan atau bahan yang dimiliki, seperti alat tulis, alat potong, alat tempel, dan pewarna kering.",
+      "Menerapkan prosedur penggunaan alat dan bahan berkarya seni rupa secara tepat dan aman, dengan cara menguji coba alat dan bahan yang tersedia di lingkungan sekitar, sesuai jenis karya seni rupa dua dimensi (gambar dan kolase) dan tiga dimensi."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas III (Edisi Revisi 2025) hlm. 177-208 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa dan bab ini tidak punya soal tertulis atau kunci; soal disusun dari pokok materi, Kegiatan 1-2, miskonsepsi, langkah asesmen, dan pengayaan Panduan Guru. Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "kolase",
+      "arti": "Karya dari berbagai bahan yang ditempel pada permukaan datar."
+    },
+    {
+      "kata": "alat potong",
+      "arti": "Alat untuk memotong bahan, misalnya gunting."
+    },
+    {
+      "kata": "alat tempel",
+      "arti": "Alat untuk menempel bahan, misalnya lem."
+    },
+    {
+      "kata": "pewarna kering",
+      "arti": "Pewarna tanpa air, misalnya krayon dan pensil warna."
+    },
+    {
+      "kata": "sketsa",
+      "arti": "Gambar rancangan dengan pensil sebelum bahan ditempel."
+    },
+    {
+      "kata": "kain perca",
+      "arti": "Potongan kain sisa jahitan."
+    },
+    {
+      "kata": "modeling",
+      "arti": "Membuat bentuk dari bahan yang mudah dibentuk, misalnya bubur koran."
+    },
+    {
+      "kata": "bidang kerja",
+      "arti": "Kertas dasar tempat karya kolase disusun."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bahan-harus-baru",
+      "anggapan": "Kolase harus dibuat dari kertas warna-warni baru atau bahan mahal.",
+      "pelurusan": "Kolase bisa dari kertas bekas, majalah, daun kering, dan kain perca."
+    },
+    {
+      "id": "sama-gambar-tempel",
+      "anggapan": "Kolase sama dengan menempel gambar biasa.",
+      "pelurusan": "Kolase menata potongan bahan dengan memperhatikan warna, tekstur, dan bentuk."
+    },
+    {
+      "id": "potongan-seragam",
+      "anggapan": "Semua potongan kolase harus sama ukuran dan bentuknya.",
+      "pelurusan": "Bentuk dan ukuran yang beragam membuat kolase lebih menarik."
+    },
+    {
+      "id": "harus-mirip-nyata",
+      "anggapan": "Kolase harus mirip benda nyata.",
+      "pelurusan": "Kolase boleh berupa hiasan, abstrak, atau permainan warna."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kelompok-alat",
+      "judul": "Alat untuk berkarya",
+      "penjelasan": [
+        "Alat tulis dipakai untuk membuat sketsa, misalnya pensil.",
+        "Alat potong dipakai untuk memotong, misalnya gunting.",
+        "Alat tempel dipakai untuk menempel, misalnya lem.",
+        "Pewarna kering dipakai untuk mewarnai, misalnya krayon.",
+        "Kuas kecil bisa dipakai untuk mengoleskan lem.",
+        "Pakai gunting dan lem dengan hati-hati."
+      ],
+      "contoh": [
+        "Pensil untuk sketsa, gunting untuk memotong."
+      ],
+      "ideInteraksi": "Anak memasukkan alat ke empat laci: alat tulis, alat potong, alat tempel, pewarna kering.",
+      "gambar": [
+        "Empat laci alat dengan pensil, gunting, lem, dan krayon."
+      ]
+    },
+    {
+      "id": "apa-itu-kolase",
+      "judul": "Apa itu kolase?",
+      "penjelasan": [
+        "Kolase adalah karya dari bahan-bahan yang ditempel.",
+        "Bahan ditempel pada permukaan datar.",
+        "Bahannya bisa kertas, kain, atau biji-bijian.",
+        "Potongan bahan ditata dengan memperhatikan warna dan tekstur.",
+        "Kolase bisa menjadi hiasan dinding atau kartu ucapan."
+      ],
+      "contoh": [
+        "Kartu ucapan berhias potongan kertas warna."
+      ],
+      "ideInteraksi": "Anak memperbesar contoh kolase dan mengetuk bahan yang dipakai.",
+      "gambar": [
+        "Contoh kolase bunga dari sobekan kertas warna."
+      ]
+    },
+    {
+      "id": "bahan-kolase",
+      "judul": "Bahan kolase di sekitar kita",
+      "penjelasan": [
+        "Kolase alam memakai bahan dari alam.",
+        "Contohnya daun kering, ranting, pasir, dan biji-bijian.",
+        "Kolase juga bisa dari barang bekas.",
+        "Contohnya sobekan majalah, koran, dan kain perca.",
+        "Bahan makanan dipakai hanya yang sudah tidak terpakai.",
+        "Jangan membuang-buang makanan."
+      ],
+      "contoh": [
+        "Kolase alam dari daun kering dan biji jagung.",
+        "Kolase kain dari kain perca."
+      ],
+      "ideInteraksi": "Anak memilah bahan ke keranjang bahan alam dan keranjang barang bekas.",
+      "gambar": [
+        "Daun kering, ranting, biji jagung, sobekan majalah, kain perca."
+      ]
+    },
+    {
+      "id": "langkah-kolase",
+      "judul": "Langkah membuat kolase",
+      "penjelasan": [
+        "Siapkan bahan dan alat.",
+        "Buat sketsa atau tentukan pola.",
+        "Potong atau sobek bahan.",
+        "Tempel bahan satu per satu sesuai sketsa.",
+        "Terakhir, rapikan karyamu.",
+        "Bersihkan meja setelah selesai."
+      ],
+      "contoh": [
+        "Sketsa rumah, lalu tempel potongan kertas merah di atapnya."
+      ],
+      "ideInteraksi": "Anak mengikuti lima langkah dengan menyeret potongan bahan ke sketsa.",
+      "gambar": [
+        "Empat langkah kolase: bahan, sketsa, tempel, rapikan."
+      ]
+    },
+    {
+      "id": "kolase-bunga",
+      "judul": "Kolase bunga",
+      "penjelasan": [
+        "Sobek kertas warna menjadi potongan kecil.",
+        "Gulung potongan itu menjadi bulatan.",
+        "Gambar bunga di kertas gambar dengan pensil.",
+        "Oleskan lem pada gambar bunga.",
+        "Tempel bulatan kertas satu per satu."
+      ],
+      "contoh": [
+        "Bulatan kertas merah untuk kelopak, hijau untuk daun."
+      ],
+      "ideInteraksi": "Anak menggulung kertas virtual menjadi bulatan, lalu menempelkannya pada sketsa bunga.",
+      "gambar": [
+        "Kolase bunga dari bulatan kertas warna-warni."
+      ]
+    },
+    {
+      "id": "pohon-persahabatan",
+      "judul": "Pohon persahabatan",
+      "penjelasan": [
+        "Kelas dibagi menjadi dua kelompok.",
+        "Kelompok 1 membuat bidang kerja dan batang pohon.",
+        "Kelompok 2 membuat daun dan judul karya.",
+        "Setiap anak menulis nama teman baik di daun.",
+        "Tulis juga alasan kalian berteman.",
+        "Daun ditempel, lalu pohon dipajang di kelas."
+      ],
+      "contoh": [
+        "Daunku: \"Sinta, karena ia suka membantu.\""
+      ],
+      "ideInteraksi": "Anak menulis pesan di daun virtual dan menempelkannya pada pohon kelas.",
+      "gambar": [
+        "Pohon dengan daun warna-warni bertuliskan pesan."
+      ]
+    },
+    {
+      "id": "batang-pohon",
+      "judul": "Membuat batang pohon",
+      "penjelasan": [
+        "Batang pohon dibuat dari koran bekas.",
+        "Koran digulung atau diremas.",
+        "Lalu dilapisi koran yang diolesi lem putih.",
+        "Setelah kering, batang diwarnai cat cokelat.",
+        "Cara membentuk bahan seperti ini disebut modeling."
+      ],
+      "contoh": [
+        "Bubur kertas koran mudah dibentuk."
+      ],
+      "ideInteraksi": "Anak meremas gulungan koran virtual, melapisinya, lalu mengecatnya cokelat.",
+      "gambar": [
+        "Gulungan koran berubah menjadi batang pohon cokelat."
+      ]
+    },
+    {
+      "id": "pot-bungaku",
+      "judul": "Pot bungaku",
+      "penjelasan": [
+        "Siapkan kertas kado bercorak atau kertas bekas.",
+        "Gunting kertas sesuai bentuk pot.",
+        "Tempel guntingan pada pola pot.",
+        "Warnai bunganya dengan warna menarik.",
+        "Ceritakan caramu menanam bunga."
+      ],
+      "contoh": [
+        "Pot bercorak bunga kecil dengan bunga merah."
+      ],
+      "ideInteraksi": "Anak memilih corak kertas kado untuk pot, lalu mewarnai bunganya.",
+      "gambar": [
+        "Pot bunga dari kertas kado bercorak."
+      ]
+    }
+  ],
+  "ideGame": "Bengkel Kolase: anak mengumpulkan bahan dari taman dan kotak barang bekas, lalu menyusunnya pada sketsa. Setiap bahan yang ditempel rapi menumbuhkan satu daun di Pohon Persahabatan kelas. Pohon penuh membuka pameran kolase.",
+  "rangkuman": [
+    "Alat tulis, alat potong, alat tempel, dan pewarna kering punya fungsi berbeda.",
+    "Kolase adalah karya dari bahan yang ditempel pada permukaan datar.",
+    "Bahan kolase bisa dari alam atau barang bekas.",
+    "Langkah kolase: siapkan, sketsa, tempel, rapikan.",
+    "Pakai gunting dan lem dengan aman dan secukupnya."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat kolase dari daun kering atau kertas bekas di rumah.",
+      "belum-konsisten": "Ulangi nama dan fungsi gunting, lem, pensil, dan krayon. Lalu buat kolase kecil bersama.",
+      "perlu-didampingi": "Siapkan sketsa pola sederhana dan dampingi saat menggunting. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Alat dan bahan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kelompok alat",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gunting",
+                    "kanan": "Alat potong"
+                  },
+                  {
+                    "kiri": "Lem",
+                    "kanan": "Alat tempel"
+                  },
+                  {
+                    "kiri": "Pensil",
+                    "kanan": "Alat tulis"
+                  },
+                  {
+                    "kiri": "Krayon",
+                    "kanan": "Pewarna kering"
+                  }
+                ],
+                "petunjuk": "Gunting dipakai untuk memotong.",
+                "alasan": "Gunting alat potong, lem alat tempel, pensil alat tulis, krayon pewarna kering."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan kegunaannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gunting",
+                    "kanan": "Memotong bahan"
+                  },
+                  {
+                    "kiri": "Kuas",
+                    "kanan": "Mengoleskan lem"
+                  },
+                  {
+                    "kiri": "Pensil",
+                    "kanan": "Membuat sketsa"
+                  }
+                ],
+                "petunjuk": "Kuas bisa dipakai untuk lem.",
+                "alasan": "Gunting memotong bahan, kuas mengoleskan lem, pensil membuat sketsa."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Memilih alat",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana alat untuk memotong kertas?",
+                "pilihan": [
+                  {
+                    "id": "lem",
+                    "label": "Lem",
+                    "gambar": "Botol lem kertas"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Sekotak krayon"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting kertas berujung tumpul"
+                  }
+                ],
+                "kunci": "gunting",
+                "petunjuk": "Alat ini punya dua bilah.",
+                "alasan": "Gunting adalah alat potong."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana alat untuk menempel bahan kolase?",
+                "pilihan": [
+                  {
+                    "id": "lem",
+                    "label": "Lem",
+                    "gambar": "Botol lem kertas"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting kertas berujung tumpul"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil",
+                    "gambar": "Pensil kayu"
+                  }
+                ],
+                "kunci": "lem",
+                "petunjuk": "Alat ini lengket.",
+                "alasan": "Lem adalah alat tempel."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bahan kolase",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bisa menjadi bahan kolase alam?",
+                "pilihan": [
+                  {
+                    "id": "air",
+                    "label": "Air minum"
+                  },
+                  {
+                    "id": "lampu",
+                    "label": "Lampu kelas"
+                  },
+                  {
+                    "id": "daun",
+                    "label": "Daun kering"
+                  }
+                ],
+                "kunci": "daun",
+                "petunjuk": "Bahan ini berasal dari alam.",
+                "alasan": "Daun kering adalah bahan alam untuk kolase."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bahan makanan untuk kolase sebaiknya yang ....",
+                "pilihan": [
+                  {
+                    "id": "sisa",
+                    "label": "Sudah tidak terpakai"
+                  },
+                  {
+                    "id": "baru",
+                    "label": "Baru dibeli"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Masih akan dimakan"
+                  }
+                ],
+                "kunci": "sisa",
+                "petunjuk": "Ingat, jangan membuang-buang makanan.",
+                "alasan": "Pakai bahan makanan yang sudah tidak terpakai."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Mengenal kolase",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pengertian kolase",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kolase dibuat dengan cara ....",
+                "pilihan": [
+                  {
+                    "id": "pahat",
+                    "label": "Memahat batu"
+                  },
+                  {
+                    "id": "nyanyi",
+                    "label": "Menyanyikan lagu"
+                  },
+                  {
+                    "id": "tempel",
+                    "label": "Menempelkan berbagai bahan"
+                  }
+                ],
+                "kunci": "tempel",
+                "petunjuk": "Ingat judul bab: gunting dan tempel.",
+                "alasan": "Kolase dibuat dengan menempelkan berbagai bahan pada permukaan datar."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa beda kolase dengan gambar tempel biasa?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Hanya memakai satu bahan"
+                  },
+                  {
+                    "id": "tata",
+                    "label": "Menata warna dan tekstur"
+                  },
+                  {
+                    "id": "asal",
+                    "label": "Ditempel asal saja"
+                  }
+                ],
+                "kunci": "tata",
+                "petunjuk": "Kolase memperhatikan unsur rupa.",
+                "alasan": "Kolase menata potongan bahan dengan memperhatikan warna, tekstur, dan bentuk."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Jenis dan manfaat kolase",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bahan dengan jenis kolasenya.",
+                "pasangan": [
+                  {
+                    "kiri": "Daun kering",
+                    "gambarKiri": "Daun kering",
+                    "kanan": "Kolase alam"
+                  },
+                  {
+                    "kiri": "Kain perca",
+                    "gambarKiri": "Potongan kain perca",
+                    "kanan": "Kolase kain"
+                  },
+                  {
+                    "kiri": "Sobekan majalah",
+                    "gambarKiri": "Sobekan majalah berwarna",
+                    "kanan": "Kolase kertas"
+                  }
+                ],
+                "petunjuk": "Daun berasal dari alam.",
+                "alasan": "Daun kering untuk kolase alam. Kain perca untuk kolase kain. Majalah untuk kolase kertas."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kegiatan kolase dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Memilih dan menyusun bahan",
+                    "kanan": "Melatih imajinasi"
+                  },
+                  {
+                    "kiri": "Memotong dan menempel",
+                    "kanan": "Melatih ketelitian tangan"
+                  }
+                ],
+                "petunjuk": "Memotong butuh ketelitian tangan.",
+                "alasan": "Memilih dan menyusun bahan melatih imajinasi. Memotong dan menempel melatih motorik halus."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bahan dan potongan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah kolase dibuat dari kertas bekas?",
+                "pilihan": [
+                  {
+                    "id": "toko",
+                    "label": "Tidak, harus beli di toko"
+                  },
+                  {
+                    "id": "boleh",
+                    "label": "Boleh, bahan bekas bisa"
+                  },
+                  {
+                    "id": "baru",
+                    "label": "Tidak, harus bahan baru"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Lihat bahan di sekitarmu.",
+                "alasan": "Kolase boleh dibuat dari bahan bekas dan benda temuan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah potongan kolase harus sama ukurannya?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Ya, harus sama persis"
+                  },
+                  {
+                    "id": "persegi",
+                    "label": "Ya, harus persegi semua"
+                  },
+                  {
+                    "id": "beda",
+                    "label": "Tidak, boleh berbeda"
+                  }
+                ],
+                "kunci": "beda",
+                "petunjuk": "Bayangkan kolase yang beragam.",
+                "alasan": "Bentuk dan ukuran yang beragam membuat kolase lebih menarik."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Kolase di kehidupan sehari-hari",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Kolase bisa dipakai untuk apa?",
+                "pilihan": [
+                  {
+                    "id": "kartu",
+                    "label": "Hiasan kartu ucapan"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Piring makan"
+                  },
+                  {
+                    "id": "payung",
+                    "label": "Payung hujan"
+                  }
+                ],
+                "kunci": "kartu",
+                "petunjuk": "Pikirkan hiasan di rumah.",
+                "alasan": "Kolase bisa menjadi hiasan dinding, kartu ucapan, atau ilustrasi buku."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Apakah kolase harus mirip benda nyata?",
+                "pilihan": [
+                  {
+                    "id": "hewan",
+                    "label": "Ya, harus mirip hewan"
+                  },
+                  {
+                    "id": "abstrak",
+                    "label": "Tidak, boleh abstrak"
+                  },
+                  {
+                    "id": "foto",
+                    "label": "Ya, harus mirip foto"
+                  }
+                ],
+                "kunci": "abstrak",
+                "petunjuk": "Kolase bisa bermain warna saja.",
+                "alasan": "Kolase boleh berupa hiasan, abstrak, atau permainan warna dan tekstur."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membuat kolase dengan aman",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Urutan membuat kolase",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat kolase bunga.",
+                "butir": [
+                  "Sobek kertas kecil-kecil",
+                  "Buat bulatan kertas",
+                  "Gambar sketsa bunga",
+                  "Oleskan lem pada bunga",
+                  "Tempel bulatan satu per satu"
+                ],
+                "petunjuk": "Bulatan kertas disiapkan dulu.",
+                "alasan": "Sobek kertas, buat bulatan, gambar bunga, oles lem, lalu tempel bulatan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah umum membuat kolase.",
+                "butir": [
+                  "Siapkan bahan dan alat",
+                  "Buat sketsa",
+                  "Tempel bahan satu per satu",
+                  "Rapikan karya"
+                ],
+                "petunjuk": "Mulai dengan menyiapkan sesuatu.",
+                "alasan": "Siapkan bahan, buat sketsa, tempel bahan, lalu rapikan karya."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Bahan dan lem",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bahan apa untuk membuat bulatan kolase bunga?",
+                "pilihan": [
+                  {
+                    "id": "kertas",
+                    "label": "Kertas origami"
+                  },
+                  {
+                    "id": "kerikil",
+                    "label": "Batu kerikil"
+                  },
+                  {
+                    "id": "kaca",
+                    "label": "Pecahan kaca"
+                  }
+                ],
+                "kunci": "kertas",
+                "petunjuk": "Bahan ini mudah disobek.",
+                "alasan": "Bulatan dibuat dari kertas origami atau kertas bekas berwarna."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Di mana lem dioleskan sebelum bulatan ditempel?",
+                "pilihan": [
+                  {
+                    "id": "tangan",
+                    "label": "Di tangan teman"
+                  },
+                  {
+                    "id": "meja",
+                    "label": "Di atas meja"
+                  },
+                  {
+                    "id": "bunga",
+                    "label": "Pada gambar bunga"
+                  }
+                ],
+                "kunci": "bunga",
+                "petunjuk": "Bulatan menempel pada sketsa.",
+                "alasan": "Lem dioleskan pada gambar bunga di kertas gambar."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bekerja dengan aman dan bersih",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana memakai gunting dengan aman?",
+                "pilihan": [
+                  {
+                    "id": "arah",
+                    "label": "Diarahkan ke teman"
+                  },
+                  {
+                    "id": "hati",
+                    "label": "Hati-hati sambil duduk"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Sambil berlari"
+                  }
+                ],
+                "kunci": "hati",
+                "petunjuk": "Gunting itu tajam.",
+                "alasan": "Gunting dipakai dengan hati-hati sambil duduk."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Karyamu sudah selesai. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "bersih",
+                    "label": "Membersihkan meja kerja"
+                  },
+                  {
+                    "id": "sampah",
+                    "label": "Meninggalkan sobekan kertas"
+                  },
+                  {
+                    "id": "pulang",
+                    "label": "Langsung pulang"
+                  }
+                ],
+                "kunci": "bersih",
+                "petunjuk": "Meja kerja harus bersih lagi.",
+                "alasan": "Tulis nama di belakang karya, lalu bersihkan meja kerja."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Pohon persahabatan dan pot bungaku",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Tugas kelompok",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Kelompok 1 membuat bagian apa?",
+                "pilihan": [
+                  {
+                    "id": "batang",
+                    "label": "Bidang kerja dan batang"
+                  },
+                  {
+                    "id": "daun",
+                    "label": "Daun dan judul karya"
+                  },
+                  {
+                    "id": "pot",
+                    "label": "Pot dan bunga"
+                  }
+                ],
+                "kunci": "batang",
+                "petunjuk": "Kelompok 2 membuat daun.",
+                "alasan": "Kelompok 1 membuat bidang kerja dan batang pohon."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang ditulis di daun Pohon Persahabatan?",
+                "pilihan": [
+                  {
+                    "id": "hewan",
+                    "label": "Nama hewan peliharaan"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga kertas warna"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Nama teman dan alasannya"
+                  }
+                ],
+                "kunci": "teman",
+                "petunjuk": "Daun itu tentang teman baikmu.",
+                "alasan": "Di daun ditulis nama teman baik dan alasan berteman."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Batang pohon",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Batang Pohon Persahabatan dibuat dari apa?",
+                "pilihan": [
+                  {
+                    "id": "kaleng",
+                    "label": "Kaleng bekas"
+                  },
+                  {
+                    "id": "koran",
+                    "label": "Koran bekas digulung"
+                  },
+                  {
+                    "id": "kayu",
+                    "label": "Kayu dari hutan"
+                  }
+                ],
+                "kunci": "koran",
+                "petunjuk": "Bahan bekas yang bisa digulung.",
+                "alasan": "Batang dibuat dari koran bekas yang digulung dan dilapisi."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Batang pohon diwarnai dengan cat warna apa?",
+                "pilihan": [
+                  {
+                    "id": "cokelat",
+                    "label": "Cokelat"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "ungu",
+                    "label": "Ungu"
+                  }
+                ],
+                "kunci": "cokelat",
+                "petunjuk": "Ingat warna batang pohon di taman.",
+                "alasan": "Batang pohon diwarnai cat cokelat."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Urutan karya kelompok dan pot",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat Pohon Persahabatan.",
+                "butir": [
+                  "Buat bidang kerja",
+                  "Tempel batang pohon",
+                  "Tempel judul karya",
+                  "Tempel daun dari teman",
+                  "Pajang di depan kelas"
+                ],
+                "petunjuk": "Bidang kerja dibuat paling awal.",
+                "alasan": "Bidang kerja dibuat, batang ditempel, judul ditempel, daun ditempel, lalu karya dipajang."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat Pot Bungaku.",
+                "butir": [
+                  "Gunting kertas kado",
+                  "Tempel pada pola pot",
+                  "Warnai bunganya",
+                  "Ceritakan cara menanam bunga"
+                ],
+                "petunjuk": "Kertas kado digunting dulu.",
+                "alasan": "Gunting kertas kado, tempel di pola pot, warnai bunga, lalu ceritakan."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Nilai dan bahan karya",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Bahan apa untuk menghias Pot Bungaku?",
+                "pilihan": [
+                  {
+                    "id": "pasir",
+                    "label": "Pasir basah"
+                  },
+                  {
+                    "id": "kado",
+                    "label": "Kertas kado bercorak"
+                  },
+                  {
+                    "id": "es",
+                    "label": "Es batu"
+                  }
+                ],
+                "kunci": "kado",
+                "petunjuk": "Bahan ini punya corak.",
+                "alasan": "Pot Bungaku dihias kertas kado bercorak atau kertas bekas berwarna."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang kita pelajari dari Pohon Persahabatan?",
+                "pilihan": [
+                  {
+                    "id": "lomba",
+                    "label": "Lomba paling cepat"
+                  },
+                  {
+                    "id": "kerja",
+                    "label": "Kerja sama dan berteman"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Bekerja sendiri saja"
+                  }
+                ],
+                "kunci": "kerja",
+                "petunjuk": "Karya ini dibuat bersama-sama.",
+                "alasan": "Pohon Persahabatan melatih kerja sama dan menghargai teman."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
