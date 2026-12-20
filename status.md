@@ -137,3 +137,4 @@ Status:
 | 2 | bahasa-indonesia | 1 | Mengenal Perasaan | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-01-mengenal-perasaan/ |
 | 2 | bahasa-indonesia | 2 | Menjaga Kesehatan | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-02-menjaga-kesehatan/ |
 | 2 | bahasa-indonesia | 3 | Berhati-hati di Mana Saja | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-03-berhati-hati-di-mana-saja/ |
+| 2 | bahasa-indonesia | 4 | Keluargaku Unik | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-04-keluargaku-unik/ |
