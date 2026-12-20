@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Seni Teater kelas 3
 
-Alat dari Seni Teater kelas 1 dan 2 yang dipakai ulang di kelas 3: `alat-kotak-undian`, `alat-panggung-teater`, `alat-wayang-kertas`, `alat-properti-bekas`, `alat-kartu-emoji` (kelas 1) dan `alat-kartu-kata-kunci` (kelas 2); lihat entri kelas 1 dan 2.
+Alat dari Seni Teater kelas 1 dan 2 yang dipakai ulang di kelas 3: `alat-kotak-undian`, `alat-panggung-teater`, `alat-wayang-kertas`, `alat-properti-bekas`, `alat-kartu-emoji` (semua dari kelas 1); lihat entri kelas 1.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
@@ -18,3 +18,4 @@ Alat dari Seni Teater kelas 1 dan 2 yang dipakai ulang di kelas 3: `alat-kotak-u
 | `alat-kartu-tokoh` | Templat kartu tokoh | Seni Teater kelas 3 | Kartu A5 dengan kotak gambar dan baris Nama Tokoh, Gerakan, Suara, Sifat Tokoh. Bisa diisi dengan memilih kata; juga dipakai untuk merancang tokoh cerita dan memeriksa karakter sebelum pentas. | teater-3-1, teater-3-2, teater-3-4 | BG hlm. 80-83, 123-125 |
 | `alat-papan-unsur-cerita` | Papan Tokoh-Latar-Alur | Seni Teater kelas 3 | Papan tiga kolom TOKOH, LATAR, ALUR. Anak menyeret kartu gambar atau kata dari cerita ke kolom yang tepat; kartu yang belum pas kembali dengan petunjuk. | teater-3-2 | BG hlm. 115-117 |
 | `alat-gunung-cerita` | Gunung Cerita | Seni Teater kelas 3 | Bagan gunung: Awal di kaki kiri, Tengah (masalah) di puncak, Akhir (penyelesaian) di kaki kanan. Kartu kejadian ditempel di bagiannya; dipakai juga untuk menyusun adegan pentas. | teater-3-2, teater-3-4 | BG hlm. 133-140 |
+| `alat-benda-jadi-properti` | Benda jadi apa saja | Seni Teater kelas 3 | Benda sehari-hari (penggaris, penghapus, sapu, kemoceng, botol, buku, potongan bambu, kotak makan) yang bisa berubah menjadi properti imajinasi (pedang, gawai, gitar, mikrofon, senter, kipas, teropong, kamera) saat diketuk. | teater-3-3, teater-3-4 | BG hlm. 176, 180-181 |
