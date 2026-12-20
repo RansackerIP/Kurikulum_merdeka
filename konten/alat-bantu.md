@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Bahasa Indonesia kelas 6
 
-Alat baru dari Bahasa Indonesia kelas 6. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-jurnal-membaca`, `alat-kamus-mini`.
+Alat baru dari Bahasa Indonesia kelas 6. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-emotikon-perasaan`, `alat-jurnal-membaca`, `alat-kamus-mini`, `alat-kartu-konotasi`, `alat-kartu-tokoh`, `alat-lemari-cerita-rakyat`, `alat-rak-sastra`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
