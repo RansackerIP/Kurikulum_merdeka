@@ -12,7 +12,7 @@ Halaman PDF: Buku Guru = halaman cetak + 14; Buku Siswa = halaman cetak + 16.
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Aku Dipanggil untuk Berkembang | `katolik-4-1` | `bab-01-aku-dipanggil-untuk-berkembang/` | 1-34 / 17-54 | Pribadi Peserta Didik | `katolik-3-1` | review-guru |
-| 2 | Allah Membimbing Umat Israel | `katolik-4-2` | – | 35-80 / 55-104 | Yesus Kristus | `katolik-3-2` (disimpulkan) | mentah |
+| 2 | Allah Membimbing Umat Israel | `katolik-4-2` | `bab-02-allah-membimbing-umat-israel/` | 35-80 / 55-104 | Yesus Kristus | `katolik-3-2` (disimpulkan) | review-guru |
 | 3 | Yesus Kristus Wujud Kehadiran Allah | `katolik-4-3` | – | 81-114 / 105-140 | Yesus Kristus | `katolik-4-2`, `katolik-3-3` (disimpulkan) | mentah |
 | 4 | Doa sebagai Tanggapan atas Kehadiran Allah | `katolik-4-4` | – | 115-156 / 141-184 | Gereja | `katolik-4-2`, `katolik-4-3` (disimpulkan) | mentah |
 | 5 | Menghayati Perintah Allah dalam Kehidupan Bersama | `katolik-4-5` | – | 157-194 / 185-227 | Masyarakat | `katolik-4-2` (disimpulkan) | mentah |
