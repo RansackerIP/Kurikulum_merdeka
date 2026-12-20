@@ -16,3 +16,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 5 | Kisah Hijrah Nabi Muhammad saw. ke Madinah | `islam-4-5` | `bab-05-kisah-hijrah-nabi-muhammad-saw-ke-madinah/` | 77-91 / 115-132 | `islam-3-10` | review-guru |
 | 6 | Mari Mengaji dan Mengkaji Q.S. At-Tīn dan Hadis tentang Silaturahmi | `islam-4-6` | `bab-06-mari-mengaji-dan-mengkaji-qs-at-tin/` | 97-116 / 140-165 | `islam-4-1` | review-guru |
 | 7 | Beriman Kepada Rasul-Rasul Allah | `islam-4-7` | `bab-07-beriman-kepada-rasul-rasul-allah/` | 119-127 / 170-184 | `islam-1-5` `islam-3-7` | review-guru |
+| 8 | Aku Anak Saleh | `islam-4-8` | `bab-08-aku-anak-saleh/` | 131-148 / 190-208 | `islam-3-3` `islam-4-7` | review-guru |
