@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-agama-hindu | 1 | Kitab Purana | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-hindu/bab-01-kitab-purana/ |
+| 3 | pendidikan-agama-hindu | 2 | Tri Murti | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-hindu/bab-02-tri-murti/ |
