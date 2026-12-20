@@ -138,3 +138,4 @@ Status:
 | 5 | pendidikan-agama-katolik | 2 | Tokoh-Tokoh Khusus Perjanjian Lama | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-katolik/bab-02-tokoh-tokoh-khusus-perjanjian-lama/ |
 | 5 | pendidikan-agama-katolik | 3 | Yesus Sang Mesias | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-katolik/bab-03-yesus-sang-mesias/ |
 | 5 | pendidikan-agama-katolik | 4 | Roh Kudus Membimbing Gereja | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-katolik/bab-04-roh-kudus-membimbing-gereja/ |
+| 5 | pendidikan-agama-katolik | 5 | Mewujudkan Iman di Tengah Masyarakat | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-katolik/bab-05-mewujudkan-iman-di-tengah-masyarakat/ |
