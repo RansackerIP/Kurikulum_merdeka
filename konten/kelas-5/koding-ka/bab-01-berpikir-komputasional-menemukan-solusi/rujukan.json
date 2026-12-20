@@ -1,0 +1,703 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "kka-5-1",
+  "fase": "C",
+  "elemen": [
+    "Berpikir Komputasional"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Koding dan Kecerdasan Artifisial untuk SD/MI Kelas V",
+      "penulis": "Cahaya Arifin, Fedora, Muhammad Muslim Machbub Sulthony",
+      "tahun": 2025,
+      "isbn": "978-634-00-2041-0 (jil.1 PDF)",
+      "file": "sumber/kelas-5/koding-ka/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Koding dan Kecerdasan Artifisial untuk SD/MI Kelas V",
+      "penulis": "Cahaya Arifin, Fedora, Muhammad Muslim Machbub Sulthony",
+      "tahun": 2025,
+      "isbn": "978-634-00-2037-3 (jil.1 PDF)",
+      "file": "sumber/kelas-5/koding-ka/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Memahami permasalahan sederhana dalam kehidupan sehari-hari, menerapkan pemecahan masalah secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol.",
+      "elemen": "Berpikir Komputasional",
+      "halaman": {
+        "bukuGuru": [
+          "8"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Menerapkan pemecahan masalah dalam kehidupan sehari-hari.",
+      "halaman": {
+        "bukuGuru": [
+          "22"
+        ]
+      }
+    },
+    {
+      "teks": "Memahami konsep berpikir komputasional.",
+      "halaman": {
+        "bukuGuru": [
+          "22"
+        ]
+      }
+    },
+    {
+      "teks": "Menuliskan urutan instruksi secara logis.",
+      "halaman": {
+        "bukuGuru": [
+          "22"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Memahami Masalah Sehari-hari",
+      "pembagian": "buku",
+      "materiId": [
+        "memahami-masalah",
+        "penyebab-utama"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "33-39"
+        ],
+        "bukuSiswa": [
+          "5-14"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Memecahkan Masalah secara Sistematis",
+      "pembagian": "buku",
+      "materiId": [
+        "berpikir-komputasional",
+        "dekomposisi",
+        "pengenalan-pola",
+        "abstraksi",
+        "algoritma"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "40-52"
+        ],
+        "bukuSiswa": [
+          "15-36"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Menuliskan Instruksi Logis dan Terstruktur",
+      "pembagian": "buku",
+      "materiId": [
+        "instruksi-pseudocode"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "53-58"
+        ],
+        "bukuSiswa": [
+          "37-46"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "64"
+        ],
+        "bukuSiswa": [
+          "8"
+        ]
+      },
+      "catatan": "Aktivitas 1 Permainan Klasifikasi Berganda (gambar 1, 2, 5 dengan E, B, D; kunci BG hlm. 64). Gambar masalah diganti kalimat.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "64"
+        ],
+        "bukuSiswa": [
+          "8"
+        ]
+      },
+      "catatan": "Aktivitas 1 (gambar 3, 4, 1 dengan A, C, E; kunci BG hlm. 64).",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "34"
+        ],
+        "bukuSiswa": [
+          "6-7"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "usulan",
+      "halaman": {
+        "bukuSiswa": [
+          "6"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "7"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "usulan",
+      "halaman": {
+        "bukuGuru": [
+          "37"
+        ],
+        "bukuSiswa": [
+          "11-12"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "12"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "11"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "28"
+        ],
+        "bukuSiswa": [
+          "4"
+        ]
+      },
+      "catatan": "Tantangan Awal; alternatif jawaban BG hlm. 28.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-e1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "12"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-e2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "7"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "47"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 2 (kunci b).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "47"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 5 (kunci b).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "47"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 3 (kunci c).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "47"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 1 (kunci b); pilihan a ditulis ulang tanpa kata 'salah'.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "24"
+        ]
+      },
+      "catatan": "Aktivitas 7 no. 3.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "24"
+        ]
+      },
+      "catatan": "Aktivitas 7 no. 4.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "24"
+        ]
+      },
+      "catatan": "Aktivitas 7 no. 2.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "24"
+        ]
+      },
+      "catatan": "Aktivitas 7 no. 5.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "26-27"
+        ]
+      },
+      "catatan": "Aktivitas 8 no. 1 (kunci c).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "65"
+        ],
+        "bukuSiswa": [
+          "27"
+        ]
+      },
+      "catatan": "Aktivitas 8 no. 2 (kunci b).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "66"
+        ],
+        "bukuSiswa": [
+          "27"
+        ]
+      },
+      "catatan": "Aktivitas 8 no. 3 (kunci a).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "47"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 4 (kunci b).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "18"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "18"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "25"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "43"
+        ],
+        "bukuSiswa": [
+          "20-21"
+        ]
+      },
+      "catatan": "Aktivitas 6 jalur benar.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "29"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "29"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "67"
+        ],
+        "bukuSiswa": [
+          "38"
+        ]
+      },
+      "catatan": "Aktivitas 12 no. 2.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "46"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "38"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "41-42"
+        ]
+      },
+      "catatan": "Aktivitas 13; 8 langkah buku diringkas jadi 6 karena batas butir.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "67"
+        ],
+        "bukuSiswa": [
+          "38"
+        ]
+      },
+      "catatan": "Aktivitas 12 no. 3, kunci BG.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "39"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b4",
+      "asal": "buku",
+      "halaman": {
+        "bukuSiswa": [
+          "42"
+        ]
+      },
+      "catatan": "Contoh Aktivitas 14.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "usulan",
+      "halaman": {
+        "bukuSiswa": [
+          "43"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "usulan",
+      "halaman": {
+        "bukuSiswa": [
+          "43"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "usulan",
+      "halaman": {
+        "bukuSiswa": [
+          "40"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "usulan",
+      "halaman": {
+        "bukuSiswa": [
+          "45"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "66"
+        ],
+        "bukuSiswa": [
+          "31"
+        ]
+      },
+      "catatan": "Aktivitas 9 no. 3.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "48"
+        ]
+      },
+      "catatan": "Uji Kompetensi B no. 7 (Salah).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ],
+        "bukuSiswa": [
+          "48"
+        ]
+      },
+      "catatan": "Uji Kompetensi B no. 9 (Benar).",
+      "subbab": "C"
+    }
+  ],
+  "alatBantu": [
+    "alat-kartu-perintah",
+    "alat-rantai-mengapa",
+    "alat-deret-pola"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-C dari buku. A dipecah 2 bagian, B 5 bagian (pengantar dan empat langkah berpikir komputasional), C 1 bagian. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari aktivitas buku (Rantai 5 Mengapa, Peta Labirin, Jadi Robot, Koki Master, Misi Rahasia Koka)."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian ada di daftar soal. Soal benar/salah buku ditulis sebagai pilihan Tepat/Tidak tepat agar tidak memakai kata 'salah'."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diturunkan dari Tindak Lanjut (pengayaan dan remedial) BG hlm. 69-70 dan kemitraan orang tua BG hlm. 26."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi buku. Kesalahan umum diambil dari saran Koka BS hlm. 35-36 dan Uji Kompetensi B."
+    }
+  ],
+  "catatanReview": [
+    "Elemen dari Tabel 3 BG hlm. 9: TP 1-3 bab ini masuk elemen Berpikir Komputasional. CP ditulis persis Tabel 2 BG hlm. 8.",
+    "Buku Guru tidak menulis prasyarat bab; prasyaratBab dikosongkan karena ini bab pertama mapel baru (KKA mulai kelas 5).",
+    "Aktivitas 10 Simbol Rahasia (koordinat) tidak dijadikan soal karena kunci BG hlm. 66 hanya berisi koordinat tanpa nama simbol; perlu gambar peta asli.",
+    "Aktivitas 15 Algoritma Si Kucing tidak punya kunci di BG; tidak dijadikan soal agar tidak menebak jalur di gambar.",
+    "Kunci BG memberi judul 'Aktivitas 10' pada Bantu Pepi Selesaikan Masalah (hlm. 67), padahal di BS itu Aktivitas 11. Rubrik formatif dan sumatif hanya lewat tautan buku.kemdikbud.go.id (domain sudah mati).",
+    "Tantangan Zona 3: BS menulis 'Majalah tahun 1999', kunci BG hlm. 63 menulis 'Majalah tahun 2000'. Tidak dipakai di soal.",
+    "Kunci Aktivitas 1 (BG hlm. 64) memasangkan gambar 1-5 dengan E, B, A, C, D; dicek dengan gambar BS hlm. 8 dan cocok. Di app gambar masalah diganti kalimat.",
+    "Kata 'gagal' dan 'salah' di buku (jalur salah, Benar atau Salah) tidak dipakai di teks anak; diganti 'Tidak tepat' sesuai aturan Standar Clevora.",
+    "Aktivitas 13 punya 8 langkah; varian urutkan hanya boleh 6 butir, jadi langkah 'ambil sendok kecil' dan 'belah roti lapis' dilebur. Mohon dicek apakah ringkasan ini masih sesuai."
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-4-3",
+    "kelas": 4,
+    "mapel": "big",
+    "nomor": 3,
+    "judul": "My living room is beside the kitchen",
+    "konsep": "nama ruangan di rumah, letaknya dengan beside, behind, in front of, between (Where is the kitchen?), dan keadaannya dengan clean, dirty, tidy, big, large, empty (How is the room?)",
+    "tujuan": [
+      "Pada pembelajaran unit 3 siswa mampu mengidentifikasi preposisi dalam konteks ruangan-ruangan yang ada di dalam rumah dan dapat membuat kalimat dengan menggunakan preposisi.",
+      "Children are able to identify prepositions.",
+      "Children are able to describe the rooms.",
+      "Children are able to produce sentences using prepositions."
+    ],
+    "sumber": "My Next Words Grade 4, Teacher's Book (2021) hlm. 11-16; Student's Book (2021) hlm. 21-33",
+    "catatan": "Unit 3 buku My Next Words Grade 4. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "living room",
+      "arti": "Ruang keluarga."
+    },
+    {
+      "kata": "dining room",
+      "arti": "Ruang makan."
+    },
+    {
+      "kata": "bathroom",
+      "arti": "Kamar mandi."
+    },
+    {
+      "kata": "garage",
+      "arti": "Garasi."
+    },
+    {
+      "kata": "Where is the kitchen?",
+      "arti": "Di mana dapurnya?"
+    },
+    {
+      "kata": "How is the room?",
+      "arti": "Bagaimana keadaan ruangannya?"
+    },
+    {
+      "kata": "tidy",
+      "arti": "Rapi."
+    },
+    {
+      "kata": "empty",
+      "arti": "Kosong."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bedroom-bathroom",
+      "anggapan": "Bedroom dan bathroom sama.",
+      "pelurusan": "Bedroom kamar tidur. Bathroom kamar mandi."
+    },
+    {
+      "id": "between-satu",
+      "anggapan": "Between cukup dengan satu ruangan.",
+      "pelurusan": "Between perlu dua ruangan: between the bathroom and the kitchen."
+    },
+    {
+      "id": "where-how",
+      "anggapan": "Where is dan How is menanyakan hal yang sama.",
+      "pelurusan": "Where is menanyakan letak. How is menanyakan keadaan: clean, dirty, big."
+    }
+  ],
+  "materi": [
+    {
+      "id": "nama-ruangan",
+      "judul": "Ruangan di rumah",
+      "penjelasan": [
+        "Ayo kenali ruangan di rumah.",
+        "Garage: tempat motor atau mobil.",
+        "Living room: tempat keluarga berkumpul.",
+        "Bedroom: tempat tidur.",
+        "Bathroom: tempat mandi.",
+        "Dining room: tempat makan.",
+        "Kitchen: tempat memasak."
+      ],
+      "contoh": [
+        "garage",
+        "living room",
+        "kitchen"
+      ],
+      "ideInteraksi": "Anak mengetuk ruangan di gambar rumah. Namanya dibacakan, lalu anak mencarinya di kotak huruf.",
+      "gambar": [
+        "Enam gambar ruangan: garasi dengan motor, ruang keluarga, kamar tidur, kamar mandi, ruang makan, dapur."
+      ]
+    },
+    {
+      "id": "letak-ruangan",
+      "judul": "Where is the kitchen?",
+      "penjelasan": [
+        "Lihat denah rumah.",
+        "Where is the dining room?",
+        "It is between the bathroom and the kitchen.",
+        "The living room is in front of the dining room.",
+        "The bathroom is behind bedroom 2.",
+        "Beside artinya di samping. Behind artinya di belakang."
+      ],
+      "contoh": [
+        "Where is the dining room?",
+        "It is between the bathroom and the kitchen."
+      ],
+      "ideInteraksi": "Kak Tata bertanya letak ruangan. Ruangan itu berkedip di denah, lalu anak memilih kata letaknya.",
+      "gambar": [
+        "Denah rumah: baris belakang bathroom, dining room, kitchen; baris tengah bedroom 2 (kiri), living room (tengah), bedroom 1 (kanan); halaman di depan."
+      ]
+    },
+    {
+      "id": "cerita-rumah-kosong",
+      "judul": "Rumah kosong",
+      "penjelasan": [
+        "Made dan keluarga pergi ke rumah kakek dan nenek di desa.",
+        "Di jalan, hujan turun sangat deras.",
+        "Mereka berhenti di rumah kosong.",
+        "Made membuka pintu. Ada tikus dan kecoak!",
+        "There are 2 mice on the plate.",
+        "There are two mice under the table."
+      ],
+      "contoh": [
+        "There are 2 mice on the plate.",
+        "There are two mice under the table."
+      ],
+      "ideInteraksi": "Anak mengetuk tikus dan kecoak di gambar ruang tamu. Kalimat letaknya muncul dan dibacakan.",
+      "gambar": [
+        "Ruang tamu kotor: tikus di piring dan di bawah meja, kecoak di sofa."
+      ]
+    },
+    {
+      "id": "keadaan-ruangan",
+      "judul": "How is the room?",
+      "penjelasan": [
+        "How is the room? Bagaimana keadaannya?",
+        "Clean artinya bersih. Dirty artinya kotor.",
+        "Tidy artinya rapi.",
+        "Big dan large artinya besar atau luas.",
+        "Empty artinya kosong.",
+        "The bathroom is clean. The garage is empty."
+      ],
+      "contoh": [
+        "The bathroom is clean.",
+        "The bedroom is dirty.",
+        "The garage is empty."
+      ],
+      "ideInteraksi": "Anak menggeser tombol bersih-kotor. Ruangan berubah, lalu kalimat keadaannya dibacakan.",
+      "gambar": [
+        "Kamar mandi bersih dan kamar mandi kotor berdampingan."
+      ]
+    },
+    {
+      "id": "tanya-keadaan",
+      "judul": "Bertanya keadaan ruangan",
+      "penjelasan": [
+        "Ambil kartu ruangan.",
+        "Tanya teman: How is the living room?",
+        "Teman menjawab: It is large and clean.",
+        "Tulis nama teman, ruangan, dan keadaannya di tabel."
+      ],
+      "contoh": [
+        "How is the kitchen?",
+        "The kitchen is dirty.",
+        "It is large and clean."
+      ],
+      "ideInteraksi": "Dua tokoh saling menunjukkan kartu. Anak memilih jawaban yang cocok dengan gambar di kartu."
+    }
+  ],
+  "ideGame": "Detektif rumah: Kak Tata menyebut petunjuk (It is beside the kitchen. It is clean.). Anak mengetuk ruangan yang cocok di denah rumah.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak berkeliling rumah dan menyebut nama ruangan serta keadaannya: The kitchen is clean.",
+      "belum-konsisten": "Tanyakan letak ruangan di rumah: Where is the bathroom? Bantu anak menjawab beside atau behind.",
+      "perlu-didampingi": "Tempel label nama ruangan di pintu rumah. Baca bersama setiap hari."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Nama ruangan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama ruangan dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ruangan apa ini?",
+                "gambar": "Garasi berisi sepeda motor.",
+                "pilihan": [
+                  {
+                    "id": "garage",
+                    "label": "garage"
+                  },
+                  {
+                    "id": "kitchen",
+                    "label": "kitchen"
+                  },
+                  {
+                    "id": "bedroom",
+                    "label": "bedroom"
+                  }
+                ],
+                "kunci": "garage",
+                "petunjuk": "Lihat motor di dalamnya.",
+                "alasan": "Tempat motor adalah garasi. Garage."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ruangan apa ini?",
+                "gambar": "Ruang makan: meja makan penuh hidangan dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "living-room",
+                    "label": "living room"
+                  },
+                  {
+                    "id": "dining-room",
+                    "label": "dining room"
+                  },
+                  {
+                    "id": "bathroom",
+                    "label": "bathroom"
+                  }
+                ],
+                "kunci": "dining-room",
+                "petunjuk": "Lihat meja makan dan kursinya.",
+                "alasan": "Tempat makan adalah ruang makan. Dining room."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ruangan apa ini?",
+                "gambar": "Kamar mandi dengan bak mandi bertegel biru.",
+                "pilihan": [
+                  {
+                    "id": "bedroom",
+                    "label": "bedroom"
+                  },
+                  {
+                    "id": "garage",
+                    "label": "garage"
+                  },
+                  {
+                    "id": "bathroom",
+                    "label": "bathroom"
+                  }
+                ],
+                "kunci": "bathroom",
+                "petunjuk": "Lihat bak mandi dan sabun.",
+                "alasan": "Tempat mandi adalah kamar mandi. Bathroom."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Ruangan dan artinya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ruangan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "kitchen",
+                    "kanan": "dapur"
+                  },
+                  {
+                    "kiri": "bedroom",
+                    "kanan": "kamar tidur"
+                  },
+                  {
+                    "kiri": "living room",
+                    "kanan": "ruang keluarga"
+                  }
+                ],
+                "petunjuk": "Ingat gambar di Look and Say.",
+                "alasan": "Kitchen dapur, bedroom kamar tidur, living room ruang keluarga."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ruangan dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "bathroom",
+                    "kanan": "kamar mandi"
+                  },
+                  {
+                    "kiri": "garage",
+                    "kanan": "garasi"
+                  },
+                  {
+                    "kiri": "dining room",
+                    "kanan": "ruang makan"
+                  }
+                ],
+                "petunjuk": "Dining artinya makan.",
+                "alasan": "Bathroom kamar mandi, garage garasi, dining room ruang makan."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ruangan dengan gambarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Kamar tidur dengan kasur",
+                    "kanan": "bedroom"
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Dapur dengan kompor",
+                    "kanan": "kitchen"
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Garasi dengan motor",
+                    "kanan": "garage"
+                  }
+                ],
+                "petunjuk": "Lihat benda di tiap gambar.",
+                "alasan": "Kasur di bedroom, kompor di kitchen, motor di garage."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mencari nama ruangan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tersembunyi?",
+                "kutipan": "K I T C H E N H A R",
+                "pilihan": [
+                  {
+                    "id": "kitchen",
+                    "label": "KITCHEN"
+                  },
+                  {
+                    "id": "chicken",
+                    "label": "CHICKEN"
+                  },
+                  {
+                    "id": "kitten",
+                    "label": "KITTEN"
+                  }
+                ],
+                "kunci": "kitchen",
+                "petunjuk": "Baca huruf dari kiri ke kanan.",
+                "alasan": "Huruf K-I-T-C-H-E-N membentuk kitchen, dapur."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tersembunyi?",
+                "kutipan": "K B A T H R O O M Q",
+                "pilihan": [
+                  {
+                    "id": "bedroom",
+                    "label": "BEDROOM"
+                  },
+                  {
+                    "id": "bathroom",
+                    "label": "BATHROOM"
+                  },
+                  {
+                    "id": "ballroom",
+                    "label": "BALLROOM"
+                  }
+                ],
+                "kunci": "bathroom",
+                "petunjuk": "Lihat huruf sesudah K.",
+                "alasan": "Huruf B-A-T-H-R-O-O-M membentuk bathroom, kamar mandi."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tersembunyi?",
+                "kutipan": "B E D R O O M G O E",
+                "pilihan": [
+                  {
+                    "id": "bathroom",
+                    "label": "BATHROOM"
+                  },
+                  {
+                    "id": "bedtime",
+                    "label": "BEDTIME"
+                  },
+                  {
+                    "id": "bedroom",
+                    "label": "BEDROOM"
+                  }
+                ],
+                "kunci": "bedroom",
+                "petunjuk": "Mulai dari huruf B.",
+                "alasan": "Huruf B-E-D-R-O-O-M membentuk bedroom, kamar tidur."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Letak ruangan",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Letak ruangan di denah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Kata apa yang tepat?",
+                "kutipan": "The dining room is ___ the bathroom and the kitchen.",
+                "gambar": "Denah rumah: baris belakang bathroom, dining room, kitchen; baris tengah bedroom 2 (kiri), living room (tengah), bedroom 1 (kanan); halaman di depan.",
+                "pilihan": [
+                  {
+                    "id": "between",
+                    "label": "between"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  }
+                ],
+                "kunci": "between",
+                "petunjuk": "Dining room diapit dua ruangan.",
+                "alasan": "Dining room ada di antara bathroom dan kitchen. Between."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Kata apa yang tepat?",
+                "kutipan": "The living room is ___ the dining room.",
+                "gambar": "Denah rumah: baris belakang bathroom, dining room, kitchen; baris tengah bedroom 2 (kiri), living room (tengah), bedroom 1 (kanan); halaman di depan.",
+                "pilihan": [
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  },
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  },
+                  {
+                    "id": "between",
+                    "label": "between"
+                  }
+                ],
+                "kunci": "in-front-of",
+                "petunjuk": "Living room ada di dekat halaman.",
+                "alasan": "Living room ada di depan dining room. In front of."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Lihat denah. Kata apa yang tepat?",
+                "kutipan": "The bathroom is ___ bedroom 2.",
+                "gambar": "Denah rumah: baris belakang bathroom, dining room, kitchen; baris tengah bedroom 2 (kiri), living room (tengah), bedroom 1 (kanan); halaman di depan.",
+                "pilihan": [
+                  {
+                    "id": "in-front-of",
+                    "label": "in front of"
+                  },
+                  {
+                    "id": "between",
+                    "label": "between"
+                  },
+                  {
+                    "id": "behind",
+                    "label": "behind"
+                  }
+                ],
+                "kunci": "behind",
+                "petunjuk": "Bathroom ada di baris paling belakang.",
+                "alasan": "Bathroom ada di belakang bedroom 2. Behind."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Arti kata letak",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata letak dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "beside",
+                    "kanan": "di samping"
+                  },
+                  {
+                    "kiri": "behind",
+                    "kanan": "di belakang"
+                  },
+                  {
+                    "kiri": "in front of",
+                    "kanan": "di depan"
+                  }
+                ],
+                "petunjuk": "Ingat pelajaran kelas 3.",
+                "alasan": "Beside di samping, behind di belakang, in front of di depan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata letak dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "between",
+                    "kanan": "di antara"
+                  },
+                  {
+                    "kiri": "under",
+                    "kanan": "di bawah"
+                  },
+                  {
+                    "kiri": "on",
+                    "kanan": "di atas"
+                  }
+                ],
+                "petunjuk": "Between perlu dua benda.",
+                "alasan": "Between di antara, under di bawah, on di atas."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata letak dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "in",
+                    "kanan": "di dalam"
+                  },
+                  {
+                    "kiri": "beside",
+                    "kanan": "di samping"
+                  },
+                  {
+                    "kiri": "behind",
+                    "kanan": "di belakang"
+                  }
+                ],
+                "petunjuk": "In dipakai untuk benda di dalam.",
+                "alasan": "In di dalam, beside di samping, behind di belakang."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Tikus di rumah kosong",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Di mana tikusnya?",
+                "gambar": "Dua tikus di atas piring di meja ruang tamu.",
+                "pilihan": [
+                  {
+                    "id": "on-the-plate",
+                    "label": "on the plate"
+                  },
+                  {
+                    "id": "under-the-sofa",
+                    "label": "under the sofa"
+                  },
+                  {
+                    "id": "in-the-box",
+                    "label": "in the box"
+                  }
+                ],
+                "kunci": "on-the-plate",
+                "petunjuk": "Lihat piring di atas meja.",
+                "alasan": "Dua tikus ada di atas piring. There are 2 mice on the plate."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Di mana tikusnya?",
+                "gambar": "Dua tikus di lantai di bawah meja ruang tamu.",
+                "pilihan": [
+                  {
+                    "id": "on-the-plate",
+                    "label": "on the plate"
+                  },
+                  {
+                    "id": "under-the-table",
+                    "label": "under the table"
+                  },
+                  {
+                    "id": "on-the-sofa",
+                    "label": "on the sofa"
+                  }
+                ],
+                "kunci": "under-the-table",
+                "petunjuk": "Lihat lantai di bawah meja.",
+                "alasan": "Dua tikus ada di bawah meja. There are two mice under the table."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa keluarga Made berhenti di rumah kosong?",
+                "cerita": "Made and his family go to their grandparent's house by car. The rain falls very hard. They stop in an empty house.",
+                "pilihan": [
+                  {
+                    "id": "mobilnya-mogok",
+                    "label": "Mobilnya mogok."
+                  },
+                  {
+                    "id": "mereka-lapar",
+                    "label": "Mereka lapar."
+                  },
+                  {
+                    "id": "hujan-turun-sangat-deras",
+                    "label": "Hujan turun sangat deras."
+                  }
+                ],
+                "kunci": "hujan-turun-sangat-deras",
+                "petunjuk": "Baca lagi cerita perjalanan Made.",
+                "alasan": "The rain falls very hard. Hujan deras, jadi mereka berteduh."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Keadaan ruangan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Keadaan ruangan dari gambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana keadaannya?",
+                "kutipan": "The bathroom is ...",
+                "gambar": "Kamar mandi bersih dan mengilap.",
+                "pilihan": [
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "empty",
+                    "label": "empty"
+                  }
+                ],
+                "kunci": "clean",
+                "petunjuk": "Lihat lantainya. Adakah sampah?",
+                "alasan": "Lantainya bersih. The bathroom is clean."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana keadaannya?",
+                "kutipan": "The bedroom is ...",
+                "gambar": "Kamar tidur berantakan: bantal di lantai, sampah berserakan.",
+                "pilihan": [
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "tidy",
+                    "label": "tidy"
+                  }
+                ],
+                "kunci": "dirty",
+                "petunjuk": "Lihat bantal dan sampah di lantai.",
+                "alasan": "Barang berserakan. The bedroom is dirty."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana keadaannya?",
+                "kutipan": "The garage is ...",
+                "gambar": "Garasi kosong, hanya rak dinding.",
+                "pilihan": [
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "large",
+                    "label": "large"
+                  },
+                  {
+                    "id": "empty",
+                    "label": "empty"
+                  }
+                ],
+                "kunci": "empty",
+                "petunjuk": "Adakah barang di dalamnya?",
+                "alasan": "Tidak ada motor atau mobil. The garage is empty."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kata keadaan dan artinya",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "clean",
+                    "kanan": "bersih"
+                  },
+                  {
+                    "kiri": "dirty",
+                    "kanan": "kotor"
+                  },
+                  {
+                    "kiri": "tidy",
+                    "kanan": "rapi"
+                  }
+                ],
+                "petunjuk": "Ingat gambar kamar di Look and Say.",
+                "alasan": "Clean bersih, dirty kotor, tidy rapi."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "empty",
+                    "kanan": "kosong"
+                  },
+                  {
+                    "kiri": "large",
+                    "kanan": "luas"
+                  },
+                  {
+                    "kiri": "dirty",
+                    "kanan": "kotor"
+                  }
+                ],
+                "petunjuk": "Empty dipakai untuk garasi.",
+                "alasan": "Empty kosong, large luas, dirty kotor."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan gambarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "The living room is dirty.",
+                    "kanan": "ada tikus dan sampah"
+                  },
+                  {
+                    "kiri": "The bathroom is clean.",
+                    "kanan": "lantai mengilap"
+                  },
+                  {
+                    "kiri": "The bedroom is tidy.",
+                    "kanan": "kasur dan meja rapi"
+                  }
+                ],
+                "petunjuk": "Bayangkan tiap ruangan.",
+                "alasan": "Ruang kotor ada tikus, kamar mandi bersih mengilap, kamar rapi tertata."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bertanya dan menjawab keadaan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi jawaban.",
+                "butir": [
+                  "It",
+                  "is",
+                  "large",
+                  "and clean."
+                ],
+                "petunjuk": "Mulai dari It is.",
+                "alasan": "How is the living room? It is large and clean. Luas dan bersih."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How",
+                  "is",
+                  "the kitchen?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan How.",
+                "alasan": "How is the kitchen? Bagaimana keadaan dapur?"
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The kitchen",
+                  "is",
+                  "dirty."
+                ],
+                "petunjuk": "Mulai dari nama ruangan.",
+                "alasan": "The kitchen is dirty. Dapurnya kotor."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ruangan rumah: garage, living room, bedroom, bathroom, dining room, kitchen.",
+    "Where is the dining room? It is between the bathroom and the kitchen.",
+    "How is the bathroom? It is clean.",
+    "Keadaan ruangan: clean, dirty, tidy, big, large, empty."
+  ]
+}

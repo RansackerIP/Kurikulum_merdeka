@@ -1,0 +1,1302 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "tari-4-1",
+    "kelas": 4,
+    "mapel": "tari",
+    "nomor": 1,
+    "judul": "Mengenal Gerak dan Makna pada Permainan Tradisional Egrang",
+    "konsep": "gerak, keseimbangan, arah hadap, lintasan, ritme, dan makna dalam permainan tradisional egrang yang dirangkai menjadi tari kelompok",
+    "tujuan": [
+      "Peserta didik mengamati (C1) bentuk penyajian tari",
+      "Peserta didik mengidentifikasi (C2) latar belakang sebuah penyajian tari",
+      "Peserta didik mengenal (C1) bentuk level gerak, perubahan arah hadap, dan desain lantai",
+      "Peserta didik mengekplorasi unsur utama tari sesuai level gerak, perubahan arah hadap, dan desain lantai",
+      "Peserta didik mengingat kembali (C1) unsur utama tari sesuai level gerak, perubahan arah hadap, dan desain lantai",
+      "Peserta didik menjelaskan (C2) bentuk level gerak, perubahan arah hadap dan desain lantai",
+      "Peserta didik mampu menyimpulkan (C2) hasil pencapaian dirinya di dalam proses pembelajaran tari",
+      "Peserta didik mampu meragakan gerak tari sesuai level dan arah hadap secara individu",
+      "Peserta didik mampu mempresentasikan karya tari kelompok sesuai dengan desain lantai",
+      "Peserta didik mampu mengembangkan kemampuan bekerja sama dan saling menghargai demi tercapainya tujuan bersama",
+      "Peserta didik mampu secara mandiri membuat bentuk gerak dengan unsur utama tari, level, dan perubahan arah hadap",
+      "Peserta didik mengembangkan gerak dengan unsur utama tari, level, dan perubahan arah hadap",
+      "Peserta didik merangkai gerak berdasarkan unsur utama tari, level, dan perubahan arah hadap",
+      "Peserta didik menunjukkan antusiasme dalam proses pembelajaran sehingga tumbuh rasa ingin tahu",
+      "Peserta didik mampu menyelesaikan aktivitas pembelajaran tari"
+    ],
+    "sumber": "Panduan Guru Seni Tari untuk SD/MI Kelas IV, Edisi Revisi 2023, hlm. 13-88 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; soal disusun dari soal sumatif (hlm. 75-77), LKPD (hlm. 85-87), dan materi Buku Guru. Subbab A-H = Kegiatan Pembelajaran 1-8 (usulan). Istilah 'level' di app ditulis 'tinggi rendah tubuh' atau 'posisi tinggi, sedang, rendah'. Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "egrang",
+      "arti": "Permainan tradisional berjalan di atas dua batang bambu yang berpijakan."
+    },
+    {
+      "kata": "keseimbangan",
+      "arti": "Kemampuan menjaga tubuh agar tetap berdiri dan tidak jatuh."
+    },
+    {
+      "kata": "tinggi rendah tubuh",
+      "arti": "Posisi tubuh penari: tinggi (berjinjit), sedang (berdiri), atau rendah (jongkok)."
+    },
+    {
+      "kata": "arah hadap",
+      "arti": "Ke mana tubuh penari menghadap, misalnya ke depan atau ke samping."
+    },
+    {
+      "kata": "lintasan",
+      "arti": "Garis jejak langkah saat bergerak, misalnya lurus atau berbelok."
+    },
+    {
+      "kata": "ketukan",
+      "arti": "Tanda bunyi dalam hitungan, misalnya 1/4, 1/8, atau 0 untuk diam."
+    },
+    {
+      "kata": "tempo",
+      "arti": "Cepat atau lambatnya gerak dan bunyi."
+    },
+    {
+      "kata": "gerak bermakna",
+      "arti": "Gerak yang punya arti, misalnya mengangguk tanda setuju."
+    },
+    {
+      "kata": "properti",
+      "arti": "Benda yang dipakai penari untuk mendukung tarian, misalnya egrang."
+    },
+    {
+      "kata": "sportivitas",
+      "arti": "Sikap jujur saat bermain dan mau menerima kekalahan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "menari-harus-pandai",
+      "anggapan": "Hanya anak yang pandai menari yang bisa membuat tari.",
+      "pelurusan": "Setiap orang bisa bergerak. Gerak bermain egrang pun bisa diolah menjadi tari."
+    },
+    {
+      "id": "egrang-hanya-mainan",
+      "anggapan": "Egrang hanya mainan dan tidak ada hubungannya dengan tari.",
+      "pelurusan": "Gerak, lintasan, dan nilai egrang bisa menjadi bahan tari kelompok."
+    },
+    {
+      "id": "semua-gerak-bermakna",
+      "anggapan": "Semua gerak tari pasti punya makna.",
+      "pelurusan": "Ada gerak murni untuk keindahan, ada gerak bermakna, ada gerak berpindah tempat."
+    },
+    {
+      "id": "kalah-boleh-marah",
+      "anggapan": "Kalau kalah lomba, boleh marah.",
+      "pelurusan": "Pemain yang sportif menerima kekalahan dan memberi selamat."
+    }
+  ],
+  "materi": [
+    {
+      "id": "egrang-permainan-tradisional",
+      "judul": "Mengenal permainan egrang",
+      "penjelasan": [
+        "Egrang adalah permainan tradisional dari bambu panjang.",
+        "Pemain berdiri di pijakan bambu, lalu berjalan tinggi di atas tanah.",
+        "Egrang ada di banyak daerah di Indonesia, juga di beberapa negara.",
+        "Namanya berbeda-beda, misalnya tilako di Sulawesi Tengah dan batungkau di Kalimantan Selatan.",
+        "Kata egrang diperkirakan berasal dari bahasa Lampung.",
+        "Dulu, tukang pos mengantar surat dengan egrang."
+      ],
+      "contoh": [
+        "Lomba egrang saat perayaan 17 Agustus.",
+        "Pemain egrang berjalan bersama ondel-ondel di karnaval Betawi."
+      ],
+      "ideInteraksi": "Peta Indonesia muncul. Anak mengetuk daerah, lalu nama egrang di daerah itu muncul. Kak Tata meniti tongkat untuk mengajak berlatih seimbang.",
+      "gambar": [
+        "Anak bermain egrang bambu di halaman (acuan Gambar 1.34-1.35).",
+        "Peta Indonesia dengan label nama egrang di tiap daerah."
+      ]
+    },
+    {
+      "id": "keseimbangan-tinggi-sedang",
+      "judul": "Keseimbangan dan tinggi rendah tubuh",
+      "penjelasan": [
+        "Modal utama pemain egrang adalah keseimbangan tubuh.",
+        "Berdiri tegak dengan dua kaki adalah posisi sedang.",
+        "Berdiri dengan berjinjit adalah posisi tinggi.",
+        "Saat berdiri satu kaki, berat tubuh ada di kaki itu.",
+        "Saat melangkah, berat tubuh pindah dari kaki belakang ke kaki depan.",
+        "Berjinjit lebih sulit karena tumpuan kaki lebih sempit."
+      ],
+      "contoh": [
+        "Berdiri satu kaki di kaki kiri, lalu pindah ke kaki kanan.",
+        "Berjalan berjinjit seperti melangkah di atas egrang."
+      ],
+      "ideInteraksi": "Tokoh berdiri di tengah layar. Anak memilih dua kaki, satu kaki, atau berjinjit. Lingkaran berat tubuh muncul di kaki yang menumpu.",
+      "gambar": [
+        "Anak berdiri tegak dua kaki, berdiri satu kaki, dan melangkah (acuan Gambar 1.5-1.8)."
+      ]
+    },
+    {
+      "id": "arah-hadap-lintasan",
+      "judul": "Arah hadap dan lintasan",
+      "penjelasan": [
+        "Egrang punya tempat pegangan tangan dan pijakan kaki.",
+        "Arah pijakan menunjukkan ke mana tubuh menghadap.",
+        "Pemain egrang bisa melangkah maju, mundur, ke kanan, dan ke kiri.",
+        "Garis jejak langkah di lantai disebut lintasan.",
+        "Lintasan bisa lurus, berbelok, atau berputar."
+      ],
+      "contoh": [
+        "Berjalan lurus dari garis mulai ke garis akhir.",
+        "Berbelok mengelilingi pohon di halaman sekolah."
+      ],
+      "ideInteraksi": "Jejak pijakan egrang muncul di lantai. Anak menyeret tokoh mengikuti jejak lurus atau berbelok, lalu memilih arah hadapnya.",
+      "gambar": [
+        "Egrang dengan tanda tumpuan tangan dan tumpuan kaki (acuan Gambar 1.10).",
+        "Jejak pijakan egrang membentuk lintasan lurus dan berbelok (acuan Gambar 1.12-1.14)."
+      ]
+    },
+    {
+      "id": "nilai-egrang",
+      "judul": "Nilai dalam permainan egrang",
+      "penjelasan": [
+        "Bermain egrang mengajarkan banyak nilai baik.",
+        "Sportivitas: tidak curang dan mau menerima kekalahan dengan lapang dada.",
+        "Keberanian: berani mencoba naik egrang.",
+        "Keuletan: terus berlatih menjaga keseimbangan walau sulit.",
+        "Saat menang, kita tetap rendah hati dan tidak sombong."
+      ],
+      "contoh": [
+        "Kalah lomba egrang, tetapi tetap memberi selamat kepada pemenang.",
+        "Jatuh saat belajar, lalu mencoba lagi pelan-pelan."
+      ],
+      "ideInteraksi": "Tiga kartu nilai muncul: sportivitas, keberanian, keuletan. Anak menyeret cerita pendek ke kartu nilai yang cocok.",
+      "gambar": [
+        "Anak-anak bersalaman setelah lomba egrang."
+      ]
+    },
+    {
+      "id": "bahan-properti-kostum",
+      "judul": "Bahan egrang, properti, dan kostum",
+      "penjelasan": [
+        "Egrang biasanya dibuat dari bambu apus atau bambu wulung.",
+        "Bambu jenis lain lebih mudah patah, jadi jarang dipakai.",
+        "Panjang bambu egrang sekitar dua setengah sampai tiga meter.",
+        "Pijakan kaki dipasang sekitar 50 sentimeter dari bawah.",
+        "Properti dan kostum tari dipilih sesuai tema, bentuk, dan warna.",
+        "Jika tidak ada egrang, tongkat pramuka bisa menjadi properti pengganti."
+      ],
+      "contoh": [
+        "Kostum merah untuk tari yang penuh semangat.",
+        "Tongkat pramuka dipegang seperti egrang saat menari."
+      ],
+      "ideInteraksi": "Anak merakit egrang di layar: memilih bambu, mengukur panjangnya, lalu memasang pijakan. Setelah itu anak memilih warna kostum untuk tari.",
+      "gambar": [
+        "Pijakan kaki dari potongan bambu (acuan Gambar 1.17).",
+        "Dua batang bambu panjang dengan pijakan, diberi tanda ukuran."
+      ]
+    },
+    {
+      "id": "ketukan-dan-ritme",
+      "judul": "Ketukan, tempo, dan ritme",
+      "penjelasan": [
+        "Gerak tari bisa dibuat dari bunyi.",
+        "Ketukan 1/4 berarti satu tepukan dalam satu hitungan.",
+        "Ketukan 1/8 berarti dua tepukan cepat dalam satu hitungan.",
+        "Ketukan 0 berarti diam, tidak ada tepukan.",
+        "Tempo adalah cepat atau lambatnya ketukan.",
+        "Pola tepukan bisa diisi gerak kepala, bahu, tangan, dan kaki."
+      ],
+      "contoh": [
+        "Tepuk, tepuk-tepuk, diam, tepuk.",
+        "Langkah kaki kanan, tengok kiri dan kanan, diam, langkah kaki kiri."
+      ],
+      "ideInteraksi": "Baris hitungan 1-8 menyala. Anak mengetuk layar mengikuti tanda ketukan, lalu tokoh mengubah tiap tepukan menjadi gerak.",
+      "gambar": [
+        "Notasi ketukan 1/4, 1/8, dan 0 dalam hitungan 1-4 (acuan Gambar 1.19-1.22).",
+        "Gerak berbasis pola ritme bunyi (acuan Gambar 1.23)."
+      ]
+    },
+    {
+      "id": "gerak-bermakna",
+      "judul": "Gerak murni, bermakna, dan berpindah",
+      "penjelasan": [
+        "Gerak tari berasal dari gerak sehari-hari yang diolah.",
+        "Gerak yang diperindah disebut gerak distilir.",
+        "Gerak murni tidak punya makna, hanya untuk keindahan.",
+        "Gerak bermakna punya arti, misalnya mengangguk tanda setuju.",
+        "Gerak berpindah tempat disebut gerak lokomotor.",
+        "Naik tangga bisa bermakna berhasil atau memulai sesuatu.",
+        "Turun tangga bisa bermakna mengakhiri sebuah kegiatan."
+      ],
+      "contoh": [
+        "Bersalaman, melambaikan tangan, dan berdoa.",
+        "Mengangguk saat setuju dengan pendapat teman."
+      ],
+      "ideInteraksi": "Kartu gerak sehari-hari muncul satu per satu. Anak menebak maknanya, lalu memilih apakah gerak itu murni, bermakna, atau berpindah.",
+      "gambar": [
+        "Anak bersalaman, melambaikan tangan, berdoa, menggeleng, dan mengangguk (acuan Gambar 1.25-1.29).",
+        "Anak naik dan turun tangga (acuan Gambar 1.30-1.31)."
+      ]
+    },
+    {
+      "id": "tari-juara-egrang",
+      "judul": "Menyusun tari Juara Lomba Egrang",
+      "penjelasan": [
+        "Gerak-gerak egrang bisa dirangkai menjadi tari kelompok.",
+        "Pilih tema dulu, misalnya Juara Lomba Egrang.",
+        "Mulai dengan langkah lambat seperti baru belajar.",
+        "Langkah dibuat makin cepat tanda makin terampil.",
+        "Lalu tampilkan saat lomba dan menang.",
+        "Akhiri dengan riang mengangkat egrang di pundak.",
+        "Setelah tampil, ceritakan pengalamanmu dan dengarkan pendapat teman."
+      ],
+      "contoh": [
+        "Kelompok berlatih dengan tongkat pramuka sebagai egrang."
+      ],
+      "ideInteraksi": "Empat kartu adegan muncul acak. Anak mengurutkannya, lalu tokoh menarikan urutan itu dengan hitungan 1-8.",
+      "gambar": [
+        "Empat adegan tari: berlatih lambat, makin cepat, menang lomba, mengangkat egrang di pundak."
+      ]
+    }
+  ],
+  "ideGame": "Jalur Egrang: anak membantu tokoh berjalan di atas egrang mengikuti jejak lintasan (lurus, berbelok, berputar) sambil mengetuk tombol ketukan 1/4, 1/8, atau diam tepat waktu agar tokoh tetap seimbang. Di garis akhir, anak memilih gerak bermakna untuk merayakan kemenangan dengan sportif.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat egrang sederhana dari kaleng bekas dan tali bersama keluarga, lalu tunjukkan langkah lurus dan berbelok.",
+      "belum-konsisten": "Berlatih berdiri satu kaki dan berjinjit bersama anak, sambil menghitung 1 sampai 8.",
+      "perlu-didampingi": "Ajak anak bertepuk tangan mengikuti lagu kesukaannya, lalu ceritakan kepada guru bagian yang masih sulit."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Latar belakang dan bentuk egrang",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bahan egrang",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Egrang biasanya dibuat dari bahan apa?",
+                "pilihan": [
+                  {
+                    "id": "kayu",
+                    "label": "Kayu"
+                  },
+                  {
+                    "id": "bambu",
+                    "label": "Bambu"
+                  },
+                  {
+                    "id": "rotan",
+                    "label": "Rotan"
+                  },
+                  {
+                    "id": "besi",
+                    "label": "Besi"
+                  }
+                ],
+                "kunci": "bambu",
+                "petunjuk": "Ingat batang panjang beruas yang dipakai pemain egrang.",
+                "alasan": "Egrang dibuat dari bambu panjang. Bahan ini ringan dan mudah didapat."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bambu apa yang biasa dipakai untuk membuat egrang?",
+                "pilihan": [
+                  {
+                    "id": "apus",
+                    "label": "Bambu apus atau wulung"
+                  },
+                  {
+                    "id": "petung",
+                    "label": "Bambu petung"
+                  },
+                  {
+                    "id": "ori",
+                    "label": "Bambu ori"
+                  }
+                ],
+                "kunci": "apus",
+                "petunjuk": "Pilih bambu yang kuat tetapi tidak terlalu besar.",
+                "alasan": "Bambu apus atau wulung kuat dan tidak mudah patah. Petung dan ori lebih besar."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Nama egrang di daerah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama egrang dengan daerahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tengkak-tengkak",
+                    "kanan": "Sumatera Barat"
+                  },
+                  {
+                    "kiri": "Batungkau",
+                    "kanan": "Kalimantan Selatan"
+                  },
+                  {
+                    "kiri": "Tilako",
+                    "kanan": "Sulawesi Tengah"
+                  }
+                ],
+                "petunjuk": "Ingat peta nama egrang tadi.",
+                "alasan": "Tengkak-tengkak dari Sumatera Barat, batungkau dari Kalimantan Selatan, tilako dari Suku Kaili di Sulawesi Tengah."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama egrang dengan daerahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ingkau",
+                    "kanan": "Bengkulu"
+                  },
+                  {
+                    "kiri": "Jajangkungan",
+                    "kanan": "Jawa Barat"
+                  },
+                  {
+                    "kiri": "Tilako",
+                    "kanan": "Sulawesi Tengah"
+                  }
+                ],
+                "petunjuk": "Ingkau artinya sepatu bambu.",
+                "alasan": "Ingkau dari Bengkulu, jajangkungan dari Jawa Barat, tilako dari Sulawesi Tengah."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Latar belakang egrang",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kata egrang diperkirakan berasal dari bahasa daerah mana?",
+                "pilihan": [
+                  {
+                    "id": "lampung",
+                    "label": "Bahasa Lampung"
+                  },
+                  {
+                    "id": "jawa",
+                    "label": "Bahasa Jawa"
+                  },
+                  {
+                    "id": "banjar",
+                    "label": "Bahasa Banjar"
+                  },
+                  {
+                    "id": "betawi",
+                    "label": "Bahasa Betawi"
+                  }
+                ],
+                "kunci": "lampung",
+                "petunjuk": "Artinya terompah pancung dari bambu panjang.",
+                "alasan": "Kata egrang diperkirakan dari bahasa Lampung, artinya terompah pancung dari bambu panjang."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pada zaman dahulu, siapa yang memakai egrang untuk bekerja?",
+                "pilihan": [
+                  {
+                    "id": "pos",
+                    "label": "Tukang pos"
+                  },
+                  {
+                    "id": "nelayan",
+                    "label": "Nelayan"
+                  },
+                  {
+                    "id": "petani",
+                    "label": "Petani padi"
+                  }
+                ],
+                "kunci": "pos",
+                "petunjuk": "Pekerjaannya mengantar surat dari rumah ke rumah.",
+                "alasan": "Dulu, tukang pos mengantar surat dengan egrang."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Di Betawi, pemain egrang berjalan bersama apa saat karnaval?",
+                "pilihan": [
+                  {
+                    "id": "ondel",
+                    "label": "Ondel-ondel"
+                  },
+                  {
+                    "id": "barongsai",
+                    "label": "Barongsai"
+                  },
+                  {
+                    "id": "reog",
+                    "label": "Reog"
+                  }
+                ],
+                "kunci": "ondel",
+                "petunjuk": "Boneka besar khas Betawi.",
+                "alasan": "Masyarakat Betawi memainkan egrang saat karnaval bersama iring-iringan ondel-ondel."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Bagian dan ukuran egrang",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Bagian egrang mana yang menjadi tumpuan kaki?",
+                "pilihan": [
+                  {
+                    "id": "pijakan",
+                    "label": "Pijakan di bagian bawah"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Ujung atas bambu"
+                  },
+                  {
+                    "id": "tengah",
+                    "label": "Ruas tengah bambu"
+                  }
+                ],
+                "kunci": "pijakan",
+                "petunjuk": "Kaki berdiri di potongan bambu yang mendatar.",
+                "alasan": "Kaki berpijak di pijakan bagian bawah. Tangan memegang bagian atas bambu."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Kira-kira berapa tinggi pijakan kaki dari ujung bawah bambu?",
+                "pilihan": [
+                  {
+                    "id": "50",
+                    "label": "Sekitar 50 sentimeter"
+                  },
+                  {
+                    "id": "5",
+                    "label": "Sekitar 5 sentimeter"
+                  },
+                  {
+                    "id": "250",
+                    "label": "Sekitar 2,5 meter"
+                  }
+                ],
+                "kunci": "50",
+                "petunjuk": "Pijakan tidak terlalu tinggi agar aman.",
+                "alasan": "Pijakan dibuat sekitar 50 sentimeter dari bawah. Bambunya sendiri sekitar 2,5 meter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Keseimbangan, tinggi rendah tubuh, dan lintasan",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Modal utama pemain egrang",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa modal utama seorang pemain egrang?",
+                "pilihan": [
+                  {
+                    "id": "otot",
+                    "label": "Daya otot"
+                  },
+                  {
+                    "id": "kuat",
+                    "label": "Kekuatan"
+                  },
+                  {
+                    "id": "lentur",
+                    "label": "Daya lentur"
+                  },
+                  {
+                    "id": "seimbang",
+                    "label": "Keseimbangan"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Apa yang membuat pemain tidak jatuh?",
+                "alasan": "Pemain egrang perlu keseimbangan tubuh yang baik agar tidak jatuh."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa keseimbangan sangat penting saat bermain egrang?",
+                "pilihan": [
+                  {
+                    "id": "jatuh",
+                    "label": "Agar pemain tidak sering jatuh"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Agar bambu cepat patah"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Agar egrang makin panjang"
+                  }
+                ],
+                "kunci": "jatuh",
+                "petunjuk": "Bayangkan berdiri tinggi di atas bambu.",
+                "alasan": "Jika pemain tidak bisa menjaga keseimbangan, ia akan sering terjatuh."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Posisi tinggi dan sedang",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berdiri tegak dengan dua telapak kaki menunjukkan posisi apa?",
+                "pilihan": [
+                  {
+                    "id": "tinggi",
+                    "label": "Posisi tinggi"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Posisi sedang"
+                  },
+                  {
+                    "id": "rendah",
+                    "label": "Posisi rendah"
+                  }
+                ],
+                "kunci": "sedang",
+                "petunjuk": "Tubuh tidak berjinjit dan tidak jongkok.",
+                "alasan": "Berdiri tegak dengan dua kaki adalah posisi sedang."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berjalan sambil berjinjit melatih posisi apa?",
+                "pilihan": [
+                  {
+                    "id": "tinggi",
+                    "label": "Posisi tinggi"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Posisi sedang"
+                  },
+                  {
+                    "id": "rendah",
+                    "label": "Posisi rendah"
+                  }
+                ],
+                "kunci": "tinggi",
+                "petunjuk": "Tumit terangkat, tubuh jadi lebih tinggi.",
+                "alasan": "Berjinjit membuat tubuh lebih tinggi. Itu posisi tinggi, seperti di atas egrang."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Perpindahan berat tubuh",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Saat melangkah ke depan, berat tubuh pindah ke mana?",
+                "pilihan": [
+                  {
+                    "id": "depan",
+                    "label": "Ke kaki depan"
+                  },
+                  {
+                    "id": "belakang",
+                    "label": "Tetap di kaki belakang"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Ke kedua tangan"
+                  }
+                ],
+                "kunci": "depan",
+                "petunjuk": "Rasakan saat kakimu menapak di depan.",
+                "alasan": "Awalnya berat tubuh di kaki belakang. Setelah melangkah, berat tubuh ada di kaki depan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa berdiri berjinjit lebih sulit seimbang?",
+                "pilihan": [
+                  {
+                    "id": "sempit",
+                    "label": "Tumpuan kakinya lebih sempit"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Tubuh jadi lebih berat"
+                  },
+                  {
+                    "id": "lebar",
+                    "label": "Tumpuan kakinya lebih lebar"
+                  }
+                ],
+                "kunci": "sempit",
+                "petunjuk": "Bandingkan telapak penuh dengan ujung jari kaki.",
+                "alasan": "Saat berjinjit, tumpuan kaki lebih sempit. Tenaga harus dipusatkan agar tetap seimbang."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Gambar dan keterangan berjinjit",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan keterangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Anak berjinjit satu kaki, tangan di samping badan",
+                    "kanan": "Berjinjit dengan satu kaki"
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Anak berjinjit dua kaki, tangan di samping badan",
+                    "kanan": "Berjinjit dengan dua kaki"
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Anak berjinjit dua kaki, kedua tangan direntangkan ke samping",
+                    "kanan": "Berjinjit dua kaki, tangan direntangkan"
+                  }
+                ],
+                "petunjuk": "Hitung kaki yang menapak dan lihat posisi tangan.",
+                "alasan": "Lihat jumlah kaki yang menumpu, lalu lihat apakah tangan direntangkan."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan keterangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Anak berjinjit satu kaki, kedua tangan direntangkan",
+                    "kanan": "Berjinjit satu kaki, tangan direntangkan"
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Anak berjinjit satu kaki, tangan di samping badan",
+                    "kanan": "Berjinjit dengan satu kaki"
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Anak berdiri tegak dua kaki, telapak menapak penuh",
+                    "kanan": "Berdiri tegak dengan dua kaki"
+                  }
+                ],
+                "petunjuk": "Lihat kaki dulu, baru lihat tangan.",
+                "alasan": "Gambar dengan tangan terbuka cocok dengan keterangan 'tangan direntangkan'."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Arah hadap, lintasan, ketukan, dan tempo",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Mengenali bentuk lintasan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "gambar": "Jejak pijakan egrang lurus dari bawah ke atas layar",
+                "tanya": "Jejak egrang ini membentuk lintasan apa?",
+                "pilihan": [
+                  {
+                    "id": "lurus",
+                    "label": "Lintasan lurus"
+                  },
+                  {
+                    "id": "belok",
+                    "label": "Lintasan berbelok"
+                  },
+                  {
+                    "id": "putar",
+                    "label": "Lintasan berputar"
+                  }
+                ],
+                "kunci": "lurus",
+                "petunjuk": "Lihat apakah jejaknya pernah berubah arah.",
+                "alasan": "Jejak berjalan terus ke depan tanpa berubah arah. Itu lintasan lurus."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "gambar": "Jejak pijakan egrang lurus ke depan lalu berbelok ke kanan",
+                "tanya": "Jejak egrang ini membentuk lintasan apa?",
+                "pilihan": [
+                  {
+                    "id": "lurus",
+                    "label": "Lintasan lurus"
+                  },
+                  {
+                    "id": "belok",
+                    "label": "Lintasan berbelok"
+                  },
+                  {
+                    "id": "putar",
+                    "label": "Lintasan berputar"
+                  }
+                ],
+                "kunci": "belok",
+                "petunjuk": "Lihat apakah jejaknya berubah arah di tengah.",
+                "alasan": "Jejak berjalan lurus lalu berubah arah ke samping. Itu lintasan berbelok."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "gambar": "Jejak pijakan egrang membentuk lingkaran",
+                "tanya": "Jejak egrang ini membentuk lintasan apa?",
+                "pilihan": [
+                  {
+                    "id": "lurus",
+                    "label": "Lintasan lurus"
+                  },
+                  {
+                    "id": "belok",
+                    "label": "Lintasan berbelok"
+                  },
+                  {
+                    "id": "putar",
+                    "label": "Lintasan berputar"
+                  }
+                ],
+                "kunci": "putar",
+                "petunjuk": "Lihat apakah jejaknya kembali ke titik awal.",
+                "alasan": "Jejak membentuk lingkaran dan kembali ke awal. Itu lintasan berputar."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Arah langkah egrang",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "gambar": "Pemain egrang menghadap depan, jejak bergeser ke kanan",
+                "tanya": "Tubuh menghadap ke depan, tetapi jejaknya bergeser ke kanan. Langkah apa ini?",
+                "pilihan": [
+                  {
+                    "id": "kanan",
+                    "label": "Melangkah ke samping kanan"
+                  },
+                  {
+                    "id": "maju",
+                    "label": "Melangkah maju"
+                  },
+                  {
+                    "id": "mundur",
+                    "label": "Melangkah mundur"
+                  }
+                ],
+                "kunci": "kanan",
+                "petunjuk": "Ke mana jejak bergeser?",
+                "alasan": "Jejak bergeser ke kanan sementara tubuh tetap menghadap depan. Itu langkah ke samping kanan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "gambar": "Pemain egrang menghadap depan, jejak bergerak ke belakang",
+                "tanya": "Tubuh menghadap ke depan, tetapi jejaknya bergerak ke belakang. Langkah apa ini?",
+                "pilihan": [
+                  {
+                    "id": "kanan",
+                    "label": "Melangkah ke samping kanan"
+                  },
+                  {
+                    "id": "maju",
+                    "label": "Melangkah maju"
+                  },
+                  {
+                    "id": "mundur",
+                    "label": "Melangkah mundur"
+                  }
+                ],
+                "kunci": "mundur",
+                "petunjuk": "Jejaknya menjauh dari arah wajah.",
+                "alasan": "Jejak bergerak ke belakang, berlawanan dengan arah hadap. Itu langkah mundur."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Nilai ketukan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Ketukan 1/4 diisi berapa tepukan dalam satu hitungan?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Satu tepukan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua tepukan"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "Tidak ada tepukan"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Lihat notasi 1/4 di hitungan 1 sampai 4.",
+                "alasan": "Ketukan 1/4 berarti satu tepukan pada tiap hitungan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Ketukan 1/8 diisi berapa tepukan dalam satu hitungan?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Satu tepukan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua tepukan"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "Tidak ada tepukan"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Ada delapan tepukan dalam empat hitungan.",
+                "alasan": "Ketukan 1/8 berarti dua tepukan cepat dalam satu hitungan."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dilakukan saat ketukan 0?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Diam, tidak bertepuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Bertepuk dua kali"
+                  },
+                  {
+                    "id": "keras",
+                    "label": "Bertepuk lebih keras"
+                  }
+                ],
+                "kunci": "diam",
+                "petunjuk": "Angka 0 berarti tidak ada bunyi.",
+                "alasan": "Ketukan 0 berarti diam. Dalam gerak, ketukan 0 bisa diisi pose diam."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Mengenali tempo",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Tepukan makin lama makin cepat. Apa yang berubah?",
+                "pilihan": [
+                  {
+                    "id": "tempo",
+                    "label": "Tempo"
+                  },
+                  {
+                    "id": "arah",
+                    "label": "Arah hadap"
+                  },
+                  {
+                    "id": "lintasan",
+                    "label": "Lintasan"
+                  }
+                ],
+                "kunci": "tempo",
+                "petunjuk": "Cepat atau lambatnya bunyi punya nama sendiri.",
+                "alasan": "Cepat lambatnya ketukan disebut tempo. Tepukan yang makin cepat berarti temponya naik."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Pemain egrang mula-mula melangkah lambat, lalu makin cepat. Yang berubah adalah...",
+                "pilihan": [
+                  {
+                    "id": "tempo",
+                    "label": "Tempo langkah"
+                  },
+                  {
+                    "id": "arah",
+                    "label": "Arah hadap"
+                  },
+                  {
+                    "id": "bahan",
+                    "label": "Bahan egrang"
+                  }
+                ],
+                "kunci": "tempo",
+                "petunjuk": "Perhatikan kecepatan langkahnya.",
+                "alasan": "Langkah lambat lalu cepat berarti tempo langkah berubah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Gerak bermakna, nilai, properti, dan tema tari",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Kategori gerak tari",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Gerak yang tidak punya makna dan hanya untuk memperindah disebut gerak apa?",
+                "pilihan": [
+                  {
+                    "id": "distorsi",
+                    "label": "Gerak distorsi"
+                  },
+                  {
+                    "id": "distilir",
+                    "label": "Gerak distilir"
+                  },
+                  {
+                    "id": "bermakna",
+                    "label": "Gerak bermakna"
+                  },
+                  {
+                    "id": "murni",
+                    "label": "Gerak murni"
+                  }
+                ],
+                "kunci": "murni",
+                "petunjuk": "Gerak ini tidak menyampaikan arti apa pun.",
+                "alasan": "Gerak murni tidak punya makna. Gunanya untuk memperindah tarian."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Gerak yang dipakai penari untuk berpindah tempat disebut gerak apa?",
+                "pilihan": [
+                  {
+                    "id": "lokomotor",
+                    "label": "Gerak lokomotor"
+                  },
+                  {
+                    "id": "murni",
+                    "label": "Gerak murni"
+                  },
+                  {
+                    "id": "bermakna",
+                    "label": "Gerak bermakna"
+                  },
+                  {
+                    "id": "distilir",
+                    "label": "Gerak distilir"
+                  }
+                ],
+                "kunci": "lokomotor",
+                "petunjuk": "Penari bergerak dari satu tempat ke tempat lain.",
+                "alasan": "Gerak berpindah tempat disebut gerak lokomotor."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Gerak sehari-hari yang diperindah dalam tari disebut gerak apa?",
+                "pilihan": [
+                  {
+                    "id": "distilir",
+                    "label": "Gerak distilir"
+                  },
+                  {
+                    "id": "distorsi",
+                    "label": "Gerak distorsi"
+                  },
+                  {
+                    "id": "lokomotor",
+                    "label": "Gerak lokomotor"
+                  },
+                  {
+                    "id": "murni",
+                    "label": "Gerak murni"
+                  }
+                ],
+                "kunci": "distilir",
+                "petunjuk": "Diperindah, bukan dibuat lebih kasar.",
+                "alasan": "Gerak distilir adalah gerak yang diperindah dari gerak sebenarnya."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Makna gerak sehari-hari",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Temanmu menganggukkan kepala saat kamu berbicara. Apa artinya?",
+                "pilihan": [
+                  {
+                    "id": "setuju",
+                    "label": "Ia setuju denganmu"
+                  },
+                  {
+                    "id": "tolak",
+                    "label": "Ia tidak setuju"
+                  },
+                  {
+                    "id": "pamit",
+                    "label": "Ia ingin pulang"
+                  }
+                ],
+                "kunci": "setuju",
+                "petunjuk": "Gerak kepala ke atas dan ke bawah.",
+                "alasan": "Menganggukkan kepala biasanya berarti sependapat atau setuju."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Dalam tari, gerak naik tangga bisa bermakna apa?",
+                "pilihan": [
+                  {
+                    "id": "berhasil",
+                    "label": "Berhasil atau memulai sesuatu"
+                  },
+                  {
+                    "id": "akhir",
+                    "label": "Mengakhiri sebuah kegiatan"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Sedang marah"
+                  }
+                ],
+                "kunci": "berhasil",
+                "petunjuk": "Naik ke tempat yang lebih tinggi butuh usaha.",
+                "alasan": "Naik tangga dapat bermakna keberhasilan atau mengawali sebuah proses."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Dalam tari, gerak turun tangga bisa bermakna apa?",
+                "pilihan": [
+                  {
+                    "id": "berhasil",
+                    "label": "Memulai sesuatu yang baru"
+                  },
+                  {
+                    "id": "akhir",
+                    "label": "Mengakhiri sebuah kegiatan"
+                  },
+                  {
+                    "id": "gembira",
+                    "label": "Melompat kegirangan"
+                  }
+                ],
+                "kunci": "akhir",
+                "petunjuk": "Turun dari tempat tinggi ke tempat rendah.",
+                "alasan": "Turun tangga dapat bermakna mengakhiri sebuah kegiatan. Kita tetap hati-hati agar tidak jatuh."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Nilai dalam permainan egrang",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Dina kalah lomba egrang, tetapi tetap memberi selamat kepada pemenang. Nilai apa ini?",
+                "pilihan": [
+                  {
+                    "id": "sportif",
+                    "label": "Sportivitas"
+                  },
+                  {
+                    "id": "berani",
+                    "label": "Keberanian"
+                  },
+                  {
+                    "id": "ulet",
+                    "label": "Keuletan"
+                  }
+                ],
+                "kunci": "sportif",
+                "petunjuk": "Bagaimana sikap Dina saat kalah?",
+                "alasan": "Mau menerima kekalahan dengan lapang dada adalah sikap sportif."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Bimo sering goyah, tetapi terus berlatih menjaga keseimbangan. Nilai apa ini?",
+                "pilihan": [
+                  {
+                    "id": "sportif",
+                    "label": "Sportivitas"
+                  },
+                  {
+                    "id": "berani",
+                    "label": "Keberanian"
+                  },
+                  {
+                    "id": "ulet",
+                    "label": "Keuletan"
+                  }
+                ],
+                "kunci": "ulet",
+                "petunjuk": "Bimo tidak berhenti walau sulit.",
+                "alasan": "Terus berlatih walau sulit adalah keuletan."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan nilai budaya dalam permainan egrang?",
+                "pilihan": [
+                  {
+                    "id": "sportif",
+                    "label": "Sportivitas"
+                  },
+                  {
+                    "id": "kerjasama",
+                    "label": "Kerja sama"
+                  },
+                  {
+                    "id": "manipulasi",
+                    "label": "Manipulasi"
+                  },
+                  {
+                    "id": "ulet",
+                    "label": "Keuletan"
+                  }
+                ],
+                "kunci": "manipulasi",
+                "petunjuk": "Cari sikap yang tidak baik.",
+                "alasan": "Sportivitas, kerja sama, dan keuletan adalah nilai baik. Manipulasi bukan nilai egrang."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Memilih properti tari egrang",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Sekolahmu tidak punya egrang. Benda apa yang bisa menjadi properti pengganti?",
+                "pilihan": [
+                  {
+                    "id": "tongkat",
+                    "label": "Tongkat pramuka"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola plastik"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "Buku tulis"
+                  }
+                ],
+                "kunci": "tongkat",
+                "petunjuk": "Cari benda panjang yang ringan.",
+                "alasan": "Tongkat pramuka yang ringan bisa dipegang seperti egrang saat menari."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Kelompokmu ingin menunjukkan semangat dan keberanian. Warna kostum apa yang dibahas buku?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "abu",
+                    "label": "Abu-abu"
+                  },
+                  {
+                    "id": "cokelat",
+                    "label": "Cokelat muda"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Warna yang sering dihubungkan dengan semangat.",
+                "alasan": "Buku mengajak membahas apakah merah sesuai dengan keberanian dan semangat. Artinya bisa berbeda di tiap daerah."
+              }
+            ]
+          },
+          {
+            "id": "p4-e",
+            "ringkas": "Urutan tari Juara Lomba Egrang",
+            "varian": [
+              {
+                "id": "p4-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan adegan tari Juara Lomba Egrang.",
+                "butir": [
+                  "Berlatih dengan langkah lambat",
+                  "Langkah makin cepat dan lancar",
+                  "Berlomba dan menang",
+                  "Mengangkat egrang di pundak dengan riang"
+                ],
+                "petunjuk": "Mulai dari saat belum lancar.",
+                "alasan": "Tari bercerita dari belajar, makin terampil, menang, lalu bergembira."
+              },
+              {
+                "id": "p4-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah berlatih bermain egrang.",
+                "butir": [
+                  "Naik ke atas egrang",
+                  "Berjalan di tempat",
+                  "Melangkah maju dengan lambat",
+                  "Berjalan dengan lintasan lurus",
+                  "Berjalan dengan lintasan berputar"
+                ],
+                "petunjuk": "Mulai dari yang paling mudah.",
+                "alasan": "Latihan dimulai dari naik egrang, lalu bertahap sampai lintasan berputar."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Egrang adalah permainan tradisional dari bambu yang ada di banyak daerah.",
+    "Bermain egrang membutuhkan keseimbangan tubuh.",
+    "Pijakan egrang menunjukkan arah hadap dan lintasan langkah.",
+    "Ketukan dan tempo lagu bisa diubah menjadi gerak tari.",
+    "Egrang mengajarkan sportivitas, keberanian, dan keuletan."
+  ]
+}

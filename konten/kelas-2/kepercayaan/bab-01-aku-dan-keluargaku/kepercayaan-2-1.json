@@ -1,0 +1,647 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kepercayaan-2-1",
+    "kelas": 2,
+    "mapel": "kepercayaan",
+    "nomor": 1,
+    "judul": "Aku dan Keluargaku",
+    "konsep": "Aku santun kepada orang tua, bertanggung jawab di rumah, dan saling membantu dalam keluarga.",
+    "tujuan": [
+      "Melalui kegiatan menyimak cerita, mendaftar, dan bercerita, peserta didik mampu menunjukkan sikap santun kepada orang tua.",
+      "Melalui kegiatan mengamati, membaca, dan menjodohkan, peserta didik mampu menunjukkan sikap bertanggung jawab di rumah.",
+      "Melalui kegiatan membaca, mewarnai, dan menceritakan gambar, peserta didik mampu menunjukkan sikap saling membantu/gotong royong dalam keluarga."
+    ],
+    "sumber": "Buku Panduan Guru Pendidikan Kepercayaan terhadap Tuhan YME dan Budi Pekerti SD Kelas II (2021) hlm. 14-38; Buku Siswa hlm. 1-22",
+    "catatan": "Subbab A-C sesuai subbab buku (Subbab I-III). Pembagian bagian materi, rangkuman, konsep, ideInteraksi, ideGame, saran, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "santun",
+      "arti": "Sopan dan baik dalam berkata dan bersikap."
+    },
+    {
+      "kata": "Rahayu",
+      "arti": "Salam sesama Penghayat Kepercayaan."
+    },
+    {
+      "kata": "berpamitan",
+      "arti": "Minta izin sebelum pergi."
+    },
+    {
+      "kata": "tanggung jawab",
+      "arti": "Mau menyelesaikan tugas dan mengakui kesalahan."
+    },
+    {
+      "kata": "gotong royong",
+      "arti": "Bekerja bersama-sama."
+    },
+    {
+      "kata": "rukun",
+      "arti": "Hidup damai dan saling menyayangi."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "santun-rumah-saja",
+      "anggapan": "Santun cukup di rumah saja.",
+      "pelurusan": "Santun juga di sekolah dan di masyarakat."
+    },
+    {
+      "id": "salah-diam",
+      "anggapan": "Kalau tidak sengaja berbuat kesalahan, diam saja.",
+      "pelurusan": "Kita mengakui dan meminta maaf, lalu membereskannya."
+    },
+    {
+      "id": "bantu-ibu-saja",
+      "anggapan": "Pekerjaan rumah hanya tugas ibu.",
+      "pelurusan": "Semua anggota keluarga saling membantu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "santun-orang-tua",
+      "judul": "Santun kepada orang tua",
+      "penjelasan": [
+        "Wijil anak Penghayat Kepercayaan.",
+        "Wijil selalu berbicara sopan kepada orang tua.",
+        "Saat masuk rumah, ia mengucapkan salam Rahayu.",
+        "Dia berpamitan sebelum keluar rumah.",
+        "Bila melakukan kesalahan, Wijil meminta maaf.",
+        "Wijil mendengarkan saat orang tua berbicara.",
+        "Bersikap santun membuat hati senang."
+      ],
+      "ideInteraksi": "Wijil pulang ke rumah. Anak mengetuk tombol salam Rahayu, lalu memilih sikap santun Wijil satu per satu.",
+      "gambar": [
+        "Wijil mengucapkan salam Rahayu saat masuk rumah.",
+        "Keluarga berkumpul di ruang tengah."
+      ]
+    },
+    {
+      "id": "santun-di-mana",
+      "judul": "Santun di mana saja",
+      "penjelasan": [
+        "Santun bisa di rumah.",
+        "Santun bisa di sekolah.",
+        "Santun bisa di masyarakat.",
+        "Berbuat santun adalah perbuatan terpuji."
+      ],
+      "contoh": [
+        "Di rumah: mencium tangan orang tua sebelum sekolah",
+        "Di rumah: pamit saat keluar rumah",
+        "Di sekolah: mengucapkan salam kepada guru",
+        "Di masyarakat: menyapa tetangga di jalan"
+      ],
+      "ideInteraksi": "Papan tiga tempat: anak menyeret kartu sikap santun ke rumah, sekolah, atau masyarakat.",
+      "gambar": [
+        "Adik dan kakak mencium tangan orang tua sebelum ke sekolah."
+      ]
+    },
+    {
+      "id": "tanggung-jawab",
+      "judul": "Tanggung jawab di rumah",
+      "penjelasan": [
+        "Setiap anak punya tanggung jawab di rumah.",
+        "Tanggung jawab harus dilaksanakan dengan baik.",
+        "Tugas jadi cepat selesai."
+      ],
+      "contoh": [
+        "Merapikan tempat tidur",
+        "Mengatur buku pelajaran",
+        "Menjaga adik",
+        "Merapikan mainan"
+      ],
+      "ideInteraksi": "Kamar berantakan. Anak mengetuk benda satu per satu untuk merapikannya: selimut, buku, mainan.",
+      "gambar": [
+        "Anak sedang belajar di rumah.",
+        "Anak melipat selimut."
+      ]
+    },
+    {
+      "id": "cerita-sekar",
+      "judul": "Sekar memecahkan gelas",
+      "penjelasan": [
+        "Sekar pulang sekolah dan lapar.",
+        "Ia terburu-buru menuju meja makan.",
+        "Tak sengaja, gelas tersenggol dan pecah.",
+        "Sekar memasukkan pecahan gelas ke tempat sampah.",
+        "Sekar meminta maaf kepada Ibu.",
+        "Ibu memaafkan karena Sekar mengakui kesalahan."
+      ],
+      "ideInteraksi": "Cerita bergambar Sekar. Anak memilih apa yang Sekar lakukan setelah gelas pecah.",
+      "gambar": [
+        "Sekar membersihkan pecahan gelas dengan hati-hati."
+      ]
+    },
+    {
+      "id": "membantu-keluarga",
+      "judul": "Saling membantu di rumah",
+      "penjelasan": [
+        "Ayah, ibu, kakak, dan adik adalah anggota keluarga.",
+        "Sesama anggota keluarga harus saling membantu.",
+        "Bekerja bersama keluarga menjaga kerukunan."
+      ],
+      "contoh": [
+        "Membantu ibu menyapu lantai",
+        "Membersihkan rumah bersama"
+      ],
+      "ideInteraksi": "Dairo membantu ibu menyapu. Anak menggeser sapu, lantai menjadi bersih, ibu tersenyum.",
+      "gambar": [
+        "Dairo membantu ibu menyapu lantai."
+      ]
+    },
+    {
+      "id": "hari-minggu",
+      "judul": "Hari Minggu yang menyenangkan",
+      "penjelasan": [
+        "Hari ini hari Minggu.",
+        "Aku dan ayah mencuci sepeda yang kotor.",
+        "Kakak membantu ibu memasak di dapur.",
+        "Kami saling membantu agar pekerjaan ringan.",
+        "Saling membantu menjaga kerukunan keluarga."
+      ],
+      "ideInteraksi": "Anak memasangkan anggota keluarga dengan pekerjaannya di hari Minggu.",
+      "gambar": [
+        "Keluarga berkegiatan bersama di hari Minggu: mencuci sepeda dan memasak."
+      ]
+    }
+  ],
+  "ideGame": "Rumah Rukun: anak membantu keluarga Wijil menyelesaikan pekerjaan rumah. Tiap sikap santun, tanggung jawab, dan kerja sama membuat rumah makin rapi dan keluarga makin ceria.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak melakukan tiga perbuatan santun di rumah dan mencatatnya bersama.",
+      "belum-konsisten": "Pilih satu tanggung jawab kecil di rumah, misalnya merapikan tempat tidur, dan lakukan setiap hari.",
+      "perlu-didampingi": "Contohkan berpamitan, mengucapkan salam, dan meminta maaf, lalu ajak anak menirukan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: santun kepada orang tua",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Sikap santun Wijil",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Saat masuk rumah, Wijil mengucapkan ...",
+                "pilihan": [
+                  {
+                    "id": "maaf",
+                    "label": "Maaf"
+                  },
+                  {
+                    "id": "pamit",
+                    "label": "Berpamitan"
+                  },
+                  {
+                    "id": "rahayu",
+                    "label": "Salam Rahayu"
+                  }
+                ],
+                "kunci": "rahayu",
+                "petunjuk": "Baca lagi cerita Wijil.",
+                "alasan": "Saat masuk rumah, Wijil mengucapkan salam Rahayu."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Sebelum keluar rumah, Wijil ...",
+                "pilihan": [
+                  {
+                    "id": "pamit",
+                    "label": "Berpamitan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Pergi diam-diam"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari keluar"
+                  }
+                ],
+                "kunci": "pamit",
+                "petunjuk": "Apa yang dilakukan sebelum pergi?",
+                "alasan": "Wijil berpamitan sebelum keluar rumah."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Meminta maaf dan mendengarkan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bila melakukan kesalahan, Wijil meminta ...",
+                "pilihan": [
+                  {
+                    "id": "maaf",
+                    "label": "Maaf"
+                  },
+                  {
+                    "id": "hadiah",
+                    "label": "Hadiah"
+                  },
+                  {
+                    "id": "uang",
+                    "label": "Uang jajan"
+                  }
+                ],
+                "kunci": "maaf",
+                "petunjuk": "Apa yang kita ucapkan setelah berbuat kesalahan?",
+                "alasan": "Bila melakukan kesalahan, Wijil meminta maaf."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Saat orang tua berbicara, Wijil ...",
+                "pilihan": [
+                  {
+                    "id": "main",
+                    "label": "Asyik bermain"
+                  },
+                  {
+                    "id": "dengar",
+                    "label": "Mendengarkan"
+                  },
+                  {
+                    "id": "potong",
+                    "label": "Memotong pembicaraan"
+                  }
+                ],
+                "kunci": "dengar",
+                "petunjuk": "Baca lagi cerita Wijil.",
+                "alasan": "Wijil mendengarkan saat orang tua sedang berbicara."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Santun di mana saja",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap santun di sekolah?",
+                "pilihan": [
+                  {
+                    "id": "tetangga",
+                    "label": "Menyapa tetangga di jalan",
+                    "gambar": "Anak menyapa tetangga di jalan kampung"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Memberi salam kepada guru",
+                    "gambar": "Anak menyapa guru di depan kelas"
+                  },
+                  {
+                    "id": "pamit",
+                    "label": "Pamit kepada orang tua",
+                    "gambar": "Anak pamit kepada ibu di pintu rumah"
+                  }
+                ],
+                "kunci": "guru",
+                "petunjuk": "Cari yang terjadi di sekolah.",
+                "alasan": "Mengucapkan salam kepada guru adalah sikap santun di sekolah."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap santun di masyarakat?",
+                "pilihan": [
+                  {
+                    "id": "teman",
+                    "label": "Menyapa teman di kelas",
+                    "gambar": "Anak menyapa teman di kelas"
+                  },
+                  {
+                    "id": "ayah",
+                    "label": "Salam kepada ayah dan ibu",
+                    "gambar": "Anak memberi salam kepada ayah dan ibu"
+                  },
+                  {
+                    "id": "tetangga",
+                    "label": "Menyapa tetangga di jalan",
+                    "gambar": "Anak menyapa tetangga di jalan kampung"
+                  }
+                ],
+                "kunci": "tetangga",
+                "petunjuk": "Masyarakat ada di luar rumah dan sekolah.",
+                "alasan": "Menyapa tetangga di jalan adalah sikap santun di masyarakat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: tanggung jawabku di rumah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Cerita Sekar",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Setelah gelas pecah, Sekar ...",
+                "pilihan": [
+                  {
+                    "id": "maaf",
+                    "label": "Meminta maaf kepada Ibu"
+                  },
+                  {
+                    "id": "sembunyi",
+                    "label": "Bersembunyi di kamar"
+                  },
+                  {
+                    "id": "biar",
+                    "label": "Membiarkan pecahannya"
+                  }
+                ],
+                "kunci": "maaf",
+                "petunjuk": "Baca lagi cerita Sekar.",
+                "alasan": "Sekar meminta maaf kepada Ibu setelah memecahkan gelas."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Pecahan gelas dimasukkan Sekar ke ...",
+                "pilihan": [
+                  {
+                    "id": "kolong",
+                    "label": "Kolong meja"
+                  },
+                  {
+                    "id": "sampah",
+                    "label": "Tempat sampah"
+                  },
+                  {
+                    "id": "halaman",
+                    "label": "Halaman rumah"
+                  }
+                ],
+                "kunci": "sampah",
+                "petunjuk": "Di mana sampah seharusnya dibuang?",
+                "alasan": "Sekar memasukkan pecahan gelas ke tempat sampah."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kenapa Ibu memaafkan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Ibu memaafkan Sekar karena Sekar ...",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Lari ke luar"
+                  },
+                  {
+                    "id": "akui",
+                    "label": "Mengakui kesalahan"
+                  },
+                  {
+                    "id": "nangis",
+                    "label": "Menangis keras"
+                  }
+                ],
+                "kunci": "akui",
+                "petunjuk": "Baca lagi akhir cerita.",
+                "alasan": "Ibu memaafkan karena Sekar mengakui kesalahan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Sekar melaksanakan tanggung jawab di ...",
+                "pilihan": [
+                  {
+                    "id": "pasar",
+                    "label": "Pasar"
+                  },
+                  {
+                    "id": "sekolah",
+                    "label": "Sekolah"
+                  },
+                  {
+                    "id": "rumah",
+                    "label": "Rumah"
+                  }
+                ],
+                "kunci": "rumah",
+                "petunjuk": "Di mana gelas itu pecah?",
+                "alasan": "Sekar bertanggung jawab di rumah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bertanggung jawab atau tidak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sikap dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Merapikan tempat tidur",
+                    "kanan": "Bertanggung jawab"
+                  },
+                  {
+                    "kiri": "Tidak mengerjakan PR",
+                    "kanan": "Tidak bertanggung jawab"
+                  }
+                ],
+                "petunjuk": "Mana yang menyelesaikan tugas?",
+                "alasan": "Merapikan tempat tidur adalah tanggung jawab. Tidak mengerjakan PR bukan sikap tanggung jawab."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sikap dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Meletakkan mainan sembarangan",
+                    "kanan": "Tidak bertanggung jawab"
+                  },
+                  {
+                    "kiri": "Mengatur buku pelajaran",
+                    "kanan": "Bertanggung jawab"
+                  }
+                ],
+                "petunjuk": "Mana yang membuat rumah rapi?",
+                "alasan": "Mengatur buku pelajaran adalah tanggung jawab. Mainan sembarangan membuat rumah berantakan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: saling membantu dalam keluarga",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Hari Minggu bersama",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan anggota keluarga dengan kegiatannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Aku dan ayah",
+                    "kanan": "Mencuci sepeda"
+                  },
+                  {
+                    "kiri": "Kakak dan ibu",
+                    "kanan": "Memasak di dapur"
+                  }
+                ],
+                "petunjuk": "Baca lagi cerita Hari Minggu.",
+                "alasan": "Aku dan ayah mencuci sepeda. Kakak membantu ibu memasak."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Siapa membantu apa? Pasangkan.",
+                "pasangan": [
+                  {
+                    "kiri": "Aku dan ayah",
+                    "kanan": "Mencuci sepeda"
+                  },
+                  {
+                    "kiri": "Kakak dan ibu",
+                    "kanan": "Memasak"
+                  },
+                  {
+                    "kiri": "Dairo dan ibu",
+                    "kanan": "Menyapu lantai"
+                  }
+                ],
+                "petunjuk": "Ingat gambar dan cerita tadi.",
+                "alasan": "Ayah mencuci sepeda. Kakak memasak. Dairo menyapu bersama ibu."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Manfaat saling membantu",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kalau saling membantu, pekerjaan jadi ...",
+                "pilihan": [
+                  {
+                    "id": "lama",
+                    "label": "Lama sekali"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Berat"
+                  },
+                  {
+                    "id": "ringan",
+                    "label": "Ringan"
+                  }
+                ],
+                "kunci": "ringan",
+                "petunjuk": "Baca lagi cerita Hari Minggu.",
+                "alasan": "Kami saling membantu agar pekerjaan menjadi ringan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Saling membantu membuat keluarga ...",
+                "pilihan": [
+                  {
+                    "id": "rukun",
+                    "label": "Rukun"
+                  },
+                  {
+                    "id": "ribut",
+                    "label": "Ribut"
+                  },
+                  {
+                    "id": "sedih",
+                    "label": "Sedih"
+                  }
+                ],
+                "kunci": "rukun",
+                "petunjuk": "Apa yang terjaga bila saling membantu?",
+                "alasan": "Saling membantu sesama keluarga menjaga kerukunan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Keluarga rukun",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Keluarga yang hidup rukun merasa ...",
+                "pilihan": [
+                  {
+                    "id": "bahagia",
+                    "label": "Bahagia"
+                  },
+                  {
+                    "id": "khawatir",
+                    "label": "Khawatir"
+                  },
+                  {
+                    "id": "cemas",
+                    "label": "Cemas"
+                  }
+                ],
+                "kunci": "bahagia",
+                "petunjuk": "Rukun membuat hati senang.",
+                "alasan": "Keluarga yang hidup rukun merasa bahagia."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh saling membantu?",
+                "pilihan": [
+                  {
+                    "id": "tv",
+                    "label": "Menonton televisi",
+                    "gambar": "Anak menonton televisi"
+                  },
+                  {
+                    "id": "sapu",
+                    "label": "Membantu ibu menyapu",
+                    "gambar": "Anak membantu ibu menyapu lantai"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Bermain saat ibu sibuk",
+                    "gambar": "Anak bermain saat ibu menyapu sendirian"
+                  }
+                ],
+                "kunci": "sapu",
+                "petunjuk": "Cari anak yang ikut bekerja.",
+                "alasan": "Membantu ibu menyapu adalah contoh saling membantu."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Aku santun kepada ayah dan ibu.",
+    "Aku mengucapkan salam Rahayu dan berpamitan.",
+    "Aku bertanggung jawab dan berani meminta maaf.",
+    "Saling membantu membuat pekerjaan ringan dan keluarga rukun."
+  ]
+}

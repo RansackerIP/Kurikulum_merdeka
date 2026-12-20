@@ -1,0 +1,970 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-5-3",
+    "kelas": 5,
+    "mapel": "big",
+    "nomor": 3,
+    "judul": "How much is it?",
+    "konsep": "menyebut harga dalam ratusan dan ribuan rupiah (It is two thousand rupiahs, A bowl of bakso is five thousand rupiahs), bertanya How much is ...?, membaca menu, menjumlah pesanan, dan membuat poster menu.",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu mengidentifikasi dan menyebutkan angka (ratusan dan ribuan) terkait harga makanan dan minuman dengan tepat dan benar.",
+      "Pada pembelajaran ini peserta didik mampu merespon dan menulis kalimat tentang angka terkait harga makanan dan minuman dengan tepat dan benar.",
+      "Students are able to use words about food and drink related to price.",
+      "Students are able to tell prices of foods and drinks.",
+      "Students are able to make sentences to tell prices of foods and drinks.",
+      "Students are able to create a poster about a restaurant menu."
+    ],
+    "sumber": "My Next Words Grade 5, Teacher's Book (2021) hlm. 23-32; Student's Book (2021) hlm. 22-37",
+    "catatan": "Unit 3 buku My Next Words Grade 5. Tokoh buku: Cici, Aisyah, Made. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dan harga dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "How much is it?",
+      "arti": "Berapa harganya?"
+    },
+    {
+      "kata": "hundred",
+      "arti": "ratus"
+    },
+    {
+      "kata": "thousand",
+      "arti": "ribu"
+    },
+    {
+      "kata": "It is five thousand rupiahs.",
+      "arti": "Harganya lima ribu rupiah."
+    },
+    {
+      "kata": "price",
+      "arti": "harga"
+    },
+    {
+      "kata": "menu",
+      "arti": "daftar makanan dan harga"
+    },
+    {
+      "kata": "order",
+      "arti": "memesan, pesanan"
+    },
+    {
+      "kata": "change",
+      "arti": "uang kembalian"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "thousand-hundred",
+      "anggapan": "Rp5,000 dibaca five hundred.",
+      "pelurusan": "Hundred artinya ratus, thousand artinya ribu. Rp5,000 = five thousand. Rp500 = five hundred."
+    },
+    {
+      "id": "lupa-rupiahs",
+      "anggapan": "Harga cukup disebut angkanya saja.",
+      "pelurusan": "Sebut juga mata uangnya: It is five thousand rupiahs."
+    },
+    {
+      "id": "koma-ribuan",
+      "anggapan": "Rp7,500 dibaca seventy five hundred.",
+      "pelurusan": "Rp7,500 dibaca seven thousand and five hundred, seperti di buku."
+    }
+  ],
+  "materi": [
+    {
+      "id": "harga-makanan",
+      "judul": "Harga makanan dan minuman",
+      "penjelasan": [
+        "Di warung, setiap makanan punya harga.",
+        "A kilo of sugar is eleven thousand rupiahs.",
+        "A plate of gado-gado is six thousand rupiahs.",
+        "A glass of orange juice is two thousand rupiahs.",
+        "A bowl of bakso is five thousand rupiahs.",
+        "Thousand artinya ribu. Rupiahs artinya rupiah."
+      ],
+      "contoh": [
+        "A bowl of bakso is 5,000 rupiahs.",
+        "A kilo of sugar is 11,000 rupiahs."
+      ],
+      "ideInteraksi": "Anak mengetuk label harga di etalase warung. Kalimat harganya dibacakan.",
+      "gambar": [
+        "Warung dengan gula sekilo, sepiring gado-gado, segelas jus jeruk, dan semangkuk bakso berlabel harga."
+      ]
+    },
+    {
+      "id": "membaca-angka",
+      "judul": "Membaca ratusan dan ribuan",
+      "penjelasan": [
+        "Hundred artinya ratus. Thousand artinya ribu.",
+        "Rp2,000: two thousand rupiahs.",
+        "Rp72,000: seventy two thousand rupiahs.",
+        "Rp122,000: one hundred and twenty two thousand rupiahs.",
+        "Rp7,500: seven thousand and five hundred rupiahs.",
+        "Di buku, koma memisahkan ribuan: Rp10,000 sama dengan Rp10.000."
+      ],
+      "contoh": [
+        "It is ten thousand rupiahs.",
+        "It is four hundred and fifty thousand rupiahs."
+      ],
+      "ideInteraksi": "Uang mainan muncul satu per satu. Anak memilih cara membacanya, lalu Kak Tata membacakan.",
+      "gambar": [
+        "Lembaran uang dan label harga: Rp2,000, Rp10,000, Rp50,000, Rp72,000, Rp122,000, Rp450,000."
+      ]
+    },
+    {
+      "id": "tanya-harga",
+      "judul": "How much is ...?",
+      "penjelasan": [
+        "Untuk bertanya harga, pakai How much is ...?",
+        "How much is a bowl of bakso?",
+        "Jawab: A bowl of bakso is five thousand rupiahs.",
+        "Atau singkat: It is five thousand rupiahs.",
+        "Harga bisa berbeda di kota lain.",
+        "Nasi uduk di Sidoarjo Rp15,000, di Jakarta Rp30,000."
+      ],
+      "contoh": [
+        "How much is a plate of nasi uduk in Jakarta?",
+        "It is thirty thousand rupiahs."
+      ],
+      "ideInteraksi": "Anak menjadi pembeli di kantin. Anak mengetuk makanan, bertanya harga, dan penjual menjawab.",
+      "gambar": [
+        "Papan harga dua kota: Sidoarjo dan Jakarta, berisi nasi uduk, es krim cokelat, nasi goreng, dan es teh."
+      ]
+    },
+    {
+      "id": "hitung-pesanan",
+      "judul": "Menghitung pesanan",
+      "penjelasan": [
+        "Cici, Aisyah, dan Made memesan di kantin.",
+        "Cici orders a plate of gado-gado and a glass of orange juice.",
+        "Gado-gado Rp7,500 dan jus jeruk Rp3,000.",
+        "Jumlahnya Rp10,500: ten thousand and five hundred rupiahs.",
+        "Cici membayar Rp50,000. Kembaliannya Rp39,500."
+      ],
+      "contoh": [
+        "How much is Cici's order?",
+        "It is ten thousand and five hundred rupiahs."
+      ],
+      "ideInteraksi": "Anak menyeret makanan pesanan ke nampan. Harga terjumlah otomatis lalu dibacakan dalam bahasa Inggris.",
+      "gambar": [
+        "Kantin sekolah dengan papan menu tujuh makanan dan minuman; Cici, Aisyah, dan Made di depan meja kasir."
+      ]
+    },
+    {
+      "id": "dua-kantin",
+      "judul": "Membandingkan dua kantin",
+      "penjelasan": [
+        "Ada dua kantin: Canteen A dan Canteen B.",
+        "Shumai di Canteen A Rp8,000. Di Canteen B Rp6,000.",
+        "How much is a plate of shumai in Canteen A?",
+        "It is eight thousand rupiahs.",
+        "Does Canteen A sell gado-gado? No, it doesn't."
+      ],
+      "contoh": [
+        "How much is a bowl of bakso at Canteen B?",
+        "It is five thousand rupiahs."
+      ],
+      "ideInteraksi": "Dua papan menu tampil berdampingan. Anak mengetuk makanan yang sama di kedua kantin untuk membandingkan harganya.",
+      "gambar": [
+        "Dua papan menu Canteen A dan Canteen B: shumai, noodles, bread, ice tea, bakso dengan harga berbeda."
+      ]
+    },
+    {
+      "id": "poster-menu",
+      "judul": "Poster menu rumah makan",
+      "penjelasan": [
+        "Bayangkan kamu punya rumah makan.",
+        "Tulis nama makanan dan harganya.",
+        "Pilih gambar yang menarik.",
+        "Tulis dengan huruf besar dan warna cerah.",
+        "Contoh: Fried rice Rp8,000."
+      ],
+      "contoh": [
+        "Fried rice Rp8,000",
+        "Ice tea Rp2,500"
+      ],
+      "ideInteraksi": "Anak memilih gambar makanan, mengetik harga, dan menghias poster menu. Poster dibacakan Kak Tata.",
+      "gambar": [
+        "Contoh poster menu rumah makan yang berwarna-warni."
+      ]
+    }
+  ],
+  "ideGame": "Kasir kantin: pembeli memesan dua makanan. Anak menjumlahkan harga dari papan menu, lalu memilih kalimat It is ... rupiahs yang tepat.",
+  "latihan": {
+    "saran": {
+      "baik": "Saat belanja, minta anak membaca harga dalam bahasa Inggris: It is five thousand rupiahs.",
+      "belum-konsisten": "Pakai uang kertas sungguhan. Tunjuk satu lembar dan tanyakan How much is it? Bantu anak menjawab.",
+      "perlu-didampingi": "Mulai dari angka bulat: two thousand, five thousand, ten thousand. Ucapkan bersama sambil memegang uangnya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Membaca harga",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nilai uang dalam kata",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "How much is it?",
+                "gambar": "Selembar uang Rp10,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-ten-hundred-rupiahs",
+                    "label": "It is ten hundred rupiahs.",
+                    "kesalahan": "thousand-hundred"
+                  },
+                  {
+                    "id": "it-is-ten-thousand-rupiahs",
+                    "label": "It is ten thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-one-thousand-rupiahs",
+                    "label": "It is one thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-ten-thousand-rupiahs",
+                "petunjuk": "Hitung angka nol di belakang angka 10.",
+                "alasan": "Rp10,000: ten thousand rupiahs."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "How much is it?",
+                "gambar": "Label harga Rp72,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-seven-hundred-and-twenty-rupiahs",
+                    "label": "It is seven hundred and twenty rupiahs."
+                  },
+                  {
+                    "id": "it-is-seven-thousand-and-two-hundred-rupiahs",
+                    "label": "It is seven thousand and two hundred rupiahs."
+                  },
+                  {
+                    "id": "it-is-seventy-two-thousand-rupiahs",
+                    "label": "It is seventy two thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-seventy-two-thousand-rupiahs",
+                "petunjuk": "72 dibaca seventy two, lalu thousand.",
+                "alasan": "Rp72,000: seventy two thousand rupiahs."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "How much is it?",
+                "gambar": "Label harga Rp63,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-sixty-three-thousand-rupiahs",
+                    "label": "It is sixty three thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-thirty-six-thousand-rupiahs",
+                    "label": "It is thirty six thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-six-hundred-and-three-rupiahs",
+                    "label": "It is six hundred and three rupiahs."
+                  }
+                ],
+                "kunci": "it-is-sixty-three-thousand-rupiahs",
+                "petunjuk": "Baca angka 63 dulu, lalu thousand.",
+                "alasan": "Rp63,000: sixty three thousand rupiahs."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "How much is it?",
+                "gambar": "Label harga Rp450,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-forty-five-thousand-rupiahs",
+                    "label": "It is forty five thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-four-hundred-and-fifty-thousand-rupiahs",
+                    "label": "It is four hundred and fifty thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-forty-five-hundred-rupiahs",
+                    "label": "It is forty five hundred rupiahs."
+                  }
+                ],
+                "kunci": "it-is-four-hundred-and-fifty-thousand-rupiahs",
+                "petunjuk": "450 dibaca four hundred and fifty.",
+                "alasan": "Rp450,000: four hundred and fifty thousand rupiahs."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Angka dan kata",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan harga dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Rp2,000",
+                    "kanan": "two thousand"
+                  },
+                  {
+                    "kiri": "Rp5,000",
+                    "kanan": "five thousand"
+                  },
+                  {
+                    "kiri": "Rp11,000",
+                    "kanan": "eleven thousand"
+                  }
+                ],
+                "petunjuk": "Thousand artinya ribu.",
+                "alasan": "Rp2,000 two thousand, Rp5,000 five thousand, Rp11,000 eleven thousand."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan harga dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Rp50,000",
+                    "kanan": "fifty thousand"
+                  },
+                  {
+                    "kiri": "Rp85,000",
+                    "kanan": "eighty five thousand"
+                  },
+                  {
+                    "kiri": "Rp6,000",
+                    "kanan": "six thousand"
+                  }
+                ],
+                "petunjuk": "Baca angka ribuannya dulu.",
+                "alasan": "Rp50,000 fifty thousand, Rp85,000 eighty five thousand, Rp6,000 six thousand."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan harga dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Rp200,000",
+                    "kanan": "two hundred thousand"
+                  },
+                  {
+                    "kiri": "Rp38,000",
+                    "kanan": "thirty eight thousand"
+                  },
+                  {
+                    "kiri": "Rp15,000",
+                    "kanan": "fifteen thousand"
+                  }
+                ],
+                "petunjuk": "Hundred thousand artinya ratus ribu.",
+                "alasan": "Rp200,000 two hundred thousand, Rp38,000 thirty eight thousand, Rp15,000 fifteen thousand."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Ribuan dan ratusan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca Rp7,500?",
+                "pilihan": [
+                  {
+                    "id": "seven-thousand-and-five-hundred",
+                    "label": "seven thousand and five hundred"
+                  },
+                  {
+                    "id": "seventy-five-hundred",
+                    "label": "seventy five hundred",
+                    "kesalahan": "koma-ribuan"
+                  },
+                  {
+                    "id": "seven-hundred-and-fifty",
+                    "label": "seven hundred and fifty"
+                  }
+                ],
+                "kunci": "seven-thousand-and-five-hundred",
+                "petunjuk": "Rp7,500 = tujuh ribu lima ratus.",
+                "alasan": "Rp7,500: seven thousand and five hundred rupiahs."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca Rp2,500?",
+                "pilihan": [
+                  {
+                    "id": "twenty-five-hundred",
+                    "label": "twenty five hundred",
+                    "kesalahan": "koma-ribuan"
+                  },
+                  {
+                    "id": "two-thousand-and-five-hundred",
+                    "label": "two thousand and five hundred"
+                  },
+                  {
+                    "id": "two-hundred-and-fifty",
+                    "label": "two hundred and fifty"
+                  }
+                ],
+                "kunci": "two-thousand-and-five-hundred",
+                "petunjuk": "Rp2,500 = dua ribu lima ratus.",
+                "alasan": "Rp2,500: two thousand and five hundred rupiahs."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca Rp122,000?",
+                "pilihan": [
+                  {
+                    "id": "twelve-thousand-and-two-hundred",
+                    "label": "twelve thousand and two hundred"
+                  },
+                  {
+                    "id": "one-thousand-two-hundred",
+                    "label": "one thousand two hundred"
+                  },
+                  {
+                    "id": "one-hundred-and-twenty-two-thousand",
+                    "label": "one hundred and twenty two thousand"
+                  }
+                ],
+                "kunci": "one-hundred-and-twenty-two-thousand",
+                "petunjuk": "Baca 122 dulu: one hundred and twenty two.",
+                "alasan": "Rp122,000: one hundred and twenty two thousand rupiahs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Bertanya harga",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Harga dari label",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "How much is a bowl of bakso?",
+                "gambar": "Semangkuk bakso dengan label Rp5,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-two-thousand-rupiahs",
+                    "label": "It is two thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-six-thousand-rupiahs",
+                    "label": "It is six thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-five-thousand-rupiahs",
+                "petunjuk": "Lihat label di mangkuk bakso.",
+                "alasan": "A bowl of bakso is 5,000 rupiahs."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "How much is a kilo of sugar?",
+                "gambar": "Sebungkus gula sekilo dengan label Rp11,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-eleven-thousand-rupiahs",
+                    "label": "It is eleven thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-one-thousand-rupiahs",
+                    "label": "It is one thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-eleven-thousand-rupiahs",
+                "petunjuk": "Lihat label di bungkus gula.",
+                "alasan": "A kilo of sugar is 11,000 rupiahs."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "How much is a plate of gado-gado?",
+                "gambar": "Sepiring gado-gado dengan label Rp6,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-two-thousand-rupiahs",
+                    "label": "It is two thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-six-thousand-rupiahs",
+                    "label": "It is six thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-eleven-thousand-rupiahs",
+                    "label": "It is eleven thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-six-thousand-rupiahs",
+                "petunjuk": "Lihat label di piring gado-gado.",
+                "alasan": "A plate of gado-gado is 6,000 rupiahs."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "How much is a glass of orange juice?",
+                "gambar": "Segelas jus jeruk dengan label Rp2,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-six-thousand-rupiahs",
+                    "label": "It is six thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-two-thousand-rupiahs",
+                    "label": "It is two thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-two-thousand-rupiahs",
+                "petunjuk": "Lihat label di gelas jus.",
+                "alasan": "A glass of orange juice is 2,000 rupiahs."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menyusun pertanyaan harga",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How much",
+                  "is",
+                  "a plate of",
+                  "fried rice?"
+                ],
+                "petunjuk": "Mulai dengan How much.",
+                "alasan": "How much is a plate of fried rice? Berapa harga sepiring nasi goreng?"
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "A bowl of bakso",
+                  "is",
+                  "five thousand",
+                  "rupiahs."
+                ],
+                "petunjuk": "Mulai dengan nama makanan.",
+                "alasan": "A bowl of bakso is five thousand rupiahs."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How much",
+                  "is",
+                  "a glass of",
+                  "orange juice?"
+                ],
+                "petunjuk": "Mulai dengan How much.",
+                "alasan": "How much is a glass of orange juice?"
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Harga di dua kota",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "How much is a plate of nasi uduk in Jakarta?",
+                "gambar": "Papan harga Sidoarjo dan Jakarta. Nasi uduk: Sidoarjo Rp15,000, Jakarta Rp30,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-fifteen-thousand-rupiahs",
+                    "label": "It is fifteen thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-thirty-thousand-rupiahs",
+                    "label": "It is thirty thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-thirty-thousand-rupiahs",
+                "petunjuk": "Lihat papan Jakarta, bukan Sidoarjo.",
+                "alasan": "Nasi uduk di Jakarta Rp30,000."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "How much is a chocolate ice cream in Sidoarjo?",
+                "gambar": "Papan harga es krim cokelat: Sidoarjo Rp5,000, Jakarta Rp15,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-fifteen-thousand-rupiahs",
+                    "label": "It is fifteen thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-eight-thousand-rupiahs",
+                    "label": "It is eight thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-five-thousand-rupiahs",
+                "petunjuk": "Lihat papan Sidoarjo.",
+                "alasan": "Es krim cokelat di Sidoarjo Rp5,000."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "How much is a plate of fried rice in Jakarta?",
+                "gambar": "Papan harga nasi goreng: Sidoarjo Rp8,000, Jakarta Rp20,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-twenty-thousand-rupiahs",
+                    "label": "It is twenty thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-twelve-thousand-rupiahs",
+                    "label": "It is twelve thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-eight-thousand-rupiahs",
+                    "label": "It is eight thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-twenty-thousand-rupiahs",
+                "petunjuk": "Lihat papan Jakarta.",
+                "alasan": "Nasi goreng di Jakarta Rp20,000."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membaca menu",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Harga dari menu",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "How much is a bowl of bakso?",
+                "cerita": "Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-nine-thousand-rupiahs",
+                    "label": "It is nine thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-six-thousand-rupiahs",
+                    "label": "It is six thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-three-thousand-rupiahs",
+                    "label": "It is three thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-nine-thousand-rupiahs",
+                "petunjuk": "Cari bakso di menu.",
+                "alasan": "Bakso Rp9,000: nine thousand rupiahs."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "How much is a glass of orange juice?",
+                "cerita": "Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-four-thousand-rupiahs",
+                    "label": "It is four thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-three-thousand-rupiahs",
+                    "label": "It is three thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-eight-thousand-rupiahs",
+                    "label": "It is eight thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-three-thousand-rupiahs",
+                "petunjuk": "Cari orange juice di menu.",
+                "alasan": "Orange juice Rp3,000: three thousand rupiahs."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "How much is a glass of ice tea?",
+                "cerita": "Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-twenty-five-hundred-rupiahs",
+                    "label": "It is twenty five hundred rupiahs.",
+                    "kesalahan": "koma-ribuan"
+                  },
+                  {
+                    "id": "it-is-four-thousand-rupiahs",
+                    "label": "It is four thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-two-thousand-and-five-hundred-rupiahs",
+                    "label": "It is two thousand and five hundred rupiahs."
+                  }
+                ],
+                "kunci": "it-is-two-thousand-and-five-hundred-rupiahs",
+                "petunjuk": "Cari ice tea di menu.",
+                "alasan": "Ice tea Rp2,500: two thousand and five hundred rupiahs."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Is a plate of fried rice Rp8,000?",
+                "cerita": "Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  },
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  }
+                ],
+                "kunci": "yes-it-is",
+                "petunjuk": "Cari fried rice di menu.",
+                "alasan": "Fried rice Rp8,000. Yes, it is."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menghitung pesanan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "How much is Cici's order?",
+                "cerita": "Cici, Aisyah, and Made are at the canteen. Cici orders a plate of gado-gado and a glass of orange juice. Aisyah wants a bowl of bakso and a glass of ice tea. Made orders a plate of fried rice and two glasses of ice tea. Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-eleven-thousand-rupiahs",
+                    "label": "It is eleven thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-ten-thousand-and-five-hundred-rupiahs",
+                    "label": "It is ten thousand and five hundred rupiahs."
+                  },
+                  {
+                    "id": "it-is-seven-thousand-and-five-hundred-rupiahs",
+                    "label": "It is seven thousand and five hundred rupiahs."
+                  }
+                ],
+                "kunci": "it-is-ten-thousand-and-five-hundred-rupiahs",
+                "petunjuk": "Gado-gado Rp7,500 ditambah jus jeruk Rp3,000.",
+                "alasan": "7.500 + 3.000 = 10.500. Ten thousand and five hundred rupiahs."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "How much is Made's order?",
+                "cerita": "Cici, Aisyah, and Made are at the canteen. Cici orders a plate of gado-gado and a glass of orange juice. Aisyah wants a bowl of bakso and a glass of ice tea. Made orders a plate of fried rice and two glasses of ice tea. Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-eight-thousand-rupiahs",
+                    "label": "It is eight thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-ten-thousand-and-five-hundred-rupiahs",
+                    "label": "It is ten thousand and five hundred rupiahs."
+                  },
+                  {
+                    "id": "it-is-thirteen-thousand-rupiahs",
+                    "label": "It is thirteen thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-thirteen-thousand-rupiahs",
+                "petunjuk": "Nasi goreng Rp8,000 ditambah dua gelas es teh.",
+                "alasan": "8.000 + 2.500 + 2.500 = 13.000. Thirteen thousand rupiahs."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "How much is Aisyah's order?",
+                "cerita": "Cici, Aisyah, and Made are at the canteen. Cici orders a plate of gado-gado and a glass of orange juice. Aisyah wants a bowl of bakso and a glass of ice tea. Made orders a plate of fried rice and two glasses of ice tea. Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-eleven-thousand-and-five-hundred-rupiahs",
+                    "label": "It is eleven thousand and five hundred rupiahs."
+                  },
+                  {
+                    "id": "it-is-nine-thousand-rupiahs",
+                    "label": "It is nine thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-thirteen-thousand-rupiahs",
+                    "label": "It is thirteen thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-eleven-thousand-and-five-hundred-rupiahs",
+                "petunjuk": "Bakso Rp9,000 ditambah es teh Rp2,500.",
+                "alasan": "9.000 + 2.500 = 11.500. Eleven thousand and five hundred rupiahs."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Cici pays Rp50,000. How much change will she get?",
+                "cerita": "Cici, Aisyah, and Made are at the canteen. Cici orders a plate of gado-gado and a glass of orange juice. Aisyah wants a bowl of bakso and a glass of ice tea. Made orders a plate of fried rice and two glasses of ice tea. Menu kantin. Fried rice Rp8,000. Noodles Rp6,000. Gado-gado Rp7,500. Bakso Rp9,000. Cendol with ice Rp4,000. Ice tea Rp2,500. Orange juice Rp3,000.",
+                "pilihan": [
+                  {
+                    "id": "forty-thousand-rupiahs",
+                    "label": "forty thousand rupiahs"
+                  },
+                  {
+                    "id": "thirty-nine-thousand-and-five-hundred-rupiahs",
+                    "label": "thirty nine thousand and five hundred rupiahs"
+                  },
+                  {
+                    "id": "ten-thousand-and-five-hundred-rupiahs",
+                    "label": "ten thousand and five hundred rupiahs"
+                  }
+                ],
+                "kunci": "thirty-nine-thousand-and-five-hundred-rupiahs",
+                "petunjuk": "Pesanan Cici Rp10,500. Kurangkan dari Rp50,000.",
+                "alasan": "50.000 - 10.500 = 39.500. Thirty nine thousand and five hundred rupiahs."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Membandingkan dua kantin",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "How much is a plate of shumai in Canteen A?",
+                "cerita": "Canteen A: shumai Rp8,000, noodles Rp5,000, bread Rp3,500, ice tea Rp2,500, bakso Rp8,000. Canteen B: shumai Rp6,000, noodles Rp3,000, bread Rp2,500, ice tea Rp1,500, bakso Rp5,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-six-thousand-rupiahs",
+                    "label": "It is six thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-eight-thousand-rupiahs",
+                    "label": "It is eight thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-eight-thousand-rupiahs",
+                "petunjuk": "Lihat papan Canteen A.",
+                "alasan": "Shumai di Canteen A Rp8,000."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Which canteen sells noodles for Rp3,000?",
+                "cerita": "Canteen A: shumai Rp8,000, noodles Rp5,000, bread Rp3,500, ice tea Rp2,500, bakso Rp8,000. Canteen B: shumai Rp6,000, noodles Rp3,000, bread Rp2,500, ice tea Rp1,500, bakso Rp5,000.",
+                "pilihan": [
+                  {
+                    "id": "canteen-a",
+                    "label": "Canteen A"
+                  },
+                  {
+                    "id": "canteen-b",
+                    "label": "Canteen B"
+                  }
+                ],
+                "kunci": "canteen-b",
+                "petunjuk": "Cari noodles Rp3,000.",
+                "alasan": "Noodles Rp3,000 ada di Canteen B."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "How much is a bowl of bakso at Canteen B?",
+                "cerita": "Canteen A: shumai Rp8,000, noodles Rp5,000, bread Rp3,500, ice tea Rp2,500, bakso Rp8,000. Canteen B: shumai Rp6,000, noodles Rp3,000, bread Rp2,500, ice tea Rp1,500, bakso Rp5,000.",
+                "pilihan": [
+                  {
+                    "id": "it-is-three-thousand-rupiahs",
+                    "label": "It is three thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-five-thousand-rupiahs",
+                    "label": "It is five thousand rupiahs."
+                  },
+                  {
+                    "id": "it-is-eight-thousand-rupiahs",
+                    "label": "It is eight thousand rupiahs."
+                  }
+                ],
+                "kunci": "it-is-five-thousand-rupiahs",
+                "petunjuk": "Lihat papan Canteen B.",
+                "alasan": "Bakso di Canteen B Rp5,000."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "tanya": "Does Canteen A sell gado-gado?",
+                "cerita": "Canteen A: shumai Rp8,000, noodles Rp5,000, bread Rp3,500, ice tea Rp2,500, bakso Rp8,000. Canteen B: shumai Rp6,000, noodles Rp3,000, bread Rp2,500, ice tea Rp1,500, bakso Rp5,000.",
+                "pilihan": [
+                  {
+                    "id": "yes-it-does",
+                    "label": "Yes, it does."
+                  },
+                  {
+                    "id": "no-it-doesnt",
+                    "label": "No, it doesn't."
+                  }
+                ],
+                "kunci": "no-it-doesnt",
+                "petunjuk": "Baca daftar makanan Canteen A.",
+                "alasan": "Canteen A menjual shumai, noodles, bread, ice tea, dan bakso. Tidak ada gado-gado."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Hundred artinya ratus, thousand artinya ribu.",
+    "Bertanya harga: How much is a bowl of bakso?",
+    "Menjawab: It is five thousand rupiahs.",
+    "Rp7,500 dibaca seven thousand and five hundred rupiahs.",
+    "Menu berisi nama makanan dan harganya."
+  ]
+}

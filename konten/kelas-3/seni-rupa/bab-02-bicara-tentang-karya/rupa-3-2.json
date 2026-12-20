@@ -1,0 +1,903 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-3-2",
+    "kelas": 3,
+    "mapel": "rupa",
+    "nomor": 2,
+    "judul": "Bicara Tentang Karya",
+    "konsep": "memakai kosakata seni rupa untuk menceritakan karya sendiri, lalu mengamati dan memuji karya teman dengan sopan",
+    "tujuan": [
+      "Mengidentifikasi unsur rupa: titik, garis, bidang, bentuk, dan warna dalam benda-benda di sekitar.",
+      "Mengenali karakteristik alat dan/atau bahan yang tersedia di lingkungan sekitar, seperti alat tulis, alat potong, alat tempel, dan pewarna kering."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas III (Edisi Revisi 2025) hlm. 101-140 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pokok materi, apersepsi, Kegiatan 1-2, asesmen sumatif, kunci jawaban, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "kosakata seni rupa",
+      "arti": "Kata untuk membicarakan karya: titik, garis, bidang, bentuk, warna."
+    },
+    {
+      "kata": "ekspresi",
+      "arti": "Perasaan yang terasa dari karya, misalnya ceria, tenang, ramai, gelap, hangat."
+    },
+    {
+      "kata": "refleksi",
+      "arti": "Melihat kembali karya sendiri: apa yang disukai dan apa yang mau diperbaiki."
+    },
+    {
+      "kata": "presentasi",
+      "arti": "Menceritakan karya di depan teman: ide, proses, dan perasaan."
+    },
+    {
+      "kata": "apresiasi",
+      "arti": "Menghargai karya dengan melihat, merasakan, dan memahaminya."
+    },
+    {
+      "kata": "komentar positif",
+      "arti": "Pendapat yang sopan dan menyemangati tentang sebuah karya."
+    },
+    {
+      "kata": "galeri mini",
+      "arti": "Tempat memajang karya di kelas supaya bisa dilihat bersama."
+    },
+    {
+      "kata": "tekstur",
+      "arti": "Kesan permukaan karya: halus, kasar, lembut, atau keras."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "karya-harus-sempurna",
+      "anggapan": "Karya seni harus sempurna.",
+      "pelurusan": "Setiap karya punya nilai dan keunikan. Prosesnya juga penting."
+    },
+    {
+      "id": "umpan-balik-negatif",
+      "anggapan": "Memberi pendapat berarti mencari kekurangan.",
+      "pelurusan": "Sebut dulu bagian yang disukai. Lalu beri saran yang sopan."
+    },
+    {
+      "id": "unsur-tidak-penting",
+      "anggapan": "Garis, warna, dan bentuk tidak berpengaruh pada karya.",
+      "pelurusan": "Unsur rupa membuat karya indah dan memberi suasana."
+    },
+    {
+      "id": "hanya-karya-sendiri",
+      "anggapan": "Cukup membicarakan karya sendiri.",
+      "pelurusan": "Amati juga karya teman. Setiap karya punya cerita."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kosakata-seni",
+      "judul": "Kata-kata untuk bicara tentang karya",
+      "penjelasan": [
+        "Kita bisa bicara tentang karya.",
+        "Pakai kata titik, garis, bidang, bentuk, dan warna.",
+        "Karya juga punya ekspresi atau perasaan.",
+        "Ada karya yang terasa ceria, tenang, atau ramai.",
+        "Ada juga yang terasa gelap atau hangat.",
+        "Kata-kata ini membantu kita bercerita dengan jelas."
+      ],
+      "contoh": [
+        "Garisnya tegas dan warnanya hangat.",
+        "Gambar pantai ini terasa tenang."
+      ],
+      "ideInteraksi": "Kak Tata menunjukkan satu gambar. Anak memilih kartu kata unsur dan kartu ekspresi yang cocok.",
+      "gambar": [
+        "Satu gambar pemandangan dengan kartu kata di sekitarnya."
+      ]
+    },
+    {
+      "id": "tebak-unsur",
+      "judul": "Tebak unsur rupa",
+      "penjelasan": [
+        "Ingat lagi lima unsur rupa.",
+        "Bintang kecil di langit tampak seperti titik.",
+        "Ombak tampak seperti garis lengkung.",
+        "Segitiga adalah bidang.",
+        "Kubus adalah bentuk.",
+        "Pelangi penuh warna."
+      ],
+      "contoh": [
+        "Atap rumah punya garis miring.",
+        "Pohon punya warna hijau."
+      ],
+      "ideInteraksi": "Permainan kartu: kartu gambar muncul tanpa nama. Anak menebak unsur rupanya.",
+      "gambar": [
+        "Lima kartu: bintang, ombak, segitiga, kubus, pelangi."
+      ]
+    },
+    {
+      "id": "karya-seni-sekitar",
+      "judul": "Karya seni di sekitar kita",
+      "penjelasan": [
+        "Karya seni ada di mana-mana.",
+        "Ada gambar di dinding kelas.",
+        "Ada pola ubin lantai dan pot bunga.",
+        "Ada juga poster di lorong sekolah.",
+        "Karya seni bisa berupa gambar, lukisan, atau kolase."
+      ],
+      "contoh": [
+        "Hiasan dinding di kelas adalah karya seni."
+      ],
+      "ideInteraksi": "Anak berkeliling kelas virtual dan mengetuk karya seni yang ditemukan.",
+      "gambar": [
+        "Ruang kelas dengan hiasan dinding, poster, dan pot bunga."
+      ]
+    },
+    {
+      "id": "lihat-karya-sendiri",
+      "judul": "Melihat lagi karyaku",
+      "penjelasan": [
+        "Ambil gambar yang pernah kamu buat.",
+        "Lihat warna, garis, dan bentuknya.",
+        "Tanya dirimu: bagian mana yang paling kusukai?",
+        "Tanya juga: apa yang ingin kuperbaiki?",
+        "Unsur rupa apa saja yang kupakai?",
+        "Setiap karya punya nilai dan keunikan."
+      ],
+      "contoh": [
+        "Aku suka warnanya karena cerah.",
+        "Lain kali aku mau membuat garis lebih halus."
+      ],
+      "ideInteraksi": "Anak menandai bagian karya yang disukai dengan simbol hati, lalu memilih kalimat refleksi.",
+      "gambar": [
+        "Anak memegang gambarnya sambil berpikir."
+      ]
+    },
+    {
+      "id": "presentasi-karya",
+      "judul": "Menceritakan karyaku",
+      "penjelasan": [
+        "Tempel karyamu di papan kelas.",
+        "Ceritakan ide di balik karyamu.",
+        "Ceritakan proses membuatnya.",
+        "Sebut alat dan bahan yang kamu pakai.",
+        "Sebut juga perasaan yang ingin kamu sampaikan.",
+        "Bicaralah dengan jelas dan percaya diri."
+      ],
+      "contoh": [
+        "Aku menggambar kebun nenek dengan krayon."
+      ],
+      "ideInteraksi": "Anak merekam suara ceritanya sambil menunjuk bagian karya di layar.",
+      "gambar": [
+        "Anak bercerita di depan papan pameran kelas."
+      ]
+    },
+    {
+      "id": "galeri-mini",
+      "judul": "Galeri mini di kelas",
+      "penjelasan": [
+        "Kelas bisa menjadi galeri mini.",
+        "Semua karya dipajang di dinding atau meja.",
+        "Kita berjalan pelan dan mengamati karya teman.",
+        "Lihat garis, warna, dan bentuknya.",
+        "Lalu berdiskusi dalam kelompok kecil.",
+        "Setiap karya punya cerita."
+      ],
+      "contoh": [
+        "Bagian paling menarik adalah langit jingganya."
+      ],
+      "ideInteraksi": "Anak berjalan di galeri virtual dan menempelkan kartu apresiasi pada karya teman.",
+      "gambar": [
+        "Dinding kelas penuh karya anak dan anak-anak yang mengamati."
+      ]
+    },
+    {
+      "id": "komentar-positif",
+      "judul": "Memberi komentar positif",
+      "penjelasan": [
+        "Sebut dulu bagian yang kamu sukai.",
+        "Sebut juga alasannya.",
+        "Kalau ingin memberi saran, pakai kata yang sopan.",
+        "Komentar positif membuat teman semangat.",
+        "Memuji dengan sopan menjaga perasaan teman."
+      ],
+      "contoh": [
+        "Aku suka warnamu karena cerah.",
+        "Kalau ditambah garis di sini, bentuknya lebih jelas."
+      ],
+      "ideInteraksi": "Anak menyusun kalimat pujian dari kartu: bagian karya, kata sifat, dan alasan.",
+      "gambar": [
+        "Dua anak saling melihat gambar dan tersenyum."
+      ]
+    },
+    {
+      "id": "menghargai-perbedaan",
+      "judul": "Menghargai perbedaan",
+      "penjelasan": [
+        "Setiap orang punya cara berkarya sendiri.",
+        "Selera teman bisa berbeda dengan kita.",
+        "Pendapat tentang satu karya juga boleh berbeda.",
+        "Hadapi perbedaan dengan tenang.",
+        "Dengarkan pendapat teman dengan sabar.",
+        "Menghargai karya berarti menghargai usahanya."
+      ],
+      "contoh": [
+        "Rina suka langit biru, Bayu suka langit jingga."
+      ],
+      "ideInteraksi": "Dua tokoh memberi pendapat berbeda. Anak memilih tanggapan yang menghargai keduanya.",
+      "gambar": [
+        "Dua anak menunjuk karya yang sama dengan senyum."
+      ]
+    }
+  ],
+  "ideGame": "Galeri Pujian: anak menjadi pemandu galeri mini. Di tiap karya, anak memilih unsur rupa yang paling menonjol dan menyusun satu kalimat pujian. Setiap pujian yang sopan menambah bunga di papan galeri. Papan penuh bunga membuka pameran karya anak sendiri.",
+  "rangkuman": [
+    "Pakai kata titik, garis, bidang, bentuk, dan warna saat bercerita.",
+    "Lihat lagi karyamu: apa yang disukai, apa yang mau diperbaiki.",
+    "Ceritakan ide dan proses membuat karyamu.",
+    "Dengarkan teman dan beri komentar yang sopan.",
+    "Pendapat boleh berbeda. Hadapi dengan tenang."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Pajang karya anak di rumah. Ajak anak menceritakan ide dan prosesnya.",
+      "belum-konsisten": "Tanyakan, \"Bagian mana dari gambarmu yang paling kamu suka?\" Bantu menyebut alasannya.",
+      "perlu-didampingi": "Mulai dari menyebut satu warna atau garis di gambar. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Kosakata dan unsur rupa",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Unsur rupa yang paling menonjol",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Unsur rupa apa yang membuat gambar berwarna-warni?",
+                "pilihan": [
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  },
+                  {
+                    "id": "titik",
+                    "label": "Titik"
+                  }
+                ],
+                "kunci": "warna",
+                "petunjuk": "Pikirkan merah, kuning, dan biru.",
+                "alasan": "Warna membuat gambar tampak hidup dan menarik."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Pelangi paling menonjolkan unsur rupa apa?",
+                "pilihan": [
+                  {
+                    "id": "titik",
+                    "label": "Titik"
+                  },
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  }
+                ],
+                "kunci": "warna",
+                "petunjuk": "Pelangi punya banyak warna.",
+                "alasan": "Pelangi penuh warna. Di permainan Tebak Unsur Rupa, pelangi mewakili warna."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Tebak kartu unsur rupa",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana kartu untuk unsur titik?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus",
+                    "gambar": "Kotak kubus"
+                  },
+                  {
+                    "id": "pelangi",
+                    "label": "Pelangi",
+                    "gambar": "Pelangi di langit"
+                  },
+                  {
+                    "id": "bintang",
+                    "label": "Bintang",
+                    "gambar": "Langit malam berbintang kecil"
+                  }
+                ],
+                "kunci": "bintang",
+                "petunjuk": "Titik itu tanda paling kecil.",
+                "alasan": "Bintang kecil di langit tampak seperti titik."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana kartu untuk unsur bentuk?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus",
+                    "gambar": "Kotak kubus"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga",
+                    "gambar": "Segitiga datar"
+                  },
+                  {
+                    "id": "ombak",
+                    "label": "Ombak",
+                    "gambar": "Ombak laut melengkung"
+                  }
+                ],
+                "kunci": "kubus",
+                "petunjuk": "Bentuk punya panjang, lebar, dan tinggi.",
+                "alasan": "Kubus bisa dilihat dari banyak sisi, jadi termasuk bentuk."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Unsur rupa dan perannya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan unsur rupa dengan perannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Garis",
+                    "kanan": "Memberi arah dan bentuk"
+                  },
+                  {
+                    "kiri": "Warna",
+                    "kanan": "Memberi keindahan dan suasana"
+                  }
+                ],
+                "petunjuk": "Garis menunjukkan arah.",
+                "alasan": "Garis memberi arah dan bentuk. Warna memberi keindahan dan suasana."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan unsur rupa dengan kesannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Garis",
+                    "kanan": "Lembut, kuat, atau dinamis"
+                  },
+                  {
+                    "kiri": "Warna",
+                    "kanan": "Ceria, hangat, atau tenang"
+                  },
+                  {
+                    "kiri": "Tekstur",
+                    "kanan": "Halus, kasar, atau keras"
+                  }
+                ],
+                "petunjuk": "Tekstur bisa diraba.",
+                "alasan": "Garis memberi kesan lembut atau kuat. Warna memberi suasana. Tekstur memberi kesan permukaan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Melihat lagi karyaku",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pertanyaan refleksi",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana pertanyaan untuk melihat lagi karyamu?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Siapa yang paling cepat?"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Berapa harga kertasnya?"
+                  },
+                  {
+                    "id": "suka",
+                    "label": "Bagian mana yang kusukai?"
+                  }
+                ],
+                "kunci": "suka",
+                "petunjuk": "Pertanyaannya tentang karyamu sendiri.",
+                "alasan": "Pertanyaan itu membantu mengenali bagian karya yang kamu sukai."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana pertanyaan refleksi tentang karyamu?",
+                "pilihan": [
+                  {
+                    "id": "jam",
+                    "label": "Jam berapa pulang sekolah?"
+                  },
+                  {
+                    "id": "perbaiki",
+                    "label": "Apa yang ingin kuperbaiki?"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Gambar siapa paling mahal?"
+                  }
+                ],
+                "kunci": "perbaiki",
+                "petunjuk": "Pikirkan apa yang bisa lebih baik.",
+                "alasan": "Refleksi juga menanyakan hal yang ingin diperbaiki."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kalimat refleksi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana kalimat refleksi yang baik?",
+                "pilihan": [
+                  {
+                    "id": "malas",
+                    "label": "Gambarku jelek, aku malas"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Gambarku mau kubuang saja"
+                  },
+                  {
+                    "id": "suka",
+                    "label": "Warnaku cerah, garisnya mau kuperhalus"
+                  }
+                ],
+                "kunci": "suka",
+                "petunjuk": "Sebut yang disukai dan yang ingin diperbaiki.",
+                "alasan": "Kalimat itu menyebut kelebihan karya dan rencana perbaikan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "\"Saya bangga dengan karyaku karena ...\" Mana lanjutan yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "teman",
+                    "label": "temanku tidak bisa menggambar"
+                  },
+                  {
+                    "id": "tahu",
+                    "label": "aku tidak tahu"
+                  },
+                  {
+                    "id": "rapi",
+                    "label": "warnanya cerah dan rapi"
+                  }
+                ],
+                "kunci": "rapi",
+                "petunjuk": "Sebut bagian karyamu sendiri.",
+                "alasan": "Lanjutan itu menyebut kelebihan karya sendiri."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Makna berkarya",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apakah karya seni harus sempurna?",
+                "pilihan": [
+                  {
+                    "id": "foto",
+                    "label": "Ya, harus mirip foto"
+                  },
+                  {
+                    "id": "unik",
+                    "label": "Tidak, setiap karya unik"
+                  },
+                  {
+                    "id": "sempurna",
+                    "label": "Ya, harus sempurna"
+                  }
+                ],
+                "kunci": "unik",
+                "petunjuk": "Ingat, setiap karya itu unik.",
+                "alasan": "Karya seni tidak harus sempurna. Setiap karya punya nilai dan keunikan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa tujuan utama berkarya seni?",
+                "pilihan": [
+                  {
+                    "id": "menang",
+                    "label": "Selalu menang lomba"
+                  },
+                  {
+                    "id": "tiru",
+                    "label": "Meniru gambar teman"
+                  },
+                  {
+                    "id": "ekspresi",
+                    "label": "Mengekspresikan diri"
+                  }
+                ],
+                "kunci": "ekspresi",
+                "petunjuk": "Seni berasal dari perasaan dan ide kita.",
+                "alasan": "Tujuan utama seni adalah mengekspresikan diri dan menghargai proses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menceritakan dan mengamati karya",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Sikap saat teman bercerita",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Teman sedang menceritakan karyanya. Apa yang kita lakukan?",
+                "pilihan": [
+                  {
+                    "id": "tertawa",
+                    "label": "Menertawakan karyanya"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Pergi bermain"
+                  },
+                  {
+                    "id": "dengar",
+                    "label": "Mendengarkan dengan sopan"
+                  }
+                ],
+                "kunci": "dengar",
+                "petunjuk": "Pikirkan cara menghargai teman.",
+                "alasan": "Mendengarkan dengan sopan menunjukkan kita menghargai teman."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Bayu bercerita tentang gambarnya. Apa yang Rina lakukan?",
+                "pilihan": [
+                  {
+                    "id": "ngobrol",
+                    "label": "Mengobrol dengan teman lain"
+                  },
+                  {
+                    "id": "foto",
+                    "label": "Memotret diam-diam"
+                  },
+                  {
+                    "id": "perhatikan",
+                    "label": "Memperhatikan Bayu"
+                  }
+                ],
+                "kunci": "perhatikan",
+                "petunjuk": "Bayu ingin didengarkan.",
+                "alasan": "Rina memperhatikan Bayu. Itu tanda menghargai."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Bercerita tentang karya sendiri",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat menceritakan karyamu, sebaiknya kamu ....",
+                "pilihan": [
+                  {
+                    "id": "ide",
+                    "label": "Menjelaskan ide dan prosesnya"
+                  },
+                  {
+                    "id": "pelan",
+                    "label": "Berbicara pelan sekali"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  }
+                ],
+                "kunci": "ide",
+                "petunjuk": "Teman ingin memahami gambarmu.",
+                "alasan": "Menjelaskan ide dan proses membantu teman memahami gambar."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bisa kamu ceritakan tentang karyamu?",
+                "pilihan": [
+                  {
+                    "id": "makan",
+                    "label": "Menu sarapan pagi ini"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Mainan baru tetangga"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "Alat dan bahan yang dipakai"
+                  }
+                ],
+                "kunci": "alat",
+                "petunjuk": "Pikirkan cara kamu membuatnya.",
+                "alasan": "Bahan, alat, proses, dan ide termasuk cerita tentang karya."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Langkah galeri mini",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan galeri mini.",
+                "butir": [
+                  "Pajang karya",
+                  "Amati karya teman",
+                  "Diskusi dalam kelompok",
+                  "Beri komentar positif"
+                ],
+                "petunjuk": "Karya dipajang lebih dulu.",
+                "alasan": "Karya dipajang, diamati, didiskusikan, lalu diberi komentar positif."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menceritakan karya.",
+                "butir": [
+                  "Tempel karya di papan",
+                  "Ceritakan idenya",
+                  "Ceritakan proses membuatnya",
+                  "Dengarkan tanggapan teman"
+                ],
+                "petunjuk": "Karya ditempel dulu di papan.",
+                "alasan": "Tempel karya, ceritakan idenya, lalu prosesnya, lalu dengarkan tanggapan teman."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Menghargai karya teman",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Komentar yang sopan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana kalimat memuji karya teman yang baik?",
+                "pilihan": [
+                  {
+                    "id": "bagus",
+                    "label": "Wah, warnanya bagus dan rapi"
+                  },
+                  {
+                    "id": "jelek",
+                    "label": "Gambarmu jelek sekali"
+                  },
+                  {
+                    "id": "kenapa",
+                    "label": "Kenapa warnanya tidak sama?"
+                  }
+                ],
+                "kunci": "bagus",
+                "petunjuk": "Pujian membuat teman semangat.",
+                "alasan": "Kalimat itu positif dan menyemangati."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana memberi saran yang sopan?",
+                "pilihan": [
+                  {
+                    "id": "ulang",
+                    "label": "Ulang saja semuanya"
+                  },
+                  {
+                    "id": "jelek",
+                    "label": "Gambarmu tidak bagus"
+                  },
+                  {
+                    "id": "tambah",
+                    "label": "Coba tambah garis di sini"
+                  }
+                ],
+                "kunci": "tambah",
+                "petunjuk": "Saran yang baik membantu teman.",
+                "alasan": "Saran itu sopan dan menunjukkan bagian yang bisa ditambah."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Sikap apresiasi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sikap dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Memuji dengan sopan",
+                    "kanan": "Menjaga perasaan teman"
+                  },
+                  {
+                    "kiri": "Mendengarkan dengan sabar",
+                    "kanan": "Menghargai pendapat teman"
+                  }
+                ],
+                "petunjuk": "Pujian yang sopan membuat teman senang.",
+                "alasan": "Memuji dengan sopan menjaga perasaan teman. Mendengarkan dengan sabar menghargai pendapat teman."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian karya dengan pujiannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Warna",
+                    "kanan": "Warnanya cerah sekali"
+                  },
+                  {
+                    "kiri": "Garis",
+                    "kanan": "Garisnya rapi sekali"
+                  },
+                  {
+                    "kiri": "Bentuk",
+                    "kanan": "Bentuk rumahnya seimbang"
+                  }
+                ],
+                "petunjuk": "Cari kata unsur rupa di tiap pujian.",
+                "alasan": "Setiap pujian menyebut satu bagian karya."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Pendapat yang berbeda",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Pendapat temanmu berbeda. Sikapmu sebaiknya ....",
+                "pilihan": [
+                  {
+                    "id": "tenang",
+                    "label": "Tenang dan menghargai"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah dan memaksa"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Mengejek pendapat teman"
+                  }
+                ],
+                "kunci": "tenang",
+                "petunjuk": "Pendapat boleh berbeda.",
+                "alasan": "Perbedaan pendapat dihadapi dengan tenang dan saling menghargai."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Rina suka langit biru. Bayu suka langit jingga. Bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "boleh",
+                    "label": "Keduanya boleh berbeda"
+                  },
+                  {
+                    "id": "ikut",
+                    "label": "Bayu harus ikut Rina"
+                  },
+                  {
+                    "id": "debat",
+                    "label": "Mereka harus bertengkar"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Selera setiap orang bisa berbeda.",
+                "alasan": "Setiap orang punya selera sendiri. Keduanya boleh berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Alat untuk berkarya",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang dipakai untuk mewarnai gambar?",
+                "pilihan": [
+                  {
+                    "id": "lem",
+                    "label": "Lem",
+                    "gambar": "Botol lem"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Sekotak krayon"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting kertas"
+                  }
+                ],
+                "kunci": "krayon",
+                "petunjuk": "Alat ini termasuk pewarna kering.",
+                "alasan": "Krayon adalah pewarna kering untuk mewarnai."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Alat apa yang dipakai untuk menghapus garis pensil?",
+                "pilihan": [
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting kertas"
+                  },
+                  {
+                    "id": "hapus",
+                    "label": "Penghapus",
+                    "gambar": "Penghapus karet"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Sekotak krayon"
+                  }
+                ],
+                "kunci": "hapus",
+                "petunjuk": "Alat ini lembut dan bisa digosok.",
+                "alasan": "Penghapus dipakai untuk menghapus garis pensil."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

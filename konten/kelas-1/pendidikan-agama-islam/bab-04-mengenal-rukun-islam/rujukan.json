@@ -1,0 +1,480 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "islam-1-4",
+  "fase": "A",
+  "elemen": [
+    "Akidah",
+    "Ibadah"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "islam-1-2"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I",
+      "penulis": "Muhammad Nurzakun, Joko Santoso",
+      "tahun": 2021,
+      "isbn": "978-602-244-545-6",
+      "file": "sumber/kelas-1/pendidikan-agama-islam/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I",
+      "penulis": "Muhammad Nurzakun, Joko Santoso",
+      "tahun": 2021,
+      "isbn": "978-602-244-424-4",
+      "file": "sumber/kelas-1/pendidikan-agama-islam/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Dalam aspek ibadah, peserta didik juga mampu menerapkan tata cara bersuci dan tata cara salat fardu serta puasa dengan baik.",
+      "elemen": "Ibadah",
+      "halaman": {
+        "bukuGuru": [
+          "2"
+        ]
+      }
+    },
+    {
+      "teks": "Menyebutkan rukun Islam, terutama kalimah syahadatain dan artinya; menyanyikan lagu dengan syair syahadatain beserta artinya; serta menggambar ilustrasi “jalan kereta dan stasiun” rukun Islam secara berkelompok sehingga tertanam mental yang kuat dan hati yang teguh.",
+      "elemen": "Akidah",
+      "halaman": {
+        "bukuGuru": [
+          "3"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "mempercayai rukun Islam;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "menyayangi ayah dan bunda;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan arti rukun Islam dengan benar;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "menyebutkan macam-macam rukun islam dengan benar;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "menghafal lima rukun Islam dengan lancar;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "melafalkan dua kalimat syahadat dengan lancar;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "mengartikan dua kalimat syahadat dengan tepat;",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "menyanyikan lagu dengan syair syahadatain beserta artinya dengan lancar; dan",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    },
+    {
+      "teks": "menggambar ilusrasi “jalan kereta dan stasiun” rukun Islam dengan baik.",
+      "halaman": {
+        "bukuGuru": [
+          "82"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Mengerti Rukun Islam",
+      "pembagian": "buku",
+      "materiId": [
+        "lima-rukun-islam"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        3,
+        4,
+        5,
+        9
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "85-89"
+        ],
+        "bukuSiswa": [
+          "55-58"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Mengenal Dua Kalimat Syahadat",
+      "pembagian": "buku",
+      "materiId": [
+        "syahadat-tauhid",
+        "syahadat-rasul"
+      ],
+      "tujuanPembelajaran": [
+        6
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "89-93"
+        ],
+        "bukuSiswa": [
+          "58-62"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Mengartikan Dua Kalimat Syahadat",
+      "pembagian": "buku",
+      "materiId": [
+        "arti-syahadat"
+      ],
+      "tujuanPembelajaran": [
+        7
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "93-95"
+        ],
+        "bukuSiswa": [
+          "62-64"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Aku Anak Muslim",
+      "pembagian": "buku",
+      "materiId": [
+        "anak-muslim",
+        "anak-saleh-berbagi"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        8
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "95-101"
+        ],
+        "bukuSiswa": [
+          "64-68"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku A no. 1."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku A no. 3."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "58"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku A no. 2."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Ayo Kerjakan no. 1; pengecoh dibuat penyusun."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "56"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "56-57"
+        ]
+      },
+      "catatan": "Dari Kegiatan Kelompokku: mengurutkan kartu rukun Islam."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "56-57"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "62",
+          "68"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku B no. 1 dan Ayo Kerjakan no. 2."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "62"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku B no. 2."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "60",
+          "62"
+        ]
+      },
+      "catatan": "Dari Kuuji Kemampuanku B no. 3. Lafal dibacakan qari."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "59"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "64"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku C no. 1."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "64"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku C no. 2."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "62-63",
+          "64"
+        ]
+      },
+      "catatan": "Dari tabel arti dan Kuuji Kemampuanku C no. 3 (Asyhadu artinya aku bersaksi); make a match BG hlm. 94."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "62"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "66"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku D no. 1."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Ayo Kerjakan no. 3."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "66"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku D no. 2."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "68"
+        ]
+      },
+      "catatan": "Ayo Kerjakan no. 4."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "66"
+        ]
+      },
+      "catatan": "Kuuji Kemampuanku D no. 3."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "67"
+        ]
+      }
+    }
+  ],
+  "alatBantu": [
+    "alat-tokoh-pai",
+    "alat-kartu-rukun",
+    "alat-kaligrafi-tebal"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Subbab A-D dari buku; pemecahan subbab B dan D menjadi dua bagian materi adalah usulan penyusun."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Diringkas dari Rangkuman Buku Siswa hlm. 68."
+    },
+    {
+      "bagian": "konsep, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun; kesalahan \"salat-ketiga\" dari soal Kuuji Kemampuanku A no. 3."
+    },
+    {
+      "bagian": "ideInteraksi dan ideGame",
+      "keterangan": "Usulan penyusun; kereta dan stasiun rukun Islam dari Kegiatan Kelompokku (BG hlm. 86)."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Usulan penyusun, mengacu ke Aku Ingin Tahu (BS hlm. 70)."
+    },
+    {
+      "bagian": "pilihan pengecoh",
+      "keterangan": "Soal isian buku diubah menjadi pilihan; pengecoh dibuat penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Elemen: CP fase di BG hlm. 2 tidak menyebut rukun Islam secara khusus. Bab ini dipetakan ke aspek akidah (syahadat) dan ibadah (salat, puasa); CP per tahun dari Kelas 1 Semester 1 butir d (BG hlm. 3). Mohon dicek.",
+    "TP dari BG hlm. 82, ditulis persis termasuk salah ketik buku (\"rukun islam\", \"ilusrasi\"). TP 2 \"menyayangi ayah dan bunda\" tidak dibahas khusus di subbab mana pun; dipetakan ke subbab D (Aku Anak Muslim: membantu ibu) sebagai usulan.",
+    "Lafal Arab syahadat tauhid dan syahadat rasul diketik ulang dari BS hlm. 59-60. Mohon dicocokkan.",
+    "Kunci Ayo Kerjakan no. 2 di BG hlm. 101 menulis \"persaksian\", sedangkan BS memakai \"kesaksian\". Soal mengikuti BS.",
+    "Ayo Kerjakan no. 5 (\"Bagaimana jika tidak salat?\" kunci: berdosa) tidak dijadikan soal aplikasi supaya nada soal tetap positif untuk anak kelas 1. Mohon guru menilai apakah perlu dimasukkan.",
+    "Judul submateri 1 di BG hlm. 85 tertulis \"Pengertian Rukun Iman\" dan submateri 2 \"Mengenal Dua Kalimat Syahadat Beriman\" (salah ketik buku); berkas memakai judul subbab BS.",
+    "Lagu \"Dua Kalimat Syahadat\" (nada Naik Becak, BS hlm. 66): cek izin nada lagu sebelum direkam."
+  ]
+}

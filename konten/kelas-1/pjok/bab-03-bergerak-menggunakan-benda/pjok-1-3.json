@@ -1,0 +1,858 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-1-3",
+    "kelas": 1,
+    "mapel": "pjok",
+    "nomor": 3,
+    "judul": "Bergerak Menggunakan Benda",
+    "konsep": "gerak manipulatif (gerak menggunakan benda): melempar, menangkap, memukul, menendang, dan menggiring bola, serta memakainya dalam permainan sederhana",
+    "tujuan": [
+      "Peserta didik dapat menjelaskan dan mempraktikkan gerak dasar manipulatif."
+    ],
+    "sumber": "Panduan Guru PJOK SD/MI Kelas I (2024) hlm. 105-139; Buku Siswa PJOK SD/MI Kelas I (2024) hlm. 71-104",
+    "catatan": "Bab ini hanya punya subbab A-B; C-E (uji kemampuan, tambah pengetahuan, refleksi) dirujuk di rujukan.json. Gerak hanya bisa dinilai guru lewat praktik; soal app melatih pengetahuan gerak. Konsep, rangkuman, saran, ideInteraksi, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "gerak manipulatif",
+      "arti": "Gerak menggunakan benda, misalnya bola."
+    },
+    {
+      "kata": "melambung",
+      "arti": "Bola terbang tinggi lalu turun."
+    },
+    {
+      "kata": "memantul",
+      "arti": "Bola dilempar ke lantai lalu naik lagi."
+    },
+    {
+      "kata": "menggiring",
+      "arti": "Membawa bola sambil bergerak, dengan kaki atau tangan."
+    },
+    {
+      "kata": "kaki tumpu",
+      "arti": "Kaki yang menahan badan saat kaki lain menendang."
+    },
+    {
+      "kata": "sasaran",
+      "arti": "Tempat yang dituju lemparan atau tendangan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "mata-tidak-ke-bola",
+      "anggapan": "Menangkap bola sambil melihat ke arah lain.",
+      "pelurusan": "Pandangan mata selalu ke arah datangnya bola."
+    },
+    {
+      "id": "langsung-jarak-jauh",
+      "anggapan": "Melempar dan menendang langsung dari jauh.",
+      "pelurusan": "Mulai dari jarak dekat. Perpanjang jarak bila sudah bisa."
+    }
+  ],
+  "materi": [
+    {
+      "id": "gerak-manipulatif",
+      "judul": "Apa itu gerak menggunakan benda?",
+      "penjelasan": [
+        "Saat main sepak bola, kamu menggiring bola.",
+        "Kamu juga menendang, melempar, dan menangkap bola.",
+        "Gerak memakai benda disebut gerak manipulatif.",
+        "Bendanya bisa bola, tongkat, tali, raket, atau kayu pemukul."
+      ],
+      "contoh": [
+        "Menendang bola.",
+        "Memukul bola dengan raket.",
+        "Melempar dan menangkap bola."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di lapangan: bola, raket, kayu pemukul. Tokoh memperagakan gerak dengan benda itu, lalu anak mencentang gerak yang pernah ia lakukan.",
+      "gambar": [
+        "Anak-anak bermain bola di lapangan.",
+        "Kartu kegiatan memakai bola, raket, dan kayu pemukul."
+      ]
+    },
+    {
+      "id": "melempar",
+      "judul": "Melempar bola",
+      "penjelasan": [
+        "Bola bisa dilempar dengan satu atau dua tangan.",
+        "Mulai dari jarak dekat bersama 3-4 teman.",
+        "Lempar lurus: ayun lengan dari depan dada.",
+        "Lempar melambung: ayun lengan dari atas kepala.",
+        "Lempar memantul: dorong kedua lengan ke bawah.",
+        "Bola kecil menggelinding: ayun lengan dari belakang.",
+        "Bila sudah bisa, perpanjang jaraknya."
+      ],
+      "contoh": [
+        "Melempar bola plastik besar dengan dua tangan.",
+        "Melempar bola kecil dengan satu tangan ke sasaran."
+      ],
+      "ideInteraksi": "Anak memilih arah ayunan lengan (depan dada, atas kepala, ke bawah, dari belakang), lalu melihat bola terbang lurus, melambung, memantul, atau menggelinding.",
+      "gambar": [
+        "Anak melempar bola besar dengan satu tangan dan dua tangan.",
+        "Lima cara melempar bola besar dan tiga cara melempar bola kecil.",
+        "Arah ayunan lengan untuk tiap jenis lemparan."
+      ]
+    },
+    {
+      "id": "menangkap",
+      "judul": "Menangkap bola",
+      "penjelasan": [
+        "Berdiri tegak menghadap bola.",
+        "Mata melihat ke arah datangnya bola.",
+        "Bola besar: tangkap dengan kedua tangan, tarik ke dada.",
+        "Bola kecil: telapak tangan seperti mangkuk.",
+        "Bola dari atas? Arahkan tangan ke atas.",
+        "Bola menggelinding? Berlututlah, tangan di depan lutut.",
+        "Hitung berapa bola yang kamu tangkap."
+      ],
+      "contoh": [
+        "Menangkap bola besar yang dipantulkan teman.",
+        "Menangkap bola kecil yang dilempar sendiri ke atas."
+      ],
+      "ideInteraksi": "Bola datang dari atas, lurus, atau menggelinding. Anak memilih sikap tangan yang cocok, lalu tokoh menangkap bola.",
+      "gambar": [
+        "Empat cara menangkap bola besar: dari atas, melambung, lurus, dipantulkan.",
+        "Empat cara menangkap bola kecil: dilempar sendiri, lurus, melambung, menggelinding.",
+        "Sikap tangan menangkap bola melambung dan lurus; berlutut untuk bola menggelinding."
+      ]
+    },
+    {
+      "id": "memukul",
+      "judul": "Memukul bola",
+      "penjelasan": [
+        "Bola bisa dipukul dengan satu atau dua tangan.",
+        "Bisa juga dengan kayu pemukul.",
+        "Mulai dengan balon. Pukul balon ke atas.",
+        "Jangan sampai balon jatuh ke lantai.",
+        "Lalu pukul balon ke depan melewati tali.",
+        "Pakai pemukul yang lebar dulu, pegang dengan dua tangan.",
+        "Bila sudah bisa, pakai pemukul yang lebih kecil."
+      ],
+      "contoh": [
+        "Memukul balon ke atas berpasangan.",
+        "Memukul balon melewati tali.",
+        "Memukul bola dengan pemukul lebar."
+      ],
+      "ideInteraksi": "Anak mengetuk balon supaya tidak jatuh ke lantai. Lalu anak memilih pemukul dari yang lebar ke yang kecil.",
+      "gambar": [
+        "Anak memukul balon ke atas sendiri dan berpasangan.",
+        "Dua anak memukul balon melewati tali.",
+        "Anak memukul bola dengan pemukul lebar, lalu pemukul kecil."
+      ]
+    },
+    {
+      "id": "menendang",
+      "judul": "Menendang bola",
+      "penjelasan": [
+        "Berdiri di belakang bola.",
+        "Kaki tumpu di samping bola.",
+        "Kaki penendang di belakang bola.",
+        "Ayun kaki dari belakang ke depan.",
+        "Tendang tepat mengenai bola.",
+        "Mulai dari jarak dekat bersama pasangan."
+      ],
+      "contoh": [
+        "Menendang bola berpasangan.",
+        "Menendang bola ke gawang."
+      ],
+      "ideInteraksi": "Anak menyeret kaki tumpu ke samping bola, lalu mengetuk untuk mengayun kaki penendang. Bola meluncur ke gawang.",
+      "gambar": [
+        "Dua anak saling menendang bola.",
+        "Anak menendang bola ke gawang; kaki tumpu di samping bola."
+      ]
+    },
+    {
+      "id": "menggiring",
+      "judul": "Menggiring bola",
+      "penjelasan": [
+        "Bola bisa digiring dengan kaki atau tangan.",
+        "Dengan kaki: bawa bola ke depan di lintasan lurus.",
+        "Bila sudah bisa, giring sambil berlari.",
+        "Dengan tangan: badan condong, lutut sedikit ditekuk.",
+        "Pantulkan bola ke bawah dengan satu atau dua tangan.",
+        "Pandangan mata ke depan."
+      ],
+      "contoh": [
+        "Menggiring bola dengan kaki di lintasan lurus.",
+        "Memantulkan bola sambil berlari."
+      ],
+      "ideInteraksi": "Anak mengetuk tombol kiri-kanan supaya bola tetap dekat kaki tokoh di lintasan. Untuk tangan, anak mengetuk mengikuti irama pantulan.",
+      "gambar": [
+        "Anak menggiring bola dengan kaki di lintasan lurus.",
+        "Anak memantulkan bola dengan tangan sambil berjalan dan berlari."
+      ]
+    },
+    {
+      "id": "permainan-bola",
+      "judul": "Bermain dengan bola",
+      "penjelasan": [
+        "Bola keranjang: satu teman memegang keranjang.",
+        "Lempar bola ke keranjang bergantian.",
+        "Pemenang memasukkan bola paling banyak.",
+        "Merobohkan menara: tendang bola ke tiga botol bekas.",
+        "Pemenang paling cepat merobohkan semua botol.",
+        "Bola roket: tendang bola ke lima kaleng di sisi lawan."
+      ],
+      "contoh": [
+        "Bola keranjang dengan keranjang sampah plastik.",
+        "Merobohkan botol atau kaleng bekas dari jarak 3 meter."
+      ],
+      "ideInteraksi": "Anak memilih permainan. Anak mengatur arah dan kekuatan lemparan atau tendangan, lalu menghitung bola yang masuk dan botol yang roboh.",
+      "gambar": [
+        "Kelompok bermain bola keranjang; satu anak memegang keranjang sampah plastik.",
+        "Anak menendang bola ke tiga botol bekas.",
+        "Lapangan bola roket dengan lima kaleng di dua sisi."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bermain lempar tangkap bola di halaman. Perpanjang jaraknya sedikit demi sedikit.",
+      "belum-konsisten": "Latih menangkap bola besar dari jarak dekat. Ingatkan mata melihat bola.",
+      "perlu-didampingi": "Mulai dengan memukul balon ke atas bersama anak. Balon lambat dan aman. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal gerak menggunakan benda",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pilih gerak manipulatif",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang gerak menggunakan benda?",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "Berlari",
+                    "gambar": "Anak berlari tanpa benda"
+                  },
+                  {
+                    "id": "bungkuk",
+                    "label": "Membungkuk",
+                    "gambar": "Anak membungkuk"
+                  },
+                  {
+                    "id": "tendang",
+                    "label": "Menendang",
+                    "gambar": "Anak menendang bola"
+                  }
+                ],
+                "kunci": "tendang",
+                "petunjuk": "Cari yang memakai benda.",
+                "alasan": "Menendang memakai bola. Itu gerak manipulatif."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang gerak menggunakan benda?",
+                "pilihan": [
+                  {
+                    "id": "pilin",
+                    "label": "Memilin",
+                    "gambar": "Anak memutar pinggang"
+                  },
+                  {
+                    "id": "jalan",
+                    "label": "Berjalan",
+                    "gambar": "Anak berjalan"
+                  },
+                  {
+                    "id": "pukul",
+                    "label": "Memukul",
+                    "gambar": "Anak memukul bola dengan raket"
+                  }
+                ],
+                "kunci": "pukul",
+                "petunjuk": "Siapa yang memegang benda?",
+                "alasan": "Memukul bola dengan raket memakai benda."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Benda untuk bergerak",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Benda apa yang bisa dipakai bergerak?",
+                "pilihan": [
+                  {
+                    "id": "piring",
+                    "label": "Piring"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  },
+                  {
+                    "id": "bantal",
+                    "label": "Bantal tidur"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Ingat permainan sepak bola.",
+                "alasan": "Bola bisa dilempar, ditendang, dan digiring."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Gerak memakai benda disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "manipulatif",
+                    "label": "Gerak manipulatif"
+                  },
+                  {
+                    "id": "ditempat",
+                    "label": "Gerak di tempat"
+                  },
+                  {
+                    "id": "pindah",
+                    "label": "Gerak berpindah"
+                  }
+                ],
+                "kunci": "manipulatif",
+                "petunjuk": "Kata baru di bab ini.",
+                "alasan": "Gerak memakai benda disebut gerak manipulatif."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Melempar dan menangkap",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arah ayunan lengan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Ingin bola melambung. Lengan diayun dari mana?",
+                "pilihan": [
+                  {
+                    "id": "bawah",
+                    "label": "Didorong ke bawah"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Dari atas kepala"
+                  },
+                  {
+                    "id": "dada",
+                    "label": "Dari depan dada"
+                  }
+                ],
+                "kunci": "atas",
+                "petunjuk": "Bola melambung terbang tinggi.",
+                "alasan": "Lengan diayun dari atas kepala supaya bola melambung."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Ingin bola besar lurus. Lengan diayun dari mana?",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Dari atas kepala"
+                  },
+                  {
+                    "id": "belakang",
+                    "label": "Dari belakang"
+                  },
+                  {
+                    "id": "dada",
+                    "label": "Dari depan dada"
+                  }
+                ],
+                "kunci": "dada",
+                "petunjuk": "Bola dipegang di depan dada.",
+                "alasan": "Lengan diayun dari depan dada supaya bola lurus."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Ingin bola memantul. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "bawah",
+                    "label": "Dorong lengan ke bawah"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Ayun dari atas kepala"
+                  },
+                  {
+                    "id": "samping",
+                    "label": "Ayun dari samping"
+                  }
+                ],
+                "kunci": "bawah",
+                "petunjuk": "Bola harus menyentuh lantai dulu.",
+                "alasan": "Dorong kedua lengan ke bawah supaya bola memantul."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Cara menangkap",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat menangkap bola, mata melihat ke mana?",
+                "pilihan": [
+                  {
+                    "id": "teman",
+                    "label": "Ke teman lain"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Ke arah bola"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Ke kaki"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Bola harus terlihat terus.",
+                "alasan": "Pandangan mata ke arah datangnya bola."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Menangkap bola kecil. Telapak tangan seperti apa?",
+                "pilihan": [
+                  {
+                    "id": "tunjuk",
+                    "label": "Menunjuk"
+                  },
+                  {
+                    "id": "mangkuk",
+                    "label": "Seperti mangkuk"
+                  },
+                  {
+                    "id": "kepal",
+                    "label": "Mengepal"
+                  }
+                ],
+                "kunci": "mangkuk",
+                "petunjuk": "Tangan menampung bola.",
+                "alasan": "Kedua telapak tangan membentuk mangkuk."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Bola datang menggelinding. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "lutut",
+                    "label": "Berlutut, tangan di depan"
+                  },
+                  {
+                    "id": "lompat",
+                    "label": "Melompat tinggi"
+                  },
+                  {
+                    "id": "tutup",
+                    "label": "Menutup mata"
+                  }
+                ],
+                "kunci": "lutut",
+                "petunjuk": "Bola ada di bawah.",
+                "alasan": "Berlututlah. Taruh kedua tangan di depan lutut."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Urutan menangkap bola besar",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara menangkap bola besar.",
+                "butir": [
+                  "Berdiri tegak.",
+                  "Tangan menghadap arah bola.",
+                  "Tangkap dengan kedua tangan.",
+                  "Tarik bola ke dada."
+                ],
+                "petunjuk": "Mulai dari berdiri tegak.",
+                "alasan": "Berdiri, hadapkan tangan, tangkap, lalu tarik bola ke dada."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan latihan lempar tangkap.",
+                "butir": [
+                  "Cari pasangan.",
+                  "Mulai dari jarak dekat.",
+                  "Lempar dan tangkap bergantian.",
+                  "Perpanjang jaraknya."
+                ],
+                "petunjuk": "Mulai dari mencari teman.",
+                "alasan": "Cari pasangan, mulai dekat, gantian, lalu perpanjang jarak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Memukul, menendang, menggiring",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Memukul balon dan bola",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Memukul balon ke atas. Usahakan balon bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Diam di tangan"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak jatuh ke lantai"
+                  },
+                  {
+                    "id": "pecah",
+                    "label": "Pecah"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Terus pukul ke atas.",
+                "alasan": "Usahakan balon tidak menyentuh lantai."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mulai memukul bola dengan pemukul apa?",
+                "pilihan": [
+                  {
+                    "id": "tanpa",
+                    "label": "Tanpa pemukul"
+                  },
+                  {
+                    "id": "lebar",
+                    "label": "Pemukul yang lebar"
+                  },
+                  {
+                    "id": "kecil",
+                    "label": "Pemukul yang kecil"
+                  }
+                ],
+                "kunci": "lebar",
+                "petunjuk": "Yang lebar lebih mudah kena.",
+                "alasan": "Mulai dengan pemukul lebar. Lalu ganti yang lebih kecil."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menendang bola",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat menendang, kaki tumpu di mana?",
+                "pilihan": [
+                  {
+                    "id": "samping",
+                    "label": "Di samping bola"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Di atas bola"
+                  },
+                  {
+                    "id": "jauh",
+                    "label": "Jauh dari bola"
+                  }
+                ],
+                "kunci": "samping",
+                "petunjuk": "Kaki tumpu menahan badan.",
+                "alasan": "Kaki tumpu berada di samping bola."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kaki penendang diayun ke mana?",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Ke atas kepala"
+                  },
+                  {
+                    "id": "depan",
+                    "label": "Dari belakang ke depan"
+                  },
+                  {
+                    "id": "samping",
+                    "label": "Ke samping"
+                  }
+                ],
+                "kunci": "depan",
+                "petunjuk": "Bola harus maju.",
+                "alasan": "Ayun kaki dari belakang ke depan, tepat mengenai bola."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Urutan menendang",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara menendang bola.",
+                "butir": [
+                  "Berdiri di belakang bola.",
+                  "Kaki tumpu di samping bola.",
+                  "Ayun kaki penendang ke depan.",
+                  "Kaki mengenai bola."
+                ],
+                "petunjuk": "Mulai dari posisi badan.",
+                "alasan": "Berdiri di belakang bola, kaki tumpu di samping, ayun, kena bola."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan latihan memukul.",
+                "butir": [
+                  "Pukul balon ke atas.",
+                  "Pukul balon berpasangan.",
+                  "Pukul balon melewati tali.",
+                  "Pukul bola dengan pemukul."
+                ],
+                "petunjuk": "Mulai dari yang paling mudah.",
+                "alasan": "Mulai dari balon sendiri, berpasangan, melewati tali, lalu pemukul."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Menggiring bola",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Menggiring bola bisa memakai apa?",
+                "pilihan": [
+                  {
+                    "id": "tongkat",
+                    "label": "Tongkat saja"
+                  },
+                  {
+                    "id": "kakitangan",
+                    "label": "Kaki atau tangan"
+                  },
+                  {
+                    "id": "kepala",
+                    "label": "Kepala saja"
+                  }
+                ],
+                "kunci": "kakitangan",
+                "petunjuk": "Ada dua cara di buku.",
+                "alasan": "Bola bisa digiring dengan kaki atau tangan."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Menggiring dengan tangan. Bola diapakan?",
+                "pilihan": [
+                  {
+                    "id": "tendang",
+                    "label": "Ditendang"
+                  },
+                  {
+                    "id": "pantul",
+                    "label": "Dipantulkan ke bawah"
+                  },
+                  {
+                    "id": "lempar",
+                    "label": "Dilempar tinggi"
+                  }
+                ],
+                "kunci": "pantul",
+                "petunjuk": "Bola naik turun dari lantai.",
+                "alasan": "Bola dipantulkan ke bawah dengan satu atau dua tangan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Permainan dengan bola",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Pemenang permainan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Siapa pemenang bola keranjang?",
+                "pilihan": [
+                  {
+                    "id": "banyak",
+                    "label": "Paling banyak memasukkan bola"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Paling tinggi badannya"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Paling lambat"
+                  }
+                ],
+                "kunci": "banyak",
+                "petunjuk": "Hitung bola yang masuk.",
+                "alasan": "Kelompok yang paling banyak memasukkan bola menang."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Siapa pemenang merobohkan menara?",
+                "pilihan": [
+                  {
+                    "id": "keras",
+                    "label": "Paling keras berteriak"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Paling cepat merobohkan botol"
+                  },
+                  {
+                    "id": "banyak",
+                    "label": "Paling banyak anggota"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Ini lomba cepat.",
+                "alasan": "Kelompok yang paling cepat merobohkan semua botol menang."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Gerak dalam permainan",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan geraknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bola keranjang",
+                    "gambarKiri": "Anak melempar bola ke keranjang",
+                    "kanan": "melempar"
+                  },
+                  {
+                    "kiri": "Merobohkan menara",
+                    "gambarKiri": "Anak menendang bola ke botol",
+                    "kanan": "menendang"
+                  }
+                ],
+                "petunjuk": "Bola dipegang atau ditendang?",
+                "alasan": "Bola keranjang memakai lemparan. Merobohkan menara memakai tendangan."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan permainan dengan geraknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bola roket",
+                    "gambarKiri": "Anak menendang bola ke kaleng",
+                    "kanan": "menendang"
+                  },
+                  {
+                    "kiri": "Bola keranjang",
+                    "gambarKiri": "Anak melempar bola ke keranjang",
+                    "kanan": "melempar"
+                  }
+                ],
+                "petunjuk": "Lihat gambar anaknya.",
+                "alasan": "Bola roket memakai tendangan. Bola keranjang memakai lemparan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Benda dalam permainan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Menara dalam permainan dibuat dari apa?",
+                "pilihan": [
+                  {
+                    "id": "botol",
+                    "label": "Botol atau kaleng bekas"
+                  },
+                  {
+                    "id": "batu",
+                    "label": "Batu besar"
+                  },
+                  {
+                    "id": "kaca",
+                    "label": "Gelas kaca"
+                  }
+                ],
+                "kunci": "botol",
+                "petunjuk": "Benda bekas yang aman.",
+                "alasan": "Menara dibuat dari tiga botol atau kaleng bekas."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Bola keranjang memakai keranjang apa?",
+                "pilihan": [
+                  {
+                    "id": "sampah",
+                    "label": "Keranjang sampah plastik"
+                  },
+                  {
+                    "id": "besi",
+                    "label": "Keranjang besi tinggi"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tanpa keranjang"
+                  }
+                ],
+                "kunci": "sampah",
+                "petunjuk": "Benda yang ada di kelas.",
+                "alasan": "Satu teman memegang keranjang sampah plastik."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Gerak memakai benda disebut gerak manipulatif.",
+    "Melempar, menangkap, memukul, menendang, dan menggiring memakai bola.",
+    "Mata selalu melihat ke arah bola.",
+    "Mulai dari jarak dekat, lalu perpanjang jaraknya."
+  ]
+}

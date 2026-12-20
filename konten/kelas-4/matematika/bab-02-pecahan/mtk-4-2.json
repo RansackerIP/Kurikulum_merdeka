@@ -1,0 +1,1587 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-4-2",
+    "kelas": 4,
+    "mapel": "mtk",
+    "nomor": 2,
+    "judul": "Pecahan",
+    "konsep": "pecahan: membandingkan dan mengurutkan pecahan berpembilang satu dan berpenyebut sama, pecahan senilai, pecahan desimal persepuluhan dan perseratusan, serta hubungannya dengan persen",
+    "tujuan": [
+      "membandingkan dua pecahan dengan pembilang satu",
+      "mengurutkan antar pecahan dengan pembilang satu",
+      "membandingkan dua pecahan dengan penyebut yang sama",
+      "mengurutkan antar pecahan dengan penyebut yang sama",
+      "mengenali pecahan senilai menggunakan gambar dan simbol matematika",
+      "menyatakan pecahan desimal persepuluhan dan perseratusan",
+      "menghubungkan pecahan desimal perseratusan dengan konsep persen"
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas IV (2022) hlm. 89-120; Buku Siswa Matematika SD/MI Kelas IV (2022) hlm. 55-84.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 89 (nomor 1.1-1.7 di buku). Di teks yang diucapkan, pecahan ditulis dengan kata (satu per dua); lambang 1/2 hanya di label pilihan dan kutipan."
+  },
+  "kataKunci": [
+    {
+      "kata": "pecahan",
+      "arti": "Bagian dari sesuatu yang utuh, yang dibagi menjadi bagian-bagian sama besar."
+    },
+    {
+      "kata": "pembilang",
+      "arti": "Bilangan di atas garis pecahan: banyak bagian yang diambil atau diarsir."
+    },
+    {
+      "kata": "penyebut",
+      "arti": "Bilangan di bawah garis pecahan: banyak bagian sama besar seluruhnya."
+    },
+    {
+      "kata": "pecahan senilai",
+      "arti": "Pecahan yang berbeda tulisan tetapi sama besar, misalnya satu per tiga dan dua per enam."
+    },
+    {
+      "kata": "pecahan desimal",
+      "arti": "Pecahan berpenyebut 10 atau 100 yang ditulis dengan koma, misalnya 0,3."
+    },
+    {
+      "kata": "persepuluhan",
+      "arti": "Satu angka di belakang koma; penyebutnya 10."
+    },
+    {
+      "kata": "perseratusan",
+      "arti": "Dua angka di belakang koma; penyebutnya 100."
+    },
+    {
+      "kata": "persen",
+      "arti": "Pecahan berpenyebut seratus, ditulis dengan tanda %."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "penyebut-besar-lebih-besar",
+      "anggapan": "Satu per sepuluh dianggap lebih besar dari satu per lima karena 10 lebih besar dari 5.",
+      "pelurusan": "Pada pembilang satu, makin besar penyebutnya makin kecil tiap bagian. Satu per lima lebih besar."
+    },
+    {
+      "id": "bagian-tidak-sama",
+      "anggapan": "Benda yang dipotong tidak sama besar tetap disebut pecahan.",
+      "pelurusan": "Pecahan dibuat dari bagian yang sama besar."
+    },
+    {
+      "id": "senilai-tambah",
+      "anggapan": "Pecahan senilai dicari dengan menambah pembilang dan penyebut dengan bilangan yang sama.",
+      "pelurusan": "Kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama."
+    },
+    {
+      "id": "koma-salah-tempat",
+      "anggapan": "Tujuh per seratus ditulis 0,7.",
+      "pelurusan": "Penyebut 100 berarti dua angka di belakang koma: 0,07."
+    },
+    {
+      "id": "persen-geser-sekali",
+      "anggapan": "0,35 diubah menjadi 3,5% karena koma digeser satu kali.",
+      "pelurusan": "Kalikan dengan 100%: koma digeser dua kali ke kanan, jadi 35%."
+    }
+  ],
+  "materi": [
+    {
+      "id": "mengenal-pecahan",
+      "judul": "Mengenal pecahan",
+      "penjelasan": [
+        "Ibu guru memotong satu pizza menjadi 4 bagian yang sama.",
+        "Empat anak masing-masing mendapat satu bagian.",
+        "Satu dari empat bagian ditulis 1/4, dibaca satu per empat.",
+        "Bilangan di atas disebut pembilang. Bilangan di bawah disebut penyebut.",
+        "Penyebut menunjukkan banyak bagian sama besar. Pembilang menunjukkan bagian yang diambil.",
+        "Bagian-bagiannya harus sama besar."
+      ],
+      "contoh": [
+        "Satu dari dua bagian segitiga: satu per dua.",
+        "Satu dari sepuluh kotak: satu per sepuluh.",
+        "Satu dari lima kelopak kipas: satu per lima."
+      ],
+      "ideInteraksi": "Anak memotong lingkaran kertas dengan garis melalui titik tengah menjadi 2, 3, 4, atau 6 bagian, lalu mewarnai satu bagian. Pecahannya muncul di samping.",
+      "gambar": [
+        "Ibu guru memotong pizza menjadi empat bagian sama besar untuk empat siswa.",
+        "Lingkaran kertas origami yang dibagi dan diwarnai satu bagian."
+      ]
+    },
+    {
+      "id": "pembilang-satu",
+      "judul": "Membandingkan pecahan berpembilang satu",
+      "penjelasan": [
+        "Dua pita sama panjang. Pita pertama dibagi 2, pita kedua dibagi 4.",
+        "Satu per dua arsirannya lebih besar dari satu per empat.",
+        "Jadi satu per dua lebih dari satu per empat.",
+        "Bila pembilangnya sama-sama satu, lihat penyebutnya.",
+        "Makin besar penyebut, makin kecil tiap bagian.",
+        "Satu per sepuluh kurang dari satu per lima."
+      ],
+      "contoh": [
+        "1/2 > 1/4",
+        "1/10 < 1/5",
+        "Urutan dari terkecil: 1/4, 1/3, 1/2"
+      ],
+      "ideInteraksi": "Dua pita sama panjang berjajar. Anak menggeser jumlah potongan tiap pita; arsiran satu bagian menyusut atau membesar, dan tanda > atau < berubah.",
+      "gambar": [
+        "Dua pita sama panjang: satu dibagi dua, satu dibagi empat, masing-masing satu bagian diarsir."
+      ]
+    },
+    {
+      "id": "penyebut-sama",
+      "judul": "Membandingkan pecahan berpenyebut sama",
+      "penjelasan": [
+        "Dua pita sama panjang, masing-masing dibagi 3 bagian.",
+        "Pita pertama diarsir 1 bagian, pita kedua 2 bagian.",
+        "Satu per tiga kurang dari dua per tiga.",
+        "Bila penyebutnya sama, bandingkan pembilangnya.",
+        "Makin besar pembilang, makin besar pecahannya."
+      ],
+      "contoh": [
+        "1/3 < 2/3",
+        "2/10 > 1/10",
+        "Urutan dari terkecil: 1/6, 3/6, 5/6"
+      ],
+      "ideInteraksi": "Anak mengetuk bagian pita untuk mengarsir. Dua pita berpenyebut sama dibandingkan; pita dengan arsiran lebih panjang menyala.",
+      "gambar": [
+        "Dua pita dibagi tiga: satu diarsir satu bagian, satu diarsir dua bagian.",
+        "Tiga segi enam dibagi enam segitiga, diarsir 5, 3, dan 1 bagian."
+      ]
+    },
+    {
+      "id": "pecahan-senilai",
+      "judul": "Pecahan senilai",
+      "penjelasan": [
+        "Ibu Guru punya dua cokelat yang sama besar.",
+        "Cokelat pertama dibagi 6, Putu mendapat 2 bagian, yaitu dua per enam.",
+        "Cokelat kedua dibagi 3, Putu mendapat 1 bagian, yaitu satu per tiga.",
+        "Bagian Putu sama besar. Jadi dua per enam senilai dengan satu per tiga.",
+        "Pecahan senilai didapat dengan mengalikan pembilang dan penyebut dengan bilangan yang sama.",
+        "Bisa juga dengan membagi pembilang dan penyebut dengan bilangan yang sama."
+      ],
+      "contoh": [
+        "1/3 = 2/6 (dikali 2)",
+        "2/6 = 1/3 (dibagi 2)",
+        "1/2 = 2/4",
+        "1/4 = 4/16"
+      ],
+      "ideInteraksi": "Dua batang cokelat sama besar ditumpuk. Anak memotong yang satu menjadi 3 dan yang lain menjadi 6; bagian Putu di kedua cokelat diimpitkan dan ternyata sama panjang.",
+      "gambar": [
+        "Ibu Guru membagi dua batang cokelat kepada Putu, Karel, dan Azizah.",
+        "Kertas origami dilipat 4 dan 16 bagian, diwarnai 1 dan 4 bagian."
+      ]
+    },
+    {
+      "id": "desimal-persepuluhan",
+      "judul": "Pecahan desimal persepuluhan",
+      "penjelasan": [
+        "Ada 10 roti. Satu roti diolesi selai cokelat.",
+        "Bagian itu satu per sepuluh.",
+        "Satu per sepuluh bisa ditulis 0,1.",
+        "Tiga per sepuluh ditulis 0,3.",
+        "Satu angka di belakang koma berarti penyebutnya 10."
+      ],
+      "contoh": [
+        "1/10 = 0,1",
+        "5/10 = 0,5",
+        "25/10 = 2,5"
+      ],
+      "ideInteraksi": "Sepuluh roti berjajar. Anak mengoles selai pada beberapa roti; pecahan dan bentuk desimalnya berubah bersamaan.",
+      "gambar": [
+        "Sepuluh roti tawar berjajar, satu roti diolesi selai cokelat."
+      ]
+    },
+    {
+      "id": "desimal-perseratusan",
+      "judul": "Pecahan desimal perseratusan",
+      "penjelasan": [
+        "Ada 100 biskuit. Satu biskuit diolesi selai cokelat.",
+        "Bagian itu satu per seratus, ditulis 0,01.",
+        "Tujuh per seratus ditulis 0,07.",
+        "Dua angka di belakang koma berarti penyebutnya 100.",
+        "Contohnya 0,25 sama dengan dua puluh lima per seratus."
+      ],
+      "contoh": [
+        "1/100 = 0,01",
+        "7/100 = 0,07",
+        "15/100 = 0,15",
+        "62/100 = 0,62"
+      ],
+      "ideInteraksi": "Petak 10 x 10 berisi 100 biskuit. Anak mewarnai petak; pecahan per seratus dan desimalnya ikut berubah.",
+      "gambar": [
+        "Petak 10 x 10 berisi seratus biskuit; satu biskuit diolesi selai."
+      ]
+    },
+    {
+      "id": "persen",
+      "judul": "Persen",
+      "penjelasan": [
+        "Di swalayan sering ada potongan harga dalam persen.",
+        "Persen adalah pecahan berpenyebut seratus. Tandanya %.",
+        "Lima persen artinya lima per seratus.",
+        "Mengubah desimal ke persen: ubah dulu menjadi per seratus.",
+        "0,75 = tujuh puluh lima per seratus = 75%.",
+        "20 dari 50 siswa sama dengan 40 per seratus, yaitu 40%."
+      ],
+      "contoh": [
+        "0,35 = 35/100 = 35%",
+        "2,46 = 246/100 = 246%",
+        "5% = 5/100"
+      ],
+      "ideInteraksi": "Petak 100 kotak. Anak mewarnai sejumlah kotak; desimal, pecahan per seratus, dan persennya tampil berdampingan.",
+      "gambar": [
+        "Swalayan dengan label potongan harga bertanda persen.",
+        "Lapangan sekolah: 20 dari 50 siswa sedang berolahraga."
+      ]
+    },
+    {
+      "id": "persen-cara-langsung",
+      "judul": "Cara langsung mengubah ke persen",
+      "penjelasan": [
+        "Desimal perseratusan bisa langsung dikalikan 100%.",
+        "0,36 × 100% = 36%.",
+        "Caranya mudah: geser koma dua kali ke kanan.",
+        "2,36 menjadi 236%.",
+        "Sebaliknya, persen ke desimal: geser koma dua kali ke kiri.",
+        "18% menjadi 0,18."
+      ],
+      "contoh": [
+        "0,25 × 100% = 25%",
+        "1,15 = 115%",
+        "123% = 1,23"
+      ],
+      "ideInteraksi": "Anak menyeret tanda koma ke kanan dua langkah; angka berubah menjadi persen dan tanda % muncul.",
+      "gambar": [
+        "Bilangan desimal dengan panah koma bergeser dua kali ke kanan."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membagi kue atau buah sama besar di rumah, lalu menyebut pecahannya dan membandingkan dua potongan.",
+      "belum-konsisten": "Lipat kertas menjadi 2, 4, dan 8 bagian. Warnai satu bagian tiap kertas, lalu bandingkan mana yang lebih besar.",
+      "perlu-didampingi": "Mulai dari setengah dan seperempat dengan benda nyata seperti roti atau kertas. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengenal pecahan, membandingkan dan mengurutkan pecahan berpembilang satu (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pecahan dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa bagian yang diarsir?",
+                "gambar": "Segitiga dibagi dua bagian sama besar oleh garis tegak; satu bagian diarsir kuning.",
+                "pilihan": [
+                  {
+                    "id": "1-per-2",
+                    "label": "1/2"
+                  },
+                  {
+                    "id": "1-per-3",
+                    "label": "1/3"
+                  },
+                  {
+                    "id": "2-per-1",
+                    "label": "2/1"
+                  }
+                ],
+                "kunci": "1-per-2",
+                "petunjuk": "Hitung semua bagian yang sama besar. Itu penyebutnya.",
+                "alasan": "Segitiga dibagi 2 bagian sama besar, 1 diarsir. Jadi satu per dua."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa bagian yang diarsir?",
+                "gambar": "Persegi panjang dibagi 4 kotak berjajar; kotak paling kiri diarsir.",
+                "pilihan": [
+                  {
+                    "id": "1-per-3",
+                    "label": "1/3"
+                  },
+                  {
+                    "id": "1-per-4",
+                    "label": "1/4"
+                  },
+                  {
+                    "id": "4-per-1",
+                    "label": "4/1"
+                  }
+                ],
+                "kunci": "1-per-4",
+                "petunjuk": "Hitung semua kotak.",
+                "alasan": "Ada 4 kotak sama besar, 1 diarsir. Jadi satu per empat."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa bagian yang diarsir?",
+                "gambar": "Persegi panjang 2 baris x 5 kolom; satu kotak kiri atas diarsir.",
+                "pilihan": [
+                  {
+                    "id": "1-per-5",
+                    "label": "1/5"
+                  },
+                  {
+                    "id": "1-per-9",
+                    "label": "1/9"
+                  },
+                  {
+                    "id": "1-per-10",
+                    "label": "1/10"
+                  }
+                ],
+                "kunci": "1-per-10",
+                "petunjuk": "Hitung semua kotak di kedua baris.",
+                "alasan": "Ada 10 kotak sama besar, 1 diarsir. Jadi satu per sepuluh."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Pizza dipotong 4 sama besar untuk 4 anak. Berapa bagian tiap anak?",
+                "pilihan": [
+                  {
+                    "id": "1-per-4",
+                    "label": "1/4"
+                  },
+                  {
+                    "id": "1-per-2",
+                    "label": "1/2"
+                  },
+                  {
+                    "id": "4-per-1",
+                    "label": "4/1"
+                  }
+                ],
+                "kunci": "1-per-4",
+                "petunjuk": "Satu anak mendapat satu potong dari empat.",
+                "alasan": "Satu dari empat bagian sama besar adalah satu per empat."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Membandingkan pembilang satu",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "1/5 ... 1/3",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)",
+                    "kesalahan": "penyebut-besar-lebih-besar"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Pembilangnya sama. Penyebut lebih besar berarti bagiannya lebih kecil.",
+                "alasan": "Satu per lima kurang dari satu per tiga, karena dibagi lebih banyak."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "1/4 ... 1/5",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)",
+                    "kesalahan": "penyebut-besar-lebih-besar"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)"
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Dibagi 4 atau dibagi 5, mana potongannya lebih besar?",
+                "alasan": "Satu per empat lebih dari satu per lima."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "1/10 ... 1/5",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)"
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)",
+                    "kesalahan": "penyebut-besar-lebih-besar"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Bandingkan penyebutnya: 10 dan 5.",
+                "alasan": "Satu per sepuluh kurang dari satu per lima."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "1/11 ... 1/13",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)",
+                    "kesalahan": "penyebut-besar-lebih-besar"
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Penyebut lebih kecil berarti potongan lebih besar.",
+                "alasan": "Satu per sebelas lebih dari satu per tiga belas."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mengurutkan pembilang satu",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "1/4",
+                  "1/3",
+                  "1/2"
+                ],
+                "petunjuk": "Pita yang dibagi paling banyak punya potongan paling kecil.",
+                "alasan": "Satu per empat paling kecil, lalu satu per tiga, lalu satu per dua."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "1/21",
+                  "1/17",
+                  "1/13"
+                ],
+                "petunjuk": "Penyebut paling besar berarti pecahan paling kecil.",
+                "alasan": "Satu per dua puluh satu paling kecil, satu per tiga belas paling besar."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "1/10",
+                  "1/5",
+                  "1/2"
+                ],
+                "petunjuk": "Bandingkan penyebutnya: 10, 5, dan 2.",
+                "alasan": "Satu per sepuluh paling kecil, satu per dua paling besar."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Soal cerita pembilang satu",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih berat?",
+                "cerita": "Tiara punya bawang putih setengah kilogram dan gula seperempat kilogram.",
+                "pilihan": [
+                  {
+                    "id": "gula",
+                    "label": "gula"
+                  },
+                  {
+                    "id": "sama-berat",
+                    "label": "sama berat"
+                  },
+                  {
+                    "id": "bawang-putih",
+                    "label": "bawang putih"
+                  }
+                ],
+                "kunci": "bawang-putih",
+                "petunjuk": "Bandingkan satu per dua dan satu per empat.",
+                "alasan": "Satu per dua lebih dari satu per empat. Jadi bawang putih lebih berat."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Mana daerah arsir yang lebih besar?",
+                "gambar": "Dua segitiga sama besar: kiri dibagi 2, kanan dibagi 3; masing-masing satu bagian diarsir.",
+                "pilihan": [
+                  {
+                    "id": "satu-per-dua",
+                    "label": "satu per dua"
+                  },
+                  {
+                    "id": "satu-per-tiga",
+                    "label": "satu per tiga"
+                  },
+                  {
+                    "id": "sama-besar",
+                    "label": "sama besar"
+                  }
+                ],
+                "kunci": "satu-per-dua",
+                "petunjuk": "Kedua segitiga sama besar. Mana yang dibagi lebih sedikit?",
+                "alasan": "Segitiga dibagi 2 punya bagian lebih besar dari segitiga dibagi 3."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Mana daerah arsir yang lebih kecil?",
+                "gambar": "Dua persegi panjang sama besar: kiri 6 kotak dengan 1 diarsir, kanan 3 bagian dengan 1 diarsir.",
+                "pilihan": [
+                  {
+                    "id": "satu-per-tiga",
+                    "label": "satu per tiga"
+                  },
+                  {
+                    "id": "satu-per-enam",
+                    "label": "satu per enam"
+                  },
+                  {
+                    "id": "sama-besar",
+                    "label": "sama besar"
+                  }
+                ],
+                "kunci": "satu-per-enam",
+                "petunjuk": "Hitung banyak bagian tiap bangun.",
+                "alasan": "Bangun kiri dibagi 6, bangun kanan dibagi 3. Satu per enam lebih kecil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B-C: membandingkan dan mengurutkan pecahan berpenyebut sama, serta mengenali pecahan senilai (TP 3, 4, 5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Membandingkan penyebut sama",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "1/5 ... 3/5",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)"
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Penyebutnya sama. Bandingkan pembilangnya.",
+                "alasan": "Satu bagian kurang dari tiga bagian. Jadi satu per lima kurang dari tiga per lima."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "3/8 ... 2/8",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Bandingkan pembilang: 3 dan 2.",
+                "alasan": "Tiga per delapan lebih dari dua per delapan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "11/13 ... 12/13",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Penyebut sama, lihat pembilang.",
+                "alasan": "Sebelas per tiga belas kurang dari dua belas per tiga belas."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Tanda apa yang tepat?",
+                "kutipan": "3/17 ... 11/17",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": "lebih dari (>)"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "sama dengan (=)"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "kurang dari (<)"
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Bandingkan 3 dan 11.",
+                "alasan": "Tiga per tujuh belas kurang dari sebelas per tujuh belas."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mengurutkan penyebut sama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "1/6",
+                  "3/6",
+                  "5/6"
+                ],
+                "petunjuk": "Hitung bagian yang diarsir tiap segi enam.",
+                "alasan": "Diarsir 1, 3, dan 5 dari 6 bagian. Urutannya satu per enam, tiga per enam, lima per enam."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "2/8",
+                  "5/8",
+                  "7/8"
+                ],
+                "petunjuk": "Penyebut sama. Urutkan pembilangnya.",
+                "alasan": "Pembilang 2, 5, 7. Jadi dua per delapan, lima per delapan, tujuh per delapan."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "12/16",
+                  "14/16",
+                  "15/16"
+                ],
+                "petunjuk": "Bandingkan 12, 14, dan 15.",
+                "alasan": "Dua belas per enam belas paling kecil, lima belas per enam belas paling besar."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Soal cerita penyebut sama",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Tongkat siapa yang lebih panjang?",
+                "cerita": "Tongkat Asep panjangnya tiga per enam meter. Tongkat Azizah dua per enam meter.",
+                "pilihan": [
+                  {
+                    "id": "asep",
+                    "label": "Asep"
+                  },
+                  {
+                    "id": "azizah",
+                    "label": "Azizah"
+                  },
+                  {
+                    "id": "sama-panjang",
+                    "label": "sama panjang"
+                  }
+                ],
+                "kunci": "asep",
+                "petunjuk": "Bandingkan tiga per enam dan dua per enam.",
+                "alasan": "Tiga per enam lebih dari dua per enam. Tongkat Asep lebih panjang."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang menerima semangka paling besar?",
+                "cerita": "Ibu punya satu semangka. Seperempatnya untuk Helen. Sisanya untuk Putu.",
+                "pilihan": [
+                  {
+                    "id": "helen",
+                    "label": "Helen"
+                  },
+                  {
+                    "id": "putu",
+                    "label": "Putu"
+                  },
+                  {
+                    "id": "sama-besar",
+                    "label": "sama besar"
+                  }
+                ],
+                "kunci": "putu",
+                "petunjuk": "Seperempat untuk Helen. Sisanya berapa per empat?",
+                "alasan": "Helen satu per empat, Putu tiga per empat. Bagian Putu lebih besar."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang menerima roti paling sedikit?",
+                "cerita": "Bibi memberi Wiwin satu per tiga roti dan Tomas dua per tiga roti.",
+                "pilihan": [
+                  {
+                    "id": "tomas",
+                    "label": "Tomas"
+                  },
+                  {
+                    "id": "sama-banyak",
+                    "label": "sama banyak"
+                  },
+                  {
+                    "id": "wiwin",
+                    "label": "Wiwin"
+                  }
+                ],
+                "kunci": "wiwin",
+                "petunjuk": "Bandingkan satu per tiga dan dua per tiga.",
+                "alasan": "Satu per tiga kurang dari dua per tiga. Bagian Wiwin paling sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Mengenali pecahan senilai",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Pecahan mana yang senilai dengan satu per dua?",
+                "gambar": "Dua persegi sama besar: kiri dibagi 2 dengan 1 diarsir, kanan dibagi 4 dengan 2 diarsir.",
+                "pilihan": [
+                  {
+                    "id": "2-per-4",
+                    "label": "2/4"
+                  },
+                  {
+                    "id": "2-per-3",
+                    "label": "2/3",
+                    "kesalahan": "senilai-tambah"
+                  },
+                  {
+                    "id": "1-per-4",
+                    "label": "1/4"
+                  }
+                ],
+                "kunci": "2-per-4",
+                "petunjuk": "Gambar dua persegi sama besar. Arsir setengah dan dua per empat.",
+                "alasan": "Satu per dua dikali dua menjadi dua per empat. Luas arsirannya sama."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Pecahan mana yang senilai dengan satu per tiga?",
+                "pilihan": [
+                  {
+                    "id": "2-per-4",
+                    "label": "2/4",
+                    "kesalahan": "senilai-tambah"
+                  },
+                  {
+                    "id": "2-per-6",
+                    "label": "2/6"
+                  },
+                  {
+                    "id": "1-per-6",
+                    "label": "1/6"
+                  }
+                ],
+                "kunci": "2-per-6",
+                "petunjuk": "Kalikan pembilang dan penyebut dengan 2.",
+                "alasan": "Satu kali dua = dua, tiga kali dua = enam. Jadi dua per enam."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Pecahan mana yang senilai dengan tiga per sembilan?",
+                "pilihan": [
+                  {
+                    "id": "1-per-9",
+                    "label": "1/9"
+                  },
+                  {
+                    "id": "3-per-3",
+                    "label": "3/3"
+                  },
+                  {
+                    "id": "1-per-3",
+                    "label": "1/3"
+                  }
+                ],
+                "kunci": "1-per-3",
+                "petunjuk": "Bagi pembilang dan penyebut dengan 3.",
+                "alasan": "Tiga dibagi tiga = satu, sembilan dibagi tiga = tiga. Jadi satu per tiga."
+              },
+              {
+                "id": "p2-d4",
+                "jenis": "pilihan",
+                "tanya": "Kertas dilipat 16 bagian, 4 bagian diwarnai. Senilai dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "1-per-4",
+                    "label": "1/4"
+                  },
+                  {
+                    "id": "1-per-16",
+                    "label": "1/16"
+                  },
+                  {
+                    "id": "4-per-4",
+                    "label": "4/4"
+                  }
+                ],
+                "kunci": "1-per-4",
+                "petunjuk": "Bagi 4 dan 16 dengan 4.",
+                "alasan": "Empat per enam belas sama dengan satu per empat."
+              }
+            ]
+          },
+          {
+            "id": "p2-e",
+            "ringkas": "Cara mencari pecahan senilai",
+            "varian": [
+              {
+                "id": "p2-e1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana mencari pecahan senilai?",
+                "pilihan": [
+                  {
+                    "id": "tambahkan-pembilang-dan-penyebut-dengan-bilangan-sama",
+                    "label": "tambahkan pembilang dan penyebut dengan bilangan sama",
+                    "kesalahan": "senilai-tambah"
+                  },
+                  {
+                    "id": "kalikan-pembilang-dan-penyebut-dengan-bilangan-sama",
+                    "label": "kalikan pembilang dan penyebut dengan bilangan sama"
+                  },
+                  {
+                    "id": "kalikan-pembilangnya-saja",
+                    "label": "kalikan pembilangnya saja"
+                  }
+                ],
+                "kunci": "kalikan-pembilang-dan-penyebut-dengan-bilangan-sama",
+                "petunjuk": "Pembilang dan penyebut harus diperlakukan sama.",
+                "alasan": "Menurut buku, pembilang dan penyebut dikali atau dibagi bilangan yang sama."
+              },
+              {
+                "id": "p2-e2",
+                "jenis": "pilihan",
+                "tanya": "Dua per enam, bila pembilang dan penyebut dibagi 2, menjadi ...",
+                "pilihan": [
+                  {
+                    "id": "1-per-6",
+                    "label": "1/6"
+                  },
+                  {
+                    "id": "2-per-3",
+                    "label": "2/3"
+                  },
+                  {
+                    "id": "1-per-3",
+                    "label": "1/3"
+                  }
+                ],
+                "kunci": "1-per-3",
+                "petunjuk": "Dua dibagi dua, enam dibagi dua.",
+                "alasan": "Dua dibagi dua = satu, enam dibagi dua = tiga. Jadi satu per tiga."
+              },
+              {
+                "id": "p2-e3",
+                "jenis": "pilihan",
+                "tanya": "Satu per tiga, bila pembilang dan penyebut dikali 3, menjadi ...",
+                "pilihan": [
+                  {
+                    "id": "3-per-9",
+                    "label": "3/9"
+                  },
+                  {
+                    "id": "3-per-3",
+                    "label": "3/3"
+                  },
+                  {
+                    "id": "1-per-9",
+                    "label": "1/9"
+                  }
+                ],
+                "kunci": "3-per-9",
+                "petunjuk": "Satu dikali tiga, tiga dikali tiga.",
+                "alasan": "Satu kali tiga = tiga, tiga kali tiga = sembilan. Jadi tiga per sembilan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab D: menyatakan pecahan desimal persepuluhan dan perseratusan (TP 6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Desimal persepuluhan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Lima per sepuluh ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "0-05",
+                    "label": "0,05",
+                    "kesalahan": "koma-salah-tempat"
+                  },
+                  {
+                    "id": "0-5",
+                    "label": "0,5"
+                  },
+                  {
+                    "id": "5-10",
+                    "label": "5,10"
+                  }
+                ],
+                "kunci": "0-5",
+                "petunjuk": "Penyebut 10 berarti satu angka di belakang koma.",
+                "alasan": "Lima per sepuluh = 0,5."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Sembilan per sepuluh ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "0-09",
+                    "label": "0,09",
+                    "kesalahan": "koma-salah-tempat"
+                  },
+                  {
+                    "id": "9-1",
+                    "label": "9,1"
+                  },
+                  {
+                    "id": "0-9",
+                    "label": "0,9"
+                  }
+                ],
+                "kunci": "0-9",
+                "petunjuk": "Satu angka di belakang koma.",
+                "alasan": "Sembilan per sepuluh = 0,9."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Dua puluh lima per sepuluh ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "2-5",
+                    "label": "2,5"
+                  },
+                  {
+                    "id": "0-25",
+                    "label": "0,25"
+                  },
+                  {
+                    "id": "25-1",
+                    "label": "25,1"
+                  }
+                ],
+                "kunci": "2-5",
+                "petunjuk": "Penyebut 10: satu angka di belakang koma.",
+                "alasan": "Dua puluh lima per sepuluh = 2,5."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Ada 10 roti. 3 roti diolesi selai. Desimalnya ...",
+                "pilihan": [
+                  {
+                    "id": "0-03",
+                    "label": "0,03"
+                  },
+                  {
+                    "id": "0-3",
+                    "label": "0,3"
+                  },
+                  {
+                    "id": "3-0",
+                    "label": "3,0"
+                  }
+                ],
+                "kunci": "0-3",
+                "petunjuk": "Bagian berselai adalah tiga per sepuluh.",
+                "alasan": "Tiga per sepuluh ditulis 0,3."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Desimal perseratusan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Lima belas per seratus ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "1-5",
+                    "label": "1,5"
+                  },
+                  {
+                    "id": "0-015",
+                    "label": "0,015"
+                  },
+                  {
+                    "id": "0-15",
+                    "label": "0,15"
+                  }
+                ],
+                "kunci": "0-15",
+                "petunjuk": "Penyebut 100 berarti dua angka di belakang koma.",
+                "alasan": "Lima belas per seratus = 0,15."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Enam puluh dua per seratus ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "0-62",
+                    "label": "0,62"
+                  },
+                  {
+                    "id": "6-2",
+                    "label": "6,2"
+                  },
+                  {
+                    "id": "0-062",
+                    "label": "0,062"
+                  }
+                ],
+                "kunci": "0-62",
+                "petunjuk": "Dua angka di belakang koma.",
+                "alasan": "Enam puluh dua per seratus = 0,62."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Tujuh per seratus ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "0-7",
+                    "label": "0,7",
+                    "kesalahan": "koma-salah-tempat"
+                  },
+                  {
+                    "id": "0-07",
+                    "label": "0,07"
+                  },
+                  {
+                    "id": "7-0",
+                    "label": "7,0"
+                  }
+                ],
+                "kunci": "0-07",
+                "petunjuk": "Harus ada dua angka di belakang koma. Isi yang kosong dengan nol.",
+                "alasan": "Tujuh per seratus = 0,07."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Sembilan puluh sembilan per seratus ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "9-9",
+                    "label": "9,9"
+                  },
+                  {
+                    "id": "0-099",
+                    "label": "0,099"
+                  },
+                  {
+                    "id": "0-99",
+                    "label": "0,99"
+                  }
+                ],
+                "kunci": "0-99",
+                "petunjuk": "Dua angka di belakang koma.",
+                "alasan": "Sembilan puluh sembilan per seratus = 0,99."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pasangan pecahan dan desimal",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pecahan dengan desimalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "1/10",
+                    "kanan": "0,1"
+                  },
+                  {
+                    "kiri": "1/100",
+                    "kanan": "0,01"
+                  },
+                  {
+                    "kiri": "25/100",
+                    "kanan": "0,25"
+                  },
+                  {
+                    "kiri": "4/10",
+                    "kanan": "0,4"
+                  }
+                ],
+                "petunjuk": "Hitung angka di belakang koma: satu untuk 10, dua untuk 100.",
+                "alasan": "Satu per sepuluh = 0,1. Satu per seratus = 0,01. Dua puluh lima per seratus = 0,25. Empat per sepuluh = 0,4."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pecahan dengan desimalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "81/100",
+                    "kanan": "0,81"
+                  },
+                  {
+                    "kiri": "45/100",
+                    "kanan": "0,45"
+                  },
+                  {
+                    "kiri": "6/10",
+                    "kanan": "0,6"
+                  },
+                  {
+                    "kiri": "2/10",
+                    "kanan": "0,2"
+                  }
+                ],
+                "petunjuk": "Penyebut 100 berarti dua angka di belakang koma.",
+                "alasan": "Delapan puluh satu per seratus = 0,81. Empat puluh lima per seratus = 0,45. Enam per sepuluh = 0,6. Dua per sepuluh = 0,2."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pecahan dengan desimalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "79/100",
+                    "kanan": "0,79"
+                  },
+                  {
+                    "kiri": "66/100",
+                    "kanan": "0,66"
+                  },
+                  {
+                    "kiri": "3/10",
+                    "kanan": "0,3"
+                  },
+                  {
+                    "kiri": "1/10",
+                    "kanan": "0,1"
+                  }
+                ],
+                "petunjuk": "Lihat penyebutnya dulu: 10 atau 100.",
+                "alasan": "Tujuh puluh sembilan per seratus = 0,79. Enam puluh enam per seratus = 0,66. Tiga per sepuluh = 0,3. Satu per sepuluh = 0,1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab E: menghubungkan pecahan desimal perseratusan dengan persen (TP 7).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Desimal ke persen",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "0,35 = ...%",
+                "pilihan": [
+                  {
+                    "id": "35persen",
+                    "label": "35%"
+                  },
+                  {
+                    "id": "3-5persen",
+                    "label": "3,5%",
+                    "kesalahan": "persen-geser-sekali"
+                  },
+                  {
+                    "id": "350persen",
+                    "label": "350%"
+                  }
+                ],
+                "kunci": "35persen",
+                "petunjuk": "Ubah menjadi per seratus dulu.",
+                "alasan": "0,35 = tiga puluh lima per seratus = 35%."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "2,46 = ...%",
+                "pilihan": [
+                  {
+                    "id": "24-6persen",
+                    "label": "24,6%",
+                    "kesalahan": "persen-geser-sekali"
+                  },
+                  {
+                    "id": "246persen",
+                    "label": "246%"
+                  },
+                  {
+                    "id": "2-46persen",
+                    "label": "2,46%"
+                  }
+                ],
+                "kunci": "246persen",
+                "petunjuk": "Geser koma dua kali ke kanan.",
+                "alasan": "2,46 = dua ratus empat puluh enam per seratus = 246%."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "0,05 = ...%",
+                "pilihan": [
+                  {
+                    "id": "50persen",
+                    "label": "50%"
+                  },
+                  {
+                    "id": "0-5persen",
+                    "label": "0,5%"
+                  },
+                  {
+                    "id": "5persen",
+                    "label": "5%"
+                  }
+                ],
+                "kunci": "5persen",
+                "petunjuk": "Kalikan dengan 100%.",
+                "alasan": "0,05 × 100% = 5%."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "1,15 = ...%",
+                "pilihan": [
+                  {
+                    "id": "115persen",
+                    "label": "115%"
+                  },
+                  {
+                    "id": "11-5persen",
+                    "label": "11,5%",
+                    "kesalahan": "persen-geser-sekali"
+                  },
+                  {
+                    "id": "1-15persen",
+                    "label": "1,15%"
+                  }
+                ],
+                "kunci": "115persen",
+                "petunjuk": "Geser koma dua kali ke kanan.",
+                "alasan": "1,15 × 100% = 115%."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Persen ke desimal",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "18% ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "1-8",
+                    "label": "1,8"
+                  },
+                  {
+                    "id": "0-18",
+                    "label": "0,18"
+                  },
+                  {
+                    "id": "18-0",
+                    "label": "18,0"
+                  }
+                ],
+                "kunci": "0-18",
+                "petunjuk": "Persen berarti per seratus.",
+                "alasan": "18% = delapan belas per seratus = 0,18."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "123% ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "12-3",
+                    "label": "12,3"
+                  },
+                  {
+                    "id": "0-123",
+                    "label": "0,123"
+                  },
+                  {
+                    "id": "1-23",
+                    "label": "1,23"
+                  }
+                ],
+                "kunci": "1-23",
+                "petunjuk": "Geser koma dua kali ke kiri.",
+                "alasan": "123% = seratus dua puluh tiga per seratus = 1,23."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "455% ditulis desimal ...",
+                "pilihan": [
+                  {
+                    "id": "4-55",
+                    "label": "4,55"
+                  },
+                  {
+                    "id": "45-5",
+                    "label": "45,5"
+                  },
+                  {
+                    "id": "0-455",
+                    "label": "0,455"
+                  }
+                ],
+                "kunci": "4-55",
+                "petunjuk": "Bagi dengan 100: koma bergeser dua kali ke kiri.",
+                "alasan": "455% = 4,55."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Soal cerita persen",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa persen siswa yang berolahraga?",
+                "cerita": "Kelas 4 punya 50 siswa. Sebanyak 20 siswa sedang olahraga.",
+                "pilihan": [
+                  {
+                    "id": "20persen",
+                    "label": "20%"
+                  },
+                  {
+                    "id": "40persen",
+                    "label": "40%"
+                  },
+                  {
+                    "id": "50persen",
+                    "label": "50%"
+                  }
+                ],
+                "kunci": "40persen",
+                "petunjuk": "Tulis dua puluh per lima puluh, lalu ubah penyebutnya menjadi 100.",
+                "alasan": "Dua puluh per lima puluh dikali dua menjadi empat puluh per seratus, yaitu 40%."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapa persen siswa yang terpilih lomba lari?",
+                "cerita": "Sekolah memilih 30 siswa dari 100 siswa untuk lomba lari.",
+                "pilihan": [
+                  {
+                    "id": "70persen",
+                    "label": "70%"
+                  },
+                  {
+                    "id": "3persen",
+                    "label": "3%"
+                  },
+                  {
+                    "id": "30persen",
+                    "label": "30%"
+                  }
+                ],
+                "kunci": "30persen",
+                "petunjuk": "Tiga puluh dari seratus sudah berpenyebut 100.",
+                "alasan": "Tiga puluh per seratus = 30%."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa persen soal yang dijawab benar?",
+                "cerita": "Nazilla menjawab benar 6 dari 10 soal.",
+                "pilihan": [
+                  {
+                    "id": "60persen",
+                    "label": "60%"
+                  },
+                  {
+                    "id": "6persen",
+                    "label": "6%"
+                  },
+                  {
+                    "id": "40persen",
+                    "label": "40%"
+                  }
+                ],
+                "kunci": "60persen",
+                "petunjuk": "Ubah enam per sepuluh menjadi per seratus.",
+                "alasan": "Enam per sepuluh dikali sepuluh menjadi enam puluh per seratus, yaitu 60%."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Arti persen",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "5% artinya ...",
+                "pilihan": [
+                  {
+                    "id": "5-per-10",
+                    "label": "5/10"
+                  },
+                  {
+                    "id": "5-per-100",
+                    "label": "5/100"
+                  },
+                  {
+                    "id": "1-per-5",
+                    "label": "1/5"
+                  }
+                ],
+                "kunci": "5-per-100",
+                "petunjuk": "Persen adalah pecahan berpenyebut seratus.",
+                "alasan": "Lima persen artinya lima per seratus."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Tujuh puluh lima per seratus sama dengan ...",
+                "pilihan": [
+                  {
+                    "id": "7-5persen",
+                    "label": "7,5%"
+                  },
+                  {
+                    "id": "0-75persen",
+                    "label": "0,75%"
+                  },
+                  {
+                    "id": "75persen",
+                    "label": "75%"
+                  }
+                ],
+                "kunci": "75persen",
+                "petunjuk": "Pembilang per seratus langsung menjadi persen.",
+                "alasan": "Tujuh puluh lima per seratus = 75%."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Cara langsung mengubah 0,36 ke persen adalah ...",
+                "pilihan": [
+                  {
+                    "id": "dikali-100persen",
+                    "label": "dikali 100%"
+                  },
+                  {
+                    "id": "dikali-10persen",
+                    "label": "dikali 10%"
+                  },
+                  {
+                    "id": "dibagi-100",
+                    "label": "dibagi 100"
+                  }
+                ],
+                "kunci": "dikali-100persen",
+                "petunjuk": "Ingat cara langsung di buku.",
+                "alasan": "0,36 × 100% = 36%. Koma bergeser dua kali ke kanan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pecahan adalah bagian dari benda utuh yang dibagi sama besar; ada pembilang dan penyebut.",
+    "Pada pembilang satu, makin besar penyebut makin kecil pecahannya.",
+    "Pada penyebut yang sama, makin besar pembilang makin besar pecahannya.",
+    "Pecahan senilai didapat dengan mengalikan atau membagi pembilang dan penyebut dengan bilangan yang sama.",
+    "Penyebut 10 dan 100 bisa ditulis desimal, dan desimal perseratusan diubah ke persen dengan dikali 100%."
+  ],
+  "ideGame": "Toko Kue Bu Guru: anak memotong pizza, cokelat, dan roti sesuai pesanan pembeli (satu per empat, dua per enam), mencocokkan potongan yang senilai, lalu memasang label diskon persen di rak (dari pizza, cokelat, dan roti di BS hlm. 58, 67, 71)."
+}

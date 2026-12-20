@@ -1,0 +1,830 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-1-7",
+    "kelas": 1,
+    "mapel": "big",
+    "nomor": 7,
+    "judul": "It is a big circle",
+    "konsep": "bentuk circle, square, triangle dan ukuran big dan small",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu mengidentifikasi macam-macam bentuk beserta ukurannya.",
+      "Children are able to identify different kind of shapes.",
+      "Children are able to identify different kind of sizes.",
+      "Children are able to say circle, square and triangle.",
+      "Children are able to mention size (big and small) things."
+    ],
+    "sumber": "My Next Words Grade I, Teacher's Book (2021) hlm. 42-47; Student's Book hlm. 62-71",
+    "catatan": "Unit 7 buku My Next Words. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi; guru Miss Rahma (Bu Rahma), Miss Nina, Mr. Togar (Pak Togar). Buku memakai \"square\" juga untuk benda persegi panjang (pintu, papan tulis). Subbab = kegiatan Prosedur Kegiatan Buku Guru (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "circle",
+      "arti": "lingkaran"
+    },
+    {
+      "kata": "square",
+      "arti": "persegi (di buku juga untuk persegi panjang)"
+    },
+    {
+      "kata": "triangle",
+      "arti": "segitiga"
+    },
+    {
+      "kata": "big",
+      "arti": "besar"
+    },
+    {
+      "kata": "small",
+      "arti": "kecil"
+    },
+    {
+      "kata": "shape",
+      "arti": "bentuk"
+    },
+    {
+      "kata": "What shape is this?",
+      "arti": "Bentuk apa ini?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ukuran-bentuk",
+      "anggapan": "Lingkaran kecil dianggap bukan lingkaran.",
+      "pelurusan": "Besar atau kecil, bentuknya tetap circle."
+    }
+  ],
+  "materi": [
+    {
+      "id": "tebak-bentuk",
+      "judul": "What shape is this?",
+      "penjelasan": [
+        "Kak Tata membawa kardus, jam, dan penggaris segitiga.",
+        "What shape is this? Bentuk apa ini?",
+        "Is the box circle? No.",
+        "Is the box square? Yes.",
+        "Jam berbentuk circle. Lingkaran.",
+        "Penggaris segitiga berbentuk triangle."
+      ],
+      "contoh": [
+        "box: square",
+        "clock: circle",
+        "ruler: triangle"
+      ],
+      "ideInteraksi": "Kak Tata mengangkat benda. Anak mengetuk Yes atau No untuk tebakan bentuknya.",
+      "gambar": [
+        "Kardus, jam dinding bulat, dan penggaris segitiga di meja guru."
+      ]
+    },
+    {
+      "id": "gambar-di-udara",
+      "judul": "Menggambar bentuk di udara",
+      "penjelasan": [
+        "Angkat jari telunjukmu.",
+        "Let's draw circle. Gambar lingkaran di udara.",
+        "Let's draw big circle. Lingkaran besar.",
+        "Let's draw small circle. Lingkaran kecil.",
+        "Lalu gambar square dan triangle."
+      ],
+      "contoh": [
+        "a big circle",
+        "a small circle",
+        "two squares"
+      ],
+      "ideInteraksi": "Anak menelusuri bentuk dengan jari di layar. Bentuk besar dan kecil bergantian muncul.",
+      "gambar": [
+        "Jari menggambar lingkaran besar dan kecil di udara.",
+        "Tabel Count dan Shape: 2 persegi biru sebagai contoh."
+      ]
+    },
+    {
+      "id": "rumah-bentuk",
+      "judul": "Menyusun rumah dari bentuk",
+      "penjelasan": [
+        "Rumah ini belum rapi. Ayo susun.",
+        "Atapnya triangle. Segitiga.",
+        "Dindingnya square.",
+        "Ada juga potongan untuk jendela dan pintu.",
+        "Gunting bentuknya, lalu tempel jadi rumah."
+      ],
+      "ideInteraksi": "Anak menyeret potongan bentuk (segitiga hijau, persegi kuning, persegi biru, oval cokelat) ke garis putus rumah.",
+      "gambar": [
+        "Garis putus rumah dan potongan bentuk: segitiga hijau, persegi kuning, dua persegi panjang biru, oval cokelat."
+      ]
+    },
+    {
+      "id": "bentuk-benda",
+      "judul": "Bentuk benda di sekitar",
+      "penjelasan": [
+        "Lihat benda di sekitar kita.",
+        "Matahari dan roda berbentuk circle.",
+        "Jam dinding juga circle.",
+        "Papan tulis dan jendela berbentuk square.",
+        "Penggaris segitiga berbentuk triangle."
+      ],
+      "contoh": [
+        "The sun is circle.",
+        "The board is square."
+      ],
+      "ideInteraksi": "Anak menyeret benda ke kotak circle, triangle, atau square.",
+      "gambar": [
+        "Benda: penggaris segitiga, matahari, pintu, roda, papan tulis, jendela, jam, kotak."
+      ]
+    },
+    {
+      "id": "rumah-ya-tidak",
+      "judul": "Tunjuk dan jawab Yes atau No",
+      "penjelasan": [
+        "Joshua dan Cici menunjuk gambar rumah.",
+        "Joshua bilang: The door is square.",
+        "Cici bilang: The window is circle.",
+        "Kak Tata bertanya: Is the red roof triangle?",
+        "Jawabnya: Yes!"
+      ],
+      "contoh": [
+        "Is the red roof triangle? Yes.",
+        "Is the wall triangle? No."
+      ],
+      "ideInteraksi": "Kak Tata bertanya tentang bagian rumah. Anak mengetuk Yes atau No.",
+      "gambar": [
+        "Joshua dan Cici menunjuk lukisan rumah; gelembung The door is square dan The window is circle."
+      ]
+    },
+    {
+      "id": "dengar-hitung-bentuk",
+      "judul": "Dengar dan hitung bentuk",
+      "penjelasan": [
+        "Kak Tata punya kartu bentuk.",
+        "What shape is it? Circle.",
+        "How many circles? One, two, three.",
+        "Dengarkan, lalu cari gambar yang cocok.",
+        "Contoh: three circles. Cari tiga lingkaran."
+      ],
+      "contoh": [
+        "three circles",
+        "five squares"
+      ],
+      "ideInteraksi": "Kak Tata menyebut jumlah dan bentuk. Anak mengetuk baris gambar yang cocok.",
+      "gambar": [
+        "Baris bentuk: tiga lingkaran dan satu lingkaran; lima dan empat persegi; empat dan tiga segitiga."
+      ]
+    }
+  ],
+  "ideGame": "Bangun rumah: potongan bentuk berjatuhan. Kak Tata menyebut, misalnya a big triangle, dan anak menangkap bentuk itu untuk atap rumah.",
+  "latihan": {
+    "saran": {
+      "baik": "Cari benda berbentuk circle, square, dan triangle di rumah bersama anak.",
+      "belum-konsisten": "Gambar lingkaran besar dan kecil di kertas. Minta anak menunjuk big circle atau small circle.",
+      "perlu-didampingi": "Pakai tutup gelas (lingkaran) dan kotak (persegi). Sebut bentuknya bersama sambil meraba tepinya."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal circle, square, triangle",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama bentuk",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "What shape is this?",
+                "gambar": "Sebuah lingkaran merah.",
+                "pilihan": [
+                  {
+                    "id": "circle",
+                    "label": "circle"
+                  },
+                  {
+                    "id": "square",
+                    "label": "square"
+                  },
+                  {
+                    "id": "triangle",
+                    "label": "triangle"
+                  }
+                ],
+                "kunci": "circle",
+                "petunjuk": "Bentuk ini bulat, tanpa sudut.",
+                "alasan": "Bentuk bulat itu circle."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "What shape is this?",
+                "gambar": "Sebuah persegi biru.",
+                "pilihan": [
+                  {
+                    "id": "triangle",
+                    "label": "triangle"
+                  },
+                  {
+                    "id": "square",
+                    "label": "square"
+                  },
+                  {
+                    "id": "circle",
+                    "label": "circle"
+                  }
+                ],
+                "kunci": "square",
+                "petunjuk": "Bentuk ini punya empat sisi.",
+                "alasan": "Bentuk bersisi empat sama panjang itu square."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "What shape is this?",
+                "gambar": "Sebuah segitiga hijau.",
+                "pilihan": [
+                  {
+                    "id": "circle",
+                    "label": "circle"
+                  },
+                  {
+                    "id": "triangle",
+                    "label": "triangle"
+                  },
+                  {
+                    "id": "square",
+                    "label": "square"
+                  }
+                ],
+                "kunci": "triangle",
+                "petunjuk": "Hitung sudutnya. Ada tiga.",
+                "alasan": "Bentuk bersudut tiga itu triangle."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bentuk benda",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "What shape is the clock?",
+                "gambar": "Jam dinding merah yang bulat.",
+                "pilihan": [
+                  {
+                    "id": "triangle",
+                    "label": "triangle"
+                  },
+                  {
+                    "id": "circle",
+                    "label": "circle"
+                  },
+                  {
+                    "id": "square",
+                    "label": "square"
+                  }
+                ],
+                "kunci": "circle",
+                "petunjuk": "Lihat tepi jamnya. Bulat, kan?",
+                "alasan": "Jam dinding itu bulat. Jadi, circle."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "What shape is the ruler?",
+                "gambar": "Penggaris segitiga.",
+                "pilihan": [
+                  {
+                    "id": "circle",
+                    "label": "circle"
+                  },
+                  {
+                    "id": "square",
+                    "label": "square"
+                  },
+                  {
+                    "id": "triangle",
+                    "label": "triangle"
+                  }
+                ],
+                "kunci": "triangle",
+                "petunjuk": "Hitung sudut penggarisnya.",
+                "alasan": "Penggaris ini punya tiga sudut. Jadi, triangle."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "What shape is the board?",
+                "gambar": "Papan tulis hitam.",
+                "pilihan": [
+                  {
+                    "id": "square",
+                    "label": "square"
+                  },
+                  {
+                    "id": "circle",
+                    "label": "circle"
+                  },
+                  {
+                    "id": "triangle",
+                    "label": "triangle"
+                  }
+                ],
+                "kunci": "square",
+                "petunjuk": "Lihat sisi papan tulisnya.",
+                "alasan": "Di buku, papan tulis disebut square."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Benda dan bentuknya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan bentuknya.",
+                "pasangan": [
+                  {
+                    "kiri": "jam dinding",
+                    "gambarKiri": "Jam dinding bulat",
+                    "kanan": "circle"
+                  },
+                  {
+                    "kiri": "penggaris segitiga",
+                    "gambarKiri": "Penggaris segitiga",
+                    "kanan": "triangle"
+                  },
+                  {
+                    "kiri": "papan tulis",
+                    "gambarKiri": "Papan tulis hitam",
+                    "kanan": "square"
+                  }
+                ],
+                "petunjuk": "Lihat tepi tiap benda.",
+                "alasan": "Jam circle, penggaris segitiga triangle, papan tulis square."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan bentuknya.",
+                "pasangan": [
+                  {
+                    "kiri": "roda",
+                    "gambarKiri": "Roda sepeda",
+                    "kanan": "circle"
+                  },
+                  {
+                    "kiri": "atap rumah",
+                    "gambarKiri": "Atap rumah merah",
+                    "kanan": "triangle"
+                  },
+                  {
+                    "kiri": "jendela",
+                    "gambarKiri": "Jendela berbingkai",
+                    "kanan": "square"
+                  }
+                ],
+                "petunjuk": "Lihat tepi tiap benda.",
+                "alasan": "Roda circle, atap triangle, jendela square."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan bentuknya.",
+                "pasangan": [
+                  {
+                    "kiri": "circle",
+                    "kanan": "lingkaran",
+                    "gambarKanan": "Lingkaran"
+                  },
+                  {
+                    "kiri": "square",
+                    "kanan": "persegi",
+                    "gambarKanan": "Persegi"
+                  },
+                  {
+                    "kiri": "triangle",
+                    "kanan": "segitiga",
+                    "gambarKanan": "Segitiga"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Circle lingkaran, square persegi, triangle segitiga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menjawab Yes atau No, menghitung bentuk, big dan small",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Yes atau No tentang rumah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Is the red roof triangle?",
+                "gambar": "Rumah hijau beratap segitiga merah, dua jendela bulat hijau, pintu persegi panjang biru.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Lihat atap merahnya.",
+                "alasan": "Atap merah berbentuk segitiga. Jadi, Yes."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Are the windows circle?",
+                "gambar": "Rumah hijau beratap segitiga merah, dua jendela bulat hijau, pintu persegi panjang biru.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Lihat jendelanya. Bulat?",
+                "alasan": "Jendelanya bulat. Jadi, Yes."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Is the wall triangle?",
+                "gambar": "Rumah hijau beratap segitiga merah, dua jendela bulat hijau, pintu persegi panjang biru.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "id": "no",
+                    "label": "No"
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Lihat dinding hijaunya.",
+                "alasan": "Dindingnya tidak bersudut tiga. Jadi, No."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menghitung bentuk",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "How many squares?",
+                "gambar": "Lima persegi hijau berjajar.",
+                "pilihan": [
+                  {
+                    "id": "four",
+                    "label": "four"
+                  },
+                  {
+                    "id": "six",
+                    "label": "six"
+                  },
+                  {
+                    "id": "five",
+                    "label": "five"
+                  }
+                ],
+                "kunci": "five",
+                "petunjuk": "Ketuk tiap persegi sambil menghitung.",
+                "alasan": "Ada lima persegi. Five squares."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "How many triangles?",
+                "gambar": "Empat segitiga cokelat berjajar.",
+                "pilihan": [
+                  {
+                    "id": "four",
+                    "label": "four"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "five",
+                    "label": "five"
+                  }
+                ],
+                "kunci": "four",
+                "petunjuk": "Ketuk tiap segitiga sambil menghitung.",
+                "alasan": "Ada empat segitiga. Four triangles."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "How many circles?",
+                "gambar": "Tiga lingkaran oranye berjajar.",
+                "pilihan": [
+                  {
+                    "id": "two",
+                    "label": "two"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "one",
+                    "label": "one"
+                  }
+                ],
+                "kunci": "three",
+                "petunjuk": "Ketuk tiap lingkaran sambil menghitung.",
+                "alasan": "Ada tiga lingkaran. Three circles."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Big atau small",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Lihat lingkaran yang ditunjuk panah. Apa namanya?",
+                "gambar": "Lingkaran besar dan lingkaran kecil; panah menunjuk yang besar.",
+                "pilihan": [
+                  {
+                    "id": "a-big-circle",
+                    "label": "a big circle"
+                  },
+                  {
+                    "id": "a-small-circle",
+                    "label": "a small circle"
+                  }
+                ],
+                "kunci": "a-big-circle",
+                "petunjuk": "Bandingkan dengan lingkaran di sebelahnya.",
+                "alasan": "Lingkaran itu lebih besar. Jadi, a big circle."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Lihat lingkaran yang ditunjuk panah. Apa namanya?",
+                "gambar": "Lingkaran besar dan lingkaran kecil; panah menunjuk yang kecil.",
+                "pilihan": [
+                  {
+                    "id": "a-big-circle",
+                    "label": "a big circle"
+                  },
+                  {
+                    "id": "a-small-circle",
+                    "label": "a small circle"
+                  }
+                ],
+                "kunci": "a-small-circle",
+                "petunjuk": "Bandingkan dengan lingkaran di sebelahnya.",
+                "alasan": "Lingkaran itu lebih kecil. Jadi, a small circle."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Lihat segitiga yang ditunjuk panah. Apa namanya?",
+                "gambar": "Segitiga besar dan segitiga kecil; panah menunjuk yang besar.",
+                "pilihan": [
+                  {
+                    "id": "a-big-triangle",
+                    "label": "a big triangle"
+                  },
+                  {
+                    "id": "a-small-triangle",
+                    "label": "a small triangle"
+                  }
+                ],
+                "kunci": "a-big-triangle",
+                "petunjuk": "Bandingkan dengan segitiga di sebelahnya.",
+                "alasan": "Segitiga itu lebih besar. Jadi, a big triangle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Memahami perintah dan menulis kata bentuk",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Memahami perintah menggambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Let's draw two squares. Gambar mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "2-persegi",
+                    "label": "2 persegi"
+                  },
+                  {
+                    "id": "2-lingkaran",
+                    "label": "2 lingkaran"
+                  },
+                  {
+                    "id": "3-persegi",
+                    "label": "3 persegi"
+                  }
+                ],
+                "kunci": "2-persegi",
+                "petunjuk": "Two itu dua. Square itu persegi.",
+                "alasan": "Two squares artinya dua persegi."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Let's draw one circle. Gambar mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "1-lingkaran",
+                    "label": "1 lingkaran"
+                  },
+                  {
+                    "id": "1-segitiga",
+                    "label": "1 segitiga"
+                  },
+                  {
+                    "id": "2-lingkaran",
+                    "label": "2 lingkaran"
+                  }
+                ],
+                "kunci": "1-lingkaran",
+                "petunjuk": "One itu satu. Circle itu lingkaran.",
+                "alasan": "One circle artinya satu lingkaran."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang: Let's draw three triangles. Gambar mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "4-segitiga",
+                    "label": "4 segitiga"
+                  },
+                  {
+                    "id": "3-segitiga",
+                    "label": "3 segitiga"
+                  },
+                  {
+                    "id": "3-persegi",
+                    "label": "3 persegi"
+                  }
+                ],
+                "kunci": "3-segitiga",
+                "petunjuk": "Three itu tiga. Triangle itu segitiga.",
+                "alasan": "Three triangles artinya tiga segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun kalimat bentuk",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The",
+                  "door",
+                  "is",
+                  "square."
+                ],
+                "petunjuk": "Mulai dengan The.",
+                "alasan": "Kalimatnya: The door is square."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The",
+                  "window",
+                  "is",
+                  "circle."
+                ],
+                "petunjuk": "Mulai dengan The.",
+                "alasan": "Kalimatnya: The window is circle."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "It",
+                  "is",
+                  "a",
+                  "big",
+                  "circle."
+                ],
+                "petunjuk": "Mulai dengan It.",
+                "alasan": "Kalimatnya: It is a big circle."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Melengkapi huruf kata bentuk",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? circ_e",
+                "kutipan": "circ_e",
+                "pilihan": [
+                  {
+                    "id": "l",
+                    "label": "l"
+                  },
+                  {
+                    "id": "k",
+                    "label": "k"
+                  },
+                  {
+                    "id": "r",
+                    "label": "r"
+                  }
+                ],
+                "kunci": "l",
+                "petunjuk": "Circle diakhiri l, e.",
+                "alasan": "Circle ditulis c, i, r, c, l, e."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? squ_re",
+                "kutipan": "squ_re",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "id": "o",
+                    "label": "o"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ucapkan pelan: squ-are.",
+                "alasan": "Square ditulis s, q, u, a, r, e."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? tri_ngle",
+                "kutipan": "tri_ngle",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "a"
+                  },
+                  {
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "id": "i",
+                    "label": "i"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ucapkan pelan: tri-angle.",
+                "alasan": "Triangle ditulis t, r, i, a, n, g, l, e."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ada tiga bentuk: circle, square, triangle.",
+    "Jam dan roda berbentuk circle.",
+    "Atap rumah berbentuk triangle.",
+    "Bentuk bisa big atau small."
+  ]
+}

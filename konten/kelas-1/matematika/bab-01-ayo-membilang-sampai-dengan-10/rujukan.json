@@ -1,0 +1,694 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-1-1",
+  "fase": "A",
+  "elemen": [
+    "Bilangan"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-566-x",
+      "file": "sumber/kelas-1/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-877-8",
+      "file": "sumber/kelas-1/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik menunjukkan pemahaman dan memiliki intuisi bilangan (number sense) pada bilangan cacah sampai 20, mereka dapat membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, serta melakukan komposisi (menyusun) dan dekomposisi (mengurai) bilangan. Peserta didik dapat melakukan operasi penjumlahan dan pengurangan menggunakan benda-benda konkret yang banyaknya sampai 20.",
+      "elemen": "Bilangan",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "menghitung banyak benda sampai dengan 10;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "membaca lambang bilangan sampai dengan 10;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "menulis lambang bilangan sampai dengan 10;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "mengenal bilangan 0 dengan menunjukkan model konkret;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "menunjukkan konsep sama banyak, lebih banyak, dan lebih sedikit dari dua kelompok benda menggunakan benda konkret;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "menghitung maju dan mundur sampai dengan 10;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "menyusun bilangan dengan menggunakan model konkret;",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    },
+    {
+      "teks": "mengurai bilangan dengan menggunakan model konkret.",
+      "halaman": {
+        "bukuGuru": [
+          "16"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Menghitung, Membaca, dan Menulis Bilangan",
+      "pembagian": "buku",
+      "materiId": [
+        "menghitung-benda",
+        "bingkai-10",
+        "menulis-bilangan",
+        "bilangan-nol"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "18-31"
+        ],
+        "bukuSiswa": [
+          "3-16"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Membandingkan Banyak Benda",
+      "pembagian": "buku",
+      "materiId": [
+        "sama-banyak",
+        "lebih-banyak-sedikit"
+      ],
+      "tujuanPembelajaran": [
+        5
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "31-34"
+        ],
+        "bukuSiswa": [
+          "17-24"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Menghitung Maju dan Mundur",
+      "pembagian": "buku",
+      "materiId": [
+        "maju-mundur"
+      ],
+      "tujuanPembelajaran": [
+        6
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "35-38"
+        ],
+        "bukuSiswa": [
+          "25-28"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Pasangan Bilangan",
+      "pembagian": "buku",
+      "materiId": [
+        "pasangan-bilangan"
+      ],
+      "tujuanPembelajaran": [
+        7,
+        8
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "39-42"
+        ],
+        "bukuSiswa": [
+          "29-35"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "8"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (hitung benda, pasangkan bilangan); benda diganti."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "8"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (hitung benda, pasangkan bilangan); benda diganti."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "8"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (hitung benda, pasangkan bilangan); benda diganti."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "5",
+          "7"
+        ]
+      },
+      "catatan": "Dari \"Hitunglah banyak benda berikut\" (anggota tubuh) dan Ayo Berlatih no. 1 (alat sekolah)."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "5",
+          "7"
+        ]
+      },
+      "catatan": "Dari \"Hitunglah banyak benda berikut\" (anggota tubuh) dan Ayo Berlatih no. 1 (alat sekolah)."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "3-4",
+          "36"
+        ]
+      },
+      "catatan": "Dari Tabel 1.1 bingkai 10 dan Evaluasi no. 1."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "3-4",
+          "36"
+        ]
+      },
+      "catatan": "Dari Tabel 1.1 bingkai 10 dan Evaluasi no. 1."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "3-4",
+          "36"
+        ]
+      },
+      "catatan": "Dari Tabel 1.1 bingkai 10 dan Evaluasi no. 1."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "10",
+          "13"
+        ]
+      },
+      "catatan": "Dari Mengenal Bilangan 0 (keranjang) dan Ayo Berlatih no. 2 (tangan dikepal)."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "10",
+          "13"
+        ]
+      },
+      "catatan": "Dari Mengenal Bilangan 0 (keranjang) dan Ayo Berlatih no. 2 (tangan dikepal)."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "10",
+          "13"
+        ]
+      },
+      "catatan": "Dari Mengenal Bilangan 0 (keranjang) dan Ayo Berlatih no. 2 (tangan dikepal)."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "17",
+          "22"
+        ]
+      },
+      "catatan": "Dari pembuka subbab B dan Ayo Berlatih no. 1; benda sebagian diganti."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "17",
+          "22"
+        ]
+      },
+      "catatan": "Dari pembuka subbab B dan Ayo Berlatih no. 1; benda sebagian diganti."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "17",
+          "22"
+        ]
+      },
+      "catatan": "Dari pembuka subbab B dan Ayo Berlatih no. 1; benda sebagian diganti."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "20",
+          "22",
+          "36"
+        ]
+      },
+      "catatan": "Dari konsep lebih sedikit, Ayo Berlatih no. 1, dan Evaluasi no. 2."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "20",
+          "22",
+          "36"
+        ]
+      },
+      "catatan": "Dari konsep lebih sedikit, Ayo Berlatih no. 1, dan Evaluasi no. 2."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "20",
+          "22",
+          "36"
+        ]
+      },
+      "catatan": "Dari konsep lebih sedikit, Ayo Berlatih no. 1, dan Evaluasi no. 2."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "18",
+          "22"
+        ]
+      },
+      "catatan": "Dari konsep sama banyak dan Ayo Berlatih no. 1c. Varian piring-sendok usulan penyusun."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "18",
+          "22"
+        ]
+      },
+      "catatan": "Dari konsep sama banyak dan Ayo Berlatih no. 1c. Varian piring-sendok usulan penyusun."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "18",
+          "22"
+        ]
+      },
+      "catatan": "Dari konsep sama banyak dan Ayo Berlatih no. 1c. Varian piring-sendok usulan penyusun."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "24"
+        ]
+      },
+      "catatan": "Varian 1 dari soal Kira dan Tika no. 4; varian 2 setara buatan penyusun."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "24"
+        ]
+      },
+      "catatan": "Varian 1 dari soal Kira dan Tika no. 4; varian 2 setara buatan penyusun."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "27",
+          "36"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1 (daun) dan Evaluasi no. 3."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "27",
+          "36"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1 (daun) dan Evaluasi no. 3."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "27",
+          "36"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 1 (daun) dan Evaluasi no. 3."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "26",
+          "28"
+        ]
+      },
+      "catatan": "Dari Menghitung Mundur dan Ayo Berlatih no. 3 (ulat bilangan)."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "26",
+          "28"
+        ]
+      },
+      "catatan": "Dari Menghitung Mundur dan Ayo Berlatih no. 3 (ulat bilangan)."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "26",
+          "28"
+        ]
+      },
+      "catatan": "Dari Menghitung Mundur dan Ayo Berlatih no. 3 (ulat bilangan)."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "25-26",
+          "28"
+        ]
+      },
+      "catatan": "Soal urutkan buatan penyusun dari konsep menghitung maju-mundur."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "25-26",
+          "28"
+        ]
+      },
+      "catatan": "Soal urutkan buatan penyusun dari konsep menghitung maju-mundur."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "25-26",
+          "28"
+        ]
+      },
+      "catatan": "Soal urutkan buatan penyusun dari konsep menghitung maju-mundur."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "29-31"
+        ]
+      },
+      "catatan": "Dari contoh kue (5 = 2 + 3), bola (7 = 3 + 4), dan Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "29-31"
+        ]
+      },
+      "catatan": "Dari contoh kue (5 = 2 + 3), bola (7 = 3 + 4), dan Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "29-31"
+        ]
+      },
+      "catatan": "Dari contoh kue (5 = 2 + 3), bola (7 = 3 + 4), dan Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "33-34"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 3 (jumlahnya 5) dan no. 4 (jumlahnya 6)."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "33-34"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 3 (jumlahnya 5) dan no. 4 (jumlahnya 6)."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "35",
+          "37"
+        ]
+      },
+      "catatan": "Dari soal Upe 8 mobil-mobilan no. 5 dan Evaluasi no. 5 (hasilnya 7). Varian 9 usulan setara."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "35",
+          "37"
+        ]
+      },
+      "catatan": "Dari soal Upe 8 mobil-mobilan no. 5 dan Evaluasi no. 5 (hasilnya 7). Varian 9 usulan setara."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "35",
+          "37"
+        ]
+      },
+      "catatan": "Dari soal Upe 8 mobil-mobilan no. 5 dan Evaluasi no. 5 (hasilnya 7). Varian 9 usulan setara."
+    }
+  ],
+  "alatBantu": [
+    "alat-bingkai-10",
+    "alat-pasangan-bilangan",
+    "alat-tangga-balok"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-D dari buku; pemecahan subbab A menjadi 4 bagian dan B menjadi 2 bagian adalah usulan penyusun."
+    },
+    {
+      "bagian": "materi[].penjelasan, ideInteraksi",
+      "keterangan": "Ditulis ulang penyusun dari langkah pembelajaran Buku Guru dan isi Buku Siswa; ideInteraksi adalah usulan."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Pembagian putaran dan slot usulan penyusun. Asal tiap varian ada di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diturunkan dari bagian F Interaksi Guru dengan Orang Tua/Wali (BG hlm. 43) dan Remedial (BG hlm. 45-46)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, ideGame",
+      "keterangan": "Ditulis penyusun dari isi bab; kataKunci mengikuti Kata Kunci di Skema Pembelajaran BG hlm. 17-18."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "hitung-dua-kali dari Remedial BG hlm. 45-46; nol-dibaca-kosong dari Catatan BG hlm. 27; pasangan-hanya-satu dari BG hlm. 40; lebih-banyak-karena-besar adalah usulan penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Buku tidak punya prasyarat bab (bab pembuka kelas I). prasyaratBab dikosongkan.",
+    "CP yang dipakai adalah CP kelas I (Tabel 2, BG hlm. 5) sesuai buku 2022, bukan CP 046/H/KR/2025.",
+    "Latihan menulis angka (BS hlm. 11-12) belum jadi soal karena app belum punya jenis soal menulis; diusulkan sebagai interaksi menebalkan angka di materi menulis-bilangan.",
+    "Kegiatan berkelompok/berpasangan di buku (Ayo Bermain mencari benda, barisan menghitung berantai, Ayo Mencoba membandingkan benda milik teman) diubah menjadi kegiatan satu anak di layar. Mohon dicek apakah tetap sesuai maksud buku.",
+    "BG hlm. 24: jawaban 'hidung = 2' (lubang hidung) dianggap benar bila alasannya logis. Di soal p1-b1 kunci hidung = 1 sesuai Buku Siswa; mohon dicek apakah perlu catatan untuk guru/orang tua.",
+    "Tahukah Kalian (bilangan dalam bahasa daerah, BS hlm. 16) belum dimasukkan ke materi karena bahasa daerah berbeda tiap wilayah. Mohon arahan apakah perlu.",
+    "Pengayaan menghitung dua-dua (BG hlm. 46) tidak dimasukkan ke latihan; bisa jadi materi tambahan.",
+    "Nama tokoh (Malosi, Upe, Wei, Kira, Tika) dari buku; nama Dayu dan Rudi di varian p2-d2 rekaan penyusun."
+  ]
+}

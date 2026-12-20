@@ -1,0 +1,917 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-3",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 3,
+    "judul": "Bilangan Pecahan",
+    "konsep": "membandingkan dan mengurutkan pecahan biasa dan campuran, serta menjumlahkan dan mengurangkan pecahan berpenyebut sama dan berbeda",
+    "tujuan": [
+      "mengurutkan bilangan pecahan,",
+      "membandingkan bilangan pecahan,",
+      "menentukan penjumlahan bilangan pecahan, dan",
+      "menentukan pengurangan bilangan pecahan."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 97-112; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 63-104.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 97 (di buku bernomor 1.1-1.4). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "pecahan",
+      "arti": "Bagian dari keseluruhan atau bagian dari satuan."
+    },
+    {
+      "kata": "pembilang",
+      "arti": "Angka di atas garis pecahan: banyak bagian yang diambil."
+    },
+    {
+      "kata": "penyebut",
+      "arti": "Angka di bawah garis pecahan: banyak bagian seluruhnya."
+    },
+    {
+      "kata": "pecahan biasa",
+      "arti": "Pecahan yang terdiri atas pembilang dan penyebut, misalnya 3/4."
+    },
+    {
+      "kata": "pecahan campuran",
+      "arti": "Pecahan yang terdiri atas bilangan bulat dan pecahan biasa, misalnya 2 3/4."
+    },
+    {
+      "kata": "pecahan senilai",
+      "arti": "Pecahan yang ditulis berbeda tetapi besarnya sama, misalnya 1/2 dan 2/4."
+    },
+    {
+      "kata": "menyamakan penyebut",
+      "arti": "Mengubah pecahan agar penyebutnya sama, biasanya memakai KPK."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "penyebut-dijumlah",
+      "anggapan": "Penyebut ikut dijumlahkan: 1/8 + 2/8 = 3/16.",
+      "pelurusan": "Penyebut menunjukkan ukuran potongan. Ukurannya tidak berubah, jadi penyebutnya tetap."
+    },
+    {
+      "id": "penyebut-tanpa-pembilang",
+      "anggapan": "Penyebut disamakan, tetapi pembilangnya tidak ikut dikali.",
+      "pelurusan": "Kalau penyebut dikali 2, pembilang juga dikali 2 supaya nilainya tetap."
+    },
+    {
+      "id": "campuran-bulat-lupa",
+      "anggapan": "Pada pecahan campuran, bilangan bulatnya terlupa saat dihitung.",
+      "pelurusan": "Hitung bilangan bulat dan pecahannya, lalu gabungkan. Atau ubah dulu ke pecahan biasa."
+    },
+    {
+      "id": "penyebut-besar-lebih-besar",
+      "anggapan": "Pecahan berpenyebut besar dianggap lebih besar, misalnya 1/8 > 1/2.",
+      "pelurusan": "Makin besar penyebut, potongannya makin kecil. 1/8 lebih kecil dari 1/2."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bentuk-pecahan",
+      "judul": "Pecahan biasa dan campuran",
+      "penjelasan": [
+        "Pecahan adalah bagian dari keseluruhan atau bagian dari satuan.",
+        "Pecahan terdiri atas pembilang di atas dan penyebut di bawah.",
+        "Pecahan biasa hanya punya pembilang dan penyebut, misalnya 3/4.",
+        "Pecahan campuran punya bilangan bulat dan pecahan, misalnya 2 3/4."
+      ],
+      "contoh": [
+        "Setengah gelas air ditulis 1/2.",
+        "Yohana meminum 1 dari 2 gelas, ditulis 1/2."
+      ],
+      "ideInteraksi": "Anak mengetuk potongan wingko; pecahan bagian yang diketuk tampil di bawah.",
+      "gambar": [
+        "Gelas berisi setengah air dan dua gelas air putih.",
+        "Wingko babat dipotong beberapa bagian sama besar."
+      ]
+    },
+    {
+      "id": "membandingkan-pecahan",
+      "judul": "Membandingkan pecahan",
+      "penjelasan": [
+        "Dua pecahan bisa dibandingkan dengan gambar arsiran yang sama besar.",
+        "Bagian yang diarsir lebih luas berarti pecahannya lebih besar.",
+        "Pada garis bilangan, makin ke kanan nilainya makin besar.",
+        "Pecahan juga bisa dibandingkan dengan menyamakan penyebut, lalu membandingkan pembilangnya."
+      ],
+      "contoh": [
+        "3/4 > 1/4 karena bagian yang diarsir lebih banyak.",
+        "3/6 > 2/6 karena pembilangnya lebih besar."
+      ],
+      "ideInteraksi": "Dua bangun sama besar berdampingan; anak mengarsir sesuai pecahan, lalu memilih tanda <, =, atau >."
+    },
+    {
+      "id": "mengurutkan-pecahan",
+      "judul": "Mengurutkan pecahan",
+      "penjelasan": [
+        "Ubah pecahan campuran menjadi pecahan biasa: 2 3/4 = (2 × 4 + 3)/4 = 11/4.",
+        "Samakan penyebut dengan KPK, lalu urutkan pembilangnya.",
+        "Cara lain: bandingkan dulu bilangan bulatnya.",
+        "Lompatan Yohana 2 3/4 m, 3 1/2 m, dan 7/8 m."
+      ],
+      "contoh": [
+        "Dari yang terjauh: 3 1/2 m, 2 3/4 m, 7/8 m.",
+        "Pita Nisa dari yang terpendek: 2 1/4 m, 2 2/5 m, 2 1/2 m."
+      ],
+      "ideInteraksi": "Garis bilangan 0-4: anak menyeret kartu 2 3/4, 3 1/2, dan 7/8 ke tempatnya.",
+      "gambar": [
+        "Yohana melakukan lompat jauh di bak pasir dengan tiga tanda lompatan."
+      ]
+    },
+    {
+      "id": "jumlah-penyebut-sama",
+      "judul": "Penjumlahan berpenyebut sama",
+      "penjelasan": [
+        "Syarat menjumlahkan pecahan adalah penyebutnya sama.",
+        "Kalau penyebutnya sama, jumlahkan pembilangnya saja.",
+        "Penyebutnya tetap.",
+        "Martabak dibagi 8; Lukas dapat 1/8, Komang 2/8, jadi semuanya 3/8."
+      ],
+      "contoh": [
+        "Penghapus: 2/10 untuk Asep dan 3/10 untuk Yohana, jumlahnya 5/10."
+      ],
+      "ideInteraksi": "Martabak delapan rasa: anak mengarsir potongan Lukas dan Komang, lalu menggabungkannya di loyang ketiga.",
+      "gambar": [
+        "Martabak bulat delapan rasa: cokelat, tiramisu, keju, teh hijau, oreo, karamel, nanas, stroberi."
+      ]
+    },
+    {
+      "id": "jumlah-campuran",
+      "judul": "Penjumlahan pecahan campuran",
+      "penjelasan": [
+        "Cara pertama: ubah ke pecahan biasa, jumlahkan, lalu sederhanakan.",
+        "Cara kedua: jumlahkan bilangan bulat dengan bilangan bulat.",
+        "Lalu jumlahkan pecahan dengan pecahan.",
+        "Gabungkan hasil keduanya."
+      ],
+      "contoh": [
+        "Pita Yohana 2 1/5 m + 3 1/5 m = 5 2/5 m."
+      ],
+      "ideInteraksi": "Dua pita merah dan hijau ditarik bersambung; potongan utuh dan potongan sisa dihitung terpisah.",
+      "gambar": [
+        "Pita merah 2 1/5 m dan pita hijau 3 1/5 m."
+      ]
+    },
+    {
+      "id": "jumlah-penyebut-beda",
+      "judul": "Penjumlahan berpenyebut beda",
+      "penjelasan": [
+        "Kalau penyebutnya berbeda, samakan dulu penyebutnya.",
+        "Cari KPK kedua penyebut.",
+        "Ubah tiap pecahan menjadi pecahan senilai berpenyebut KPK itu.",
+        "Lalu jumlahkan pembilangnya."
+      ],
+      "contoh": [
+        "1/3 + 4/6: KPK 3 dan 6 adalah 6. Jadi 2/6 + 4/6 = 6/6 = 1.",
+        "4/5 + 1/4 = 16/20 + 5/20 = 21/20."
+      ],
+      "ideInteraksi": "Dua kertas dengan potongan berbeda; anak memotong lagi sampai potongannya sama besar, lalu menggabungkan."
+    },
+    {
+      "id": "kurang-penyebut-sama",
+      "judul": "Pengurangan berpenyebut sama",
+      "penjelasan": [
+        "Syarat mengurangkan pecahan juga penyebutnya sama.",
+        "Kalau penyebutnya sama, kurangkan pembilangnya.",
+        "Penyebutnya tetap.",
+        "Lukas harus melukis 2/3 kertas dan sudah 1/3, jadi kurang 1/3."
+      ],
+      "contoh": [
+        "Asep harus menempuh 5 2/3 km, sudah 2 1/3 km, jadi kurang 3 1/3 km."
+      ],
+      "ideInteraksi": "Kertas gambar dibagi tiga; anak mengarsir bagian yang harus dilukis, lalu menghapus bagian yang sudah dilukis.",
+      "gambar": [
+        "Lukas melukis di kertas gambar yang dibagi tiga bagian."
+      ]
+    },
+    {
+      "id": "kurang-penyebut-beda",
+      "judul": "Pengurangan berpenyebut beda",
+      "penjelasan": [
+        "Kalau penyebutnya berbeda, samakan dulu dengan KPK.",
+        "Yohana harus melukis 2/3 kertas dan sudah 1/2.",
+        "KPK 2 dan 3 adalah 6, jadi 2/3 = 4/6 dan 1/2 = 3/6.",
+        "Kertas yang belum dilukis 4/6 - 3/6 = 1/6."
+      ],
+      "contoh": [
+        "1/3 - 1/5 = 5/15 - 3/15 = 2/15."
+      ],
+      "ideInteraksi": "Kertas 6 kotak: anak mengarsir 4 kotak (2/3), lalu menandai 3 kotak yang sudah dilukis (1/2); sisa 1 kotak menyala.",
+      "gambar": [
+        "Pita kertas 6 kotak dengan 4 kotak diarsir."
+      ]
+    }
+  ],
+  "ideGame": "Kedai Jajanan Pasar: anak memotong martabak dan wingko sesuai pesanan, lalu menjumlah atau mengurangkan potongan yang dibagikan (dari Ayo Menyimak dan Eksplorasi 3.1A, 3.2A).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat alat peraga pecahan dari barang di rumah, misalnya kertas yang dilipat atau roti yang dipotong (Interaksi dengan Orang Tua BG hlm. 111).",
+      "belum-konsisten": "Potong kue atau roti menjadi beberapa bagian sama besar. Ambil sebagian, tulis pecahannya, lalu bandingkan dan jumlahkan bersama.",
+      "perlu-didampingi": "Lipat kertas menjadi 2, 4, dan 8 bagian. Arsir beberapa bagian dan sebut pecahannya bersama anak. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: membandingkan dan mengurutkan pecahan (TP 1-2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membandingkan dengan gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Bandingkan bagian yang diarsir. 3/4 ... 1/4",
+                "gambar": "Dua segitiga sama besar dibagi 4: kiri 3 bagian diarsir, kanan 1 bagian diarsir.",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Lihat bagian yang diarsir pada dua segitiga yang sama besar.",
+                "alasan": "Tiga bagian dari empat lebih banyak dari satu bagian. Jadi 3/4 > 1/4."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bandingkan bagian yang diarsir. 3/6 ... 2/6",
+                "gambar": "Dua persegi panjang sama besar dibagi 6: kiri 3 bagian diarsir, kanan 2 bagian diarsir.",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Penyebutnya sama. Bandingkan pembilangnya.",
+                "alasan": "3 lebih dari 2, jadi 3/6 > 2/6."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bandingkan bagian yang diarsir. 3/4 ... 9/16",
+                "gambar": "Dua segitiga sama besar: kiri dibagi 4 dengan 3 bagian diarsir, kanan dibagi 16 dengan 9 bagian diarsir.",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Samakan penyebut: 3/4 = .../16.",
+                "alasan": "3/4 = 12/16, dan 12/16 > 9/16."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pecahan campuran ke biasa",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "2 3/4 diubah menjadi pecahan biasa ...",
+                "pilihan": [
+                  {
+                    "id": "9-per-4",
+                    "label": "9/4"
+                  },
+                  {
+                    "id": "5-per-4",
+                    "label": "5/4"
+                  },
+                  {
+                    "id": "11-per-4",
+                    "label": "11/4"
+                  }
+                ],
+                "kunci": "11-per-4",
+                "petunjuk": "Kalikan bilangan bulat dengan penyebut, lalu tambah pembilang.",
+                "alasan": "(2 × 4) + 3 = 11. Jadi 2 3/4 = 11/4."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "3 1/2 diubah menjadi pecahan biasa ...",
+                "pilihan": [
+                  {
+                    "id": "4-per-2",
+                    "label": "4/2"
+                  },
+                  {
+                    "id": "7-per-2",
+                    "label": "7/2"
+                  },
+                  {
+                    "id": "6-per-2",
+                    "label": "6/2"
+                  }
+                ],
+                "kunci": "7-per-2",
+                "petunjuk": "Kalikan 3 dengan 2, lalu tambah 1.",
+                "alasan": "(3 × 2) + 1 = 7. Jadi 3 1/2 = 7/2."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "5 2/3 diubah menjadi pecahan biasa ...",
+                "pilihan": [
+                  {
+                    "id": "17-per-3",
+                    "label": "17/3"
+                  },
+                  {
+                    "id": "10-per-3",
+                    "label": "10/3"
+                  },
+                  {
+                    "id": "7-per-3",
+                    "label": "7/3"
+                  }
+                ],
+                "kunci": "17-per-3",
+                "petunjuk": "Kalikan 5 dengan 3, lalu tambah 2.",
+                "alasan": "(5 × 3) + 2 = 17. Jadi 5 2/3 = 17/3."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mengurutkan pecahan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan lompatan Yohana dari yang terjauh.",
+                "butir": [
+                  "3 1/2 m",
+                  "2 3/4 m",
+                  "7/8 m"
+                ],
+                "petunjuk": "Bandingkan bilangan bulatnya dulu: 3, 2, dan 0.",
+                "alasan": "3 1/2 punya bilangan bulat terbesar, lalu 2 3/4, lalu 7/8 yang kurang dari 1."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan pita Nisa dari yang terpendek.",
+                "butir": [
+                  "2 1/4 m",
+                  "2 2/5 m",
+                  "2 1/2 m"
+                ],
+                "petunjuk": "Bilangan bulatnya sama. Samakan penyebut 4, 5, dan 2 menjadi 20.",
+                "alasan": "5/20 < 8/20 < 10/20, jadi 2 1/4, 2 2/5, 2 1/2."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "1/8",
+                  "1/4",
+                  "1/2"
+                ],
+                "petunjuk": "Pembilangnya sama. Makin besar penyebut, makin kecil potongannya.",
+                "alasan": "1/8 < 1/4 < 1/2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: penjumlahan berpenyebut sama (TP 3). Memakai jenis pecahan Standar Clevora.",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menjumlah penyebut sama",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pecahan",
+                "bentuk": "hitung",
+                "operasi": "tambah",
+                "suku": [
+                  "4/7",
+                  "2/7"
+                ],
+                "kunci": "6/7",
+                "alasan": "Penyebut sama, jumlahkan pembilangnya: 4 + 2 = 6. Hasilnya 6/7."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pecahan",
+                "bentuk": "hitung",
+                "operasi": "tambah",
+                "suku": [
+                  "1/4",
+                  "3/4"
+                ],
+                "kunci": "4/4",
+                "alasan": "1 + 3 = 4, jadi 4/4 atau 1 utuh."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pecahan",
+                "bentuk": "hitung",
+                "operasi": "tambah",
+                "suku": [
+                  "2/5",
+                  "1/5"
+                ],
+                "kunci": "3/5",
+                "alasan": "2 + 1 = 3, penyebut tetap 5. Hasilnya 3/5."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Soal cerita penyebut sama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pecahan",
+                "bentuk": "cerita",
+                "operasi": "tambah",
+                "suku": [
+                  "1/8",
+                  "2/8"
+                ],
+                "cerita": "Martabak Nisa dibagi 8 sama besar. Lukas mendapat 1/8 bagian. Komang mendapat 2/8 bagian.",
+                "tanya": "Berapa bagian martabak yang diberikan kepada Lukas dan Komang?",
+                "kunci": "3/8",
+                "alasan": "1/8 + 2/8 = 3/8."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pecahan",
+                "bentuk": "cerita",
+                "operasi": "tambah",
+                "suku": [
+                  "2/10",
+                  "3/10"
+                ],
+                "cerita": "Lukas punya 10 penghapus. Asep mendapat 2/10 bagian dan Yohana mendapat 3/10 bagian.",
+                "tanya": "Berapa bagian penghapus yang diberikan kepada Asep dan Yohana?",
+                "kunci": "5/10",
+                "alasan": "2/10 + 3/10 = 5/10."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengarsir hasil",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pecahan",
+                "bentuk": "arsir",
+                "operasi": "tambah",
+                "suku": [
+                  "1/8",
+                  "2/8"
+                ],
+                "kunci": "3/8",
+                "alasan": "Arsir 1 potong lalu 2 potong. Semuanya 3 dari 8 potong."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pecahan",
+                "bentuk": "arsir",
+                "operasi": "tambah",
+                "suku": [
+                  "2/10",
+                  "3/10"
+                ],
+                "kunci": "5/10",
+                "alasan": "Arsir 2 lingkaran lalu 3 lingkaran. Semuanya 5 dari 10."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: penjumlahan pecahan campuran dan berpenyebut beda (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menjumlah pecahan campuran",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Pita merah 2 1/5 m dan pita hijau 3 1/5 m digabung. Berapa panjangnya?",
+                "pilihan": [
+                  {
+                    "id": "5-2-per-5-m",
+                    "label": "5 2/5 m"
+                  },
+                  {
+                    "id": "5-2-per-10-m",
+                    "label": "5 2/10 m"
+                  },
+                  {
+                    "id": "6-2-per-5-m",
+                    "label": "6 2/5 m"
+                  }
+                ],
+                "kunci": "5-2-per-5-m",
+                "petunjuk": "Jumlahkan bilangan bulatnya, lalu pecahannya.",
+                "alasan": "2 + 3 = 5 dan 1/5 + 1/5 = 2/5. Hasilnya 5 2/5 m."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "2 1/5 + 1 5/8 = ...",
+                "pilihan": [
+                  {
+                    "id": "3-33-per-40",
+                    "label": "3 33/40"
+                  },
+                  {
+                    "id": "3-6-per-13",
+                    "label": "3 6/13"
+                  },
+                  {
+                    "id": "3-6-per-40",
+                    "label": "3 6/40"
+                  }
+                ],
+                "kunci": "3-33-per-40",
+                "petunjuk": "Jumlahkan bilangan bulat. Untuk pecahannya, samakan penyebut 5 dan 8.",
+                "alasan": "2 + 1 = 3. 1/5 + 5/8 = 8/40 + 25/40 = 33/40."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menjumlah penyebut beda",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "1/3 + 4/6 = ...",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "5-per-9",
+                    "label": "5/9"
+                  },
+                  {
+                    "id": "5-per-6",
+                    "label": "5/6"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Samakan penyebut. KPK 3 dan 6 adalah 6.",
+                "alasan": "1/3 = 2/6. Lalu 2/6 + 4/6 = 6/6 = 1."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "4/5 + 1/4 = ...",
+                "pilihan": [
+                  {
+                    "id": "21-per-20",
+                    "label": "21/20"
+                  },
+                  {
+                    "id": "5-per-9",
+                    "label": "5/9"
+                  },
+                  {
+                    "id": "5-per-20",
+                    "label": "5/20"
+                  }
+                ],
+                "kunci": "21-per-20",
+                "petunjuk": "KPK 5 dan 4 adalah 20.",
+                "alasan": "4/5 = 16/20 dan 1/4 = 5/20. Jumlahnya 21/20."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "1/20 + 1/6 = ...",
+                "pilihan": [
+                  {
+                    "id": "13-per-60",
+                    "label": "13/60"
+                  },
+                  {
+                    "id": "2-per-26",
+                    "label": "2/26"
+                  },
+                  {
+                    "id": "2-per-60",
+                    "label": "2/60"
+                  }
+                ],
+                "kunci": "13-per-60",
+                "petunjuk": "KPK 20 dan 6 adalah 60.",
+                "alasan": "1/20 = 3/60 dan 1/6 = 10/60. Jumlahnya 13/60."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menilai hasil penjumlahan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Apakah tepat: 1/4 + 1 1/3 = 1 5/6?",
+                "pilihan": [
+                  {
+                    "id": "tepat",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "tidak-tepat",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "tidak-tepat",
+                "petunjuk": "Samakan penyebut 4 dan 3 menjadi 12.",
+                "alasan": "1/4 + 1/3 = 3/12 + 4/12 = 7/12. Jadi hasilnya 1 7/12, bukan 1 5/6."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah tepat: 4/7 + 2/7 = 6/7?",
+                "pilihan": [
+                  {
+                    "id": "tidak-tepat",
+                    "label": "Tidak tepat"
+                  },
+                  {
+                    "id": "tepat",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "tepat",
+                "petunjuk": "Penyebutnya sama. Jumlahkan pembilangnya.",
+                "alasan": "4 + 2 = 6, penyebut tetap 7."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: pengurangan pecahan (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Mengurang penyebut sama",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Lukas harus melukis 2/3 kertas. Ia sudah melukis 1/3 bagian. Berapa bagian yang belum?",
+                "pilihan": [
+                  {
+                    "id": "3-per-3",
+                    "label": "3/3"
+                  },
+                  {
+                    "id": "1-per-0",
+                    "label": "1/0"
+                  },
+                  {
+                    "id": "1-per-3",
+                    "label": "1/3"
+                  }
+                ],
+                "kunci": "1-per-3",
+                "petunjuk": "Penyebut sama. Kurangkan pembilangnya.",
+                "alasan": "2/3 − 1/3 = 1/3."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "2/7 − 1/7 = ...",
+                "pilihan": [
+                  {
+                    "id": "1-per-0",
+                    "label": "1/0"
+                  },
+                  {
+                    "id": "1-per-7",
+                    "label": "1/7"
+                  },
+                  {
+                    "id": "3-per-7",
+                    "label": "3/7"
+                  }
+                ],
+                "kunci": "1-per-7",
+                "petunjuk": "Penyebut tetap, kurangkan pembilangnya.",
+                "alasan": "2 − 1 = 1, jadi 1/7."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Beni punya 1 1/8 bagian bika Ambon. Ia memberi 1/8 bagian kepada neneknya. Berapa sisanya?",
+                "pilihan": [
+                  {
+                    "id": "1-per-8",
+                    "label": "1/8"
+                  },
+                  {
+                    "id": "1-2-per-8",
+                    "label": "1 2/8"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Bagian pecahannya sama-sama 1/8.",
+                "alasan": "1 1/8 − 1/8 = 1 bagian."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Mengurang penyebut beda",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Yohana harus melukis 2/3 kertas. Ia sudah melukis 1/2 bagian. Berapa bagian yang belum?",
+                "pilihan": [
+                  {
+                    "id": "1-per-1",
+                    "label": "1/1"
+                  },
+                  {
+                    "id": "3-per-6",
+                    "label": "3/6"
+                  },
+                  {
+                    "id": "1-per-6",
+                    "label": "1/6"
+                  }
+                ],
+                "kunci": "1-per-6",
+                "petunjuk": "Samakan penyebut 3 dan 2 menjadi 6.",
+                "alasan": "2/3 = 4/6 dan 1/2 = 3/6. Jadi 4/6 − 3/6 = 1/6."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "1/3 − 1/5 = ...",
+                "pilihan": [
+                  {
+                    "id": "2-per-15",
+                    "label": "2/15"
+                  },
+                  {
+                    "id": "0-per-2",
+                    "label": "0/2"
+                  },
+                  {
+                    "id": "1-per-15",
+                    "label": "1/15"
+                  }
+                ],
+                "kunci": "2-per-15",
+                "petunjuk": "KPK 3 dan 5 adalah 15.",
+                "alasan": "1/3 = 5/15 dan 1/5 = 3/15. Selisihnya 2/15."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Bahasa Indonesia dipakai 1/8 bagian, bahasa daerah 3/10 bagian. Berapa selisihnya?",
+                "pilihan": [
+                  {
+                    "id": "2-per-2",
+                    "label": "2/2"
+                  },
+                  {
+                    "id": "7-per-40",
+                    "label": "7/40"
+                  },
+                  {
+                    "id": "4-per-40",
+                    "label": "4/40"
+                  }
+                ],
+                "kunci": "7-per-40",
+                "petunjuk": "KPK 8 dan 10 adalah 40.",
+                "alasan": "3/10 = 12/40 dan 1/8 = 5/40. Selisihnya 7/40."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Mengurang pecahan campuran",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Jarak rumah Asep ke sekolah 5 2/3 km. Ia sudah menempuh 2 1/3 km. Berapa km lagi?",
+                "pilihan": [
+                  {
+                    "id": "3-3-per-3-km",
+                    "label": "3 3/3 km"
+                  },
+                  {
+                    "id": "7-3-per-3-km",
+                    "label": "7 3/3 km"
+                  },
+                  {
+                    "id": "3-1-per-3-km",
+                    "label": "3 1/3 km"
+                  }
+                ],
+                "kunci": "3-1-per-3-km",
+                "petunjuk": "Kurangkan bilangan bulat, lalu pecahannya.",
+                "alasan": "5 − 2 = 3 dan 2/3 − 1/3 = 1/3. Jadi 3 1/3 km."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah tepat: 6 − 3 1/8 = 3 7/8?",
+                "pilihan": [
+                  {
+                    "id": "tepat",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "tidak-tepat-hasilnya-2-7-per-8",
+                    "label": "Tidak tepat, hasilnya 2 7/8"
+                  }
+                ],
+                "kunci": "tidak-tepat-hasilnya-2-7-per-8",
+                "petunjuk": "6 = 5 8/8. Kurangkan 3 1/8 dari 5 8/8.",
+                "alasan": "5 8/8 − 3 1/8 = 2 7/8."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Apakah tepat: 2 1/3 − 1 5/6 = 1/3?",
+                "pilihan": [
+                  {
+                    "id": "tidak-tepat-hasilnya-1-per-2",
+                    "label": "Tidak tepat, hasilnya 1/2"
+                  },
+                  {
+                    "id": "tepat",
+                    "label": "Tepat"
+                  }
+                ],
+                "kunci": "tidak-tepat-hasilnya-1-per-2",
+                "petunjuk": "Ubah ke pecahan biasa berpenyebut 6.",
+                "alasan": "14/6 − 11/6 = 3/6 = 1/2."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pecahan terdiri atas pembilang dan penyebut; pecahan campuran punya bilangan bulat dan pecahan.",
+    "Pecahan dibandingkan dan diurutkan dengan gambar, garis bilangan, atau menyamakan penyebut.",
+    "Pecahan berpenyebut sama dijumlah atau dikurang pada pembilangnya; penyebutnya tetap.",
+    "Pecahan berpenyebut beda disamakan dulu penyebutnya dengan KPK.",
+    "Pecahan campuran dihitung bilangan bulat dan pecahannya, atau diubah dulu ke pecahan biasa."
+  ]
+}

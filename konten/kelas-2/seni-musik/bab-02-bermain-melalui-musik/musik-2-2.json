@@ -1,0 +1,694 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-2-2",
+    "kelas": 2,
+    "mapel": "musik",
+    "nomor": 2,
+    "judul": "Bermain Melalui Musik",
+    "konsep": "meniru melodi dan ritmis dengan bernyanyi, bertepuk, dan alat musik, lalu menanggapi musik secara musikal dan dengan kata-kata",
+    "tujuan": [
+      "Pada bab ini, peserta didik merespons aktivitas permainan imitasi bunyi dan bernyanyi bersama serta memberikan umpan balik aktivitas bermain musik melodis dan ritmis sederhana."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas II (Edisi Revisi 2024) hlm. 55-79 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, asesmen, LKPD hlm. 78-79). Subbab A-B = Kegiatan 1-2 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian besar soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "melodi",
+      "arti": "Nada-nada yang dibunyikan berurutan."
+    },
+    {
+      "kata": "ritmis",
+      "arti": "Pola bunyi yang teratur dan diulang."
+    },
+    {
+      "kata": "meniru (imitasi)",
+      "arti": "Membunyikan lagi bunyi yang kita dengar."
+    },
+    {
+      "kata": "alat musik melodis",
+      "arti": "Alat musik yang bernada, misalnya pianika."
+    },
+    {
+      "kata": "alat musik ritmis",
+      "arti": "Alat musik perkusi yang tidak bernada."
+    },
+    {
+      "kata": "improvisasi",
+      "arti": "Menambah bunyi sendiri sesuai kreativitas."
+    },
+    {
+      "kata": "respons",
+      "arti": "Tanggapan kita terhadap musik."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "melodi-ritmis-sama",
+      "anggapan": "Melodi dan ritmis itu sama saja.",
+      "pelurusan": "Melodi ditiru dengan bernyanyi. Ritmis ditiru dengan bertepuk."
+    },
+    {
+      "id": "harus-sempurna",
+      "anggapan": "Meniru lagu harus langsung sempurna.",
+      "pelurusan": "Tidak apa-apa belum sempurna. Dengar lagi, lalu ulangi."
+    },
+    {
+      "id": "tidak-bisa-berpendapat",
+      "anggapan": "Aku tidak bisa berpendapat tentang musik.",
+      "pelurusan": "Ceritakan saja yang kamu dengar dengan kata-katamu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "melodi-ritmis",
+      "judul": "Melodi dan ritmis",
+      "penjelasan": [
+        "Lagu punya melodi dan ritmis.",
+        "Melodi adalah nada-nada yang dibunyikan berurutan.",
+        "Melodi bisa kita nyanyikan.",
+        "Ritmis adalah pola bunyi yang teratur.",
+        "Ritmis bisa kita tepukkan.",
+        "Ayo dengarkan, lalu tirukan!"
+      ],
+      "contoh": [
+        "Menyanyikan melodi dengan la la la.",
+        "Menepuk ritmis lagu dengan tangan."
+      ],
+      "ideInteraksi": "Dua tombol: Melodi dan Ritmis. Saat Melodi diketuk, tokoh bernyanyi la la la. Saat Ritmis diketuk, tokoh bertepuk.",
+      "gambar": [
+        "Tokoh bernyanyi dengan not balok melayang; tokoh bertepuk dengan tanda ketukan."
+      ]
+    },
+    {
+      "id": "alat-melodis-ritmis",
+      "judul": "Alat musik melodis dan ritmis",
+      "penjelasan": [
+        "Alat musik melodis punya nada.",
+        "Contohnya pianika, gitar, dan keyboard.",
+        "Alat musik ritmis tidak bernada.",
+        "Alat musik ritmis termasuk alat musik perkusi.",
+        "Tidak punya alat musik? Tidak apa-apa.",
+        "Tepuk tangan dan barang bekas juga bisa dipakai."
+      ],
+      "contoh": [
+        "Pianika untuk melodi.",
+        "Kaleng bekas dipukul untuk ritmis."
+      ],
+      "ideInteraksi": "Anak menyeret kartu alat musik ke dua kotak: Melodis (bernada) dan Ritmis (tidak bernada). Tiap kartu berbunyi saat diketuk.",
+      "gambar": [
+        "Kartu alat musik: pianika, gitar, keyboard, rebana, kaleng bekas, tangan bertepuk."
+      ]
+    },
+    {
+      "id": "meniru-melodi",
+      "judul": "Meniru melodi",
+      "penjelasan": [
+        "Dengarkan melodi lagu baik-baik.",
+        "Tirukan melodinya dengan mengucap la la la.",
+        "Contohnya melodi lagu Sayang Semuanya.",
+        "Ulangi sampai kamu ingat.",
+        "Belum sama persis? Tidak apa-apa.",
+        "Yang penting berani mencoba."
+      ],
+      "ideInteraksi": "Kak Tata menyanyikan potongan melodi dengan la la la. Anak menekan tombol rekam dan menirukan. Bila belum ada audio, anak menirukan bersama guru.",
+      "gambar": [
+        "Anak mendengarkan dengan tangan di telinga, lalu bernyanyi la la la."
+      ]
+    },
+    {
+      "id": "meniru-ritmis",
+      "judul": "Meniru ritmis",
+      "penjelasan": [
+        "Sekarang tirukan ritmisnya.",
+        "Bertepuklah mengikuti ritmis lagu Balonku.",
+        "Coba juga lagu Cicak di Dinding.",
+        "Boleh bertepuk tangan atau menepuk paha.",
+        "Setelah lancar, ayo bermain bersama guru!",
+        "Guru memainkan melodi, kamu bertepuk mengiringi."
+      ],
+      "ideInteraksi": "Lampu ketukan menyala mengikuti ritmis. Anak mengetuk layar bersamaan dengan lampu. Tidak ada hitungan nilai, hanya lampu yang ikut menyala.",
+      "gambar": [
+        "Anak-anak bertepuk tangan bersama guru yang memainkan gitar."
+      ]
+    },
+    {
+      "id": "improvisasi",
+      "judul": "Menambah bunyi sendiri",
+      "penjelasan": [
+        "Dengarkan musiknya dua sampai tiga kali.",
+        "Ikuti bunyinya bersama guru.",
+        "Lalu tambahkan bunyimu sendiri.",
+        "Ini disebut improvisasi.",
+        "Boleh pakai anggota tubuh atau benda di sekitar."
+      ],
+      "contoh": [
+        "Menambah tepukan paha di sela tepukan tangan."
+      ],
+      "ideInteraksi": "Musik latar diputar. Anak mengetuk bebas beberapa tombol bunyi (tepuk, entak, kaleng) dan bunyinya menyatu dengan musik.",
+      "gambar": [
+        "Anak menambah bunyi dengan kaleng dan botol bekas."
+      ]
+    },
+    {
+      "id": "respons-musikal",
+      "judul": "Menanggapi musik dengan musik",
+      "penjelasan": [
+        "Merespons artinya menanggapi musik.",
+        "Kita bisa menanggapi musik dengan musik.",
+        "Caranya bernyanyi atau bermain alat musik.",
+        "Bisa juga dengan menggerakkan badan.",
+        "Ini disebut respons musikal."
+      ],
+      "contoh": [
+        "Ikut bernyanyi saat lagu diputar.",
+        "Bergoyang mengikuti musik."
+      ],
+      "ideInteraksi": "Saat musik diputar, tokoh di layar ikut bergerak bila anak mengetuk tombol gerak.",
+      "gambar": [
+        "Anak bergoyang dan bernyanyi mengikuti musik."
+      ]
+    },
+    {
+      "id": "respons-verbal",
+      "judul": "Menanggapi musik dengan kata-kata",
+      "penjelasan": [
+        "Kita juga bisa menanggapi dengan kata-kata.",
+        "Ceritakan bunyi yang kamu dengar.",
+        "Ceritakan perasaanmu saat mendengar musik.",
+        "Pakai bahasa sehari-hari saja.",
+        "Ini disebut respons verbal.",
+        "Apakah kamu bisa meniru lagu tadi? Ayo, beri komentar!"
+      ],
+      "contoh": [
+        "Lagunya cepat dan ceria.",
+        "Aku senang, tepukannya teratur."
+      ],
+      "ideInteraksi": "Kak Tata bertanya pendapat anak tentang lagu. Anak memilih kartu kata (cepat, lambat, senang, sedih, teratur) untuk menyusun komentarnya.",
+      "gambar": [
+        "Anak bercerita kepada teman tentang lagu yang didengarnya."
+      ]
+    }
+  ],
+  "ideGame": "Tirukan Aku: tokoh memainkan potongan melodi atau ritmis. Anak menirukan dengan tombol la la la atau tombol tepuk. Setelah berhasil, anak boleh menambah satu bunyi sendiri dan tokoh menirukannya balik.",
+  "latihan": {
+    "saran": {
+      "baik": "Putar lagu anak di rumah. Ajak anak menirukan melodinya dengan la la la dan ritmisnya dengan bertepuk.",
+      "belum-konsisten": "Mulai dari potongan lagu yang pendek. Tirukan bersama pelan-pelan, lalu ulangi.",
+      "perlu-didampingi": "Bertepuklah bersama anak mengikuti lagu kesukaannya setiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Melodi, ritmis, dan alat musiknya",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Alat musik melodis atau ritmis",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Pianika termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Apakah pianika punya nada?",
+                "alasan": "Pianika punya nada. Jadi pianika alat musik melodis."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Rebana termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  }
+                ],
+                "kunci": "ritmis",
+                "petunjuk": "Apakah rebana punya nada?",
+                "alasan": "Rebana alat musik perkusi yang tidak bernada. Jadi rebana alat musik ritmis."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Gitar termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Apakah gitar punya nada?",
+                "alasan": "Gitar punya nada. Jadi gitar alat musik melodis."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Ciri alat musik",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa ciri alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "tanpa-nada",
+                    "label": "Tidak punya nada"
+                  },
+                  {
+                    "id": "bernada",
+                    "label": "Punya nada"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Ukurannya besar"
+                  }
+                ],
+                "kunci": "bernada",
+                "petunjuk": "Melodi tersusun dari nada-nada.",
+                "alasan": "Alat musik melodis adalah alat musik yang bernada."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa ciri alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "bernada",
+                    "label": "Punya nada"
+                  },
+                  {
+                    "id": "tiup",
+                    "label": "Selalu ditiup"
+                  },
+                  {
+                    "id": "tanpa-nada",
+                    "label": "Tidak punya nada"
+                  }
+                ],
+                "kunci": "tanpa-nada",
+                "petunjuk": "Alat musik ritmis termasuk perkusi.",
+                "alasan": "Alat musik ritmis adalah alat musik perkusi yang tidak bernada."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bermusik tanpa alat musik",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Tidak ada alat musik. Apa yang bisa dipakai?",
+                "pilihan": [
+                  {
+                    "id": "gambar",
+                    "label": "Buku gambar"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk anggota tubuh"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Bantal tidur"
+                  }
+                ],
+                "kunci": "tepuk",
+                "petunjuk": "Tubuh kita juga bisa berbunyi.",
+                "alasan": "Anggota tubuh bisa menjadi alat musik, misalnya tepuk tangan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kaleng bekas bisa dijadikan apa?",
+                "pilihan": [
+                  {
+                    "id": "makanan",
+                    "label": "Makanan"
+                  },
+                  {
+                    "id": "baju",
+                    "label": "Baju"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "Alat musik ritmis"
+                  }
+                ],
+                "kunci": "alat",
+                "petunjuk": "Coba pukul kalengnya. Berbunyi, kan?",
+                "alasan": "Barang bekas bisa menjadi alat musik nonkonvensional."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Meniru melodi dan ritmis",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Cara meniru",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana meniru melodi lagu Sayang Semuanya?",
+                "pilihan": [
+                  {
+                    "id": "tepuk",
+                    "label": "Bertepuk tangan",
+                    "kesalahan": "melodi-ritmis-sama"
+                  },
+                  {
+                    "id": "la",
+                    "label": "Mengucap la la la"
+                  },
+                  {
+                    "id": "tulis",
+                    "label": "Menulis judulnya"
+                  }
+                ],
+                "kunci": "la",
+                "petunjuk": "Melodi bisa kita nyanyikan.",
+                "alasan": "Melodi ditirukan dengan bernyanyi, misalnya mengucap la la la."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana meniru ritmis lagu Balonku?",
+                "pilihan": [
+                  {
+                    "id": "la",
+                    "label": "Mengucap la la la",
+                    "kesalahan": "melodi-ritmis-sama"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Bertepuk tangan"
+                  },
+                  {
+                    "id": "tulis",
+                    "label": "Menulis judulnya"
+                  }
+                ],
+                "kunci": "tepuk",
+                "petunjuk": "Ritmis bisa kita tepukkan.",
+                "alasan": "Ritmis ditirukan dengan bertepuk tangan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana meniru ritmis lagu Cicak di Dinding?",
+                "pilihan": [
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk tangan atau paha"
+                  },
+                  {
+                    "id": "la",
+                    "label": "Mengucap la la la",
+                    "kesalahan": "melodi-ritmis-sama"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam mendengarkan"
+                  }
+                ],
+                "kunci": "tepuk",
+                "petunjuk": "Ritmis bisa kita tepukkan.",
+                "alasan": "Ritmis ditirukan dengan tepuk tangan atau anggota tubuh lain."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Urutan meniru dan berimprovisasi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun langkah meniru lagu.",
+                "butir": [
+                  "Dengarkan lagunya",
+                  "Tirukan melodinya",
+                  "Ulangi sampai ingat",
+                  "Bermain bersama guru"
+                ],
+                "petunjuk": "Mulai dari mendengar dulu.",
+                "alasan": "Kita mendengar, meniru, mengulang, lalu bermain bersama guru."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun langkah berimprovisasi.",
+                "butir": [
+                  "Dengarkan musiknya",
+                  "Ikuti bunyinya",
+                  "Tambahkan bunyimu sendiri"
+                ],
+                "petunjuk": "Bunyi sendiri ditambahkan paling akhir.",
+                "alasan": "Dengar dulu, ikuti, lalu tambahkan bunyimu sendiri."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Berani mencoba",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Tiruanmu belum sama persis. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "berhenti",
+                    "label": "Berhenti saja",
+                    "kesalahan": "harus-sempurna"
+                  },
+                  {
+                    "id": "coba",
+                    "label": "Dengar lagi, lalu ulangi"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah pada teman"
+                  }
+                ],
+                "kunci": "coba",
+                "petunjuk": "Meniru butuh latihan.",
+                "alasan": "Dengar lagi, lalu ulangi. Meniru tidak harus langsung sempurna."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah meniru lagu harus langsung sempurna?",
+                "pilihan": [
+                  {
+                    "id": "ya",
+                    "label": "Ya, harus sempurna",
+                    "kesalahan": "harus-sempurna"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak, yang penting mencoba"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Guru tahu kamu masih belajar.",
+                "alasan": "Meniru tidak harus sempurna. Yang penting berani mencoba."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Merespons musik",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Respons musikal atau verbal",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Ikut bernyanyi termasuk respons apa?",
+                "pilihan": [
+                  {
+                    "id": "musikal",
+                    "label": "Respons musikal"
+                  },
+                  {
+                    "id": "verbal",
+                    "label": "Respons verbal"
+                  }
+                ],
+                "kunci": "musikal",
+                "petunjuk": "Bernyanyi memakai musik.",
+                "alasan": "Bernyanyi adalah respons musikal."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Memberi komentar tentang lagu termasuk respons apa?",
+                "pilihan": [
+                  {
+                    "id": "musikal",
+                    "label": "Respons musikal"
+                  },
+                  {
+                    "id": "verbal",
+                    "label": "Respons verbal"
+                  }
+                ],
+                "kunci": "verbal",
+                "petunjuk": "Komentar memakai kata-kata.",
+                "alasan": "Komentar adalah respons verbal."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Menggerakkan badan mengikuti musik termasuk respons apa?",
+                "pilihan": [
+                  {
+                    "id": "verbal",
+                    "label": "Respons verbal"
+                  },
+                  {
+                    "id": "musikal",
+                    "label": "Respons musikal"
+                  }
+                ],
+                "kunci": "musikal",
+                "petunjuk": "Gerak badan tidak memakai kata-kata.",
+                "alasan": "Menggerakkan badan mengikuti musik adalah respons musikal."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memberi komentar",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana komentar tentang musik?",
+                "pilihan": [
+                  {
+                    "id": "lapar",
+                    "label": "Aku lapar sekali."
+                  },
+                  {
+                    "id": "hujan",
+                    "label": "Di luar hujan."
+                  },
+                  {
+                    "id": "ceria",
+                    "label": "Lagunya cepat dan ceria."
+                  }
+                ],
+                "kunci": "ceria",
+                "petunjuk": "Pilih komentar tentang bunyi yang didengar.",
+                "alasan": "Lagunya cepat dan ceria adalah komentar tentang musik."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Temanmu selesai bermain musik. Apa yang kamu katakan?",
+                "pilihan": [
+                  {
+                    "id": "teratur",
+                    "label": "Ritmisnya teratur, bagus!"
+                  },
+                  {
+                    "id": "pulang",
+                    "label": "Aku mau pulang."
+                  },
+                  {
+                    "id": "lupa",
+                    "label": "Aku lupa namamu."
+                  }
+                ],
+                "kunci": "teratur",
+                "petunjuk": "Ceritakan bunyi yang kamu dengar.",
+                "alasan": "Komentar yang baik membahas musik temanmu."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pasangkan cara merespons",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tanggapan dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bernyanyi",
+                    "kanan": "Respons musikal"
+                  },
+                  {
+                    "kiri": "Memberi pendapat",
+                    "kanan": "Respons verbal"
+                  }
+                ],
+                "petunjuk": "Respons verbal memakai kata-kata.",
+                "alasan": "Bernyanyi adalah respons musikal. Memberi pendapat adalah respons verbal."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tanggapan dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Menyebutkan bunyi yang didengar",
+                    "kanan": "Respons verbal"
+                  },
+                  {
+                    "kiri": "Memainkan alat musik",
+                    "kanan": "Respons musikal"
+                  }
+                ],
+                "petunjuk": "Respons musikal memakai musik.",
+                "alasan": "Memainkan alat musik adalah respons musikal. Menyebutkan bunyi adalah respons verbal."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Melodi bisa ditiru dengan bernyanyi la la la.",
+    "Ritmis bisa ditiru dengan bertepuk.",
+    "Alat musik melodis bernada. Alat musik ritmis tidak bernada.",
+    "Kita bisa menanggapi musik dengan musik atau dengan kata-kata.",
+    "Meniru tidak harus sempurna. Yang penting berani mencoba."
+  ]
+}

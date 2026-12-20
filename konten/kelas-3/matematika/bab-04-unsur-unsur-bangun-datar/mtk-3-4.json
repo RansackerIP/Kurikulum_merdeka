@@ -1,0 +1,1548 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-3-4",
+    "kelas": 3,
+    "mapel": "mtk",
+    "nomor": 4,
+    "judul": "Unsur-Unsur Bangun Datar",
+    "konsep": "garis, sinar garis, ruas garis, dan kurva; sisi bangun datar; sudut, sudut siku-siku, mengukur sudut dengan busur derajat, dan jenis-jenis sudut; garis tegak lurus dan garis sejajar; bangun datar sederhana",
+    "tujuan": [
+      "Mendeskripsikan arti garis, sinar garis, ruas garis, dan kurva.",
+      "Mendeskripsikan arti sudut, ukuran sudut tidak baku, ukuran sudut baku, dan jenis-jenis sudut.",
+      "Mendeskripsikan arti garis-garis tegak lurus dan garis-garis sejajar."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas III (2022) hlm. 143-192; Buku Siswa Matematika SD/MI Kelas III (2022) hlm. 143-194.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 143. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "garis",
+      "arti": "Garis lurus yang bisa diperpanjang ke kedua arah."
+    },
+    {
+      "kata": "sinar garis",
+      "arti": "Garis yang hanya bisa diperpanjang ke satu arah."
+    },
+    {
+      "kata": "ruas garis",
+      "arti": "Garis dengan dua ujung dan panjang tetap."
+    },
+    {
+      "kata": "kurva",
+      "arti": "Garis lengkung."
+    },
+    {
+      "kata": "sisi",
+      "arti": "Ruas garis yang membatasi bangun datar."
+    },
+    {
+      "kata": "sudut",
+      "arti": "Terbentuk saat dua garis bertemu di satu titik."
+    },
+    {
+      "kata": "titik sudut",
+      "arti": "Titik tempat dua kaki sudut bertemu."
+    },
+    {
+      "kata": "busur derajat",
+      "arti": "Alat untuk mengukur sudut dalam derajat."
+    },
+    {
+      "kata": "garis tegak lurus",
+      "arti": "Dua garis yang bertemu membentuk sudut siku-siku."
+    },
+    {
+      "kata": "garis sejajar",
+      "arti": "Dua garis berjarak sama yang tidak pernah bertemu."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "sinar-dianggap-garis",
+      "anggapan": "Sinar garis dan garis dianggap sama.",
+      "pelurusan": "Sinar garis hanya punya panah di satu ujung; garis di kedua ujung."
+    },
+    {
+      "id": "nama-sudut-urut",
+      "anggapan": "Titik sudut ∠XYZ dianggap X karena ditulis pertama.",
+      "pelurusan": "Huruf titik sudut selalu ada di tengah."
+    },
+    {
+      "id": "baca-busur-terbalik",
+      "anggapan": "Membaca angka dari skala busur yang tidak dimulai di 0.",
+      "pelurusan": "Impitkan satu kaki dengan garis 0, lalu baca skala yang dimulai dari 0 itu."
+    },
+    {
+      "id": "sudut-dari-panjang-kaki",
+      "anggapan": "Sudut dengan kaki lebih panjang dianggap lebih besar.",
+      "pelurusan": "Besar sudut dilihat dari bukaan kedua kaki, bukan panjang kakinya."
+    },
+    {
+      "id": "sejajar-asal-tidak-bertemu",
+      "anggapan": "Dua garis yang belum bertemu di gambar dianggap sejajar.",
+      "pelurusan": "Hitung jaraknya di kedua ujung; garis sejajar berjarak sama."
+    }
+  ],
+  "materi": [
+    {
+      "id": "garis-sinar-ruas",
+      "judul": "Garis, sinar garis, ruas garis, dan kurva",
+      "penjelasan": [
+        "Garis bisa diperpanjang ke kedua arah.",
+        "Sinar garis hanya bisa diperpanjang ke satu arah.",
+        "Ruas garis punya dua ujung, panjangnya tetap.",
+        "Kurva adalah garis lengkung.",
+        "Dua titik hanya bisa dihubungkan satu ruas garis lurus.",
+        "Dua titik bisa dihubungkan banyak garis lengkung.",
+        "Ruas garis KL ditulis dengan garis di atas huruf KL."
+      ],
+      "contoh": [
+        "Garis CD: panah di kedua ujung.",
+        "Sinar garis AB: panah hanya di ujung B.",
+        "Ruas garis KL: titik di kedua ujung, tanpa panah."
+      ],
+      "ideInteraksi": "Anak mengetuk ujung garis. Ujung yang bisa diperpanjang memanjang terus, ujung bertitik berhenti.",
+      "gambar": [
+        "Empat gambar berjajar: garis, sinar garis, ruas garis, dan kurva.",
+        "Titik E dan F dihubungkan tiga garis lengkung berwarna hijau, merah, dan biru."
+      ]
+    },
+    {
+      "id": "ukur-ruas-garis",
+      "judul": "Mengukur ruas garis dan sisi",
+      "penjelasan": [
+        "Panjang ruas garis diukur dengan penggaris.",
+        "Letakkan angka 0 tepat di bawah titik awal.",
+        "Baca angka di bawah titik akhir.",
+        "Satu sentimeter dibagi 10 bagian kecil.",
+        "Tiap bagian kecil adalah 1 milimeter (mm).",
+        "1 cm = 10 mm.",
+        "Batas bangun datar adalah ruas garis.",
+        "Ruas garis itu disebut sisi."
+      ],
+      "contoh": [
+        "AB dari angka 0 sampai 5. Jadi AB = 5 cm.",
+        "MN = 5 cm dan 5 mm = 5,5 cm.",
+        "Segitiga EFG punya sisi EF, FG, dan EG."
+      ],
+      "ideInteraksi": "Penggaris digeser sampai angka 0 di bawah titik A. Angka di bawah titik B menyala.",
+      "gambar": [
+        "Penggaris di bawah ruas garis AB sepanjang 5 cm.",
+        "Penggaris dengan garis milimeter di antara angka 0 dan 1."
+      ]
+    },
+    {
+      "id": "sudut-membandingkan",
+      "judul": "Sudut dan membandingkan sudut",
+      "penjelasan": [
+        "Sudut terbentuk ketika dua garis bertemu di satu titik.",
+        "Sudut bisa dibandingkan dengan sepasang strip sudut.",
+        "Strip sudut dibuat dari dua potong karton dan pengait.",
+        "Putar satu potongan supaya sudut makin besar atau makin kecil.",
+        "Bangun datar punya sisi dan sudut.",
+        "Segitiga punya 3 sisi dan 3 sudut.",
+        "Pada bangun di bab ini, banyak sisi sama dengan banyak sudut."
+      ],
+      "contoh": [
+        "Bangun dengan 5 sisi punya 5 sudut.",
+        "Jam dinding dan gunting membentuk sudut."
+      ],
+      "ideInteraksi": "Anak memutar strip sudut di layar. Bagian sudut berwarna merah membesar atau mengecil.",
+      "gambar": [
+        "Enam sudut a-f dengan bagian sudut diwarnai merah.",
+        "Sepasang strip sudut dari karton dengan pengait."
+      ]
+    },
+    {
+      "id": "sudut-siku-siku",
+      "judul": "Sudut siku-siku",
+      "penjelasan": [
+        "Lipat secarik kertas dua kali.",
+        "Pojok lipatan itu membentuk sudut siku-siku.",
+        "Sudut siku-siku adalah sudut istimewa.",
+        "Kertas lipat bisa dipakai untuk memeriksa sudut siku-siku.",
+        "Pojok meja, pojok buku, dan keramik lantai bersudut siku-siku.",
+        "Sudut lain bisa lebih kecil atau lebih besar dari siku-siku."
+      ],
+      "contoh": [
+        "Persegi punya 4 sudut siku-siku.",
+        "Segitiga tidak bisa punya 3 sudut siku-siku."
+      ],
+      "ideInteraksi": "Pojok kertas lipat ditempelkan ke sudut bangun. Bila pas, sudut menyala hijau dengan tanda siku-siku.",
+      "gambar": [
+        "Langkah melipat kertas sampai membentuk sudut siku-siku.",
+        "Pojok meja belajar dan halaman buku dengan tanda siku-siku."
+      ]
+    },
+    {
+      "id": "mengukur-sudut",
+      "judul": "Mengukur sudut",
+      "penjelasan": [
+        "Sinar OA dan OB bertemu di titik O.",
+        "Sudutnya ditulis ∠AOB. Huruf titik sudut di tengah.",
+        "Titik O disebut titik sudut.",
+        "OA dan OB disebut kaki sudut.",
+        "Sudut bisa diukur dengan satuan tidak baku.",
+        "Hasilnya berbeda bila satuannya berbeda.",
+        "Ukuran baku sudut adalah derajat (°).",
+        "Sudut diukur dengan busur derajat."
+      ],
+      "contoh": [
+        "∠AOB berisi 3 satuan besar atau 6 satuan kecil.",
+        "Kaki OB menunjuk angka 30. Jadi ∠AOB = 30°."
+      ],
+      "ideInteraksi": "Busur derajat diseret ke titik O dan diputar sampai garis 0 berimpit kaki OA. Angka di kaki OB menyala.",
+      "gambar": [
+        "Sudut AOB dengan titik sudut O dan dua kaki.",
+        "Busur derajat 0-180 dengan sudut 30°."
+      ]
+    },
+    {
+      "id": "jenis-sudut",
+      "judul": "Jenis-jenis sudut",
+      "penjelasan": [
+        "Sudut siku-siku besarnya tepat 90°.",
+        "Sudut lurus besarnya tepat 180°.",
+        "Sudut lancip lebih dari 0° dan kurang dari 90°.",
+        "Sudut tumpul lebih dari 90° dan kurang dari 180°.",
+        "Sudut refleks lebih dari 180° dan kurang dari 360°.",
+        "Sudut refleks = 360° dikurangi sudut lancip atau tumpulnya."
+      ],
+      "contoh": [
+        "Sudut 70° adalah sudut lancip.",
+        "Sudut tumpul 130°. Sudut refleksnya 360° - 130° = 230°."
+      ],
+      "ideInteraksi": "Anak memutar kaki sudut. Nama jenis sudut berganti saat melewati 90°, 180°, dan 360°.",
+      "gambar": [
+        "Lima sudut berjajar: lancip, siku-siku, tumpul, lurus, refleks.",
+        "Sudut refleks 300° dengan sudut lancip 60° di sisinya."
+      ]
+    },
+    {
+      "id": "tegak-lurus-sejajar",
+      "judul": "Garis tegak lurus dan garis sejajar",
+      "penjelasan": [
+        "Garis tegak lurus bertemu dan membentuk sudut siku-siku.",
+        "AB tegak lurus BC ditulis AB ⊥ BC.",
+        "Garis sejajar tidak pernah bertemu.",
+        "Jarak dua garis sejajar selalu sama.",
+        "AB sejajar CD ditulis AB // CD.",
+        "Pada kertas berpetak, hitung petak di antara dua garis.",
+        "Anak panah dipakai untuk menandai garis sejajar."
+      ],
+      "contoh": [
+        "Garis-garis putih zebra cross adalah garis sejajar.",
+        "E dan G terpisah 1 petak, F dan H juga. EF // GH."
+      ],
+      "ideInteraksi": "Dua garis di kertas berpetak. Anak menghitung petak di kedua ujung; bila sama, muncul tanda //.",
+      "gambar": [
+        "Zebra cross: garis putih sejajar, garis kuning tegak lurus garis biru.",
+        "Kertas berpetak dengan pasangan garis sejajar dan tegak lurus."
+      ]
+    },
+    {
+      "id": "bangun-datar-sederhana",
+      "judul": "Bangun datar sederhana",
+      "penjelasan": [
+        "Tiga pensil yang ujungnya disambung membentuk segitiga.",
+        "Segitiga ABC punya sisi AB, BC, dan AC.",
+        "Segitiga punya 3 sudut: sudut A, B, dan C.",
+        "Paling sedikit tiga ruas garis membentuk daerah tertutup.",
+        "Persegi panjang punya 4 sisi dan 4 sudut.",
+        "Persegi punya 4 sisi sama panjang dan 4 sudut.",
+        "Lingkaran dibatasi garis lengkung dan tidak punya sudut."
+      ],
+      "contoh": [
+        "Persegi panjang ABCD: sisi AB, BC, CD, dan AD.",
+        "Empat korek api sama panjang membentuk persegi."
+      ],
+      "ideInteraksi": "Anak menyambung batang pensil di layar. Bangun yang terbentuk diberi nama, sisi dan sudut dihitung.",
+      "gambar": [
+        "Segitiga, persegi panjang, persegi, dan lingkaran dari pensil dan korek api."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari sudut siku-siku, garis sejajar, dan garis tegak lurus di rumah, lalu memeriksanya dengan kertas lipat.",
+      "belum-konsisten": "Ulangi membuat kertas lipat sudut siku-siku, lalu bandingkan beberapa sudut dengannya: lebih kecil, sama, atau lebih besar.",
+      "perlu-didampingi": "Dampingi anak menyusun pensil atau korek api menjadi bangun, lalu hitung sisi dan sudutnya bersama. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: garis, sinar garis, ruas garis, kurva, dan sisi (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengenal jenis garis",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "KL adalah ....",
+                "gambar": "Ruas garis KL dengan titik di kedua ujung, tanpa panah.",
+                "pilihan": [
+                  {
+                    "id": "ruas-garis",
+                    "label": "Ruas garis"
+                  },
+                  {
+                    "id": "sinar-garis",
+                    "label": "Sinar garis"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  }
+                ],
+                "kunci": "ruas-garis",
+                "petunjuk": "Lihat kedua ujungnya.",
+                "alasan": "Kedua ujung KL bertitik. Panjangnya tetap."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "PQ adalah ....",
+                "gambar": "PQ dengan titik di P dan panah di ujung kanan.",
+                "pilihan": [
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  },
+                  {
+                    "id": "ruas-garis",
+                    "label": "Ruas garis"
+                  },
+                  {
+                    "id": "sinar-garis",
+                    "label": "Sinar garis"
+                  }
+                ],
+                "kunci": "sinar-garis",
+                "petunjuk": "Hitung panahnya.",
+                "alasan": "Panah hanya di satu ujung. Itu sinar garis."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "MN adalah ....",
+                "gambar": "MN dengan panah di kedua ujung.",
+                "pilihan": [
+                  {
+                    "id": "sinar-garis",
+                    "label": "Sinar garis"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  },
+                  {
+                    "id": "kurva",
+                    "label": "Kurva"
+                  }
+                ],
+                "kunci": "garis",
+                "petunjuk": "Ada panah di kedua ujung.",
+                "alasan": "Garis bisa diperpanjang ke kedua arah."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "RS adalah ....",
+                "gambar": "Garis lengkung dari R ke S.",
+                "pilihan": [
+                  {
+                    "id": "kurva",
+                    "label": "Kurva"
+                  },
+                  {
+                    "id": "ruas-garis",
+                    "label": "Ruas garis"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  }
+                ],
+                "kunci": "kurva",
+                "petunjuk": "Garisnya lurus atau lengkung?",
+                "alasan": "RS melengkung. Itu kurva atau garis lengkung."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Mengukur ruas garis",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Angka 0 di bawah A, angka 5 di bawah B. Berapa AB?",
+                "gambar": "Penggaris di bawah ruas garis AB, dari 0 sampai 5.",
+                "pilihan": [
+                  {
+                    "id": "5-cm",
+                    "label": "5 cm"
+                  },
+                  {
+                    "id": "6-cm",
+                    "label": "6 cm"
+                  },
+                  {
+                    "id": "4-cm",
+                    "label": "4 cm"
+                  }
+                ],
+                "kunci": "5-cm",
+                "petunjuk": "Baca angka di bawah titik B.",
+                "alasan": "Dari 0 sampai 5 adalah 5 cm."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "MN = 5 cm dan 5 mm. Ditulis ....",
+                "pilihan": [
+                  {
+                    "id": "5-5-cm",
+                    "label": "5,5 cm"
+                  },
+                  {
+                    "id": "55-cm",
+                    "label": "55 cm"
+                  },
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  }
+                ],
+                "kunci": "5-5-cm",
+                "petunjuk": "5 mm = 0,5 cm.",
+                "alasan": "5 cm + 0,5 cm = 5,5 cm."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "PQ = 3 cm dan 7 mm. Ditulis ....",
+                "pilihan": [
+                  {
+                    "id": "37-cm",
+                    "label": "37 cm"
+                  },
+                  {
+                    "id": "3-7-cm",
+                    "label": "3,7 cm"
+                  },
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  }
+                ],
+                "kunci": "3-7-cm",
+                "petunjuk": "7 mm = 0,7 cm.",
+                "alasan": "3 cm + 0,7 cm = 3,7 cm."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sentimeter dan milimeter",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "1 cm = ... mm",
+                "gambar": "Penggaris diperbesar antara angka 0 dan 1.",
+                "pilihan": [
+                  {
+                    "id": "100",
+                    "label": "100"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Hitung bagian kecil di antara 0 dan 1.",
+                "alasan": "1 cm dibagi 10 bagian kecil. Tiap bagian 1 mm."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "2 cm 9 mm ditulis ....",
+                "pilihan": [
+                  {
+                    "id": "29-cm",
+                    "label": "29 cm"
+                  },
+                  {
+                    "id": "2-9-cm",
+                    "label": "2,9 cm"
+                  },
+                  {
+                    "id": "11-cm",
+                    "label": "11 cm"
+                  }
+                ],
+                "kunci": "2-9-cm",
+                "petunjuk": "9 mm = 0,9 cm.",
+                "alasan": "2 cm + 0,9 cm = 2,9 cm."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bagian kecil pada penggaris memakai satuan ....",
+                "pilihan": [
+                  {
+                    "id": "meter",
+                    "label": "Meter"
+                  },
+                  {
+                    "id": "milimeter",
+                    "label": "Milimeter"
+                  },
+                  {
+                    "id": "kilogram",
+                    "label": "Kilogram"
+                  }
+                ],
+                "kunci": "milimeter",
+                "petunjuk": "Bagian ini lebih kecil dari sentimeter.",
+                "alasan": "Tiap bagian kecil di antara angka adalah 1 milimeter."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Sisi bangun datar",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga EFG punya berapa sisi?",
+                "gambar": "Segitiga dengan titik E, F, G.",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung ruas garis yang membatasinya.",
+                "alasan": "Sisinya EF, FG, dan EG."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Bangun GHIJ punya sisi ....",
+                "gambar": "Persegi panjang dengan titik G, H, I, J.",
+                "pilihan": [
+                  {
+                    "id": "gh-hi-ij-gj",
+                    "label": "GH, HI, IJ, GJ"
+                  },
+                  {
+                    "id": "gh-hi-ij",
+                    "label": "GH, HI, IJ"
+                  },
+                  {
+                    "id": "gi-hj",
+                    "label": "GI, HJ"
+                  }
+                ],
+                "kunci": "gh-hi-ij-gj",
+                "petunjuk": "Sisi adalah ruas garis di batas bangun.",
+                "alasan": "Ada 4 sisi: GH, HI, IJ, dan GJ."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Titik C dihubungkan ke titik D. Namanya ....",
+                "pilihan": [
+                  {
+                    "id": "ruas-garis-cd",
+                    "label": "Ruas garis CD"
+                  },
+                  {
+                    "id": "sinar-garis-cd",
+                    "label": "Sinar garis CD"
+                  },
+                  {
+                    "id": "kurva-cd",
+                    "label": "Kurva CD"
+                  }
+                ],
+                "kunci": "ruas-garis-cd",
+                "petunjuk": "Kedua ujungnya titik.",
+                "alasan": "C dan D dihubungkan menjadi ruas garis CD."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B bagian 1-2: sudut, membandingkan sudut, dan sudut siku-siku (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Banyak sisi dan sudut",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga punya berapa sudut?",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung pojoknya.",
+                "alasan": "Segitiga punya 3 sisi dan 3 sudut."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Bangun dengan 5 sisi punya berapa sudut?",
+                "gambar": "Segi lima.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Banyak sudut sama dengan banyak sisi.",
+                "alasan": "Bangun bersisi 5 punya 5 sudut."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Bangun dengan 6 sisi punya berapa sudut?",
+                "gambar": "Segi enam.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Hitung pojoknya satu per satu.",
+                "alasan": "Segi enam punya 6 sisi dan 6 sudut."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Membandingkan sudut",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Sudut mana yang paling besar?",
+                "gambar": "Tiga sudut: A sempit, B sedang, C paling lebar.",
+                "pilihan": [
+                  {
+                    "id": "sudut-a",
+                    "label": "Sudut A"
+                  },
+                  {
+                    "id": "sudut-b",
+                    "label": "Sudut B"
+                  },
+                  {
+                    "id": "sudut-c",
+                    "label": "Sudut C"
+                  }
+                ],
+                "kunci": "sudut-c",
+                "petunjuk": "Lihat bukaan kedua garisnya.",
+                "alasan": "Bukaan sudut C paling lebar."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Supaya sudut makin besar, strip sudut ....",
+                "pilihan": [
+                  {
+                    "id": "dilipat",
+                    "label": "Dilipat"
+                  },
+                  {
+                    "id": "dibuka-lebih-lebar",
+                    "label": "Dibuka lebih lebar"
+                  },
+                  {
+                    "id": "dipotong",
+                    "label": "Dipotong"
+                  }
+                ],
+                "kunci": "dibuka-lebih-lebar",
+                "petunjuk": "Putar salah satu potongan karton.",
+                "alasan": "Makin lebar bukaan, makin besar sudutnya."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Sudut terbentuk ketika dua garis ....",
+                "pilihan": [
+                  {
+                    "id": "bertemu-di-satu-titik",
+                    "label": "Bertemu di satu titik"
+                  },
+                  {
+                    "id": "tidak-pernah-bertemu",
+                    "label": "Tidak pernah bertemu"
+                  },
+                  {
+                    "id": "sama-panjang",
+                    "label": "Sama panjang"
+                  }
+                ],
+                "kunci": "bertemu-di-satu-titik",
+                "petunjuk": "Lihat gambar pojok bangun.",
+                "alasan": "Dua garis yang bertemu di satu titik membentuk sudut."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sudut siku-siku",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Alat apa untuk memeriksa sudut siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "kertas-lipat",
+                    "label": "Kertas lipat"
+                  },
+                  {
+                    "id": "timbangan",
+                    "label": "Timbangan"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting"
+                  }
+                ],
+                "kunci": "kertas-lipat",
+                "petunjuk": "Lipat kertas dua kali.",
+                "alasan": "Pojok kertas lipat adalah sudut siku-siku."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang punya sudut siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  },
+                  {
+                    "id": "pojok-meja-belajar",
+                    "label": "Pojok meja belajar"
+                  },
+                  {
+                    "id": "cincin",
+                    "label": "Cincin"
+                  }
+                ],
+                "kunci": "pojok-meja-belajar",
+                "petunjuk": "Cari pojok yang tegak.",
+                "alasan": "Pojok meja belajar membentuk sudut siku-siku."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Persegi punya berapa sudut siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Periksa keempat pojoknya.",
+                "alasan": "Keempat sudut persegi adalah sudut siku-siku."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Sudut di papan paku",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Bangun G di papan paku punya 4 sudut. Berapa yang siku-siku?",
+                "gambar": "Bangun G dari karet gelang di papan paku: 4 sudut, satu siku-siku.",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Uji tiap sudut dengan kertas lipat.",
+                "alasan": "Hanya satu sudut bangun G yang siku-siku."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Bisakah bangun 3 sisi punya 3 sudut siku-siku?",
+                "pilihan": [
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  },
+                  {
+                    "id": "tidak-bisa",
+                    "label": "Tidak bisa"
+                  },
+                  {
+                    "id": "kadang-bisa",
+                    "label": "Kadang bisa"
+                  }
+                ],
+                "kunci": "tidak-bisa",
+                "petunjuk": "Coba bentuk dengan karet gelang.",
+                "alasan": "Bangun tiga sisi tidak bisa punya tiga sudut siku-siku."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Bangun I di papan paku punya 5 sudut. Berapa yang siku-siku?",
+                "gambar": "Bangun I dari karet gelang di papan paku: 5 sudut, tanpa siku-siku.",
+                "pilihan": [
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "0",
+                "petunjuk": "Uji tiap sudut dengan kertas lipat.",
+                "alasan": "Bangun I tidak punya sudut siku-siku."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B bagian 3: mengukur sudut dan jenis-jenis sudut (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Membaca busur derajat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kaki OB menunjuk angka 30. Berapa ∠AOB?",
+                "gambar": "Busur derajat pada ∠AOB, kaki OB di angka 30.",
+                "pilihan": [
+                  {
+                    "id": "30",
+                    "label": "30°"
+                  },
+                  {
+                    "id": "60",
+                    "label": "60°"
+                  },
+                  {
+                    "id": "130",
+                    "label": "130°"
+                  }
+                ],
+                "kunci": "30",
+                "petunjuk": "OA berimpit garis 0.",
+                "alasan": "Angka di kaki OB adalah besar sudutnya."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kaki OY menunjuk angka 70. Berapa ∠XOY?",
+                "gambar": "Busur derajat pada ∠XOY, kaki OY di angka 70.",
+                "pilihan": [
+                  {
+                    "id": "70",
+                    "label": "70°"
+                  },
+                  {
+                    "id": "110",
+                    "label": "110°"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7°"
+                  }
+                ],
+                "kunci": "70",
+                "petunjuk": "Baca angka dari garis 0.",
+                "alasan": "∠XOY = 70°, sama dengan ∠YOX."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kaki OR menunjuk angka 150. Berapa ∠POR?",
+                "gambar": "Busur derajat pada ∠POR, kaki OR di angka 150.",
+                "pilihan": [
+                  {
+                    "id": "50",
+                    "label": "50°"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30°"
+                  },
+                  {
+                    "id": "150",
+                    "label": "150°"
+                  }
+                ],
+                "kunci": "150",
+                "petunjuk": "Mulai dari 0 pada kaki OP.",
+                "alasan": "∠POR = 150°."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Titik sudut dan kaki sudut",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Titik sudut ∠XYZ adalah ....",
+                "pilihan": [
+                  {
+                    "id": "x",
+                    "label": "X"
+                  },
+                  {
+                    "id": "y",
+                    "label": "Y"
+                  },
+                  {
+                    "id": "z",
+                    "label": "Z"
+                  }
+                ],
+                "kunci": "y",
+                "petunjuk": "Huruf titik sudut ada di tengah.",
+                "alasan": "Pada ∠XYZ, huruf tengahnya Y."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kaki-kaki ∠MON adalah ....",
+                "pilihan": [
+                  {
+                    "id": "om-dan-on",
+                    "label": "OM dan ON"
+                  },
+                  {
+                    "id": "mn-dan-no",
+                    "label": "MN dan NO"
+                  },
+                  {
+                    "id": "mo-dan-mn",
+                    "label": "MO dan MN"
+                  }
+                ],
+                "kunci": "om-dan-on",
+                "petunjuk": "Kaki sudut berawal dari titik sudut.",
+                "alasan": "Titik sudutnya O. Kakinya OM dan ON."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Titik sudut ∠ABC adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "A"
+                  },
+                  {
+                    "id": "c",
+                    "label": "C"
+                  },
+                  {
+                    "id": "b",
+                    "label": "B"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Lihat huruf yang di tengah.",
+                "alasan": "Titik sudutnya B. Kakinya BA dan BC."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Jenis sudut",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Sudut 70° termasuk sudut ....",
+                "pilihan": [
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  }
+                ],
+                "kunci": "lancip",
+                "petunjuk": "Bandingkan dengan 90°.",
+                "alasan": "70° kurang dari 90°. Jadi sudut lancip."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Sudut 120° termasuk sudut ....",
+                "pilihan": [
+                  {
+                    "id": "lurus",
+                    "label": "Lurus"
+                  },
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  }
+                ],
+                "kunci": "tumpul",
+                "petunjuk": "Lebih dari 90°, kurang dari 180°?",
+                "alasan": "120° di antara 90° dan 180°. Jadi tumpul."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Sudut 225° termasuk sudut ....",
+                "pilihan": [
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "refleks",
+                    "label": "Refleks"
+                  },
+                  {
+                    "id": "lurus",
+                    "label": "Lurus"
+                  }
+                ],
+                "kunci": "refleks",
+                "petunjuk": "Bandingkan dengan 180° dan 360°.",
+                "alasan": "225° lebih dari 180°. Jadi sudut refleks."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "tanya": "Sudut 180° disebut sudut ....",
+                "pilihan": [
+                  {
+                    "id": "lurus",
+                    "label": "Lurus"
+                  },
+                  {
+                    "id": "refleks",
+                    "label": "Refleks"
+                  },
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  }
+                ],
+                "kunci": "lurus",
+                "petunjuk": "180° sama dengan dua sudut siku-siku.",
+                "alasan": "Kaki sudut 180° membentuk garis lurus."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Sudut refleks",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Sudut refleks 300°. Berapa sudut lancipnya?",
+                "pilihan": [
+                  {
+                    "id": "60",
+                    "label": "60°"
+                  },
+                  {
+                    "id": "300",
+                    "label": "300°"
+                  },
+                  {
+                    "id": "120",
+                    "label": "120°"
+                  }
+                ],
+                "kunci": "60",
+                "petunjuk": "Hitung 360° dikurangi 300°.",
+                "alasan": "360° - 300° = 60°."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Sudut tumpul 130°. Berapa sudut refleksnya?",
+                "pilihan": [
+                  {
+                    "id": "50",
+                    "label": "50°"
+                  },
+                  {
+                    "id": "230",
+                    "label": "230°"
+                  },
+                  {
+                    "id": "130",
+                    "label": "130°"
+                  }
+                ],
+                "kunci": "230",
+                "petunjuk": "Hitung 360° dikurangi 130°.",
+                "alasan": "360° - 130° = 230°."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Sudut 89° termasuk sudut ....",
+                "pilihan": [
+                  {
+                    "id": "siku-siku",
+                    "label": "Siku-siku"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Tumpul"
+                  },
+                  {
+                    "id": "lancip",
+                    "label": "Lancip"
+                  }
+                ],
+                "kunci": "lancip",
+                "petunjuk": "89° hampir 90°, tapi belum 90°.",
+                "alasan": "89° kurang dari 90°. Jadi lancip."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: garis tegak lurus, garis sejajar, dan bangun datar sederhana (TP 3).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Tegak lurus atau sejajar",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Dua garis bertemu membentuk sudut siku-siku. Namanya ....",
+                "pilihan": [
+                  {
+                    "id": "garis-sejajar",
+                    "label": "Garis sejajar"
+                  },
+                  {
+                    "id": "garis-tegak-lurus",
+                    "label": "Garis tegak lurus"
+                  },
+                  {
+                    "id": "kurva",
+                    "label": "Kurva"
+                  }
+                ],
+                "kunci": "garis-tegak-lurus",
+                "petunjuk": "Ingat garis kuning dan biru.",
+                "alasan": "Garis yang bertemu membentuk siku-siku adalah garis tegak lurus."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Garis-garis putih zebra cross adalah garis ....",
+                "gambar": "Zebra cross dengan garis-garis putih.",
+                "pilihan": [
+                  {
+                    "id": "tegak-lurus",
+                    "label": "Tegak lurus"
+                  },
+                  {
+                    "id": "lengkung",
+                    "label": "Lengkung"
+                  },
+                  {
+                    "id": "sejajar",
+                    "label": "Sejajar"
+                  }
+                ],
+                "kunci": "sejajar",
+                "petunjuk": "Apakah garis putih itu bertemu?",
+                "alasan": "Garis putih tidak pernah bertemu. Jadi sejajar."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Ujung E-G terpisah 1 petak, F-H juga 1 petak. EF dan GH ....",
+                "gambar": "Kertas berpetak dengan ruas garis EF dan GH berjarak 1 petak.",
+                "pilihan": [
+                  {
+                    "id": "sejajar",
+                    "label": "Sejajar"
+                  },
+                  {
+                    "id": "tegak-lurus",
+                    "label": "Tegak lurus"
+                  },
+                  {
+                    "id": "berpotongan",
+                    "label": "Berpotongan"
+                  }
+                ],
+                "kunci": "sejajar",
+                "petunjuk": "Jaraknya sama di kedua ujung.",
+                "alasan": "Jarak sama dan tidak bertemu. Jadi EF // GH."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Ujung P-R terpisah 2 petak, Q-S terpisah 4 petak. PQ dan RS ....",
+                "gambar": "Kertas berpetak dengan ruas garis PQ dan RS yang makin menjauh.",
+                "pilihan": [
+                  {
+                    "id": "sejajar",
+                    "label": "Sejajar"
+                  },
+                  {
+                    "id": "bukan-sejajar",
+                    "label": "Bukan sejajar"
+                  },
+                  {
+                    "id": "tegak-lurus",
+                    "label": "Tegak lurus"
+                  }
+                ],
+                "kunci": "bukan-sejajar",
+                "petunjuk": "Bandingkan jarak di kedua ujung.",
+                "alasan": "Jaraknya tidak sama. Jadi bukan garis sejajar."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Garis pada huruf",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf mana yang punya garis tegak lurus, tanpa garis sejajar?",
+                "gambar": "Huruf M, A, T, E, I, K dari ruas garis di kertas berpetak.",
+                "pilihan": [
+                  {
+                    "id": "m",
+                    "label": "M"
+                  },
+                  {
+                    "id": "t",
+                    "label": "T"
+                  },
+                  {
+                    "id": "a",
+                    "label": "A"
+                  }
+                ],
+                "kunci": "t",
+                "petunjuk": "Lihat bentuk huruf T.",
+                "alasan": "Garis T bertemu siku-siku dan tidak ada yang sejajar."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf mana yang hanya punya sepasang garis sejajar?",
+                "gambar": "Huruf M, A, T, E, I, K dari ruas garis di kertas berpetak.",
+                "pilihan": [
+                  {
+                    "id": "m",
+                    "label": "M"
+                  },
+                  {
+                    "id": "t",
+                    "label": "T"
+                  },
+                  {
+                    "id": "k",
+                    "label": "K"
+                  }
+                ],
+                "kunci": "m",
+                "petunjuk": "Cari dua garis tegak di kiri dan kanan.",
+                "alasan": "Dua garis tegak huruf M sejajar."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf mana yang punya garis tegak lurus?",
+                "gambar": "Huruf M, A, T, E, I, K dari ruas garis di kertas berpetak.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "A"
+                  },
+                  {
+                    "id": "m",
+                    "label": "M"
+                  },
+                  {
+                    "id": "e",
+                    "label": "E"
+                  }
+                ],
+                "kunci": "e",
+                "petunjuk": "Cari garis yang bertemu siku-siku.",
+                "alasan": "Garis mendatar E bertemu garis tegaknya siku-siku."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Sisi dan sudut bangun datar",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang PQRS punya berapa sudut?",
+                "gambar": "Persegi panjang PQRS.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Sebut sudutnya: P, Q, R, S.",
+                "alasan": "Ada 4 sudut: ∠P, ∠Q, ∠R, ∠S."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Lingkaran punya berapa sudut?",
+                "gambar": "Lingkaran.",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  }
+                ],
+                "kunci": "0",
+                "petunjuk": "Lingkaran dibatasi garis lengkung.",
+                "alasan": "Lingkaran tidak punya sudut."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Bangun dengan 3 sisi dan 3 sudut adalah ....",
+                "gambar": "Segitiga ABC.",
+                "pilihan": [
+                  {
+                    "id": "segitiga",
+                    "label": "Segitiga"
+                  },
+                  {
+                    "id": "persegi",
+                    "label": "Persegi"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran"
+                  }
+                ],
+                "kunci": "segitiga",
+                "petunjuk": "Hitung sisinya.",
+                "alasan": "Bangun yang dibatasi tiga sisi disebut segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Bangun dan cirinya",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lingkaran",
+                    "kanan": "Tidak memiliki sudut"
+                  },
+                  {
+                    "kiri": "Segitiga",
+                    "kanan": "3 sudut, 3 sisi"
+                  },
+                  {
+                    "kiri": "Persegi",
+                    "kanan": "4 sisi sama panjang"
+                  }
+                ],
+                "petunjuk": "Hitung sisi dan sudut tiap bangun.",
+                "alasan": "Lingkaran tanpa sudut. Segitiga 3 sisi. Persegi 4 sisi sama."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segi lima",
+                    "kanan": "5 sudut, 5 sisi"
+                  },
+                  {
+                    "kiri": "Persegi panjang",
+                    "kanan": "4 sudut, 4 sisi"
+                  },
+                  {
+                    "kiri": "Lingkaran",
+                    "kanan": "Tidak memiliki sudut"
+                  }
+                ],
+                "petunjuk": "Hitung sisi dan sudut tiap bangun.",
+                "alasan": "Segi lima 5 sisi. Persegi panjang 4 sisi. Lingkaran tanpa sudut."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sudut dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "90°",
+                    "kanan": "Siku-siku"
+                  },
+                  {
+                    "kiri": "130°",
+                    "kanan": "Tumpul"
+                  },
+                  {
+                    "kiri": "45°",
+                    "kanan": "Lancip"
+                  }
+                ],
+                "petunjuk": "Bandingkan dengan 90°.",
+                "alasan": "90° siku-siku, lebih kecil lancip, lebih besar tumpul."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Garis memanjang ke dua arah. Sinar garis ke satu arah. Ruas garis punya dua ujung.",
+    "Sisi bangun datar adalah ruas garis; 1 cm = 10 mm.",
+    "Sudut terbentuk saat dua garis bertemu. Sudut diukur dengan busur derajat.",
+    "Siku-siku 90°, lurus 180°, lancip kurang dari 90°, tumpul 90°-180°, refleks 180°-360°.",
+    "Garis tegak lurus bertemu membentuk siku-siku; garis sejajar tidak pernah bertemu."
+  ],
+  "ideGame": "Teka-teki segitiga: anak memakai 2, 3, atau 4 segitiga siku-siku dari satu persegi untuk menyusun bangun dengan ciri tertentu (misalnya 4 sisi dan 4 sudut siku-siku), dari Aktivitas 4 (BS hlm. 162-163)."
+}

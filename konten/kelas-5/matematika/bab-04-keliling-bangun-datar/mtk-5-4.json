@@ -1,0 +1,909 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-4",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 4,
+    "judul": "Keliling Bangun Datar",
+    "konsep": "keliling sebagai jumlah panjang sisi, serta cara menghitung keliling segitiga, segi empat, segi banyak beraturan, dan bangun gabungan",
+    "tujuan": [
+      "4.1 mengenali situasi soal yang melibatkan keliling bangun datar;",
+      "4.2 menemukan keliling berbagai bangun datar sebagai jumlahan panjang sisi-sisinya;",
+      "4.2.1 menemukan cara menghitung keliling: segitiga (segitiga sembarang, segitiga sama sisi, segitiga sama kaki), segi empat (segi empat sembarang, persegi, persegi panjang, belah ketupat, jajargenjang, trapesium), segi lima beraturan, segi enam beraturan, segi delapan beraturan; dan",
+      "4.2.2 mendekomposisi bangun datar gabungan, lalu menemukan cara menentukan kelilingnya."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 113-176; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 105-130.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 113; nomor 4.1-4.2.2 ikut ditulis karena TP 4.2.1 dan 4.2.2 adalah rincian TP 4.2. Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "keliling",
+      "arti": "Jumlah panjang semua sisi bangun datar, yaitu panjang tepiannya."
+    },
+    {
+      "kata": "sisi",
+      "arti": "Garis lurus yang membatasi bangun datar."
+    },
+    {
+      "kata": "segitiga sama sisi",
+      "arti": "Segitiga yang ketiga sisinya sama panjang."
+    },
+    {
+      "kata": "segitiga sama kaki",
+      "arti": "Segitiga yang dua sisinya sama panjang."
+    },
+    {
+      "kata": "segi banyak beraturan",
+      "arti": "Bangun datar yang semua sisinya sama panjang, seperti segi lima, segi enam, segi delapan beraturan."
+    },
+    {
+      "kata": "bangun gabungan",
+      "arti": "Bangun datar yang tersusun dari beberapa bangun datar."
+    },
+    {
+      "kata": "denah",
+      "arti": "Gambar rumah atau gedung dilihat dari atas."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "keliling-gabungan-dijumlah",
+      "anggapan": "Keliling bangun gabungan dianggap jumlah keliling bangun-bangun penyusunnya.",
+      "pelurusan": "Keliling hanya menghitung sisi terluar atau tepiannya saja."
+    },
+    {
+      "id": "persegi-besar-selalu",
+      "anggapan": "Semua bangun gabungan dianggap kelilingnya sama dengan persegi panjang besar yang melingkupinya.",
+      "pelurusan": "Cara itu hanya tepat bila sisi-sisinya tidak tumpang tindih. Periksa sisi mendatar dan tegak satu per satu."
+    },
+    {
+      "id": "sisi-terlewat",
+      "anggapan": "Hanya sisi yang tertulis ukurannya yang dijumlahkan.",
+      "pelurusan": "Sisi yang sama panjang juga dihitung, misalnya persegi panjang punya dua panjang dan dua lebar."
+    },
+    {
+      "id": "lintasan-bukan-keliling",
+      "anggapan": "Lari bolak-balik di satu sisi dianggap mengelilingi lapangan.",
+      "pelurusan": "Keliling berarti menyusuri tepian dan kembali ke titik semula."
+    }
+  ],
+  "materi": [
+    {
+      "id": "konsep-keliling",
+      "judul": "Apa itu keliling?",
+      "penjelasan": [
+        "Asep berlari menyusuri tepian lapangan dan kembali ke titik semula.",
+        "Jarak yang ia tempuh sama dengan keliling lapangan.",
+        "Lapangan 100 m dan 50 m, jadi kelilingnya 100 + 50 + 100 + 50 = 300 m.",
+        "Keliling bangun datar adalah jumlah panjang sisi-sisinya."
+      ],
+      "contoh": [
+        "Panjang pagar yang mengelilingi kebun.",
+        "Panjang kayu untuk bingkai foto.",
+        "Panjang Benteng Baluwarti yang mengelilingi Kraton Yogyakarta."
+      ],
+      "ideInteraksi": "Anak menyeret tokoh Asep menyusuri tepian lapangan; tiap sisi yang dilewati menambah angka jarak.",
+      "gambar": [
+        "Lapangan sepak bola 100 m x 50 m dengan empat lintasan lari berbeda.",
+        "Benteng Baluwarti dan denahnya."
+      ]
+    },
+    {
+      "id": "keliling-segitiga",
+      "judul": "Keliling segitiga",
+      "penjelasan": [
+        "Keliling segitiga = sisi 1 + sisi 2 + sisi 3.",
+        "Segitiga sama sisi punya tiga sisi sama panjang.",
+        "Jadi kelilingnya 3 × panjang sisi.",
+        "Segitiga sama kaki punya dua sisi sama panjang."
+      ],
+      "contoh": [
+        "Segitiga 5 cm, 4 cm, 7 cm: keliling 16 cm.",
+        "Segitiga sama sisi 5 cm: keliling 3 × 5 = 15 cm."
+      ],
+      "ideInteraksi": "Anak mengukur sisi segitiga dengan penggaris digital; sisi yang sama panjang diberi tanda garis kecil."
+    },
+    {
+      "id": "keliling-persegi-panjang",
+      "judul": "Persegi panjang, jajargenjang, layang-layang",
+      "penjelasan": [
+        "Pada persegi panjang, sisi yang berhadapan sama panjang.",
+        "Keliling = (2 × panjang) + (2 × lebar).",
+        "Jajargenjang dan layang-layang juga punya dua pasang sisi sama panjang.",
+        "Kelilingnya dihitung dengan cara yang serupa."
+      ],
+      "contoh": [
+        "Persegi panjang 5 cm dan 3 cm: (2 × 5) + (2 × 3) = 16 cm.",
+        "Layang-layang 4 cm dan 6 cm: (2 × 4) + (2 × 6) = 20 cm."
+      ],
+      "ideInteraksi": "Sisi yang sama panjang berkedip berpasangan; anak menulis berapa kali tiap panjang dijumlahkan."
+    },
+    {
+      "id": "keliling-persegi",
+      "judul": "Persegi dan belah ketupat",
+      "penjelasan": [
+        "Persegi punya empat sisi sama panjang.",
+        "Keliling persegi = 4 × panjang sisi.",
+        "Belah ketupat juga punya empat sisi sama panjang.",
+        "Jadi kelilingnya juga 4 × panjang sisi."
+      ],
+      "contoh": [
+        "Persegi bersisi 3 cm: keliling 4 × 3 = 12 cm.",
+        "Persegi bersisi 4 cm: keliling 16 cm."
+      ],
+      "ideInteraksi": "Persegi diputar 45 derajat menjadi bentuk belah ketupat; tanda sisi sama panjang tetap ada."
+    },
+    {
+      "id": "keliling-trapesium",
+      "judul": "Trapesium dan segi empat sembarang",
+      "penjelasan": [
+        "Trapesium dan segi empat sembarang bisa tidak punya sisi yang sama panjang.",
+        "Kelilingnya dihitung dengan menjumlahkan semua sisinya satu per satu.",
+        "Trapesium 5 cm, 2 cm, 4 cm, 3 cm: kelilingnya 14 cm."
+      ],
+      "contoh": [
+        "Segi empat sembarang 5 cm, 4 cm, 2 cm, 3 cm: keliling 14 cm."
+      ]
+    },
+    {
+      "id": "keliling-segi-banyak",
+      "judul": "Segi banyak beraturan",
+      "penjelasan": [
+        "Segi lima beraturan punya 5 sisi sama panjang.",
+        "Kelilingnya 5 × panjang sisi.",
+        "Segi enam beraturan: 6 × panjang sisi. Segi delapan beraturan: 8 × panjang sisi.",
+        "Kalau sisinya tidak sama panjang, jumlahkan semua sisinya."
+      ],
+      "contoh": [
+        "Segi lima beraturan bersisi 3 cm: keliling 5 × 3 = 15 cm.",
+        "Segi delapan beraturan bersisi 10 cm: keliling 80 cm."
+      ],
+      "ideInteraksi": "Tabel rangkuman: anak menyeret bangun ke barisnya, lalu mengisi banyak sisi dan pengalinya.",
+      "gambar": [
+        "Segi lima, segi enam, dan segi delapan beraturan."
+      ]
+    },
+    {
+      "id": "keliling-gabungan",
+      "judul": "Keliling bangun gabungan",
+      "penjelasan": [
+        "Denah rumah tersusun dari beberapa bangun datar.",
+        "Keliling denah hanya menghitung dinding terluar.",
+        "Cara Asep: cari panjang sisi yang belum diketahui, lalu jumlahkan semua sisi terluar.",
+        "Cara Komang: buat persegi besar yang melingkupi denah bila sisi-sisinya bersesuaian."
+      ],
+      "contoh": [
+        "Denah rumah dengan dapur, kamar, kamar mandi, ruang keluarga, dan ruang tamu: kelilingnya 48 m.",
+        "Bangun gabungan 12 cm, 8 cm, 3 cm: kelilingnya 46 cm."
+      ],
+      "ideInteraksi": "Denah rumah: anak menelusuri dinding terluar dengan jari; dinding dalam tidak ikut menyala.",
+      "gambar": [
+        "Denah rumah: dapur 4m x 4m, dua kamar 4m x 4m, kamar mandi 2m x 4m, ruang keluarga 8m x 4m, ruang tamu 6m x 4m."
+      ]
+    }
+  ],
+  "ideGame": "Lari Keliling: anak memilih lintasan untuk tokoh di lapangan, denah rumah, atau benteng; lintasan yang menyusuri tepian dan kembali ke titik semula menghitung kelilingnya (dari Eksplorasi 4.1A dan 4.5).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengukur keliling meja, pintu, atau halaman rumah dengan meteran, lalu menghitung panjang pita atau pagar yang dibutuhkan.",
+      "belum-konsisten": "Gambar denah kamar atau rumah bersama anak dan tulis panjang tiap dinding. Hitung kelilingnya dengan menelusuri dinding terluar.",
+      "perlu-didampingi": "Pakai tali untuk mengelilingi benda berbentuk persegi atau segitiga, lalu ukur panjang talinya bersama anak. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A-B: arti keliling dan keliling segitiga (TP 1-3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Arti keliling",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang berlari mengelilingi lapangan?",
+                "pilihan": [
+                  {
+                    "id": "asep-100-plus-50-plus-100-plus-50",
+                    "label": "Asep: 100 + 50 + 100 + 50"
+                  },
+                  {
+                    "id": "nisa-bolak-balik-sisi-panjang",
+                    "label": "Nisa: bolak-balik sisi panjang"
+                  },
+                  {
+                    "id": "yohana-melalui-tengah-lapangan",
+                    "label": "Yohana: melalui tengah lapangan"
+                  }
+                ],
+                "kunci": "asep-100-plus-50-plus-100-plus-50",
+                "petunjuk": "Keliling berarti menyusuri tepian dan kembali ke titik semula.",
+                "alasan": "Asep menyusuri keempat sisi lapangan dan kembali ke titik start."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang perlu dihitung kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "banyak-foto-di-album",
+                    "label": "Banyak foto di album"
+                  },
+                  {
+                    "id": "berat-bingkai-foto",
+                    "label": "Berat bingkai foto"
+                  },
+                  {
+                    "id": "panjang-kayu-untuk-bingkai-foto",
+                    "label": "Panjang kayu untuk bingkai foto"
+                  }
+                ],
+                "kunci": "panjang-kayu-untuk-bingkai-foto",
+                "petunjuk": "Keliling adalah panjang tepian benda.",
+                "alasan": "Bingkai foto mengikuti tepian foto, jadi panjang kayunya sama dengan keliling."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Lapangan berukuran 100 m dan 50 m. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "150-m",
+                    "label": "150 m"
+                  },
+                  {
+                    "id": "5000-m",
+                    "label": "5.000 m"
+                  },
+                  {
+                    "id": "300-m",
+                    "label": "300 m"
+                  }
+                ],
+                "kunci": "300-m",
+                "petunjuk": "Jumlahkan keempat sisinya.",
+                "alasan": "100 + 50 + 100 + 50 = 300 m."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Keliling segitiga",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga bersisi 5 cm, 4 cm, dan 7 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "140-cm",
+                    "label": "140 cm"
+                  },
+                  {
+                    "id": "12-cm",
+                    "label": "12 cm"
+                  },
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  }
+                ],
+                "kunci": "16-cm",
+                "petunjuk": "Keliling segitiga = sisi 1 + sisi 2 + sisi 3.",
+                "alasan": "5 + 4 + 7 = 16 cm."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Segitiga sama sisi bersisi 8 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  },
+                  {
+                    "id": "24-cm",
+                    "label": "24 cm"
+                  },
+                  {
+                    "id": "64-cm",
+                    "label": "64 cm"
+                  }
+                ],
+                "kunci": "24-cm",
+                "petunjuk": "Ketiga sisinya sama panjang.",
+                "alasan": "3 × 8 = 24 cm."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Segitiga bersisi 6 cm, 6 cm, dan 4 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  },
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  },
+                  {
+                    "id": "12-cm",
+                    "label": "12 cm"
+                  }
+                ],
+                "kunci": "16-cm",
+                "petunjuk": "Ada dua sisi sama panjang. Jangan lupa menjumlahkan keduanya.",
+                "alasan": "6 + 6 + 4 = 16 cm."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Nama segitiga",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga yang ketiga sisinya sama panjang disebut ...",
+                "pilihan": [
+                  {
+                    "id": "segitiga-sama-kaki",
+                    "label": "segitiga sama kaki"
+                  },
+                  {
+                    "id": "segitiga-sama-sisi",
+                    "label": "segitiga sama sisi"
+                  },
+                  {
+                    "id": "segitiga-sembarang",
+                    "label": "segitiga sembarang"
+                  }
+                ],
+                "kunci": "segitiga-sama-sisi",
+                "petunjuk": "Lihat tanda garis kecil pada ketiga sisinya.",
+                "alasan": "Ketiga sisi sama panjang berarti segitiga sama sisi."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Segitiga bersisi 6 cm, 6 cm, dan 4 cm disebut ...",
+                "pilihan": [
+                  {
+                    "id": "segitiga-sama-kaki",
+                    "label": "segitiga sama kaki"
+                  },
+                  {
+                    "id": "segitiga-sama-sisi",
+                    "label": "segitiga sama sisi"
+                  },
+                  {
+                    "id": "segitiga-sembarang",
+                    "label": "segitiga sembarang"
+                  }
+                ],
+                "kunci": "segitiga-sama-kaki",
+                "petunjuk": "Berapa sisi yang sama panjang?",
+                "alasan": "Dua sisi sama panjang berarti segitiga sama kaki."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab C: keliling segi empat (TP 3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Persegi panjang dan jajargenjang",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang berukuran 5 cm dan 3 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "8-cm",
+                    "label": "8 cm"
+                  },
+                  {
+                    "id": "15-cm",
+                    "label": "15 cm"
+                  },
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  }
+                ],
+                "kunci": "16-cm",
+                "petunjuk": "Keliling = (2 × panjang) + (2 × lebar).",
+                "alasan": "(2 × 5) + (2 × 3) = 10 + 6 = 16 cm."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Jajargenjang bersisi 5 cm dan 3 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "8-cm",
+                    "label": "8 cm"
+                  },
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  },
+                  {
+                    "id": "30-cm",
+                    "label": "30 cm"
+                  }
+                ],
+                "kunci": "16-cm",
+                "petunjuk": "Sisi yang berhadapan sama panjang.",
+                "alasan": "(2 × 5) + (2 × 3) = 16 cm."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Layang-layang bersisi 4 cm dan 6 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  },
+                  {
+                    "id": "24-cm",
+                    "label": "24 cm"
+                  },
+                  {
+                    "id": "20-cm",
+                    "label": "20 cm"
+                  }
+                ],
+                "kunci": "20-cm",
+                "petunjuk": "Ada dua sisi 4 cm dan dua sisi 6 cm.",
+                "alasan": "(2 × 4) + (2 × 6) = 8 + 12 = 20 cm."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Persegi dan belah ketupat",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Persegi bersisi 3 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "9-cm",
+                    "label": "9 cm"
+                  },
+                  {
+                    "id": "12-cm",
+                    "label": "12 cm"
+                  },
+                  {
+                    "id": "6-cm",
+                    "label": "6 cm"
+                  }
+                ],
+                "kunci": "12-cm",
+                "petunjuk": "Keliling persegi = 4 × panjang sisi.",
+                "alasan": "4 × 3 = 12 cm."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Belah ketupat bersisi 7 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "28-cm",
+                    "label": "28 cm"
+                  },
+                  {
+                    "id": "14-cm",
+                    "label": "14 cm"
+                  },
+                  {
+                    "id": "49-cm",
+                    "label": "49 cm"
+                  }
+                ],
+                "kunci": "28-cm",
+                "petunjuk": "Keempat sisi belah ketupat sama panjang.",
+                "alasan": "4 × 7 = 28 cm."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Rumus keliling persegi adalah ...",
+                "pilihan": [
+                  {
+                    "id": "2-x-panjang-sisi",
+                    "label": "2 × panjang sisi"
+                  },
+                  {
+                    "id": "panjang-x-lebar",
+                    "label": "panjang × lebar"
+                  },
+                  {
+                    "id": "4-x-panjang-sisi",
+                    "label": "4 × panjang sisi"
+                  }
+                ],
+                "kunci": "4-x-panjang-sisi",
+                "petunjuk": "Ada berapa sisi yang sama panjang pada persegi?",
+                "alasan": "Persegi punya empat sisi sama panjang."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Trapesium dan segi empat sembarang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Trapesium bersisi 5 cm, 2 cm, 4 cm, dan 3 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "11-cm",
+                    "label": "11 cm"
+                  },
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  },
+                  {
+                    "id": "14-cm",
+                    "label": "14 cm"
+                  }
+                ],
+                "kunci": "14-cm",
+                "petunjuk": "Jumlahkan keempat sisinya satu per satu.",
+                "alasan": "5 + 2 + 4 + 3 = 14 cm."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bangun bersisi 12 cm, 16 cm, 12 cm, 12 cm, dan 20 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "60-cm",
+                    "label": "60 cm"
+                  },
+                  {
+                    "id": "72-cm",
+                    "label": "72 cm"
+                  },
+                  {
+                    "id": "52-cm",
+                    "label": "52 cm"
+                  }
+                ],
+                "kunci": "72-cm",
+                "petunjuk": "Sisinya tidak semua sama. Jumlahkan satu per satu.",
+                "alasan": "12 + 16 + 12 + 12 + 20 = 72 cm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab D-E: segi banyak beraturan dan bangun gabungan (TP 3-4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Segi banyak beraturan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Segi lima beraturan bersisi 3 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "15-cm",
+                    "label": "15 cm"
+                  },
+                  {
+                    "id": "8-cm",
+                    "label": "8 cm"
+                  },
+                  {
+                    "id": "18-cm",
+                    "label": "18 cm"
+                  }
+                ],
+                "kunci": "15-cm",
+                "petunjuk": "Ada 5 sisi yang sama panjang.",
+                "alasan": "5 × 3 = 15 cm."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Segi delapan beraturan bersisi 10 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "80-cm",
+                    "label": "80 cm"
+                  },
+                  {
+                    "id": "18-cm",
+                    "label": "18 cm"
+                  },
+                  {
+                    "id": "60-cm",
+                    "label": "60 cm"
+                  }
+                ],
+                "kunci": "80-cm",
+                "petunjuk": "Ada 8 sisi yang sama panjang.",
+                "alasan": "8 × 10 = 80 cm."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Segi enam beraturan bersisi 4 cm. Berapa kelilingnya?",
+                "pilihan": [
+                  {
+                    "id": "10-cm",
+                    "label": "10 cm"
+                  },
+                  {
+                    "id": "16-cm",
+                    "label": "16 cm"
+                  },
+                  {
+                    "id": "24-cm",
+                    "label": "24 cm"
+                  }
+                ],
+                "kunci": "24-cm",
+                "petunjuk": "Ada 6 sisi yang sama panjang.",
+                "alasan": "6 × 4 = 24 cm."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Banyak sisi segi banyak",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan cara menghitung kelilingnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Persegi",
+                    "kanan": "4 × panjang sisi"
+                  },
+                  {
+                    "kiri": "Segi lima beraturan",
+                    "kanan": "5 × panjang sisi"
+                  },
+                  {
+                    "kiri": "Segi enam beraturan",
+                    "kanan": "6 × panjang sisi"
+                  },
+                  {
+                    "kiri": "Segi delapan beraturan",
+                    "kanan": "8 × panjang sisi"
+                  }
+                ],
+                "petunjuk": "Hitung banyak sisi tiap bangun.",
+                "alasan": "Pengalinya sama dengan banyak sisinya."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bangun dengan banyak sisinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Segitiga",
+                    "kanan": "3 sisi"
+                  },
+                  {
+                    "kiri": "Persegi panjang",
+                    "kanan": "4 sisi"
+                  },
+                  {
+                    "kiri": "Segi lima beraturan",
+                    "kanan": "5 sisi"
+                  },
+                  {
+                    "kiri": "Segi delapan beraturan",
+                    "kanan": "8 sisi"
+                  }
+                ],
+                "petunjuk": "Hitung sisinya satu per satu.",
+                "alasan": "Segitiga 3, persegi panjang 4, segi lima 5, segi delapan 8."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Keliling bangun gabungan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Bangun gabungan: sisi kiri 12 cm, sisi atas 8 cm + 3 cm. Sisi kanan dan bawah sama panjang dengan kiri dan atas. Berapa kelilingnya?",
+                "gambar": "Bangun gabungan: persegi panjang 12 cm x 11 cm dengan lekukan 3 cm x 7 cm di pojok kanan atas.",
+                "pilihan": [
+                  {
+                    "id": "46-cm",
+                    "label": "46 cm"
+                  },
+                  {
+                    "id": "23-cm",
+                    "label": "23 cm"
+                  },
+                  {
+                    "id": "35-cm",
+                    "label": "35 cm"
+                  }
+                ],
+                "kunci": "46-cm",
+                "petunjuk": "Sisi atas 8 + 3 = 11 cm. Sisi bawah juga 11 cm.",
+                "alasan": "12 + 12 + 11 + 11 = 46 cm."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Denah rumah dilingkupi persegi besar bersisi 12 m. Sisi-sisinya bersesuaian. Berapa keliling denah?",
+                "pilihan": [
+                  {
+                    "id": "48-m",
+                    "label": "48 m"
+                  },
+                  {
+                    "id": "144-m",
+                    "label": "144 m"
+                  },
+                  {
+                    "id": "24-m",
+                    "label": "24 m"
+                  }
+                ],
+                "kunci": "48-m",
+                "petunjuk": "Keliling persegi = 4 × panjang sisi.",
+                "alasan": "4 × 12 = 48 m."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Saat menghitung keliling denah rumah, dinding mana yang dihitung?",
+                "pilihan": [
+                  {
+                    "id": "hanya-dinding-terluar",
+                    "label": "Hanya dinding terluar"
+                  },
+                  {
+                    "id": "semua-dinding-kamar",
+                    "label": "Semua dinding kamar"
+                  },
+                  {
+                    "id": "dinding-dalam-saja",
+                    "label": "Dinding dalam saja"
+                  }
+                ],
+                "kunci": "hanya-dinding-terluar",
+                "petunjuk": "Keliling adalah panjang tepian bangun.",
+                "alasan": "Keliling bangun gabungan hanya menjumlahkan sisi terluar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Penerapan keliling dalam masalah sehari-hari (TP 1, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Soal cerita keliling",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Bingkai foto berbentuk persegi panjang 20 cm dan 15 cm. Berapa panjang kayu yang dibutuhkan?",
+                "pilihan": [
+                  {
+                    "id": "35-cm",
+                    "label": "35 cm"
+                  },
+                  {
+                    "id": "300-cm",
+                    "label": "300 cm"
+                  },
+                  {
+                    "id": "70-cm",
+                    "label": "70 cm"
+                  }
+                ],
+                "kunci": "70-cm",
+                "petunjuk": "Panjang kayu bingkai = keliling persegi panjang.",
+                "alasan": "(2 × 20) + (2 × 15) = 40 + 30 = 70 cm."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kebun berbentuk persegi bersisi 9 m akan dipagari. Berapa panjang pagarnya?",
+                "pilihan": [
+                  {
+                    "id": "18-m",
+                    "label": "18 m"
+                  },
+                  {
+                    "id": "36-m",
+                    "label": "36 m"
+                  },
+                  {
+                    "id": "81-m",
+                    "label": "81 m"
+                  }
+                ],
+                "kunci": "36-m",
+                "petunjuk": "Pagar mengelilingi kebun.",
+                "alasan": "4 × 9 = 36 m."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Cukupkah catnya?",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Keliling dinding sekolah 94 m. Satu galon cat cukup untuk 5 m dinding. Cukupkah 18 galon?",
+                "pilihan": [
+                  {
+                    "id": "belum-cukup-hanya-untuk-90-m",
+                    "label": "Belum cukup, hanya untuk 90 m"
+                  },
+                  {
+                    "id": "cukup-malah-bersisa",
+                    "label": "Cukup, malah bersisa"
+                  }
+                ],
+                "kunci": "belum-cukup-hanya-untuk-90-m",
+                "petunjuk": "Hitung 18 × 5 dulu, lalu bandingkan dengan 94.",
+                "alasan": "18 × 5 = 90 m, kurang dari 94 m. Perlu 19 galon."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Keliling dinding sekolah 94 m. Satu galon cat cukup untuk 5 m dinding. Cukupkah 20 galon?",
+                "pilihan": [
+                  {
+                    "id": "belum-cukup",
+                    "label": "Belum cukup"
+                  },
+                  {
+                    "id": "cukup-malah-bersisa",
+                    "label": "Cukup, malah bersisa"
+                  }
+                ],
+                "kunci": "cukup-malah-bersisa",
+                "petunjuk": "Hitung 20 × 5 dulu.",
+                "alasan": "20 × 5 = 100 m, lebih dari 94 m."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Keliling bangun datar adalah jumlah panjang sisi-sisinya.",
+    "Segitiga sama sisi: 3 × sisi. Persegi: 4 × sisi. Persegi panjang: (2 × panjang) + (2 × lebar).",
+    "Segi banyak beraturan: banyak sisi × panjang sisi.",
+    "Bangun yang sisinya tidak sama panjang dihitung dengan menjumlahkan semua sisinya.",
+    "Keliling bangun gabungan hanya menghitung sisi terluar."
+  ]
+}

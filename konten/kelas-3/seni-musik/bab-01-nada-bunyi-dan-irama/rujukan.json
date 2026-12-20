@@ -1,0 +1,619 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "musik-3-1",
+  "fase": "B",
+  "elemen": [
+    "Mengalami",
+    "Merefleksikan"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "musik-2-1",
+    "musik-2-4"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Seni Musik untuk SD/MI Kelas III (Edisi Revisi)",
+      "penulis": "DJ. Dimas Phetorant dan Dede Kurniawan",
+      "tahun": 2025,
+      "isbn": "978-634-00-3144-7",
+      "file": "sumber/kelas-3/seni-musik/buku-guru.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir Fase B, murid memiliki kemampuan sebagai berikut.",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    },
+    {
+      "teks": "Mengenali nada dan pola irama menggunakan anggota tubuh maupun alat musik.",
+      "elemen": "Mengalami",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    },
+    {
+      "teks": "Melakukan umpan balik mengenai praktik bermusik diri sendiri atau orang lain menggunakan istilah musik.",
+      "elemen": "Merefleksikan",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Mengenali nada dan pola irama menggunakan anggota tubuh",
+      "elemen": "Mengalami",
+      "halaman": {
+        "bukuGuru": [
+          "18"
+        ]
+      }
+    },
+    {
+      "teks": "Membedakan bunyi yang tidak memiliki pola dengan bunyi yang memiliki pola.",
+      "elemen": "Merefleksikan",
+      "halaman": {
+        "bukuGuru": [
+          "18"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Nada dan Irama (Kegiatan Pembelajaran 1)",
+      "pembagian": "usulan",
+      "materiId": [
+        "bunyi-sekitar",
+        "tiru-bunyi",
+        "nada-oktaf",
+        "tiru-nada",
+        "pola-irama"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "22-34"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Bunyi di Sekitar (Kegiatan Pembelajaran 2)",
+      "pembagian": "usulan",
+      "materiId": [
+        "bunyi-tubuh",
+        "bunyi-berpola"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "34-40"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "24"
+        ]
+      },
+      "catatan": "Dari Gambar 1.1-1.2 (bunyi keras: balon meledak, piring pecah; bunyi lembut: burung, orang berjalan)."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "24"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "40-41"
+        ]
+      },
+      "catatan": "Sumatif Pilihan Ganda no. 5; kunci (b) keras hlm. 41."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "26"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "26"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "40-41"
+        ]
+      },
+      "catatan": "Sumatif Pilihan Ganda no. 3; kunci (b) anggota tubuh."
+    },
+    {
+      "varianId": "p1-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "40-41"
+        ]
+      },
+      "catatan": "Sumatif Pilihan Ganda no. 4; kunci (c) ditepuk."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "26"
+        ]
+      },
+      "catatan": "Dari penjelasan Ragam Bunyi hlm. 26 (bunyi alam, anggota tubuh, buatan manusia). Bunyi hewan tidak dipakai karena buku tidak menggolongkannya."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "26",
+          "35"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "23",
+          "26",
+          "35"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27",
+          "40"
+        ]
+      },
+      "catatan": "Dari Sumatif PG no. 1 (urutan do-re-mi-fa-sol-la-si-do') dan LKPD no. 3 hlm. 44; dipecah karena urutkan paling banyak 6 butir."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27",
+          "40"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27",
+          "40"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "40-41"
+        ]
+      },
+      "catatan": "Sumatif Pilihan Ganda no. 2; kunci (c) sol."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "41"
+        ]
+      },
+      "catatan": "Sumatif Isian Singkat no. 1; kunci la. Diubah menjadi pilihan."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "41"
+        ]
+      },
+      "catatan": "Sumatif Isian Singkat no. 3; kunci delapan."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "41"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27-28"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "29"
+        ]
+      },
+      "catatan": "Dari Pembelajaran Alternatif hlm. 29 (burung = nada tinggi, kambing = nada rendah)."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "29"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi hlm. 29."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ]
+      },
+      "catatan": "Dari langkah b dan Gambar 1.7 hlm. 31."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ]
+      },
+      "catatan": "Dari Gambar 1.7 Pola Irama Lagu Cicak di Dinding: garis di bawah 'ding' paling panjang."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ]
+      },
+      "catatan": "Dari Gambar 1.6 Pola Irama Dung Crek."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ]
+      },
+      "catatan": "Dari Gambar 1.5 Pola Irama Prok Prok."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "32"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi hlm. 32."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "35"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "37",
+          "41"
+        ]
+      },
+      "catatan": "Sumatif Isian Singkat no. 5 (kunci jentikan jari) dan Miskonsepsi hlm. 37."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "37"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi hlm. 37."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "35-36"
+        ]
+      },
+      "catatan": "Dari Gambar 1.8-1.14."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "35-36"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "35-36"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "37-38"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "37-38"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "41"
+        ]
+      },
+      "catatan": "Sumatif Isian Singkat no. 2; kunci tidak berpola. Diubah menjadi pilihan."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "37"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "38"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "39"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi hlm. 39."
+    }
+  ],
+  "alatBantu": [
+    "alat-kartu-nada",
+    "alat-garis-irama",
+    "alat-ikon-bunyi-tubuh"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian subbab",
+      "keterangan": "Kode A-B dipetakan dari Kegiatan Pembelajaran 1-2; buku tidak punya subbab A, B, C."
+    },
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Tujuh bagian materi disusun penyusun dari tujuh aktivitas (1.1-1.7)."
+    },
+    {
+      "bagian": "prasyaratBab",
+      "keterangan": "Buku hanya menulis konsep prasyarat dari kelas II (hlm. 19-20); id musik-2-1 dan musik-2-4 ditentukan penyusun."
+    },
+    {
+      "bagian": "bab.konsep, kataKunci, kesalahanUmum, rangkuman",
+      "keterangan": "Ditulis penyusun dari isi bab; kesalahanUmum dari bagian Miskonsepsi buku (hlm. 25, 27, 29, 30, 32, 37, 39)."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diadaptasi dari pelibatan orang tua di tiap aktivitas (hlm. 25, 27, 28, 30, 32, 36, 39)."
+    },
+    {
+      "bagian": "ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun untuk app; diadaptasi dari permainan tutup mata, tebak nada, dan tebak berpola di buku."
+    },
+    {
+      "bagian": "soal",
+      "keterangan": "Tidak ada Buku Siswa. Soal disusun dari Sumatif dan kuncinya (hlm. 40-41), LKPD (hlm. 44), formatif, dan isi kegiatan; lihat kolom asal."
+    }
+  ],
+  "catatanReview": [
+    "Tidak ada Buku Siswa Seni Musik kelas 3. Semua soal disusun dari Panduan Guru Edisi Revisi 2025 (Sumatif dan kunci hlm. 40-41, LKPD hlm. 44, isi kegiatan).",
+    "Sumatif dan kunci di buku dipakai langsung: PG 2-5 dan Isian 1-3 (p1-a3, p1-b3, p1-b4, p2-b1, p2-b2, p2-c1, p4-c3). Kunci Isian 4 (bunyi hewan keras: singa) tidak dipakai karena singa tidak dibahas di materi bab; buku menyebut harimau (hlm. 26).",
+    "Elemen bab ditentukan dari Alur Tujuan Pembelajaran (Tabel 4, hlm. 7) dan Tabel 2 (hlm. 6): TP 1 = elemen Mengalami, TP 2 = elemen Merefleksikan. Buku tidak menulis elemen di Tabel 1.1.",
+    "TP 1 di Tabel 1.1 (hlm. 18) ditulis tanpa titik; di Tabel 4 (hlm. 7) dengan titik. Teks dipakai persis dari Tabel 1.1.",
+    "LKPD no. 2 (hlm. 44) menghubungkan gambar rumah/pintu, kereta, kipas angin, dan pesawat dengan keras/lembut tanpa kunci. Tidak dijadikan soal app karena gambar pertama kurang jelas (pintu rumah atau gerbang) dan kunci tidak tersedia.",
+    "Judul bagian '3. Hubungan Pembelajaran Bab 2 ...' di Bab 1 (hlm. 19) tampaknya salah ketik (seharusnya Bab 1). Tidak memengaruhi isi.",
+    "Soal pola irama (p3-c1, p3-c2) memakai pola Gambar 1.5-1.6 (hlm. 31). Urutan ketukan Gambar 1.5 tertulis 4-2-3-1 (Klik, Prok, Prok, Prok); app memakai urutan klik lalu tiga prok. Mohon guru memastikan cara membacanya.",
+    "Soal Cicak di Dinding (p3-b3) memakai penggalan suku kata dari Gambar 1.7; lirik penuh tidak dikutip.",
+    "Untuk tim pengembang: soal Seni Musik idealnya memutar suara. Standar v1 belum punya kolom audio di soal, jadi soal dibuat bisa dijawab tanpa suara; audio dirinci di aset-brief.md.",
+    "Halaman di berkas ini memakai nomor cetak; halaman PDF = nomor cetak + 18."
+  ]
+}

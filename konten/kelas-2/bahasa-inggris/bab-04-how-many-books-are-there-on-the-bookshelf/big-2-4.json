@@ -1,0 +1,870 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-4",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 4,
+    "judul": "How many books are there on the bookshelf?",
+    "konsep": "menyebut dan menghitung bilangan 11 sampai 20 serta menyebut banyak benda dengan There are",
+    "tujuan": [
+      "Pada Unit 4 peserta didik mampu menyebutkan dan menghitung angka 11-20 serta menghitung benda menggunakan konsep “There is dan There are”.",
+      "Students are able to mention number 11-20.",
+      "Students are able to count things using number 11-20.",
+      "Students are able to mention things through the concept singular and plural."
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 35-43; Student's Book hlm. 40-49",
+    "catatan": "Unit 4 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "eleven - twenty",
+      "arti": "sebelas sampai dua puluh"
+    },
+    {
+      "kata": "-teen",
+      "arti": "Akhiran bilangan 13 sampai 19: thirteen, fourteen."
+    },
+    {
+      "kata": "How many ...?",
+      "arti": "Berapa banyak ...?"
+    },
+    {
+      "kata": "There are ...",
+      "arti": "Ada (banyak) ... Contoh: There are sixteen boxes."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "teen-dan-ty",
+      "anggapan": "Thirteen dan thirty dianggap sama.",
+      "pelurusan": "Thirteen artinya 13. Bilangan 13 sampai 19 berakhiran teen."
+    },
+    {
+      "id": "twelve-twenty",
+      "anggapan": "Twelve dan twenty tertukar.",
+      "pelurusan": "Twelve artinya 12. Twenty artinya 20."
+    },
+    {
+      "id": "eleven-oneteen",
+      "anggapan": "Sebelas disebut oneteen.",
+      "pelurusan": "Sebelas adalah eleven, dua belas adalah twelve."
+    }
+  ],
+  "materi": [
+    {
+      "id": "lagu-bilangan",
+      "judul": "Lagu bilangan",
+      "penjelasan": [
+        "Ayo bernyanyi dengan irama Pelangi-pelangi.",
+        "Eleven and twelve, thirteen and fourteen.",
+        "Fifteen and sixteen, seventeen and eighteen.",
+        "Nineteen, twenty, they are all numbers.",
+        "They are all numbers, eleven to twenty."
+      ],
+      "contoh": [
+        "Eleven and twelve."
+      ],
+      "ideInteraksi": "Angka 11 sampai 20 menari bergiliran saat namanya dinyanyikan.",
+      "gambar": [
+        "Kimi bernyanyi di samping papan lirik lagu bilangan."
+      ]
+    },
+    {
+      "id": "bilangan-11-20",
+      "judul": "Bilangan 11 sampai 20",
+      "penjelasan": [
+        "Ini angka sebelas sampai dua puluh.",
+        "11 eleven, 12 twelve, 13 thirteen.",
+        "14 fourteen, 15 fifteen, 16 sixteen.",
+        "17 seventeen, 18 eighteen, 19 nineteen.",
+        "20 twenty.",
+        "Tiga belas sampai sembilan belas berakhiran teen."
+      ],
+      "contoh": [
+        "thirteen",
+        "nineteen",
+        "twenty"
+      ],
+      "ideInteraksi": "Anak mengetuk tokoh angka, angka menyebut namanya, anak menirukan.",
+      "gambar": [
+        "Tokoh angka 11 sampai 20 bermata dan tersenyum, dengan namanya."
+      ]
+    },
+    {
+      "id": "hitung-dan-cocokkan",
+      "judul": "Hitung dan cocokkan",
+      "penjelasan": [
+        "Hitung bendanya satu per satu.",
+        "Ada sebelas pensil. Eleven.",
+        "Ada dua puluh rautan. Twenty.",
+        "Ada empat belas meja. Fourteen.",
+        "Tarik garis ke nama bilangannya."
+      ],
+      "contoh": [
+        "There are twenty sharpeners.",
+        "There are fourteen tables."
+      ],
+      "ideInteraksi": "Setiap benda yang diketuk menyala dan dihitung keras. Setelah selesai, anak memilih nama bilangannya.",
+      "gambar": [
+        "Kelompok benda berjumlah 11 sampai 20: pensil, meja, rautan, penggaris, jam, buku, penghapus, krayon, kursi, tikar."
+      ]
+    },
+    {
+      "id": "dengar-dan-gambar",
+      "judul": "Dengar dan gambar",
+      "penjelasan": [
+        "Siapkan pensil. Dengarkan Kak Tata.",
+        "Five rulers. Gambar lima penggaris.",
+        "Ten books. Gambar sepuluh buku.",
+        "Twelve erasers. Gambar dua belas penghapus.",
+        "Fifteen pencils. Gambar lima belas pensil."
+      ],
+      "contoh": [
+        "Twelve erasers.",
+        "Fifteen pencils."
+      ],
+      "ideInteraksi": "Empat lingkaran kosong. Anak mengetuk lingkaran untuk menambah benda sampai jumlahnya sesuai.",
+      "gambar": [
+        "Empat lingkaran kosong bernomor 1 sampai 4."
+      ]
+    },
+    {
+      "id": "toko-buku",
+      "judul": "Joshua di toko buku",
+      "penjelasan": [
+        "Joshua ada di toko buku.",
+        "Bantu Joshua menghitung barang.",
+        "One eraser. Two books.",
+        "Three bags. Two pencils.",
+        "One ruler."
+      ],
+      "contoh": [
+        "One eraser.",
+        "Three bags."
+      ],
+      "ideInteraksi": "Barang di gelembung pikiran Joshua diketuk satu per satu, lalu anak mengisi angka di kalimat.",
+      "gambar": [
+        "Joshua dan ibunya di toko buku; gelembung pikiran berisi satu penghapus, dua buku, tiga tas, dua pensil, satu penggaris."
+      ]
+    },
+    {
+      "id": "teka-teki-bilangan",
+      "judul": "Teka-teki bilangan",
+      "penjelasan": [
+        "Bantu Joshua menemukan bilangan.",
+        "Lihat angkanya, lalu tulis namanya.",
+        "20 ditulis twenty. 17 ditulis seventeen.",
+        "14 ditulis fourteen. 11 ditulis eleven.",
+        "Kerjakan bersama keluargamu di rumah."
+      ],
+      "contoh": [
+        "twenty",
+        "seventeen"
+      ],
+      "ideInteraksi": "Teka-teki silang: anak menyeret huruf ke kotak sampai nama bilangan lengkap.",
+      "gambar": [
+        "Joshua di samping angka 20, 17, 14, 11, 13, 16 dan teka-teki silang bertuliskan MY NUMBER."
+      ]
+    },
+    {
+      "id": "tanya-jumlah",
+      "judul": "How many ... do you have?",
+      "penjelasan": [
+        "Tanya lima temanmu.",
+        "How many pencils do you have?",
+        "Made menjawab: Two.",
+        "Tulis di tabel: Made, pencil, 2."
+      ],
+      "contoh": [
+        "How many pencils do you have?",
+        "Two."
+      ],
+      "ideInteraksi": "Tabel Name, Object, Number. Anak bertanya ke tokoh, tokoh menjawab, anak mengisi angka.",
+      "gambar": [
+        "Tabel survei dengan baris pertama Made, pencil, 2."
+      ]
+    }
+  ],
+  "ideGame": "Rak buku Joshua: Kak Tata menyebut bilangan 11 sampai 20, anak mengetuk buku satu per satu sampai jumlahnya pas, lalu berkata There are, bilangan, books.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung benda di rumah sampai dua puluh dalam bahasa Inggris, misalnya sendok atau sandal.",
+      "belum-konsisten": "Nyanyikan lagu bilangan bersama, lalu tunjuk angka 11-20 di kalender dan minta anak menyebutnya.",
+      "perlu-didampingi": "Hitung bersama sambil menyentuh benda satu per satu, dari eleven sampai twenty."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal bilangan 11 sampai 20",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama bilangan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama bilangan ini? 12",
+                "kutipan": "12",
+                "pilihan": [
+                  {
+                    "id": "twenty",
+                    "label": "twenty"
+                  },
+                  {
+                    "id": "twelve",
+                    "label": "twelve"
+                  },
+                  {
+                    "id": "eleven",
+                    "label": "eleven"
+                  }
+                ],
+                "kunci": "twelve",
+                "petunjuk": "Dua belas.",
+                "alasan": "12 dalam bahasa Inggris adalah twelve."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama bilangan ini? 15",
+                "kutipan": "15",
+                "pilihan": [
+                  {
+                    "id": "fifteen",
+                    "label": "fifteen"
+                  },
+                  {
+                    "id": "fifty",
+                    "label": "fifty"
+                  },
+                  {
+                    "id": "five",
+                    "label": "five"
+                  }
+                ],
+                "kunci": "fifteen",
+                "petunjuk": "Lima belas berakhiran teen.",
+                "alasan": "15 dalam bahasa Inggris adalah fifteen."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa nama bilangan ini? 18",
+                "kutipan": "18",
+                "pilihan": [
+                  {
+                    "id": "eight",
+                    "label": "eight"
+                  },
+                  {
+                    "id": "eighty",
+                    "label": "eighty"
+                  },
+                  {
+                    "id": "eighteen",
+                    "label": "eighteen"
+                  }
+                ],
+                "kunci": "eighteen",
+                "petunjuk": "Delapan belas berakhiran teen.",
+                "alasan": "18 dalam bahasa Inggris adalah eighteen."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Angka dari nama",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: seventeen. Angka berapa?",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "17",
+                    "label": "17"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70"
+                  }
+                ],
+                "kunci": "17",
+                "petunjuk": "Ada akhiran teen.",
+                "alasan": "Seventeen artinya 17."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: thirteen. Angka berapa?",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "13",
+                "petunjuk": "Ada akhiran teen.",
+                "alasan": "Thirteen artinya 13."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: twenty. Angka berapa?",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "Twenty bukan twelve.",
+                "alasan": "Twenty artinya 20."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melanjutkan lagu",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan lagu: Eleven and twelve, thirteen and ___.",
+                "pilihan": [
+                  {
+                    "id": "fourteen",
+                    "label": "fourteen"
+                  },
+                  {
+                    "id": "fifteen",
+                    "label": "fifteen"
+                  },
+                  {
+                    "id": "twenty",
+                    "label": "twenty"
+                  }
+                ],
+                "kunci": "fourteen",
+                "petunjuk": "Setelah 13 adalah 14.",
+                "alasan": "Setelah thirteen adalah fourteen."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan lagu: Fifteen and sixteen, seventeen and ___.",
+                "pilihan": [
+                  {
+                    "id": "nineteen",
+                    "label": "nineteen"
+                  },
+                  {
+                    "id": "eighteen",
+                    "label": "eighteen"
+                  },
+                  {
+                    "id": "eleven",
+                    "label": "eleven"
+                  }
+                ],
+                "kunci": "eighteen",
+                "petunjuk": "Setelah 17 adalah 18.",
+                "alasan": "Setelah seventeen adalah eighteen."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan lagu: Nineteen, ___, they are all numbers.",
+                "pilihan": [
+                  {
+                    "id": "eleven",
+                    "label": "eleven"
+                  },
+                  {
+                    "id": "eighteen",
+                    "label": "eighteen"
+                  },
+                  {
+                    "id": "twenty",
+                    "label": "twenty"
+                  }
+                ],
+                "kunci": "twenty",
+                "petunjuk": "Setelah 19 adalah 20.",
+                "alasan": "Setelah nineteen adalah twenty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menghitung benda 11 sampai 20",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Hitung benda",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Hitung rautannya. Ada berapa?",
+                "gambar": "Dua puluh rautan dalam empat baris berisi lima.",
+                "pilihan": [
+                  {
+                    "id": "twelve",
+                    "label": "twelve"
+                  },
+                  {
+                    "id": "twenty",
+                    "label": "twenty"
+                  },
+                  {
+                    "id": "eleven",
+                    "label": "eleven"
+                  }
+                ],
+                "kunci": "twenty",
+                "petunjuk": "Ada empat baris, tiap baris lima.",
+                "alasan": "Lima tambah lima tambah lima tambah lima. Ada twenty sharpeners."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Hitung penghapusnya. Ada berapa?",
+                "gambar": "Sembilan belas penghapus: sembilan di atas, sepuluh di bawah.",
+                "pilihan": [
+                  {
+                    "id": "nineteen",
+                    "label": "nineteen"
+                  },
+                  {
+                    "id": "nine",
+                    "label": "nine"
+                  },
+                  {
+                    "id": "ninety",
+                    "label": "ninety"
+                  }
+                ],
+                "kunci": "nineteen",
+                "petunjuk": "Baris atas sembilan, baris bawah sepuluh.",
+                "alasan": "Sembilan tambah sepuluh. Ada nineteen erasers."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Hitung kursinya. Ada berapa?",
+                "gambar": "Tujuh belas kursi dalam tiga baris: enam, enam, lima.",
+                "pilihan": [
+                  {
+                    "id": "sixteen",
+                    "label": "sixteen"
+                  },
+                  {
+                    "id": "seven",
+                    "label": "seven"
+                  },
+                  {
+                    "id": "seventeen",
+                    "label": "seventeen"
+                  }
+                ],
+                "kunci": "seventeen",
+                "petunjuk": "Enam, enam, lalu lima.",
+                "alasan": "Enam tambah enam tambah lima. Ada seventeen chairs."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kalimat jumlah benda",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada empat belas meja. Kalimat mana yang tepat?",
+                "gambar": "Empat belas meja dalam tiga baris.",
+                "pilihan": [
+                  {
+                    "id": "there-is-fourteen-tables",
+                    "label": "There is fourteen tables."
+                  },
+                  {
+                    "id": "there-are-fourteen-tables",
+                    "label": "There are fourteen tables."
+                  },
+                  {
+                    "id": "there-are-fourteen-table",
+                    "label": "There are fourteen table."
+                  }
+                ],
+                "kunci": "there-are-fourteen-tables",
+                "petunjuk": "Banyak benda memakai There are dan akhiran s.",
+                "alasan": "There are fourteen tables."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada dua belas jam. Kalimat mana yang tepat?",
+                "gambar": "Dua belas jam dinding dalam dua baris.",
+                "pilihan": [
+                  {
+                    "id": "there-are-twelve-clocks",
+                    "label": "There are twelve clocks."
+                  },
+                  {
+                    "id": "there-are-twenty-clocks",
+                    "label": "There are twenty clocks."
+                  },
+                  {
+                    "id": "there-is-twelve-clock",
+                    "label": "There is twelve clock."
+                  }
+                ],
+                "kunci": "there-are-twelve-clocks",
+                "petunjuk": "Dua belas adalah twelve.",
+                "alasan": "There are twelve clocks."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada sebelas botol. Kalimat mana yang tepat?",
+                "gambar": "Sebelas botol berjajar.",
+                "pilihan": [
+                  {
+                    "id": "there-are-seven-bottles",
+                    "label": "There are seven bottles."
+                  },
+                  {
+                    "id": "there-is-eleven-bottles",
+                    "label": "There is eleven bottles."
+                  },
+                  {
+                    "id": "there-are-eleven-bottles",
+                    "label": "There are eleven bottles."
+                  }
+                ],
+                "kunci": "there-are-eleven-bottles",
+                "petunjuk": "Sebelas adalah eleven.",
+                "alasan": "There are eleven bottles. Kalimat ini ada di Language Focus buku."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menghitung di toko buku",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Joshua di toko buku. ___ books.",
+                "gambar": "Joshua dan ibunya di toko buku; gelembung pikiran berisi satu penghapus, dua buku, tiga tas, dua pensil, satu penggaris.",
+                "pilihan": [
+                  {
+                    "id": "one",
+                    "label": "One"
+                  },
+                  {
+                    "id": "two",
+                    "label": "Two"
+                  },
+                  {
+                    "id": "three",
+                    "label": "Three"
+                  }
+                ],
+                "kunci": "two",
+                "petunjuk": "Hitung buku di gelembung.",
+                "alasan": "Ada dua buku. Two books."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Joshua di toko buku. ___ bags.",
+                "gambar": "Joshua dan ibunya di toko buku; gelembung pikiran berisi satu penghapus, dua buku, tiga tas, dua pensil, satu penggaris.",
+                "pilihan": [
+                  {
+                    "id": "three",
+                    "label": "Three"
+                  },
+                  {
+                    "id": "two",
+                    "label": "Two"
+                  },
+                  {
+                    "id": "one",
+                    "label": "One"
+                  }
+                ],
+                "kunci": "three",
+                "petunjuk": "Hitung tas di gelembung.",
+                "alasan": "Ada tiga tas. Three bags."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Joshua di toko buku. ___ ruler.",
+                "gambar": "Joshua dan ibunya di toko buku; gelembung pikiran berisi satu penghapus, dua buku, tiga tas, dua pensil, satu penggaris.",
+                "pilihan": [
+                  {
+                    "id": "two",
+                    "label": "Two"
+                  },
+                  {
+                    "id": "three",
+                    "label": "Three"
+                  },
+                  {
+                    "id": "one",
+                    "label": "One"
+                  }
+                ],
+                "kunci": "one",
+                "petunjuk": "Hitung penggaris di gelembung.",
+                "alasan": "Ada satu penggaris. One ruler."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Mendengar, menulis, dan bertanya jumlah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Dengar lalu pilih gambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: twelve erasers. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Dua penghapus"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Dua belas penghapus"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Dua puluh penghapus"
+                  }
+                ],
+                "kunci": "gambar-2",
+                "petunjuk": "Twelve artinya dua belas.",
+                "alasan": "Twelve erasers artinya dua belas penghapus."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: fifteen pencils. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Lima belas pensil"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Lima pensil"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Lima puluh pensil"
+                  }
+                ],
+                "kunci": "gambar-1",
+                "petunjuk": "Fifteen artinya lima belas.",
+                "alasan": "Fifteen pencils artinya lima belas pensil."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: ten books. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Dua belas buku"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Dua buku"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Sepuluh buku"
+                  }
+                ],
+                "kunci": "gambar-3",
+                "petunjuk": "Ten artinya sepuluh.",
+                "alasan": "Ten books artinya sepuluh buku."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menulis nama bilangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Teka-teki: 20 ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "twenty",
+                    "label": "twenty"
+                  },
+                  {
+                    "id": "twelve",
+                    "label": "twelve"
+                  },
+                  {
+                    "id": "tweny",
+                    "label": "tweny"
+                  }
+                ],
+                "kunci": "twenty",
+                "petunjuk": "Perhatikan hurufnya.",
+                "alasan": "20 ditulis t-w-e-n-t-y."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Teka-teki: 16 ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "sixten",
+                    "label": "sixten"
+                  },
+                  {
+                    "id": "sixteen",
+                    "label": "sixteen"
+                  },
+                  {
+                    "id": "sixty",
+                    "label": "sixty"
+                  }
+                ],
+                "kunci": "sixteen",
+                "petunjuk": "Perhatikan hurufnya.",
+                "alasan": "16 ditulis s-i-x-t-e-e-n."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Teka-teki: 11 ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "eleven",
+                    "label": "eleven"
+                  },
+                  {
+                    "id": "elevan",
+                    "label": "elevan"
+                  },
+                  {
+                    "id": "twelve",
+                    "label": "twelve"
+                  }
+                ],
+                "kunci": "eleven",
+                "petunjuk": "Perhatikan hurufnya.",
+                "alasan": "11 ditulis e-l-e-v-e-n."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun pertanyaan jumlah",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How",
+                  "many",
+                  "pencils",
+                  "do",
+                  "you",
+                  "have?"
+                ],
+                "petunjuk": "Mulai dengan How many.",
+                "alasan": "Kalimatnya: How many pencils do you have?"
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How",
+                  "many",
+                  "books",
+                  "do",
+                  "you",
+                  "have?"
+                ],
+                "petunjuk": "Mulai dengan How many.",
+                "alasan": "Kalimatnya: How many books do you have?"
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "There",
+                  "are",
+                  "sixteen",
+                  "boxes."
+                ],
+                "petunjuk": "Mulai dengan There are.",
+                "alasan": "Kalimatnya: There are sixteen boxes."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Bilangan 11 sampai 20 dimulai eleven dan diakhiri twenty.",
+    "Bilangan 13 sampai 19 berakhiran teen.",
+    "Untuk banyak benda: There are sixteen boxes.",
+    "Untuk bertanya jumlah: How many ... do you have?"
+  ]
+}

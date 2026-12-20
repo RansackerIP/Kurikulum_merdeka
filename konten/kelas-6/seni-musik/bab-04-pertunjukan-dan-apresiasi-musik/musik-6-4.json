@@ -1,0 +1,1324 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-6-4",
+    "kelas": 6,
+    "mapel": "musik",
+    "nomor": 4,
+    "judul": "Pertunjukan dan Apresiasi Musik",
+    "konsep": "ragam pertunjukan musik menurut penyajian, format, dan fungsi; lagu daerah dan cara memainkannya dengan alat musik kreasi; istilah tempo dan dinamika; serta apresiasi musik lewat cerita dan poster ulasan",
+    "tujuan": [
+      "Menceritakan pengalamannya dalam bermusik melalui tulisan, gambar, dan secara verbal.",
+      "Menyajikan hasil kreasi musik lagu daerah secara individu dan kelompok."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas VI (Edisi Revisi 2025) hlm. 183-224 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kotak bacaan guru hlm. 193-215, Sumatif hlm. 218-219, kunci hlm. 222). Subbab A-C = Kegiatan Pembelajaran 1-3 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "pertunjukan langsung",
+      "arti": "Pertunjukan saat pemain memainkan musik saat itu juga di hadapan penonton (live performance)."
+    },
+    {
+      "kata": "pertunjukan rekaman",
+      "arti": "Pertunjukan yang sudah direkam sebelumnya; penonton hanya menyaksikan rekamannya."
+    },
+    {
+      "kata": "siaran langsung",
+      "arti": "Penyiaran real-time dari panggung ke penonton televisi (live broadcasting), bukan pertunjukan langsung."
+    },
+    {
+      "kata": "juri",
+      "arti": "Orang yang menilai penampilan dan memutuskan pemenang kompetisi."
+    },
+    {
+      "kata": "lagu dolanan",
+      "arti": "Lagu yang dipakai dalam permainan anak-anak, misalnya Gundul-Gundul Pacul."
+    },
+    {
+      "kata": "tempo",
+      "arti": "Cepat atau lambatnya ketukan dalam musik."
+    },
+    {
+      "kata": "bpm",
+      "arti": "Beats per minute, banyaknya ketukan dalam satu menit."
+    },
+    {
+      "kata": "dinamika",
+      "arti": "Keras-lemah bunyi dalam musik; forte berarti keras, piano berarti lembut."
+    },
+    {
+      "kata": "apresiasi musik",
+      "arti": "Belajar menikmati musik: mendengarkan baik-baik, merasakan, lalu berani bercerita."
+    },
+    {
+      "kata": "ulasan",
+      "arti": "Tulisan atau gambar berisi pendapat tentang hal yang pernah dialami, disertai alasannya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "siaran-tv-langsung",
+      "anggapan": "Musik yang disiarkan langsung di televisi termasuk pertunjukan langsung.",
+      "pelurusan": "Itu siaran langsung (live broadcasting); penonton televisi tidak menyaksikannya langsung."
+    },
+    {
+      "id": "lagu-daerah-nasional",
+      "anggapan": "Lagu daerah sama dengan lagu nasional.",
+      "pelurusan": "Garuda Pancasila lagu nasional; lagu daerah berasal dari suatu daerah, misalnya Bungong Jeumpa dari Aceh."
+    },
+    {
+      "id": "lagu-daerah-upacara",
+      "anggapan": "Semua lagu daerah dipakai untuk upacara adat.",
+      "pelurusan": "Ada lagu daerah untuk permainan anak, seperti lagu dolanan Gundul-Gundul Pacul."
+    },
+    {
+      "id": "wajib-tulis-notasi",
+      "anggapan": "Pola irama dan variasi melodi kreasiku harus ditulis dalam notasi.",
+      "pelurusan": "Cukup bunyikan ide kreatifmu; menulis notasi boleh, tetapi bukan keharusan."
+    },
+    {
+      "id": "kesukaan-ada-kunci",
+      "anggapan": "Kesukaan pada sebuah pertunjukan punya jawaban yang benar.",
+      "pelurusan": "Kesukaan bersifat pribadi; tempo dan dinamika barulah hal yang bisa diperiksa."
+    },
+    {
+      "id": "tempo-dinamika-tertukar",
+      "anggapan": "Tempo adalah keras-lemah bunyi.",
+      "pelurusan": "Tempo adalah cepat-lambat ketukan; dinamika adalah keras-lemah bunyi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "pertunjukan-penyajian",
+      "judul": "Pertunjukan langsung dan rekaman",
+      "penjelasan": [
+        "Pertunjukan musik dapat dikelompokkan menurut cara penyajian, format, dan fungsinya.",
+        "Pertunjukan langsung: pemain memainkan musik saat itu juga di hadapan penonton.",
+        "Pertunjukan rekaman: musik sudah direkam, penonton menyaksikan rekamannya.",
+        "Untuk menonton langsung, penonton datang ke balai kesenian, aula, atau auditorium.",
+        "Pada pertunjukan langsung, penampil dan penonton dapat berinteraksi.",
+        "Musik di televisi yang disiarkan langsung disebut siaran langsung atau live broadcasting.",
+        "Siaran langsung bukan pertunjukan langsung, karena penonton televisi tidak hadir di tempat."
+      ],
+      "contoh": [
+        "Konser di aula sekolah adalah pertunjukan langsung.",
+        "Video pertunjukan di internet adalah pertunjukan rekaman."
+      ],
+      "ideInteraksi": "Dua layar: aula berisi penonton dan layar televisi. Anak menaruh tiap kartu peristiwa ke Pertunjukan langsung, Pertunjukan rekaman, atau Siaran langsung.",
+      "gambar": [
+        "Ilustrasi live performance dan pre-recorded performance (Gambar 4.1-4.2)."
+      ]
+    },
+    {
+      "id": "pertunjukan-format-fungsi",
+      "judul": "Format dan fungsi pertunjukan",
+      "penjelasan": [
+        "Menurut formatnya ada pertunjukan tunggal (solo) dan kelompok (ensambel).",
+        "Duet, trio, dan kuartet adalah format ensambel.",
+        "Menurut fungsinya ada pertunjukan hiburan, kompetisi, dan keagamaan.",
+        "Pertunjukan hiburan memilih musik sesuai selera penontonnya.",
+        "Pertunjukan kompetisi dilombakan dan selalu ada juri.",
+        "Juri menilai penampilan dan memutuskan pemenang.",
+        "Pertunjukan keagamaan dirancang untuk kebutuhan agama, tetapi keindahannya juga dinikmati."
+      ],
+      "contoh": [
+        "Hiburan: musik anak-anak untuk penonton anak-anak.",
+        "Keagamaan: kasidah dan selawat, paduan suara gereja, gamelan gong kebyar di pura Bali."
+      ],
+      "ideInteraksi": "Papan acara festival: anak menyeret kartu pertunjukan ke kolom Hiburan, Kompetisi, atau Keagamaan; kolom Kompetisi baru terbuka setelah anak menaruh meja juri.",
+      "gambar": [
+        "Ilustrasi pertunjukan kompetisi dan pertunjukan dalam peribadatan (Gambar 4.3-4.4)."
+      ]
+    },
+    {
+      "id": "kesukaan-pribadi",
+      "judul": "Menyampaikan pertunjukan kesukaan",
+      "penjelasan": [
+        "Setiap orang boleh punya pertunjukan kesukaan sendiri.",
+        "Ceritakan apa yang membuatmu suka pada pertunjukan itu.",
+        "Ceritakan juga perasaanmu: senang, terharu, atau ingin ikut bernyanyi.",
+        "Bila sulit menjelaskan, bandingkan dua pertunjukan.",
+        "Mana yang lebih menarik, lebih cepat, atau membuatmu ingin menari?",
+        "Saat teman bercerita, dengarkan dulu, lalu bertanya atau menanggapi dengan sopan."
+      ],
+      "contoh": [
+        "\"Aku lebih suka pertunjukan kedua karena musiknya cepat dan seru.\"",
+        "\"Pertunjukan pertama membuatku terharu.\""
+      ],
+      "ideInteraksi": "Dua video pendek berdampingan. Anak menggeser penggeser Lebih cepat, Lebih mengentak, dan Lebih menarik ke arah salah satu video, lalu merekam satu kalimat alasan.",
+      "gambar": [
+        "Anak-anak duduk melingkar bergantian bercerita."
+      ]
+    },
+    {
+      "id": "lagu-daerah",
+      "judul": "Mengenal lagu daerah",
+      "penjelasan": [
+        "Lagu daerah berasal dari suatu daerah dan sering memakai bahasa daerahnya.",
+        "Lagu daerah menyimpan cerita dan nilai baik sebagai nasihat.",
+        "Gundul-Gundul Pacul dari Jawa Tengah adalah lagu dolanan untuk permainan anak.",
+        "Liriknya berisi nasihat bahwa pemimpin harus amanah.",
+        "Bungong Jeumpa dari Aceh berarti bunga cempaka, simbol keindahan dan keharuman.",
+        "Janger bercerita tentang suka cita pemuda yang berkumpul; namanya sama dengan tari Janger di Bali.",
+        "Kampuang Nan Jauh di Mato dari Minangkabau bercerita tentang rindu perantau pada kampung halaman.",
+        "Setiap daerah juga punya alat musik, misalnya saluang dari Minangkabau."
+      ],
+      "contoh": [
+        "Janger bertempo cenderung cepat dan bersuara ramai.",
+        "Garuda Pancasila adalah lagu nasional, bukan lagu daerah."
+      ],
+      "ideInteraksi": "Peta Nusantara: anak mengetuk sebuah daerah untuk mendengar potongan lagu daerahnya, membaca ceritanya, dan melihat satu alat musik dari daerah itu.",
+      "gambar": [
+        "Peta Indonesia dengan penanda Aceh, Sumatra Barat, Jawa Tengah, dan Bali."
+      ]
+    },
+    {
+      "id": "memainkan-lagu-daerah",
+      "judul": "Memainkan lagu daerah dengan alat kreasi",
+      "penjelasan": [
+        "Bentuk kelompok berisi paling banyak empat orang.",
+        "Pilih satu lagu daerah bersama, lalu cari notasinya.",
+        "Bagi peran: ada pemain alat musik melodis dan pemain alat musik ritmis.",
+        "Pemain melodis berlatih melodi utama dan boleh membuat sedikit variasi.",
+        "Pemain ritmis memakai alat musik kreasi dari Bab 3.",
+        "Ketukan berat, misalnya ketukan 1, cocok dimainkan alat yang bunyinya berat dan kokoh.",
+        "Buat pola irama untuk ketukan lain dan pilih alat untuk ketukan lemah.",
+        "Pola dan variasi tidak wajib ditulis; cukup dibunyikan."
+      ],
+      "contoh": [
+        "Soleram dengan variasi melodi, diiringi galon, gelas kaca, dan botol plastik berisi biji-bijian.",
+        "Galon untuk ketukan berat, botol berisi biji-bijian untuk ketukan lemah."
+      ],
+      "ideInteraksi": "Lajur ensambel lagu Soleram: anak memilih alat kreasi untuk ketukan berat dan ketukan lemah, menyalakan variasi melodi, lalu mendengar hasil gabungannya.",
+      "gambar": [
+        "Notasi Soleram tanpa variasi, dengan variasi, dan dengan alat musik kreasi (Gambar 4.5-4.7)."
+      ]
+    },
+    {
+      "id": "tampil-dan-menonton",
+      "judul": "Tampil dan menjadi penonton",
+      "penjelasan": [
+        "Penampilan di depan kelas adalah pertunjukan langsung.",
+        "Penampil menjelaskan asal lagu daerah dan isi ceritanya.",
+        "Penampil juga menjelaskan alat musik yang dipakai, termasuk cara membuat alat kreasinya.",
+        "Penampil boleh bersiap dan mulai saat sudah nyaman.",
+        "Penonton menyimak saat penampil menjelaskan.",
+        "Penonton mendengarkan dengan tenang saat lagu dimainkan.",
+        "Penonton boleh bertanya sebelum atau sesudah lagu dimainkan."
+      ],
+      "contoh": [
+        "\"Kami akan membawakan Bungong Jeumpa dari Aceh dengan galon dan pianika.\""
+      ],
+      "ideInteraksi": "Panggung kelas: anak bergantian memerankan penampil (memilih kalimat pembuka) dan penonton (memilih sikap yang sesuai saat lagu dimainkan).",
+      "gambar": [
+        "Kelompok tampil di depan kelas, teman-teman menyimak."
+      ]
+    },
+    {
+      "id": "tempo-dinamika",
+      "judul": "Tempo dan dinamika",
+      "penjelasan": [
+        "Tempo adalah cepat atau lambatnya ketukan dalam musik.",
+        "Tempo dapat ditulis dengan angka bpm, yaitu jumlah ketukan dalam satu menit.",
+        "Tempo 120 bpm lebih cepat daripada 60 bpm.",
+        "Alat pengukur tempo bernama metronom.",
+        "Adagio lambat seperti orang berjalan; andante lambat, tetapi lebih cepat dari adagio.",
+        "Allegro cepat; presto sangat cepat seperti berlari.",
+        "Dinamika adalah keras-lemah bunyi.",
+        "Forte berarti keras; piano berarti lembut."
+      ],
+      "contoh": [
+        "Soleram bertempo lambat; Cik Cik Periuk bertempo cepat.",
+        "60 bpm berarti 60 ketukan dalam satu menit."
+      ],
+      "ideInteraksi": "Metronom dan tokoh: anak memutar pengatur tempo dari adagio ke presto, tokoh berubah dari berjalan menjadi berlari; tombol f dan p mengubah keras-lemah bunyi.",
+      "gambar": [
+        "Ilustrasi metronom, orang berjalan dan berlari, simbol forte dan piano (Gambar 4.8-4.11)."
+      ]
+    },
+    {
+      "id": "apresiasi-ulasan",
+      "judul": "Apresiasi musik dan ulasan",
+      "penjelasan": [
+        "Apresiasi musik artinya belajar menikmati musik.",
+        "Dengarkan baik-baik, rasakan musiknya, lalu berani bercerita.",
+        "Sampaikan suasana hati: senang, terharu, bersemangat, penasaran, atau sedih.",
+        "Pakai istilah musik yang sudah dipelajari, seperti tempo dan dinamika.",
+        "Kesukaan bersifat pribadi; tidak ada jawaban yang benar untuk selera.",
+        "Tempo dan dinamika dapat diperiksa bersama.",
+        "Ulasan adalah tulisan atau gambar berisi pendapat tentang pengalaman, disertai alasan.",
+        "Ulasan bisa tentang mendengarkan, berlatih, tampil, atau membuat alat musik."
+      ],
+      "contoh": [
+        "Ulasan \"Pengalamanku Bermain Angklung\" dan \"Lagu Kesukaanku\" tentang Bungong Jeumpa.",
+        "\"Membuat Alat Musik dari Kaleng Bekas\": kaleng susu, penutup balon tebal, pemukul bambu diberi karet."
+      ],
+      "ideInteraksi": "Papan poster ulasan: anak memilih pengalaman bermusik, menulis atau merekam pendapat, menambah alasan dari daftar kata (tempo, dinamika, suasana hati), menghias poster, lalu memajangnya di galeri kelas.",
+      "gambar": [
+        "Contoh poster ulasan: anak bermain angklung, bunga cempaka, alat musik kaleng (Gambar 4.12-4.14)."
+      ]
+    }
+  ],
+  "ideGame": "Festival Musik Nusantara: anak menjadi panitia sekaligus pemain festival sekolah. Ia menyusun acara (pertunjukan langsung, kompetisi berjuri, hiburan), memilih lagu daerah dari peta Nusantara, membagi peran melodis dan ritmis dengan alat musik kreasi, tampil, lalu menulis ulasan di papan poster dengan istilah tempo dan dinamika.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menonton pertunjukan musik bersama, lalu bercerita memakai kata tempo dan dinamika.",
+      "belum-konsisten": "Dengarkan dua lagu daerah yang berbeda tempo, lalu tanyakan mana yang lebih cepat dan mana yang lebih keras.",
+      "perlu-didampingi": "Dengarkan cerita anak tentang musik kesukaannya tanpa menilai seleranya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Ragam pertunjukan musik",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Langsung atau rekaman",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Pernyataan mana yang tepat tentang pertunjukan langsung?",
+                "pilihan": [
+                  {
+                    "id": "penampil-dan-penonton-dapat-berinteraksi",
+                    "label": "Penampil dan penonton dapat berinteraksi"
+                  },
+                  {
+                    "id": "selalu-lebih-baik-daripada-rekaman",
+                    "label": "Selalu lebih baik daripada rekaman"
+                  },
+                  {
+                    "id": "penonton-hanya-melihat-rekamannya",
+                    "label": "Penonton hanya melihat rekamannya"
+                  }
+                ],
+                "kunci": "penampil-dan-penonton-dapat-berinteraksi",
+                "petunjuk": "Penonton hadir di tempat yang sama.",
+                "alasan": "Pada pertunjukan langsung, penampil dan penonton dapat berinteraksi; rekaman tidak selalu lebih buruk."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Konser musik di televisi disiarkan secara real-time. Ini disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "pertunjukan-langsung",
+                    "label": "Pertunjukan langsung"
+                  },
+                  {
+                    "id": "siaran-langsung",
+                    "label": "Siaran langsung"
+                  },
+                  {
+                    "id": "pertunjukan-kompetisi",
+                    "label": "Pertunjukan kompetisi"
+                  }
+                ],
+                "kunci": "siaran-langsung",
+                "petunjuk": "Penonton di rumah tidak hadir di panggung.",
+                "alasan": "Penyiaran real-time ke televisi disebut siaran langsung (live broadcasting), bukan pertunjukan langsung."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Penonton menonton video konser yang direkam bulan lalu. Ini pertunjukan apa?",
+                "pilihan": [
+                  {
+                    "id": "pertunjukan-langsung",
+                    "label": "Pertunjukan langsung"
+                  },
+                  {
+                    "id": "pertunjukan-keagamaan",
+                    "label": "Pertunjukan keagamaan"
+                  },
+                  {
+                    "id": "pertunjukan-rekaman",
+                    "label": "Pertunjukan rekaman"
+                  }
+                ],
+                "kunci": "pertunjukan-rekaman",
+                "petunjuk": "Musiknya sudah direkam sebelumnya.",
+                "alasan": "Penonton hanya menyaksikan rekaman, jadi termasuk pertunjukan rekaman."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Fungsi pertunjukan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Pertunjukan mana yang selalu ada jurinya?",
+                "pilihan": [
+                  {
+                    "id": "pertunjukan-kompetisi",
+                    "label": "Pertunjukan kompetisi"
+                  },
+                  {
+                    "id": "pertunjukan-hiburan",
+                    "label": "Pertunjukan hiburan"
+                  },
+                  {
+                    "id": "pertunjukan-keagamaan",
+                    "label": "Pertunjukan keagamaan"
+                  }
+                ],
+                "kunci": "pertunjukan-kompetisi",
+                "petunjuk": "Ada pemenang yang dipilih.",
+                "alasan": "Pertunjukan kompetisi dilombakan, jadi selalu ada juri."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kasidah dan selawat termasuk pertunjukan musik apa?",
+                "pilihan": [
+                  {
+                    "id": "pertunjukan-kompetisi",
+                    "label": "Pertunjukan kompetisi"
+                  },
+                  {
+                    "id": "pertunjukan-keagamaan",
+                    "label": "Pertunjukan keagamaan"
+                  },
+                  {
+                    "id": "pertunjukan-rekaman",
+                    "label": "Pertunjukan rekaman"
+                  }
+                ],
+                "kunci": "pertunjukan-keagamaan",
+                "petunjuk": "Isinya puji-pujian.",
+                "alasan": "Kasidah dan selawat dirancang untuk kebutuhan agama, jadi termasuk pertunjukan keagamaan."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa tugas juri dalam kompetisi musik?",
+                "pilihan": [
+                  {
+                    "id": "bermain-musik-bersama-penampil",
+                    "label": "Bermain musik bersama penampil"
+                  },
+                  {
+                    "id": "menjual-tiket-pertunjukan",
+                    "label": "Menjual tiket pertunjukan"
+                  },
+                  {
+                    "id": "menilai-penampilan-dan-memutuskan-pemena",
+                    "label": "Menilai penampilan dan memutuskan pemenang"
+                  }
+                ],
+                "kunci": "menilai-penampilan-dan-memutuskan-pemena",
+                "petunjuk": "Juri tidak ikut tampil.",
+                "alasan": "Juri menilai penampilan dan memutuskan pemenang kompetisi."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Untuk menghibur anak-anak, musik apa yang cocok ditampilkan?",
+                "pilihan": [
+                  {
+                    "id": "musik-anak-anak",
+                    "label": "Musik anak-anak"
+                  },
+                  {
+                    "id": "musik-untuk-kompetisi",
+                    "label": "Musik untuk kompetisi"
+                  },
+                  {
+                    "id": "musik-yang-paling-sulit",
+                    "label": "Musik yang paling sulit"
+                  }
+                ],
+                "kunci": "musik-anak-anak",
+                "petunjuk": "Pertunjukan hiburan mengikuti selera penontonnya.",
+                "alasan": "Pertunjukan hiburan menyesuaikan musik dengan selera penonton, misalnya musik anak-anak."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pasangan jenis pertunjukan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan contoh dengan jenis pertunjukannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lomba menyanyi",
+                    "kanan": "Kompetisi"
+                  },
+                  {
+                    "kiri": "Paduan suara mengiringi misa",
+                    "kanan": "Keagamaan"
+                  },
+                  {
+                    "kiri": "Konser musik anak di aula",
+                    "kanan": "Hiburan"
+                  }
+                ],
+                "petunjuk": "Lihat tujuan tiap pertunjukan.",
+                "alasan": "Lomba punya juri (kompetisi), paduan suara gereja untuk ibadah (keagamaan), konser anak untuk menghibur (hiburan)."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan contoh dengan istilahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Satu penyanyi tampil sendiri",
+                    "kanan": "Solo"
+                  },
+                  {
+                    "kiri": "Trio recorder",
+                    "kanan": "Ensambel"
+                  },
+                  {
+                    "kiri": "Penonton datang ke auditorium",
+                    "kanan": "Pertunjukan langsung"
+                  },
+                  {
+                    "kiri": "Penonton memutar video lama",
+                    "kanan": "Pertunjukan rekaman"
+                  }
+                ],
+                "petunjuk": "Perhatikan jumlah pemain dan cara menonton.",
+                "alasan": "Penampil tunggal disebut solo, trio termasuk ensambel; menonton di tempat adalah pertunjukan langsung, menonton video adalah rekaman."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Mengenal lagu daerah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Asal lagu daerah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Lagu Janger berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "aceh",
+                    "label": "Aceh"
+                  },
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  },
+                  {
+                    "id": "sumatra-barat",
+                    "label": "Sumatra Barat"
+                  }
+                ],
+                "kunci": "bali",
+                "petunjuk": "Namanya sama dengan sebuah tarian.",
+                "alasan": "Janger berasal dari Bali; namanya sama dengan tari Janger."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Lagu Gambang Suling berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "aceh",
+                    "label": "Aceh"
+                  },
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  },
+                  {
+                    "id": "jawa-tengah",
+                    "label": "Jawa Tengah"
+                  }
+                ],
+                "kunci": "jawa-tengah",
+                "petunjuk": "Kunci Sumatif bab ini menyebut daerahnya.",
+                "alasan": "Menurut kunci Sumatif, Gambang Suling berasal dari Jawa Tengah."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Lagu Bungong Jeumpa berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "aceh",
+                    "label": "Aceh"
+                  },
+                  {
+                    "id": "daerah-istimewa-yogyakarta",
+                    "label": "Daerah Istimewa Yogyakarta"
+                  },
+                  {
+                    "id": "jawa-tengah",
+                    "label": "Jawa Tengah"
+                  }
+                ],
+                "kunci": "aceh",
+                "petunjuk": "Bungong Jeumpa berarti bunga cempaka.",
+                "alasan": "Bungong Jeumpa adalah lagu daerah Aceh."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Kampuang Nan Jauh di Mato berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  },
+                  {
+                    "id": "minangkabau-sumatra-barat",
+                    "label": "Minangkabau, Sumatra Barat"
+                  },
+                  {
+                    "id": "aceh",
+                    "label": "Aceh"
+                  }
+                ],
+                "kunci": "minangkabau-sumatra-barat",
+                "petunjuk": "Liriknya memakai bahasa Minang.",
+                "alasan": "Kampuang Nan Jauh di Mato berasal dari Minangkabau, Sumatra Barat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Isi lagu daerah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pernyataan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "garuda-pancasila-adalah-lagu-daerah",
+                    "label": "Garuda Pancasila adalah lagu daerah"
+                  },
+                  {
+                    "id": "lagu-daerah-sama-dengan-lagu-nasional",
+                    "label": "Lagu daerah sama dengan lagu nasional"
+                  },
+                  {
+                    "id": "gundul-gundul-pacul-adalah-lagu-dolanan",
+                    "label": "Gundul-Gundul Pacul adalah lagu dolanan"
+                  }
+                ],
+                "kunci": "gundul-gundul-pacul-adalah-lagu-dolanan",
+                "petunjuk": "Lagu dolanan dipakai dalam permainan anak.",
+                "alasan": "Gundul-Gundul Pacul adalah lagu dolanan; Garuda Pancasila lagu nasional, bukan lagu daerah."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lagu Bungong Jeumpa bercerita tentang apa?",
+                "pilihan": [
+                  {
+                    "id": "keindahan-bunga-cempaka-dan-tanah-aceh",
+                    "label": "Keindahan bunga cempaka dan tanah Aceh"
+                  },
+                  {
+                    "id": "rindu-pada-kampung-halaman",
+                    "label": "Rindu pada kampung halaman"
+                  },
+                  {
+                    "id": "pemuda-yang-bertukar-nyanyian",
+                    "label": "Pemuda yang bertukar nyanyian"
+                  }
+                ],
+                "kunci": "keindahan-bunga-cempaka-dan-tanah-aceh",
+                "petunjuk": "Jeumpa berarti cempaka.",
+                "alasan": "Bungong Jeumpa bercerita tentang bunga cempaka dan tanah Aceh yang indah dan subur."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Kampuang Nan Jauh di Mato bercerita tentang apa?",
+                "pilihan": [
+                  {
+                    "id": "permainan-anak-anak",
+                    "label": "Permainan anak-anak"
+                  },
+                  {
+                    "id": "kerinduan-perantau-pada-kampung-halaman",
+                    "label": "Kerinduan perantau pada kampung halaman"
+                  },
+                  {
+                    "id": "juri-dalam-kompetisi",
+                    "label": "Juri dalam kompetisi"
+                  }
+                ],
+                "kunci": "kerinduan-perantau-pada-kampung-halaman",
+                "petunjuk": "Judulnya berarti kampung yang jauh dari pandangan.",
+                "alasan": "Lagu ini menceritakan kerinduan perantau Minang pada kampung halamannya."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Pernyataan mana yang tepat tentang lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "semua-lagu-daerah-dipakai-untuk-upacara",
+                    "label": "Semua lagu daerah dipakai untuk upacara adat"
+                  },
+                  {
+                    "id": "lagu-daerah-tidak-berisi-nasihat",
+                    "label": "Lagu daerah tidak berisi nasihat"
+                  },
+                  {
+                    "id": "ada-lagu-daerah-untuk-permainan-anak",
+                    "label": "Ada lagu daerah untuk permainan anak"
+                  }
+                ],
+                "kunci": "ada-lagu-daerah-untuk-permainan-anak",
+                "petunjuk": "Ingat Gundul-Gundul Pacul.",
+                "alasan": "Tidak semua lagu daerah untuk upacara adat; ada lagu dolanan untuk permainan anak."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Alat musik daerah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Alat musik mana yang berasal dari Pulau Sumatra?",
+                "pilihan": [
+                  {
+                    "id": "gondang",
+                    "label": "Gondang"
+                  },
+                  {
+                    "id": "tifa",
+                    "label": "Tifa"
+                  },
+                  {
+                    "id": "gamelan",
+                    "label": "Gamelan"
+                  }
+                ],
+                "kunci": "gondang",
+                "petunjuk": "Kunci Sumatif bab ini menyebut alat musik ini.",
+                "alasan": "Menurut kunci Sumatif, gondang adalah alat musik dari Pulau Sumatra."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Alat musik mana yang dapat memainkan melodi lagu Soleram?",
+                "pilihan": [
+                  {
+                    "id": "gong",
+                    "label": "Gong"
+                  },
+                  {
+                    "id": "sape",
+                    "label": "Sape"
+                  },
+                  {
+                    "id": "gondang",
+                    "label": "Gondang"
+                  }
+                ],
+                "kunci": "sape",
+                "petunjuk": "Pilih alat musik melodis.",
+                "alasan": "Sape adalah alat musik melodis, jadi dapat memainkan melodi Soleram."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Saluang adalah alat musik dari daerah mana?",
+                "pilihan": [
+                  {
+                    "id": "aceh",
+                    "label": "Aceh"
+                  },
+                  {
+                    "id": "bali",
+                    "label": "Bali"
+                  },
+                  {
+                    "id": "minangkabau",
+                    "label": "Minangkabau"
+                  }
+                ],
+                "kunci": "minangkabau",
+                "petunjuk": "Guru mengenalkannya bersama lagu Kampuang Nan Jauh di Mato.",
+                "alasan": "Saluang adalah alat musik asal Minangkabau."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Memainkan dan menampilkan lagu daerah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Peran dan alat kreasi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Dalam kelompok, peran apa yang harus ada?",
+                "pilihan": [
+                  {
+                    "id": "pemain-melodis-dan-pemain-ritmis",
+                    "label": "Pemain melodis dan pemain ritmis"
+                  },
+                  {
+                    "id": "hanya-pemain-ritmis",
+                    "label": "Hanya pemain ritmis"
+                  },
+                  {
+                    "id": "hanya-penyanyi",
+                    "label": "Hanya penyanyi"
+                  }
+                ],
+                "kunci": "pemain-melodis-dan-pemain-ritmis",
+                "petunjuk": "Lagu butuh melodi dan irama.",
+                "alasan": "Setiap kelompok punya pemain alat musik melodis dan pemain alat musik ritmis."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Ketukan berat pada ketukan 1 cocok dimainkan dengan alat apa?",
+                "pilihan": [
+                  {
+                    "id": "alat-yang-bunyinya-paling-tinggi",
+                    "label": "Alat yang bunyinya paling tinggi"
+                  },
+                  {
+                    "id": "alat-yang-bunyinya-berat-dan-kokoh",
+                    "label": "Alat yang bunyinya berat dan kokoh"
+                  },
+                  {
+                    "id": "alat-yang-tidak-berbunyi",
+                    "label": "Alat yang tidak berbunyi"
+                  }
+                ],
+                "kunci": "alat-yang-bunyinya-berat-dan-kokoh",
+                "petunjuk": "Contohnya galon.",
+                "alasan": "Ketukan berat cocok dibunyikan alat yang bunyinya berat dan kokoh."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Bisakah lagu daerah dimainkan dengan alat musik buatan sendiri?",
+                "pilihan": [
+                  {
+                    "id": "tidak-harus-alat-musik-tradisional",
+                    "label": "Tidak, harus alat musik tradisional"
+                  },
+                  {
+                    "id": "bisa-tetapi-tanpa-melodi",
+                    "label": "Bisa, tetapi tanpa melodi"
+                  },
+                  {
+                    "id": "bisa-misalnya-galon-dan-botol-berisi-bij",
+                    "label": "Bisa, misalnya galon dan botol berisi biji-bijian"
+                  }
+                ],
+                "kunci": "bisa-misalnya-galon-dan-botol-berisi-bij",
+                "petunjuk": "Ingat contoh lagu Soleram.",
+                "alasan": "Lagu daerah dapat dimainkan dengan alat musik kreasi sendiri, seperti galon, gelas kaca, dan botol berisi biji-bijian."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Variasi dan notasi",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apakah pola irama kreasimu wajib ditulis dalam notasi?",
+                "pilihan": [
+                  {
+                    "id": "tidak-wajib-cukup-dibunyikan",
+                    "label": "Tidak wajib; cukup dibunyikan"
+                  },
+                  {
+                    "id": "wajib-ditulis-lengkap",
+                    "label": "Wajib ditulis lengkap"
+                  },
+                  {
+                    "id": "hanya-boleh-ditulis-guru",
+                    "label": "Hanya boleh ditulis guru"
+                  }
+                ],
+                "kunci": "tidak-wajib-cukup-dibunyikan",
+                "petunjuk": "Yang penting idenya terdengar.",
+                "alasan": "Anak tidak wajib menulis pola irama atau variasi; menulis boleh, tetapi bukan keharusan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Membuat variasi lagu daerah yang baik itu seperti apa?",
+                "pilihan": [
+                  {
+                    "id": "mengganti-lagunya-dengan-lagu-lain",
+                    "label": "Mengganti lagunya dengan lagu lain"
+                  },
+                  {
+                    "id": "unik-tetapi-nuansa-lagu-asli-tetap-teras",
+                    "label": "Unik, tetapi nuansa lagu asli tetap terasa"
+                  },
+                  {
+                    "id": "memainkan-persis-tanpa-perubahan",
+                    "label": "Memainkan persis tanpa perubahan"
+                  }
+                ],
+                "kunci": "unik-tetapi-nuansa-lagu-asli-tetap-teras",
+                "petunjuk": "Lagu tetap dikenali sebagai lagu daerah itu.",
+                "alasan": "Variasi irama dan melodi yang baik itu unik, tetapi tidak mengubah nuansa lagu aslinya."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Lagu pilihan kelompok terlalu sulit dimainkan. Apa yang dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "langsung-tampil-saja",
+                    "label": "Langsung tampil saja"
+                  },
+                  {
+                    "id": "berhenti-bermain-musik",
+                    "label": "Berhenti bermain musik"
+                  },
+                  {
+                    "id": "cari-notasi-yang-lebih-sederhana-atau-ga",
+                    "label": "Cari notasi yang lebih sederhana atau ganti lagu"
+                  }
+                ],
+                "kunci": "cari-notasi-yang-lebih-sederhana-atau-ga",
+                "petunjuk": "Sesuaikan lagu dengan kemampuan kelompok.",
+                "alasan": "Guru mengarahkan untuk berganti lagu atau mencari notasi versi yang lebih sederhana."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Penampil dan penonton",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Sebelum memainkan lagu, apa yang dijelaskan penampil?",
+                "pilihan": [
+                  {
+                    "id": "asal-lagu-isi-cerita-dan-alat-musiknya",
+                    "label": "Asal lagu, isi cerita, dan alat musiknya"
+                  },
+                  {
+                    "id": "nama-juri",
+                    "label": "Nama juri"
+                  },
+                  {
+                    "id": "harga-alat-musiknya",
+                    "label": "Harga alat musiknya"
+                  }
+                ],
+                "kunci": "asal-lagu-isi-cerita-dan-alat-musiknya",
+                "petunjuk": "Penonton ingin tahu tentang lagunya.",
+                "alasan": "Penampil menjelaskan asal lagu, apa yang diceritakan, dan alat musik yang dipakai."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana sikap penonton saat lagu dimainkan?",
+                "pilihan": [
+                  {
+                    "id": "bertanya-di-tengah-lagu",
+                    "label": "Bertanya di tengah lagu"
+                  },
+                  {
+                    "id": "mendengarkan-dengan-tenang",
+                    "label": "Mendengarkan dengan tenang"
+                  },
+                  {
+                    "id": "bermain-alat-musik-sendiri",
+                    "label": "Bermain alat musik sendiri"
+                  }
+                ],
+                "kunci": "mendengarkan-dengan-tenang",
+                "petunjuk": "Pertanyaan bisa disimpan sampai lagu selesai.",
+                "alasan": "Penonton mendengarkan dengan tenang dan boleh bertanya sebelum atau sesudah lagu."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Penampilan kelompok di depan kelas termasuk pertunjukan apa?",
+                "pilihan": [
+                  {
+                    "id": "pertunjukan-rekaman",
+                    "label": "Pertunjukan rekaman"
+                  },
+                  {
+                    "id": "siaran-langsung",
+                    "label": "Siaran langsung"
+                  },
+                  {
+                    "id": "pertunjukan-langsung",
+                    "label": "Pertunjukan langsung"
+                  }
+                ],
+                "kunci": "pertunjukan-langsung",
+                "petunjuk": "Teman-teman menonton di ruangan yang sama.",
+                "alasan": "Pemusik memainkan musik langsung di depan penonton, jadi ini pertunjukan langsung."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Urutan menyiapkan pertunjukan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah memainkan lagu daerah bersama kelompok.",
+                "butir": [
+                  "Bentuk kelompok",
+                  "Pilih satu lagu daerah",
+                  "Cari notasi lagunya",
+                  "Bagi peran melodis dan ritmis",
+                  "Berlatih bersama kelompok"
+                ],
+                "petunjuk": "Kelompok dibentuk lebih dulu.",
+                "alasan": "Urutan ini sesuai langkah c-k Aktivitas 4.4."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan penampil di depan kelas.",
+                "butir": [
+                  "Jelaskan lagu daerah yang dibawakan",
+                  "Jelaskan alat musik yang dipakai",
+                  "Bersiap sampai merasa nyaman",
+                  "Mainkan lagunya"
+                ],
+                "petunjuk": "Penjelasan diberikan sebelum bermain.",
+                "alasan": "Urutan ini sesuai langkah d Aktivitas 4.5."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Istilah musik dan apresiasi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Istilah tempo",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Tanda tempo allegro berarti apa?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "lembut",
+                    "label": "Lembut"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Allegro lebih cepat daripada andante.",
+                "alasan": "Allegro adalah tanda tempo cepat."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Pernyataan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "andante-adalah-tempo-sangat-cepat",
+                    "label": "Andante adalah tempo sangat cepat"
+                  },
+                  {
+                    "id": "allegro-lebih-cepat-daripada-andante",
+                    "label": "Allegro lebih cepat daripada andante"
+                  },
+                  {
+                    "id": "presto-lebih-lambat-daripada-adagio",
+                    "label": "Presto lebih lambat daripada adagio"
+                  }
+                ],
+                "kunci": "allegro-lebih-cepat-daripada-andante",
+                "petunjuk": "Bandingkan cepat-lambatnya.",
+                "alasan": "Allegro lebih cepat daripada andante."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Lagu daerah mana yang bertempo lambat?",
+                "pilihan": [
+                  {
+                    "id": "janger",
+                    "label": "Janger"
+                  },
+                  {
+                    "id": "yamko-rambe-yamko",
+                    "label": "Yamko Rambe Yamko"
+                  },
+                  {
+                    "id": "soleram",
+                    "label": "Soleram"
+                  }
+                ],
+                "kunci": "soleram",
+                "petunjuk": "Guru membandingkannya dengan Cik Cik Periuk.",
+                "alasan": "Soleram bertempo lambat."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Tempo 120 bpm dibanding 60 bpm terdengar bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "lebih-cepat",
+                    "label": "Lebih cepat"
+                  },
+                  {
+                    "id": "lebih-lambat",
+                    "label": "Lebih lambat"
+                  },
+                  {
+                    "id": "sama-saja",
+                    "label": "Sama saja"
+                  }
+                ],
+                "kunci": "lebih-cepat",
+                "petunjuk": "bpm adalah jumlah ketukan dalam satu menit.",
+                "alasan": "120 bpm berarti 120 ketukan per menit, jadi lebih cepat daripada 60 bpm."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Istilah dinamika",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Tanda dinamika adalah tanda yang menunjukkan apa?",
+                "pilihan": [
+                  {
+                    "id": "cepat-lambat-lagu",
+                    "label": "Cepat-lambat lagu"
+                  },
+                  {
+                    "id": "keras-lemah-bunyi",
+                    "label": "Keras-lemah bunyi"
+                  },
+                  {
+                    "id": "jumlah-birama",
+                    "label": "Jumlah birama"
+                  }
+                ],
+                "kunci": "keras-lemah-bunyi",
+                "petunjuk": "Ingat forte dan piano.",
+                "alasan": "Tanda dinamika menunjukkan keras-lemah bunyi di dalam lagu."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Dinamika forte artinya lagu dimainkan bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "dengan-lembut",
+                    "label": "Dengan lembut"
+                  },
+                  {
+                    "id": "dengan-sangat-cepat",
+                    "label": "Dengan sangat cepat"
+                  },
+                  {
+                    "id": "dengan-keras",
+                    "label": "Dengan keras"
+                  }
+                ],
+                "kunci": "dengan-keras",
+                "petunjuk": "Lawannya adalah piano.",
+                "alasan": "Forte berarti keras."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Tanda dinamika piano berarti apa?",
+                "pilihan": [
+                  {
+                    "id": "lembut-atau-lemah",
+                    "label": "Lembut atau lemah"
+                  },
+                  {
+                    "id": "alat-musik-piano",
+                    "label": "Alat musik piano"
+                  },
+                  {
+                    "id": "sangat-keras",
+                    "label": "Sangat keras"
+                  }
+                ],
+                "kunci": "lembut-atau-lemah",
+                "petunjuk": "Di sini piano adalah tanda, bukan nama alat.",
+                "alasan": "Sebagai tanda dinamika, piano berarti lembut atau lemah."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Apresiasi dan ulasan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang merupakan contoh apresiasi musik?",
+                "pilihan": [
+                  {
+                    "id": "berbicara-saat-teman-tampil",
+                    "label": "Berbicara saat teman tampil"
+                  },
+                  {
+                    "id": "mendengarkan-musik-dengan-saksama",
+                    "label": "Mendengarkan musik dengan saksama"
+                  },
+                  {
+                    "id": "mengejek-musik-yang-tidak-disukai",
+                    "label": "Mengejek musik yang tidak disukai"
+                  }
+                ],
+                "kunci": "mendengarkan-musik-dengan-saksama",
+                "petunjuk": "Apresiasi dimulai dari mendengarkan.",
+                "alasan": "Mendengarkan musik dengan saksama adalah contoh apresiasi musik."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Pernyataan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "tanda-dinamika-lebih-penting-dari-tanda",
+                    "label": "Tanda dinamika lebih penting dari tanda tempo"
+                  },
+                  {
+                    "id": "pertunjukan-langsung-selalu-paling-baik",
+                    "label": "Pertunjukan langsung selalu paling baik"
+                  },
+                  {
+                    "id": "kesukaan-pada-musik-bersifat-pribadi",
+                    "label": "Kesukaan pada musik bersifat pribadi"
+                  }
+                ],
+                "kunci": "kesukaan-pada-musik-bersifat-pribadi",
+                "petunjuk": "Tidak ada jawaban pasti untuk selera.",
+                "alasan": "Kesukaan bersifat subjektif; tempo dan dinamika sama penting dan dapat diperiksa."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang penting ada dalam ulasan?",
+                "pilihan": [
+                  {
+                    "id": "alasan-mengapa-suka-atau-tidak-suka",
+                    "label": "Alasan mengapa suka atau tidak suka"
+                  },
+                  {
+                    "id": "harga-tiket-pertunjukan",
+                    "label": "Harga tiket pertunjukan"
+                  },
+                  {
+                    "id": "nama-semua-penonton",
+                    "label": "Nama semua penonton"
+                  }
+                ],
+                "kunci": "alasan-mengapa-suka-atau-tidak-suka",
+                "petunjuk": "Ulasan berisi pendapat dan sebabnya.",
+                "alasan": "Hal penting dalam ulasan adalah alasan mengapa kita menyukai atau tidak menyukai musik itu."
+              },
+              {
+                "id": "p4-c4",
+                "jenis": "pilihan",
+                "tanya": "Kata mana yang cocok untuk menyampaikan suasana hati setelah menonton?",
+                "pilihan": [
+                  {
+                    "id": "allegro",
+                    "label": "Allegro"
+                  },
+                  {
+                    "id": "terharu",
+                    "label": "Terharu"
+                  },
+                  {
+                    "id": "forte",
+                    "label": "Forte"
+                  }
+                ],
+                "kunci": "terharu",
+                "petunjuk": "Pilih kata perasaan, bukan istilah musik.",
+                "alasan": "Terharu menggambarkan suasana hati; allegro dan forte adalah istilah musik."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Urutan tempo dan poster",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan istilah tempo dari yang paling lambat.",
+                "butir": [
+                  "Adagio",
+                  "Andante",
+                  "Allegro",
+                  "Presto"
+                ],
+                "petunjuk": "Adagio seperti orang berjalan.",
+                "alasan": "Adagio lambat, andante sedikit lebih cepat, allegro cepat, presto sangat cepat."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat poster ulasan.",
+                "butir": [
+                  "Pilih kegiatan bermusik yang paling berkesan",
+                  "Tulis ulasan beserta alasannya",
+                  "Hias poster seindah mungkin",
+                  "Pamerkan poster sambil bercerita"
+                ],
+                "petunjuk": "Tentukan dulu apa yang mau diulas.",
+                "alasan": "Urutan ini sesuai langkah e-g Aktivitas 4.8."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pertunjukan musik dibedakan menurut penyajian, format, dan fungsinya.",
+    "Pertunjukan kompetisi selalu punya juri yang menilai dan memilih pemenang.",
+    "Lagu daerah menyimpan cerita dan nasihat dari daerah asalnya.",
+    "Lagu daerah bisa dimainkan bersama dengan alat musik kreasi sendiri.",
+    "Tempo adalah cepat-lambat, dinamika keras-lemah; apresiasi berarti menikmati dan berani bercerita."
+  ]
+}

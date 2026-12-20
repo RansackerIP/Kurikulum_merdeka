@@ -1,0 +1,912 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-5-2",
+    "kelas": 5,
+    "mapel": "big",
+    "nomor": 2,
+    "judul": "I want an ice cream cone",
+    "konsep": "satuan hitung makanan dan minuman (a glass of, a bottle of, a hand of, a bar of, a slice of, a loaf of, a bowl of) dalam kalimat permintaan dan tawaran (Could you give me a glass of water, please? Would you like ...?) serta kalimat want, need, like, eat, drink.",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu mengidentifikasi dan menyebutkan satuan hitung pada makanan dan minuman dengan tepat dan benar.",
+      "Pada pembelajaran ini peserta didik mampu merespon dan menulis kalimat tentang satuan hitung pada makanan dan minuman dengan tepat dan benar.",
+      "Students are able to quantify foods and drinks using quantifying nouns.",
+      "Students are able to make sentences using vocabulary of foods and drinks and their quantifying nouns."
+    ],
+    "sumber": "My Next Words Grade 5, Teacher's Book (2021) hlm. 13-22; Student's Book (2021) hlm. 13-21",
+    "catatan": "Unit 2 buku My Next Words Grade 5. Tokoh buku: Cici, Aisyah, Joshua, Lili, Made, kucing Kimi, Bu Rahma, Bu Shofi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "a glass of",
+      "arti": "segelas"
+    },
+    {
+      "kata": "a bottle of",
+      "arti": "sebotol"
+    },
+    {
+      "kata": "a hand of bananas",
+      "arti": "sesisir pisang"
+    },
+    {
+      "kata": "a bar of chocolate",
+      "arti": "sebatang cokelat"
+    },
+    {
+      "kata": "a slice of",
+      "arti": "sepotong (irisan)"
+    },
+    {
+      "kata": "a loaf of bread",
+      "arti": "seketul roti"
+    },
+    {
+      "kata": "Would you like ...?",
+      "arti": "Maukah kamu ...?"
+    },
+    {
+      "kata": "Could you give me ..., please?",
+      "arti": "Bisakah kamu memberiku ...?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "satuan-tertukar",
+      "anggapan": "Semua minuman pakai a plate of.",
+      "pelurusan": "Minuman memakai wadah minum: a glass of orange juice, a cup of coffee, a bottle of water. Plate (piring) untuk makanan seperti fried rice."
+    },
+    {
+      "id": "lupa-of",
+      "anggapan": "Cukup bilang a glass orange juice.",
+      "pelurusan": "Satuan hitung selalu memakai of: a glass of orange juice, a bar of chocolate."
+    },
+    {
+      "id": "wants-want",
+      "anggapan": "Cici want a bowl of ice cream.",
+      "pelurusan": "Untuk satu orang selain I dan you, kata kerja diberi -s: Cici wants, Made drinks, Bu Rahma needs."
+    }
+  ],
+  "materi": [
+    {
+      "id": "satuan-hitung",
+      "judul": "Satuan hitung makanan dan minuman",
+      "penjelasan": [
+        "Makanan dan minuman punya wadah atau ukuran.",
+        "A glass of orange juice: segelas jus jeruk.",
+        "A bottle of water: sebotol air.",
+        "A cup of coffee: secangkir kopi.",
+        "A hand of bananas: sesisir pisang.",
+        "A bar of chocolate: sebatang cokelat.",
+        "A slice of pizza, a loaf of bread, a bowl of bakso."
+      ],
+      "contoh": [
+        "a glass of orange juice",
+        "a hand of bananas",
+        "a bowl of bakso"
+      ],
+      "ideInteraksi": "Anak mengetuk makanan. Wadahnya menyala dan frasanya dibacakan, mis. a bottle of water.",
+      "gambar": [
+        "Sebelas makanan dan minuman dengan wadahnya. Ada gelas jus jeruk, es krim, sendok gula, dan sisir pisang. Ada pizza, botol air, cokelat, roti, kopi, keju, dan bakso."
+      ]
+    },
+    {
+      "id": "minta-dan-tawar",
+      "judul": "Meminta dan menawarkan",
+      "penjelasan": [
+        "Ibu bertanya: Are you thirsty? Kamu haus?",
+        "Anak menjawab: Yes. Could you give me a glass of water, please?",
+        "Please membuat permintaan menjadi sopan.",
+        "Untuk menawarkan, pakai Would you like ...?",
+        "Would you like a glass of orange juice?",
+        "Jawab: Yes, I want a glass of orange juice."
+      ],
+      "contoh": [
+        "Are you thirsty?",
+        "Could you give me a glass of water, please?",
+        "Would you like a glass of orange juice?"
+      ],
+      "ideInteraksi": "Tokoh menawarkan minuman. Anak memilih jawaban yang sopan, lalu tokoh memberikan minumannya.",
+      "gambar": [
+        "Ibu dan ayah di meja makan; seorang ibu berpakaian adat menawarkan jus jeruk kepada anak."
+      ]
+    },
+    {
+      "id": "is-this",
+      "judul": "Is this a bottle of water?",
+      "penjelasan": [
+        "Lihat gambar, lalu baca pertanyaannya.",
+        "Is this a bar of chocolate?",
+        "Jika cocok, jawab: Yes, it is.",
+        "Is this a glass of water? Gambarnya sebotol air.",
+        "Jika tidak cocok, jawab: No, it is not."
+      ],
+      "contoh": [
+        "Is this a bar of chocolate? Yes, it is.",
+        "Is this a glass of water? No, it is not."
+      ],
+      "ideInteraksi": "Kartu gambar muncul bersama pertanyaan. Anak mengetuk Yes, it is atau No, it is not.",
+      "gambar": [
+        "Sebatang cokelat, sebotol air minum ungu, es krim cone, sepiring kue mangkuk, segelas jus jeruk, sepiring ayam goreng."
+      ]
+    },
+    {
+      "id": "suka-dan-butuh",
+      "judul": "Want, need, like, eat, drink",
+      "penjelasan": [
+        "Tanyakan kesukaan teman: Do you like pizza?",
+        "Jawab: Yes, I do atau No, I don't.",
+        "Buat kalimat dengan want, need, like, eat, drink.",
+        "Cici wants a bowl of ice cream.",
+        "Made drinks a glass of water.",
+        "Untuk satu orang, kata kerjanya diberi -s: wants, drinks."
+      ],
+      "contoh": [
+        "Do you like pizza? Yes, I do.",
+        "Cici wants a bowl of ice cream.",
+        "Bu Rahma needs a hand of bananas."
+      ],
+      "ideInteraksi": "Anak menyusun kartu kata (nama, kata kerja, satuan, makanan) menjadi kalimat. Tokoh memeragakan kalimatnya.",
+      "gambar": [
+        "Kimi dan ikan asin, Lili dan kue, Made minum air. Bu Rahma di pasar buah. Bu Shofi dan Aisyah memasak ayam goreng."
+      ]
+    },
+    {
+      "id": "makan-bersama",
+      "judul": "Makan malam keluarga",
+      "penjelasan": [
+        "Bayangkan makan malam di rumah paman.",
+        "Apa yang dimakan keluargamu?",
+        "Dad eats a plate of fried rice.",
+        "Mom drinks a cup of coffee.",
+        "Gambar makananmu, lalu ceritakan kepada teman."
+      ],
+      "contoh": [
+        "Dad eats a plate of fried rice.",
+        "Mom drinks a cup of coffee."
+      ],
+      "ideInteraksi": "Anak menyeret makanan ke piring Dad, Mom, Me, dan kakak atau adik, lalu kalimatnya dibacakan.",
+      "gambar": [
+        "Meja makan keluarga dengan empat tempat duduk berlabel Dad, Mom, Me, My Brother/Sister."
+      ]
+    }
+  ],
+  "ideGame": "Kedai Kimi: pelanggan memesan, mis. Could you give me a bar of chocolate, please? Anak mengambil makanan dengan wadah yang tepat dari rak dan menyerahkannya.",
+  "latihan": {
+    "saran": {
+      "baik": "Saat belanja atau makan, minta anak menyebut satuannya dalam bahasa Inggris: a bottle of water, a hand of bananas.",
+      "belum-konsisten": "Siapkan gelas, botol, piring, dan mangkuk di meja. Minta anak menunjuk wadah saat kamu menyebut a glass of, a bowl of.",
+      "perlu-didampingi": "Ambil tiga benda di dapur. Ucapkan bersama pelan-pelan: a glass of water, a plate of rice, a cup of tea. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Satuan hitung",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Frasa satuan dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "What is it?",
+                "gambar": "Sebotol air minum.",
+                "pilihan": [
+                  {
+                    "id": "a-glass-of-orange-juice",
+                    "label": "a glass of orange juice"
+                  },
+                  {
+                    "id": "a-bottle-of-water",
+                    "label": "a bottle of water"
+                  },
+                  {
+                    "id": "a-cup-of-coffee",
+                    "label": "a cup of coffee"
+                  }
+                ],
+                "kunci": "a-bottle-of-water",
+                "petunjuk": "Lihat wadahnya. Ada tutupnya.",
+                "alasan": "Air di dalam botol: a bottle of water."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "What is it?",
+                "gambar": "Sesisir pisang kuning.",
+                "pilihan": [
+                  {
+                    "id": "a-bar-of-chocolate",
+                    "label": "a bar of chocolate"
+                  },
+                  {
+                    "id": "a-slice-of-pizza",
+                    "label": "a slice of pizza"
+                  },
+                  {
+                    "id": "a-hand-of-bananas",
+                    "label": "a hand of bananas"
+                  }
+                ],
+                "kunci": "a-hand-of-bananas",
+                "petunjuk": "Pisangnya masih bersatu dalam satu sisir.",
+                "alasan": "Sesisir pisang: a hand of bananas."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "What is it?",
+                "gambar": "Sebatang cokelat yang sebagian bungkusnya terbuka.",
+                "pilihan": [
+                  {
+                    "id": "a-bar-of-chocolate",
+                    "label": "a bar of chocolate"
+                  },
+                  {
+                    "id": "a-loaf-of-bread",
+                    "label": "a loaf of bread"
+                  },
+                  {
+                    "id": "a-piece-of-cheese",
+                    "label": "a piece of cheese"
+                  }
+                ],
+                "kunci": "a-bar-of-chocolate",
+                "petunjuk": "Bentuknya batang panjang berwarna cokelat.",
+                "alasan": "Sebatang cokelat: a bar of chocolate."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "What is it?",
+                "gambar": "Semangkuk bakso berkuah.",
+                "pilihan": [
+                  {
+                    "id": "a-cup-of-coffee",
+                    "label": "a cup of coffee"
+                  },
+                  {
+                    "id": "a-bowl-of-bakso",
+                    "label": "a bowl of bakso"
+                  },
+                  {
+                    "id": "a-spoon-of-sugar",
+                    "label": "a spoon of sugar"
+                  }
+                ],
+                "kunci": "a-bowl-of-bakso",
+                "petunjuk": "Bakso disajikan di mangkuk.",
+                "alasan": "Semangkuk bakso: a bowl of bakso."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Satuan dan artinya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan frasa dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "a glass of",
+                    "kanan": "segelas"
+                  },
+                  {
+                    "kiri": "a bottle of",
+                    "kanan": "sebotol"
+                  },
+                  {
+                    "kiri": "a slice of",
+                    "kanan": "sepotong"
+                  }
+                ],
+                "petunjuk": "Ingat gelas, botol, dan irisan pizza.",
+                "alasan": "A glass of segelas, a bottle of sebotol, a slice of sepotong."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan frasa dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "a cup of",
+                    "kanan": "secangkir"
+                  },
+                  {
+                    "kiri": "a bowl of",
+                    "kanan": "semangkuk"
+                  },
+                  {
+                    "kiri": "a hand of",
+                    "kanan": "sesisir"
+                  }
+                ],
+                "petunjuk": "Ingat kopi, bakso, dan pisang.",
+                "alasan": "A cup of secangkir, a bowl of semangkuk, a hand of sesisir."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan frasa dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "a bar of",
+                    "kanan": "sebatang"
+                  },
+                  {
+                    "kiri": "a spoon of",
+                    "kanan": "sesendok"
+                  },
+                  {
+                    "kiri": "a loaf of",
+                    "kanan": "seketul roti"
+                  }
+                ],
+                "petunjuk": "Ingat cokelat, gula, dan roti.",
+                "alasan": "A bar of sebatang, a spoon of sesendok, a loaf of bread seketul roti."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melengkapi frasa satuan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "a ___ of orange juice",
+                "pilihan": [
+                  {
+                    "id": "glass",
+                    "label": "glass"
+                  },
+                  {
+                    "id": "bar",
+                    "label": "bar",
+                    "kesalahan": "satuan-tertukar"
+                  },
+                  {
+                    "id": "hand",
+                    "label": "hand"
+                  }
+                ],
+                "kunci": "glass",
+                "petunjuk": "Jus diminum dari gelas.",
+                "alasan": "A glass of orange juice. Segelas jus jeruk."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "a ___ of bread",
+                "pilihan": [
+                  {
+                    "id": "cup",
+                    "label": "cup"
+                  },
+                  {
+                    "id": "loaf",
+                    "label": "loaf"
+                  },
+                  {
+                    "id": "bottle",
+                    "label": "bottle"
+                  }
+                ],
+                "kunci": "loaf",
+                "petunjuk": "Roti tawar utuh disebut loaf.",
+                "alasan": "A loaf of bread. Seketul roti."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "a ___ of pizza",
+                "pilihan": [
+                  {
+                    "id": "glass",
+                    "label": "glass",
+                    "kesalahan": "satuan-tertukar"
+                  },
+                  {
+                    "id": "bottle",
+                    "label": "bottle"
+                  },
+                  {
+                    "id": "slice",
+                    "label": "slice"
+                  }
+                ],
+                "kunci": "slice",
+                "petunjuk": "Pizza dipotong menjadi irisan.",
+                "alasan": "A slice of pizza. Sepotong pizza."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "a ___ of coffee",
+                "pilihan": [
+                  {
+                    "id": "cup",
+                    "label": "cup"
+                  },
+                  {
+                    "id": "hand",
+                    "label": "hand"
+                  },
+                  {
+                    "id": "plate",
+                    "label": "plate",
+                    "kesalahan": "satuan-tertukar"
+                  }
+                ],
+                "kunci": "cup",
+                "petunjuk": "Kopi diminum dari cangkir.",
+                "alasan": "A cup of coffee. Secangkir kopi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Meminta dan menjawab",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Yes, it is atau No",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Jawab pertanyaannya.",
+                "kutipan": "Is this a plate of cup cakes?",
+                "gambar": "Sepiring kue mangkuk berhias krim.",
+                "pilihan": [
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  },
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  }
+                ],
+                "kunci": "yes-it-is",
+                "petunjuk": "Lihat gambar kue di piring.",
+                "alasan": "Gambarnya sepiring kue mangkuk. Yes, it is."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Jawab pertanyaannya.",
+                "kutipan": "Is this a cup of tea?",
+                "gambar": "Segelas jus jeruk.",
+                "pilihan": [
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  },
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  }
+                ],
+                "kunci": "no-it-is-not",
+                "petunjuk": "Lihat isi gelasnya. Warnanya oranye.",
+                "alasan": "Gambarnya segelas jus jeruk, bukan teh. No, it is not."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Jawab pertanyaannya.",
+                "kutipan": "Is this a plate of fried rice?",
+                "gambar": "Sepiring ayam goreng.",
+                "pilihan": [
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  },
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  }
+                ],
+                "kunci": "no-it-is-not",
+                "petunjuk": "Lihat makanan di piring. Apakah itu nasi?",
+                "alasan": "Gambarnya ayam goreng, bukan nasi goreng. No, it is not."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Jawab pertanyaannya.",
+                "kutipan": "Is this a bar of chocolate?",
+                "gambar": "Sebatang cokelat.",
+                "pilihan": [
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  },
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  }
+                ],
+                "kunci": "yes-it-is",
+                "petunjuk": "Lihat bentuk dan warnanya.",
+                "alasan": "Gambarnya sebatang cokelat. Yes, it is."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Meminta dengan sopan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kamu haus. Apa yang kamu katakan?",
+                "cerita": "Ibu bertanya: Are you thirsty?",
+                "pilihan": [
+                  {
+                    "id": "yes-a-glass-of-water-please",
+                    "label": "Yes. A glass of water, please."
+                  },
+                  {
+                    "id": "is-this-a-bar-of-chocolate",
+                    "label": "Is this a bar of chocolate?"
+                  },
+                  {
+                    "id": "do-you-like-pizza",
+                    "label": "Do you like pizza?"
+                  }
+                ],
+                "kunci": "yes-a-glass-of-water-please",
+                "petunjuk": "Pilih kalimat untuk meminta minum.",
+                "alasan": "Yes. A glass of water, please. Di buku: Could you give me a glass of water, please?"
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Pilih jawaban yang cocok.",
+                "kutipan": "Would you like a glass of orange juice?",
+                "pilihan": [
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  },
+                  {
+                    "id": "yes-i-want-a-glass-of-orange-juice",
+                    "label": "Yes, I want a glass of orange juice."
+                  },
+                  {
+                    "id": "it-tastes-salty",
+                    "label": "It tastes salty."
+                  }
+                ],
+                "kunci": "yes-i-want-a-glass-of-orange-juice",
+                "petunjuk": "Kamu ditawari minuman. Jawab bahwa kamu mau.",
+                "alasan": "Yes, I want a glass of orange juice. Aku mau segelas jus jeruk."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pilih jawaban yang cocok.",
+                "kutipan": "Would you like some candies?",
+                "pilihan": [
+                  {
+                    "id": "it-is-a-bar-of-chocolate",
+                    "label": "It is a bar of chocolate."
+                  },
+                  {
+                    "id": "no-it-is-not",
+                    "label": "No, it is not."
+                  },
+                  {
+                    "id": "yes-can-i-have-some",
+                    "label": "Yes. Can I have some?"
+                  }
+                ],
+                "kunci": "yes-can-i-have-some",
+                "petunjuk": "Kamu ditawari permen dan kamu mau.",
+                "alasan": "Yes. Can I have some? Ya, boleh aku minta?"
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menyusun permintaan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Would",
+                  "you like",
+                  "a glass of",
+                  "orange juice?"
+                ],
+                "petunjuk": "Mulai dengan Would.",
+                "alasan": "Would you like a glass of orange juice? Maukah kamu segelas jus jeruk?"
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Could",
+                  "you give me",
+                  "a glass of water,",
+                  "please?"
+                ],
+                "petunjuk": "Mulai dengan Could. Please di akhir.",
+                "alasan": "Could you give me a glass of water, please?"
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Is",
+                  "this",
+                  "a bottle of",
+                  "water?"
+                ],
+                "petunjuk": "Mulai dengan Is.",
+                "alasan": "Is this a bottle of water? Apakah ini sebotol air?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Kalimat want, need, like, eat, drink",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Kalimat dari gambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang cocok.",
+                "gambar": "Kucing Kimi menatap sepiring ikan asin.",
+                "pilihan": [
+                  {
+                    "id": "kimi-likes-a-plate-of-salty-fish",
+                    "label": "Kimi likes a plate of salty fish."
+                  },
+                  {
+                    "id": "kimi-drinks-a-glass-of-water",
+                    "label": "Kimi drinks a glass of water."
+                  },
+                  {
+                    "id": "kimi-needs-a-hand-of-bananas",
+                    "label": "Kimi needs a hand of bananas."
+                  }
+                ],
+                "kunci": "kimi-likes-a-plate-of-salty-fish",
+                "petunjuk": "Lihat makanan di depan Kimi.",
+                "alasan": "Kimi suka sepiring ikan asin."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang cocok.",
+                "gambar": "Made duduk di meja dan memegang segelas air.",
+                "pilihan": [
+                  {
+                    "id": "made-eats-a-piece-of-cake",
+                    "label": "Made eats a piece of cake."
+                  },
+                  {
+                    "id": "made-drinks-a-glass-of-water",
+                    "label": "Made drinks a glass of water."
+                  },
+                  {
+                    "id": "made-wants-a-slice-of-pizza",
+                    "label": "Made wants a slice of pizza."
+                  }
+                ],
+                "kunci": "made-drinks-a-glass-of-water",
+                "petunjuk": "Lihat gelas di meja Made.",
+                "alasan": "Made minum segelas air."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang cocok.",
+                "gambar": "Bu Rahma di lapak buah menunjuk pisang.",
+                "pilihan": [
+                  {
+                    "id": "bu-rahma-drinks-a-cup-of-coffee",
+                    "label": "Bu Rahma drinks a cup of coffee."
+                  },
+                  {
+                    "id": "bu-rahma-eats-a-bowl-of-bakso",
+                    "label": "Bu Rahma eats a bowl of bakso."
+                  },
+                  {
+                    "id": "bu-rahma-needs-a-hand-of-bananas",
+                    "label": "Bu Rahma needs a hand of bananas."
+                  }
+                ],
+                "kunci": "bu-rahma-needs-a-hand-of-bananas",
+                "petunjuk": "Lihat Bu Rahma di lapak buah.",
+                "alasan": "Bu Rahma butuh sesisir pisang."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Pilih kalimat yang cocok.",
+                "gambar": "Lili tersenyum membayangkan sepotong kue.",
+                "pilihan": [
+                  {
+                    "id": "lili-likes-a-piece-of-cake",
+                    "label": "Lili likes a piece of cake."
+                  },
+                  {
+                    "id": "lili-needs-a-bottle-of-water",
+                    "label": "Lili needs a bottle of water."
+                  },
+                  {
+                    "id": "lili-drinks-a-cup-of-coffee",
+                    "label": "Lili drinks a cup of coffee."
+                  }
+                ],
+                "kunci": "lili-likes-a-piece-of-cake",
+                "petunjuk": "Lihat apa yang dibayangkan Lili.",
+                "alasan": "Lili suka sepotong kue."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memilih wants atau want",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Cici ___ a bowl of ice cream.",
+                "pilihan": [
+                  {
+                    "id": "want",
+                    "label": "want",
+                    "kesalahan": "wants-want"
+                  },
+                  {
+                    "id": "wants",
+                    "label": "wants"
+                  }
+                ],
+                "kunci": "wants",
+                "petunjuk": "Cici satu orang, bukan I atau you.",
+                "alasan": "Cici wants a bowl of ice cream."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Made ___ a glass of water.",
+                "pilihan": [
+                  {
+                    "id": "drinks",
+                    "label": "drinks"
+                  },
+                  {
+                    "id": "drink",
+                    "label": "drink",
+                    "kesalahan": "wants-want"
+                  }
+                ],
+                "kunci": "drinks",
+                "petunjuk": "Made satu orang.",
+                "alasan": "Made drinks a glass of water."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "I ___ a bottle of water.",
+                "pilihan": [
+                  {
+                    "id": "needs",
+                    "label": "needs"
+                  },
+                  {
+                    "id": "need",
+                    "label": "need"
+                  }
+                ],
+                "kunci": "need",
+                "petunjuk": "Kalimat dimulai dengan I.",
+                "alasan": "I need a bottle of water. Setelah I tidak ada -s."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Aisyah ___ a plate of fried rice.",
+                "pilihan": [
+                  {
+                    "id": "eats",
+                    "label": "eats"
+                  },
+                  {
+                    "id": "eat",
+                    "label": "eat",
+                    "kesalahan": "wants-want"
+                  }
+                ],
+                "kunci": "eats",
+                "petunjuk": "Aisyah satu orang.",
+                "alasan": "Aisyah eats a plate of fried rice."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Cici",
+                  "wants",
+                  "a bowl of",
+                  "ice cream."
+                ],
+                "petunjuk": "Mulai dari nama tokoh.",
+                "alasan": "Cici wants a bowl of ice cream. Cici ingin semangkuk es krim."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Aisyah",
+                  "eats",
+                  "a plate of",
+                  "fried rice."
+                ],
+                "petunjuk": "Mulai dari nama tokoh.",
+                "alasan": "Aisyah eats a plate of fried rice. Aisyah makan sepiring nasi goreng."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Bu Shofi and Aisyah",
+                  "cook",
+                  "a plate of",
+                  "fried chicken."
+                ],
+                "petunjuk": "Mulai dari nama tokoh.",
+                "alasan": "Bu Shofi and Aisyah cook a plate of fried chicken."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Satuan hitung memakai of: a glass of orange juice, a bottle of water, a hand of bananas.",
+    "Meminta dengan sopan: Could you give me a glass of water, please?",
+    "Menawarkan: Would you like a glass of orange juice?",
+    "Is this a bar of chocolate? Yes, it is. / No, it is not.",
+    "Untuk satu orang, kata kerja diberi -s: Cici wants a bowl of ice cream."
+  ]
+}

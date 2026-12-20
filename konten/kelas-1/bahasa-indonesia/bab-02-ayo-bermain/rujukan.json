@@ -1,0 +1,719 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "bin-1-2",
+  "fase": "A",
+  "elemen": [
+    "Menyimak",
+    "Membaca dan Memirsa",
+    "Berbicara dan Mempresentasikan",
+    "Menulis"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "bin-1-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Bahasa Indonesia: Aku Bisa! untuk SD/MI Kelas I (Edisi Revisi)",
+      "penulis": "Sofie Dewayani",
+      "tahun": 2023,
+      "isbn": "978-623-118-510-5",
+      "file": "sumber/kelas-1/bahasa-indonesia/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD/MI Kelas I (Edisi Revisi)",
+      "penulis": "Sofie Dewayani",
+      "tahun": 2023,
+      "isbn": "978-623-118-362-0",
+      "file": "sumber/kelas-1/bahasa-indonesia/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik mampu bersikap menjadi pendengar yang penuh perhatian. Peserta didik menunjukkan minat pada tuturan yang didengar serta mampu memahami pesan lisan dan informasi dari media audio, teks aural (teks yang dibacakan dan/atau didengar), instruksi lisan, dan percakapan yang berkaitan dengan tujuan berkomunikasi.",
+      "elemen": "Menyimak",
+      "halaman": {
+        "bukuGuru": [
+          "12"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu bersikap menjadi pembaca dan yang menunjukkan minat terhadap teks yang dibaca atau dipirsa. Peserta didik mampu membaca kata-kata yang dikenalinya sehari-hari dengan fasih. Peserta didik mampu memahami informasi dari bacaan dan tayangan yang dipirsa tentang diri dan lingkungan, narasi imajinatif, dan puisi anak. Peserta didik mampu memaknai kosakata baru dari teks yang dibaca atau tayangan yang dipirsa dengan bantuan ilustrasi.",
+      "elemen": "Membaca dan Memirsa",
+      "halaman": {
+        "bukuGuru": [
+          "12"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu berbicara dengan santun tentang beragam topik yang dikenali menggunakan volume dan intonasi yang tepat sesuai konteks. Peserta didik mampu merespons dengan bertanya tentang sesuatu, menjawab, dan menanggapi komentar orang lain (teman, guru, dan orang dewasa) dengan baik dan santun dalam suatu percakapan. Peserta didik mampu mengungkapkan gagasan secara lisan dengan atau tanpa bantuan gambar/ilustrasi. Peserta didik mampu menceritakan kembali suatu isi informasi yang dibaca atau didengar; dan menceritakan kembali teks narasi yang dibacakan atau dibaca dengan topik diri dan lingkungan.",
+      "elemen": "Berbicara dan Mempresentasikan",
+      "halaman": {
+        "bukuGuru": [
+          "12"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu menunjukkan keterampilan menulis permulaan dengan benar (cara memegang alat tulis, jarak mata dengan buku, menebalkan garis/huruf, dll.) di atas kertas dan/atau melalui media digital. Peserta didik mengembangkan tulisan tangan yang semakin baik. Peserta didik mampu menulis teks deskripsi dengan beberapa kalimat sederhana, menulis teks rekon tentang pengalaman diri, menulis kembali narasi berdasarkan teks fiksi yang dibaca atau didengar, menulis teks prosedur tentang kehidupan sehari-hari, dan menulis teks eksposisi tentang kehidupan sehari-hari.",
+      "elemen": "Menulis",
+      "halaman": {
+        "bukuGuru": [
+          "13"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Dengan menyimak dan menanggapi bacaan tentang tempat dan aturan bermain, peserta didik dapat mengenali tanda tanya dan tanda seru dalam kalimat, serta membaca dan menulis suku kata yang diawali dengan huruf ‘h’ dan ‘c’.",
+      "halaman": {
+        "bukuGuru": [
+          "68"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Menyimak bacaan “Hati-Hati!”",
+      "pembagian": "usulan",
+      "materiId": [
+        "cerita-hati-hati"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "69",
+          "73-76"
+        ],
+        "bukuSiswa": [
+          "28-34"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Mengenali kalimat tanya, ajakan, perintah, dan larangan",
+      "pembagian": "usulan",
+      "materiId": [
+        "tanda-baca"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "69",
+          "76-78"
+        ],
+        "bukuSiswa": [
+          "35-37"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Menyampaikan pendapat tentang aturan bermain",
+      "pembagian": "usulan",
+      "materiId": [
+        "aturan-bermain"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "69",
+          "76-77"
+        ],
+        "bukuSiswa": [
+          "36"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Membaca suku kata berawalan ‘h’",
+      "pembagian": "usulan",
+      "materiId": [
+        "huruf-h",
+        "kata-h"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "69",
+          "78-79"
+        ],
+        "bukuSiswa": [
+          "38-39",
+          "53"
+        ]
+      }
+    },
+    {
+      "kode": "E",
+      "judul": "Menulis H, h, dan suku kata berawalan ‘h’",
+      "pembagian": "usulan",
+      "materiId": [
+        "kata-h"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "70",
+          "80-81"
+        ],
+        "bukuSiswa": [
+          "40-41"
+        ]
+      }
+    },
+    {
+      "kode": "F",
+      "judul": "Mengamati gambar “Di Taman Kota”",
+      "pembagian": "usulan",
+      "materiId": [
+        "aturan-bermain"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "70",
+          "82-83"
+        ],
+        "bukuSiswa": [
+          "42"
+        ]
+      }
+    },
+    {
+      "kode": "G",
+      "judul": "Menanggapi gambar sampul “Caca Bisa”",
+      "pembagian": "usulan",
+      "materiId": [
+        "cerita-caca-bisa"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "70",
+          "83-84"
+        ],
+        "bukuSiswa": [
+          "43"
+        ]
+      }
+    },
+    {
+      "kode": "H",
+      "judul": "Menggambarkan awal, tengah, akhir cerita “Caca Bisa”",
+      "pembagian": "usulan",
+      "materiId": [
+        "cerita-caca-bisa",
+        "awal-tengah-akhir"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "70",
+          "84-87"
+        ],
+        "bukuSiswa": [
+          "44-48"
+        ]
+      }
+    },
+    {
+      "kode": "I",
+      "judul": "Menulis nama orang berawalan ‘c’",
+      "pembagian": "usulan",
+      "materiId": [
+        "huruf-c"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "70",
+          "87-88"
+        ],
+        "bukuSiswa": [
+          "49",
+          "53"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "28"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "29"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "30-31"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "74"
+        ],
+        "bukuSiswa": [
+          "33"
+        ]
+      },
+      "catatan": "Pertanyaan no. 4 BS hlm. 33; contoh jawaban BG Tabel 2.2."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "75"
+        ],
+        "bukuSiswa": [
+          "33"
+        ]
+      },
+      "catatan": "Pertanyaan no. 5 BS hlm. 33; contoh jawaban BG Tabel 2.2."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "F",
+      "halaman": {
+        "bukuGuru": [
+          "83"
+        ],
+        "bukuSiswa": [
+          "42"
+        ]
+      },
+      "catatan": "Pertanyaan no. 2 BS hlm. 42; contoh jawaban BG Tabel 2.6."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "F",
+      "halaman": {
+        "bukuGuru": [
+          "83"
+        ],
+        "bukuSiswa": [
+          "42"
+        ]
+      },
+      "catatan": "Pertanyaan no. 3 BS hlm. 42; jawaban dari BG Tabel 2.6."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "F",
+      "halaman": {
+        "bukuGuru": [
+          "74"
+        ]
+      },
+      "catatan": "Halaman sekolah disebut di contoh jawaban BG Tabel 2.2."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "77"
+        ],
+        "bukuSiswa": [
+          "35"
+        ]
+      },
+      "catatan": "Teks soal sengaja tanpa tanda baca di akhir kalimat yang ditanyakan; app sebaiknya menampilkan kalimat dengan kotak kosong di ujungnya."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "77"
+        ],
+        "bukuSiswa": [
+          "35"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "77"
+        ],
+        "bukuSiswa": [
+          "36"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "35-36"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "29",
+          "36"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "36"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "79"
+        ],
+        "bukuSiswa": [
+          "39"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "79"
+        ],
+        "bukuSiswa": [
+          "39"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "79"
+        ],
+        "bukuSiswa": [
+          "39"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "78"
+        ],
+        "bukuSiswa": [
+          "38"
+        ]
+      },
+      "catatan": "BG: di beberapa daerah disebut macan; hargai, lalu kenalkan nama baku harimau."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "78"
+        ],
+        "bukuSiswa": [
+          "38"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c4",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuGuru": [
+          "81"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "38"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "39"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "39",
+          "53"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuSiswa": [
+          "44"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuSiswa": [
+          "44"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuSiswa": [
+          "46-47"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "85"
+        ],
+        "bukuSiswa": [
+          "44-48"
+        ]
+      },
+      "catatan": "BS hlm. 48 meminta anak menggambar awal-tengah-akhir; di app diganti mengurutkan."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuSiswa": [
+          "44-48"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "I",
+      "halaman": {
+        "bukuSiswa": [
+          "49"
+        ]
+      },
+      "catatan": "Nama Hana usulan penyusun sebagai pengecoh (berawalan h)."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "I",
+      "halaman": {
+        "bukuSiswa": [
+          "53"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "adaptasi",
+      "subbab": "I",
+      "halaman": {
+        "bukuSiswa": [
+          "53"
+        ]
+      }
+    }
+  ],
+  "alatBantu": [
+    "alat-kartu-huruf",
+    "alat-kartu-suku-kata",
+    "alat-kartu-kata",
+    "alat-tebalkan-huruf",
+    "alat-kartu-tanda-baca",
+    "alat-tiga-kotak-cerita"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian subbab",
+      "keterangan": "Tiap baris kegiatan Tabel 2.1 BG menjadi subbab A-I; lagu Kalau Kau Suka Hati digabung ke subbab A; Kata Minggu Ini ke subbab D dan I."
+    },
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Delapan bagian materi disusun penyusun."
+    },
+    {
+      "bagian": "bab.konsep",
+      "keterangan": "Ditulis penyusun dari isi bab."
+    },
+    {
+      "bagian": "materi[].ideInteraksi",
+      "keterangan": "Ide interaksi di layar dari penyusun."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diadaptasi dari Inspirasi Kegiatan Bersama Orang Tua (BG hlm. 88)."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Ditulis penyusun; tidak ada di buku."
+    },
+    {
+      "bagian": "kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis ulang penyusun; kesalahan umum dari kotak BG hlm. 78."
+    },
+    {
+      "bagian": "soal urutkan cerita Caca",
+      "keterangan": "Pengganti kegiatan menggambar awal-tengah-akhir (BS hlm. 48) di app."
+    }
+  ],
+  "catatanReview": [
+    "Kegiatan menggambar awal-tengah-akhir, menulis tanda baca, dan menulis nama teman berawalan c tetap dikerjakan di kelas. App menggantinya dengan mengurutkan kalimat dan menebalkan huruf.",
+    "Soal ‘tanda di akhir kalimat’ menampilkan kalimat tanpa tandanya; mohon dicek apakah cara ini pas untuk kelas 1.",
+    "BS hlm. 38: binatang ke-5 tidak jelas (anjing atau domba). Soal hanya memakai harimau dan hiu sebagai jawaban.",
+    "Lagu ‘Kalau Kau Suka Hati’ (BS hlm. 34) tidak punya baris di Tabel 2.1 BG; digabung ke subbab A dan tidak dibuat soal.",
+    "Pengecoh soal aman/tidak aman disusun dari contoh jawaban BG Tabel 2.2 dan 2.6; mohon dicek."
+  ]
+}

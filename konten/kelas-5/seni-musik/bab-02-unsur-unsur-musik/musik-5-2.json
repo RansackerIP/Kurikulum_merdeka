@@ -1,0 +1,1596 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-5-2",
+    "kelas": 5,
+    "mapel": "musik",
+    "nomor": 2,
+    "judul": "Unsur-Unsur Musik",
+    "konsep": "unsur irama (nilai not, not bertitik, tanda birama) dan unsur melodi (notasi angka dan balok, interval, tangga nada)",
+    "tujuan": [
+      "Peserta didik dapat mengetahui unsur-unsur musik yang meliputi nada, irama, dan melodi.",
+      "Peserta didik dapat menjelaskan irama yang meliputi nilai not dan tanda birama.",
+      "Peserta didik dapat menjelaskan nada yang meliputi interval dan melodi."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 63-98 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, Uji Kompetensi dan kuncinya hlm. 92-94, LKPD hlm. 98). Subbab A-B = Kegiatan Pembelajaran 1-2 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "ketukan",
+      "arti": "Pukulan teratur yang menjadi dasar irama dan tempo."
+    },
+    {
+      "kata": "tempo",
+      "arti": "Cepat lambatnya ketukan dalam lagu."
+    },
+    {
+      "kata": "nilai not",
+      "arti": "Lamanya sebuah not dibunyikan, dihitung dalam ketukan."
+    },
+    {
+      "kata": "tanda birama",
+      "arti": "Dua angka yang menunjukkan jumlah ketukan tiap birama."
+    },
+    {
+      "kata": "melodi",
+      "arti": "Rangkaian nada yang berurutan dan berirama."
+    },
+    {
+      "kata": "paranada",
+      "arti": "Lima garis dan empat spasi tempat menulis not balok."
+    },
+    {
+      "kata": "interval",
+      "arti": "Jarak antara dua nada."
+    },
+    {
+      "kata": "tangga nada",
+      "arti": "Nada-nada yang disusun berurutan seperti anak tangga."
+    },
+    {
+      "kata": "alterasi",
+      "arti": "Tanda yang menaikkan atau menurunkan nada setengah."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "titik-sama-nol",
+      "anggapan": "Titik dan angka 0 di not angka artinya sama.",
+      "pelurusan": "Titik memperpanjang bunyi, sedangkan 0 berarti diam."
+    },
+    {
+      "id": "titik-atas-panjang",
+      "anggapan": "Titik di atas angka membuat nada lebih panjang.",
+      "pelurusan": "Titik di atas membuat nada satu oktaf lebih tinggi; titik di samping memperpanjang."
+    },
+    {
+      "id": "bertitik-tambah-satu",
+      "anggapan": "Titik di belakang not balok selalu menambah satu ketuk.",
+      "pelurusan": "Titik menambah setengah dari nilai not itu."
+    },
+    {
+      "id": "penyebut-jumlah-ketuk",
+      "anggapan": "Angka bawah tanda birama adalah jumlah ketukan.",
+      "pelurusan": "Angka atas menunjukkan jumlah ketukan; angka bawah menunjukkan nilai not satu ketuk."
+    },
+    {
+      "id": "ketukan-pertama-atas",
+      "anggapan": "Ketukan pertama diayunkan ke atas.",
+      "pelurusan": "Ketukan pertama paling berat dan selalu diayunkan ke bawah."
+    },
+    {
+      "id": "jarak-nada-sama",
+      "anggapan": "Jarak semua nada di tangga nada mayor sama.",
+      "pelurusan": "Mi ke fa dan si ke do hanya berjarak setengah."
+    }
+  ],
+  "materi": [
+    {
+      "id": "unsur-musik",
+      "judul": "Unsur-unsur musik",
+      "penjelasan": [
+        "Musik punya lima unsur pokok: irama, melodi, harmoni, bentuk dan struktur, serta ekspresi.",
+        "Unsur irama berisi nilai not, birama, dan tanda istirahat.",
+        "Unsur melodi berisi nada, tinggi rendah nada, tangga nada, dan interval.",
+        "Unsur ekspresi berisi tempo, dinamika, dan ornamen.",
+        "Sebelum belajar irama, pahami dulu ketukan atau beat.",
+        "Ketukan adalah pukulan-pukulan yang teratur.",
+        "Kecepatan ketukan disebut tempo, dari sangat lambat sampai sangat cepat.",
+        "Ketukan dikelompokkan dalam birama yang dibatasi garis tegak."
+      ],
+      "contoh": [
+        "Saat menyanyikan Garuda Pancasila sambil bertepuk, mulut membawakan melodi dan tangan membawakan irama.",
+        "Harmoni berisi akor dan suara sopran, alto, tenor, bas."
+      ],
+      "ideInteraksi": "Kak Tata menyanyikan lagu sambil bertepuk. Anak menyeret label Melodi ke mulut dan label Irama ke tangan, lalu mengetuk layar sesuai ketukan.",
+      "gambar": [
+        "Anak-anak bernyanyi sambil bertepuk tangan.",
+        "Pohon lima cabang: irama, melodi, harmoni, bentuk dan struktur, ekspresi."
+      ]
+    },
+    {
+      "id": "nilai-not",
+      "judul": "Bentuk dan nilai not",
+      "penjelasan": [
+        "Notasi musik ada dua: notasi angka dan notasi balok.",
+        "Not balok punya kepala, tangkai, dan bendera.",
+        "Bentuk not menentukan berapa lama not dibunyikan.",
+        "Dalam birama 4/4, not penuh bernilai 4 ketuk dan not setengah 2 ketuk.",
+        "Not seperempat bernilai 1 ketuk dan not seperdelapan ½ ketuk.",
+        "Not seperenam belas bernilai ¼ ketuk.",
+        "Tanda diam berarti tidak ada bunyi sama sekali.",
+        "Di not angka, not penuh ditulis 1 . . . dan istirahatnya 0 0 0 0."
+      ],
+      "contoh": [
+        "Not setengah di not angka ditulis 1 . (dua ketuk).",
+        "Dua not seperdelapan diberi garis di atasnya, misalnya 1 1 dalam satu ketuk."
+      ],
+      "ideInteraksi": "Kartu not balok tampil satu per satu. Anak menahan tombol selama nilai notnya, misalnya empat ketuk untuk not penuh, sambil metronom berbunyi.",
+      "gambar": [
+        "Not balok dengan label kepala, tangkai, dan bendera.",
+        "Tabel not penuh sampai seperenam belas, tanda diam, dan padanan not angkanya."
+      ]
+    },
+    {
+      "id": "not-bertitik",
+      "judul": "Not bertitik",
+      "penjelasan": [
+        "Titik di belakang not balok menambah setengah dari nilai not itu.",
+        "Not penuh bertitik bernilai 4 + 2 = 6 ketuk.",
+        "Not setengah bertitik bernilai 2 + 1 = 3 ketuk.",
+        "Not seperempat bertitik bernilai 1 + ½ = 1½ ketuk.",
+        "Not seperdelapan bertitik bernilai ½ + ¼ = ¾ ketuk.",
+        "Di not angka, tiap titik memperpanjang bunyi satu ketuk.",
+        "Angka 0 berarti diam, not sebelumnya tidak diperpanjang."
+      ],
+      "contoh": [
+        "| 1 . 1 . | dibaca do dua ketuk, do dua ketuk.",
+        "| 1 0 1 0 | dibaca do, diam, do, diam."
+      ],
+      "ideInteraksi": "Anak menyusun balok waktu: not setengah ditambah titik menjadi tiga balok ketuk. Lalu anak memainkan pola 1 . dan 1 0 untuk mendengar bedanya.",
+      "gambar": [
+        "Not bertitik sama dengan not ditambah setengah nilainya, dengan angka ketuk."
+      ]
+    },
+    {
+      "id": "tanda-birama",
+      "judul": "Tanda birama",
+      "penjelasan": [
+        "Birama ditulis dengan dua angka, misalnya 2/4, 3/4, dan 4/4.",
+        "Angka atas disebut pembilang, yaitu banyak ketukan dalam satu birama.",
+        "Angka bawah disebut penyebut, yaitu nilai not yang mendapat satu ketuk.",
+        "Pada birama 4/4 ada empat ketukan, dan not seperempat bernilai satu ketuk.",
+        "Pada birama 3/2 ada tiga ketukan, dan not setengah bernilai satu ketuk.",
+        "Birama dipisahkan garis tegak dalam penulisan lagu."
+      ],
+      "contoh": [
+        "Birama 3/4: tiga ketukan seperempat dalam tiap birama.",
+        "Birama 2/4: dua ketukan seperempat dalam tiap birama."
+      ],
+      "ideInteraksi": "Tanda birama muncul di layar. Anak mengisi kotak birama dengan not sampai jumlah ketukannya pas, lalu menekan Putar.",
+      "gambar": [
+        "Tanda birama 4/4 dengan panah ke pembilang dan penyebut.",
+        "Baris not dalam birama 4/4 dengan garis birama."
+      ]
+    },
+    {
+      "id": "gerak-birama",
+      "judul": "Gerak tangan birama",
+      "penjelasan": [
+        "Orang yang memberi aba-aba disebut dirigen atau konduktor.",
+        "Ketukan pertama selalu diayunkan ke bawah karena paling berat.",
+        "Birama 2/4: ke bawah, lalu ke atas.",
+        "Birama 3/4: ke bawah, ke kanan, lalu ke atas.",
+        "Birama 4/4: ke bawah, ke kiri, ke kanan, lalu ke atas.",
+        "Ayunan ke atas adalah ketukan paling ringan sebelum kembali ke bawah."
+      ],
+      "contoh": [
+        "Satu teman memberi aba-aba, empat teman bernyanyi.",
+        "Pemimpin paduan suara mengayunkan tangan mengikuti birama lagu."
+      ],
+      "ideInteraksi": "Anak menggerakkan jari di layar mengikuti panah dirigen untuk birama 2/4, 3/4, dan 4/4, tepat pada bunyi ketukan.",
+      "gambar": [
+        "Pola panah gerak tangan dirigen birama 2/4, 3/4, dan 4/4 dengan nomor ketukan."
+      ]
+    },
+    {
+      "id": "melodi-notasi-angka",
+      "judul": "Melodi dan titik pada not angka",
+      "penjelasan": [
+        "Melodi adalah rangkaian nada yang berurutan, berirama, dan mengungkapkan perasaan.",
+        "Melodi ditulis dengan notasi angka atau notasi balok.",
+        "Angka 1 sampai 7 dibaca do, re, mi, fa, sol, la, si.",
+        "Titik setelah angka berarti nada diperpanjang sesuai ketukan.",
+        "Titik di atas angka berarti nada satu oktaf lebih tinggi.",
+        "Titik di bawah angka berarti nada satu oktaf lebih rendah.",
+        "Mulailah berlatih dengan tempo lambat, lalu makin cepat."
+      ],
+      "contoh": [
+        "| 1 1 1 1 | dibaca do do do do, satu ketuk tiap nada.",
+        "| 1 . . 1 | dibaca do tiga ketuk, lalu do satu ketuk."
+      ],
+      "ideInteraksi": "Anak menaruh titik di atas, di bawah, atau di samping angka 1, lalu mendengar bunyinya berubah lebih tinggi, lebih rendah, atau lebih panjang.",
+      "gambar": [
+        "Angka 1 dengan titik di samping, di atas, dan di bawah beserta artinya.",
+        "Tuts piano berlabel not angka."
+      ]
+    },
+    {
+      "id": "not-balok",
+      "judul": "Paranada, kunci, dan alterasi",
+      "penjelasan": [
+        "Not balok ditulis di paranada atau sangkar nada.",
+        "Paranada punya lima garis dan empat spasi.",
+        "Di awal paranada ditulis tanda kunci.",
+        "Ada kunci G (treble clef), kunci F (bass clef), dan kunci C.",
+        "Gabungan kunci G dan F disebut grand staff, biasa untuk piano.",
+        "Tanda kres (#) menaikkan nada setengah.",
+        "Tanda mol (b) menurunkan nada setengah.",
+        "Tanda pugar membatalkan tanda dan mengembalikan nada semula."
+      ],
+      "contoh": [
+        "Pada kunci G, not g' terletak di garis kedua.",
+        "Nada c d e f g a b c' bisa ditulis dengan not penuh di paranada."
+      ],
+      "ideInteraksi": "Anak menempatkan not penuh c sampai c' di paranada kunci G dan mendengar bunyinya naik. Lalu anak memasang tanda kres atau mol untuk mendengar nadanya naik atau turun setengah.",
+      "gambar": [
+        "Paranada lima garis empat spasi dengan kunci G.",
+        "Kunci G, F, dan C; tanda kres, mol, dan pugar."
+      ]
+    },
+    {
+      "id": "interval-tangga-nada",
+      "judul": "Interval dan tangga nada",
+      "penjelasan": [
+        "Interval adalah jarak antara dua nada, dihitung dari yang lebih rendah.",
+        "Do ke do disebut prime dan do ke re disebut second.",
+        "Lalu terts, kuarts, kuint, sekt, septim, dan oktaf.",
+        "Tangga nada adalah nada-nada yang disusun berurutan.",
+        "Jarak tangga nada mayor adalah 1 - 1 - ½ - 1 - 1 - 1 - ½.",
+        "Dari nada C urutannya C, D, E, F, G, A, B, C.",
+        "Tangga nada ada dua jenis: pentatonis dan diatonis.",
+        "Pelog dan slendro termasuk pentatonis; mayor dan minor termasuk diatonis."
+      ],
+      "contoh": [
+        "Mi ke fa dan si ke do berjarak setengah.",
+        "Do ke sol disebut kuint."
+      ],
+      "ideInteraksi": "Anak menaiki tangga nada dengan langkah besar (1) dan langkah kecil (½). Lalu anak memilih dua anak tangga dan menebak nama intervalnya.",
+      "gambar": [
+        "Tangga nada C mayor dengan langkah 1 dan ½.",
+        "Diagram interval prime sampai oktaf dari do."
+      ]
+    }
+  ],
+  "ideGame": "Kereta Birama: gerbong-gerbong birama harus diisi not sampai ketukannya pas sebelum kereta berangkat. Di stasiun berikutnya anak menjadi dirigen, mengayunkan tangan sesuai birama, lalu menaiki tangga nada mayor dengan langkah 1 dan ½ untuk mencapai puncak.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membaca not angka lagu kesukaannya, lalu menyanyikannya bersama dengan ketukan yang tepat.",
+      "belum-konsisten": "Tepuk bersama not penuh 4 ketuk, setengah 2 ketuk, dan seperempat 1 ketuk sambil menghitung keras.",
+      "perlu-didampingi": "Bernyanyilah do re mi fa sol la si do sambil bertepuk satu kali tiap nada. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Unsur musik dan nilai not",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Unsur-unsur musik",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Manakah yang termasuk unsur pokok musik?",
+                "pilihan": [
+                  {
+                    "id": "irama",
+                    "label": "Irama"
+                  },
+                  {
+                    "id": "paranada",
+                    "label": "Paranada"
+                  },
+                  {
+                    "id": "pianika",
+                    "label": "Pianika"
+                  },
+                  {
+                    "id": "dirigen",
+                    "label": "Dirigen"
+                  }
+                ],
+                "kunci": "irama",
+                "petunjuk": "Unsur pokok musik ada lima.",
+                "alasan": "Irama adalah salah satu unsur pokok musik, bersama melodi, harmoni, bentuk dan struktur, serta ekspresi."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Tempo, dinamika, dan ornamen termasuk unsur musik apa?",
+                "pilihan": [
+                  {
+                    "id": "ekspresi",
+                    "label": "Ekspresi"
+                  },
+                  {
+                    "id": "harmoni",
+                    "label": "Harmoni"
+                  },
+                  {
+                    "id": "melodi",
+                    "label": "Melodi"
+                  },
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk dan struktur"
+                  }
+                ],
+                "kunci": "ekspresi",
+                "petunjuk": "Unsur ini mengatur cara lagu dibawakan.",
+                "alasan": "Tempo, dinamika, dan ornamen termasuk unsur ekspresi."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Interval dan tangga nada termasuk unsur musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodi",
+                    "label": "Melodi"
+                  },
+                  {
+                    "id": "irama",
+                    "label": "Irama"
+                  },
+                  {
+                    "id": "ekspresi",
+                    "label": "Ekspresi"
+                  },
+                  {
+                    "id": "harmoni",
+                    "label": "Harmoni"
+                  }
+                ],
+                "kunci": "melodi",
+                "petunjuk": "Interval dan tangga nada berhubungan dengan nada.",
+                "alasan": "Interval dan tangga nada termasuk unsur melodi."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Saat bernyanyi sambil bertepuk tangan, tepukan tangan membawakan apa?",
+                "pilihan": [
+                  {
+                    "id": "irama",
+                    "label": "Irama"
+                  },
+                  {
+                    "id": "melodi",
+                    "label": "Melodi"
+                  },
+                  {
+                    "id": "harmoni",
+                    "label": "Harmoni"
+                  }
+                ],
+                "kunci": "irama",
+                "petunjuk": "Tepukan tangan tidak punya tinggi rendah nada.",
+                "alasan": "Tepukan tangan membawakan irama, sedangkan nyanyian membawakan melodi."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Nilai not balok",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Dalam birama 3/4, not ini bernilai berapa ketuk?",
+                "gambar": "not setengah: kepala putih bertangkai",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3 ketuk"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Kepala putih bertangkai adalah not setengah.",
+                "alasan": "Not setengah bernilai 2 ketuk."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Dalam birama 4/4, not penuh bernilai berapa ketuk?",
+                "gambar": "not penuh: kepala putih tanpa tangkai",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3 ketuk"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Not penuh mengisi satu birama 4/4.",
+                "alasan": "Not penuh bernilai 4 ketuk."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Not seperempat bernilai berapa ketuk?",
+                "gambar": "not seperempat: kepala hitam bertangkai",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "½ ketuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Not seperempat berkepala hitam dan bertangkai.",
+                "alasan": "Not seperempat bernilai 1 ketuk."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Not seperdelapan bernilai berapa ketuk?",
+                "gambar": "not seperdelapan: kepala hitam bertangkai dan berbendera satu",
+                "pilihan": [
+                  {
+                    "id": "setengah",
+                    "label": "½ ketuk"
+                  },
+                  {
+                    "id": "seperempat",
+                    "label": "¼ ketuk"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Not ini punya satu bendera.",
+                "alasan": "Not seperdelapan bernilai ½ ketuk."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bentuk not balok",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Manakah not balok yang bernilai 1 ketuk?",
+                "pilihan": [
+                  {
+                    "id": "q",
+                    "label": "Not seperempat",
+                    "gambar": "not seperempat: kepala hitam bertangkai"
+                  },
+                  {
+                    "id": "h",
+                    "label": "Not setengah",
+                    "gambar": "not setengah: kepala putih bertangkai"
+                  },
+                  {
+                    "id": "w",
+                    "label": "Not penuh",
+                    "gambar": "not penuh: kepala putih tanpa tangkai"
+                  },
+                  {
+                    "id": "e",
+                    "label": "Not seperdelapan",
+                    "gambar": "not seperdelapan: kepala hitam bertangkai dan berbendera satu"
+                  }
+                ],
+                "kunci": "q",
+                "petunjuk": "Cari kepala hitam bertangkai tanpa bendera.",
+                "alasan": "Not seperempat bernilai 1 ketuk."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Manakah not balok yang bernilai ½ ketuk?",
+                "pilihan": [
+                  {
+                    "id": "e",
+                    "label": "Not seperdelapan",
+                    "gambar": "not seperdelapan: kepala hitam bertangkai dan berbendera satu"
+                  },
+                  {
+                    "id": "q",
+                    "label": "Not seperempat",
+                    "gambar": "not seperempat: kepala hitam bertangkai"
+                  },
+                  {
+                    "id": "h",
+                    "label": "Not setengah",
+                    "gambar": "not setengah: kepala putih bertangkai"
+                  },
+                  {
+                    "id": "w",
+                    "label": "Not penuh",
+                    "gambar": "not penuh: kepala putih tanpa tangkai"
+                  }
+                ],
+                "kunci": "e",
+                "petunjuk": "Cari not yang punya satu bendera.",
+                "alasan": "Not seperdelapan bernilai ½ ketuk."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Manakah not balok yang bernilai 2 ketuk?",
+                "pilihan": [
+                  {
+                    "id": "h",
+                    "label": "Not setengah",
+                    "gambar": "not setengah: kepala putih bertangkai"
+                  },
+                  {
+                    "id": "w",
+                    "label": "Not penuh",
+                    "gambar": "not penuh: kepala putih tanpa tangkai"
+                  },
+                  {
+                    "id": "q",
+                    "label": "Not seperempat",
+                    "gambar": "not seperempat: kepala hitam bertangkai"
+                  },
+                  {
+                    "id": "e",
+                    "label": "Not seperdelapan",
+                    "gambar": "not seperdelapan: kepala hitam bertangkai dan berbendera satu"
+                  }
+                ],
+                "kunci": "h",
+                "petunjuk": "Cari kepala putih yang bertangkai.",
+                "alasan": "Not setengah bernilai 2 ketuk."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Ketukan di not angka",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Dalam not angka, apa arti angka 0?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Diam, tidak ada bunyi"
+                  },
+                  {
+                    "id": "do",
+                    "label": "Nada do"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Not diperpanjang"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Nada lebih tinggi"
+                  }
+                ],
+                "kunci": "diam",
+                "petunjuk": "Angka 0 bukan nama nada.",
+                "alasan": "Angka 0 berarti ketukan itu diam; not sebelumnya tidak diperpanjang."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Berapa ketuk not ini dibunyikan?",
+                "kutipan": "1 . . .",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3 ketuk"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Hitung angkanya dan tiap titiknya.",
+                "alasan": "Angka 1 ditambah tiga titik berarti dibunyikan 4 ketuk."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa ketuk not ini dibunyikan?",
+                "kutipan": "1 .",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Hitung angkanya dan titiknya.",
+                "alasan": "Angka 1 ditambah satu titik berarti dibunyikan 2 ketuk, seperti not setengah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Not bertitik, tanda birama, dan gerak dirigen",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Not bertitik",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Not setengah bertitik bernilai berapa ketuk?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3 ketuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  },
+                  {
+                    "id": "dua-setengah",
+                    "label": "2½ ketuk"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Titik menambah setengah dari nilai not.",
+                "alasan": "Not setengah 2 ketuk ditambah setengahnya 1 ketuk, jadi 3 ketuk."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Not penuh bertitik bernilai berapa ketuk?",
+                "pilihan": [
+                  {
+                    "id": "enam",
+                    "label": "6 ketuk"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "5 ketuk"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4 ketuk"
+                  },
+                  {
+                    "id": "delapan",
+                    "label": "8 ketuk"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Titik menambah setengah dari nilai not.",
+                "alasan": "Not penuh 4 ketuk ditambah setengahnya 2 ketuk, jadi 6 ketuk."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Not seperempat bertitik bernilai berapa ketuk?",
+                "pilihan": [
+                  {
+                    "id": "satu-setengah",
+                    "label": "1½ ketuk"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2 ketuk"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1 ketuk"
+                  },
+                  {
+                    "id": "tiga-perempat",
+                    "label": "¾ ketuk"
+                  }
+                ],
+                "kunci": "satu-setengah",
+                "petunjuk": "Titik menambah setengah dari nilai not.",
+                "alasan": "Not seperempat 1 ketuk ditambah setengahnya ½ ketuk, jadi 1½ ketuk."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Arti tanda birama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pada birama 3/4, angka 3 menunjukkan apa?",
+                "pilihan": [
+                  {
+                    "id": "jumlah",
+                    "label": "Jumlah ketukan dalam satu birama"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Nilai not yang mendapat satu ketuk"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Kecepatan lagu"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "Nada dasar lagu"
+                  }
+                ],
+                "kunci": "jumlah",
+                "petunjuk": "Angka atas disebut pembilang.",
+                "alasan": "Pembilang menunjukkan jumlah ketukan dalam setiap birama."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Pada birama 4/4, angka 4 di bawah menunjukkan apa?",
+                "pilihan": [
+                  {
+                    "id": "nilai",
+                    "label": "Not seperempat bernilai satu ketuk"
+                  },
+                  {
+                    "id": "jumlah",
+                    "label": "Ada empat birama dalam lagu"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Lagu dimainkan cepat"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "Nada dasar lagu adalah fa"
+                  }
+                ],
+                "kunci": "nilai",
+                "petunjuk": "Angka bawah disebut penyebut.",
+                "alasan": "Penyebut 4 menunjukkan not seperempat bernilai satu ketuk."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa ketukan dalam satu birama 2/4?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2 ketukan"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4 ketukan"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "6 ketukan"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Lihat angka atas.",
+                "alasan": "Angka atas 2 berarti ada dua ketukan dalam tiap birama."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Urutan gerak dirigen",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan gerak tangan dirigen untuk birama 4/4.",
+                "butir": [
+                  "Ke bawah",
+                  "Ke kiri",
+                  "Ke kanan",
+                  "Ke atas"
+                ],
+                "petunjuk": "Ketukan pertama paling berat, ketukan terakhir paling ringan.",
+                "alasan": "Birama 4/4: ke bawah, ke kiri, ke kanan, lalu ke atas."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan gerak tangan dirigen untuk birama 3/4.",
+                "butir": [
+                  "Ke bawah",
+                  "Ke kanan",
+                  "Ke atas"
+                ],
+                "petunjuk": "Ketukan pertama selalu ke bawah.",
+                "alasan": "Birama 3/4: ke bawah, ke kanan, lalu ke atas."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Ketukan berat dan ringan",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Ketukan pertama dalam birama selalu diayunkan ke arah mana?",
+                "pilihan": [
+                  {
+                    "id": "bawah",
+                    "label": "Ke bawah"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Ke atas"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Ke kiri"
+                  }
+                ],
+                "kunci": "bawah",
+                "petunjuk": "Ketukan pertama adalah ketukan paling berat.",
+                "alasan": "Ketukan pertama selalu diayunkan ke bawah sebagai ketukan berat."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Ketukan terakhir dalam birama diayunkan ke arah mana?",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Ke atas"
+                  },
+                  {
+                    "id": "bawah",
+                    "label": "Ke bawah"
+                  },
+                  {
+                    "id": "kanan",
+                    "label": "Ke kanan"
+                  }
+                ],
+                "kunci": "atas",
+                "petunjuk": "Ketukan terakhir paling ringan.",
+                "alasan": "Ketukan terakhir diayunkan ke atas lalu kembali ke ketukan berat."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Orang yang memberi aba-aba birama disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "dirigen",
+                    "label": "Dirigen atau konduktor"
+                  },
+                  {
+                    "id": "penyanyi",
+                    "label": "Penyanyi utama"
+                  },
+                  {
+                    "id": "pemain",
+                    "label": "Pemain gendang"
+                  }
+                ],
+                "kunci": "dirigen",
+                "petunjuk": "Orang ini memimpin dengan gerakan tangan.",
+                "alasan": "Aba-aba biasanya diberikan oleh dirigen atau konduktor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Melodi dan notasi angka",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Mengenal notasi melodi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa pengaruh not angka dalam belajar musik?",
+                "pilihan": [
+                  {
+                    "id": "b",
+                    "label": "Mempermudah penulisan notasi musik"
+                  },
+                  {
+                    "id": "a",
+                    "label": "Membuat bergantung pada notasi tertulis"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mengurangi minat belajar musik"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Mempersulit menghafal lagu"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Angka sudah biasa kita pakai sehari-hari.",
+                "alasan": "Not angka mudah dipelajari, jadi mempermudah penulisan notasi musik."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud melodi?",
+                "pilihan": [
+                  {
+                    "id": "rangkaian",
+                    "label": "Rangkaian nada berurutan dan berirama"
+                  },
+                  {
+                    "id": "ketukan",
+                    "label": "Pukulan yang teratur"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Cepat lambatnya lagu"
+                  },
+                  {
+                    "id": "jarak",
+                    "label": "Jarak antara dua nada"
+                  }
+                ],
+                "kunci": "rangkaian",
+                "petunjuk": "Melodi tersusun dari nada-nada.",
+                "alasan": "Melodi adalah susunan rangkaian nada yang berurutan dan berirama."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Melodi dapat ditulis dengan notasi apa saja?",
+                "pilihan": [
+                  {
+                    "id": "angka-balok",
+                    "label": "Notasi angka dan notasi balok"
+                  },
+                  {
+                    "id": "huruf",
+                    "label": "Hanya notasi huruf"
+                  },
+                  {
+                    "id": "gambar",
+                    "label": "Hanya gambar alat musik"
+                  }
+                ],
+                "kunci": "angka-balok",
+                "petunjuk": "Ingat dua jenis notasi musik.",
+                "alasan": "Melodi ditulis dengan notasi angka atau notasi balok."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Arti titik pada not angka",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Titik di atas angka 1 berarti apa?",
+                "pilihan": [
+                  {
+                    "id": "tinggi",
+                    "label": "Nada satu oktaf lebih tinggi"
+                  },
+                  {
+                    "id": "rendah",
+                    "label": "Nada satu oktaf lebih rendah"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Nada diperpanjang"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa bunyi"
+                  }
+                ],
+                "kunci": "tinggi",
+                "petunjuk": "Bayangkan nada naik ke atas.",
+                "alasan": "Titik di atas angka berarti not berada satu oktaf lebih tinggi."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Titik di bawah angka 5 berarti apa?",
+                "pilihan": [
+                  {
+                    "id": "rendah",
+                    "label": "Nada satu oktaf lebih rendah"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Nada satu oktaf lebih tinggi"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Nada diperpanjang"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa bunyi"
+                  }
+                ],
+                "kunci": "rendah",
+                "petunjuk": "Bayangkan nada turun ke bawah.",
+                "alasan": "Titik di bawah angka berarti not berada satu oktaf lebih rendah."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Titik setelah angka 3 berarti apa?",
+                "pilihan": [
+                  {
+                    "id": "panjang",
+                    "label": "Nada diperpanjang sesuai ketukan"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Nada satu oktaf lebih tinggi"
+                  },
+                  {
+                    "id": "rendah",
+                    "label": "Nada satu oktaf lebih rendah"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam tanpa bunyi"
+                  }
+                ],
+                "kunci": "panjang",
+                "petunjuk": "Titik di samping menambah ketukan.",
+                "alasan": "Titik setelah angka berarti nada diperpanjang sesuai ketukan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Tangga nada mayor",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Urutan melodi not angka tangga nada mayor C satu oktaf adalah ....",
+                "pilihan": [
+                  {
+                    "id": "c",
+                    "label": "1 2 3 4 5 6 7 1'"
+                  },
+                  {
+                    "id": "a",
+                    "label": "1 2 3 4 5"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1 3 5 7 1"
+                  },
+                  {
+                    "id": "d",
+                    "label": "0 1 2 3 4 5 6 7"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Satu oktaf berisi delapan nada dari do sampai do tinggi.",
+                "alasan": "Tangga nada mayor C satu oktaf: 1 2 3 4 5 6 7 1'."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Susunan penyebutan not angka tangga nada D mayor yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "d",
+                    "label": "do re mi fa sol la si do'"
+                  },
+                  {
+                    "id": "a",
+                    "label": "do mi sol mi do"
+                  },
+                  {
+                    "id": "b",
+                    "label": "do si la sol fa mi re do"
+                  },
+                  {
+                    "id": "c",
+                    "label": "do do re re mi mi fa fa"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Penyebutan nada tetap do re mi, apa pun nada dasarnya.",
+                "alasan": "Tangga nada mayor disebut do re mi fa sol la si do'."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Pelog dan slendro termasuk tangga nada apa?",
+                "pilihan": [
+                  {
+                    "id": "pentatonis",
+                    "label": "Pentatonis"
+                  },
+                  {
+                    "id": "diatonis",
+                    "label": "Diatonis"
+                  },
+                  {
+                    "id": "mayor",
+                    "label": "Mayor"
+                  }
+                ],
+                "kunci": "pentatonis",
+                "petunjuk": "Pelog dan slendro dipakai di gamelan.",
+                "alasan": "Pelog dan slendro termasuk tangga nada pentatonis."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Menulis not angka",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Susunan not angka dari do-re-mi-re-fa-sol-mi-do adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "1 2 3 2 4 5 3 1"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1 4 3 2 4 5 3 1"
+                  },
+                  {
+                    "id": "c",
+                    "label": "1 2 3 4 5 6 7 1"
+                  },
+                  {
+                    "id": "d",
+                    "label": "1 2 3 2 5 4 3 1"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ubah tiap nada menjadi angka satu per satu.",
+                "alasan": "Do 1, re 2, mi 3, re 2, fa 4, sol 5, mi 3, do 1."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca not angka ini?",
+                "kutipan": "| 1 2 3 . | 2 3 4 . |",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "do re mi, re mi fa"
+                  },
+                  {
+                    "id": "b",
+                    "label": "do mi re, re fa mi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "do re mi, mi fa sol"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ubah angka 1 sampai 4 menjadi nama nada.",
+                "alasan": "1 2 3 dibaca do re mi, lalu 2 3 4 dibaca re mi fa."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca not angka ini?",
+                "kutipan": "| 1 3 5 . | 5 3 2 . |",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "do mi sol, sol mi re"
+                  },
+                  {
+                    "id": "b",
+                    "label": "do re mi, mi re do"
+                  },
+                  {
+                    "id": "c",
+                    "label": "re fa la, la fa mi"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat 1 do, 2 re, 3 mi, 5 sol.",
+                "alasan": "1 3 5 dibaca do mi sol, lalu 5 3 2 dibaca sol mi re."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Not balok, interval, dan jarak nada",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Paranada dan tanda kunci",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Paranada terdiri atas apa?",
+                "pilihan": [
+                  {
+                    "id": "lima",
+                    "label": "Lima garis dan empat spasi"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat garis dan lima spasi"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga garis dan tiga spasi"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "Enam garis dan lima spasi"
+                  }
+                ],
+                "kunci": "lima",
+                "petunjuk": "Paranada disebut juga sangkar nada.",
+                "alasan": "Paranada terdiri atas lima garis dan empat ruang (spasi)."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kunci G disebut juga apa?",
+                "pilihan": [
+                  {
+                    "id": "treble",
+                    "label": "Treble clef"
+                  },
+                  {
+                    "id": "bass",
+                    "label": "Bass clef"
+                  },
+                  {
+                    "id": "alto",
+                    "label": "Alto clef"
+                  }
+                ],
+                "kunci": "treble",
+                "petunjuk": "Kunci G dipakai untuk nada-nada tinggi.",
+                "alasan": "Kunci G disebut treble clef."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Kunci F disebut juga apa?",
+                "pilihan": [
+                  {
+                    "id": "bass",
+                    "label": "Bass clef"
+                  },
+                  {
+                    "id": "treble",
+                    "label": "Treble clef"
+                  },
+                  {
+                    "id": "tenor",
+                    "label": "Tenor clef"
+                  }
+                ],
+                "kunci": "bass",
+                "petunjuk": "Kunci F dipakai untuk nada-nada rendah.",
+                "alasan": "Kunci F disebut bass clef."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Manakah gambar kunci G?",
+                "pilihan": [
+                  {
+                    "id": "g",
+                    "label": "Kunci G",
+                    "gambar": "tanda kunci G melingkar di paranada"
+                  },
+                  {
+                    "id": "f",
+                    "label": "Kunci F",
+                    "gambar": "tanda kunci F dengan dua titik"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kunci C",
+                    "gambar": "tanda kunci C berbentuk huruf B tebal"
+                  }
+                ],
+                "kunci": "g",
+                "petunjuk": "Kunci G melingkari garis kedua paranada.",
+                "alasan": "Kunci G berbentuk lengkung melingkar yang dimulai dari garis kedua."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Tanda alterasi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa fungsi tanda kres (#)?",
+                "pilihan": [
+                  {
+                    "id": "naik",
+                    "label": "Menaikkan nada setengah"
+                  },
+                  {
+                    "id": "turun",
+                    "label": "Menurunkan nada setengah"
+                  },
+                  {
+                    "id": "kembali",
+                    "label": "Mengembalikan nada semula"
+                  }
+                ],
+                "kunci": "naik",
+                "petunjuk": "Kres disebut juga sharp.",
+                "alasan": "Tanda kres atau sharp menaikkan nada setengah."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa fungsi tanda mol (b)?",
+                "pilihan": [
+                  {
+                    "id": "turun",
+                    "label": "Menurunkan nada setengah"
+                  },
+                  {
+                    "id": "naik",
+                    "label": "Menaikkan nada setengah"
+                  },
+                  {
+                    "id": "kembali",
+                    "label": "Mengembalikan nada semula"
+                  }
+                ],
+                "kunci": "turun",
+                "petunjuk": "Mol disebut juga flat.",
+                "alasan": "Tanda mol atau flat menurunkan nada setengah."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa fungsi tanda pugar?",
+                "pilihan": [
+                  {
+                    "id": "kembali",
+                    "label": "Mengembalikan nada semula"
+                  },
+                  {
+                    "id": "naik",
+                    "label": "Menaikkan nada setengah"
+                  },
+                  {
+                    "id": "turun",
+                    "label": "Menurunkan nada setengah"
+                  }
+                ],
+                "kunci": "kembali",
+                "petunjuk": "Pugar disebut juga natural.",
+                "alasan": "Tanda pugar atau natural membatalkan tanda dan mengembalikan nada semula."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Nama interval",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jarak nada dengan nama intervalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "do ke do",
+                    "kanan": "Prime"
+                  },
+                  {
+                    "kiri": "do ke re",
+                    "kanan": "Second"
+                  },
+                  {
+                    "kiri": "do ke mi",
+                    "kanan": "Terts"
+                  },
+                  {
+                    "kiri": "do ke sol",
+                    "kanan": "Kuint"
+                  }
+                ],
+                "petunjuk": "Hitung nada dari do: 1 prime, 2 second, 3 terts, 5 kuint.",
+                "alasan": "Do-do prime, do-re second, do-mi terts, do-sol kuint."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jarak nada dengan nama intervalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "do ke fa",
+                    "kanan": "Kuarts"
+                  },
+                  {
+                    "kiri": "do ke la",
+                    "kanan": "Sekt"
+                  },
+                  {
+                    "kiri": "do ke si",
+                    "kanan": "Septim"
+                  },
+                  {
+                    "kiri": "do ke do'",
+                    "kanan": "Oktaf"
+                  }
+                ],
+                "petunjuk": "Hitung nada dari do: 4 kuarts, 6 sekt, 7 septim, 8 oktaf.",
+                "alasan": "Do-fa kuarts, do-la sekt, do-si septim, do-do' oktaf."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Jarak tangga nada mayor",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Rumus jarak tangga nada mayor adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "1-1-½-1-1-1-½"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1-1-1-1-1-1-1"
+                  },
+                  {
+                    "id": "c",
+                    "label": "½-1-1-½-1-1-1"
+                  },
+                  {
+                    "id": "d",
+                    "label": "1-½-1-1-½-1-1"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Jarak setengah ada di mi-fa dan si-do.",
+                "alasan": "Tangga nada mayor berjarak 1 - 1 - ½ - 1 - 1 - 1 - ½."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Berapa jarak nada mi ke fa dalam tangga nada mayor?",
+                "pilihan": [
+                  {
+                    "id": "setengah",
+                    "label": "½"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "setengah",
+                "petunjuk": "Lihat urutan 1 - 1 - ½ dari do.",
+                "alasan": "Do-re 1, re-mi 1, mi-fa ½."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa jarak nada sol ke la dalam tangga nada mayor?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "1"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "½"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Jarak setengah hanya di mi-fa dan si-do.",
+                "alasan": "Sol ke la berjarak 1."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Unsur pokok musik adalah irama, melodi, harmoni, bentuk dan struktur, serta ekspresi.",
+    "Not penuh 4 ketuk, setengah 2, seperempat 1, seperdelapan ½; titik menambah setengah nilainya.",
+    "Angka atas tanda birama adalah jumlah ketukan tiap birama; ketukan pertama diayunkan ke bawah.",
+    "Di not angka, titik di atas berarti nada lebih tinggi, titik di samping berarti lebih panjang, 0 berarti diam.",
+    "Interval adalah jarak dua nada; jarak tangga nada mayor 1-1-½-1-1-1-½."
+  ]
+}

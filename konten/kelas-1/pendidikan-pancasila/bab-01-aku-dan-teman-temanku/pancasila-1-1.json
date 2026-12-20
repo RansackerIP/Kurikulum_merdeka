@@ -1,0 +1,989 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pancasila-1-1",
+    "kelas": 1,
+    "mapel": "pancasila",
+    "nomor": 1,
+    "judul": "Aku dan Teman-Temanku",
+    "konsep": "mengenal diri sendiri, teman laki-laki dan perempuan, serta aturan saat bermain bersama",
+    "tujuan": [
+      "Mengenal dan menerima identitas diri.",
+      "Menemukenali perbedaan identitas dirinya sesuai dengan jenis kelamin.",
+      "Mengenal dan menerapkan aturan di lingkungan bermain."
+    ],
+    "sumber": "Panduan Guru Pendidikan Pancasila Kelas I (2023) hlm. 29-67; Buku Siswa hlm. 1-36",
+    "catatan": "Tokoh buku: Panca dan Sakti (laki-laki), Bina, Sila, dan Ika (perempuan). Subbab A-C sesuai buku; pembagian ke bagian materi adalah usulan. Rangkuman, konsep, ideInteraksi, saran orang tua, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "identitas diri",
+      "arti": "Hal tentang dirimu, seperti nama dan asal daerah."
+    },
+    {
+      "kata": "aturan",
+      "arti": "Hal yang harus dipatuhi bersama."
+    },
+    {
+      "kata": "curang",
+      "arti": "Melanggar aturan supaya menang."
+    },
+    {
+      "kata": "bekerja sama",
+      "arti": "Mengerjakan sesuatu bersama-sama."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "beda-tidak-berteman",
+      "anggapan": "Teman yang berbeda tidak bisa diajak bermain.",
+      "pelurusan": "Teman boleh berbeda kulit, rambut, dan tubuh. Kita tetap bermain bersama."
+    }
+  ],
+  "materi": [
+    {
+      "id": "halo-namaku",
+      "judul": "Halo, namaku Panca",
+      "penjelasan": [
+        "Halo, teman-teman. Namaku Panca.",
+        "Aku siswa sekolah dasar.",
+        "Temanku banyak. Ada Sakti, Sila, Bina, dan Ika.",
+        "Ayo berkenalan. Sebutkan namamu sambil tersenyum.",
+        "Berkenalan dengan sopan dan ramah."
+      ],
+      "contoh": [
+        "Halo, namaku Ika.",
+        "Halo, namaku Panca."
+      ],
+      "ideInteraksi": "Anak mengetuk tiap tokoh. Tokoh menyapa dan menyebut namanya. Lalu anak menekan tombol rekam dan menyebut namanya sendiri.",
+      "gambar": [
+        "Panca, Sakti, Sila, Bina, dan Ika berdiri berjajar sambil tersenyum.",
+        "Panca dan Ika berhadapan, saling menyapa, gelembung kata Halo."
+      ]
+    },
+    {
+      "id": "rapi-dan-bersih",
+      "judul": "Aku rapi dan bersih",
+      "penjelasan": [
+        "Panca, Bina, dan Ika berseragam rapi.",
+        "Warna seragam mereka merah dan putih.",
+        "Panca bercermin. Seragamnya bersih dan rapi.",
+        "Sebelum sekolah, kita mandi dan menyikat gigi.",
+        "Kita juga menyisir rambut dan memakai seragam.",
+        "Ada yang bisa sendiri. Ada yang masih dibantu orang tua."
+      ],
+      "contoh": [
+        "Mencuci tangan di wastafel.",
+        "Menyisir rambut di depan cermin."
+      ],
+      "ideInteraksi": "Anak menyeret kegiatan pagi ke dua kotak: bisa sendiri (hijau) atau masih dibantu (merah).",
+      "gambar": [
+        "Panca bercermin memakai seragam merah putih dan dasi.",
+        "Enam kegiatan pagi: mencuci tangan, mencuci muka, mandi, menyisir rambut, menyikat gigi, memakai kaus kaki."
+      ]
+    },
+    {
+      "id": "anggota-tubuhku",
+      "judul": "Anggota tubuhku",
+      "penjelasan": [
+        "Ini kepalaku. Ini tanganku.",
+        "Ini perutku. Ini kakiku.",
+        "Tubuh kita pemberian Tuhan.",
+        "Kita jaga dan rawat tubuh kita.",
+        "Caranya dengan menjaga kebersihan.",
+        "Itu tanda kita bersyukur kepada Tuhan."
+      ],
+      "contoh": [
+        "Mencuci tangan sebelum makan.",
+        "Mandi dan menyikat gigi."
+      ],
+      "ideInteraksi": "Lagu Anggota Tubuhku diputar. Saat bagian tubuh disebut, anak mengetuk bagian itu pada gambar anak.",
+      "gambar": [
+        "Anak menunjuk kepala, tangan, perut, dan kaki sesuai lagu."
+      ]
+    },
+    {
+      "id": "topi-nama",
+      "judul": "Topi bernama dan bekerja sama",
+      "penjelasan": [
+        "Kita membuat topi bernama dari kertas.",
+        "Tulis namamu di depan topi.",
+        "Bantu temanmu yang kesulitan.",
+        "Berbagi bahan yang dibutuhkan teman.",
+        "Pinjamkan alat kepada temanmu.",
+        "Setelah selesai, rapikan alat dan bahan."
+      ],
+      "contoh": [
+        "Topi kertas bertuliskan nama.",
+        "Meminjamkan krayon kepada teman."
+      ],
+      "ideInteraksi": "Anak menghias topi digital: memilih warna, lalu menempel huruf namanya. Teman di layar meminta krayon, anak mengetuk untuk meminjamkan.",
+      "gambar": [
+        "Anak-anak memakai topi kertas bernama: kuning, hijau, biru.",
+        "Anak meminjamkan krayon kepada temannya."
+      ]
+    },
+    {
+      "id": "laki-laki-perempuan",
+      "judul": "Teman laki-laki dan perempuan",
+      "penjelasan": [
+        "Panca dan Ika teman satu kelas.",
+        "Panca anak laki-laki.",
+        "Ika anak perempuan.",
+        "Sakti anak laki-laki dari Jakarta.",
+        "Bina anak perempuan dari Sulawesi.",
+        "Kita bisa berkenalan dengan semua teman."
+      ],
+      "contoh": [
+        "Namaku Sakti. Aku anak laki-laki.",
+        "Namaku Bina. Aku anak perempuan."
+      ],
+      "ideInteraksi": "Anak mengetuk Sakti atau Bina. Tokoh memperkenalkan nama, jenis kelamin, dan asal daerah. Lalu anak menyebut nama temannya.",
+      "gambar": [
+        "Panca dan Ika berdiri berdampingan. Ada angka 1 di rambut, 2 di wajah, 3 di mata, 4 di hidung.",
+        "Sakti dan Bina memperkenalkan diri dengan gelembung kata."
+      ]
+    },
+    {
+      "id": "bekerja-sama",
+      "judul": "Laki-laki dan perempuan bekerja sama",
+      "penjelasan": [
+        "Bina bermain dengan teman-temannya.",
+        "Ada yang perempuan. Ada juga yang laki-laki.",
+        "Mereka bermain dengan gembira.",
+        "Mereka juga bekerja sama mengangkat meja.",
+        "Teman yang baik saling menghormati.",
+        "Teman yang baik tidak bertengkar."
+      ],
+      "contoh": [
+        "Bersama menyiram tanaman.",
+        "Bersama memindahkan meja kelas."
+      ],
+      "ideInteraksi": "Anak menghitung teman laki-laki dan perempuan yang berbaris, lalu mengetuk jumlahnya. Kemudian anak menyeret dua teman untuk mengangkat meja bersama.",
+      "gambar": [
+        "Anak laki-laki dan perempuan mengangkat meja bersama di kelas.",
+        "Anak-anak berbaris: barisan laki-laki dan barisan perempuan.",
+        "Anak-anak bermain bola dalam lingkaran."
+      ]
+    },
+    {
+      "id": "teman-berbeda",
+      "judul": "Temanku berbeda-beda",
+      "penjelasan": [
+        "Ada teman berkulit putih.",
+        "Ada teman berkulit sawo matang.",
+        "Ada yang berambut lurus, ikal, atau keriting.",
+        "Ada yang bertubuh kecil. Ada yang bertubuh besar.",
+        "Walau berbeda, kami selalu bermain bersama.",
+        "Kami saling membantu dan saling menyayangi."
+      ],
+      "contoh": [
+        "Teman berambut keriting dan lurus bermain bersama."
+      ],
+      "ideInteraksi": "Anak mengetuk tiap teman. Kak Tata menyebut satu cirinya. Di akhir, semua teman bergandengan tangan.",
+      "gambar": [
+        "Anak-anak dengan warna kulit, rambut, dan ukuran tubuh berbeda bergandengan tangan."
+      ]
+    },
+    {
+      "id": "aturan-bermain",
+      "judul": "Aturan saat bermain",
+      "penjelasan": [
+        "Setiap permainan punya aturan.",
+        "Lompat tali: tubuh tidak boleh kena tali.",
+        "Engklek: tidak boleh menginjak garis.",
+        "Gobak sodor: jangan sampai tertangkap lawan.",
+        "Petak umpet: tidak boleh bersembunyi di dalam kelas.",
+        "Bermain dengan tertib dan jangan curang."
+      ],
+      "contoh": [
+        "Bina bersembunyi di kelas. Bina curang, jadi ia menjadi penjaga.",
+        "Bendera hijau dimasukkan ke keranjang biru."
+      ],
+      "ideInteraksi": "Permainan Memindahkan Bendera: anak menyeret tiap bendera ke keranjang sesuai aturan. Bila belum sesuai, Kak Tata mengajak bernyanyi lalu mencoba lagi.",
+      "gambar": [
+        "Bina, Ika, dan Sila bermain lompat tali.",
+        "Anak-anak bermain engklek di halaman.",
+        "Anak-anak bermain gobak sodor.",
+        "Anak-anak bermain petak umpet di halaman sekolah.",
+        "Bendera merah putih, hijau, hitam dan keranjang merah, biru, kuning."
+      ]
+    }
+  ],
+  "ideGame": "Memindahkan Bendera: bendera berwarna jatuh dari atas. Anak menyeret tiap bendera ke keranjang sesuai aturan. Aturan tampil di papan kecil.",
+  "latihan": {
+    "saran": {
+      "baik": "Minta anak memperkenalkan diri kepada tetangga atau saudara: nama, sekolah, dan asal daerah.",
+      "belum-konsisten": "Ajak anak bermain engklek atau lompat tali. Sebelum mulai, sebutkan aturannya bersama.",
+      "perlu-didampingi": "Tiap pagi, sebut bersama kegiatan mandi, menyikat gigi, dan bersisir. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengenal diri, kebersihan tubuh, dan berkenalan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bagian tubuh yang dibersihkan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagian tubuh apa yang dibersihkan?",
+                "gambar": "Anak perempuan mencuci tangan dengan sabun di wastafel.",
+                "pilihan": [
+                  {
+                    "id": "kepala",
+                    "label": "Kepala"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Tangan"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Kaki"
+                  }
+                ],
+                "kunci": "tangan",
+                "petunjuk": "Lihat busa sabun. Ada di mana?",
+                "alasan": "Anak itu mencuci tangan. Jadi, tangan yang dibersihkan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagian tubuh apa yang dibersihkan Bina?",
+                "gambar": "Bina menyikat gigi.",
+                "pilihan": [
+                  {
+                    "id": "kepala",
+                    "label": "Kepala"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Tangan"
+                  },
+                  {
+                    "id": "gigi",
+                    "label": "Gigi"
+                  }
+                ],
+                "kunci": "gigi",
+                "petunjuk": "Lihat sikat di tangan Bina.",
+                "alasan": "Bina memakai sikat gigi. Jadi, gigi yang dibersihkan."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagian tubuh apa yang dibersihkan?",
+                "gambar": "Anak laki-laki keramas, busa sampo di rambut.",
+                "pilihan": [
+                  {
+                    "id": "kepala",
+                    "label": "Kepala"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Tangan"
+                  },
+                  {
+                    "id": "kaki",
+                    "label": "Kaki"
+                  }
+                ],
+                "kunci": "kepala",
+                "petunjuk": "Lihat busa sampo. Ada di mana?",
+                "alasan": "Anak itu keramas. Jadi, kepala dan rambut yang dibersihkan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Nama dari perkenalan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Siapa nama anak ini?",
+                "gambar": "Anak perempuan berkerudung merah. Gelembung kata: Halo, namaku Bina.",
+                "pilihan": [
+                  {
+                    "id": "ika",
+                    "label": "Ika"
+                  },
+                  {
+                    "id": "panca",
+                    "label": "Panca"
+                  },
+                  {
+                    "id": "bina",
+                    "label": "Bina"
+                  }
+                ],
+                "kunci": "bina",
+                "petunjuk": "Dengar kalimatnya. Namaku ...",
+                "alasan": "Anak itu berkata, namaku Bina. Jadi, namanya Bina."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Siapa nama anak ini?",
+                "gambar": "Anak laki-laki berseragam. Gelembung kata: Halo, namaku Panca.",
+                "pilihan": [
+                  {
+                    "id": "ika",
+                    "label": "Ika"
+                  },
+                  {
+                    "id": "panca",
+                    "label": "Panca"
+                  },
+                  {
+                    "id": "sila",
+                    "label": "Sila"
+                  }
+                ],
+                "kunci": "panca",
+                "petunjuk": "Dengar kalimatnya. Namaku ...",
+                "alasan": "Anak itu berkata, namaku Panca. Jadi, namanya Panca."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Merapikan diri",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang sedang merapikan rambut?",
+                "pilihan": [
+                  {
+                    "id": "cuci-tangan",
+                    "label": "Cuci tangan",
+                    "gambar": "Anak mencuci tangan di wastafel."
+                  },
+                  {
+                    "id": "sisir",
+                    "label": "Bersisir",
+                    "gambar": "Anak menyisir rambut."
+                  },
+                  {
+                    "id": "cuci-piring",
+                    "label": "Cuci piring",
+                    "gambar": "Anak mencuci piring."
+                  }
+                ],
+                "kunci": "sisir",
+                "petunjuk": "Rambut dirapikan dengan apa?",
+                "alasan": "Rambut dirapikan dengan sisir."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang berseragam rapi?",
+                "pilihan": [
+                  {
+                    "id": "rapi",
+                    "label": "Anak A",
+                    "gambar": "Anak berseragam bersih, baju dimasukkan, memakai dasi."
+                  },
+                  {
+                    "id": "kusut",
+                    "label": "Anak B",
+                    "gambar": "Anak berseragam kusut, baju keluar."
+                  },
+                  {
+                    "id": "kotor",
+                    "label": "Anak C",
+                    "gambar": "Anak berseragam kotor kena lumpur."
+                  }
+                ],
+                "kunci": "rapi",
+                "petunjuk": "Lihat bajunya. Mana yang bersih dan rapi?",
+                "alasan": "Seragamnya bersih, rapi, dan memakai dasi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: teman laki-laki dan perempuan, anggota tubuh, bekerja sama",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Laki-laki atau perempuan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Namaku Sakti. Aku anak ...",
+                "pilihan": [
+                  {
+                    "id": "laki",
+                    "label": "Laki-laki"
+                  },
+                  {
+                    "id": "perempuan",
+                    "label": "Perempuan"
+                  }
+                ],
+                "kunci": "laki",
+                "petunjuk": "Ingat lagi perkenalan Sakti.",
+                "alasan": "Sakti berkata, aku anak laki-laki."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Namaku Bina. Aku anak ...",
+                "pilihan": [
+                  {
+                    "id": "laki",
+                    "label": "Laki-laki"
+                  },
+                  {
+                    "id": "perempuan",
+                    "label": "Perempuan"
+                  }
+                ],
+                "kunci": "perempuan",
+                "petunjuk": "Ingat lagi perkenalan Bina.",
+                "alasan": "Bina berkata, aku anak perempuan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Ika teman Panca. Ika anak ...",
+                "pilihan": [
+                  {
+                    "id": "laki",
+                    "label": "Laki-laki"
+                  },
+                  {
+                    "id": "perempuan",
+                    "label": "Perempuan"
+                  }
+                ],
+                "kunci": "perempuan",
+                "petunjuk": "Ingat lagi cerita Panca dan Ika.",
+                "alasan": "Di buku, Ika adalah anak perempuan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menunjuk anggota tubuh",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mata ada di nomor berapa?",
+                "gambar": "Wajah anak. Angka 1 di rambut, 2 di wajah, 3 di mata, 4 di hidung.",
+                "pilihan": [
+                  {
+                    "id": "n1",
+                    "label": "Nomor 1"
+                  },
+                  {
+                    "id": "n3",
+                    "label": "Nomor 3"
+                  },
+                  {
+                    "id": "n4",
+                    "label": "Nomor 4"
+                  }
+                ],
+                "kunci": "n3",
+                "petunjuk": "Mata untuk melihat. Cari nomor di dekatnya.",
+                "alasan": "Angka 3 ada di mata."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Hidung ada di nomor berapa?",
+                "gambar": "Wajah anak. Angka 1 di rambut, 2 di wajah, 3 di mata, 4 di hidung.",
+                "pilihan": [
+                  {
+                    "id": "n1",
+                    "label": "Nomor 1"
+                  },
+                  {
+                    "id": "n3",
+                    "label": "Nomor 3"
+                  },
+                  {
+                    "id": "n4",
+                    "label": "Nomor 4"
+                  }
+                ],
+                "kunci": "n4",
+                "petunjuk": "Hidung ada di tengah wajah.",
+                "alasan": "Angka 4 ada di hidung."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sikap bekerja sama",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mereka mengangkat meja bersama. Itu sikap apa?",
+                "gambar": "Dua anak laki-laki dan dua anak perempuan mengangkat meja.",
+                "pilihan": [
+                  {
+                    "id": "kerja-sama",
+                    "label": "Bekerja sama"
+                  },
+                  {
+                    "id": "bertengkar",
+                    "label": "Bertengkar"
+                  },
+                  {
+                    "id": "musuh",
+                    "label": "Bermusuhan"
+                  }
+                ],
+                "kunci": "kerja-sama",
+                "petunjuk": "Apakah mereka saling membantu?",
+                "alasan": "Mereka mengangkat meja bersama. Itu bekerja sama."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Siapa anak laki-laki yang merawat tanaman?",
+                "gambar": "Panca menyiram tanaman bersama Sila dan Bina. Nama tertulis di atas kepala.",
+                "pilihan": [
+                  {
+                    "id": "sakti",
+                    "label": "Sakti"
+                  },
+                  {
+                    "id": "panca",
+                    "label": "Panca"
+                  },
+                  {
+                    "id": "sila",
+                    "label": "Sila"
+                  }
+                ],
+                "kunci": "panca",
+                "petunjuk": "Cari anak laki-laki di gambar.",
+                "alasan": "Panca anak laki-laki. Ia merawat tanaman bersama teman."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Berkenalan dengan teman baru",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Ada teman baru di sekolah. Sebaiknya kamu ...",
+                "pilihan": [
+                  {
+                    "id": "kenalan",
+                    "label": "Mengajak berkenalan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  },
+                  {
+                    "id": "musuh",
+                    "label": "Memusuhinya"
+                  }
+                ],
+                "kunci": "kenalan",
+                "petunjuk": "Bagaimana agar kalian berteman?",
+                "alasan": "Mengajak berkenalan membuat kita punya teman baru."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Saat berkenalan, sebaiknya kita ...",
+                "pilihan": [
+                  {
+                    "id": "senyum",
+                    "label": "Tersenyum ramah"
+                  },
+                  {
+                    "id": "cemberut",
+                    "label": "Cemberut"
+                  },
+                  {
+                    "id": "berpaling",
+                    "label": "Membuang muka"
+                  }
+                ],
+                "kunci": "senyum",
+                "petunjuk": "Ingat ajakan buku. Sebut namamu sambil ...",
+                "alasan": "Berkenalan dengan senyum terasa ramah dan sopan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: aturan permainan dan bermain jujur",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Aturan dan permainannya",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan aturan dengan permainannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tidak boleh menginjak garis",
+                    "kanan": "Engklek"
+                  },
+                  {
+                    "kiri": "Tubuh tidak boleh kena tali",
+                    "kanan": "Lompat tali"
+                  },
+                  {
+                    "kiri": "Tidak boleh bersembunyi di kelas",
+                    "kanan": "Petak umpet"
+                  }
+                ],
+                "petunjuk": "Bayangkan cara memainkannya.",
+                "alasan": "Engklek ada garisnya. Lompat tali ada talinya. Petak umpet ada tempat bersembunyi."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan aturan dengan permainannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Harus bergerak cepat",
+                    "kanan": "Gobak sodor"
+                  },
+                  {
+                    "kiri": "Tidak boleh menginjak garis",
+                    "kanan": "Engklek"
+                  },
+                  {
+                    "kiri": "Tubuh tidak boleh kena tali",
+                    "kanan": "Lompat tali"
+                  }
+                ],
+                "petunjuk": "Bayangkan cara memainkannya.",
+                "alasan": "Gobak sodor harus cepat agar tidak tertangkap. Engklek ada garisnya. Lompat tali ada talinya."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Aturan memindahkan bendera",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bendera hijau masuk ke keranjang apa?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah",
+                    "gambar": "Keranjang merah"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru",
+                    "gambar": "Keranjang biru"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning",
+                    "gambar": "Keranjang kuning"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Ingat aturan nomor dua.",
+                "alasan": "Aturannya: bendera hijau dimasukkan ke keranjang biru."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Bendera merah putih masuk ke keranjang apa?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah",
+                    "gambar": "Keranjang merah"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru",
+                    "gambar": "Keranjang biru"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning",
+                    "gambar": "Keranjang kuning"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Ingat aturan nomor satu.",
+                "alasan": "Aturannya: bendera merah putih dimasukkan ke keranjang merah."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Bendera hitam masuk ke keranjang apa?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah",
+                    "gambar": "Keranjang merah"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru",
+                    "gambar": "Keranjang biru"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning",
+                    "gambar": "Keranjang kuning"
+                  }
+                ],
+                "kunci": "kuning",
+                "petunjuk": "Ingat aturan nomor tiga.",
+                "alasan": "Aturannya: bendera hitam dimasukkan ke keranjang kuning."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bermain jujur",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "cerita": "Bina dan teman bermain petak umpet. Mereka tidak boleh masuk ruangan.",
+                "tanya": "Bina bersembunyi di dalam kelas. Itu dilarang. Bina bermain ...",
+                "pilihan": [
+                  {
+                    "id": "curang",
+                    "label": "Curang"
+                  },
+                  {
+                    "id": "jujur",
+                    "label": "Jujur"
+                  },
+                  {
+                    "id": "tertib",
+                    "label": "Tertib"
+                  }
+                ],
+                "kunci": "curang",
+                "petunjuk": "Ingat aturan petak umpet.",
+                "alasan": "Bina melanggar aturan. Itu namanya curang."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang masuk ke dalam kelas?",
+                "gambar": "Anak-anak bermain petak umpet. Bina masuk ke dalam kelas.",
+                "pilihan": [
+                  {
+                    "id": "bina",
+                    "label": "Bina"
+                  },
+                  {
+                    "id": "uda",
+                    "label": "Uda"
+                  },
+                  {
+                    "id": "sila",
+                    "label": "Sila"
+                  }
+                ],
+                "kunci": "bina",
+                "petunjuk": "Ingat cerita petak umpet.",
+                "alasan": "Bina bersembunyi di dalam kelas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Ulangan seluruh bab: sikap baik berteman dan menerima perbedaan",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Sikap suka menolong",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Panca membantu teman yang jatuh. Panca anak yang ...",
+                "gambar": "Panca membantu temannya yang terjatuh berdiri.",
+                "pilihan": [
+                  {
+                    "id": "menolong",
+                    "label": "Suka menolong"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Suka marah"
+                  },
+                  {
+                    "id": "malu",
+                    "label": "Pemalu"
+                  }
+                ],
+                "kunci": "menolong",
+                "petunjuk": "Apa yang Panca lakukan?",
+                "alasan": "Panca membantu teman. Itu sikap suka menolong."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana sikap yang baik dalam berteman?",
+                "pilihan": [
+                  {
+                    "id": "tolong",
+                    "label": "Gambar A",
+                    "gambar": "Anak membantu temannya membawa buku."
+                  },
+                  {
+                    "id": "kelahi",
+                    "label": "Gambar B",
+                    "gambar": "Dua anak berkelahi."
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Gambar C",
+                    "gambar": "Anak menertawakan temannya yang jatuh."
+                  }
+                ],
+                "kunci": "tolong",
+                "petunjuk": "Mana yang membuat teman senang?",
+                "alasan": "Membantu teman adalah sikap baik."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Menerima teman berbeda",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Rambut temanmu keriting. Rambutmu lurus. Kamu ...",
+                "pilihan": [
+                  {
+                    "id": "bersama",
+                    "label": "Tetap bermain bersama"
+                  },
+                  {
+                    "id": "menjauh",
+                    "label": "Menjauhinya"
+                  },
+                  {
+                    "id": "mengejek",
+                    "label": "Mengejeknya"
+                  }
+                ],
+                "kunci": "bersama",
+                "petunjuk": "Ingat lagi bacaan teman berbeda.",
+                "alasan": "Walau berbeda, kita tetap bermain bersama."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Temanmu bertubuh kecil. Kamu bertubuh besar. Kamu ...",
+                "pilihan": [
+                  {
+                    "id": "bantu",
+                    "label": "Saling membantu"
+                  },
+                  {
+                    "id": "menjauh",
+                    "label": "Menjauhinya"
+                  },
+                  {
+                    "id": "mengejek",
+                    "label": "Mengejeknya"
+                  }
+                ],
+                "kunci": "bantu",
+                "petunjuk": "Ingat lagi bacaan teman berbeda.",
+                "alasan": "Walau berbeda, kita saling membantu dan menyayangi."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Seragam sekolah",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Seragam Panca dan Ika berwarna ...",
+                "gambar": "Panca, Sakti, dan Ika berseragam sekolah dasar.",
+                "pilihan": [
+                  {
+                    "id": "merah-putih",
+                    "label": "Merah putih"
+                  },
+                  {
+                    "id": "hijau-putih",
+                    "label": "Hijau putih"
+                  },
+                  {
+                    "id": "hitam-putih",
+                    "label": "Hitam putih"
+                  }
+                ],
+                "kunci": "merah-putih",
+                "petunjuk": "Ingat warna seragam sekolah dasar.",
+                "alasan": "Seragam sekolah dasar berwarna merah dan putih."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang memakai topi kuning?",
+                "gambar": "Tiga anak bertopi kertas. Panca topi kuning, Bina topi hijau, Sila topi biru.",
+                "pilihan": [
+                  {
+                    "id": "panca",
+                    "label": "Panca"
+                  },
+                  {
+                    "id": "bina",
+                    "label": "Bina"
+                  },
+                  {
+                    "id": "sila",
+                    "label": "Sila"
+                  }
+                ],
+                "kunci": "panca",
+                "petunjuk": "Lihat nama di bawah tiap anak.",
+                "alasan": "Topi kuning dipakai Panca."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Setiap anak punya nama dan ciri diri sendiri.",
+    "Ada teman laki-laki dan ada teman perempuan.",
+    "Teman boleh berbeda. Kita tetap bermain bersama.",
+    "Merawat tubuh adalah tanda syukur kepada Tuhan.",
+    "Setiap permainan punya aturan. Kita bermain jujur."
+  ]
+}

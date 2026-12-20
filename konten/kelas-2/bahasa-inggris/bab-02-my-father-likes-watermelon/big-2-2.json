@@ -1,0 +1,841 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-2",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 2,
+    "judul": "My father likes watermelon",
+    "konsep": "menyebut buah kesukaan anggota keluarga dengan likes dan does not like",
+    "tujuan": [
+      "Pada unit 2 peserta didik mampu menyebutkan, mengungkapkan, dan menanyakan tentang buah kesukaannya dan kesukaan temannya dengan penuh percaya diri.",
+      "Students are able to say their favourite fruit.",
+      "Students are able to mention their favourite fruit.",
+      "Students are able to mention their family’s favourite fruit.",
+      "Students are able to ask their family’s favourite fruit."
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 13-22; Student's Book hlm. 13-24",
+    "catatan": "Unit 2 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "father / mother",
+      "arti": "ayah / ibu"
+    },
+    {
+      "kata": "brother / sister",
+      "arti": "saudara laki-laki / saudara perempuan"
+    },
+    {
+      "kata": "grandfather / grandmother",
+      "arti": "kakek / nenek"
+    },
+    {
+      "kata": "likes",
+      "arti": "suka, untuk orang lain: My father likes watermelon."
+    },
+    {
+      "kata": "doesn't like",
+      "arti": "tidak suka, untuk orang lain: He doesn't like grapes."
+    },
+    {
+      "kata": "Does ... like ...?",
+      "arti": "Apakah ... suka ...?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "father-like",
+      "anggapan": "Untuk ayah atau teman memakai like: My father like.",
+      "pelurusan": "Untuk satu orang lain, pakai likes. My father likes watermelon."
+    },
+    {
+      "id": "doesnt-like-artinya-suka",
+      "anggapan": "He doesn't like grapes dianggap dia suka anggur.",
+      "pelurusan": "Doesn't like artinya tidak suka."
+    },
+    {
+      "id": "does-jawab-panjang",
+      "anggapan": "Pertanyaan Does Cici like matoa? dijawab dengan nama buah.",
+      "pelurusan": "Pertanyaan Does dijawab Yes atau No."
+    }
+  ],
+  "materi": [
+    {
+      "id": "keluarga-cici",
+      "judul": "Keluarga Cici",
+      "penjelasan": [
+        "Ini keluarga Cici.",
+        "Father artinya ayah. Mother artinya ibu.",
+        "Brother artinya saudara laki-laki. Sister artinya saudara perempuan.",
+        "Grandfather artinya kakek. Grandmother artinya nenek.",
+        "Uncle artinya paman.",
+        "Cici bercerita: My father likes snakefruit."
+      ],
+      "contoh": [
+        "My father likes snakefruit.",
+        "My mother likes apple."
+      ],
+      "ideInteraksi": "Anak mengetuk anggota keluarga Cici. Kak Tata menyebut sebutannya dan buah yang dipegang.",
+      "gambar": [
+        "Cici menunjuk keluarganya: ayah, ibu, kakak laki-laki, adik perempuan, dan kakek, masing-masing memegang buah."
+      ]
+    },
+    {
+      "id": "buah-kesukaan-keluarga",
+      "judul": "Buah kesukaan keluarga Cici",
+      "penjelasan": [
+        "Lihat buah yang dipegang tiap orang.",
+        "My father likes snakefruit.",
+        "My mother likes apple.",
+        "My brother likes rambutan.",
+        "My sister likes orange.",
+        "My grandfather likes banana.",
+        "Cici likes strawberry."
+      ],
+      "contoh": [
+        "My brother likes rambutan.",
+        "Cici likes strawberry."
+      ],
+      "ideInteraksi": "Anak menyeret kartu buah ke anggota keluarga Cici, lalu kalimatnya dibacakan.",
+      "gambar": [
+        "Kotak kalimat rumpang My mother likes ... di bawah gambar keluarga Cici."
+      ]
+    },
+    {
+      "id": "tunjuk-dan-sebut",
+      "judul": "Tunjuk dan sebut",
+      "penjelasan": [
+        "Tunjuk satu gambar.",
+        "Kak Tata bertanya: Who is she? Anak menjawab: Cici.",
+        "Does Cici like strawberry? Yes.",
+        "Jadi, Cici likes strawberry.",
+        "Sekarang tunjuk gambar lain dan sebut buah kesukaannya."
+      ],
+      "contoh": [
+        "Who is she?",
+        "Cici likes strawberry."
+      ],
+      "ideInteraksi": "Anak menunjuk tokoh di layar, lalu merekam kalimat likes tentang tokoh itu.",
+      "gambar": [
+        "Lima tokoh berdiri: ayah memegang semangka, ibu, Cici, dan dua anak laki-laki memegang buah."
+      ]
+    },
+    {
+      "id": "likes-doesnt-like",
+      "judul": "Likes dan doesn't like",
+      "penjelasan": [
+        "Lihat gambarnya. Suka atau tidak suka?",
+        "He likes banana. Dia suka pisang.",
+        "He doesn't like grapes. Dia tidak suka anggur.",
+        "Lili likes rambutan.",
+        "Cici's grandfather doesn't like strawberry.",
+        "Isi titik-titik dengan likes atau doesn't like."
+      ],
+      "contoh": [
+        "He likes banana.",
+        "He doesn't like grapes."
+      ],
+      "ideInteraksi": "Dua tombol likes dan doesn't like. Anak melihat ekspresi tokoh lalu memilih tombol.",
+      "gambar": [
+        "Anak menolak anggur yang ditawarkan temannya.",
+        "Nenek menawarkan stroberi, kakek menolak."
+      ]
+    },
+    {
+      "id": "does-like-yes-no",
+      "judul": "Does Cici like matoa?",
+      "penjelasan": [
+        "Kita bisa bertanya tentang orang lain.",
+        "Does Cici like matoa? Cici memegang matoa. Yes.",
+        "Does Made like banana? Made memegang buah lain. No.",
+        "Beri centang untuk Yes. Beri silang untuk No."
+      ],
+      "contoh": [
+        "Does Cici like matoa? Yes.",
+        "Does Made like banana? No."
+      ],
+      "ideInteraksi": "Kotak Yes dan No di samping tiap tokoh. Anak mengetuk kotak untuk memberi centang atau silang.",
+      "gambar": [
+        "Cici memegang matoa; Made memegang anggur; kotak Yes dan No di sampingnya."
+      ]
+    },
+    {
+      "id": "survei-keluarga",
+      "judul": "Tanya keluargamu",
+      "penjelasan": [
+        "Di rumah, tanya keluargamu.",
+        "What fruit do you like, Mom?",
+        "Ayah menjawab: Avocado.",
+        "Tulis di tabel: Father likes avocado.",
+        "Tanya juga ibu, kakak, adik, paman, dan nenek."
+      ],
+      "contoh": [
+        "What fruit do you like, Mom?",
+        "Father likes avocado."
+      ],
+      "ideInteraksi": "Tabel survei keluarga. Anak memilih anggota keluarga dan buah, lalu kalimat laporan tersusun sendiri.",
+      "gambar": [
+        "Tabel My Family, Name, Fruit dan kotak Report."
+      ]
+    }
+  ],
+  "ideGame": "Meja makan keluarga: keranjang buah di tengah. Kak Tata berkata My grandfather likes banana, anak menyeret pisang ke piring kakek. Bila tokoh menggeleng, anak memilih tombol doesn't like.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menanyakan What fruit do you like? kepada tiap anggota keluarga, lalu mengucapkan laporannya.",
+      "belum-konsisten": "Saat makan buah bersama, tanya Does father like mango? Anak menjawab Yes atau No.",
+      "perlu-didampingi": "Tunjuk foto keluarga. Sebut father, mother, brother, sister bersama anak, lalu buah kesukaannya."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal anggota keluarga dan buah kesukaannya",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menyebut anggota keluarga",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa bahasa Inggrisnya ayah?",
+                "gambar": "Ayah Cici berkemeja.",
+                "pilihan": [
+                  {
+                    "id": "mother",
+                    "label": "mother"
+                  },
+                  {
+                    "id": "father",
+                    "label": "father"
+                  },
+                  {
+                    "id": "brother",
+                    "label": "brother"
+                  }
+                ],
+                "kunci": "father",
+                "petunjuk": "Ayah adalah laki-laki dewasa di keluarga.",
+                "alasan": "Ayah dalam bahasa Inggris adalah father."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa bahasa Inggrisnya nenek?",
+                "gambar": "Nenek berkacamata tersenyum.",
+                "pilihan": [
+                  {
+                    "id": "grandmother",
+                    "label": "grandmother"
+                  },
+                  {
+                    "id": "grandfather",
+                    "label": "grandfather"
+                  },
+                  {
+                    "id": "sister",
+                    "label": "sister"
+                  }
+                ],
+                "kunci": "grandmother",
+                "petunjuk": "Nenek adalah ibu dari ayah atau ibu.",
+                "alasan": "Nenek dalam bahasa Inggris adalah grandmother."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa bahasa Inggrisnya paman?",
+                "gambar": "Paman melambai.",
+                "pilihan": [
+                  {
+                    "id": "father",
+                    "label": "father"
+                  },
+                  {
+                    "id": "brother",
+                    "label": "brother"
+                  },
+                  {
+                    "id": "uncle",
+                    "label": "uncle"
+                  }
+                ],
+                "kunci": "uncle",
+                "petunjuk": "Kata ini ada di My new words.",
+                "alasan": "Paman dalam bahasa Inggris adalah uncle."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Melengkapi kalimat keluarga Cici",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Ibu Cici memegang apel. My mother likes ___.",
+                "gambar": "Ibu Cici memegang apel.",
+                "pilihan": [
+                  {
+                    "id": "banana",
+                    "label": "banana"
+                  },
+                  {
+                    "id": "apple",
+                    "label": "apple"
+                  },
+                  {
+                    "id": "orange",
+                    "label": "orange"
+                  }
+                ],
+                "kunci": "apple",
+                "petunjuk": "Lihat buah di tangan ibu.",
+                "alasan": "Ibu memegang apel. My mother likes apple."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kakak Cici makan rambutan. My brother likes ___.",
+                "gambar": "Kakak laki-laki Cici makan rambutan.",
+                "pilihan": [
+                  {
+                    "id": "rambutan",
+                    "label": "rambutan"
+                  },
+                  {
+                    "id": "snakefruit",
+                    "label": "snakefruit"
+                  },
+                  {
+                    "id": "durian",
+                    "label": "durian"
+                  }
+                ],
+                "kunci": "rambutan",
+                "petunjuk": "Lihat buah yang dimakan kakak.",
+                "alasan": "Kakak makan rambutan. My brother likes rambutan."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Kakek Cici memegang pisang. My grandfather likes ___.",
+                "gambar": "Kakek Cici memegang pisang.",
+                "pilihan": [
+                  {
+                    "id": "grapes",
+                    "label": "grapes"
+                  },
+                  {
+                    "id": "apple",
+                    "label": "apple"
+                  },
+                  {
+                    "id": "banana",
+                    "label": "banana"
+                  }
+                ],
+                "kunci": "banana",
+                "petunjuk": "Lihat buah di tangan kakek.",
+                "alasan": "Kakek memegang pisang. My grandfather likes banana."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pasangkan keluarga dan buah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan anggota keluarga Cici dengan buahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "father",
+                    "kanan": "Salak",
+                    "gambarKanan": "Dua buah salak"
+                  },
+                  {
+                    "kiri": "sister",
+                    "kanan": "Jeruk",
+                    "gambarKanan": "Jeruk oranye"
+                  },
+                  {
+                    "kiri": "Cici",
+                    "kanan": "Stroberi",
+                    "gambarKanan": "Dua stroberi merah"
+                  }
+                ],
+                "petunjuk": "Ingat kalimat My father likes snakefruit.",
+                "alasan": "Father likes snakefruit. Sister likes orange. Cici likes strawberry."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan anggota keluarga Cici dengan buahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "mother",
+                    "kanan": "Apel",
+                    "gambarKanan": "Apel merah"
+                  },
+                  {
+                    "kiri": "brother",
+                    "kanan": "Rambutan",
+                    "gambarKanan": "Rambutan merah"
+                  },
+                  {
+                    "kiri": "grandfather",
+                    "kanan": "Pisang",
+                    "gambarKanan": "Sesisir pisang"
+                  }
+                ],
+                "petunjuk": "Ingat buah yang dipegang tiap orang.",
+                "alasan": "Mother likes apple. Brother likes rambutan. Grandfather likes banana."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan anggota keluarga Cici dengan buahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "father",
+                    "kanan": "Salak",
+                    "gambarKanan": "Dua buah salak"
+                  },
+                  {
+                    "kiri": "mother",
+                    "kanan": "Apel",
+                    "gambarKanan": "Apel merah"
+                  },
+                  {
+                    "kiri": "Cici",
+                    "kanan": "Stroberi",
+                    "gambarKanan": "Dua stroberi merah"
+                  }
+                ],
+                "petunjuk": "Ingat kalimat tiap anggota keluarga.",
+                "alasan": "Father likes snakefruit. Mother likes apple. Cici likes strawberry."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Membedakan likes dan doesn't like",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Memilih likes atau doesn't like",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Lili tersenyum memegang rambutan. Lili ___ rambutan.",
+                "gambar": "Lili tersenyum memegang rambutan.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "doesnt-like",
+                    "label": "doesn't like"
+                  }
+                ],
+                "kunci": "likes",
+                "petunjuk": "Lili tersenyum.",
+                "alasan": "Lili suka rambutan. Jadi, Lili likes rambutan."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kakek menolak stroberi dari nenek. Cici's grandfather ___ strawberry.",
+                "gambar": "Nenek menawarkan stroberi, kakek mengangkat tangan menolak.",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "doesnt-like",
+                    "label": "doesn't like"
+                  }
+                ],
+                "kunci": "doesnt-like",
+                "petunjuk": "Kakek menolak.",
+                "alasan": "Kakek tidak suka stroberi. Jadi, doesn't like strawberry."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Ibu Neneng makan pir dengan senang. Ibu Neneng ___ pear.",
+                "gambar": "Ibu Neneng duduk di meja memotong buah pir.",
+                "pilihan": [
+                  {
+                    "id": "doesnt-like",
+                    "label": "doesn't like"
+                  },
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  }
+                ],
+                "kunci": "likes",
+                "petunjuk": "Ibu Neneng senang.",
+                "alasan": "Ibu Neneng suka pir. Jadi, Ibu Neneng likes pear."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Memilih kalimat untuk gambar",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Joshua menolak anggur dari temannya. Kalimat mana yang tepat?",
+                "gambar": "Joshua menolak anggur yang ditawarkan temannya.",
+                "pilihan": [
+                  {
+                    "id": "he-likes-grapes",
+                    "label": "He likes grapes."
+                  },
+                  {
+                    "id": "he-doesnt-like-grapes",
+                    "label": "He doesn't like grapes."
+                  },
+                  {
+                    "id": "i-like-grapes",
+                    "label": "I like grapes."
+                  }
+                ],
+                "kunci": "he-doesnt-like-grapes",
+                "petunjuk": "Joshua menolak.",
+                "alasan": "Joshua tidak suka anggur. He doesn't like grapes."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Bapak itu senang membawa pisang. Kalimat mana yang tepat?",
+                "gambar": "Pak Abdullah membawa piring berisi pisang.",
+                "pilihan": [
+                  {
+                    "id": "he-likes-banana",
+                    "label": "He likes banana."
+                  },
+                  {
+                    "id": "he-doesnt-like-banana",
+                    "label": "He doesn't like banana."
+                  },
+                  {
+                    "id": "do-you-like-banana",
+                    "label": "Do you like banana?"
+                  }
+                ],
+                "kunci": "he-likes-banana",
+                "petunjuk": "Bapak itu senang.",
+                "alasan": "Bapak itu suka pisang. He likes banana."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Ayah Joshua membawa durian dan tersenyum. Kalimat mana yang tepat?",
+                "gambar": "Ayah Joshua menenteng durian sambil tersenyum.",
+                "pilihan": [
+                  {
+                    "id": "joshuas-father-doesnt-like-durian",
+                    "label": "Joshua's father doesn't like durian."
+                  },
+                  {
+                    "id": "joshua-doesnt-like-durian",
+                    "label": "Joshua doesn't like durian."
+                  },
+                  {
+                    "id": "joshuas-father-likes-durian",
+                    "label": "Joshua's father likes durian."
+                  }
+                ],
+                "kunci": "joshuas-father-likes-durian",
+                "petunjuk": "Yang membawa durian adalah ayah Joshua.",
+                "alasan": "Ayah Joshua suka durian. Joshua's father likes durian."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Memahami arti kalimat",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti My father doesn't like banana?",
+                "pilihan": [
+                  {
+                    "id": "ayahku-suka-pisang",
+                    "label": "Ayahku suka pisang."
+                  },
+                  {
+                    "id": "ayahku-tidak-suka-pisang",
+                    "label": "Ayahku tidak suka pisang."
+                  },
+                  {
+                    "id": "ayahku-membeli-pisang",
+                    "label": "Ayahku membeli pisang."
+                  }
+                ],
+                "kunci": "ayahku-tidak-suka-pisang",
+                "petunjuk": "Doesn't like artinya tidak suka.",
+                "alasan": "My father doesn't like banana artinya ayahku tidak suka pisang."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti My mother likes strawberry?",
+                "pilihan": [
+                  {
+                    "id": "ibuku-suka-stroberi",
+                    "label": "Ibuku suka stroberi."
+                  },
+                  {
+                    "id": "ibuku-tidak-suka-stroberi",
+                    "label": "Ibuku tidak suka stroberi."
+                  },
+                  {
+                    "id": "kakakku-suka-stroberi",
+                    "label": "Kakakku suka stroberi."
+                  }
+                ],
+                "kunci": "ibuku-suka-stroberi",
+                "petunjuk": "Mother artinya ibu.",
+                "alasan": "My mother likes strawberry artinya ibuku suka stroberi."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa arti Ujang likes mango?",
+                "pilihan": [
+                  {
+                    "id": "ujang-tidak-suka-mangga",
+                    "label": "Ujang tidak suka mangga."
+                  },
+                  {
+                    "id": "ujang-suka-manggis",
+                    "label": "Ujang suka manggis."
+                  },
+                  {
+                    "id": "ujang-suka-mangga",
+                    "label": "Ujang suka mangga."
+                  }
+                ],
+                "kunci": "ujang-suka-mangga",
+                "petunjuk": "Mango artinya mangga.",
+                "alasan": "Ujang likes mango artinya Ujang suka mangga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Bertanya dan menjawab Does ... like ...?",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menjawab Yes atau No",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Made memegang anggur. Does Made like grapes?",
+                "gambar": "Made tersenyum memegang anggur.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Lihat buah di tangan Made.",
+                "alasan": "Made memegang anggur. Jawabnya Yes."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Aisyah memegang apel. Does Aisyah like matoa?",
+                "gambar": "Aisyah memegang apel.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Apakah Aisyah memegang matoa?",
+                "alasan": "Aisyah memegang apel, bukan matoa. Jawabnya No."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Cici memegang matoa. Does Cici like matoa?",
+                "gambar": "Cici memegang matoa.",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Lihat buah di tangan Cici.",
+                "alasan": "Cici memegang matoa. Jawabnya Yes."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun pertanyaan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Does",
+                  "Cici",
+                  "like",
+                  "matoa?"
+                ],
+                "petunjuk": "Mulai dengan Does.",
+                "alasan": "Kalimatnya: Does Cici like matoa?"
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "Does",
+                  "she",
+                  "like",
+                  "durian?"
+                ],
+                "petunjuk": "Mulai dengan Does.",
+                "alasan": "Kalimatnya: Does she like durian?"
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "fruit",
+                  "do",
+                  "you",
+                  "like,",
+                  "Mom?"
+                ],
+                "petunjuk": "Mulai dengan What.",
+                "alasan": "Kalimatnya: What fruit do you like, Mom?"
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menulis laporan survei keluarga",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Ayah menjawab: Avocado. Apa laporannya?",
+                "gambar": "Ayah memegang alpukat.",
+                "pilihan": [
+                  {
+                    "id": "father-likes-avocado",
+                    "label": "Father likes avocado."
+                  },
+                  {
+                    "id": "mother-likes-avocado",
+                    "label": "Mother likes avocado."
+                  },
+                  {
+                    "id": "father-likes-apple",
+                    "label": "Father likes apple."
+                  }
+                ],
+                "kunci": "father-likes-avocado",
+                "petunjuk": "Yang menjawab adalah ayah.",
+                "alasan": "Ayah suka alpukat. Laporannya: Father likes avocado."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Ibu menjawab: Mango. Apa laporannya?",
+                "gambar": "Ibu memegang mangga.",
+                "pilihan": [
+                  {
+                    "id": "mother-likes-melon",
+                    "label": "Mother likes melon."
+                  },
+                  {
+                    "id": "sister-likes-mango",
+                    "label": "Sister likes mango."
+                  },
+                  {
+                    "id": "mother-likes-mango",
+                    "label": "Mother likes mango."
+                  }
+                ],
+                "kunci": "mother-likes-mango",
+                "petunjuk": "Yang menjawab adalah ibu.",
+                "alasan": "Ibu suka mangga. Laporannya: Mother likes mango."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Paman menjawab: Durian. Apa laporannya?",
+                "gambar": "Paman memegang durian.",
+                "pilihan": [
+                  {
+                    "id": "uncle-likes-grapes",
+                    "label": "Uncle likes grapes."
+                  },
+                  {
+                    "id": "uncle-likes-durian",
+                    "label": "Uncle likes durian."
+                  },
+                  {
+                    "id": "brother-likes-durian",
+                    "label": "Brother likes durian."
+                  }
+                ],
+                "kunci": "uncle-likes-durian",
+                "petunjuk": "Yang menjawab adalah paman.",
+                "alasan": "Paman suka durian. Laporannya: Uncle likes durian."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Anggota keluarga: father, mother, brother, sister, grandfather, grandmother, uncle.",
+    "Untuk orang lain, kita bilang likes. My father likes watermelon.",
+    "Kalau tidak suka, kita bilang doesn't like.",
+    "Does Cici like matoa? dijawab Yes atau No."
+  ]
+}

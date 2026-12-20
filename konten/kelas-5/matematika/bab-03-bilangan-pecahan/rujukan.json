@@ -1,0 +1,570 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-5-3",
+  "fase": "C",
+  "elemen": [
+    "Bilangan"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-4-2",
+    "mtk-5-2"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas V",
+      "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+      "tahun": 2022,
+      "isbn": "978-602-427-899-1",
+      "file": "sumber/kelas-5/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas V",
+      "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+      "tahun": 2022,
+      "isbn": "978-602-427-916-5",
+      "file": "sumber/kelas-5/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir kelas V, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 1.000.000. Mereka dapat membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, serta melakukan komposisi dan dekomposisi bilangan tersebut. Mereka juga dapat menyelesaikan masalah yang berkaitan dengan uang. Mereka dapat melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 100.000. Mereka juga dapat menyelesaikan masalah yang berkaitan dengan KPK dan FPB. Peserta didik dapat membandingkan dan mengurutkan berbagai pecahan termasuk pecahan campuran serta melakukan operasi penjumlahan dan pengurangan bilangan pecahan dengan bilangan asli.",
+      "elemen": "Bilangan",
+      "halaman": {
+        "bukuGuru": [
+          "4"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir Fase C, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 1.000.000. Mereka dapat membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, melakukan komposisi dan dekomposisi bilangan tersebut. Mereka juga dapat menyelesaikan masalah yang berkaitan dengan uang. Mereka dapat melakukan operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah sampai 100.000. Mereka juga dapat menyelesaikan masalah yang berkaitan dengan KPK dan FPB. Peserta didik dapat membandingkan dan mengurutkan berbagai pecahan, termasuk pecahan campuran, melakukan operasi penjumlahan dan pengurangan pecahan, serta melakukan operasi perkalian dan pembagian pecahan dengan bilangan asli. Mereka dapat mengubah pecahan menjadi desimal serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma).",
+      "elemen": "Bilangan (Capaian Pembelajaran Per Elemen pada Fase C)",
+      "halaman": {
+        "bukuGuru": [
+          "3"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "mengurutkan bilangan pecahan,",
+      "halaman": {
+        "bukuGuru": [
+          "97"
+        ]
+      }
+    },
+    {
+      "teks": "membandingkan bilangan pecahan,",
+      "halaman": {
+        "bukuGuru": [
+          "97"
+        ]
+      }
+    },
+    {
+      "teks": "menentukan penjumlahan bilangan pecahan, dan",
+      "halaman": {
+        "bukuGuru": [
+          "97"
+        ]
+      }
+    },
+    {
+      "teks": "menentukan pengurangan bilangan pecahan.",
+      "halaman": {
+        "bukuGuru": [
+          "97"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Membandingkan dan Mengurutkan Pecahan",
+      "pembagian": "buku",
+      "materiId": [
+        "bentuk-pecahan",
+        "membandingkan-pecahan",
+        "mengurutkan-pecahan"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "102-105"
+        ],
+        "bukuSiswa": [
+          "66-75"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Penjumlahan Bilangan Pecahan",
+      "pembagian": "buku",
+      "materiId": [
+        "jumlah-penyebut-sama",
+        "jumlah-campuran",
+        "jumlah-penyebut-beda"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "105-107"
+        ],
+        "bukuSiswa": [
+          "76-90"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Pengurangan Bilangan Pecahan",
+      "pembagian": "buku",
+      "materiId": [
+        "kurang-penyebut-sama",
+        "kurang-penyebut-beda"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "107-110"
+        ],
+        "bukuSiswa": [
+          "91-101"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "75"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1b."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "75"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1d."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "75"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1c (dihitung penyusun dari gambar)."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "72"
+        ]
+      },
+      "catatan": "Eksplorasi 3.1B langkah mengubah bentuk."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "72"
+        ]
+      },
+      "catatan": "Eksplorasi 3.1B."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "96"
+        ]
+      },
+      "catatan": "Eksplorasi 3.3C cara Lukas."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "71",
+          "74"
+        ]
+      },
+      "catatan": "Eksplorasi 3.1B."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "104"
+        ],
+        "bukuSiswa": [
+          "75"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (kunci BG hlm. 104)."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "71",
+          "72"
+        ]
+      },
+      "catatan": "Usulan penyusun dari cara garis bilangan BS hlm. 71-72."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 8 (pernyataan 4/7 + 2/7 = 6/7, kunci BG hlm. 110: Benar)."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "101"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1a (hasil 4/4 = 1, dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "103"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 1 (Sleman 2/5 dan Kulonprogo 1/5)."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "76",
+          "78"
+        ]
+      },
+      "catatan": "Eksplorasi 3.2A martabak."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "78",
+          "80"
+        ]
+      },
+      "catatan": "Eksplorasi 3.2B penghapus."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "77",
+          "78"
+        ]
+      },
+      "catatan": "Dari Eksplorasi 3.2A: Ayo bantu Nisa mengarsir."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "80"
+        ]
+      },
+      "catatan": "Dari Eksplorasi 3.2B: Coba arsirlah model kegiatan."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "80",
+          "82"
+        ]
+      },
+      "catatan": "Eksplorasi 3.2C (cara Komang)."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 9 (kunci BG hlm. 110: Benar)."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "87",
+          "88"
+        ]
+      },
+      "catatan": "Contoh cara Yohana BS hlm. 87-88."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "101"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1c (dihitung penyusun)."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "103"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2 (suku Batak dan Jawa; dihitung penyusun)."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 7 (kunci BG hlm. 110: Salah)."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 8 (kunci BG hlm. 110: Benar)."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "91",
+          "93"
+        ]
+      },
+      "catatan": "Eksplorasi 3.3A."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "101"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1b."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4 (dihitung penyusun)."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "98",
+          "99"
+        ]
+      },
+      "catatan": "Pengurangan berpenyebut berbeda, masalah Yohana."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "101"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1d."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "103"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3 (Nusa Tenggara Timur; dihitung penyusun)."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "96",
+          "97"
+        ]
+      },
+      "catatan": "Eksplorasi 3.3C (BS menanyakan 'berapa meter', angkanya dalam km; app memakai km)."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 6 (kunci BG hlm. 110: Salah)."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "110"
+        ],
+        "bukuSiswa": [
+          "104"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 10 (kunci BG hlm. 110: Salah)."
+    }
+  ],
+  "alatBantu": [
+    "alat-batang-pecahan",
+    "alat-garis-bilangan-pecahan"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-C dari buku; A dan B dipecah 3 bagian, C 2 bagian. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 3.1-3.3."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; subbab B dua putaran (penyebut sama memakai jenis pecahan, lalu campuran dan penyebut beda). Asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari Panduan Remedial dan Pengayaan serta Interaksi dengan Orang Tua (BG hlm. 110-111)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi bab. kesalahanUmum penyebut-tanpa-pembilang dan campuran-bulat-lupa dari Miskonsepsi BG hlm. 104, 107, 109; penyebut-dijumlah dari contoh Standar Clevora; penyebut-besar-lebih-besar usulan penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-4-2 (pecahan kelas 4) dan mtk-5-2 disimpulkan dari Mengingat Kembali BS hlm. 66 dan Gambaran Umum BG hlm. 99.",
+    "TP di BG hlm. 97 bernomor 1.1-1.4 (seharusnya 3.1-3.4). Isi TP ditulis persis.",
+    "Kunci Ayo Berlatih subbab A (BG hlm. 104) dan Uji Kompetensi no. 1-4 (BG hlm. 110) berupa gambar pecahan yang tidak terbaca di teks PDF; jawaban dihitung penyusun dan dicocokkan dengan gambar halaman. Uji Kompetensi no. 5-10 Benar/Salah sesuai kunci BG.",
+    "Eksplorasi 3.3C (BS hlm. 96) menanyakan 'Berapa meter lagi', padahal jaraknya dalam km. App memakai km.",
+    "Eksplorasi 3.2A (BS hlm. 76) menulis 'Nia' untuk Nisa, dan kotak Masalah Lukas berisi soal wingko yang pecahannya tidak tertulis lengkap. App memakai cerita martabak.",
+    "Eksplorasi 3.2E jarak rumah (1 1/2 + 2 1/4 + 1/200 km) dan 3.3B apel Asep tidak dipakai di soal app karena pertanyaannya kurang jelas di buku.",
+    "Slot p2-a sampai p2-c memakai jenis soal pecahan (penjumlahan berpenyebut sama) yang sudah ada di app; kunci dihitung kode. Jenis pecahan belum punya bentuk pengurangan, jadi pengurangan memakai soal pilihan.",
+    "Label pilihan memakai garis miring (3/4). Tim app perlu menampilkannya sebagai pecahan bersusun."
+  ]
+}

@@ -1,0 +1,965 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-1-3",
+    "kelas": 1,
+    "mapel": "musik",
+    "nomor": 3,
+    "judul": "Dengarkan dan Bunyikan",
+    "konsep": "bunyi nonmusikal dan musikal, alat musik melodis dan ritmis, nada dan tangga nada, serta menirukan melodi",
+    "tujuan": [
+      "Peserta didik mengidentifikasi warna bunyi dan nada.",
+      "Peserta didik mengimitasi bunyi-bunyi bernada dan susunan nada-nadanya."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas I (Edisi Revisi) hlm. 100-138 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, LKPD hlm. 134-137, kunci hlm. 175-177). Subbab A-D = Kegiatan Pembelajaran 1-4 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "bunyi nonmusikal",
+      "arti": "Bunyi dari benda di sekitar, bukan dari alat musik."
+    },
+    {
+      "kata": "bunyi musikal",
+      "arti": "Bunyi dari alat musik."
+    },
+    {
+      "kata": "alat musik melodis",
+      "arti": "Alat musik yang bisa memainkan melodi lagu."
+    },
+    {
+      "kata": "alat musik ritmis",
+      "arti": "Alat musik yang tidak memainkan melodi. Disebut juga nonmelodis."
+    },
+    {
+      "kata": "nada",
+      "arti": "Bunyi musik yang punya tinggi dan rendah."
+    },
+    {
+      "kata": "tangga nada",
+      "arti": "Urutan nada do, re, mi, fa, sol, la, si, do."
+    },
+    {
+      "kata": "melodi",
+      "arti": "Rangkaian nada yang disusun menjadi lagu."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "semua-bunyi-musikal",
+      "anggapan": "Semua suara yang kita dengar adalah bunyi musikal.",
+      "pelurusan": "Bunyi alat musik adalah bunyi musikal. Bunyi benda sekitar adalah bunyi nonmusikal."
+    },
+    {
+      "id": "nonmusikal-tak-penting",
+      "anggapan": "Bunyi nonmusikal tidak penting dalam musik.",
+      "pelurusan": "Bunyi benda sekitar bisa dipakai untuk membuat musik sederhana."
+    },
+    {
+      "id": "alat-bunyi-sama",
+      "anggapan": "Semua alat musik bunyinya sama.",
+      "pelurusan": "Tiap alat musik punya bunyi yang khas."
+    },
+    {
+      "id": "musik-orang-dewasa",
+      "anggapan": "Hanya orang dewasa yang bisa memainkan alat musik.",
+      "pelurusan": "Anak-anak juga bisa memainkan alat musik, bahkan membuatnya sendiri."
+    },
+    {
+      "id": "nada-sama-tinggi",
+      "anggapan": "Semua nada sama tingginya.",
+      "pelurusan": "Nada ada yang tinggi dan ada yang rendah. Dengarkan do, lalu re."
+    },
+    {
+      "id": "semua-suara-nada",
+      "anggapan": "Semua suara adalah nada.",
+      "pelurusan": "Nada adalah bunyi musik yang punya tinggi rendah tertentu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bunyi-sekitar",
+      "judul": "Bunyi di sekitar kita",
+      "penjelasan": [
+        "Dengan telinga, kita mendengar banyak bunyi.",
+        "Burung berkicau dan ayam jantan berkokok.",
+        "Kucing mengeong dan guntur menggelegar.",
+        "Bunyi membantu kita mengetahui sesuatu.",
+        "Bunyi juga bisa menjadi tanda bahaya.",
+        "Contohnya alarm kebakaran dan sirene pemadam kebakaran.",
+        "Bunyi bisa membuat kita senang atau sedih."
+      ],
+      "contoh": [
+        "Alarm pintu kereta api perlu kita perhatikan.",
+        "Bunyi pesawat terbang di langit."
+      ],
+      "ideInteraksi": "Anak hening sejenak bersama Kak Tata, lalu mengetuk gambar burung, ayam, kucing, guntur, atau pesawat untuk mendengar bunyinya dan menirukannya.",
+      "gambar": [
+        "Pemandangan rumah dengan burung berkicau dan ayam jantan; guntur dan pesawat di langit.",
+        "Alarm kebakaran dan mobil pemadam kebakaran membunyikan sirene."
+      ]
+    },
+    {
+      "id": "bunyi-nonmusikal",
+      "judul": "Bunyi dari benda di sekitar",
+      "penjelasan": [
+        "Benda di sekitar kita bisa dibunyikan.",
+        "Batu kecil bisa diketuk.",
+        "Botol berisi pasir bisa dikocok.",
+        "Daun kering dan sapu lidi juga berbunyi.",
+        "Meja, kursi, sendok, dan pulpen bisa dibunyikan.",
+        "Bunyi seperti ini disebut bunyi nonmusikal.",
+        "Bunyi sekitar bisa dipakai membuat musik sederhana."
+      ],
+      "contoh": [
+        "Mengetuk meja dengan pulpen.",
+        "Mengocok botol berisi pasir."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di gambar ruang kelas (meja, kursi, papan, jam) untuk mendengar bunyinya, lalu mengocok botol pasir dan meremas daun kering di layar.",
+      "gambar": [
+        "Batu kali kecil, botol berisi pasir, daun kering, sapu lidi.",
+        "Ruang kelas dengan meja, kursi, papan tulis, dan jam dinding."
+      ]
+    },
+    {
+      "id": "alat-melodis",
+      "judul": "Alat musik melodis",
+      "penjelasan": [
+        "Alat musik juga menghasilkan bunyi.",
+        "Bunyi alat musik disebut bunyi musikal.",
+        "Ada alat musik yang bisa memainkan melodi lagu.",
+        "Alat musik ini disebut alat musik melodis.",
+        "Contohnya angklung, pianika, dan rekorder.",
+        "Gitar dan trompet juga alat musik melodis.",
+        "Tiap alat musik punya bunyi yang khas."
+      ],
+      "contoh": [
+        "Angklung dari bambu.",
+        "Pianika ditiup sambil menekan tuts."
+      ],
+      "ideInteraksi": "Anak mengetuk kartu alat musik untuk mendengar bunyinya, lalu menirukan bunyi itu dengan mulut bersama Kak Tata.",
+      "gambar": [
+        "Kartu alat musik melodis: angklung, pianika, rekorder, gitar, trompet."
+      ]
+    },
+    {
+      "id": "alat-ritmis",
+      "judul": "Alat musik ritmis",
+      "penjelasan": [
+        "Ada alat musik yang tidak memainkan melodi.",
+        "Alat musik ini disebut alat musik ritmis.",
+        "Nama lainnya alat musik nonmelodis.",
+        "Contohnya kendang, gong, simbal, dan drum.",
+        "Alat musik ada di seluruh Nusantara.",
+        "Anak-anak juga bisa memainkan alat musik."
+      ],
+      "contoh": [
+        "Kendang dimainkan dengan tangan.",
+        "Gong berbunyi gung."
+      ],
+      "ideInteraksi": "Anak memilah kartu alat musik ke dua kotak: melodis dan ritmis. Tiap kartu berbunyi saat diketuk.",
+      "gambar": [
+        "Kartu alat musik ritmis: kendang, gong, simbal, drum.",
+        "Kumpulan alat musik dari berbagai daerah Nusantara."
+      ]
+    },
+    {
+      "id": "nada",
+      "judul": "Nada dan tangga nada",
+      "penjelasan": [
+        "Bunyi musik yang punya tinggi rendah disebut nada.",
+        "Tidak semua bunyi adalah nada.",
+        "Urutan nadanya do, re, mi, fa, sol, la, si, do.",
+        "Urutan ini disebut tangga nada.",
+        "Makin ke atas, nadanya makin tinggi.",
+        "Ayo nyanyikan nadanya satu per satu!"
+      ],
+      "contoh": [
+        "Do lalu re: nadanya naik.",
+        "Re lalu do: nadanya turun."
+      ],
+      "ideInteraksi": "Lompat kotak nada: tokoh melompat dari kotak do ke kotak do tinggi. Tiap kotak menyala dan berbunyi; anak ikut menyanyikan nadanya.",
+      "gambar": [
+        "Tangga nada do sampai do tinggi, makin ke kanan makin tinggi.",
+        "Anak-anak bermain lompat kotak nada di halaman sekolah."
+      ]
+    },
+    {
+      "id": "laras-nusantara",
+      "judul": "Nada dalam musik Nusantara",
+      "penjelasan": [
+        "Musik Nusantara punya susunan nada sendiri.",
+        "Ada laras pelog dan laras slendro.",
+        "Lagu Gundhul Pacul dari Jawa Tengah berlaras pelog.",
+        "Lagu Cingcangkeling dari Jawa Barat berlaras slendro.",
+        "Nada slendro dibaca ji, ro, lu, mo, nem."
+      ],
+      "ideInteraksi": "Anak mendengar Gundhul Pacul dan Cingcangkeling bergantian, lalu menyanyikan ji, ro, lu, mo, nem bersama Kak Tata.",
+      "gambar": [
+        "Gambar nada pentatonik pelog dan slendro."
+      ]
+    },
+    {
+      "id": "melodi",
+      "judul": "Bermain melodi",
+      "penjelasan": [
+        "Nada-nada yang disusun membentuk melodi.",
+        "Melodi lagu membantu kita mengingat kata-kata.",
+        "Tiap gambar buah adalah satu nada.",
+        "Guru menyanyikan melodi, lalu kita menirukan.",
+        "Ayo tirukan melodi lagu Garuda Pancasila!",
+        "Bisakah kamu menebak judul lagu dari melodinya?"
+      ],
+      "contoh": [
+        "Menebak judul lagu dari potongan melodinya."
+      ],
+      "ideInteraksi": "Tebak Melodi: Kak Tata memainkan potongan melodi lagu yang sudah dikenal sambil buah nadanya melompat. Anak memilih papan judul lagu yang tepat.",
+      "gambar": [
+        "Gambar nada buah berjajar membentuk potongan melodi.",
+        "Papan kertas bertuliskan judul lagu."
+      ]
+    }
+  ],
+  "ideGame": "Lompat Kotak Nada: tokoh melompati kotak do sampai do tinggi. Anak mendengar dua nada, lalu menggerakkan tokoh naik atau turun sesuai arah nadanya.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat alat musik sederhana dari barang bekas, lalu memainkannya.",
+      "belum-konsisten": "Ajak anak mencari bunyi di rumah, lalu menirukan bunyinya bersama.",
+      "perlu-didampingi": "Nyanyikan do, re, mi pelan-pelan bersama anak sambil menaikkan tangan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Bunyi di sekitar dan bunyi nonmusikal",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Benda yang bisa dibunyikan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana benda yang bisa kita bunyikan?",
+                "pilihan": [
+                  {
+                    "id": "awan",
+                    "label": "Awan",
+                    "gambar": "Awan putih di langit"
+                  },
+                  {
+                    "id": "sendok",
+                    "label": "Sendok",
+                    "gambar": "Sendok makan"
+                  },
+                  {
+                    "id": "matahari",
+                    "label": "Matahari",
+                    "gambar": "Matahari bersinar"
+                  }
+                ],
+                "kunci": "sendok",
+                "petunjuk": "Benda mana yang bisa kamu pegang dan ketuk?",
+                "alasan": "Sendok bisa diketuk sehingga berbunyi."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana benda yang bisa kita bunyikan?",
+                "pilihan": [
+                  {
+                    "id": "kursi",
+                    "label": "Kursi",
+                    "gambar": "Kursi kayu"
+                  },
+                  {
+                    "id": "mata",
+                    "label": "Mata",
+                    "gambar": "Sebuah mata"
+                  },
+                  {
+                    "id": "pohon",
+                    "label": "Pohon",
+                    "gambar": "Pohon rindang"
+                  }
+                ],
+                "kunci": "kursi",
+                "petunjuk": "Benda mana yang ada di kelas dan bisa diketuk?",
+                "alasan": "Kursi bisa diketuk sehingga berbunyi."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana benda yang bisa kita bunyikan?",
+                "pilihan": [
+                  {
+                    "id": "mata",
+                    "label": "Mata",
+                    "gambar": "Sebuah mata"
+                  },
+                  {
+                    "id": "awan",
+                    "label": "Awan",
+                    "gambar": "Awan putih di langit"
+                  },
+                  {
+                    "id": "pulpen",
+                    "label": "Pulpen",
+                    "gambar": "Pulpen biru"
+                  }
+                ],
+                "kunci": "pulpen",
+                "petunjuk": "Benda mana yang bisa kamu pegang dan ketuk?",
+                "alasan": "Pulpen bisa diketukkan ke meja sehingga berbunyi."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bunyi tanda bahaya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bunyi apa tanda ada kebakaran?",
+                "pilihan": [
+                  {
+                    "id": "burung",
+                    "label": "Kicau burung"
+                  },
+                  {
+                    "id": "alarm",
+                    "label": "Alarm kebakaran"
+                  },
+                  {
+                    "id": "kucing",
+                    "label": "Kucing mengeong"
+                  }
+                ],
+                "kunci": "alarm",
+                "petunjuk": "Pilih bunyi yang dibuat untuk memberi tanda.",
+                "alasan": "Alarm kebakaran berbunyi sebagai tanda bahaya."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mobil pemadam kebakaran membunyikan apa?",
+                "pilihan": [
+                  {
+                    "id": "sirene",
+                    "label": "Sirene"
+                  },
+                  {
+                    "id": "bel",
+                    "label": "Bel sepeda"
+                  },
+                  {
+                    "id": "ayam",
+                    "label": "Kokok ayam"
+                  }
+                ],
+                "kunci": "sirene",
+                "petunjuk": "Bunyinya keras supaya jalan diberi tempat.",
+                "alasan": "Mobil pemadam kebakaran membunyikan sirene."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bunyi hewan dan alam",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kucing berbunyi apa?",
+                "gambar": "Seekor kucing.",
+                "pilihan": [
+                  {
+                    "id": "berkokok",
+                    "label": "Berkokok"
+                  },
+                  {
+                    "id": "berkicau",
+                    "label": "Berkicau"
+                  },
+                  {
+                    "id": "mengeong",
+                    "label": "Mengeong"
+                  }
+                ],
+                "kunci": "mengeong",
+                "petunjuk": "Tirukan bunyi kucing: meong.",
+                "alasan": "Kucing mengeong."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Ayam jantan berbunyi apa?",
+                "gambar": "Ayam jantan.",
+                "pilihan": [
+                  {
+                    "id": "berkokok",
+                    "label": "Berkokok"
+                  },
+                  {
+                    "id": "mengeong",
+                    "label": "Mengeong"
+                  },
+                  {
+                    "id": "menggelegar",
+                    "label": "Menggelegar"
+                  }
+                ],
+                "kunci": "berkokok",
+                "petunjuk": "Tirukan bunyi ayam di pagi hari.",
+                "alasan": "Ayam jantan berkokok."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Guntur berbunyi apa?",
+                "gambar": "Langit gelap dengan kilat.",
+                "pilihan": [
+                  {
+                    "id": "berkicau",
+                    "label": "Berkicau"
+                  },
+                  {
+                    "id": "menggelegar",
+                    "label": "Menggelegar"
+                  },
+                  {
+                    "id": "mengeong",
+                    "label": "Mengeong"
+                  }
+                ],
+                "kunci": "menggelegar",
+                "petunjuk": "Bunyi guntur sangat keras.",
+                "alasan": "Guntur menggelegar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Bunyi musikal: alat musik melodis dan ritmis",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pilih alat musik melodis",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "gong",
+                    "label": "Gong",
+                    "gambar": "Gong tergantung"
+                  },
+                  {
+                    "id": "angklung",
+                    "label": "Angklung",
+                    "gambar": "Angklung bambu"
+                  },
+                  {
+                    "id": "simbal",
+                    "label": "Simbal",
+                    "gambar": "Sepasang simbal"
+                  }
+                ],
+                "kunci": "angklung",
+                "petunjuk": "Alat musik mana yang bisa memainkan melodi lagu?",
+                "alasan": "Angklung bisa memainkan melodi, jadi alat musik melodis."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "pianika",
+                    "label": "Pianika",
+                    "gambar": "Pianika dengan selang tiup"
+                  },
+                  {
+                    "id": "kendang",
+                    "label": "Kendang",
+                    "gambar": "Kendang"
+                  },
+                  {
+                    "id": "drum",
+                    "label": "Drum",
+                    "gambar": "Satu set drum"
+                  }
+                ],
+                "kunci": "pianika",
+                "petunjuk": "Alat musik mana yang bisa memainkan melodi lagu?",
+                "alasan": "Pianika bisa memainkan melodi, jadi alat musik melodis."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik melodis?",
+                "pilihan": [
+                  {
+                    "id": "simbal",
+                    "label": "Simbal",
+                    "gambar": "Sepasang simbal"
+                  },
+                  {
+                    "id": "gong",
+                    "label": "Gong",
+                    "gambar": "Gong tergantung"
+                  },
+                  {
+                    "id": "rekorder",
+                    "label": "Rekorder",
+                    "gambar": "Rekorder"
+                  }
+                ],
+                "kunci": "rekorder",
+                "petunjuk": "Alat musik mana yang bisa memainkan melodi lagu?",
+                "alasan": "Rekorder bisa memainkan melodi, jadi alat musik melodis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pilih alat musik ritmis",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "gitar",
+                    "label": "Gitar",
+                    "gambar": "Gitar"
+                  },
+                  {
+                    "id": "kendang",
+                    "label": "Kendang",
+                    "gambar": "Kendang"
+                  },
+                  {
+                    "id": "trompet",
+                    "label": "Trompet",
+                    "gambar": "Trompet"
+                  }
+                ],
+                "kunci": "kendang",
+                "petunjuk": "Alat musik mana yang tidak memainkan melodi?",
+                "alasan": "Kendang adalah alat musik ritmis."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "gong",
+                    "label": "Gong",
+                    "gambar": "Gong tergantung"
+                  },
+                  {
+                    "id": "pianika",
+                    "label": "Pianika",
+                    "gambar": "Pianika dengan selang tiup"
+                  },
+                  {
+                    "id": "rekorder",
+                    "label": "Rekorder",
+                    "gambar": "Rekorder"
+                  }
+                ],
+                "kunci": "gong",
+                "petunjuk": "Alat musik mana yang tidak memainkan melodi?",
+                "alasan": "Gong adalah alat musik ritmis."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana alat musik ritmis?",
+                "pilihan": [
+                  {
+                    "id": "angklung",
+                    "label": "Angklung",
+                    "gambar": "Angklung bambu"
+                  },
+                  {
+                    "id": "gitar",
+                    "label": "Gitar",
+                    "gambar": "Gitar"
+                  },
+                  {
+                    "id": "drum",
+                    "label": "Drum",
+                    "gambar": "Satu set drum"
+                  }
+                ],
+                "kunci": "drum",
+                "petunjuk": "Alat musik mana yang tidak memainkan melodi?",
+                "alasan": "Drum adalah alat musik ritmis."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bunyi musikal atau nonmusikal",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Bunyi pianika termasuk bunyi apa?",
+                "gambar": "Pianika",
+                "pilihan": [
+                  {
+                    "id": "nonmusikal",
+                    "label": "Bunyi nonmusikal"
+                  },
+                  {
+                    "id": "musikal",
+                    "label": "Bunyi musikal"
+                  }
+                ],
+                "kunci": "musikal",
+                "petunjuk": "Apakah bendanya alat musik?",
+                "alasan": "Pianika alat musik, jadi bunyinya musikal."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bunyi botol berisi pasir termasuk bunyi apa?",
+                "gambar": "Botol berisi pasir dikocok",
+                "pilihan": [
+                  {
+                    "id": "musikal",
+                    "label": "Bunyi musikal",
+                    "kesalahan": "semua-bunyi-musikal"
+                  },
+                  {
+                    "id": "nonmusikal",
+                    "label": "Bunyi nonmusikal"
+                  }
+                ],
+                "kunci": "nonmusikal",
+                "petunjuk": "Apakah bendanya alat musik?",
+                "alasan": "Botol berisi pasir benda sekitar, jadi bunyinya nonmusikal."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Bunyi sapu lidi termasuk bunyi apa?",
+                "gambar": "Sapu lidi",
+                "pilihan": [
+                  {
+                    "id": "nonmusikal",
+                    "label": "Bunyi nonmusikal"
+                  },
+                  {
+                    "id": "musikal",
+                    "label": "Bunyi musikal",
+                    "kesalahan": "semua-bunyi-musikal"
+                  }
+                ],
+                "kunci": "nonmusikal",
+                "petunjuk": "Apakah bendanya alat musik?",
+                "alasan": "Sapu lidi benda sekitar, jadi bunyinya nonmusikal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Nada dan tangga nada",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Nada naik atau turun",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Dari do ke re, nadanya naik atau turun?",
+                "pilihan": [
+                  {
+                    "id": "naik",
+                    "label": "Naik"
+                  },
+                  {
+                    "id": "turun",
+                    "label": "Turun"
+                  }
+                ],
+                "kunci": "naik",
+                "petunjuk": "Ingat tangga nada: do, re, mi, fa, sol, la, si.",
+                "alasan": "Nada re lebih tinggi daripada do, jadi nadanya naik."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Dari mi ke fa, nadanya naik atau turun?",
+                "pilihan": [
+                  {
+                    "id": "turun",
+                    "label": "Turun"
+                  },
+                  {
+                    "id": "naik",
+                    "label": "Naik"
+                  }
+                ],
+                "kunci": "naik",
+                "petunjuk": "Ingat tangga nada: do, re, mi, fa, sol, la, si.",
+                "alasan": "Nada fa lebih tinggi daripada mi, jadi nadanya naik."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Dari la ke si, nadanya naik atau turun?",
+                "pilihan": [
+                  {
+                    "id": "naik",
+                    "label": "Naik"
+                  },
+                  {
+                    "id": "turun",
+                    "label": "Turun"
+                  }
+                ],
+                "kunci": "naik",
+                "petunjuk": "Ingat tangga nada: do, re, mi, fa, sol, la, si.",
+                "alasan": "Nada si lebih tinggi daripada la, jadi nadanya naik."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Dari re ke do, nadanya naik atau turun?",
+                "pilihan": [
+                  {
+                    "id": "naik",
+                    "label": "Naik"
+                  },
+                  {
+                    "id": "turun",
+                    "label": "Turun"
+                  }
+                ],
+                "kunci": "turun",
+                "petunjuk": "Ingat tangga nada: do, re, mi, fa, sol, la, si.",
+                "alasan": "Nada do lebih rendah daripada re, jadi nadanya turun."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Urutkan tangga nada",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nadanya dari yang paling rendah.",
+                "butir": [
+                  "do",
+                  "re",
+                  "mi",
+                  "fa",
+                  "sol"
+                ],
+                "petunjuk": "Mulai dari do.",
+                "alasan": "Urutan tangga nada: do, re, mi, fa, sol."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nadanya dari yang paling rendah.",
+                "butir": [
+                  "re",
+                  "mi",
+                  "fa",
+                  "sol",
+                  "la"
+                ],
+                "petunjuk": "Nyanyikan do, re, mi pelan-pelan.",
+                "alasan": "Urutan tangga nada: re, mi, fa, sol, la."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan nadanya dari yang paling rendah.",
+                "butir": [
+                  "mi",
+                  "fa",
+                  "sol",
+                  "la",
+                  "si"
+                ],
+                "petunjuk": "Nyanyikan do, re, mi pelan-pelan.",
+                "alasan": "Urutan tangga nada: mi, fa, sol, la, si."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Tinggi rendah nada",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Makin naik kotaknya, nadanya makin apa?",
+                "gambar": "Kotak nada di lantai, dari do di bawah sampai do di atas.",
+                "pilihan": [
+                  {
+                    "id": "rendah",
+                    "label": "Makin rendah"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Makin tinggi"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Tetap sama",
+                    "kesalahan": "nada-sama-tinggi"
+                  }
+                ],
+                "kunci": "tinggi",
+                "petunjuk": "Ingat permainan lompat kotak nada.",
+                "alasan": "Makin naik kotaknya, nadanya makin tinggi."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah semua nada sama tingginya?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Ya, sama semua",
+                    "kesalahan": "nada-sama-tinggi"
+                  },
+                  {
+                    "id": "beda",
+                    "label": "Tidak, berbeda-beda"
+                  }
+                ],
+                "kunci": "beda",
+                "petunjuk": "Nyanyikan do, lalu sol. Bedanya terasa?",
+                "alasan": "Nada ada yang tinggi dan ada yang rendah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Melodi dan laras Nusantara",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Melodi lagu",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Nada-nada yang disusun membentuk apa?",
+                "pilihan": [
+                  {
+                    "id": "gambar",
+                    "label": "Gambar"
+                  },
+                  {
+                    "id": "cerita",
+                    "label": "Cerita"
+                  },
+                  {
+                    "id": "melodi",
+                    "label": "Melodi"
+                  }
+                ],
+                "kunci": "melodi",
+                "petunjuk": "Ingat gambar buah yang berjajar.",
+                "alasan": "Rangkaian nada membentuk melodi."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Melodi lagu membantu kita untuk apa?",
+                "pilihan": [
+                  {
+                    "id": "ingat",
+                    "label": "Mengingat kata-kata"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari cepat"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tidur nyenyak"
+                  }
+                ],
+                "kunci": "ingat",
+                "petunjuk": "Pikirkan lirik lagu yang mudah kamu hafal.",
+                "alasan": "Melodi lagu membantu kita mengingat dan menghafal kata-kata."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Laras pelog dan slendro",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Lagu Gundhul Pacul berlaras apa?",
+                "pilihan": [
+                  {
+                    "id": "pelog",
+                    "label": "Pelog"
+                  },
+                  {
+                    "id": "slendro",
+                    "label": "Slendro"
+                  }
+                ],
+                "kunci": "pelog",
+                "petunjuk": "Gundhul Pacul berasal dari Jawa Tengah.",
+                "alasan": "Gundhul Pacul dari Jawa Tengah berlaras pelog."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Lagu Cingcangkeling berlaras apa?",
+                "pilihan": [
+                  {
+                    "id": "pelog",
+                    "label": "Pelog"
+                  },
+                  {
+                    "id": "slendro",
+                    "label": "Slendro"
+                  }
+                ],
+                "kunci": "slendro",
+                "petunjuk": "Cingcangkeling berasal dari Jawa Barat.",
+                "alasan": "Cingcangkeling dari Jawa Barat berlaras slendro."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Benda di sekitar kita bisa dibunyikan.",
+    "Bunyi alat musik disebut bunyi musikal.",
+    "Angklung dan pianika adalah alat musik melodis.",
+    "Kendang dan gong adalah alat musik ritmis.",
+    "Dari do ke re ke mi, nadanya makin tinggi."
+  ]
+}

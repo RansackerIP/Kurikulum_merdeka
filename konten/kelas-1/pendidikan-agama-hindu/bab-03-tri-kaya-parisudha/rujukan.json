@@ -1,0 +1,662 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "hindu-1-3",
+  "fase": "A",
+  "elemen": [
+    "Susila"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "hindu-1-2"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Pendidikan Agama Hindu dan Budi Pekerti untuk SD Kelas I",
+      "penulis": "Tiwi Susanti",
+      "tahun": 2021,
+      "isbn": "978-602-244-420-6",
+      "file": "sumber/kelas-1/pendidikan-agama-hindu/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Pendidikan Agama Hindu dan Budi Pekerti untuk SD Kelas I",
+      "penulis": "Duwijo",
+      "tahun": 2021,
+      "isbn": "978-602-244-422-0",
+      "file": "sumber/kelas-1/pendidikan-agama-hindu/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Capaian pembelajaran Pendidikan Agama Hindu dan Budi Pekerti Kelas I SD terdapat pada fase A yang merupakan fase pertama bagi peserta didik. Adapun pencapaian yang diharapkan bisa diraih peserta didik adalah dapat meneladani tokoh yang ada dalam kisah Ramayana, membiasakan berdoa dan bersembahyang, serta mengenal ciptaan Hyang Widhi Wasa. Selain itu, peserta didik juga diharapkan mampu mengenal ajaran Tri Kaya Parisudha dan perilaku orang suci dalam kehidupan, serta mengenal sarana persembahyangan. Keseluruhan capaian tersebut diharapkan dapat diterapkan dalam kehidupan sehari-hari peserta didik.",
+      "halaman": {
+        "bukuGuru": [
+          "8"
+        ]
+      }
+    },
+    {
+      "teks": "Pembelajaran Bab 3 tentang Tri Kaya Parisudha yaitu pembelajaran tentang tuntunan berperilaku sesuai dengan moral dan etika Hindu. Pada fase akhir dari pelajaran ini peserta didik diharapkan dapat mengenal nilai-nilai etika Hindu yang luhur di keluarga, lingkungan sekolah dan lingkungan tempat tinggal.",
+      "elemen": "Susila",
+      "halaman": {
+        "bukuGuru": [
+          "11"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "mengenal ajaran moral dan etika Hindu,",
+      "halaman": {
+        "bukuGuru": [
+          "33"
+        ]
+      }
+    },
+    {
+      "teks": "melakukan tindakan sesuai norma-norma agama dan sosial seperti jujur, adil, rendah hati, dan lain-lain, serta memahami konsekuensinya,",
+      "halaman": {
+        "bukuGuru": [
+          "33"
+        ]
+      }
+    },
+    {
+      "teks": "dapat melakukan instrospeksi diri dengan bimbingan.",
+      "halaman": {
+        "bukuGuru": [
+          "33"
+        ]
+      }
+    },
+    {
+      "teks": "dapat mengenal nilai-nilai etika Hindu di keluarga, di lingkungan sekolah, dan di lingkungan tempat tinggal.",
+      "halaman": {
+        "bukuGuru": [
+          "33"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Pengertian Tri Kaya Parisudha",
+      "pembagian": "buku",
+      "materiId": [
+        "pengertian-tkp"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "139-148"
+        ],
+        "bukuSiswa": [
+          "85-90"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Bagian-Bagian Tri Kaya Parisudha",
+      "pembagian": "buku",
+      "materiId": [
+        "manacika",
+        "wacika",
+        "kayika"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "149-157"
+        ],
+        "bukuSiswa": [
+          "91-101"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Contoh-Contoh Perilaku Tri Kaya Parisudha",
+      "pembagian": "buku",
+      "materiId": [
+        "contoh-tkp"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "158-166"
+        ],
+        "bukuSiswa": [
+          "102-111"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Perilaku Melanggar Tri Kaya Parisudha",
+      "pembagian": "buku",
+      "materiId": [
+        "tri-mala"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "167-176"
+        ],
+        "bukuSiswa": [
+          "112-119"
+        ]
+      }
+    },
+    {
+      "kode": "E",
+      "judul": "Cerita tentang Tri Kaya Parisudha",
+      "pembagian": "buku",
+      "materiId": [
+        "cerita-gagak-kura",
+        "cerita-kera-buaya"
+      ],
+      "tujuanPembelajaran": [
+        3,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "137-138"
+        ],
+        "bukuSiswa": [
+          "120-136"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 1; kunci BG hlm. 176: A."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 2; kunci BG hlm. 176: C."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 3; kunci BG hlm. 176: B."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "91-98"
+        ]
+      },
+      "catatan": "Dari BS hlm. 92, 95, 98."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "88"
+        ]
+      },
+      "catatan": "Dari BS hlm. 88."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Ayo Berlatih 3 no. 1."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Ayo Berlatih 3 no. 2."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Ayo Berlatih 3 no. 3."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "96"
+        ]
+      },
+      "catatan": "Ayo Berlatih 4 no. 4; kunci BG hlm. 156: maaf."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "96"
+        ]
+      },
+      "catatan": "Ayo Berlatih 4 no. 5; kunci BG hlm. 156: tolong."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "96"
+        ]
+      },
+      "catatan": "Ayo Berlatih 4 no. 2; kunci BG hlm. 156: terima kasih."
+    },
+    {
+      "varianId": "p1-d4",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "96"
+        ]
+      },
+      "catatan": "Ayo Berlatih 4 no. 1; kunci BG hlm. 156: dipercaya."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "100"
+        ]
+      },
+      "catatan": "Ayo Berlatih 5 no. 1; kunci BG hlm. 156: B."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "100"
+        ]
+      },
+      "catatan": "Ayo Berlatih 5 no. 2; kunci BG hlm. 156: S."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "100"
+        ]
+      },
+      "catatan": "Ayo Berlatih 5 no. 4; kunci BG hlm. 156: B."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "133"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 4; kunci BG hlm. 176: B."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "134"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 5; kunci BG hlm. 176: A."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "135-136"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 15 (uraian); kunci BG hlm. 176: kayika parisudha."
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 12 (uraian); kunci BG hlm. 176: wacika parisudha."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "107"
+        ]
+      },
+      "catatan": "Ayo Berlatih 7 no. 1, 4, 5."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "107"
+        ]
+      },
+      "catatan": "Ayo Berlatih 7 no. 2, 3, 4."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "111"
+        ]
+      },
+      "catatan": "Ayo Berlatih 8 (memasangkan gambar dengan perilaku); gambar dari contoh BS hlm. 103, 106, 108."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "111"
+        ]
+      },
+      "catatan": "Ayo Berlatih 8; contoh dari BS hlm. 103, 106, 109."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "usulan",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "114"
+        ]
+      },
+      "catatan": "Dari BS hlm. 114."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "usulan",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "115-117"
+        ]
+      },
+      "catatan": "Dari contoh BS hlm. 115-117."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Ayo Berlatih 9 no. 3; kunci BG hlm. 175: kasmala."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 14 (uraian); kunci BG hlm. 176: mada."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Ayo Berlatih 9 no. 2; kunci BG hlm. 175: pikiran."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Ayo Berlatih 9 no. 4; kunci BG hlm. 175: hindari."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "usulan",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "112"
+        ]
+      },
+      "catatan": "Dari cerita BS hlm. 112."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Ayo Berlatih 9 no. 5; kunci BG hlm. 175: mada."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "usulan",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "120-122"
+        ]
+      },
+      "catatan": "Dari cerita BS hlm. 120-122."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "usulan",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "123-125"
+        ]
+      },
+      "catatan": "Dari cerita BS hlm. 123-125."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "usulan",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "126-128"
+        ]
+      },
+      "catatan": "Dari pesan cerita BS hlm. 128."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "134"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 6 (kompleks: memperbaiki dan meminta maaf)."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "134"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 7 (kompleks: santun dan sopan)."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 13 (uraian); kunci BG hlm. 176: terima kasih."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 9 (kompleks: membaca kembali dan mencoba terus)."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Uji Kompetensi Bab 3 no. 10 (kompleks); pengecoh 'menolak' dibuat penyusun."
+    }
+  ],
+  "alatBantu": [
+    "alat-tokoh-ayu-sudarma",
+    "alat-keranjang-tkp"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Subbab A-E dari Buku Siswa. Subbab B dipecah per bagian (manacika, wacika, kayika) dan subbab E per cerita; itu usulan penyusun."
+    },
+    {
+      "bagian": "tujuan",
+      "keterangan": "Buku Guru tidak menulis TP Bab 3 sebagai daftar. TP diambil dari \"Tujuan Pembelajaran per Bab\" BG hlm. 33 dan dipecah menjadi empat butir tanpa mengubah kata. Pemetaan TP ke subbab adalah usulan."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Disusun penyusun dari isi bab; BS bab 3 tidak punya bagian rangkuman."
+    },
+    {
+      "bagian": "konsep, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun. Arti kata kunci dari Glosarium BS hlm. 187-188 dan isi bab. Kesalahan Umum BG membahas kesalahan guru; kesalahanUmum di sini disusun dari isi bab."
+    },
+    {
+      "bagian": "ideInteraksi dan ideGame",
+      "keterangan": "Usulan penyusun."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Usulan penyusun, mengacu ke Ayo Berlatih 2 (BS hlm. 90: menulis perbuatan baik) dan Refleksi (BS hlm. 131)."
+    },
+    {
+      "bagian": "pilihan pengecoh",
+      "keterangan": "Soal buku berbentuk benar/salah, melengkapi, menjodohkan, centang gambar, dan uraian; pengecoh dibuat penyusun dari isi bab."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat hindu-1-2 dari buku: BS hlm. 86-87 mengingatkan materi bayu, sabda, dan idep (Tri Pramana) dari bab 2.",
+    "Arti parisudha: BS hlm. 88 menulis \"baik\", BG hlm. 138 menulis \"disucikan\". Teks anak mengikuti BS.",
+    "Subbab BG (1 Pengertian, 2 Bagian-bagian, 3 Model Perilaku, 4 Perilaku Melanggar) tidak punya subbab khusus untuk cerita (subbab E BS); halaman BG subbab E dirujuk ke peta konsep hlm. 137-138.",
+    "Kunci BG \"Ayo Berlatih 12\" (hlm. 175) no. 1 menulis \"Tri Mala\", padahal pilihan kata Ayo Berlatih 9 BS hlm. 118 tidak memuat Tri Mala (pilihan: mada, kasmala, tri kaya parisudha, pikiran, hindari). Soal no. 1 itu tidak dipakai.",
+    "Kunci BG \"Kunci Jawaban Latihan\" hlm. 165 (percaya diri, bersyukur, manacika, baik, percaya) tidak ditemukan pasangannya di BS.",
+    "Uji Kompetensi no. 6, 7, 9, 10 berbentuk pilihan ganda kompleks; aplikasi hanya punya satu kunci, jadi diubah menjadi satu jawaban. No. 8 (gambar) tidak diolah. Kunci uraian BG hlm. 176 no. 11 (\"Anjali\") tidak cocok dengan soal BS no. 11.",
+    "Lagu \"Tri Kaya Parisudha\" (BS hlm. 99) memakai irama lagu Burung Kutilang; perlu cek izin nada sebelum direkam. Lirik buku dicatat di materi.md.",
+    "Angka Sanskerta 6-10 (Pengayaan BS hlm. 132: sad, sapta, asta, nawa, dasa) belum dibuat bagian materi karena batas 8 bagian; aset disiapkan di alat-angka-sanskerta.",
+    "Cerita Panca Tantra mengikuti versi buku (dengan penyesuaian). Judul \"kura-kura yang bodoh\" diganti \"kura-kura dan bangau\" karena aplikasi menghindari kata yang merendahkan."
+  ]
+}

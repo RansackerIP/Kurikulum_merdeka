@@ -1,0 +1,1384 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-8",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 8,
+    "judul": "Data",
+    "konsep": "mengumpulkan data sederhana, mencatat dengan turus dan tabel frekuensi, membuat dan membaca piktogram, membuat diagram batang vertikal, horizontal, dan ganda, serta membaca dan menganalisis data untuk mengambil keputusan",
+    "tujuan": [
+      "8.1 mengumpulkan data sederhana dari lingkungan sekitar,",
+      "8.2 menyajikan hasil pengumpulan data menggunakan tabel frekuensi sederhana,",
+      "8.3 membuat piktogram,",
+      "8.4 membaca data dari piktogram,",
+      "8.5 menganalisis data dari piktogram,",
+      "8.6 membuat diagram batang vertikal,",
+      "8.7 membuat diagram batang horizontal,",
+      "8.8 membuat diagram batang ganda,",
+      "8.9 membaca data dari diagram batang, dan",
+      "8.10 menganalisis data dari diagram batang."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 345-394; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 235-272.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 345 beserta nomornya. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "data",
+      "arti": "Sekumpulan informasi atau fakta yang ditulis dengan kata, angka, gambar, atau simbol."
+    },
+    {
+      "kata": "turus",
+      "arti": "Garis untuk mencatat satu hasil pengamatan; dikelompokkan lima-lima."
+    },
+    {
+      "kata": "frekuensi",
+      "arti": "Bilangan yang menyatakan banyaknya suatu peristiwa atau nilai muncul."
+    },
+    {
+      "kata": "tabel frekuensi",
+      "arti": "Tabel berisi daftar data dan frekuensi masing-masing."
+    },
+    {
+      "kata": "piktogram",
+      "arti": "Penyajian data dengan gambar; tiap gambar mewakili nilai tertentu."
+    },
+    {
+      "kata": "kunci piktogram",
+      "arti": "Keterangan berapa nilai yang diwakili satu gambar."
+    },
+    {
+      "kata": "diagram batang",
+      "arti": "Penyajian data dengan batang yang tinggi atau panjangnya sesuai nilai data."
+    },
+    {
+      "kata": "skala",
+      "arti": "Jarak angka yang sama di sepanjang sumbu diagram."
+    },
+    {
+      "kata": "diagram batang ganda",
+      "arti": "Diagram batang yang menggabungkan dua hal dalam satu diagram."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "data-terlewat",
+      "anggapan": "Saat menghitung data tersebar, ada data yang terlewat atau terhitung dua kali.",
+      "pelurusan": "Catat dengan turus satu per satu supaya setiap data dihitung tepat sekali."
+    },
+    {
+      "id": "setengah-gambar",
+      "anggapan": "Tidak paham berapa nilai setengah gambar pada piktogram.",
+      "pelurusan": "Bila satu gambar mewakili 4, setengah gambar mewakili 2 dan seperempat gambar mewakili 1."
+    },
+    {
+      "id": "abaikan-kunci",
+      "anggapan": "Membaca piktogram tanpa melihat kuncinya.",
+      "pelurusan": "Selalu baca kunci dulu: satu gambar mewakili berapa?"
+    },
+    {
+      "id": "ukuran-gambar-beda",
+      "anggapan": "Gambar piktogram dibuat berbeda ukuran padahal nilainya sama.",
+      "pelurusan": "Gambar yang mewakili nilai sama harus sama ukurannya."
+    },
+    {
+      "id": "skala-di-antara-garis",
+      "anggapan": "Angka skala ditulis di antara garis atau jaraknya tidak sama.",
+      "pelurusan": "Angka skala ditulis tepat di garis dengan jarak yang sama."
+    },
+    {
+      "id": "beda-skala-dibandingkan",
+      "anggapan": "Dua diagram berskala berbeda dibandingkan hanya dari tinggi batangnya.",
+      "pelurusan": "Pastikan skalanya sama sebelum membandingkan tinggi batang."
+    },
+    {
+      "id": "tanpa-judul-label",
+      "anggapan": "Diagram dibuat tanpa judul dan label sumbu.",
+      "pelurusan": "Diagram yang baik punya judul, label sumbu, dan skala yang tepat."
+    }
+  ],
+  "materi": [
+    {
+      "id": "data-dan-keputusan",
+      "judul": "Data membantu mengambil keputusan",
+      "penjelasan": [
+        "Anggi berjualan donat cokelat, keju, stroberi, dan kacang di sekolah.",
+        "Ia mencatat penjualan setiap hari selama seminggu.",
+        "Donat kacang paling sedikit terjual, bahkan ada hari tidak laku.",
+        "Donat cokelat makin banyak terjual, jadi Anggi menambah donat cokelat.",
+        "Data adalah informasi atau fakta yang ditulis dengan kata, angka, gambar, atau simbol."
+      ],
+      "contoh": [
+        "Sabtu terjual 7 donat cokelat dan 0 donat kacang."
+      ],
+      "ideInteraksi": "Anak membaca tabel penjualan donat lalu memilih rasa yang sebaiknya ditambah atau dihentikan.",
+      "gambar": [
+        "Tabel penjualan donat Anggi Senin sampai Sabtu."
+      ]
+    },
+    {
+      "id": "turus-frekuensi",
+      "judul": "Turus dan tabel frekuensi",
+      "penjelasan": [
+        "Data sayuran favorit siswa masih tersebar, jadi sulit dihitung.",
+        "Tulis dulu semua nama sayur, lalu beri satu turus untuk tiap anak yang menyukainya.",
+        "Turus dikelompokkan lima: empat garis tegak dan satu garis miring.",
+        "Frekuensi adalah banyaknya suatu data muncul.",
+        "Tabel berisi data, turus, dan frekuensi disebut tabel frekuensi."
+      ],
+      "contoh": [
+        "Sayuran favorit: wortel 8, bayam 7, kangkung 6, tomat 6, sawi 5, buncis 4, kol 3."
+      ],
+      "ideInteraksi": "Anak mengetuk kartu sayur tiap siswa; turus bertambah di baris sayur yang tepat dan kartu yang sudah dihitung meredup.",
+      "gambar": [
+        "Kartu sayuran favorit 16 siswa kelas V SD Pancasila."
+      ]
+    },
+    {
+      "id": "mengumpulkan-data",
+      "judul": "Mengumpulkan data sendiri",
+      "penjelasan": [
+        "Data bisa dikumpulkan dengan bertanya kepada teman satu per satu.",
+        "Catat dulu jawaban setiap teman di tabel, lalu buat tabel frekuensinya.",
+        "Dari tabel frekuensi kita bisa melihat data terbanyak dan tersedikit.",
+        "Hasilnya bisa dipakai untuk memberi saran, misalnya kepada pedagang sepatu."
+      ],
+      "contoh": [
+        "Nilai ulangan 25 siswa: nilai 80 muncul 7 kali, paling sering.",
+        "Siswa bernilai kurang dari 70 ada 2 + 1 + 5 = 8 orang."
+      ],
+      "ideInteraksi": "Anak mewawancarai teman virtual tentang ukuran sepatu, mencatat jawabannya, lalu tabel frekuensi tersusun.",
+      "gambar": [
+        "Tabel nilai ulangan Matematika SD Mekarsari."
+      ]
+    },
+    {
+      "id": "piktogram",
+      "judul": "Piktogram",
+      "penjelasan": [
+        "Piktogram menyajikan data dengan gambar atau simbol.",
+        "Setiap gambar mewakili nilai tertentu yang ditulis di kunci.",
+        "Bila satu gambar mewakili 4, setengah gambar mewakili 2 dan seperempat gambar mewakili 1.",
+        "Gambar yang mewakili nilai sama harus sama besar.",
+        "Piktogram membuat data lebih menarik dibaca."
+      ],
+      "contoh": [
+        "Kunci 1 gambar = 4 kue apem: 37 kue digambar 9 dan seperempat gambar.",
+        "Penjualan apem seminggu: 40 + 35 + 30 + 37 + 27 + 29 = 198 kue."
+      ],
+      "ideInteraksi": "Anak menyusun gambar kue apem pada baris tiap hari; gambar bisa dipotong menjadi setengah atau seperempat.",
+      "gambar": [
+        "Infografik kue tradisional: bika ambon, apem, jawada, barongko.",
+        "Piktogram penjualan kue apem dengan kunci 1 gambar = 4 kue."
+      ]
+    },
+    {
+      "id": "membaca-piktogram",
+      "judul": "Membaca dan menganalisis piktogram",
+      "penjelasan": [
+        "Baca kunci piktogram lebih dulu.",
+        "Kalikan banyak gambar dengan nilai pada kunci.",
+        "Bandingkan baris untuk mencari kenaikan, penurunan, dan selisih.",
+        "Selisih bisa dihitung dari data asli atau dari selisih banyak gambar."
+      ],
+      "contoh": [
+        "Panen tomat Pak Chandra: 10, 14, 20, 12, 4 kg, totalnya 60 kg.",
+        "Selisih panen tertinggi dan terendah: 20 − 4 = 16 kg."
+      ],
+      "ideInteraksi": "Anak mengetuk baris piktogram; nilainya muncul dari banyak gambar dikali kunci.",
+      "gambar": [
+        "Piktogram tabungan Nisa dengan kunci 1 gambar = Rp4.000,00."
+      ]
+    },
+    {
+      "id": "diagram-batang-vertikal",
+      "judul": "Diagram batang vertikal",
+      "penjelasan": [
+        "Diagram batang memudahkan melihat data terbanyak dan tersedikit.",
+        "Batang tertinggi berarti nilainya paling besar.",
+        "Tinggi batang harus tepat sesuai skala pada sumbu tegak.",
+        "Angka skala ditulis di garis dan jaraknya sama.",
+        "Diagram perlu judul, label sumbu, dan skala yang tepat."
+      ],
+      "contoh": [
+        "Medali emas Indonesia di Sea Games: 2013 65, 2015 47, 2017 38, 2019 72, 2021 69.",
+        "Dengan skala 4, nilai 38 berada di tengah antara 36 dan 40."
+      ],
+      "ideInteraksi": "Anak menarik ujung batang sampai tingginya sesuai data pada sumbu berskala.",
+      "gambar": [
+        "Diagram batang cara berangkat ke sekolah siswa kelas V SD Pancasila.",
+        "Diagram batang medali emas Indonesia di Sea Games 2013-2021."
+      ]
+    },
+    {
+      "id": "diagram-batang-horizontal",
+      "judul": "Diagram batang horizontal",
+      "penjelasan": [
+        "Diagram batang juga bisa dibuat mendatar, disebut diagram batang horizontal.",
+        "Kategori ditulis di sumbu tegak, nilainya di sumbu mendatar.",
+        "Batang terpanjang berarti nilainya paling besar.",
+        "Data pada tabel dan diagram harus sama."
+      ],
+      "contoh": [
+        "Panen lele Pak Bajuri: kolam 1 32 kg, kolam 2 28, kolam 3 21, kolam 4 16, kolam 5 25.",
+        "Total 122 kg, dijual Rp22.000,00 per kg: Rp2.684.000,00."
+      ],
+      "ideInteraksi": "Anak memutar diagram batang tegak menjadi mendatar dan melihat datanya tetap sama.",
+      "gambar": [
+        "Diagram batang horizontal hasil panen lele Pak Bajuri."
+      ]
+    },
+    {
+      "id": "diagram-batang-ganda",
+      "judul": "Diagram batang ganda",
+      "penjelasan": [
+        "Dua diagram hanya bisa dibandingkan dari tinggi batang jika skalanya sama.",
+        "Pak Guru menampilkan diagram siswa laki-laki dan perempuan dengan skala berbeda.",
+        "Bila kategorinya sama, dua diagram bisa digabung menjadi diagram batang ganda.",
+        "Diagram batang ganda memakai dua warna batang dan keterangan warnanya.",
+        "Data yang nilainya berbeda sangat jauh sebaiknya tidak digabung."
+      ],
+      "contoh": [
+        "2019: laki-laki 16, perempuan 12, selisih 4 siswa.",
+        "2021: 15 + 14 = 29 siswa, paling banyak."
+      ],
+      "ideInteraksi": "Dua diagram berskala berbeda disamakan skalanya, lalu batangnya digeser berdampingan menjadi diagram batang ganda.",
+      "gambar": [
+        "Diagram batang ganda sebaran siswa kelas V SD Pancasila 2017-2021."
+      ]
+    }
+  ],
+  "ideGame": "Juragan Donat: anak membaca tabel dan diagram penjualan kue setiap hari, lalu memutuskan rasa yang ditambah atau dihentikan supaya untungnya naik (dari cerita donat Anggi dan piktogram kue apem).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengumpulkan data di rumah, misalnya pemakaian beras harian seminggu, lalu menyajikannya dalam piktogram dan diagram batang.",
+      "belum-konsisten": "Bersama anak, catat data sederhana dengan turus, buat tabel frekuensinya, lalu gambar diagram batang di kertas berpetak.",
+      "perlu-didampingi": "Hitung benda di rumah bersama anak, misalnya buah di keranjang, dengan turus. Ubah menjadi gambar sederhana satu per satu. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengumpulkan data dan tabel frekuensi (TP 8.1-8.2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Data dan keputusan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Donat kacang Anggi paling sedikit terjual, bahkan pernah tidak laku. Keputusan apa yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "berhenti-menjual-donat-kacang",
+                    "label": "Berhenti menjual donat kacang"
+                  },
+                  {
+                    "id": "menambah-donat-kacang",
+                    "label": "Menambah donat kacang"
+                  },
+                  {
+                    "id": "berhenti-menjual-donat-cokelat",
+                    "label": "Berhenti menjual donat cokelat"
+                  }
+                ],
+                "kunci": "berhenti-menjual-donat-kacang",
+                "petunjuk": "Lihat rasa yang paling sedikit dibeli.",
+                "alasan": "Data penjualan membantu Anggi memutuskan berhenti menjual donat kacang dan menambah cokelat."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Pada diagram cara berangkat ke sekolah, cara apa yang paling banyak dipakai?",
+                "pilihan": [
+                  {
+                    "id": "jalan-kaki",
+                    "label": "Jalan kaki"
+                  },
+                  {
+                    "id": "angkutan-umum",
+                    "label": "Angkutan umum"
+                  },
+                  {
+                    "id": "naik-sepeda",
+                    "label": "Naik sepeda"
+                  }
+                ],
+                "kunci": "naik-sepeda",
+                "petunjuk": "Cari batang yang paling tinggi.",
+                "alasan": "Naik sepeda 8 siswa, paling banyak."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang berangkat ke sekolah dengan berjalan kaki?",
+                "pilihan": [
+                  {
+                    "id": "8-siswa",
+                    "label": "8 siswa"
+                  },
+                  {
+                    "id": "4-siswa",
+                    "label": "4 siswa"
+                  },
+                  {
+                    "id": "6-siswa",
+                    "label": "6 siswa"
+                  }
+                ],
+                "kunci": "6-siswa",
+                "petunjuk": "Baca tinggi batang jalan kaki pada sumbu tegak.",
+                "alasan": "Batang jalan kaki setinggi 6."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Turus dan frekuensi",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa turus dikelompokkan lima, empat tegak dan satu miring?",
+                "pilihan": [
+                  {
+                    "id": "agar-tampak-rapi-saja",
+                    "label": "Agar tampak rapi saja"
+                  },
+                  {
+                    "id": "karena-data-selalu-lima",
+                    "label": "Karena data selalu lima"
+                  },
+                  {
+                    "id": "agar-mudah-dihitung",
+                    "label": "Agar mudah dihitung"
+                  }
+                ],
+                "kunci": "agar-mudah-dihitung",
+                "petunjuk": "Coba hitung 23 garis tegak tanpa kelompok.",
+                "alasan": "Kelompok lima membuat banyaknya turus cepat dihitung."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bilangan yang menyatakan banyaknya suatu data muncul disebut ...",
+                "pilihan": [
+                  {
+                    "id": "turus",
+                    "label": "Turus"
+                  },
+                  {
+                    "id": "frekuensi",
+                    "label": "Frekuensi"
+                  },
+                  {
+                    "id": "skala",
+                    "label": "Skala"
+                  }
+                ],
+                "kunci": "frekuensi",
+                "petunjuk": "Kolom terakhir pada tabel frekuensi.",
+                "alasan": "Frekuensi adalah banyaknya suatu peristiwa atau bilangan muncul."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa data tersebar sebaiknya dicatat dengan turus?",
+                "pilihan": [
+                  {
+                    "id": "agar-tiap-data-dihitung-tepat-sekali",
+                    "label": "Agar tiap data dihitung tepat sekali"
+                  },
+                  {
+                    "id": "agar-datanya-bertambah-banyak",
+                    "label": "Agar datanya bertambah banyak"
+                  },
+                  {
+                    "id": "agar-tidak-perlu-tabel",
+                    "label": "Agar tidak perlu tabel"
+                  }
+                ],
+                "kunci": "agar-tiap-data-dihitung-tepat-sekali",
+                "petunjuk": "Ingat percakapan Yohana dan Asep.",
+                "alasan": "Satu turus untuk satu data membuat setiap data dihitung tepat sekali."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sayuran favorit",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Wortel 8, bayam 7, kangkung 6, tomat 6, sawi 5, buncis 4, kol 3. Pernyataan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "penyuka-tomat-lebih-banyak-daripada-baya",
+                    "label": "Penyuka tomat lebih banyak daripada bayam"
+                  },
+                  {
+                    "id": "sayuran-yang-paling-banyak-disukai-adala",
+                    "label": "Sayuran yang paling banyak disukai adalah wortel"
+                  },
+                  {
+                    "id": "sayuran-paling-sedikit-disukai-adalah-bu",
+                    "label": "Sayuran paling sedikit disukai adalah buncis"
+                  }
+                ],
+                "kunci": "sayuran-yang-paling-banyak-disukai-adala",
+                "petunjuk": "Bandingkan frekuensinya.",
+                "alasan": "Pernyataan Nisa tepat. Tomat 6 kurang dari bayam 7, dan paling sedikit kol."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Sayuran apa yang paling sedikit disukai siswa kelas V SD Pancasila?",
+                "pilihan": [
+                  {
+                    "id": "kol-3-siswa",
+                    "label": "Kol, 3 siswa"
+                  },
+                  {
+                    "id": "buncis-4-siswa",
+                    "label": "Buncis, 4 siswa"
+                  },
+                  {
+                    "id": "sawi-5-siswa",
+                    "label": "Sawi, 5 siswa"
+                  }
+                ],
+                "kunci": "kol-3-siswa",
+                "petunjuk": "Cari frekuensi terkecil.",
+                "alasan": "Kol hanya disukai Yohana, Ahmad, dan Kinanti: 3 siswa."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang menyukai tomat?",
+                "pilihan": [
+                  {
+                    "id": "7-siswa",
+                    "label": "7 siswa"
+                  },
+                  {
+                    "id": "6-siswa",
+                    "label": "6 siswa"
+                  },
+                  {
+                    "id": "4-siswa",
+                    "label": "4 siswa"
+                  }
+                ],
+                "kunci": "6-siswa",
+                "petunjuk": "Hitung kartu yang menulis tomat.",
+                "alasan": "Lukas, Komang, Randi, Tomi, Ucok, dan Farah: 6 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Nilai ulangan",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Nilai 40 ×2, 50 ×1, 60 ×5, 70 ×6, 80 ×7, 90 ×3, 100 ×1. Nilai berapa paling sering muncul?",
+                "pilihan": [
+                  {
+                    "id": "80",
+                    "label": "80"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70"
+                  },
+                  {
+                    "id": "100",
+                    "label": "100"
+                  }
+                ],
+                "kunci": "80",
+                "petunjuk": "Cari frekuensi terbesar.",
+                "alasan": "Nilai 80 muncul 7 kali, paling banyak."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Siswa bernilai kurang dari 70 harus remedi. Berapa siswa yang remedi?",
+                "pilihan": [
+                  {
+                    "id": "8-siswa",
+                    "label": "8 siswa"
+                  },
+                  {
+                    "id": "14-siswa",
+                    "label": "14 siswa"
+                  },
+                  {
+                    "id": "5-siswa",
+                    "label": "5 siswa"
+                  }
+                ],
+                "kunci": "8-siswa",
+                "petunjuk": "Jumlahkan frekuensi nilai 40, 50, dan 60.",
+                "alasan": "2 + 1 + 5 = 8 siswa."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang mendapat nilai tertinggi, yaitu 100?",
+                "pilihan": [
+                  {
+                    "id": "3-siswa",
+                    "label": "3 siswa"
+                  },
+                  {
+                    "id": "7-siswa",
+                    "label": "7 siswa"
+                  },
+                  {
+                    "id": "1-siswa",
+                    "label": "1 siswa"
+                  }
+                ],
+                "kunci": "1-siswa",
+                "petunjuk": "Lihat frekuensi nilai 100.",
+                "alasan": "Hanya ada 1 siswa yang mendapat nilai 100."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: membuat, membaca, dan menganalisis piktogram (TP 8.3-8.5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Satu gambar mewakili",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Satu gambar mewakili 4 kue apem. Berapa kue yang diwakili setengah gambar?",
+                "pilihan": [
+                  {
+                    "id": "4-kue",
+                    "label": "4 kue"
+                  },
+                  {
+                    "id": "1-kue",
+                    "label": "1 kue"
+                  },
+                  {
+                    "id": "2-kue",
+                    "label": "2 kue"
+                  }
+                ],
+                "kunci": "2-kue",
+                "petunjuk": "Bagi nilai satu gambar menjadi dua.",
+                "alasan": "Setengah dari 4 adalah 2."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kamis terjual 37 kue apem. Satu gambar mewakili 4 kue. Bagaimana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "9-gambar-utuh",
+                    "label": "9 gambar utuh"
+                  },
+                  {
+                    "id": "9-gambar-utuh-dan-seperempat-gambar",
+                    "label": "9 gambar utuh dan seperempat gambar"
+                  },
+                  {
+                    "id": "10-gambar-utuh",
+                    "label": "10 gambar utuh"
+                  }
+                ],
+                "kunci": "9-gambar-utuh-dan-seperempat-gambar",
+                "petunjuk": "9 gambar baru mewakili 36 kue.",
+                "alasan": "9 × 4 = 36; sisa 1 kue digambar seperempat gambar."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Sebuah simbol mewakili 100. Simbol yang sama setengahnya ditambahkan. Berapa nilainya?",
+                "pilihan": [
+                  {
+                    "id": "101",
+                    "label": "101"
+                  },
+                  {
+                    "id": "200",
+                    "label": "200"
+                  },
+                  {
+                    "id": "150",
+                    "label": "150"
+                  }
+                ],
+                "kunci": "150",
+                "petunjuk": "Satu simbol 100, setengah simbol 50.",
+                "alasan": "100 + 50 = 150."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Penjualan kue apem",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Penjualan apem seminggu: 40, 35, 30, 37, 27, 29. Berapa totalnya?",
+                "pilihan": [
+                  {
+                    "id": "188-kue",
+                    "label": "188 kue"
+                  },
+                  {
+                    "id": "198-kue",
+                    "label": "198 kue"
+                  },
+                  {
+                    "id": "208-kue",
+                    "label": "208 kue"
+                  }
+                ],
+                "kunci": "198-kue",
+                "petunjuk": "Jumlahkan keenam data.",
+                "alasan": "40 + 35 + 30 + 37 + 27 + 29 = 198 kue."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Apem dibeli Rp1.200,00 dan dijual Rp1.500,00. Untung dari 198 kue berapa?",
+                "pilihan": [
+                  {
+                    "id": "rp59400-00",
+                    "label": "Rp59.400,00"
+                  },
+                  {
+                    "id": "rp297000-00",
+                    "label": "Rp297.000,00"
+                  },
+                  {
+                    "id": "rp300-00",
+                    "label": "Rp300,00"
+                  }
+                ],
+                "kunci": "rp59400-00",
+                "petunjuk": "Untung satu kue Rp300,00.",
+                "alasan": "Rp300,00 × 198 = Rp59.400,00."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Panen tomat",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Panen tomat 10, 14, 20, 12, dan 4 kg. Berapa total panen 5 minggu?",
+                "pilihan": [
+                  {
+                    "id": "50-kg",
+                    "label": "50 kg"
+                  },
+                  {
+                    "id": "20-kg",
+                    "label": "20 kg"
+                  },
+                  {
+                    "id": "60-kg",
+                    "label": "60 kg"
+                  }
+                ],
+                "kunci": "60-kg",
+                "petunjuk": "Jumlahkan semua data.",
+                "alasan": "10 + 14 + 20 + 12 + 4 = 60 kg."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Panen tomat 10, 14, 20, 12, dan 4 kg. Berapa selisih panen tertinggi dan terendah?",
+                "pilihan": [
+                  {
+                    "id": "10-kg",
+                    "label": "10 kg"
+                  },
+                  {
+                    "id": "16-kg",
+                    "label": "16 kg"
+                  },
+                  {
+                    "id": "24-kg",
+                    "label": "24 kg"
+                  }
+                ],
+                "kunci": "16-kg",
+                "petunjuk": "Tertinggi 20 kg, terendah 4 kg.",
+                "alasan": "20 − 4 = 16 kg."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Panen tomat 10, 14, 20, 12, dan 4 kg. Kapan hasil panen naik?",
+                "pilihan": [
+                  {
+                    "id": "minggu-ke-4-dan-ke-5",
+                    "label": "Minggu ke-4 dan ke-5"
+                  },
+                  {
+                    "id": "minggu-ke-2-dan-ke-3",
+                    "label": "Minggu ke-2 dan ke-3"
+                  },
+                  {
+                    "id": "minggu-ke-1-saja",
+                    "label": "Minggu ke-1 saja"
+                  }
+                ],
+                "kunci": "minggu-ke-2-dan-ke-3",
+                "petunjuk": "Bandingkan setiap minggu dengan minggu sebelumnya.",
+                "alasan": "14 lebih dari 10, dan 20 lebih dari 14."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Tabungan Nisa",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Satu gambar mewakili Rp4.000,00. Minggu ke-2 ada 6 gambar. Berapa tabungannya?",
+                "pilihan": [
+                  {
+                    "id": "rp6000-00",
+                    "label": "Rp6.000,00"
+                  },
+                  {
+                    "id": "rp24000-00",
+                    "label": "Rp24.000,00"
+                  },
+                  {
+                    "id": "rp10000-00",
+                    "label": "Rp10.000,00"
+                  }
+                ],
+                "kunci": "rp24000-00",
+                "petunjuk": "Kalikan banyak gambar dengan nilai kunci.",
+                "alasan": "6 × Rp4.000,00 = Rp24.000,00."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Minggu ke-4 ada 4 gambar dan setengah gambar, satu gambar Rp4.000,00. Berapa tabungannya?",
+                "pilihan": [
+                  {
+                    "id": "rp16000-00",
+                    "label": "Rp16.000,00"
+                  },
+                  {
+                    "id": "rp20000-00",
+                    "label": "Rp20.000,00"
+                  },
+                  {
+                    "id": "rp18000-00",
+                    "label": "Rp18.000,00"
+                  }
+                ],
+                "kunci": "rp18000-00",
+                "petunjuk": "Setengah gambar mewakili Rp2.000,00.",
+                "alasan": "4 × Rp4.000,00 + Rp2.000,00 = Rp18.000,00."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Tabungan Nisa Rp103.000,00 dan alat gambar Rp150.000,00. Berapa lagi yang harus ditabung?",
+                "pilihan": [
+                  {
+                    "id": "rp53000-00",
+                    "label": "Rp53.000,00"
+                  },
+                  {
+                    "id": "rp150000-00",
+                    "label": "Rp150.000,00"
+                  },
+                  {
+                    "id": "rp47000-00",
+                    "label": "Rp47.000,00"
+                  }
+                ],
+                "kunci": "rp47000-00",
+                "petunjuk": "Kurangkan harga dengan tabungan.",
+                "alasan": "Rp150.000,00 − Rp103.000,00 = Rp47.000,00."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: diagram batang vertikal dan horizontal (TP 8.6-8.7, 8.9-8.10).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Skala",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang 200 satuan. Persegi panjang 120 satuan digambar sepanjang ...",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari-setengahnya",
+                    "label": "Lebih dari setengahnya"
+                  },
+                  {
+                    "id": "lebih-panjang-dari-200-satuan",
+                    "label": "Lebih panjang dari 200 satuan"
+                  },
+                  {
+                    "id": "sama-panjang",
+                    "label": "Sama panjang"
+                  }
+                ],
+                "kunci": "lebih-dari-setengahnya",
+                "petunjuk": "120 dibanding 200.",
+                "alasan": "120 sedikit lebih dari setengah 200, jadi lebih dari setengah panjangnya."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Skala sumbu tegak naik 4-4. Di mana ujung batang bernilai 38?",
+                "pilihan": [
+                  {
+                    "id": "di-tengah-antara-36-dan-40",
+                    "label": "Di tengah antara 36 dan 40"
+                  },
+                  {
+                    "id": "tepat-di-36",
+                    "label": "Tepat di 36"
+                  },
+                  {
+                    "id": "tepat-di-40",
+                    "label": "Tepat di 40"
+                  }
+                ],
+                "kunci": "di-tengah-antara-36-dan-40",
+                "petunjuk": "38 ada di antara 36 dan 40.",
+                "alasan": "Karena tiap skala 4, nilai 38 berada di tengah-tengah 36 dan 40."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Di mana angka skala pada sumbu diagram batang ditulis?",
+                "pilihan": [
+                  {
+                    "id": "di-antara-dua-garis-skala",
+                    "label": "Di antara dua garis skala"
+                  },
+                  {
+                    "id": "di-dalam-batang",
+                    "label": "Di dalam batang"
+                  },
+                  {
+                    "id": "tepat-di-garis-skala",
+                    "label": "Tepat di garis skala"
+                  }
+                ],
+                "kunci": "tepat-di-garis-skala",
+                "petunjuk": "Lihat Miskonsepsi pada Buku Guru.",
+                "alasan": "Angka skala di antara garis membuat nilai batang sulit dibaca dengan tepat."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Medali emas Sea Games",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Medali emas: 2013 65, 2015 47, 2017 38, 2019 72, 2021 69. Kapan paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "2019",
+                    "label": "2019"
+                  },
+                  {
+                    "id": "2013",
+                    "label": "2013"
+                  },
+                  {
+                    "id": "2021",
+                    "label": "2021"
+                  }
+                ],
+                "kunci": "2019",
+                "petunjuk": "Cari batang tertinggi.",
+                "alasan": "72 adalah nilai terbesar, pada tahun 2019."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Nisa berkata medali emas Indonesia selalu menurun sejak 2013. Benarkah?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Lihat 2017 ke 2019.",
+                "alasan": "Dari 38 naik menjadi 72 pada 2019, jadi tidak selalu menurun."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Penurunan 2013 ke 2015 dibanding 2019 ke 2021, mana yang lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "2013-ke-2015-turun-18",
+                    "label": "2013 ke 2015, turun 18"
+                  },
+                  {
+                    "id": "2019-ke-2021-turun-3",
+                    "label": "2019 ke 2021, turun 3"
+                  },
+                  {
+                    "id": "sama-banyak",
+                    "label": "Sama banyak"
+                  }
+                ],
+                "kunci": "2013-ke-2015-turun-18",
+                "petunjuk": "Hitung 65 − 47 dan 72 − 69.",
+                "alasan": "65 − 47 = 18 lebih dari 72 − 69 = 3. Pendapat Asep dapat diterima."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Panen lele",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Panen lele: kolam 1 32 kg, kolam 2 28, kolam 3 21, kolam 4 16, kolam 5 25. Berapa totalnya?",
+                "pilihan": [
+                  {
+                    "id": "122-kg",
+                    "label": "122 kg"
+                  },
+                  {
+                    "id": "112-kg",
+                    "label": "112 kg"
+                  },
+                  {
+                    "id": "132-kg",
+                    "label": "132 kg"
+                  }
+                ],
+                "kunci": "122-kg",
+                "petunjuk": "Jumlahkan kelima kolam.",
+                "alasan": "32 + 28 + 21 + 16 + 25 = 122 kg."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Pada diagram batang horizontal panen lele, kolam mana yang batangnya paling panjang?",
+                "pilihan": [
+                  {
+                    "id": "kolam-1",
+                    "label": "Kolam 1"
+                  },
+                  {
+                    "id": "kolam-2",
+                    "label": "Kolam 2"
+                  },
+                  {
+                    "id": "kolam-5",
+                    "label": "Kolam 5"
+                  }
+                ],
+                "kunci": "kolam-1",
+                "petunjuk": "Kolam 1 32 kg, kolam 2 28 kg.",
+                "alasan": "Batang terpanjang milik kolam 1 dengan 32 kg; pendapat Nisa kurang tepat."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Lele 122 kg dijual Rp22.000,00 per kg. Berapa pendapatan Pak Bajuri?",
+                "pilihan": [
+                  {
+                    "id": "rp2684000-00",
+                    "label": "Rp2.684.000,00"
+                  },
+                  {
+                    "id": "rp2440000-00",
+                    "label": "Rp2.440.000,00"
+                  },
+                  {
+                    "id": "rp144000-00",
+                    "label": "Rp144.000,00"
+                  }
+                ],
+                "kunci": "rp2684000-00",
+                "petunjuk": "Kalikan berat dengan harga per kg.",
+                "alasan": "122 × Rp22.000,00 = Rp2.684.000,00."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Pengunjung perpustakaan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Pengunjung: Senin 42, Selasa 60, Rabu 50, Kamis 36, Jumat 24, Sabtu 48. Kapan paling sedikit?",
+                "pilihan": [
+                  {
+                    "id": "kamis",
+                    "label": "Kamis"
+                  },
+                  {
+                    "id": "jumat",
+                    "label": "Jumat"
+                  },
+                  {
+                    "id": "senin",
+                    "label": "Senin"
+                  }
+                ],
+                "kunci": "jumat",
+                "petunjuk": "Cari batang terendah.",
+                "alasan": "24 adalah nilai terkecil, pada hari Jumat."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Pengunjung Kamis 36 dan Jumat 24. Berapa penurunan pada hari Jumat?",
+                "pilihan": [
+                  {
+                    "id": "24-orang",
+                    "label": "24 orang"
+                  },
+                  {
+                    "id": "12-orang",
+                    "label": "12 orang"
+                  },
+                  {
+                    "id": "60-orang",
+                    "label": "60 orang"
+                  }
+                ],
+                "kunci": "12-orang",
+                "petunjuk": "Kurangkan data Kamis dengan Jumat.",
+                "alasan": "36 − 24 = 12 orang."
+              }
+            ]
+          },
+          {
+            "id": "p3-e",
+            "ringkas": "Mengurutkan data",
+            "varian": [
+              {
+                "id": "p3-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan hari dari pengunjung paling sedikit.",
+                "butir": [
+                  "Jumat",
+                  "Kamis",
+                  "Senin",
+                  "Sabtu",
+                  "Rabu",
+                  "Selasa"
+                ],
+                "petunjuk": "24, 36, 42, 48, 50, 60.",
+                "alasan": "Urutan kunci: Jumat, Kamis, Senin, Sabtu, Rabu, Selasa."
+              },
+              {
+                "id": "p3-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahun dari perolehan medali emas paling sedikit.",
+                "butir": [
+                  "2017",
+                  "2015",
+                  "2013",
+                  "2021",
+                  "2019"
+                ],
+                "petunjuk": "38, 47, 65, 69, 72.",
+                "alasan": "Dari tabel medali emas: 2017, 2015, 2013, 2021, lalu 2019."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: diagram batang ganda dan analisis data (TP 8.8-8.10).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Membandingkan dua diagram",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Dua diagram siswa laki-laki dan perempuan berskala berbeda. Bolehkah dibandingkan dari tinggi batang saja?",
+                "pilihan": [
+                  {
+                    "id": "boleh-cukup-lihat-tinggi-batang",
+                    "label": "Boleh, cukup lihat tinggi batang"
+                  },
+                  {
+                    "id": "tidak-skalanya-harus-sama-dulu",
+                    "label": "Tidak, skalanya harus sama dulu"
+                  }
+                ],
+                "kunci": "tidak-skalanya-harus-sama-dulu",
+                "petunjuk": "Lihat angka pada sumbu tegak kedua diagram.",
+                "alasan": "Pendapat Asep kurang tepat karena skala kedua diagram berbeda."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kapan dua data sebaiknya tidak digabung menjadi diagram batang ganda?",
+                "pilihan": [
+                  {
+                    "id": "bila-tahunnya-sama",
+                    "label": "Bila tahunnya sama"
+                  },
+                  {
+                    "id": "bila-nilainya-berbeda-sangat-jauh",
+                    "label": "Bila nilainya berbeda sangat jauh"
+                  },
+                  {
+                    "id": "bila-datanya-belasan",
+                    "label": "Bila datanya belasan"
+                  }
+                ],
+                "kunci": "bila-nilainya-berbeda-sangat-jauh",
+                "petunjuk": "Bayangkan ratusan siswa digabung dengan belasan siswa.",
+                "alasan": "Batang yang kecil akan sangat pendek dan sulit dibaca."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Sebaran siswa kelas V",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Tahun 2019 ada 16 siswa laki-laki dan 12 perempuan. Berapa selisihnya?",
+                "pilihan": [
+                  {
+                    "id": "28-siswa",
+                    "label": "28 siswa"
+                  },
+                  {
+                    "id": "2-siswa",
+                    "label": "2 siswa"
+                  },
+                  {
+                    "id": "4-siswa",
+                    "label": "4 siswa"
+                  }
+                ],
+                "kunci": "4-siswa",
+                "petunjuk": "Kurangkan yang lebih banyak dengan yang lebih sedikit.",
+                "alasan": "16 − 12 = 4 siswa."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Tahun 2021 ada 15 siswa laki-laki dan 14 perempuan. Berapa semua siswanya?",
+                "pilihan": [
+                  {
+                    "id": "29-siswa",
+                    "label": "29 siswa"
+                  },
+                  {
+                    "id": "1-siswa",
+                    "label": "1 siswa"
+                  },
+                  {
+                    "id": "30-siswa",
+                    "label": "30 siswa"
+                  }
+                ],
+                "kunci": "29-siswa",
+                "petunjuk": "Jumlahkan keduanya.",
+                "alasan": "15 + 14 = 29 siswa, terbanyak dari semua tahun."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Laki-laki 2017-2021: 14, 11, 16, 12, 15. Perempuan: 10, 13, 12, 16, 14. Kapan perempuan lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "2017-dan-2019",
+                    "label": "2017 dan 2019"
+                  },
+                  {
+                    "id": "2018-dan-2020",
+                    "label": "2018 dan 2020"
+                  },
+                  {
+                    "id": "setiap-tahun",
+                    "label": "Setiap tahun"
+                  }
+                ],
+                "kunci": "2018-dan-2020",
+                "petunjuk": "Bandingkan tiap tahun.",
+                "alasan": "2018: 13 lebih dari 11; 2020: 16 lebih dari 12."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Nilai dan kalori",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Nilai ulangan ke-1 dan ke-2: Komang 50 dan 90, Nisa 70 dan 85. Siapa yang naik paling tinggi?",
+                "pilihan": [
+                  {
+                    "id": "nisa",
+                    "label": "Nisa"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Sama"
+                  },
+                  {
+                    "id": "komang",
+                    "label": "Komang"
+                  }
+                ],
+                "kunci": "komang",
+                "petunjuk": "Hitung kenaikan masing-masing.",
+                "alasan": "Komang naik 40, Nisa naik 15."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Robert 90 lalu 65, Asep 90 lalu 75. Siapa yang turun paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "asep",
+                    "label": "Asep"
+                  },
+                  {
+                    "id": "robert",
+                    "label": "Robert"
+                  },
+                  {
+                    "id": "yohana",
+                    "label": "Yohana"
+                  }
+                ],
+                "kunci": "robert",
+                "petunjuk": "Hitung penurunan masing-masing.",
+                "alasan": "Robert turun 25, Asep turun 15, Yohana turun 5."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Pada diagram kalori per 100 gram, makanan apa yang kalorinya paling rendah?",
+                "pilihan": [
+                  {
+                    "id": "daging-sapi",
+                    "label": "Daging sapi"
+                  },
+                  {
+                    "id": "sayuran-hijau",
+                    "label": "Sayuran hijau"
+                  },
+                  {
+                    "id": "nasi-putih",
+                    "label": "Nasi putih"
+                  }
+                ],
+                "kunci": "sayuran-hijau",
+                "petunjuk": "Cari batang terpendek.",
+                "alasan": "Kunci Buku Guru: sayuran hijau paling rendah, daging sapi paling tinggi."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Pengguna internet",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Kelompok 35-44 tahun: laki-laki 7,40% dan perempuan 5,70%. Berapa totalnya?",
+                "pilihan": [
+                  {
+                    "id": "1-70",
+                    "label": "1,70%"
+                  },
+                  {
+                    "id": "13-10",
+                    "label": "13,10%"
+                  },
+                  {
+                    "id": "12-10",
+                    "label": "12,10%"
+                  }
+                ],
+                "kunci": "13-10",
+                "petunjuk": "Jumlahkan kedua persentase.",
+                "alasan": "7,40% + 5,70% = 13,10%."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Total kelompok 25-34 tahun 34,10% dan 18-24 tahun 30,70%. Berapa selisihnya?",
+                "pilihan": [
+                  {
+                    "id": "3-40",
+                    "label": "3,40%"
+                  },
+                  {
+                    "id": "4-40",
+                    "label": "4,40%"
+                  },
+                  {
+                    "id": "64-80",
+                    "label": "64,80%"
+                  }
+                ],
+                "kunci": "3-40",
+                "petunjuk": "Kurangkan yang besar dengan yang kecil.",
+                "alasan": "34,10% − 30,70% = 3,40%."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Data membantu kita mengambil keputusan.",
+    "Turus membantu mencatat data agar tidak terlewat; frekuensi adalah banyaknya data muncul.",
+    "Pada piktogram, satu gambar mewakili nilai sesuai kunci; bagian gambar mewakili bagian nilainya.",
+    "Diagram batang vertikal atau horizontal perlu judul, label sumbu, dan skala yang tepat.",
+    "Bandingkan diagram yang skalanya sama; diagram batang ganda menggabungkan dua data sekaligus."
+  ]
+}

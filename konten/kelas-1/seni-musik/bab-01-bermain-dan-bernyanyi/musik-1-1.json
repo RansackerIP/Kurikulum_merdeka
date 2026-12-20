@@ -1,0 +1,646 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-1-1",
+    "kelas": 1,
+    "mapel": "musik",
+    "nomor": 1,
+    "judul": "Bermain dan Bernyanyi",
+    "konsep": "lagu nasional dan lagu daerah: mengenal, membedakan, dan menyanyikannya bersama",
+    "tujuan": [
+      "Peserta didik mengidentifikasi lagu nasional dan lagu daerah melalui kegiatan bernyanyi bersama."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas I (Edisi Revisi) hlm. 34-62 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, LKPD hlm. 61, kunci hlm. 170, lampiran lagu). Subbab A-C = Kegiatan Pembelajaran 1-3 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "lagu nasional",
+      "arti": "Lagu yang menumbuhkan rasa cinta tanah air."
+    },
+    {
+      "kata": "lagu daerah",
+      "arti": "Lagu dari berbagai daerah di Indonesia."
+    },
+    {
+      "kata": "lirik",
+      "arti": "Kata-kata yang dinyanyikan dalam lagu."
+    },
+    {
+      "kata": "tebak lagu",
+      "arti": "Permainan menebak judul lagu dari liriknya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "lagu-daerah-satu-provinsi",
+      "anggapan": "Lagu daerah hanya berasal dari satu daerah tertentu.",
+      "pelurusan": "Lagu daerah ada di seluruh Indonesia. Banyak provinsi punya lagu daerah."
+    },
+    {
+      "id": "daerah-sama-nasional",
+      "anggapan": "Semua lagu daerah adalah lagu nasional, dan sebaliknya.",
+      "pelurusan": "Lagu daerah dan lagu nasional berbeda. Ingat contoh masing-masing."
+    },
+    {
+      "id": "semua-lagu-nasional",
+      "anggapan": "Lagu apa saja yang dikenal adalah lagu nasional.",
+      "pelurusan": "Lagu nasional menumbuhkan cinta tanah air. Contohnya Garuda Pancasila."
+    }
+  ],
+  "materi": [
+    {
+      "id": "lagu-nasional",
+      "judul": "Lagu nasional",
+      "penjelasan": [
+        "Ayo bernyanyi lagu nasional bersama-sama!",
+        "Lagu nasional menumbuhkan rasa cinta tanah air.",
+        "Contohnya Garuda Pancasila dan Ibu Kita Kartini.",
+        "Bagimu Negeri juga lagu nasional.",
+        "Dengarkan liriknya baik-baik.",
+        "Apa pesan lagu itu untukmu?",
+        "Kita bisa bernyanyi sambil menggerakkan badan."
+      ],
+      "contoh": [
+        "Bernyanyi Garuda Pancasila bersama teman.",
+        "Mengibarkan bendera merah putih sambil bernyanyi."
+      ],
+      "ideInteraksi": "Kak Tata memutar cuplikan lagu nasional. Anak ikut bernyanyi, lalu mengetuk gambar yang cocok dengan isi liriknya.",
+      "gambar": [
+        "Anak-anak bernyanyi bersama di kelas, bendera merah putih di depan kelas.",
+        "Kartu lagu nasional: Garuda Pancasila, Ibu Kita Kartini, Bagimu Negeri."
+      ]
+    },
+    {
+      "id": "poster-lagu",
+      "judul": "Poster lagu nasional",
+      "penjelasan": [
+        "Pilih satu lagu nasional yang kamu dengar.",
+        "Buat poster tentang lagu itu.",
+        "Gambar isi liriknya.",
+        "Boleh juga gambar lambang negara, seperti Garuda.",
+        "Ceritakan postermu kepada teman."
+      ],
+      "contoh": [
+        "Poster Garuda Pancasila dengan gambar burung Garuda."
+      ],
+      "ideInteraksi": "Anak menempel stiker gambar ke poster kosong sesuai lagu yang dipilih, lalu Kak Tata membacakan judul lagunya.",
+      "gambar": [
+        "Poster karya anak bergambar Garuda dan bendera merah putih."
+      ]
+    },
+    {
+      "id": "lagu-daerah",
+      "judul": "Lagu daerah",
+      "penjelasan": [
+        "Indonesia punya banyak daerah.",
+        "Banyak daerah punya lagu sendiri.",
+        "Lagu itu disebut lagu daerah.",
+        "Lagu daerah berasal dari berbagai provinsi.",
+        "Contohnya Apuse, Anak Kambing Saya, dan Ampar-Ampar Pisang.",
+        "Lagu daerah mengenalkan keberagaman budaya Indonesia.",
+        "Bernyanyi lagu daerah membuat kita percaya diri."
+      ],
+      "contoh": [
+        "Bernyanyi Ampar-Ampar Pisang sambil bergerak.",
+        "Bernyanyi lagu daerah dari tempat tinggalmu."
+      ],
+      "ideInteraksi": "Anak melihat gambar rumah adat dan pakaian adat Nusantara. Kak Tata memutar lagu daerah, anak ikut bernyanyi sambil bergerak.",
+      "gambar": [
+        "Rumah adat dan pakaian adat dari berbagai daerah Indonesia.",
+        "Kartu lagu daerah: Apuse, Anak Kambing Saya, Ampar-Ampar Pisang."
+      ]
+    },
+    {
+      "id": "ekspresi-lagu",
+      "judul": "Suasana lagu",
+      "penjelasan": [
+        "Tiap lagu punya suasana.",
+        "Ada lagu yang membuat kita tersenyum.",
+        "Ada lagu yang membuat kita tertawa.",
+        "Ada juga lagu yang membuat kita sedih.",
+        "Dengarkan lagunya, lalu pilih wajah yang cocok.",
+        "Ceritakan alasanmu kepada teman."
+      ],
+      "ideInteraksi": "Anak mendengar cuplikan lagu daerah, lalu mengetuk wajah tersenyum, tertawa, atau sedih. Semua pilihan diterima; Kak Tata menanyakan alasannya.",
+      "gambar": [
+        "Tiga wajah: tersenyum, tertawa, menangis."
+      ]
+    },
+    {
+      "id": "beda-lagu",
+      "judul": "Lagu nasional atau lagu daerah?",
+      "penjelasan": [
+        "Lagu nasional menumbuhkan cinta tanah air.",
+        "Lagu daerah mengenalkan budaya dari berbagai daerah.",
+        "Indonesia Raya dan Garuda Pancasila adalah lagu nasional.",
+        "Rasa Sayange dan Yamko Rambe Yamko adalah lagu daerah.",
+        "Gundhul Pacul juga lagu daerah.",
+        "Dengarkan lagunya, lalu tebak jenisnya."
+      ],
+      "contoh": [
+        "Indonesia Raya: lagu nasional.",
+        "Rasa Sayange: lagu daerah."
+      ],
+      "ideInteraksi": "Anak memilah kartu lagu ke dua kotak: lagu daerah dan lagu nasional. Kak Tata memutar cuplikan tiap lagu.",
+      "gambar": [
+        "Dua kotak berlabel Lagu Daerah dan Lagu Nasional, dengan kartu lagu di atasnya."
+      ]
+    },
+    {
+      "id": "tebak-lagu",
+      "judul": "Bermain tebak lagu",
+      "penjelasan": [
+        "Ayo bermain tebak lagu!",
+        "Kelas dibagi menjadi dua kelompok.",
+        "Guru menyebut judul lagu.",
+        "Kelompok yang lebih dulu angkat tangan boleh menjawab.",
+        "Susun potongan lirik sesuai urutan lagu.",
+        "Waktunya enam puluh detik.",
+        "Kalau susunannya tepat, semua bernyanyi sambil bergerak."
+      ],
+      "contoh": [
+        "Lirik: Mana di mana, anak kambing saya."
+      ],
+      "ideInteraksi": "Puzzle lirik: anak menyeret potongan lirik bergambar ke urutan yang tepat sebelum waktu habis. Bila tepat, lagu diputar dan tokoh bernyanyi sambil bergerak.",
+      "gambar": [
+        "Dua keranjang berisi puzzle kata bergambar; tiap ikatan satu judul lagu.",
+        "Maskot bintang sebagai hadiah."
+      ]
+    }
+  ],
+  "ideGame": "Tebak Lagu: dua tim tokoh berlomba menyusun puzzle lirik bergambar dalam 60 detik. Tim yang susunannya tepat mengangkat maskot bintang, lalu semua bernyanyi dengan gerak dan lagu.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyanyikan lagu nasional dan lagu daerah di rumah sampai hafal.",
+      "belum-konsisten": "Putar lagu nasional dan lagu daerah bergantian. Ajak anak menebak jenis lagunya.",
+      "perlu-didampingi": "Nyanyikan satu lagu nasional dan satu lagu daerah bersama anak tiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal lagu nasional",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pilih lagu nasional",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu nasional?",
+                "pilihan": [
+                  {
+                    "id": "rasa-sayange",
+                    "label": "Rasa Sayange"
+                  },
+                  {
+                    "id": "garuda",
+                    "label": "Garuda Pancasila"
+                  },
+                  {
+                    "id": "gundhul",
+                    "label": "Gundhul Pacul"
+                  }
+                ],
+                "kunci": "garuda",
+                "petunjuk": "Lagu mana yang menumbuhkan cinta tanah air?",
+                "alasan": "Garuda Pancasila adalah lagu nasional."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu nasional?",
+                "pilihan": [
+                  {
+                    "id": "yamko",
+                    "label": "Yamko Rambe Yamko"
+                  },
+                  {
+                    "id": "ampar",
+                    "label": "Ampar-Ampar Pisang"
+                  },
+                  {
+                    "id": "indonesia-raya",
+                    "label": "Indonesia Raya"
+                  }
+                ],
+                "kunci": "indonesia-raya",
+                "petunjuk": "Ingat lagu yang dinyanyikan saat upacara bendera.",
+                "alasan": "Indonesia Raya adalah lagu nasional."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu nasional?",
+                "pilihan": [
+                  {
+                    "id": "apuse",
+                    "label": "Apuse"
+                  },
+                  {
+                    "id": "kartini",
+                    "label": "Ibu Kita Kartini"
+                  },
+                  {
+                    "id": "anak-kambing",
+                    "label": "Anak Kambing Saya"
+                  }
+                ],
+                "kunci": "kartini",
+                "petunjuk": "Ingat contoh lagu nasional dari Kak Tata.",
+                "alasan": "Ibu Kita Kartini adalah lagu nasional."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Gunanya lagu nasional",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Lagu nasional menumbuhkan rasa apa?",
+                "pilihan": [
+                  {
+                    "id": "takut",
+                    "label": "Rasa takut"
+                  },
+                  {
+                    "id": "kantuk",
+                    "label": "Rasa mengantuk"
+                  },
+                  {
+                    "id": "cinta",
+                    "label": "Cinta tanah air"
+                  }
+                ],
+                "kunci": "cinta",
+                "petunjuk": "Lagu nasional bercerita tentang negeri kita.",
+                "alasan": "Lagu nasional menumbuhkan rasa cinta tanah air."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bernyanyi lagu nasional, apa yang bisa dikibarkan?",
+                "pilihan": [
+                  {
+                    "id": "bendera",
+                    "label": "Bendera merah putih"
+                  },
+                  {
+                    "id": "layangan",
+                    "label": "Layang-layang"
+                  },
+                  {
+                    "id": "payung",
+                    "label": "Payung"
+                  }
+                ],
+                "kunci": "bendera",
+                "petunjuk": "Pilih benda yang menjadi lambang negara kita.",
+                "alasan": "Bendera merah putih bisa dikibarkan saat menyanyikan lagu nasional."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Mengenal lagu daerah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pilih lagu daerah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "indonesia-raya",
+                    "label": "Indonesia Raya"
+                  },
+                  {
+                    "id": "ampar",
+                    "label": "Ampar-Ampar Pisang"
+                  },
+                  {
+                    "id": "bagimu",
+                    "label": "Bagimu Negeri"
+                  }
+                ],
+                "kunci": "ampar",
+                "petunjuk": "Dua lagu lainnya lagu nasional.",
+                "alasan": "Ampar-Ampar Pisang adalah lagu daerah."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "apuse",
+                    "label": "Apuse"
+                  },
+                  {
+                    "id": "garuda",
+                    "label": "Garuda Pancasila"
+                  },
+                  {
+                    "id": "indonesia-raya",
+                    "label": "Indonesia Raya"
+                  }
+                ],
+                "kunci": "apuse",
+                "petunjuk": "Dua lagu lainnya lagu nasional.",
+                "alasan": "Apuse adalah lagu daerah."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "kartini",
+                    "label": "Ibu Kita Kartini"
+                  },
+                  {
+                    "id": "garuda",
+                    "label": "Garuda Pancasila"
+                  },
+                  {
+                    "id": "anak-kambing",
+                    "label": "Anak Kambing Saya"
+                  }
+                ],
+                "kunci": "anak-kambing",
+                "petunjuk": "Dua lagu lainnya lagu nasional.",
+                "alasan": "Anak Kambing Saya adalah lagu daerah."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Asal dan guna lagu daerah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Lagu daerah berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Hanya satu daerah",
+                    "kesalahan": "lagu-daerah-satu-provinsi"
+                  },
+                  {
+                    "id": "berbagai",
+                    "label": "Berbagai daerah di Indonesia"
+                  },
+                  {
+                    "id": "luar",
+                    "label": "Negara lain"
+                  }
+                ],
+                "kunci": "berbagai",
+                "petunjuk": "Ingat, Indonesia punya banyak daerah.",
+                "alasan": "Lagu daerah berasal dari berbagai provinsi di Indonesia."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lagu daerah mengenalkan kita pada apa?",
+                "pilihan": [
+                  {
+                    "id": "hitung",
+                    "label": "Cara berhitung"
+                  },
+                  {
+                    "id": "masak",
+                    "label": "Cara memasak"
+                  },
+                  {
+                    "id": "budaya",
+                    "label": "Keberagaman budaya Indonesia"
+                  }
+                ],
+                "kunci": "budaya",
+                "petunjuk": "Lagu daerah datang dari banyak daerah.",
+                "alasan": "Lagu daerah mengenalkan keberagaman budaya Indonesia."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membedakan lagu dan bermain tebak lagu",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Lagu daerah atau nasional",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Rasa Sayange termasuk lagu apa?",
+                "gambar": "Gambar hati tersenyum, penanda lagu Rasa Sayange.",
+                "pilihan": [
+                  {
+                    "id": "daerah",
+                    "label": "Lagu daerah"
+                  },
+                  {
+                    "id": "nasional",
+                    "label": "Lagu nasional",
+                    "kesalahan": "daerah-sama-nasional"
+                  }
+                ],
+                "kunci": "daerah",
+                "petunjuk": "Ingat contoh lagu daerah dari Kak Tata.",
+                "alasan": "Rasa Sayange adalah lagu daerah."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Indonesia Raya termasuk lagu apa?",
+                "gambar": "Bendera merah putih berkibar.",
+                "pilihan": [
+                  {
+                    "id": "daerah",
+                    "label": "Lagu daerah",
+                    "kesalahan": "daerah-sama-nasional"
+                  },
+                  {
+                    "id": "nasional",
+                    "label": "Lagu nasional"
+                  }
+                ],
+                "kunci": "nasional",
+                "petunjuk": "Lagu ini dinyanyikan saat upacara bendera.",
+                "alasan": "Indonesia Raya adalah lagu nasional."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Yamko Rambe Yamko termasuk lagu apa?",
+                "gambar": "Anak berpakaian adat dengan hiasan kepala bulu.",
+                "pilihan": [
+                  {
+                    "id": "nasional",
+                    "label": "Lagu nasional",
+                    "kesalahan": "daerah-sama-nasional"
+                  },
+                  {
+                    "id": "daerah",
+                    "label": "Lagu daerah"
+                  }
+                ],
+                "kunci": "daerah",
+                "petunjuk": "Ingat contoh lagu daerah dari Kak Tata.",
+                "alasan": "Yamko Rambe Yamko adalah lagu daerah."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Garuda Pancasila termasuk lagu apa?",
+                "gambar": "Lambang Garuda Pancasila.",
+                "pilihan": [
+                  {
+                    "id": "nasional",
+                    "label": "Lagu nasional"
+                  },
+                  {
+                    "id": "daerah",
+                    "label": "Lagu daerah",
+                    "kesalahan": "daerah-sama-nasional"
+                  }
+                ],
+                "kunci": "nasional",
+                "petunjuk": "Lagu ini tentang lambang negara kita.",
+                "alasan": "Garuda Pancasila adalah lagu nasional."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Tebak judul dari lirik",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa judul lagu ini?",
+                "kutipan": "Mana di mana, anak kambing saya",
+                "pilihan": [
+                  {
+                    "id": "ampar",
+                    "label": "Ampar-Ampar Pisang"
+                  },
+                  {
+                    "id": "anak-kambing",
+                    "label": "Anak Kambing Saya"
+                  },
+                  {
+                    "id": "apuse",
+                    "label": "Apuse"
+                  }
+                ],
+                "kunci": "anak-kambing",
+                "petunjuk": "Lirik ini bercerita tentang hewan.",
+                "alasan": "Lirik itu dari lagu Anak Kambing Saya."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa judul lagu ini?",
+                "kutipan": "Ampar ampar pisang, pisangku balum masak",
+                "pilihan": [
+                  {
+                    "id": "gundhul",
+                    "label": "Gundhul Pacul"
+                  },
+                  {
+                    "id": "rasa-sayange",
+                    "label": "Rasa Sayange"
+                  },
+                  {
+                    "id": "ampar",
+                    "label": "Ampar-Ampar Pisang"
+                  }
+                ],
+                "kunci": "ampar",
+                "petunjuk": "Cari judul yang ada di liriknya.",
+                "alasan": "Lirik itu dari lagu Ampar-Ampar Pisang."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa judul lagu ini?",
+                "kutipan": "Gundhul-gundhul pacul cul, gembelengan",
+                "pilihan": [
+                  {
+                    "id": "suwe",
+                    "label": "Suwe Ora Jamu"
+                  },
+                  {
+                    "id": "apuse",
+                    "label": "Apuse"
+                  },
+                  {
+                    "id": "gundhul",
+                    "label": "Gundhul Pacul"
+                  }
+                ],
+                "kunci": "gundhul",
+                "petunjuk": "Cari judul yang ada di liriknya.",
+                "alasan": "Lirik itu dari lagu Gundhul Pacul."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Susun potongan lirik",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun liriknya sesuai lagu Anak Kambing Saya.",
+                "butir": [
+                  "Mana di mana,",
+                  "anak kambing saya",
+                  "Anak kambing tuan",
+                  "ada di pohon waru"
+                ],
+                "petunjuk": "Nyanyikan pelan-pelan dari awal.",
+                "alasan": "Lagunya dimulai dengan mana di mana, anak kambing saya."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun liriknya sesuai lagu Suwe Ora Jamu.",
+                "butir": [
+                  "Suwe ora jamu",
+                  "Jamu godhong tela",
+                  "Suwe ora ketemu",
+                  "Ketemu pisan gawe gela"
+                ],
+                "petunjuk": "Lagunya dimulai dengan judulnya.",
+                "alasan": "Lagunya dimulai dengan suwe ora jamu, jamu godhong tela."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Lagu nasional menumbuhkan rasa cinta tanah air.",
+    "Garuda Pancasila dan Indonesia Raya adalah lagu nasional.",
+    "Lagu daerah berasal dari berbagai daerah di Indonesia.",
+    "Ampar-Ampar Pisang dan Apuse adalah lagu daerah.",
+    "Kita bisa bernyanyi sambil menggerakkan badan."
+  ]
+}

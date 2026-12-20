@@ -1,0 +1,884 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-10",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 10,
+    "judul": "Yummy fried chicken",
+    "konsep": "menyebut nama makanan dan minuman, lalu bertanya dan menjawab Do you like ...? Yes/No",
+    "tujuan": [
+      "Peserta didik dapat mengucapkan dan menyebutkan nama makanan dan minuman. Peserta didik juga dapat menggunakan yes/no question dengan menggunakan nama makanan dan minuman",
+      "Students are able to say food and drink.",
+      "Students are able to mention food and drink.",
+      "Students are able to use “yes/no” question through the concept of food and drink."
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 96-105; Student's Book hlm. 111-124",
+    "catatan": "Unit 10 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "Do you like ...?",
+      "arti": "Apakah kamu suka ...?"
+    },
+    {
+      "kata": "Yes / No",
+      "arti": "ya / tidak"
+    },
+    {
+      "kata": "I like ...",
+      "arti": "Aku suka ..."
+    },
+    {
+      "kata": "doesn't like",
+      "arti": "tidak suka"
+    },
+    {
+      "kata": "a glass of",
+      "arti": "segelas"
+    },
+    {
+      "kata": "a cup of",
+      "arti": "secangkir"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "like-likes",
+      "anggapan": "Cici like noodle.",
+      "pelurusan": "Untuk satu orang lain pakai likes: Made likes fried chicken."
+    },
+    {
+      "id": "doesnt-like",
+      "anggapan": "Tidak suka ditulis Cici not like noodle.",
+      "pelurusan": "Tidak suka ditulis doesn't like: Cici doesn't like noodle."
+    },
+    {
+      "id": "chicken-fried-chicken",
+      "anggapan": "Ayam goreng disebut chicken fried.",
+      "pelurusan": "Kata fried di depan: fried chicken, fried fish, fried egg."
+    }
+  ],
+  "materi": [
+    {
+      "id": "rap-makanan",
+      "judul": "Rap makanan",
+      "penjelasan": [
+        "Ayo membawakan rap bersama.",
+        "Hello hello hello, hello my friend.",
+        "Let's say the food.",
+        "This is fish. Yummy yummy yummy.",
+        "This is fried egg. Yummy yummy yummy.",
+        "Fried chicken and noodle. Eemm yummy."
+      ],
+      "contoh": [
+        "This is fish. Yummy yummy yummy."
+      ],
+      "ideInteraksi": "Makanan muncul satu per satu mengikuti irama rap; anak mengetuk makanan yang disebut.",
+      "gambar": [
+        "Kimi bernyanyi di atas papan lirik rap."
+      ]
+    },
+    {
+      "id": "nama-makanan-minuman",
+      "judul": "Nama makanan dan minuman",
+      "penjelasan": [
+        "Makanan: fried chicken, fried fish, noodle, fried egg.",
+        "Minuman: milk, orange juice, tea, coffee.",
+        "Fried artinya digoreng.",
+        "Fried chicken artinya ayam goreng."
+      ],
+      "contoh": [
+        "fried chicken",
+        "orange juice"
+      ],
+      "ideInteraksi": "Anak mengetuk gambar makanan atau minuman; Kak Tata menyebut namanya, anak menirukan.",
+      "gambar": [
+        "Delapan gambar: ayam goreng, ikan goreng, mi, susu, jus jeruk, telur goreng, teh, kopi, masing-masing dengan nama."
+      ]
+    },
+    {
+      "id": "tempel-makanan",
+      "judul": "Tempel makanan",
+      "penjelasan": [
+        "Gunting gambar makanan dan minuman.",
+        "Tempel di lingkaran yang namanya cocok.",
+        "Lalu sebut namanya: This is fried fish."
+      ],
+      "contoh": [
+        "This is fried fish.",
+        "This is milk."
+      ],
+      "ideInteraksi": "Anak menyeret gambar makanan ke lingkaran bernama.",
+      "gambar": [
+        "Delapan lingkaran kosong bernama makanan dan minuman.",
+        "Potongan gambar makanan dan minuman bergaris putus."
+      ]
+    },
+    {
+      "id": "do-you-like",
+      "judul": "Do you like ...?",
+      "penjelasan": [
+        "Ibu bertanya: Do you like fried chicken, Cici?",
+        "Cici menjawab: Yes, Mom.",
+        "Kalau tidak suka, jawab: No.",
+        "Tanya sepuluh teman. Tulis Yes atau No di tabel."
+      ],
+      "contoh": [
+        "Do you like noodle? Yes.",
+        "Do you like coffee? No."
+      ],
+      "ideInteraksi": "Anak memilih gambar makanan, Kak Tata bertanya Do you like ...?, anak menekan Yes atau No.",
+      "gambar": [
+        "Ibu membawa ayam goreng bertanya kepada Cici.",
+        "Tabel survei: No, foods and drinks, Friends Name, Yes/No."
+      ]
+    },
+    {
+      "id": "what-do-you-like",
+      "judul": "What do you like?",
+      "penjelasan": [
+        "Berdiri melingkar. Lempar bola.",
+        "Guru bertanya: What do you like?",
+        "Yang menangkap bola menjawab.",
+        "I like fried chicken."
+      ],
+      "contoh": [
+        "What do you like? I like noodle."
+      ],
+      "ideInteraksi": "Bola berputar diiringi lagu; saat lagu berhenti, anak menjawab What do you like?",
+      "gambar": [
+        "Guru bertanya What do you like?, anak melingkar dengan bola, satu anak menjawab I like fried chicken."
+      ]
+    },
+    {
+      "id": "suka-tidak-suka",
+      "judul": "Likes dan doesn't like",
+      "penjelasan": [
+        "Untuk orang lain kita pakai likes.",
+        "Made likes fried chicken.",
+        "Aisyah likes a glass of orange.",
+        "Kalau tidak suka, pakai doesn't like.",
+        "Cici doesn't like noodle.",
+        "Joshua doesn't like a cup of coffee."
+      ],
+      "contoh": [
+        "Pak Ilham likes a glass of tea.",
+        "Cici doesn't like noodle."
+      ],
+      "ideInteraksi": "Anak menarik garis dari tokoh ke kalimat yang cocok.",
+      "gambar": [
+        "Cici, Made, Aisyah, Joshua, Pak Ilham di kiri; lima kalimat di kanan."
+      ]
+    },
+    {
+      "id": "simak-makanan",
+      "judul": "Dengar dan centang",
+      "penjelasan": [
+        "Dengarkan Kak Tata.",
+        "It is a plate of fish.",
+        "Aisyah likes a glass of orange juice.",
+        "Mr. Udin likes a slice of bread and a glass of water.",
+        "Centang gambar yang cocok."
+      ],
+      "contoh": [
+        "It is a plate of fish."
+      ],
+      "ideInteraksi": "Kak Tata membacakan kalimat; anak mengetuk kotak centang di gambar yang cocok.",
+      "gambar": [
+        "Enam gambar: ikan di piring, jeruk, dua anak laki-laki, Aisyah dan Cici, jus jeruk, air dan roti."
+      ]
+    },
+    {
+      "id": "gambar-makanan",
+      "judul": "Gambar makanan",
+      "penjelasan": [
+        "Baca kalimatnya. Gambar makanannya di piring.",
+        "Aisyah has three ice creams.",
+        "Cici has four oranges.",
+        "Joshua has two fried eggs.",
+        "Made has one fried fish."
+      ],
+      "contoh": [
+        "Cici has four oranges."
+      ],
+      "ideInteraksi": "Anak menyeret makanan ke piring tokoh sesuai jumlah dalam kalimat.",
+      "gambar": [
+        "Aisyah, Cici, Joshua, Made masing-masing memegang piring kosong."
+      ]
+    }
+  ],
+  "ideGame": "Warung Kak Tata: pelanggan bertanya Do you like ...? atau bilang I like ..., anak menyajikan makanan dan minuman yang cocok ke meja.",
+  "latihan": {
+    "saran": {
+      "baik": "Saat makan, ajak anak bertanya: Do you like fried egg? Yes or No?",
+      "belum-konsisten": "Sebut nama makanan di meja makan bersama: fried chicken, milk, tea.",
+      "perlu-didampingi": "Nyanyikan rap makanan sambil menunjuk makanan sungguhan."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Nama makanan dan minuman",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama makanan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama makanan ini?",
+                "gambar": "Sepiring ayam goreng",
+                "pilihan": [
+                  {
+                    "id": "fried-chicken",
+                    "label": "fried chicken"
+                  },
+                  {
+                    "id": "fried-fish",
+                    "label": "fried fish"
+                  },
+                  {
+                    "id": "noodle",
+                    "label": "noodle"
+                  }
+                ],
+                "kunci": "fried-chicken",
+                "petunjuk": "Ayam yang digoreng.",
+                "alasan": "Ayam goreng adalah fried chicken."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama makanan ini?",
+                "gambar": "Sepiring mi",
+                "pilihan": [
+                  {
+                    "id": "fried-egg",
+                    "label": "fried egg"
+                  },
+                  {
+                    "id": "noodle",
+                    "label": "noodle"
+                  },
+                  {
+                    "id": "fried-fish",
+                    "label": "fried fish"
+                  }
+                ],
+                "kunci": "noodle",
+                "petunjuk": "Panjang-panjang di piring.",
+                "alasan": "Mi dalam bahasa Inggris adalah noodle."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa nama makanan ini?",
+                "gambar": "Sepiring telur goreng",
+                "pilihan": [
+                  {
+                    "id": "fried-chicken",
+                    "label": "fried chicken"
+                  },
+                  {
+                    "id": "noodle",
+                    "label": "noodle"
+                  },
+                  {
+                    "id": "fried-egg",
+                    "label": "fried egg"
+                  }
+                ],
+                "kunci": "fried-egg",
+                "petunjuk": "Telur yang digoreng.",
+                "alasan": "Telur goreng adalah fried egg."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Nama minuman",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama minuman ini?",
+                "gambar": "Segelas susu dan kotak susu",
+                "pilihan": [
+                  {
+                    "id": "milk",
+                    "label": "milk"
+                  },
+                  {
+                    "id": "tea",
+                    "label": "tea"
+                  },
+                  {
+                    "id": "coffee",
+                    "label": "coffee"
+                  }
+                ],
+                "kunci": "milk",
+                "petunjuk": "Minuman putih dari sapi.",
+                "alasan": "Susu dalam bahasa Inggris adalah milk."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama minuman ini?",
+                "gambar": "Segelas jus jeruk dengan sedotan",
+                "pilihan": [
+                  {
+                    "id": "milk",
+                    "label": "milk"
+                  },
+                  {
+                    "id": "orange-juice",
+                    "label": "orange juice"
+                  },
+                  {
+                    "id": "tea",
+                    "label": "tea"
+                  }
+                ],
+                "kunci": "orange-juice",
+                "petunjuk": "Dibuat dari buah jeruk.",
+                "alasan": "Jus jeruk adalah orange juice."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa nama minuman ini?",
+                "gambar": "Secangkir kopi panas",
+                "pilihan": [
+                  {
+                    "id": "orange-juice",
+                    "label": "orange juice"
+                  },
+                  {
+                    "id": "milk",
+                    "label": "milk"
+                  },
+                  {
+                    "id": "coffee",
+                    "label": "coffee"
+                  }
+                ],
+                "kunci": "coffee",
+                "petunjuk": "Minuman hitam yang panas.",
+                "alasan": "Kopi dalam bahasa Inggris adalah coffee."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melanjutkan rap",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan rap: Let's say the ___.",
+                "pilihan": [
+                  {
+                    "id": "food",
+                    "label": "food"
+                  },
+                  {
+                    "id": "friend",
+                    "label": "friend"
+                  },
+                  {
+                    "id": "fish",
+                    "label": "fish"
+                  }
+                ],
+                "kunci": "food",
+                "petunjuk": "Kita menyebut makanan.",
+                "alasan": "Lagunya: Let's say the food."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan rap: This is fried ___.",
+                "pilihan": [
+                  {
+                    "id": "milk",
+                    "label": "milk"
+                  },
+                  {
+                    "id": "egg",
+                    "label": "egg"
+                  },
+                  {
+                    "id": "tea",
+                    "label": "tea"
+                  }
+                ],
+                "kunci": "egg",
+                "petunjuk": "Ingat lagunya.",
+                "alasan": "Lagunya: This is fried egg."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan rap: Fried chicken and ___.",
+                "pilihan": [
+                  {
+                    "id": "coffee",
+                    "label": "coffee"
+                  },
+                  {
+                    "id": "fish",
+                    "label": "fish"
+                  },
+                  {
+                    "id": "noodle",
+                    "label": "noodle"
+                  }
+                ],
+                "kunci": "noodle",
+                "petunjuk": "Ingat lagunya.",
+                "alasan": "Lagunya: Fried chicken and noodle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Do you like ...?",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menjawab Do you like",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Cici suka ayam goreng. Do you like fried chicken, Cici?",
+                "gambar": "Ibu membawa ayam goreng kepada Cici.",
+                "pilihan": [
+                  {
+                    "id": "yes-mom",
+                    "label": "Yes, Mom."
+                  },
+                  {
+                    "id": "no-mom",
+                    "label": "No, Mom."
+                  }
+                ],
+                "kunci": "yes-mom",
+                "petunjuk": "Cici suka.",
+                "alasan": "Cici suka, jadi menjawab Yes, Mom."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Lisa tidak suka kopi. Do you like coffee, Lisa?",
+                "gambar": "Secangkir kopi panas",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  }
+                ],
+                "kunci": "no",
+                "petunjuk": "Lisa tidak suka.",
+                "alasan": "Tidak suka dijawab No."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kamu suka mi. Do you like noodle?",
+                "gambar": "Sepiring mi",
+                "pilihan": [
+                  {
+                    "id": "yes",
+                    "label": "Yes."
+                  },
+                  {
+                    "id": "no",
+                    "label": "No."
+                  }
+                ],
+                "kunci": "yes",
+                "petunjuk": "Kamu suka mi.",
+                "alasan": "Suka dijawab Yes."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Bertanya kepada teman",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin tahu apakah temanmu suka teh. Apa tanyamu?",
+                "pilihan": [
+                  {
+                    "id": "do-you-like-tea",
+                    "label": "Do you like tea?"
+                  },
+                  {
+                    "id": "i-like-tea",
+                    "label": "I like tea."
+                  },
+                  {
+                    "id": "this-is-tea",
+                    "label": "This is tea."
+                  }
+                ],
+                "kunci": "do-you-like-tea",
+                "petunjuk": "Kalimat tanya dimulai Do you.",
+                "alasan": "Untuk bertanya suka atau tidak: Do you like tea?"
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Do you ___ fried fish?",
+                "gambar": "Sepiring ikan goreng",
+                "pilihan": [
+                  {
+                    "id": "likes",
+                    "label": "likes"
+                  },
+                  {
+                    "id": "like",
+                    "label": "like"
+                  },
+                  {
+                    "id": "has",
+                    "label": "has"
+                  }
+                ],
+                "kunci": "like",
+                "petunjuk": "Setelah Do you pakai like.",
+                "alasan": "Do you like fried fish?"
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "What do you like?",
+                "pilihan": [
+                  {
+                    "id": "i-like-fried-chicken",
+                    "label": "I like fried chicken."
+                  },
+                  {
+                    "id": "yes-i-like",
+                    "label": "Yes, I like."
+                  },
+                  {
+                    "id": "do-you-like",
+                    "label": "Do you like?"
+                  }
+                ],
+                "kunci": "i-like-fried-chicken",
+                "petunjuk": "Sebut makanan kesukaanmu.",
+                "alasan": "Jawabannya I like ... seperti I like fried chicken."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Pasangkan tokoh dan kalimat",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tokoh dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Cici menolak sepiring mi",
+                    "kanan": "Cici doesn't like noodle."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Made senang makan ayam goreng",
+                    "kanan": "Made likes fried chicken."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Pak Ilham memegang teh",
+                    "kanan": "Pak Ilham likes a glass of tea."
+                  }
+                ],
+                "petunjuk": "Lihat apa yang dipegang tiap tokoh.",
+                "alasan": "Cici tidak suka mi, Made suka ayam goreng, Pak Ilham suka teh."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tokoh dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Aisyah memegang jus jeruk",
+                    "kanan": "Aisyah likes a glass of orange."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Joshua menolak secangkir kopi",
+                    "kanan": "Joshua doesn't like a cup of coffee."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Made senang makan ayam goreng",
+                    "kanan": "Made likes fried chicken."
+                  }
+                ],
+                "petunjuk": "Lihat apa yang dipegang tiap tokoh.",
+                "alasan": "Aisyah suka jus jeruk, Joshua tidak suka kopi, Made suka ayam goreng."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tokoh dengan kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar 1",
+                    "gambarKiri": "Pak Ilham memegang teh",
+                    "kanan": "Pak Ilham likes a glass of tea."
+                  },
+                  {
+                    "kiri": "Gambar 2",
+                    "gambarKiri": "Cici menolak sepiring mi",
+                    "kanan": "Cici doesn't like noodle."
+                  },
+                  {
+                    "kiri": "Gambar 3",
+                    "gambarKiri": "Joshua menolak secangkir kopi",
+                    "kanan": "Joshua doesn't like a cup of coffee."
+                  }
+                ],
+                "petunjuk": "Lihat apa yang dipegang tiap tokoh.",
+                "alasan": "Pak Ilham suka teh, Cici tidak suka mi, Joshua tidak suka kopi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menyimak dan menghitung makanan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Dengar dan pilih gambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Dengar Kak Tata: It is a plate of fish. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Ikan di piring"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Dua buah jeruk"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Jus jeruk"
+                  }
+                ],
+                "kunci": "gambar-1",
+                "petunjuk": "Plate of fish: ikan di piring.",
+                "alasan": "It is a plate of fish artinya ini sepiring ikan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Dengar: Aisyah likes a glass of orange juice. Mana gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Air putih dan roti"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Jus jeruk"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Ikan di piring"
+                  }
+                ],
+                "kunci": "gambar-2",
+                "petunjuk": "A glass of orange juice.",
+                "alasan": "Segelas jus jeruk ada di gambar 2."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata membaca kalimat. Mana gambarnya?",
+                "cerita": "Kak Tata: Mr. Udin likes a slice of bread and a glass of water.",
+                "pilihan": [
+                  {
+                    "id": "gambar-1",
+                    "label": "Gambar 1",
+                    "gambar": "Jus jeruk"
+                  },
+                  {
+                    "id": "gambar-2",
+                    "label": "Gambar 2",
+                    "gambar": "Dua buah jeruk"
+                  },
+                  {
+                    "id": "gambar-3",
+                    "label": "Gambar 3",
+                    "gambar": "Air putih dan roti"
+                  }
+                ],
+                "kunci": "gambar-3",
+                "petunjuk": "Roti dan air putih.",
+                "alasan": "Mr. Udin likes a slice of bread and a glass of water. Roti dan air ada di gambar 3."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menghitung makanan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Aisyah has three ice creams. Berapa es krim Aisyah?",
+                "gambar": "Aisyah memegang piring kosong.",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Three artinya tiga.",
+                "alasan": "Aisyah punya tiga es krim."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Cici has four oranges. Berapa jeruk Cici?",
+                "gambar": "Cici memegang piring kosong.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Four artinya empat.",
+                "alasan": "Cici punya empat jeruk."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Joshua has two fried eggs. Berapa telur Joshua?",
+                "gambar": "Joshua memegang piring kosong.",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Two artinya dua.",
+                "alasan": "Joshua punya dua telur goreng."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Made",
+                  "likes",
+                  "fried",
+                  "chicken."
+                ],
+                "petunjuk": "Mulai dengan nama.",
+                "alasan": "Kalimatnya: Made likes fried chicken."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Do",
+                  "you",
+                  "like",
+                  "noodle?"
+                ],
+                "petunjuk": "Kalimat tanya dimulai Do.",
+                "alasan": "Kalimatnya: Do you like noodle?"
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "I",
+                  "like",
+                  "fried",
+                  "chicken."
+                ],
+                "petunjuk": "Mulai dengan I.",
+                "alasan": "Kalimatnya: I like fried chicken."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Makanan: fried chicken, fried fish, noodle, fried egg.",
+    "Minuman: milk, orange juice, tea, coffee.",
+    "Bertanya: Do you like ...? Jawab: Yes atau No.",
+    "Made likes fried chicken. Cici doesn't like noodle."
+  ]
+}

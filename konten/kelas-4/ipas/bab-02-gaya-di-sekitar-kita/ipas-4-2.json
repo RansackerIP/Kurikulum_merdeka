@@ -1,0 +1,1558 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-4-2",
+    "kelas": 4,
+    "mapel": "ipas",
+    "nomor": 2,
+    "judul": "Gaya di Sekitar Kita",
+    "konsep": "gaya sebagai tarikan dan dorongan, pengaruhnya pada gerak dan bentuk benda, gaya gesek, dan sifat serta manfaat magnet",
+    "tujuan": [
+      "4.3 Peserta didik dapat menjelaskan penerapan gaya pada kehidupan sekitarnya.",
+      "4.4 Peserta didik memahami gejala kemagnetan dalam kehidupan sehari-hari."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas IV Edisi Revisi (2023) hlm. 55-78; Buku Siswa IPAS SD/MI Kelas IV Edisi Revisi (2023) hlm. 25-52.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 11, 20, dan 61. Materi 'gaya gesek dipengaruhi luas permukaan' mengikuti buku tetapi perlu dicek guru (lihat rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "gaya",
+      "arti": "Tarikan atau dorongan pada benda."
+    },
+    {
+      "kata": "gaya otot",
+      "arti": "Gaya dari otot manusia atau hewan."
+    },
+    {
+      "kata": "gaya gesek",
+      "arti": "Gaya yang terjadi saat dua benda bergesekan; arahnya melawan gerak benda."
+    },
+    {
+      "kata": "benda elastis",
+      "arti": "Benda yang kembali ke bentuk semula setelah ditarik, seperti karet."
+    },
+    {
+      "kata": "gravitasi",
+      "arti": "Gaya yang menarik benda ke pusat Bumi."
+    },
+    {
+      "kata": "magnet",
+      "arti": "Benda yang bisa menarik benda dari besi."
+    },
+    {
+      "kata": "kutub",
+      "arti": "Ujung magnet: kutub utara (U) dan kutub selatan (S)."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "gesek-searah",
+      "anggapan": "Gaya gesek searah dengan arah benda didorong.",
+      "pelurusan": "Gaya gesek selalu berlawanan dengan arah gerak benda."
+    },
+    {
+      "id": "kutub-beda-tolak",
+      "anggapan": "Kutub utara dan selatan saling menolak.",
+      "pelurusan": "Kutub berbeda saling tarik-menarik. Yang saling menolak adalah kutub sejenis."
+    },
+    {
+      "id": "semua-logam-ditarik",
+      "anggapan": "Semua benda mengilap ditarik magnet.",
+      "pelurusan": "Magnet menarik besi, nikel, dan kobalt. Plastik, kayu, karet, dan kertas tidak ditarik."
+    }
+  ],
+  "materi": [
+    {
+      "id": "gaya-tarik-dorong",
+      "judul": "Gaya adalah tarikan atau dorongan",
+      "penjelasan": [
+        "Ian dan Banu ingin memindahkan kontainer berisi mainan.",
+        "Mengangkatnya terlalu berat. Lalu Ian menarik dan Banu mendorong. Berhasil!",
+        "Saat menarik atau mendorong benda, kita memberikan gaya.",
+        "Gaya adalah interaksi pada benda dalam bentuk tarikan atau dorongan.",
+        "Gaya bisa membuat benda yang diam menjadi bergerak.",
+        "Gaya yang keluar dari otot manusia atau hewan disebut gaya otot."
+      ],
+      "contoh": [
+        "Membuka pintu: dorongan, pintu yang diam menjadi bergerak.",
+        "Menarik gerobak, mendorong pagar, menimba air."
+      ],
+      "ideInteraksi": "Anak mencoba tiga cara memindahkan kontainer: mengangkat, menarik, dan mendorong. Setiap cara menampilkan panah gaya dan wajah Ian dan Banu yang lelah atau lega.",
+      "gambar": [
+        "Ian menarik dan Banu mendorong kontainer mainan keluar kelas."
+      ]
+    },
+    {
+      "id": "arah-kekuatan-gaya",
+      "judul": "Gaya punya arah dan kekuatan",
+      "penjelasan": [
+        "Dalam tarik tambang, dua tim menarik tali ke arah berlawanan.",
+        "Arah gaya digambar dengan tanda panah.",
+        "Bila kedua tim sama kuat, tali tidak bergerak.",
+        "Bila satu tim lebih kuat, tim lain ikut tertarik ke arahnya.",
+        "Jadi gaya punya arah dan kekuatan."
+      ],
+      "contoh": [
+        "Tim putih menarik ke kiri, tim merah menarik ke kanan."
+      ],
+      "ideInteraksi": "Anak menekan tombol kiri dan kanan untuk menambah kekuatan tiap tim; panah membesar dan tali bergeser ke tim yang lebih kuat.",
+      "gambar": [
+        "Tarik tambang tim putih dan tim merah dengan panah gaya berlawanan arah."
+      ]
+    },
+    {
+      "id": "pengaruh-gaya",
+      "judul": "Gaya mengubah gerak, arah, dan bentuk benda",
+      "penjelasan": [
+        "Tarikan dan dorongan bisa membuat benda bergerak.",
+        "Gaya bisa mengubah arah gerak benda, misalnya bola yang ditendang balik.",
+        "Gaya bisa membuat benda yang bergerak menjadi diam, misalnya mengerem sepeda.",
+        "Gaya juga bisa mengubah bentuk benda.",
+        "Kertas bisa dirobek dengan tarikan atau diremas dengan dorongan.",
+        "Benda elastis yang ditarik menjadi memanjang."
+      ],
+      "contoh": [
+        "Kertas dirobek (tarikan) atau diremas (dorongan).",
+        "Plastisin ditekan menjadi pipih.",
+        "Karet ditarik menjadi panjang."
+      ],
+      "ideInteraksi": "Anak memilih benda (kertas, plastisin, balon, lidi) lalu memilih gerakan tarik atau dorong. Bentuk benda berubah sesuai gerakannya.",
+      "gambar": [
+        "Panel gambar: tarikan menggerakkan benda, dorongan menggerakkan benda, gaya mengubah arah gerak, karet memanjang ditarik, dorongan kuat menekan benda."
+      ]
+    },
+    {
+      "id": "jenis-gaya",
+      "judul": "Macam-macam gaya",
+      "penjelasan": [
+        "Gaya otot terjadi saat manusia atau hewan memakai ototnya.",
+        "Gaya gesek terjadi saat dua benda saling bergesekan.",
+        "Gaya pegas terjadi pada benda elastis, seperti karet katapel.",
+        "Benda elastis kembali ke bentuk semula setelah dilepas.",
+        "Gaya magnet adalah tarikan atau dorongan karena magnet.",
+        "Gaya gravitasi menarik semua benda ke pusat Bumi.",
+        "Karena gravitasi, benda yang jatuh selalu ke bawah dan kita bisa berdiri tegak."
+      ],
+      "contoh": [
+        "Gaya otot: kuda menarik delman.",
+        "Gaya pegas: karet katapel melontarkan kerikil.",
+        "Gaya gravitasi: buah mangga jatuh dari pohon."
+      ],
+      "ideInteraksi": "Anak menyortir kartu kejadian ke lima keranjang jenis gaya: otot, gesek, pegas, magnet, gravitasi.",
+      "gambar": [
+        "Lima kartu: anak mengangkat ember (otot), kotak di lantai (gesek), katapel (pegas), magnet menarik paku (magnet), bumi dengan panah ke inti (gravitasi)."
+      ]
+    },
+    {
+      "id": "gaya-gesek",
+      "judul": "Gaya gesek dan sifatnya",
+      "penjelasan": [
+        "Saat berjalan, otot menggerakkan kaki dan alas sepatu bergesekan dengan lantai.",
+        "Arah gaya gesek selalu berlawanan dengan arah gerak benda.",
+        "Pada percobaan bidang miring, bola meluncur lebih mudah daripada kotak.",
+        "Menurut buku, roda membuat bagian yang bergesekan dengan lantai lebih kecil.",
+        "Permukaan licin memperkecil gaya gesek, jadi kita mudah terpeleset.",
+        "Permukaan kasar memperbesar gaya gesek."
+      ],
+      "contoh": [
+        "Mendorong kursi roda lebih mudah daripada mendorong kursi biasa.",
+        "Lantai licin karena air sabun membuat Banu terpeleset.",
+        "Bidang miring dilapisi pasir membuat kotak sulit meluncur."
+      ],
+      "ideInteraksi": "Anak melapisi bidang miring dengan pasir, air sabun, minyak, atau lakban, lalu melepas kotak dan bola. Kecepatan luncurnya dibandingkan.",
+      "gambar": [
+        "Bidang miring dengan bola dan kotak di puncaknya.",
+        "Ian mendorong kontainer; panah dorongan ke kanan, panah gaya gesek ke kiri."
+      ]
+    },
+    {
+      "id": "manfaat-gaya-gesek",
+      "judul": "Memperkecil dan memperbesar gaya gesek",
+      "penjelasan": [
+        "Manusia mengatur gaya gesek untuk menyelesaikan masalah.",
+        "Pelumas pada roda pagar memperkecil gaya gesek, jadi pagar mudah didorong.",
+        "Roda di bawah lemari atau kontainer membuatnya mudah dipindah.",
+        "Paku pada sol sepatu bola memperbesar gaya gesek, jadi pemain tidak mudah terpeleset.",
+        "Ban bergerigi kasar cocok untuk jalan tanah yang licin."
+      ],
+      "contoh": [
+        "Kontainer Ian dan Banu diberi roda supaya mudah ditarik setiap sore.",
+        "Sepatu bola berpaku di lapangan rumput."
+      ],
+      "ideInteraksi": "Anak memilih perlengkapan untuk kontainer Ian dan Banu (roda, alas kain, tali). Kontainer meluncur lebih jauh dengan sekali tarikan bila gesekannya kecil.",
+      "gambar": [
+        "Roda pagar diberi pelumas; sepatu bola berpaku; dua sepeda dengan ban halus dan ban bergerigi."
+      ]
+    },
+    {
+      "id": "sifat-magnet",
+      "judul": "Magnet, benda yang unik",
+      "penjelasan": [
+        "Magnet bisa menarik benda yang terbuat dari besi.",
+        "Karet, plastik, kayu, dan kertas tidak bisa ditarik magnet.",
+        "Selain besi, magnet juga menarik nikel dan kobalt.",
+        "Magnet punya dua kutub, yaitu kutub utara (U) dan kutub selatan (S).",
+        "Gaya magnet paling kuat ada di kedua kutubnya.",
+        "Kutub sejenis saling menolak. Kutub berbeda saling tarik-menarik.",
+        "Magnet bisa menarik benda tanpa menyentuhnya, asal jaraknya cukup dekat."
+      ],
+      "contoh": [
+        "Klip kertas, paku, dan jarum ditarik magnet; lidi, daun, dan benang tidak.",
+        "Magnet tetap menarik klip walau terhalang meja kayu."
+      ],
+      "ideInteraksi": "Anak memancing benda dari wadah dengan magnet bertali. Benda besi menempel; benda lain tetap di wadah. Lalu anak memutar magnet kedua untuk melihat tolak dan tarik.",
+      "gambar": [
+        "Wadah berisi paku, jarum, klip, benang, plastik, kertas, lidi, dan daun.",
+        "Dua magnet batang U-S saling menarik dan U-U saling menolak."
+      ]
+    },
+    {
+      "id": "manfaat-magnet",
+      "judul": "Magnet bermanfaat bagi manusia",
+      "penjelasan": [
+        "Ilmuwan dan insinyur memakai sifat magnet untuk memecahkan masalah.",
+        "Jarum kompas dibuat dari magnet dan menunjukkan arah.",
+        "Pintu kulkas memakai magnet supaya tertutup rapat.",
+        "Kereta maglev melayang di atas rel karena magnet, jadi melaju cepat dan mulus.",
+        "Ekskavator magnet mengangkat rongsokan besi.",
+        "Papan magnet bisa dipakai untuk menyimpan alat dari besi supaya rapi."
+      ],
+      "contoh": [
+        "Kompas penunjuk arah.",
+        "Pengisi daya ponsel bermagnet sebagai pengganti colokan kabel.",
+        "Tempelan magnet di pintu kulkas."
+      ],
+      "ideInteraksi": "Anak merancang rak alat: menyeret obeng, gunting, dan kunci ke papan magnet. Alat besi menempel, alat plastik jatuh ke kotak.",
+      "gambar": [
+        "Kompas, pintu kulkas, kereta maglev, dan ekskavator magnet mengangkat besi.",
+        "Sebelum dan sesudah: alat di dalam kotak berantakan, lalu tergantung rapi di papan magnet."
+      ]
+    }
+  ],
+  "ideGame": "Bengkel Ian dan Banu: anak membantu memindahkan kontainer, menata alat dengan papan magnet, dan menyetir mobil mainan bermagnet maju atau mundur dengan membalik kutub magnet di tangan.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak memasak bersama dan menyebut gaya saat mengulek, memotong, atau menggiling bahan makanan.",
+      "belum-konsisten": "Minta anak membantu mendorong, menarik, atau mengangkat benda di rumah, lalu menyebut gaya yang ia pakai dan arahnya.",
+      "perlu-didampingi": "Main bersama tempelan magnet kulkas: coba tempelkan ke benda besi, kayu, dan plastik. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: arti gaya, arah dan kekuatan, pengaruh gaya pada benda (TP 4.3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengenali tarikan dan dorongan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Membuka pintu dengan mendorongnya. Gaya apa yang bekerja?",
+                "pilihan": [
+                  {
+                    "id": "tarikan",
+                    "label": "Tarikan"
+                  },
+                  {
+                    "id": "dorongan",
+                    "label": "Dorongan"
+                  },
+                  {
+                    "id": "gravitasi",
+                    "label": "Gravitasi"
+                  },
+                  {
+                    "id": "magnet",
+                    "label": "Magnet"
+                  }
+                ],
+                "kunci": "dorongan",
+                "petunjuk": "Ke mana tanganmu menggerakkan pintu?",
+                "alasan": "Tangan menjauhkan pintu dari tubuh. Itu gaya dorong."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Dara menimba air dari sumur dengan tali. Gaya apa yang ia berikan?",
+                "pilihan": [
+                  {
+                    "id": "dorongan",
+                    "label": "Dorongan"
+                  },
+                  {
+                    "id": "gaya-pegas",
+                    "label": "Gaya pegas"
+                  },
+                  {
+                    "id": "tarikan",
+                    "label": "Tarikan"
+                  },
+                  {
+                    "id": "gaya-magnet",
+                    "label": "Gaya magnet"
+                  }
+                ],
+                "kunci": "tarikan",
+                "petunjuk": "Tali ember bergerak mendekati Dara.",
+                "alasan": "Dara menarik tali ke arah tubuhnya. Itu tarikan."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ian dan Banu memindahkan kontainer berat. Cara mana yang lebih mudah?",
+                "pilihan": [
+                  {
+                    "id": "diangkat-berdua",
+                    "label": "Diangkat berdua"
+                  },
+                  {
+                    "id": "ditiup-bersama",
+                    "label": "Ditiup bersama"
+                  },
+                  {
+                    "id": "didiamkan-saja",
+                    "label": "Didiamkan saja"
+                  },
+                  {
+                    "id": "ditarik-dan-didorong",
+                    "label": "Ditarik dan didorong"
+                  }
+                ],
+                "kunci": "ditarik-dan-didorong",
+                "petunjuk": "Ingat cerita Ian dan Banu.",
+                "alasan": "Mengangkat terlalu berat. Menarik dan mendorong lebih mudah."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Saat mendorong pagar, kita memakai gaya ....",
+                "pilihan": [
+                  {
+                    "id": "otot",
+                    "label": "Otot"
+                  },
+                  {
+                    "id": "magnet",
+                    "label": "Magnet"
+                  },
+                  {
+                    "id": "pegas",
+                    "label": "Pegas"
+                  },
+                  {
+                    "id": "listrik",
+                    "label": "Listrik"
+                  }
+                ],
+                "kunci": "otot",
+                "petunjuk": "Bagian tubuh mana yang bekerja?",
+                "alasan": "Otot tangan memberi gaya dorong. Kunci Buku Guru: pernyataan ini benar."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Arah dan kekuatan gaya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Tim merah dan tim putih menarik tali sama kuat. Apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "tali-bergerak-ke-kiri",
+                    "label": "Tali bergerak ke kiri"
+                  },
+                  {
+                    "id": "tali-tidak-bergerak",
+                    "label": "Tali tidak bergerak"
+                  },
+                  {
+                    "id": "tali-putus",
+                    "label": "Tali putus"
+                  },
+                  {
+                    "id": "tali-bergerak-ke-kanan",
+                    "label": "Tali bergerak ke kanan"
+                  }
+                ],
+                "kunci": "tali-tidak-bergerak",
+                "petunjuk": "Kedua tim menarik sama kuat ke arah berlawanan.",
+                "alasan": "Bila sama kuat, tidak ada yang bergerak."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Tim putih lebih kuat dari tim merah. Ke mana tim merah bergerak?",
+                "pilihan": [
+                  {
+                    "id": "menjauhi-tim-putih",
+                    "label": "Menjauhi tim putih"
+                  },
+                  {
+                    "id": "tetap-diam",
+                    "label": "Tetap diam"
+                  },
+                  {
+                    "id": "mendekati-tim-putih",
+                    "label": "Mendekati tim putih"
+                  },
+                  {
+                    "id": "naik-ke-atas",
+                    "label": "Naik ke atas"
+                  }
+                ],
+                "kunci": "mendekati-tim-putih",
+                "petunjuk": "Tim yang lebih kuat menarik tali ke arahnya.",
+                "alasan": "Gaya tim putih lebih besar, jadi tim merah tertarik mendekati tim putih."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Arah suatu gaya biasanya digambar dengan ....",
+                "pilihan": [
+                  {
+                    "id": "lingkaran",
+                    "label": "Lingkaran"
+                  },
+                  {
+                    "id": "titik",
+                    "label": "Titik"
+                  },
+                  {
+                    "id": "garis-putus-putus",
+                    "label": "Garis putus-putus"
+                  },
+                  {
+                    "id": "tanda-panah",
+                    "label": "Tanda panah"
+                  }
+                ],
+                "kunci": "tanda-panah",
+                "petunjuk": "Ingat gambar tarik tambang.",
+                "alasan": "Tanda panah menunjukkan arah gaya."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pengaruh gaya pada benda",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Gaya bisa membuat benda bergerak tetapi tidak mengubah bentuk. Benarkah?",
+                "pilihan": [
+                  {
+                    "id": "ya-bentuk-tidak-pernah-berubah",
+                    "label": "Ya, bentuk tidak pernah berubah"
+                  },
+                  {
+                    "id": "ya-hanya-magnet-yang-bisa",
+                    "label": "Ya, hanya magnet yang bisa"
+                  },
+                  {
+                    "id": "tidak-gaya-bisa-mengubah-bentuk",
+                    "label": "Tidak, gaya bisa mengubah bentuk"
+                  }
+                ],
+                "kunci": "tidak-gaya-bisa-mengubah-bentuk",
+                "petunjuk": "Ingat kertas yang kamu remas.",
+                "alasan": "Gaya bisa mengubah bentuk benda, misalnya menarik benang sampai putus."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Gaya bisa membuat benda yang bergerak menjadi diam. Contohnya ....",
+                "pilihan": [
+                  {
+                    "id": "meniup-lilin",
+                    "label": "Meniup lilin"
+                  },
+                  {
+                    "id": "mengerem-sepeda-yang-melaju",
+                    "label": "Mengerem sepeda yang melaju"
+                  },
+                  {
+                    "id": "menyalakan-lampu",
+                    "label": "Menyalakan lampu"
+                  },
+                  {
+                    "id": "membaca-buku",
+                    "label": "Membaca buku"
+                  }
+                ],
+                "kunci": "mengerem-sepeda-yang-melaju",
+                "petunjuk": "Bagaimana menghentikan sesuatu yang sedang melaju?",
+                "alasan": "Rem memberi gaya sehingga sepeda berhenti. Kunci Buku Guru: pernyataan ini benar."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kertas diremas. Gaya apa yang diberikan dan apa akibatnya?",
+                "pilihan": [
+                  {
+                    "id": "tarikan-kertas-bergerak-jauh",
+                    "label": "Tarikan, kertas bergerak jauh"
+                  },
+                  {
+                    "id": "dorongan-kertas-jadi-panjang",
+                    "label": "Dorongan, kertas jadi panjang"
+                  },
+                  {
+                    "id": "dorongan-bentuknya-berubah",
+                    "label": "Dorongan, bentuknya berubah"
+                  },
+                  {
+                    "id": "gravitasi-kertas-jatuh",
+                    "label": "Gravitasi, kertas jatuh"
+                  }
+                ],
+                "kunci": "dorongan-bentuknya-berubah",
+                "petunjuk": "Lihat contoh tabel di Buku Siswa.",
+                "alasan": "Meremas adalah dorongan. Bentuk kertas berubah menjadi gumpalan."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Karet gelang ditarik. Apa yang terjadi pada bentuknya?",
+                "pilihan": [
+                  {
+                    "id": "memendek",
+                    "label": "Memendek"
+                  },
+                  {
+                    "id": "menjadi-bulat",
+                    "label": "Menjadi bulat"
+                  },
+                  {
+                    "id": "tidak-berubah",
+                    "label": "Tidak berubah"
+                  },
+                  {
+                    "id": "memanjang",
+                    "label": "Memanjang"
+                  }
+                ],
+                "kunci": "memanjang",
+                "petunjuk": "Benda elastis yang ditarik berubah bentuk.",
+                "alasan": "Benda elastis yang ditarik menjadi memanjang."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Arti gaya",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa itu gaya?",
+                "pilihan": [
+                  {
+                    "id": "tarikan-atau-dorongan-pada-benda",
+                    "label": "Tarikan atau dorongan pada benda"
+                  },
+                  {
+                    "id": "cahaya-yang-keluar-dari-benda",
+                    "label": "Cahaya yang keluar dari benda"
+                  },
+                  {
+                    "id": "bunyi-dari-benda",
+                    "label": "Bunyi dari benda"
+                  },
+                  {
+                    "id": "warna-pada-benda",
+                    "label": "Warna pada benda"
+                  }
+                ],
+                "kunci": "tarikan-atau-dorongan-pada-benda",
+                "petunjuk": "Ingat cara Ian dan Banu memindahkan kontainer.",
+                "alasan": "Gaya adalah interaksi pada benda dalam bentuk tarikan atau dorongan."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Gaya yang keluar dari otot manusia atau hewan disebut ....",
+                "pilihan": [
+                  {
+                    "id": "gaya-gesek",
+                    "label": "Gaya gesek"
+                  },
+                  {
+                    "id": "gaya-otot",
+                    "label": "Gaya otot"
+                  },
+                  {
+                    "id": "gaya-pegas",
+                    "label": "Gaya pegas"
+                  },
+                  {
+                    "id": "gaya-magnet",
+                    "label": "Gaya magnet"
+                  }
+                ],
+                "kunci": "gaya-otot",
+                "petunjuk": "Namanya sama dengan bagian tubuh yang dipakai.",
+                "alasan": "Gaya otot dikeluarkan manusia atau hewan memakai ototnya."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Pengaruh gaya pada benda adalah ....",
+                "pilihan": [
+                  {
+                    "id": "benda-berganti-warna",
+                    "label": "Benda berganti warna"
+                  },
+                  {
+                    "id": "benda-menjadi-berbunyi",
+                    "label": "Benda menjadi berbunyi"
+                  },
+                  {
+                    "id": "benda-bergerak-berganti-arah-atau-beruba",
+                    "label": "Benda bergerak, berganti arah, atau berubah bentuk"
+                  },
+                  {
+                    "id": "benda-menjadi-bercahaya",
+                    "label": "Benda menjadi bercahaya"
+                  }
+                ],
+                "kunci": "benda-bergerak-berganti-arah-atau-beruba",
+                "petunjuk": "Ingat kesimpulan penyelidikanmu.",
+                "alasan": "Kunci Buku Guru: gaya membuat benda bergerak, berganti arah, dan berubah bentuk."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: jenis-jenis gaya dan lemparan bola (TP 4.3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Jenis-jenis gaya",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kejadian dengan jenis gayanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Mangga jatuh dari pohon",
+                    "kanan": "Gaya gravitasi"
+                  },
+                  {
+                    "kiri": "Karet katapel melontarkan kerikil",
+                    "kanan": "Gaya pegas"
+                  },
+                  {
+                    "kiri": "Kuda menarik delman",
+                    "kanan": "Gaya otot"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa penyebab benda bergerak.",
+                "alasan": "Benda jatuh karena gravitasi, katapel karena karet elastis, kuda memakai ototnya."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kejadian dengan jenis gayanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Paku menempel pada magnet",
+                    "kanan": "Gaya magnet"
+                  },
+                  {
+                    "kiri": "Sepatu menyentuh lantai saat berjalan",
+                    "kanan": "Gaya gesek"
+                  },
+                  {
+                    "kiri": "Banu mengangkat ember",
+                    "kanan": "Gaya otot"
+                  }
+                ],
+                "petunjuk": "Lihat benda apa yang bersentuhan atau menarik.",
+                "alasan": "Magnet menarik besi, sepatu bergesekan dengan lantai, Banu memakai otot."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan jenis gayanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Katapel",
+                    "kanan": "Gaya pegas"
+                  },
+                  {
+                    "kiri": "Kompas",
+                    "kanan": "Gaya magnet"
+                  },
+                  {
+                    "kiri": "Bola jatuh ke tanah",
+                    "kanan": "Gaya gravitasi"
+                  }
+                ],
+                "petunjuk": "Ingat lima jenis gaya di Belajar Lebih Lanjut.",
+                "alasan": "Katapel memakai karet elastis, kompas memakai magnet, bola jatuh karena gravitasi."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Gaya pegas dan gravitasi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Benda yang kembali ke bentuk semula setelah ditarik disebut benda ....",
+                "pilihan": [
+                  {
+                    "id": "licin",
+                    "label": "Licin"
+                  },
+                  {
+                    "id": "kasar",
+                    "label": "Kasar"
+                  },
+                  {
+                    "id": "magnet",
+                    "label": "Magnet"
+                  },
+                  {
+                    "id": "elastis",
+                    "label": "Elastis"
+                  }
+                ],
+                "kunci": "elastis",
+                "petunjuk": "Ingat karet katapel.",
+                "alasan": "Benda elastis, seperti karet, kembali ke bentuk semula setelah diberi gaya."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa benda yang jatuh selalu ke bawah?",
+                "pilihan": [
+                  {
+                    "id": "ditarik-gaya-gravitasi-ke-pusat-bumi",
+                    "label": "Ditarik gaya gravitasi ke pusat Bumi"
+                  },
+                  {
+                    "id": "didorong-oleh-angin",
+                    "label": "Didorong oleh angin"
+                  },
+                  {
+                    "id": "ditarik-oleh-magnet",
+                    "label": "Ditarik oleh magnet"
+                  },
+                  {
+                    "id": "didorong-oleh-awan",
+                    "label": "Didorong oleh awan"
+                  }
+                ],
+                "kunci": "ditarik-gaya-gravitasi-ke-pusat-bumi",
+                "petunjuk": "Di mana pusat gravitasi Bumi?",
+                "alasan": "Gravitasi menarik semua benda ke inti Bumi."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pusat gravitasi Bumi berada di ....",
+                "pilihan": [
+                  {
+                    "id": "puncak-gunung",
+                    "label": "Puncak gunung"
+                  },
+                  {
+                    "id": "inti-bumi",
+                    "label": "Inti Bumi"
+                  },
+                  {
+                    "id": "permukaan-laut",
+                    "label": "Permukaan laut"
+                  },
+                  {
+                    "id": "langit",
+                    "label": "Langit"
+                  }
+                ],
+                "kunci": "inti-bumi",
+                "petunjuk": "Inti Bumi adalah lapisan paling dalam.",
+                "alasan": "Pusat gravitasi Bumi ada di inti Bumi, lapisan yang paling dalam."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Gaya pada lemparan bola",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ian melempar bola ke atas. Gaya apa yang ia berikan?",
+                "pilihan": [
+                  {
+                    "id": "gaya-tarik",
+                    "label": "Gaya tarik"
+                  },
+                  {
+                    "id": "gaya-magnet",
+                    "label": "Gaya magnet"
+                  },
+                  {
+                    "id": "gaya-dorong",
+                    "label": "Gaya dorong"
+                  },
+                  {
+                    "id": "gaya-pegas",
+                    "label": "Gaya pegas"
+                  }
+                ],
+                "kunci": "gaya-dorong",
+                "petunjuk": "Tangan Ian menjauhkan bola dari tubuhnya.",
+                "alasan": "Kunci Buku Guru: saat melempar bola terjadi gaya dorong."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Ian ingin bolanya terlempar lebih tinggi dan jauh. Apa yang bisa ia lakukan?",
+                "pilihan": [
+                  {
+                    "id": "melempar-lebih-pelan",
+                    "label": "Melempar lebih pelan"
+                  },
+                  {
+                    "id": "memegang-bola-lebih-lama",
+                    "label": "Memegang bola lebih lama"
+                  },
+                  {
+                    "id": "menutup-mata",
+                    "label": "Menutup mata"
+                  },
+                  {
+                    "id": "mendorong-bola-lebih-kuat",
+                    "label": "Mendorong bola lebih kuat"
+                  }
+                ],
+                "kunci": "mendorong-bola-lebih-kuat",
+                "petunjuk": "Gaya punya kekuatan. Apa pengaruh gaya yang lebih besar?",
+                "alasan": "Dorongan lebih kuat membuat bola melaju lebih tinggi dan jauh. Bisa juga sambil melompat atau berlari."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Bola yang dilempar ke atas akhirnya jatuh. Gaya apa yang menariknya?",
+                "pilihan": [
+                  {
+                    "id": "gaya-gravitasi",
+                    "label": "Gaya gravitasi"
+                  },
+                  {
+                    "id": "gaya-gesek",
+                    "label": "Gaya gesek"
+                  },
+                  {
+                    "id": "gaya-magnet",
+                    "label": "Gaya magnet"
+                  },
+                  {
+                    "id": "gaya-pegas",
+                    "label": "Gaya pegas"
+                  }
+                ],
+                "kunci": "gaya-gravitasi",
+                "petunjuk": "Semua benda di Bumi ditarik ke arah inti Bumi.",
+                "alasan": "Gravitasi menarik bola kembali ke bawah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: sifat dan pemanfaatan gaya gesek (TP 4.3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Sifat gaya gesek",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Ian mendorong kontainer ke kanan. Ke mana arah gaya geseknya?",
+                "pilihan": [
+                  {
+                    "id": "ke-kanan",
+                    "label": "Ke kanan",
+                    "kesalahan": "gesek-searah"
+                  },
+                  {
+                    "id": "ke-kiri",
+                    "label": "Ke kiri"
+                  },
+                  {
+                    "id": "ke-atas",
+                    "label": "Ke atas"
+                  },
+                  {
+                    "id": "ke-bawah",
+                    "label": "Ke bawah"
+                  }
+                ],
+                "kunci": "ke-kiri",
+                "petunjuk": "Gaya gesek selalu melawan gerak benda.",
+                "alasan": "Arah gaya gesek berlawanan dengan arah gerak benda."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lantai licin terkena air sabun. Apa akibatnya pada gaya gesek?",
+                "pilihan": [
+                  {
+                    "id": "gaya-gesek-membesar",
+                    "label": "Gaya gesek membesar"
+                  },
+                  {
+                    "id": "gaya-gesek-tetap",
+                    "label": "Gaya gesek tetap"
+                  },
+                  {
+                    "id": "gaya-gesek-mengecil",
+                    "label": "Gaya gesek mengecil"
+                  },
+                  {
+                    "id": "muncul-gaya-magnet",
+                    "label": "Muncul gaya magnet"
+                  }
+                ],
+                "kunci": "gaya-gesek-mengecil",
+                "petunjuk": "Kenapa Banu terpeleset?",
+                "alasan": "Permukaan licin memperkecil gaya gesek, jadi kaki mudah tergelincir."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Bidang miring dilapisi pasir. Kotak yang diluncurkan menjadi ....",
+                "pilihan": [
+                  {
+                    "id": "lebih-cepat-meluncur",
+                    "label": "Lebih cepat meluncur"
+                  },
+                  {
+                    "id": "melayang",
+                    "label": "Melayang"
+                  },
+                  {
+                    "id": "berubah-bentuk",
+                    "label": "Berubah bentuk"
+                  },
+                  {
+                    "id": "lebih-sulit-meluncur",
+                    "label": "Lebih sulit meluncur"
+                  }
+                ],
+                "kunci": "lebih-sulit-meluncur",
+                "petunjuk": "Pasir membuat permukaan kasar atau licin?",
+                "alasan": "Permukaan kasar memperbesar gaya gesek, jadi kotak lebih sulit meluncur."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Bola dan kotak dilepas dari puncak bidang miring yang sama. Mana yang lebih mudah meluncur?",
+                "pilihan": [
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  },
+                  {
+                    "id": "kotak",
+                    "label": "Kotak"
+                  },
+                  {
+                    "id": "sama-saja",
+                    "label": "Sama saja"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Bagian mana yang bergesekan lebih banyak dengan papan?",
+                "alasan": "Kotak bergesekan lebih banyak dengan bidang miring dibandingkan bola."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memperkecil gaya gesek",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Roda pagar susah didorong. Apa yang bisa dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "menaburkan-pasir-di-rel",
+                    "label": "Menaburkan pasir di rel"
+                  },
+                  {
+                    "id": "memberi-pelumas-pada-roda",
+                    "label": "Memberi pelumas pada roda"
+                  },
+                  {
+                    "id": "menambah-beban-di-pagar",
+                    "label": "Menambah beban di pagar"
+                  },
+                  {
+                    "id": "mengecat-pagar",
+                    "label": "Mengecat pagar"
+                  }
+                ],
+                "kunci": "memberi-pelumas-pada-roda",
+                "petunjuk": "Pelumas membuat permukaan licin.",
+                "alasan": "Pelumas memperkecil gaya gesek, jadi pagar mudah didorong."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa roda dipasang di bawah kontainer?",
+                "pilihan": [
+                  {
+                    "id": "memperbesar-gaya-gesek",
+                    "label": "Memperbesar gaya gesek"
+                  },
+                  {
+                    "id": "supaya-kontainer-berat",
+                    "label": "Supaya kontainer berat"
+                  },
+                  {
+                    "id": "memperkecil-gaya-gesek",
+                    "label": "Memperkecil gaya gesek"
+                  },
+                  {
+                    "id": "supaya-kontainer-berbunyi",
+                    "label": "Supaya kontainer berbunyi"
+                  }
+                ],
+                "kunci": "memperkecil-gaya-gesek",
+                "petunjuk": "Roda yang bulat hanya sedikit menyentuh lantai.",
+                "alasan": "Kunci Buku Guru: roda memperkecil gaya gesek karena bagian yang bergesekan lebih kecil."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih mudah didorong?",
+                "gambar": "Kursi roda dan kursi kayu biasa berdiri di lantai yang sama.",
+                "pilihan": [
+                  {
+                    "id": "kursi-roda",
+                    "label": "Kursi roda"
+                  },
+                  {
+                    "id": "kursi-kayu-biasa",
+                    "label": "Kursi kayu biasa"
+                  },
+                  {
+                    "id": "sama-saja",
+                    "label": "Sama saja"
+                  }
+                ],
+                "kunci": "kursi-roda",
+                "petunjuk": "Bandingkan bagian yang menyentuh lantai.",
+                "alasan": "Kursi roda lebih mudah didorong karena memakai roda."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Memperbesar gaya gesek",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa sol sepatu bola diberi paku-paku?",
+                "pilihan": [
+                  {
+                    "id": "supaya-tidak-mudah-terpeleset",
+                    "label": "Supaya tidak mudah terpeleset"
+                  },
+                  {
+                    "id": "supaya-sepatu-ringan",
+                    "label": "Supaya sepatu ringan"
+                  },
+                  {
+                    "id": "supaya-bola-menempel",
+                    "label": "Supaya bola menempel"
+                  },
+                  {
+                    "id": "supaya-cepat-kering",
+                    "label": "Supaya cepat kering"
+                  }
+                ],
+                "kunci": "supaya-tidak-mudah-terpeleset",
+                "petunjuk": "Paku membuat sol lebih kasar.",
+                "alasan": "Paku memperbesar gaya gesek antara sepatu dan rumput."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Jalan tanah licin karena hujan. Ban sepeda mana yang lebih cocok?",
+                "pilihan": [
+                  {
+                    "id": "ban-halus-licin",
+                    "label": "Ban halus licin"
+                  },
+                  {
+                    "id": "ban-kecil-tanpa-gerigi",
+                    "label": "Ban kecil tanpa gerigi"
+                  },
+                  {
+                    "id": "ban-bergerigi-kasar",
+                    "label": "Ban bergerigi kasar"
+                  }
+                ],
+                "kunci": "ban-bergerigi-kasar",
+                "petunjuk": "Permukaan kasar memperbesar gaya gesek.",
+                "alasan": "Ban kasar memperbesar gaya gesek, jadi sepeda tidak mudah tergelincir."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Saat berjalan, gaya apa saja yang bekerja?",
+                "pilihan": [
+                  {
+                    "id": "gaya-magnet-dan-gaya-pegas",
+                    "label": "Gaya magnet dan gaya pegas"
+                  },
+                  {
+                    "id": "gaya-pegas-saja",
+                    "label": "Gaya pegas saja"
+                  },
+                  {
+                    "id": "gaya-otot-dan-gaya-gesek",
+                    "label": "Gaya otot dan gaya gesek"
+                  },
+                  {
+                    "id": "gaya-magnet-saja",
+                    "label": "Gaya magnet saja"
+                  }
+                ],
+                "kunci": "gaya-otot-dan-gaya-gesek",
+                "petunjuk": "Otot menggerakkan kaki. Sepatu menyentuh lantai.",
+                "alasan": "Otot menggerakkan kaki, lalu sepatu bergesekan dengan lantai."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: sifat dan manfaat magnet (TP 4.4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Benda yang ditarik magnet",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang ditarik magnet?",
+                "pilihan": [
+                  {
+                    "id": "lidi",
+                    "label": "Lidi",
+                    "gambar": "Sebatang lidi"
+                  },
+                  {
+                    "id": "daun",
+                    "label": "Daun",
+                    "gambar": "Sehelai daun"
+                  },
+                  {
+                    "id": "benang",
+                    "label": "Benang",
+                    "gambar": "Segulung benang"
+                  },
+                  {
+                    "id": "paku",
+                    "label": "Paku",
+                    "gambar": "Sebatang paku besi"
+                  }
+                ],
+                "kunci": "paku",
+                "petunjuk": "Magnet menarik benda dari besi.",
+                "alasan": "Paku terbuat dari besi, jadi ditarik magnet."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang tidak ditarik magnet?",
+                "pilihan": [
+                  {
+                    "id": "penggaris-plastik",
+                    "label": "Penggaris plastik",
+                    "gambar": "Penggaris plastik"
+                  },
+                  {
+                    "id": "klip-kertas",
+                    "label": "Klip kertas",
+                    "gambar": "Klip kertas dari besi"
+                  },
+                  {
+                    "id": "jarum-jahit",
+                    "label": "Jarum jahit",
+                    "gambar": "Jarum jahit"
+                  },
+                  {
+                    "id": "paku",
+                    "label": "Paku",
+                    "gambar": "Paku besi"
+                  }
+                ],
+                "kunci": "penggaris-plastik",
+                "petunjuk": "Apa bahan benda yang tidak ditarik magnet?",
+                "alasan": "Plastik tidak ditarik magnet. Klip, jarum, dan paku dari besi."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa kesamaan benda yang dapat ditarik magnet?",
+                "pilihan": [
+                  {
+                    "id": "berwarna-sama",
+                    "label": "Berwarna sama"
+                  },
+                  {
+                    "id": "terbuat-dari-besi",
+                    "label": "Terbuat dari besi"
+                  },
+                  {
+                    "id": "ukurannya-kecil",
+                    "label": "Ukurannya kecil"
+                  },
+                  {
+                    "id": "ringan-sekali",
+                    "label": "Ringan sekali"
+                  }
+                ],
+                "kunci": "terbuat-dari-besi",
+                "petunjuk": "Lihat lagi benda yang menempel saat memancing.",
+                "alasan": "Kunci Buku Guru: benda yang ditarik magnet terbuat dari besi."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Selain besi, magnet juga bisa menarik benda dari ....",
+                "pilihan": [
+                  {
+                    "id": "kayu-dan-karet",
+                    "label": "Kayu dan karet"
+                  },
+                  {
+                    "id": "kertas-dan-kain",
+                    "label": "Kertas dan kain"
+                  },
+                  {
+                    "id": "nikel-dan-kobalt",
+                    "label": "Nikel dan kobalt"
+                  },
+                  {
+                    "id": "kaca-dan-plastik",
+                    "label": "Kaca dan plastik"
+                  }
+                ],
+                "kunci": "nikel-dan-kobalt",
+                "petunjuk": "Ada dua logam lain yang disebut di Buku Siswa.",
+                "alasan": "Magnet juga menarik benda dari nikel dan kobalt."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Kutub magnet",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Kutub utara didekatkan ke kutub selatan magnet lain. Apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "tolak-menolak",
+                    "label": "Tolak-menolak",
+                    "kesalahan": "kutub-beda-tolak"
+                  },
+                  {
+                    "id": "tidak-terjadi-apa-apa",
+                    "label": "Tidak terjadi apa-apa"
+                  },
+                  {
+                    "id": "tarik-menarik",
+                    "label": "Tarik-menarik"
+                  }
+                ],
+                "kunci": "tarik-menarik",
+                "petunjuk": "Kutub berbeda atau kutub sejenis?",
+                "alasan": "Kutub berbeda saling tarik-menarik, bukan tolak-menolak."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Kutub utara didekatkan ke kutub utara magnet lain. Apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "tolak-menolak",
+                    "label": "Tolak-menolak"
+                  },
+                  {
+                    "id": "tarik-menarik",
+                    "label": "Tarik-menarik"
+                  },
+                  {
+                    "id": "menempel-kuat",
+                    "label": "Menempel kuat"
+                  }
+                ],
+                "kunci": "tolak-menolak",
+                "petunjuk": "Kutub sejenis berperilaku bagaimana?",
+                "alasan": "Kutub sejenis saling menolak."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagian magnet yang paling kuat menarik benda adalah ....",
+                "pilihan": [
+                  {
+                    "id": "bagian-tengahnya",
+                    "label": "Bagian tengahnya"
+                  },
+                  {
+                    "id": "kedua-kutubnya",
+                    "label": "Kedua kutubnya"
+                  },
+                  {
+                    "id": "bagian-catnya",
+                    "label": "Bagian catnya"
+                  },
+                  {
+                    "id": "sama-kuat-di-semua-bagian",
+                    "label": "Sama kuat di semua bagian"
+                  }
+                ],
+                "kunci": "kedua-kutubnya",
+                "petunjuk": "Coba dekatkan klip ke ujung dan ke tengah magnet.",
+                "alasan": "Kunci Buku Guru: gaya magnet paling kuat di bagian kutub."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "tanya": "Magnet di mobil mainan Aga dan magnet di tangan berkutub sama. Mobil akan bergerak ....",
+                "pilihan": [
+                  {
+                    "id": "maju-mendekati-tangan",
+                    "label": "Maju mendekati tangan"
+                  },
+                  {
+                    "id": "diam-saja",
+                    "label": "Diam saja"
+                  },
+                  {
+                    "id": "mundur-menjauhi-tangan",
+                    "label": "Mundur menjauhi tangan"
+                  }
+                ],
+                "kunci": "mundur-menjauhi-tangan",
+                "petunjuk": "Kutub sama saling menolak.",
+                "alasan": "Kunci Buku Guru: kutub sama tolak-menolak, jadi mobil terdorong mundur."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Magnet tanpa menyentuh",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Magnet ditaruh di bawah meja kayu. Klip di atas meja ikut bergerak. Kenapa?",
+                "pilihan": [
+                  {
+                    "id": "magnet-menarik-tanpa-menyentuh",
+                    "label": "Magnet menarik tanpa menyentuh"
+                  },
+                  {
+                    "id": "meja-kayu-ditarik-magnet",
+                    "label": "Meja kayu ditarik magnet"
+                  },
+                  {
+                    "id": "klip-terdorong-angin",
+                    "label": "Klip terdorong angin"
+                  }
+                ],
+                "kunci": "magnet-menarik-tanpa-menyentuh",
+                "petunjuk": "Apakah magnet menyentuh klip?",
+                "alasan": "Magnet dapat menarik benda besi tanpa menyentuhnya, walau terhalang kayu."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Magnet makin dijauhkan dari paku. Tarikannya menjadi ....",
+                "pilihan": [
+                  {
+                    "id": "makin-kuat",
+                    "label": "Makin kuat"
+                  },
+                  {
+                    "id": "makin-lemah",
+                    "label": "Makin lemah"
+                  },
+                  {
+                    "id": "tetap-sama",
+                    "label": "Tetap sama"
+                  }
+                ],
+                "kunci": "makin-lemah",
+                "petunjuk": "Magnet hanya bekerja dalam jarak tertentu.",
+                "alasan": "Semakin dekat, tarikan makin kuat. Bila terlalu jauh, paku tidak tertarik."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Mobil mainan ingin bergerak maju tanpa menempel ke magnet di tangan. Caranya?",
+                "pilihan": [
+                  {
+                    "id": "kutub-sama-tempelkan",
+                    "label": "Kutub sama, tempelkan"
+                  },
+                  {
+                    "id": "lepaskan-semua-magnet",
+                    "label": "Lepaskan semua magnet"
+                  },
+                  {
+                    "id": "kutub-berbeda-jaga-jaraknya",
+                    "label": "Kutub berbeda, jaga jaraknya"
+                  }
+                ],
+                "kunci": "kutub-berbeda-jaga-jaraknya",
+                "petunjuk": "Kutub berbeda saling menarik.",
+                "alasan": "Kunci Buku Guru: dekatkan kutub berbeda, tapi tangan terus menjaga jarak."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Manfaat magnet",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa manfaat magnet pada pintu kulkas?",
+                "pilihan": [
+                  {
+                    "id": "kulkas-jadi-lebih-dingin",
+                    "label": "Kulkas jadi lebih dingin"
+                  },
+                  {
+                    "id": "lampu-kulkas-menyala",
+                    "label": "Lampu kulkas menyala"
+                  },
+                  {
+                    "id": "pintu-tertutup-lebih-rapat",
+                    "label": "Pintu tertutup lebih rapat"
+                  },
+                  {
+                    "id": "kulkas-jadi-ringan",
+                    "label": "Kulkas jadi ringan"
+                  }
+                ],
+                "kunci": "pintu-tertutup-lebih-rapat",
+                "petunjuk": "Coba tutup pintu kulkas. Pintunya seperti ditarik.",
+                "alasan": "Magnet di pintu kulkas membuatnya tertutup rapat."
+              },
+              {
+                "id": "p4-d4",
+                "jenis": "pilihan",
+                "tanya": "Benda penunjuk arah yang jarumnya dari magnet adalah ....",
+                "pilihan": [
+                  {
+                    "id": "jam-dinding",
+                    "label": "Jam dinding"
+                  },
+                  {
+                    "id": "penggaris",
+                    "label": "Penggaris"
+                  },
+                  {
+                    "id": "termometer",
+                    "label": "Termometer"
+                  },
+                  {
+                    "id": "kompas",
+                    "label": "Kompas"
+                  }
+                ],
+                "kunci": "kompas",
+                "petunjuk": "Benda ini dipakai penjelajah agar tidak tersesat.",
+                "alasan": "Jarum kompas dibuat dari magnet dan menunjukkan arah."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Alat besi di bengkel berantakan di dalam kotak. Solusi dengan magnet adalah ....",
+                "pilihan": [
+                  {
+                    "id": "kotak-plastik-yang-lebih-besar",
+                    "label": "Kotak plastik yang lebih besar"
+                  },
+                  {
+                    "id": "menumpuk-alat-di-lantai",
+                    "label": "Menumpuk alat di lantai"
+                  },
+                  {
+                    "id": "papan-magnet-untuk-menggantung-alat",
+                    "label": "Papan magnet untuk menggantung alat"
+                  }
+                ],
+                "kunci": "papan-magnet-untuk-menggantung-alat",
+                "petunjuk": "Lihat gambar sebelum dan sesudah di Buku Siswa.",
+                "alasan": "Papan magnet menahan alat besi sehingga rapi dan mudah diambil."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Ekskavator magnet dipakai untuk ....",
+                "pilihan": [
+                  {
+                    "id": "mengangkat-tumpukan-kayu",
+                    "label": "Mengangkat tumpukan kayu"
+                  },
+                  {
+                    "id": "mengangkat-rongsokan-besi",
+                    "label": "Mengangkat rongsokan besi"
+                  },
+                  {
+                    "id": "menyiram-tanaman",
+                    "label": "Menyiram tanaman"
+                  },
+                  {
+                    "id": "mengangkat-kardus-kosong",
+                    "label": "Mengangkat kardus kosong"
+                  }
+                ],
+                "kunci": "mengangkat-rongsokan-besi",
+                "petunjuk": "Magnet menarik benda dari bahan apa?",
+                "alasan": "Ekskavator magnet menarik dan mengangkat rongsokan besi."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Gaya adalah tarikan atau dorongan pada benda.",
+    "Gaya bisa membuat benda bergerak, berhenti, berganti arah, dan berubah bentuk.",
+    "Gaya gesek arahnya melawan gerak benda; permukaan licin memperkecilnya, permukaan kasar memperbesarnya.",
+    "Magnet menarik benda dari besi; kutub sejenis tolak-menolak, kutub berbeda tarik-menarik.",
+    "Manusia memakai gaya gesek dan magnet untuk menyelesaikan masalah, seperti roda dan kompas."
+  ]
+}

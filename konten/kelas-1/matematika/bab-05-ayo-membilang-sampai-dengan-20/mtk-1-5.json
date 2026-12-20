@@ -1,0 +1,1028 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-1-5",
+    "kelas": 1,
+    "mapel": "mtk",
+    "nomor": 5,
+    "judul": "Ayo Membilang sampai dengan 20",
+    "konsep": "membilang 11 sampai 20: menghitung, membaca, menulis, memperkirakan banyak benda, menghitung maju-mundur, nilai tempat puluhan dan satuan, serta membandingkan dan mengurutkan bilangan",
+    "tujuan": [
+      "menghitung bilangan dari 11 sampai dengan 20;",
+      "membaca bilangan dari 11 sampai dengan 20;",
+      "menulis bilangan dari 11 sampai dengan 20;",
+      "membandingkan dua bilangan;",
+      "menghitung maju dan mundur;",
+      "menemukan pasangan bilangan."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas I (2022) hlm. 127-144; Buku Siswa Matematika SD/MI Kelas I (2022) hlm. 145-174.",
+    "catatan": "Status review-guru. Tujuan persis daftar TP Buku Guru hlm. 128. Skema Pembelajaran BG hlm. 129 juga menyebut estimasi dan nilai tempat (satuan dan puluhan); keduanya diajarkan di subbab A dan C walau tidak ada di daftar TP. Pembagian materi dan varian soal disusun penyusun (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "belas",
+      "arti": "Bilangan 11 sampai 19 dibaca dengan akhiran belas, kecuali sebelas."
+    },
+    {
+      "kata": "memperkirakan",
+      "arti": "Menebak banyak benda sebelum menghitung. Disebut juga estimasi."
+    },
+    {
+      "kata": "puluhan",
+      "arti": "Sepuluh benda yang dikumpulkan menjadi satu ikat atau satu kantong."
+    },
+    {
+      "kata": "satuan",
+      "arti": "Benda yang tidak masuk ikatan sepuluh."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Tempat angka di bilangan: puluhan di kiri, satuan di kanan."
+    },
+    {
+      "kata": "lebih besar",
+      "arti": "Bilangan untuk kelompok yang bendanya lebih banyak."
+    },
+    {
+      "kata": "mengurutkan",
+      "arti": "Menyusun bilangan dari terkecil ke terbesar, atau sebaliknya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "dibaca-satu-tiga",
+      "anggapan": "13 dibaca satu tiga.",
+      "pelurusan": "13 adalah sepuluh dan tiga. Dibaca tiga belas."
+    },
+    {
+      "id": "tulis-terbalik",
+      "anggapan": "Tiga belas ditulis 31 karena kata tiga disebut lebih dulu.",
+      "pelurusan": "Puluhan ditulis di kiri. Tiga belas ditulis 13."
+    },
+    {
+      "id": "estimasi-harus-tepat",
+      "anggapan": "Tebakan harus sama persis dengan hitungan.",
+      "pelurusan": "Tebakan boleh tidak tepat. Yang penting dekat, lalu dibuktikan dengan menghitung."
+    },
+    {
+      "id": "angka-satuan-menentukan",
+      "anggapan": "Bilangan dengan angka kanan lebih besar pasti lebih besar, misalnya 9 dianggap lebih besar dari 12.",
+      "pelurusan": "Bandingkan puluhannya dulu. 12 punya satu puluhan, 9 tidak. Jadi 12 lebih besar."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bilangan-11-20",
+      "judul": "Menghitung dan membaca 11 sampai 20",
+      "penjelasan": [
+        "Halim dan Malosi merapikan kelereng.",
+        "Halim menghitung: sembilan, sepuluh, sebelas, terus.",
+        "Ada 15 kelereng.",
+        "Bilangan sesudah sepuluh: sebelas, dua belas, tiga belas.",
+        "Lalu empat belas sampai sembilan belas.",
+        "Sesudah sembilan belas adalah dua puluh.",
+        "Baca per suku kata: ti-ga-be-las."
+      ],
+      "contoh": [
+        "11 sebelas, 12 dua belas, 15 lima belas, 20 dua puluh."
+      ],
+      "ideInteraksi": "Anak mengetuk kelereng satu per satu sambil Halim menghitung; tiap sepuluh kelereng masuk ke satu bingkai 10, sisanya ke bingkai kedua.",
+      "gambar": [
+        "Dua anak merapikan kelereng ke dalam stoples.",
+        "Dua bingkai 10: satu penuh, satu berisi lima."
+      ]
+    },
+    {
+      "id": "sepuluh-dan-sisa",
+      "judul": "Sepuluh ditambah sisa",
+      "penjelasan": [
+        "Tiga belas adalah sepuluh dan tiga.",
+        "Sepuluh ditambah tiga menjadi tiga belas.",
+        "Enam belas adalah sepuluh dan enam.",
+        "Kita bisa tulis 10 + 6 = 16.",
+        "Lingkari setiap sepuluh benda. Lalu hitung sisanya."
+      ],
+      "contoh": [
+        "Pasangan bilangan 17: sepuluh dan tujuh."
+      ],
+      "ideInteraksi": "Anak melingkari sepuluh benda dengan jari; lingkaran berubah menjadi angka 10, lalu sisa benda dihitung.",
+      "gambar": [
+        "Model pasangan bilangan 13 dengan bagian 10 dan 3.",
+        "Empat belas bola, sepuluh di antaranya dilingkari."
+      ]
+    },
+    {
+      "id": "menulis-11-20",
+      "judul": "Menulis lambang bilangan 11 sampai 20",
+      "penjelasan": [
+        "Bilangan 11 sampai 20 punya dua angka.",
+        "Angka kiri adalah 1, sebab ada satu sepuluhan.",
+        "Angka kanan adalah sisanya.",
+        "Tiga belas ditulis 1 dan 3, yaitu 13.",
+        "Dua puluh ditulis 2 dan 0, yaitu 20."
+      ],
+      "contoh": [
+        "Lima belas ditulis 15, bukan 51."
+      ],
+      "ideInteraksi": "Anak menebalkan angka 11 sampai 20 dengan jari, mulai dari angka kiri.",
+      "gambar": [
+        "Angka 11 sampai 20 bergaris putus-putus dengan panah guratan."
+      ]
+    },
+    {
+      "id": "memperkirakan",
+      "judul": "Memperkirakan banyak benda",
+      "penjelasan": [
+        "Lihat stoples berisi kelereng.",
+        "Tebak dulu, ada berapa kelereng?",
+        "Menebak seperti ini disebut memperkirakan.",
+        "Lalu hitung satu per satu untuk membuktikan.",
+        "Tebakan boleh tidak tepat. Yang penting dekat."
+      ],
+      "contoh": [
+        "Tebakanku 15. Hitunganku 12."
+      ],
+      "ideInteraksi": "Stoples muncul sebentar; anak menggeser penggeser angka untuk menebak. Lalu kelereng keluar satu per satu dan dihitung.",
+      "gambar": [
+        "Stoples kaca transparan berisi 10 sampai 20 kelereng."
+      ]
+    },
+    {
+      "id": "maju-mundur-20",
+      "judul": "Menghitung maju dan mundur sampai 20",
+      "penjelasan": [
+        "Hitung maju dari 10: sebelas, dua belas, tiga belas.",
+        "Menghitung maju dari kecil ke besar.",
+        "Hitung mundur dari 20: sembilan belas, delapan belas.",
+        "Menghitung mundur dari besar ke kecil.",
+        "Langkahnya selalu sama, satu-satu."
+      ],
+      "contoh": [
+        "10, 11, 12, ..., 20 dan 20, 19, 18, ..., 10."
+      ],
+      "ideInteraksi": "Anak menambah kelereng satu per satu ke deretan dan menyebut bilangannya, lalu mengambil satu per satu sambil menghitung mundur.",
+      "gambar": [
+        "Deretan kelereng bertambah satu per langkah, dengan angka di bawahnya.",
+        "Ulat bilangan 10 sampai 20."
+      ]
+    },
+    {
+      "id": "nilai-tempat",
+      "judul": "Puluhan dan satuan",
+      "penjelasan": [
+        "Halim punya 15 kelereng.",
+        "Sepuluh kelereng masuk ke satu kantong.",
+        "Satu kantong berisi sepuluh disebut 1 puluhan.",
+        "Lima kelereng sisanya disebut 5 satuan.",
+        "Jadi 15 adalah 1 puluhan dan 5 satuan.",
+        "Di tabel, puluhan di kiri. Satuan di kanan."
+      ],
+      "contoh": [
+        "14: satu menara 10 balok dan 4 balok lepas.",
+        "Ikat 10 lidi dengan karet. Itu 1 puluhan."
+      ],
+      "ideInteraksi": "Anak menarik kelereng ke kantong. Saat kantong berisi sepuluh, kantong terikat dan pindah ke kolom puluhan. Sisanya ke kolom satuan.",
+      "gambar": [
+        "Tabel nilai tempat dua kolom: puluhan dan satuan.",
+        "Kantong berisi 10 kelereng dan 5 kelereng lepas."
+      ]
+    },
+    {
+      "id": "membandingkan-20",
+      "judul": "Membandingkan dan mengurutkan bilangan",
+      "penjelasan": [
+        "Halim punya 15 kelereng. Upe punya 11.",
+        "Taruh kelereng di bingkai 10.",
+        "Kelereng Halim lebih banyak.",
+        "15 lebih besar dari 11.",
+        "11 lebih kecil dari 15.",
+        "Urutkan dari terkecil: 10, 12, 14."
+      ],
+      "contoh": [
+        "Kira 10 jeruk, Wei 12 jeruk, Tika 14 jeruk. Jeruk Tika paling banyak."
+      ],
+      "ideInteraksi": "Kelereng dua anak tersusun di bingkai 10 berdampingan; anak mengetuk yang lebih banyak, lalu menyusun kartu bilangan dari terkecil.",
+      "gambar": [
+        "Dua pasang bingkai 10: 15 kelereng dan 11 kelereng.",
+        "Tiga anak dengan keranjang jeruk."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menebak banyak sandal di rak, lalu menghitungnya bersama.",
+      "belum-konsisten": "Kumpulkan 10 sampai 20 lidi atau sedotan. Minta anak mengikat setiap sepuluh dengan karet, lalu menghitung.",
+      "perlu-didampingi": "Hitung bersama anak dari 10 sampai 20 sambil menunjuk benda satu per satu. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: menghitung, membaca, menulis 11-20 dan memperkirakan (TP 1-3, 6).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menghitung benda 11 sampai 20",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa kelereng?",
+                "gambar": "Dua bingkai 10: satu penuh, satu berisi lima kelereng.",
+                "pilihan": [
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "lima-belas",
+                "petunjuk": "Isi bingkai 10 dulu. Lalu hitung sisanya.",
+                "alasan": "Sepuluh dan lima menjadi lima belas."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa bola?",
+                "gambar": "Tiga belas bola berjajar dua baris.",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "n31",
+                    "label": "31"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Lingkari sepuluh bola. Hitung sisanya.",
+                "alasan": "Sepuluh dan tiga menjadi tiga belas.",
+                "koreksi": {
+                  "n31": "Puluhan ditulis di kiri. Sepuluh dan tiga ditulis 13."
+                }
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa pensil?",
+                "gambar": "Delapan belas pensil berjajar.",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  }
+                ],
+                "kunci": "delapan-belas",
+                "petunjuk": "Lingkari sepuluh pensil. Hitung sisanya.",
+                "alasan": "Sepuluh dan delapan menjadi delapan belas."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Membaca bilangan 11 sampai 20",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 13?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Satu tiga",
+                    "kesalahan": "dibaca-satu-tiga"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tiga belas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tiga puluh"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Tiga belas adalah sepuluh dan tiga.",
+                "alasan": "13 dibaca tiga belas."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 11?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Sebelas"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Satu belas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Satu satu"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Sesudah sepuluh adalah ...",
+                "alasan": "11 dibaca sebelas."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 20?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Dua nol"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Dua belas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Dua puluh"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Sesudah sembilan belas adalah ...",
+                "alasan": "20 dibaca dua puluh."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sepuluh ditambah sisa",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "10 ditambah 3 menjadi berapa?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "n31",
+                    "label": "31"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Sepuluh dan tiga lagi.",
+                "alasan": "Sepuluh ditambah tiga menjadi tiga belas."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "10 ditambah 7 menjadi berapa?",
+                "pilihan": [
+                  {
+                    "id": "n71",
+                    "label": "71"
+                  },
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Sepuluh dan tujuh lagi.",
+                "alasan": "Sepuluh ditambah tujuh menjadi tujuh belas.",
+                "koreksi": {
+                  "n71": "Puluhan ditulis di kiri. Tujuh belas ditulis 17."
+                }
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "10 + 6 = ...?",
+                "pilihan": [
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "enam-belas",
+                "petunjuk": "Sepuluh dan enam lagi.",
+                "alasan": "10 + 6 = 16."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Memperkirakan lalu menghitung",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Tebakan siapa yang paling dekat? Kelerengnya ada 12.",
+                "gambar": "Stoples berisi 12 kelereng.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Halim: 11"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Upe: 18"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kira: 20"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bilangan mana yang paling dekat dengan 12?",
+                "alasan": "Sebelas hanya kurang satu dari dua belas."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Tebakan siapa yang paling dekat? Permennya ada 18.",
+                "gambar": "Stoples berisi 18 permen.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Wei: 10"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tika: 13"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Malosi: 17"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Bilangan mana yang paling dekat dengan 18?",
+                "alasan": "Tujuh belas hanya kurang satu dari delapan belas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: menghitung maju dan mundur sampai 20 (TP 5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Melanjutkan hitung maju",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "15, 16, ... Bilangan berikutnya berapa?",
+                "pilihan": [
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  },
+                  {
+                    "id": "empat-belas",
+                    "label": "14"
+                  },
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "tujuh-belas",
+                "petunjuk": "Hitung maju, bertambah satu.",
+                "alasan": "Sesudah enam belas adalah tujuh belas."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "10, 11, 12, ... Bilangan berikutnya berapa?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  },
+                  {
+                    "id": "dua-puluh",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Hitung maju, bertambah satu.",
+                "alasan": "Sesudah dua belas adalah tiga belas."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "17, 18, ... Bilangan berikutnya berapa?",
+                "pilihan": [
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "dua-puluh",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "sembilan-belas",
+                "petunjuk": "Hitung maju, bertambah satu.",
+                "alasan": "Sesudah delapan belas adalah sembilan belas."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Melanjutkan hitung mundur",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "20, 19, ... Bilangan berikutnya berapa?",
+                "pilihan": [
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "n21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "tujuh-belas",
+                    "label": "17"
+                  }
+                ],
+                "kunci": "delapan-belas",
+                "petunjuk": "Hitung mundur, berkurang satu.",
+                "alasan": "Sesudah sembilan belas, mundur satu menjadi delapan belas."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "15, 14, 13, ... Bilangan berikutnya berapa?",
+                "pilihan": [
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "sebelas",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Hitung mundur, berkurang satu.",
+                "alasan": "Tiga belas mundur satu menjadi dua belas."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "18, 17, ... Bilangan berikutnya berapa?",
+                "pilihan": [
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "sembilan-belas",
+                    "label": "19"
+                  },
+                  {
+                    "id": "lima-belas",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "enam-belas",
+                "petunjuk": "Hitung mundur, berkurang satu.",
+                "alasan": "Tujuh belas mundur satu menjadi enam belas."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengurutkan 10 sampai 20",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan. Hitung maju dari yang terkecil.",
+                "butir": [
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18"
+                ],
+                "petunjuk": "Mulai dari bilangan paling kecil.",
+                "alasan": "Empat belas sampai delapan belas, tiap langkah bertambah satu."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan. Hitung mundur dari yang terbesar.",
+                "butir": [
+                  "20",
+                  "19",
+                  "18",
+                  "17",
+                  "16"
+                ],
+                "petunjuk": "Mulai dari bilangan paling besar.",
+                "alasan": "Dua puluh sampai enam belas, tiap langkah berkurang satu."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan. Hitung maju dari yang terkecil.",
+                "butir": [
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14"
+                ],
+                "petunjuk": "Mulai dari bilangan paling kecil.",
+                "alasan": "Sepuluh sampai empat belas, tiap langkah bertambah satu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: nilai tempat puluhan dan satuan (Skema Pembelajaran BG hlm. 129).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Puluhan dan satuan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "15 terdiri dari berapa puluhan dan satuan?",
+                "gambar": "Satu kantong berisi 10 kelereng dan 5 kelereng lepas.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "1 puluhan, 5 satuan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "5 puluhan, 1 satuan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "1 puluhan, 0 satuan"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ada berapa kantong isi sepuluh? Ada berapa sisa?",
+                "alasan": "Satu kantong sepuluh dan lima kelereng lepas."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "14 terdiri dari berapa puluhan dan satuan?",
+                "gambar": "Satu menara 10 balok dan 4 balok lepas.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "4 puluhan, 1 satuan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1 puluhan, 1 satuan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "1 puluhan, 4 satuan"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Satu menara sepuluh balok. Ada berapa balok lepas?",
+                "alasan": "Satu menara sepuluh dan empat balok lepas."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "12 terdiri dari berapa puluhan dan satuan?",
+                "gambar": "Satu ikat 10 lidi dan 2 lidi lepas.",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "2 puluhan, 1 satuan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "1 puluhan, 2 satuan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "1 puluhan, 0 satuan"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Satu ikat sepuluh lidi. Ada berapa lidi lepas?",
+                "alasan": "Satu ikat sepuluh dan dua lidi lepas."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Dari puluhan dan satuan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "1 puluhan dan 3 satuan adalah berapa?",
+                "pilihan": [
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  },
+                  {
+                    "id": "n31",
+                    "label": "31"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "tiga-belas",
+                "petunjuk": "Puluhan di kiri, satuan di kanan.",
+                "alasan": "Satu puluhan dan tiga satuan adalah tiga belas.",
+                "koreksi": {
+                  "n31": "Puluhan ditulis di kiri. Jadi 13."
+                }
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "1 puluhan dan 6 satuan adalah berapa?",
+                "pilihan": [
+                  {
+                    "id": "n61",
+                    "label": "61"
+                  },
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "tujuh",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "enam-belas",
+                "petunjuk": "Puluhan di kiri, satuan di kanan.",
+                "alasan": "Satu puluhan dan enam satuan adalah enam belas."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "2 puluhan dan 0 satuan adalah berapa?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "2"
+                  },
+                  {
+                    "id": "dua-puluh",
+                    "label": "20"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "dua-puluh",
+                "petunjuk": "Dua kantong isi sepuluh, tanpa sisa.",
+                "alasan": "Dua puluhan adalah dua puluh."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: membandingkan dan mengurutkan bilangan sampai 20 (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Yang lebih banyak",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "cerita": "Halim memiliki 15 kelereng. Upe memiliki 11 kelereng.",
+                "tanya": "Kelereng siapa yang lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "halim",
+                    "label": "Halim"
+                  },
+                  {
+                    "id": "upe",
+                    "label": "Upe"
+                  }
+                ],
+                "kunci": "halim",
+                "petunjuk": "Bandingkan 15 dan 11.",
+                "alasan": "15 lebih besar dari 11. Kelereng Halim lebih banyak."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bilangan mana yang lebih besar?",
+                "pilihan": [
+                  {
+                    "id": "delapan-belas",
+                    "label": "18"
+                  },
+                  {
+                    "id": "tiga-belas",
+                    "label": "13"
+                  }
+                ],
+                "kunci": "delapan-belas",
+                "petunjuk": "Puluhannya sama. Bandingkan satuannya.",
+                "alasan": "Delapan lebih dari tiga. Jadi 18 lebih besar."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Bilangan mana yang lebih kecil?",
+                "pilihan": [
+                  {
+                    "id": "enam-belas",
+                    "label": "16"
+                  },
+                  {
+                    "id": "dua-belas",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "dua-belas",
+                "petunjuk": "Puluhannya sama. Bandingkan satuannya.",
+                "alasan": "Dua kurang dari enam. Jadi 12 lebih kecil."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Yang paling banyak atau sedikit",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Kira mempunyai 10 jeruk. Tika mempunyai 14 jeruk. Wei mempunyai 12 jeruk.",
+                "tanya": "Jeruk siapa yang paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "kira",
+                    "label": "Kira"
+                  },
+                  {
+                    "id": "tika",
+                    "label": "Tika"
+                  },
+                  {
+                    "id": "wei",
+                    "label": "Wei"
+                  }
+                ],
+                "kunci": "tika",
+                "petunjuk": "Bandingkan 10, 14, dan 12.",
+                "alasan": "14 paling besar. Jeruk Tika paling banyak."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "cerita": "Malosi mempunyai 13 bola. Wei mempunyai 11 bola. Kira mempunyai 10 bola.",
+                "tanya": "Siapa yang memiliki bola paling sedikit?",
+                "pilihan": [
+                  {
+                    "id": "malosi",
+                    "label": "Malosi"
+                  },
+                  {
+                    "id": "wei",
+                    "label": "Wei"
+                  },
+                  {
+                    "id": "kira",
+                    "label": "Kira"
+                  }
+                ],
+                "kunci": "kira",
+                "petunjuk": "Bandingkan 13, 11, dan 10.",
+                "alasan": "10 paling kecil. Bola Kira paling sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Mengurutkan tiga bilangan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari bilangan terkecil.",
+                "butir": [
+                  "11",
+                  "13",
+                  "18"
+                ],
+                "petunjuk": "Cari yang paling kecil dulu.",
+                "alasan": "Sebelas, tiga belas, delapan belas."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari bilangan terbesar.",
+                "butir": [
+                  "14",
+                  "11",
+                  "10"
+                ],
+                "petunjuk": "Cari yang paling besar dulu.",
+                "alasan": "Empat belas, sebelas, sepuluh."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari bilangan terkecil.",
+                "butir": [
+                  "10",
+                  "13",
+                  "18"
+                ],
+                "petunjuk": "Cari yang paling kecil dulu.",
+                "alasan": "Sepuluh, tiga belas, delapan belas."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Sesudah sepuluh ada sebelas sampai dua puluh.",
+    "Bilangan belasan adalah sepuluh dan sisanya.",
+    "Kita bisa menebak dulu, lalu membuktikan dengan menghitung.",
+    "Sepuluh benda yang dikumpulkan disebut satu puluhan.",
+    "Bandingkan puluhan dulu, lalu satuannya."
+  ],
+  "ideGame": "Toko Kelereng Halim: anak membantu Halim mengemas kelereng. Tiap sepuluh kelereng masuk satu kantong (puluhan), sisanya lepas (satuan). Pembeli menyebut bilangan, anak menyiapkan kantong dan kelereng lepas yang tepat. Bonus: tebak isi stoples sebelum dihitung."
+}

@@ -1,0 +1,876 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-1-5",
+    "kelas": 1,
+    "mapel": "big",
+    "nomor": 5,
+    "judul": "I have four books",
+    "konsep": "nama benda di kelas dan menyebut jumlahnya (one bag, two books)",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu memperkenalkan diri kepada teman dengan percaya diri dan dapat menyebutkan nama teman dengan ramah.",
+      "Children are able to say things in the classroom.",
+      "Children are able to count the things in the classroom (using plural and singular)."
+    ],
+    "sumber": "My Next Words Grade I, Teacher's Book (2021) hlm. 28-35; Student's Book hlm. 43-53",
+    "catatan": "Unit 5 buku My Next Words. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi; guru Miss Rahma (Bu Rahma), Miss Nina, Mr. Togar (Pak Togar). TP Unit 5 di buku sama dengan TP Unit 2 (lihat catatan review); isi unit mengikuti Objectives di Framework. Subbab = kegiatan Prosedur Kegiatan Buku Guru (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "bag",
+      "arti": "tas"
+    },
+    {
+      "kata": "book",
+      "arti": "buku"
+    },
+    {
+      "kata": "pencil case",
+      "arti": "kotak pensil"
+    },
+    {
+      "kata": "eraser",
+      "arti": "penghapus"
+    },
+    {
+      "kata": "ruler",
+      "arti": "penggaris"
+    },
+    {
+      "kata": "sharpener",
+      "arti": "rautan"
+    },
+    {
+      "kata": "chair, table",
+      "arti": "kursi, meja"
+    },
+    {
+      "kata": "board, clock",
+      "arti": "papan tulis, jam dinding"
+    },
+    {
+      "kata": "How many ...?",
+      "arti": "Ada berapa ...?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "jamak-tanpa-s",
+      "anggapan": "Untuk benda lebih dari satu, nama benda tetap sama.",
+      "pelurusan": "Lebih dari satu, nama benda ditambah s. One book, two books."
+    }
+  ],
+  "materi": [
+    {
+      "id": "benda-di-kelas",
+      "judul": "Benda di kelas",
+      "penjelasan": [
+        "Lihat benda-benda di kelas kita.",
+        "It is a bag. Itu tas.",
+        "It is a book. Itu buku.",
+        "Pencil case itu kotak pensil. Eraser itu penghapus.",
+        "Ruler itu penggaris. Sharpener itu rautan.",
+        "Chair itu kursi. Table itu meja. Board itu papan tulis."
+      ],
+      "contoh": [
+        "It is a bag.",
+        "It is a ruler.",
+        "It is a clock."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di gambar kelas. Benda bergoyang dan Kak Tata menyebut namanya dalam bahasa Inggris.",
+      "gambar": [
+        "Kelas berdinding kuning: lemari berisi buku, tas, kotak pensil, papan tulis, jam dinding, meja, kursi."
+      ]
+    },
+    {
+      "id": "berapa-banyak",
+      "judul": "How many books?",
+      "penjelasan": [
+        "Kak Tata bertanya: How many books are there?",
+        "Artinya: ada berapa buku?",
+        "Ayo hitung: one, two.",
+        "Jawabnya: two books.",
+        "Satu benda: one book. Lebih dari satu: two books.",
+        "Ingat, lebih dari satu ditambah huruf s."
+      ],
+      "contoh": [
+        "one bag",
+        "two rulers",
+        "four books"
+      ],
+      "ideInteraksi": "Anak mengetuk tiap buku di meja sambil menghitung. Lalu anak memilih jawaban: one book atau two books.",
+      "gambar": [
+        "Meja dengan dua buku, satu tas, dan beberapa pensil."
+      ]
+    },
+    {
+      "id": "isi-tasku",
+      "judul": "Isi tasku",
+      "penjelasan": [
+        "Buka tasmu. Taruh bendanya di meja.",
+        "Kak Tata bertanya: How many erasers are there?",
+        "Kamu menjawab: I have one eraser.",
+        "Lihat Joshua. Joshua has five pens.",
+        "Cici has two pencils."
+      ],
+      "contoh": [
+        "I have one eraser.",
+        "Joshua has five pens."
+      ],
+      "ideInteraksi": "Anak menyeret benda dari tas ke meja, lalu menghitung dan memilih kalimat I have yang cocok.",
+      "gambar": [
+        "Joshua memegang lima pena; Cici memegang dua pensil; Aisyah memegang rautan."
+      ]
+    },
+    {
+      "id": "kamar-made",
+      "judul": "Kamar Made",
+      "penjelasan": [
+        "Ini kamar Made. Kamarnya besar.",
+        "Ada dua jendela, satu pintu, satu meja, dan satu kursi.",
+        "Di meja ada buku, pensil, penghapus, kotak pensil, dan rautan.",
+        "Tas Made ada di kursi.",
+        "Ayo hitung benda milik Made."
+      ],
+      "contoh": [
+        "One bag.",
+        "Five pencils."
+      ],
+      "ideInteraksi": "Cerita dibacakan. Anak mengetuk benda yang disebut, lalu menghitungnya.",
+      "gambar": [
+        "Made berkaus merah di kamarnya: dua jendela, pintu, meja dengan buku dan pensil, tas di kursi."
+      ]
+    },
+    {
+      "id": "hitung-dan-tulis",
+      "judul": "Hitung dan tulis",
+      "penjelasan": [
+        "Lihat sekeliling kelas.",
+        "Gambar bendanya, lalu tulis jumlahnya.",
+        "Hitung kursi: one, two, three, four, five.",
+        "There are five chairs. Ada lima kursi.",
+        "Tulis angka 5 di samping kursi."
+      ],
+      "contoh": [
+        "5 chairs",
+        "2 erasers"
+      ],
+      "ideInteraksi": "Tabel benda dan angka. Anak menghitung benda di tiap baris lalu memilih angka yang tepat.",
+      "gambar": [
+        "Tabel Objects dan Numbers: kursi, pensil, penghapus, penggaris, meja, kotak pensil."
+      ]
+    },
+    {
+      "id": "baca-dan-cocokkan",
+      "judul": "Baca, hitung, cocokkan",
+      "penjelasan": [
+        "Baca tulisannya. Lalu hitung gambarnya.",
+        "Tulisan three bags. Gambarnya ada tiga tas. Cocok!",
+        "Tulisan four clocks. Gambarnya ada lima jam. Tidak cocok.",
+        "Cocok diberi centang. Tidak cocok diberi silang.",
+        "Lalu tarik garis dari gambar ke tulisannya."
+      ],
+      "contoh": [
+        "three bags",
+        "one board",
+        "six bags"
+      ],
+      "ideInteraksi": "Anak membaca frasa, menghitung gambar, lalu mengetuk centang atau silang. Garis ditarik dari gambar ke frasa.",
+      "gambar": [
+        "Frasa four clocks, five books, three bags, six pencils, six chairs dengan gambarnya."
+      ]
+    },
+    {
+      "id": "lagu-benda",
+      "judul": "Lagu benda di kelas",
+      "penjelasan": [
+        "Ayo bernyanyi dengan nada Baa Baa Black Sheep.",
+        "It's a chair, it's a table.",
+        "It's a pencil, it's a book.",
+        "It's a pencil case, it's an eraser.",
+        "It's a ruler, and sharpener."
+      ],
+      "ideInteraksi": "Saat nama benda dinyanyikan, benda itu menyala di gambar kelas.",
+      "gambar": [
+        "Benda-benda sekolah melingkar dengan not lagu."
+      ]
+    }
+  ],
+  "ideGame": "Bereskan tas: benda-benda berserakan di meja. Kak Tata menyebut, misalnya three erasers, dan anak menyeret benda sebanyak itu ke dalam tas.",
+  "latihan": {
+    "saran": {
+      "baik": "Saat menyiapkan tas sekolah, sebut bendanya bersama dalam bahasa Inggris: book, pencil, eraser.",
+      "belum-konsisten": "Hitung benda di meja belajar: How many pencils? Anak menjawab, misalnya two pencils.",
+      "perlu-didampingi": "Tunjuk satu benda sekolah setiap hari dan sebut namanya bersama. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal nama benda di kelas",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama benda kelas",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda apa ini?",
+                "gambar": "Sebuah penggaris kayu.",
+                "pilihan": [
+                  {
+                    "id": "ruler",
+                    "label": "ruler"
+                  },
+                  {
+                    "id": "eraser",
+                    "label": "eraser"
+                  },
+                  {
+                    "id": "bag",
+                    "label": "bag"
+                  }
+                ],
+                "kunci": "ruler",
+                "petunjuk": "Benda ini panjang dan bergaris angka.",
+                "alasan": "Penggaris dalam bahasa Inggris adalah ruler."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Benda apa ini?",
+                "gambar": "Sebuah penghapus biru.",
+                "pilihan": [
+                  {
+                    "id": "book",
+                    "label": "book"
+                  },
+                  {
+                    "id": "eraser",
+                    "label": "eraser"
+                  },
+                  {
+                    "id": "ruler",
+                    "label": "ruler"
+                  }
+                ],
+                "kunci": "eraser",
+                "petunjuk": "Benda ini untuk menghapus tulisan pensil.",
+                "alasan": "Penghapus dalam bahasa Inggris adalah eraser."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Benda apa ini?",
+                "gambar": "Sebuah jam dinding bulat.",
+                "pilihan": [
+                  {
+                    "id": "chair",
+                    "label": "chair"
+                  },
+                  {
+                    "id": "clock",
+                    "label": "clock"
+                  },
+                  {
+                    "id": "board",
+                    "label": "board"
+                  }
+                ],
+                "kunci": "clock",
+                "petunjuk": "Benda ini ada jarum dan angka.",
+                "alasan": "Jam dinding dalam bahasa Inggris adalah clock."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Kata dan bendanya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan bendanya.",
+                "pasangan": [
+                  {
+                    "kiri": "bag",
+                    "kanan": "tas",
+                    "gambarKanan": "Tas punggung bergambar bintang"
+                  },
+                  {
+                    "kiri": "book",
+                    "kanan": "buku",
+                    "gambarKanan": "Sebuah buku hijau"
+                  },
+                  {
+                    "kiri": "chair",
+                    "kanan": "kursi",
+                    "gambarKanan": "Sebuah kursi kayu"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Bag itu tas. Book itu buku. Chair itu kursi."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan bendanya.",
+                "pasangan": [
+                  {
+                    "kiri": "pencil case",
+                    "kanan": "kotak pensil",
+                    "gambarKanan": "Kotak pensil bergaris"
+                  },
+                  {
+                    "kiri": "sharpener",
+                    "kanan": "rautan",
+                    "gambarKanan": "Rautan biru kecil"
+                  },
+                  {
+                    "kiri": "ruler",
+                    "kanan": "penggaris",
+                    "gambarKanan": "Penggaris kayu"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Pencil case itu kotak pensil. Sharpener itu rautan. Ruler itu penggaris."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan bendanya.",
+                "pasangan": [
+                  {
+                    "kiri": "board",
+                    "kanan": "papan tulis",
+                    "gambarKanan": "Papan tulis hitam"
+                  },
+                  {
+                    "kiri": "clock",
+                    "kanan": "jam dinding",
+                    "gambarKanan": "Jam dinding bulat"
+                  },
+                  {
+                    "kiri": "table",
+                    "kanan": "meja",
+                    "gambarKanan": "Meja kayu"
+                  }
+                ],
+                "petunjuk": "Ketuk kata untuk mendengarnya.",
+                "alasan": "Board itu papan tulis. Clock itu jam dinding. Table itu meja."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Melengkapi lagu benda",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? It's a chair, it's a ___.",
+                "kutipan": "It's a chair, it's a ___.",
+                "pilihan": [
+                  {
+                    "id": "clock",
+                    "label": "clock"
+                  },
+                  {
+                    "id": "bag",
+                    "label": "bag"
+                  },
+                  {
+                    "id": "table",
+                    "label": "table"
+                  }
+                ],
+                "kunci": "table",
+                "petunjuk": "Ingat lagu Baa Baa Black Sheep.",
+                "alasan": "Liriknya: It's a chair, it's a table."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? It's a pencil, it's a ___.",
+                "kutipan": "It's a pencil, it's a ___.",
+                "pilihan": [
+                  {
+                    "id": "book",
+                    "label": "book"
+                  },
+                  {
+                    "id": "ruler",
+                    "label": "ruler"
+                  },
+                  {
+                    "id": "board",
+                    "label": "board"
+                  }
+                ],
+                "kunci": "book",
+                "petunjuk": "Baris kedua lagu.",
+                "alasan": "Liriknya: It's a pencil, it's a book."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? It's a pencil case, it's an ___.",
+                "kutipan": "It's a pencil case, it's an ___.",
+                "pilihan": [
+                  {
+                    "id": "chair",
+                    "label": "chair"
+                  },
+                  {
+                    "id": "clock",
+                    "label": "clock"
+                  },
+                  {
+                    "id": "eraser",
+                    "label": "eraser"
+                  }
+                ],
+                "kunci": "eraser",
+                "petunjuk": "Sebelumnya ada kata an.",
+                "alasan": "Liriknya: It's a pencil case, it's an eraser."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menghitung benda dengan bentuk satu dan banyak",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menjawab How many",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "How many books are there?",
+                "gambar": "Meja dengan dua buku.",
+                "pilihan": [
+                  {
+                    "id": "one-book",
+                    "label": "one book"
+                  },
+                  {
+                    "id": "two-books",
+                    "label": "two books"
+                  },
+                  {
+                    "id": "three-books",
+                    "label": "three books"
+                  }
+                ],
+                "kunci": "two-books",
+                "petunjuk": "Hitung buku di meja: one, two, ...",
+                "alasan": "Ada dua buku. Jadi, two books."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "How many chairs are there?",
+                "gambar": "Lima kursi warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "four-chairs",
+                    "label": "four chairs"
+                  },
+                  {
+                    "id": "six-chairs",
+                    "label": "six chairs"
+                  },
+                  {
+                    "id": "five-chairs",
+                    "label": "five chairs"
+                  }
+                ],
+                "kunci": "five-chairs",
+                "petunjuk": "Hitung kursinya satu per satu.",
+                "alasan": "Ada lima kursi. Jadi, five chairs."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "How many bags are there?",
+                "gambar": "Enam tas dalam dua baris.",
+                "pilihan": [
+                  {
+                    "id": "three-bags",
+                    "label": "three bags"
+                  },
+                  {
+                    "id": "six-bags",
+                    "label": "six bags"
+                  },
+                  {
+                    "id": "five-bags",
+                    "label": "five bags"
+                  }
+                ],
+                "kunci": "six-bags",
+                "petunjuk": "Hitung tas di baris atas dan bawah.",
+                "alasan": "Ada enam tas. Jadi, six bags."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Cocokkan tulisan dan jumlah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Tulisan dan gambarnya cocok?",
+                "kutipan": "three bags",
+                "gambar": "Tiga tas punggung.",
+                "pilihan": [
+                  {
+                    "id": "cocok",
+                    "label": "Cocok"
+                  },
+                  {
+                    "id": "tidak-cocok",
+                    "label": "Tidak cocok"
+                  }
+                ],
+                "kunci": "cocok",
+                "petunjuk": "Baca tulisannya, lalu hitung tasnya.",
+                "alasan": "Tulisannya three bags. Tasnya ada tiga. Cocok."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Tulisan dan gambarnya cocok?",
+                "kutipan": "four clocks",
+                "gambar": "Lima jam dinding.",
+                "pilihan": [
+                  {
+                    "id": "cocok",
+                    "label": "Cocok"
+                  },
+                  {
+                    "id": "tidak-cocok",
+                    "label": "Tidak cocok"
+                  }
+                ],
+                "kunci": "tidak-cocok",
+                "petunjuk": "Hitung jamnya satu per satu.",
+                "alasan": "Tulisannya four clocks. Jamnya ada lima. Tidak cocok."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Tulisan dan gambarnya cocok?",
+                "kutipan": "six pencils",
+                "gambar": "Dua pensil merah.",
+                "pilihan": [
+                  {
+                    "id": "cocok",
+                    "label": "Cocok"
+                  },
+                  {
+                    "id": "tidak-cocok",
+                    "label": "Tidak cocok"
+                  }
+                ],
+                "kunci": "tidak-cocok",
+                "petunjuk": "Hitung pensilnya.",
+                "alasan": "Tulisannya six pencils. Pensilnya hanya dua. Tidak cocok."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Satu atau banyak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Tulisan mana yang tepat?",
+                "gambar": "Sembilan pensil berjajar.",
+                "pilihan": [
+                  {
+                    "id": "one-pencil",
+                    "label": "one pencil"
+                  },
+                  {
+                    "id": "nine-pencils",
+                    "label": "nine pencils"
+                  },
+                  {
+                    "id": "nine-pencil",
+                    "label": "nine pencil"
+                  }
+                ],
+                "kunci": "nine-pencils",
+                "petunjuk": "Lebih dari satu ditambah s.",
+                "alasan": "Ada sembilan pensil. Jadi, nine pencils."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Tulisan mana yang tepat?",
+                "gambar": "Satu papan tulis.",
+                "pilihan": [
+                  {
+                    "id": "one-boards",
+                    "label": "one boards"
+                  },
+                  {
+                    "id": "two-boards",
+                    "label": "two boards"
+                  },
+                  {
+                    "id": "one-board",
+                    "label": "one board"
+                  }
+                ],
+                "kunci": "one-board",
+                "petunjuk": "Hanya ada satu. Tidak perlu s.",
+                "alasan": "Ada satu papan tulis. Jadi, one board."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Tulisan mana yang tepat?",
+                "gambar": "Tiga penghapus biru.",
+                "pilihan": [
+                  {
+                    "id": "three-eraser",
+                    "label": "three eraser"
+                  },
+                  {
+                    "id": "one-eraser",
+                    "label": "one eraser"
+                  },
+                  {
+                    "id": "three-erasers",
+                    "label": "three erasers"
+                  }
+                ],
+                "kunci": "three-erasers",
+                "petunjuk": "Lebih dari satu ditambah s.",
+                "alasan": "Ada tiga penghapus. Jadi, three erasers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Memahami kalimat has dan cerita kamar Made",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Berapa benda tokoh",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Joshua has ___ pens.",
+                "kutipan": "Joshua has ___ pens.",
+                "gambar": "Joshua memegang lima pena.",
+                "pilihan": [
+                  {
+                    "id": "five",
+                    "label": "five"
+                  },
+                  {
+                    "id": "four",
+                    "label": "four"
+                  },
+                  {
+                    "id": "six",
+                    "label": "six"
+                  }
+                ],
+                "kunci": "five",
+                "petunjuk": "Hitung pena di tangan Joshua.",
+                "alasan": "Joshua punya lima pena. Joshua has five pens."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Cici has ___ pencils.",
+                "kutipan": "Cici has ___ pencils.",
+                "gambar": "Cici memegang dua pensil.",
+                "pilihan": [
+                  {
+                    "id": "two",
+                    "label": "two"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "one",
+                    "label": "one"
+                  }
+                ],
+                "kunci": "two",
+                "petunjuk": "Hitung pensil di tangan Cici.",
+                "alasan": "Cici punya dua pensil. Cici has two pencils."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "She has ___ bag.",
+                "kutipan": "She has ___ bag.",
+                "gambar": "Cici memeluk satu tas.",
+                "pilihan": [
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "one",
+                    "label": "one"
+                  },
+                  {
+                    "id": "two",
+                    "label": "two"
+                  }
+                ],
+                "kunci": "one",
+                "petunjuk": "Kata bag tanpa s. Berarti hanya satu.",
+                "alasan": "Cici memeluk satu tas. She has one bag."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memahami cerita kamar Made",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa jendela di kamar Made?",
+                "cerita": "This is Made room. It is big. We can see two windows and a door.",
+                "pilihan": [
+                  {
+                    "id": "two",
+                    "label": "two"
+                  },
+                  {
+                    "id": "one",
+                    "label": "one"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  }
+                ],
+                "kunci": "two",
+                "petunjuk": "Dengar kalimat kedua.",
+                "alasan": "Ceritanya bilang two windows. Jadi, dua jendela."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Di mana tas Made?",
+                "cerita": "Made has many things on the table. His bag is on the chair.",
+                "pilihan": [
+                  {
+                    "id": "di-kursi",
+                    "label": "Di kursi"
+                  },
+                  {
+                    "id": "di-meja",
+                    "label": "Di meja"
+                  },
+                  {
+                    "id": "di-lemari",
+                    "label": "Di lemari"
+                  }
+                ],
+                "kunci": "di-kursi",
+                "petunjuk": "Dengar akhir ceritanya.",
+                "alasan": "Ceritanya bilang bag on the chair. Chair itu kursi."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "How many bags does Made have?",
+                "gambar": "Kamar Made: satu tas di kursi, buku dan pensil di meja.",
+                "pilihan": [
+                  {
+                    "id": "one-bag",
+                    "label": "one bag"
+                  },
+                  {
+                    "id": "two-bags",
+                    "label": "two bags"
+                  },
+                  {
+                    "id": "five-bags",
+                    "label": "five bags"
+                  }
+                ],
+                "kunci": "one-bag",
+                "petunjuk": "Lihat tas di kursi Made.",
+                "alasan": "Tas Made hanya satu. Jadi, one bag."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun frasa jumlah",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "I",
+                  "have",
+                  "one",
+                  "eraser."
+                ],
+                "petunjuk": "Mulai dengan I.",
+                "alasan": "Kalimatnya: I have one eraser."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "There",
+                  "are",
+                  "five",
+                  "chairs."
+                ],
+                "petunjuk": "Mulai dengan There.",
+                "alasan": "Kalimatnya: There are five chairs."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Joshua",
+                  "has",
+                  "five",
+                  "pens."
+                ],
+                "petunjuk": "Mulai dengan nama tokoh.",
+                "alasan": "Kalimatnya: Joshua has five pens."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Benda di kelas: bag, book, pencil, eraser, ruler.",
+    "Ada juga chair, table, board, dan clock.",
+    "Satu benda: one book. Lebih dari satu: two books.",
+    "Untuk bertanya jumlah: How many ... are there?"
+  ]
+}

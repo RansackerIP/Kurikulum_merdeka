@@ -1,0 +1,1268 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-4",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 4,
+    "judul": "Posisi Benda dan Pola di Sekitar Kita",
+    "konsep": "posisi benda terhadap benda lain (atas, bawah, depan, belakang, kanan, kiri) serta pola bentuk, warna, gerakan, dan suara: mengenali, melanjutkan, dan membuat pola",
+    "tujuan": [
+      "mendeskripsikan posisi benda terhadap benda lain (kanan, kiri, depan, belakang, atas, dan bawah);",
+      "mengidentifikasi pola gambar, warna, dan suara;",
+      "melanjutkan pola gambar, warna, dan suara;",
+      "membuat pola gambar, warna, dan suara."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 85-100; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 101-124.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 86. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "posisi",
+      "arti": "Letak benda dibanding benda lain."
+    },
+    {
+      "kata": "atas dan bawah",
+      "arti": "Letak lebih tinggi atau lebih rendah dari benda lain."
+    },
+    {
+      "kata": "depan dan belakang",
+      "arti": "Letak lebih dekat ke muka atau ke punggung benda lain."
+    },
+    {
+      "kata": "kanan dan kiri",
+      "arti": "Letak di sisi tangan kanan atau tangan kiri kita."
+    },
+    {
+      "kata": "pola",
+      "arti": "Hal yang berulang dan teratur."
+    },
+    {
+      "kata": "pola warna",
+      "arti": "Warna yang berulang dengan urutan tetap."
+    },
+    {
+      "kata": "pola gerakan",
+      "arti": "Gerakan yang diulang dengan urutan tetap."
+    },
+    {
+      "kata": "pola suara",
+      "arti": "Bunyi yang diulang dengan urutan tetap."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "kanan-kiri-tokoh",
+      "anggapan": "Kanan dan kiri gambar dilihat dari arah tokoh di gambar.",
+      "pelurusan": "Kanan dan kiri gambar sesuai posisi kita sebagai pembaca."
+    },
+    {
+      "id": "berulang-tanpa-urutan",
+      "anggapan": "Asal ada benda yang muncul lagi, itu sudah pola.",
+      "pelurusan": "Pola harus berulang dan teratur. Urutannya selalu sama."
+    },
+    {
+      "id": "lanjut-dari-awal",
+      "anggapan": "Melanjutkan pola selalu dengan gambar pertama.",
+      "pelurusan": "Lihat gambar terakhir, lalu cari bagian yang diulang."
+    },
+    {
+      "id": "posisi-tanpa-acuan",
+      "anggapan": "Posisi benda cukup ditulis 'di atas' saja.",
+      "pelurusan": "Sebutkan juga bendanya: bola di atas meja."
+    }
+  ],
+  "materi": [
+    {
+      "id": "posisi-atas-bawah",
+      "judul": "Di atas dan di bawah",
+      "penjelasan": [
+        "Kira dan teman-teman membantu Paman panen padi.",
+        "Burung terbang di atas padi.",
+        "Kupu-kupu hinggap di atas bunga.",
+        "Bunga ada di bawah kupu-kupu.",
+        "Sebutkan benda acuannya juga.",
+        "Bola di atas meja, bola di bawah kursi."
+      ],
+      "contoh": [
+        "Bantal ada di atas tempat tidur.",
+        "Sandal ada di bawah tempat tidur."
+      ],
+      "ideInteraksi": "Anak menyeret bola ke atas atau ke bawah meja sesuai perintah Kak Tata.",
+      "gambar": [
+        "Sawah saat panen padi; anak-anak membantu Paman, burung terbang di atas padi.",
+        "Kupu-kupu hinggap di atas bunga."
+      ]
+    },
+    {
+      "id": "posisi-depan-belakang",
+      "judul": "Di depan dan di belakang",
+      "penjelasan": [
+        "Burung berjalan di depan ulat.",
+        "Ulat bergerak di belakang burung.",
+        "Depan adalah arah muka benda atau orang.",
+        "Belakang adalah arah punggungnya.",
+        "Sepeda ada di depan rumah."
+      ],
+      "contoh": [
+        "Pak Budi berada di depan kandang."
+      ],
+      "ideInteraksi": "Anak memindahkan kucing ke depan atau ke belakang sepeda, lalu Kak Tata membaca kalimat posisinya.",
+      "gambar": [
+        "Burung berjalan di depan ulat di atas tanah berumput."
+      ]
+    },
+    {
+      "id": "posisi-kanan-kiri",
+      "judul": "Di kanan dan di kiri",
+      "penjelasan": [
+        "Burung berdiri di sebelah kiri rumput.",
+        "Rumput di sebelah kanan burung.",
+        "Kanan dan kiri gambar sesuai posisi pembaca.",
+        "Angkat tangan kananmu, lalu lihat gambarnya.",
+        "Pohon pisang di sebelah kanan kandang."
+      ],
+      "contoh": [
+        "Kursi dan meja di sebelah kiri tempat tidur."
+      ],
+      "ideInteraksi": "Tangan kanan dan kiri anak muncul di bawah layar sebagai penanda. Anak mengetuk benda di sebelah kanan atau kiri.",
+      "gambar": [
+        "Burung berdiri di kiri rumput, dengan penanda tangan kanan dan kiri pembaca di bawah gambar."
+      ]
+    },
+    {
+      "id": "petunjuk-posisi",
+      "judul": "Mengikuti petunjuk posisi",
+      "penjelasan": [
+        "Ikuti petunjuk satu per satu.",
+        "Letakkan pensil di atas meja.",
+        "Pindahkan ke bawah meja.",
+        "Pindahkan ke kanan kursi.",
+        "Pindahkan lagi ke kiri kursi.",
+        "Di mana pensil sekarang? Di kiri kursi."
+      ],
+      "contoh": [
+        "Tebak aku: aku di atas tempat tidur, di bawah boneka."
+      ],
+      "ideInteraksi": "Kak Tata memberi 3-4 petunjuk berurutan; anak memindahkan benda di kamar mengikuti petunjuk, lalu menjawab posisi akhirnya.",
+      "gambar": [
+        "Ruang kelas dengan meja, kursi, buku, dan pensil."
+      ]
+    },
+    {
+      "id": "mengenal-pola",
+      "judul": "Apa itu pola?",
+      "penjelasan": [
+        "Enam sekawan berbaris memanen padi.",
+        "Urutannya Upe, Lili, Halim, Kira, Malosi, Tika.",
+        "Laki-laki, perempuan, laki-laki, perempuan, dan seterusnya.",
+        "Hal yang berulang dan teratur disebut pola.",
+        "Barisan laki-laki, laki-laki, perempuan, laki-laki bukan pola.",
+        "Sebab urutannya tidak teratur."
+      ],
+      "contoh": [
+        "Merah, biru, merah, biru adalah pola."
+      ],
+      "ideInteraksi": "Anak menyusun enam sekawan menjadi barisan berpola, lalu Kak Tata menunjukkan bagian yang berulang dengan kotak.",
+      "gambar": [
+        "Upe, Lili, Halim, Kira, Malosi, Tika berbaris di sawah."
+      ]
+    },
+    {
+      "id": "pola-bentuk",
+      "judul": "Pola bentuk",
+      "penjelasan": [
+        "Taplak meja punya pola bentuk.",
+        "Bunga, segi empat, bunga, segi empat.",
+        "Taplak lain: hati, hati, segitiga, segitiga.",
+        "Bagian yang diulang bisa dua, tiga, atau lebih.",
+        "Untuk melanjutkan, cari bagian yang diulang."
+      ],
+      "contoh": [
+        "Segi enam, hati, segi enam, hati. Berikutnya segi enam."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian pola yang diulang hingga terbungkus kotak, lalu menyeret gambar berikutnya ke tempat kosong.",
+      "gambar": [
+        "Taplak meja bermotif bunga dan segi empat bergantian.",
+        "Taplak meja bermotif hati, hati, segitiga, segitiga."
+      ]
+    },
+    {
+      "id": "pola-warna",
+      "judul": "Pola warna",
+      "penjelasan": [
+        "Kaus bergaris punya pola warna.",
+        "Merah, biru, merah, biru, dan seterusnya.",
+        "Ikan di gelas juga berwarna berpola.",
+        "Kita bisa melanjutkan pola warna.",
+        "Kita juga bisa membuat pola warna sendiri."
+      ],
+      "contoh": [
+        "Jingga, hijau, jingga, hijau. Berikutnya jingga."
+      ],
+      "ideInteraksi": "Anak mewarnai bunga berderet dengan dua atau tiga warna pilihan, lalu Kak Tata memeriksa apakah warnanya berpola.",
+      "gambar": [
+        "Kaus bergaris merah dan biru.",
+        "Gelas bergambar ikan berwarna berselang-seling."
+      ]
+    },
+    {
+      "id": "pola-gerakan-suara",
+      "judul": "Pola gerakan dan pola suara",
+      "penjelasan": [
+        "Petani memanen padi dengan gerakan berpola.",
+        "Membungkuk, berdiri, membungkuk, berdiri.",
+        "Suara juga bisa berpola.",
+        "Tepuk satu kali, dua kali, tiga kali, empat kali.",
+        "Ulangi lagi dari awal.",
+        "Bunyi tepukan itu membentuk pola."
+      ],
+      "contoh": [
+        "Lompat, tepuk, lompat, tepuk."
+      ],
+      "ideInteraksi": "Kak Tata menepuk dengan pola; anak mengetuk tombol tepuk mengikuti pola dan melanjutkannya.",
+      "gambar": [
+        "Enam anak di sawah bergantian membungkuk dan berdiri."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyebut posisi benda di rumah, misalnya gelas di atas meja, sandal di bawah kursi.",
+      "belum-konsisten": "Mainkan pola tepuk tangan bersama, lalu minta anak melanjutkannya.",
+      "perlu-didampingi": "Susun benda konkret membentuk pola, seperti sendok, garpu, sendok, garpu, lalu minta anak melanjutkan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: atas, bawah, depan, belakang (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Di atas atau di bawah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kucing duduk di ... meja.",
+                "gambar": "Kucing duduk di bawah meja kayu.",
+                "pilihan": [
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  }
+                ],
+                "kunci": "bawah",
+                "petunjuk": "Lihat: kucing lebih tinggi atau lebih rendah dari meja?",
+                "alasan": "Kucing ada di bawah meja."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kucing duduk di ... meja.",
+                "gambar": "Kucing duduk di atas meja kayu.",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  },
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  }
+                ],
+                "kunci": "atas",
+                "petunjuk": "Kucing ada di permukaan meja atau di lantai?",
+                "alasan": "Kucing duduk di atas meja."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bola ada di ... kandang.",
+                "gambar": "Kandang ayam panggung dari kayu, bola di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "depan",
+                    "label": "Depan"
+                  },
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  }
+                ],
+                "kunci": "bawah",
+                "petunjuk": "Lihat letak bola dibanding kandang.",
+                "alasan": "Bola ada di bawah kandang ayam."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Bantal ada di ... tempat tidur.",
+                "gambar": "Kamar dengan tempat tidur, bantal di atasnya, sandal di bawahnya.",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Kiri"
+                  },
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  }
+                ],
+                "kunci": "atas",
+                "petunjuk": "Bantal diletakkan untuk kepala saat tidur.",
+                "alasan": "Bantal ada di atas tempat tidur."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Di depan atau di belakang",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kucing berdiri di ... sepeda.",
+                "gambar": "Kucing berdiri di dekat roda depan sepeda merah.",
+                "pilihan": [
+                  {
+                    "id": "belakang",
+                    "label": "Belakang"
+                  },
+                  {
+                    "id": "depan",
+                    "label": "Depan"
+                  }
+                ],
+                "kunci": "depan",
+                "petunjuk": "Lihat roda depan sepeda.",
+                "alasan": "Kucing berdiri di dekat roda depan, jadi di depan sepeda."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Pak Budi berada di ... kandang.",
+                "gambar": "Pak Budi memberi makan ayam di depan kandang.",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  },
+                  {
+                    "id": "depan",
+                    "label": "Depan"
+                  },
+                  {
+                    "id": "belakang",
+                    "label": "Belakang"
+                  }
+                ],
+                "kunci": "depan",
+                "petunjuk": "Pak Budi memberi makan ayam dari luar kandang.",
+                "alasan": "Pak Budi ada di depan kandang."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Sepeda ada di ... rumah.",
+                "gambar": "Rumah dengan sepeda di halaman depan.",
+                "pilihan": [
+                  {
+                    "id": "depan",
+                    "label": "Depan"
+                  },
+                  {
+                    "id": "belakang",
+                    "label": "Belakang"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  }
+                ],
+                "kunci": "depan",
+                "petunjuk": "Sepeda ada di halaman, dekat pintu rumah.",
+                "alasan": "Sepeda ada di depan rumah."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Posisi dua arah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Burung berjalan di depan ulat. Ulat ada di ... burung.",
+                "gambar": "Burung berjalan di depan ulat.",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  },
+                  {
+                    "id": "belakang",
+                    "label": "Belakang"
+                  },
+                  {
+                    "id": "depan",
+                    "label": "Depan"
+                  }
+                ],
+                "kunci": "belakang",
+                "petunjuk": "Bila burung di depan, ulat ada di sisi lainnya.",
+                "alasan": "Ulat ada di belakang burung."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kupu-kupu di atas bunga. Bunga ada di ... kupu-kupu.",
+                "gambar": "Kupu-kupu hinggap di atas bunga.",
+                "pilihan": [
+                  {
+                    "id": "depan",
+                    "label": "Depan"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  },
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  }
+                ],
+                "kunci": "bawah",
+                "petunjuk": "Bila kupu-kupu di atas, bunga di sisi lainnya.",
+                "alasan": "Bunga ada di bawah kupu-kupu."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bola di atas meja. Meja ada di ... bola.",
+                "pilihan": [
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  },
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  },
+                  {
+                    "id": "kanan",
+                    "label": "Kanan"
+                  }
+                ],
+                "kunci": "bawah",
+                "petunjuk": "Pikirkan dari sisi meja.",
+                "alasan": "Meja ada di bawah bola."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: kanan, kiri, dan petunjuk posisi (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Di kanan atau di kiri",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Pohon pisang ada di sebelah ... kandang.",
+                "gambar": "Kandang ayam di kiri, pohon pisang di kanan.",
+                "pilihan": [
+                  {
+                    "id": "kiri",
+                    "label": "Kiri"
+                  },
+                  {
+                    "id": "kanan",
+                    "label": "Kanan"
+                  }
+                ],
+                "kunci": "kanan",
+                "petunjuk": "Lihat dari posisimu sebagai pembaca.",
+                "alasan": "Pohon pisang ada di sebelah kanan kandang."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kandang ada di sebelah ... pohon pisang.",
+                "gambar": "Kandang ayam di kiri, pohon pisang di kanan.",
+                "pilihan": [
+                  {
+                    "id": "kanan",
+                    "label": "Kanan"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Kiri"
+                  }
+                ],
+                "kunci": "kiri",
+                "petunjuk": "Kanan dan kiri sesuai posisi pembaca.",
+                "alasan": "Kandang ada di sebelah kiri pohon pisang."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pohon ada di sebelah ... rumah.",
+                "gambar": "Rumah di kiri, pohon di kanan.",
+                "pilihan": [
+                  {
+                    "id": "kanan",
+                    "label": "Kanan"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Kiri"
+                  },
+                  {
+                    "id": "atas",
+                    "label": "Atas"
+                  }
+                ],
+                "kunci": "kanan",
+                "petunjuk": "Angkat tangan kananmu, lalu lihat gambar.",
+                "alasan": "Pohon ada di sebelah kanan rumah."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Kursi dan meja ada di sebelah ... tempat tidur.",
+                "gambar": "Kamar: kursi dan meja di kiri, tempat tidur di kanan.",
+                "pilihan": [
+                  {
+                    "id": "bawah",
+                    "label": "Bawah"
+                  },
+                  {
+                    "id": "kiri",
+                    "label": "Kiri"
+                  },
+                  {
+                    "id": "kanan",
+                    "label": "Kanan"
+                  }
+                ],
+                "kunci": "kiri",
+                "petunjuk": "Lihat sisi tangan kirimu.",
+                "alasan": "Kursi dan meja ada di sebelah kiri tempat tidur."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mencari benda dari posisinya",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang ada di bawah tempat tidur?",
+                "gambar": "Kamar: bantal di atas tempat tidur, sandal di bawah, jendela di belakang meja.",
+                "pilihan": [
+                  {
+                    "id": "bantal",
+                    "label": "Bantal"
+                  },
+                  {
+                    "id": "jendela",
+                    "label": "Jendela"
+                  },
+                  {
+                    "id": "sandal",
+                    "label": "Sandal"
+                  }
+                ],
+                "kunci": "sandal",
+                "petunjuk": "Lihat bagian bawah tempat tidur.",
+                "alasan": "Sandal dan mobil-mobilan ada di bawah tempat tidur."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang ada di belakang meja?",
+                "gambar": "Kamar: bantal di atas tempat tidur, sandal di bawah, jendela di belakang meja.",
+                "pilihan": [
+                  {
+                    "id": "jendela",
+                    "label": "Jendela"
+                  },
+                  {
+                    "id": "bantal",
+                    "label": "Bantal"
+                  },
+                  {
+                    "id": "sandal",
+                    "label": "Sandal"
+                  }
+                ],
+                "kunci": "jendela",
+                "petunjuk": "Lihat bagian di balik meja.",
+                "alasan": "Jendela ada di belakang meja."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang ada di depan mobil-mobilan?",
+                "gambar": "Kamar: mobil-mobilan di bawah tempat tidur, bola di depannya.",
+                "pilihan": [
+                  {
+                    "id": "kursi",
+                    "label": "Kursi"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  },
+                  {
+                    "id": "bantal",
+                    "label": "Bantal"
+                  }
+                ],
+                "kunci": "bola",
+                "petunjuk": "Lihat ke arah muka mobil-mobilan.",
+                "alasan": "Bola ada di depan mobil-mobilan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengikuti petunjuk",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Pensil di atas meja. Pindah ke bawah meja. Lalu ke kanan kursi. Lalu ke kiri kursi. Di mana pensil?",
+                "pilihan": [
+                  {
+                    "id": "kiri-kursi",
+                    "label": "Kiri kursi"
+                  },
+                  {
+                    "id": "atas-meja",
+                    "label": "Atas meja"
+                  },
+                  {
+                    "id": "kanan-kursi",
+                    "label": "Kanan kursi"
+                  }
+                ],
+                "kunci": "kiri-kursi",
+                "petunjuk": "Ikuti petunjuk terakhir.",
+                "alasan": "Petunjuk terakhir: pindahkan ke kiri kursi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Buku di atas kita. Pindah ke depan kita. Lalu ke bawah meja. Di mana buku?",
+                "pilihan": [
+                  {
+                    "id": "bawah-meja",
+                    "label": "Bawah meja"
+                  },
+                  {
+                    "id": "depan-kita",
+                    "label": "Depan kita"
+                  },
+                  {
+                    "id": "atas-kita",
+                    "label": "Atas kita"
+                  }
+                ],
+                "kunci": "bawah-meja",
+                "petunjuk": "Posisi akhir ada di petunjuk terakhir.",
+                "alasan": "Buku terakhir dipindah ke bawah meja."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Bola di depan kita. Pindah ke kanan meja. Lalu ke atas kursi. Di mana bola?",
+                "pilihan": [
+                  {
+                    "id": "atas-kursi",
+                    "label": "Atas kursi"
+                  },
+                  {
+                    "id": "kanan-meja",
+                    "label": "Kanan meja"
+                  },
+                  {
+                    "id": "depan-kita",
+                    "label": "Depan kita"
+                  }
+                ],
+                "kunci": "atas-kursi",
+                "petunjuk": "Lihat petunjuk paling akhir.",
+                "alasan": "Bola terakhir dipindah ke atas kursi."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Mencari kunci Ani",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Ani menyembunyikan kunci di bawah pot paling kanan. Pot mana?",
+                "gambar": "Rumah Ani dengan tiga pot bunga berjajar di depan pintu.",
+                "pilihan": [
+                  {
+                    "id": "pot-paling-kiri",
+                    "label": "Pot paling kiri"
+                  },
+                  {
+                    "id": "pot-paling-kanan",
+                    "label": "Pot paling kanan"
+                  },
+                  {
+                    "id": "pot-di-tengah",
+                    "label": "Pot di tengah"
+                  }
+                ],
+                "kunci": "pot-paling-kanan",
+                "petunjuk": "Paling kanan berarti di ujung sisi tangan kananmu.",
+                "alasan": "Kunci ada di bawah pot paling kanan."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Kunci ada di bawah pot paling kiri. Pot mana?",
+                "gambar": "Rumah dengan tiga pot bunga berjajar di depan pintu.",
+                "pilihan": [
+                  {
+                    "id": "pot-paling-kiri",
+                    "label": "Pot paling kiri"
+                  },
+                  {
+                    "id": "pot-paling-kanan",
+                    "label": "Pot paling kanan"
+                  },
+                  {
+                    "id": "pot-di-tengah",
+                    "label": "Pot di tengah"
+                  }
+                ],
+                "kunci": "pot-paling-kiri",
+                "petunjuk": "Paling kiri berarti di ujung sisi tangan kirimu.",
+                "alasan": "Kunci ada di bawah pot paling kiri."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: mengenali pola dan melanjutkan pola bentuk (TP 2, 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Barisan yang berpola",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Barisan mana yang berpola?",
+                "pilihan": [
+                  {
+                    "id": "laki-laki-perempuan-laki",
+                    "label": "Laki, laki, perempuan, laki"
+                  },
+                  {
+                    "id": "laki-perempuan-laki-perempuan",
+                    "label": "Laki, perempuan, laki, perempuan"
+                  }
+                ],
+                "kunci": "laki-perempuan-laki-perempuan",
+                "petunjuk": "Pola berulang dan teratur.",
+                "alasan": "Laki-laki dan perempuan bergantian dengan teratur."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang berpola?",
+                "pilihan": [
+                  {
+                    "id": "merah-merah-biru-merah",
+                    "label": "Merah, merah, biru, merah"
+                  },
+                  {
+                    "id": "merah-biru-merah-biru",
+                    "label": "Merah, biru, merah, biru"
+                  }
+                ],
+                "kunci": "merah-biru-merah-biru",
+                "petunjuk": "Cari urutan yang selalu sama.",
+                "alasan": "Merah dan biru bergantian dengan teratur."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang berpola?",
+                "pilihan": [
+                  {
+                    "id": "hati-hati-segitiga-segitiga",
+                    "label": "Hati, hati, segitiga, segitiga"
+                  },
+                  {
+                    "id": "hati-segitiga-segitiga-hati",
+                    "label": "Hati, segitiga, segitiga, hati"
+                  }
+                ],
+                "kunci": "hati-hati-segitiga-segitiga",
+                "petunjuk": "Cari bagian yang diulang dengan urutan sama.",
+                "alasan": "Dua hati lalu dua segitiga, diulang terus."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melanjutkan pola bentuk",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Segi enam, hati, segi enam, hati, segi enam, hati, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam"
+                  },
+                  {
+                    "id": "hati",
+                    "label": "Hati"
+                  }
+                ],
+                "kunci": "segi-enam",
+                "petunjuk": "Cari bagian yang diulang.",
+                "alasan": "Pola segi enam lalu hati. Sesudah hati adalah segi enam."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Awan, awan, bulan, awan, awan, bulan, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "awan",
+                    "label": "Awan"
+                  },
+                  {
+                    "id": "bulan",
+                    "label": "Bulan"
+                  }
+                ],
+                "kunci": "awan",
+                "petunjuk": "Bagian yang diulang: awan, awan, bulan.",
+                "alasan": "Sesudah bulan, pola mulai lagi dengan awan."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Daun, bunga, bunga, daun, bunga, bunga, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "daun",
+                    "label": "Daun"
+                  },
+                  {
+                    "id": "bunga",
+                    "label": "Bunga"
+                  }
+                ],
+                "kunci": "daun",
+                "petunjuk": "Bagian yang diulang: daun, bunga, bunga.",
+                "alasan": "Sesudah dua bunga, kembali ke daun."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Kupu-kupu, kelinci, kelinci, kupu-kupu, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "kelinci",
+                    "label": "Kelinci"
+                  },
+                  {
+                    "id": "kupu-kurang-kupu",
+                    "label": "Kupu-kupu"
+                  }
+                ],
+                "kunci": "kelinci",
+                "petunjuk": "Sesudah kupu-kupu ada berapa kelinci?",
+                "alasan": "Pola kupu-kupu, kelinci, kelinci. Sesudah kupu-kupu adalah kelinci."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Mengisi pola yang kosong",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Hati, bintang, bintang, ..., bintang, bintang. Yang kosong?",
+                "pilihan": [
+                  {
+                    "id": "bintang",
+                    "label": "Bintang"
+                  },
+                  {
+                    "id": "hati",
+                    "label": "Hati"
+                  }
+                ],
+                "kunci": "hati",
+                "petunjuk": "Pola: hati, bintang, bintang.",
+                "alasan": "Sesudah dua bintang, kembali ke hati."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Segi lima, segi enam, segi lima, ... Yang kosong?",
+                "pilihan": [
+                  {
+                    "id": "segi-enam",
+                    "label": "Segi enam"
+                  },
+                  {
+                    "id": "segi-lima",
+                    "label": "Segi lima"
+                  }
+                ],
+                "kunci": "segi-enam",
+                "petunjuk": "Dua bentuk bergantian.",
+                "alasan": "Segi lima dan segi enam bergantian."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Bunga, segi empat, ..., segi empat. Yang kosong?",
+                "pilihan": [
+                  {
+                    "id": "bunga",
+                    "label": "Bunga"
+                  },
+                  {
+                    "id": "segi-empat",
+                    "label": "Segi empat"
+                  }
+                ],
+                "kunci": "bunga",
+                "petunjuk": "Bentuk bergantian seperti taplak meja.",
+                "alasan": "Bunga dan segi empat bergantian."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: pola warna, gerakan, dan suara (TP 2, 3, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Melanjutkan pola warna",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Jingga, hijau, jingga, hijau, jingga, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Hijau"
+                  },
+                  {
+                    "id": "jingga",
+                    "label": "Jingga"
+                  }
+                ],
+                "kunci": "hijau",
+                "petunjuk": "Dua warna bergantian.",
+                "alasan": "Sesudah jingga adalah hijau."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Merah muda, biru, merah muda, biru, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "hijau",
+                    "label": "Hijau"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "merah-muda",
+                    "label": "Merah muda"
+                  }
+                ],
+                "kunci": "merah-muda",
+                "petunjuk": "Warna pertama muncul lagi.",
+                "alasan": "Sesudah biru adalah merah muda."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Biru, ungu, jingga, biru, ungu, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "ungu",
+                    "label": "Ungu"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "jingga",
+                    "label": "Jingga"
+                  }
+                ],
+                "kunci": "jingga",
+                "petunjuk": "Tiga warna diulang.",
+                "alasan": "Pola biru, ungu, jingga. Sesudah ungu adalah jingga."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Melanjutkan pola gerakan",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Membungkuk, berdiri, membungkuk, berdiri, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "berdiri",
+                    "label": "Berdiri"
+                  },
+                  {
+                    "id": "membungkuk",
+                    "label": "Membungkuk"
+                  },
+                  {
+                    "id": "duduk",
+                    "label": "Duduk"
+                  }
+                ],
+                "kunci": "membungkuk",
+                "petunjuk": "Dua gerakan bergantian.",
+                "alasan": "Sesudah berdiri adalah membungkuk."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Lompat, tepuk, lompat, tepuk, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "lompat",
+                    "label": "Lompat"
+                  },
+                  {
+                    "id": "duduk",
+                    "label": "Duduk"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk"
+                  }
+                ],
+                "kunci": "lompat",
+                "petunjuk": "Cari gerakan yang diulang.",
+                "alasan": "Sesudah tepuk adalah lompat."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Angkat tangan, jongkok, jongkok, angkat tangan, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "angkat-tangan",
+                    "label": "Angkat tangan"
+                  },
+                  {
+                    "id": "lompat",
+                    "label": "Lompat"
+                  },
+                  {
+                    "id": "jongkok",
+                    "label": "Jongkok"
+                  }
+                ],
+                "kunci": "jongkok",
+                "petunjuk": "Bagian yang diulang: angkat tangan, jongkok, jongkok.",
+                "alasan": "Sesudah angkat tangan adalah jongkok."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Melanjutkan pola suara",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Tepuk 1 kali, 2 kali, 3 kali, 4 kali. Lalu?",
+                "pilihan": [
+                  {
+                    "id": "tepuk-5-kali",
+                    "label": "Tepuk 5 kali"
+                  },
+                  {
+                    "id": "tepuk-1-kali",
+                    "label": "Tepuk 1 kali"
+                  },
+                  {
+                    "id": "berhenti",
+                    "label": "Berhenti"
+                  }
+                ],
+                "kunci": "tepuk-1-kali",
+                "petunjuk": "Pola diulang dari awal.",
+                "alasan": "Sesudah 4 kali, pola mulai lagi dari 1 kali."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Tepuk, hentak, tepuk, hentak, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "diam",
+                    "label": "Diam"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk"
+                  },
+                  {
+                    "id": "hentak",
+                    "label": "Hentak"
+                  }
+                ],
+                "kunci": "tepuk",
+                "petunjuk": "Dua bunyi bergantian.",
+                "alasan": "Sesudah hentak adalah tepuk."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Tok, tok, tak, tok, tok, tak, ... Berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "tok",
+                    "label": "Tok"
+                  },
+                  {
+                    "id": "tak",
+                    "label": "Tak"
+                  }
+                ],
+                "kunci": "tok",
+                "petunjuk": "Bagian yang diulang: tok, tok, tak.",
+                "alasan": "Sesudah tak, pola mulai lagi dengan tok."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Membuat pola warna",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Kira mewarnai bunga merah, kuning, merah, kuning. Apakah berpola?",
+                "pilihan": [
+                  {
+                    "id": "ya-berpola",
+                    "label": "Ya, berpola"
+                  },
+                  {
+                    "id": "tidak-berpola",
+                    "label": "Tidak berpola"
+                  }
+                ],
+                "kunci": "ya-berpola",
+                "petunjuk": "Lihat apakah warnanya berulang teratur.",
+                "alasan": "Merah dan kuning bergantian teratur, jadi berpola."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Tika mewarnai daun hijau, hijau, kuning, hijau. Apakah berpola?",
+                "pilihan": [
+                  {
+                    "id": "ya-berpola",
+                    "label": "Ya, berpola"
+                  },
+                  {
+                    "id": "tidak-berpola",
+                    "label": "Tidak berpola"
+                  }
+                ],
+                "kunci": "tidak-berpola",
+                "petunjuk": "Apakah urutannya selalu sama?",
+                "alasan": "Urutannya tidak teratur, jadi belum berpola."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Lili ingin pola merah, biru. Sudah merah, biru, merah. Lalu?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Merah dan biru bergantian.",
+                "alasan": "Sesudah merah adalah biru."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Posisi benda disebut terhadap benda lain.",
+    "Kanan dan kiri gambar sesuai posisi kita sebagai pembaca.",
+    "Pola adalah hal yang berulang dan teratur.",
+    "Ada pola bentuk, warna, gerakan, dan suara."
+  ],
+  "ideGame": "Kamar acak: Kak Tata memberi petunjuk posisi berurutan dan anak memindahkan benda; tantangan berikutnya anak menyusun stiker bunga dan kupu-kupu membentuk pola di taman (dari Ayo Bermain BS hlm. 111 dan Ayo Berkarya BS hlm. 123)."
+}

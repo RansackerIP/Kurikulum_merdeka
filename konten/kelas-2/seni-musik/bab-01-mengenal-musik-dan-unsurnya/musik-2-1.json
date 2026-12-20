@@ -1,0 +1,889 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-2-1",
+    "kelas": 2,
+    "mapel": "musik",
+    "nomor": 1,
+    "judul": "Mengenal Musik dan Unsurnya",
+    "konsep": "lagu nasional, lagu daerah, dan lagu populer anak-anak serta unsur musik di dalamnya: tempo, warna suara, dan nada",
+    "tujuan": [
+      "Pada bab ini, peserta didik akan mengidentifikasi unsur-unsur lagu nasional, lagu daerah, dan lagu populer yang sesuai dengan kapasitasnya.",
+      "Peserta didik juga akan mengidentifikasi dan melakukan eksplorasi terhadap unsur musik, meliputi tempo dan ketukan, serta warna suara dan nada."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas II (Edisi Revisi 2024) hlm. 23-54 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, asesmen formatif, LKPD hlm. 48-54). Subbab A-C = Kegiatan 1-3 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "lagu nasional",
+      "arti": "Lagu yang menumbuhkan rasa cinta tanah air."
+    },
+    {
+      "kata": "lagu daerah",
+      "arti": "Lagu dari daerah-daerah di Indonesia."
+    },
+    {
+      "kata": "lagu populer",
+      "arti": "Lagu yang dikenal banyak orang dan mudah dinyanyikan."
+    },
+    {
+      "kata": "tempo",
+      "arti": "Cepat lambatnya lagu."
+    },
+    {
+      "kata": "warna suara",
+      "arti": "Ciri suara, misalnya nyaring, bening, atau gelap. Disebut juga timbre."
+    },
+    {
+      "kata": "nada",
+      "arti": "Bunyi yang bisa tinggi atau rendah."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "semua-lagu-nasional",
+      "anggapan": "Semua lagu yang sering dinyanyikan adalah lagu nasional.",
+      "pelurusan": "Lagu nasional menumbuhkan cinta tanah air. Contohnya Maju Tak Gentar."
+    },
+    {
+      "id": "daerah-satu-provinsi",
+      "anggapan": "Lagu daerah hanya ada di satu daerah.",
+      "pelurusan": "Lagu daerah ada di banyak provinsi di Indonesia."
+    },
+    {
+      "id": "populer-lagu-dewasa",
+      "anggapan": "Lagu populer adalah lagu orang dewasa untuk semua umur.",
+      "pelurusan": "Pilih lagu populer anak-anak yang cocok untuk usiamu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "lagu-nasional",
+      "judul": "Lagu nasional",
+      "penjelasan": [
+        "Ayo bernyanyi lagu nasional bersama!",
+        "Lagu nasional menumbuhkan rasa cinta tanah air.",
+        "Contohnya Maju Tak Gentar dan Garuda Pancasila.",
+        "Bagimu Negeri juga lagu nasional.",
+        "Lagu nasional punya pencipta.",
+        "Maju Tak Gentar diciptakan oleh Cornel Simanjuntak.",
+        "Bernyanyilah dengan suara nyaring dan kata yang jelas."
+      ],
+      "contoh": [
+        "Bernyanyi Garuda Pancasila sambil menggerakkan badan.",
+        "Bagimu Negeri bercerita tentang cinta tanah air."
+      ],
+      "ideInteraksi": "Kak Tata memutar cuplikan lagu nasional tanpa menyebut judul. Anak menebak judulnya dari tiga kartu lagu, lalu ikut bernyanyi.",
+      "gambar": [
+        "Anak-anak bernyanyi bersama di kelas, bendera merah putih di depan.",
+        "Kartu lagu nasional: Maju Tak Gentar, Bagimu Negeri, Garuda Pancasila."
+      ]
+    },
+    {
+      "id": "unsur-musik",
+      "judul": "Unsur musik dalam lagu",
+      "penjelasan": [
+        "Setiap lagu punya unsur musik.",
+        "Tempo adalah cepat lambatnya lagu.",
+        "Ada tempo lambat, sedang, dan cepat.",
+        "Garuda Pancasila temponya cepat.",
+        "Warna suara disebut juga timbre.",
+        "Ada suara nyaring, bening, dan gelap.",
+        "Nada ada yang tinggi dan ada yang rendah."
+      ],
+      "contoh": [
+        "Tempo cepat: Garuda Pancasila.",
+        "Nada tinggi dan nada rendah dari pianika."
+      ],
+      "ideInteraksi": "Penggeser tempo: anak menggeser siput ke kelinci, lagu makin cepat. Tombol naik-turun membuat nada makin tinggi atau rendah.",
+      "gambar": [
+        "Siput (lambat) dan kelinci (cepat) di ujung penggeser tempo.",
+        "Tangga nada: anak tangga rendah dan tinggi."
+      ]
+    },
+    {
+      "id": "lagu-daerah",
+      "judul": "Lagu daerah",
+      "penjelasan": [
+        "Indonesia punya banyak daerah.",
+        "Setiap daerah punya lagu sendiri.",
+        "Lagu itu disebut lagu daerah.",
+        "Lagu daerah mengenalkan budaya daerah.",
+        "Coba ingat lagu daerah tempat tinggalmu.",
+        "Ayo nyanyikan bersama teman!"
+      ],
+      "contoh": [
+        "Es Lilin, Gundhul Pacul, dan Ampar-Ampar Pisang."
+      ],
+      "ideInteraksi": "Kak Tata memutar lagu daerah tanpa judul. Anak menebak judulnya, lalu bernyanyi sambil bergerak.",
+      "gambar": [
+        "Anak-anak berpakaian adat dari berbagai daerah bernyanyi bersama."
+      ]
+    },
+    {
+      "id": "asal-lagu-daerah",
+      "judul": "Asal lagu daerah",
+      "penjelasan": [
+        "Lagu daerah datang dari banyak provinsi.",
+        "Es Lilin dari Jawa Barat.",
+        "Gundhul Pacul dari Jawa Tengah.",
+        "Rek Ayo Rek dari Jawa Timur.",
+        "Ampar-Ampar Pisang dari Kalimantan Selatan.",
+        "Sai Bumi Ruwa Jurai dari Lampung.",
+        "Yamko Rambe Yamko dari Papua."
+      ],
+      "contoh": [
+        "Yamko Rambe Yamko: lagu daerah Papua."
+      ],
+      "ideInteraksi": "Peta Indonesia: anak menyeret kartu lagu ke provinsi asalnya. Provinsi menyala dan cuplikan lagu diputar.",
+      "gambar": [
+        "Peta Indonesia dengan penanda Jawa Barat, Jawa Tengah, Jawa Timur, Lampung, Kalimantan Selatan, dan Papua."
+      ]
+    },
+    {
+      "id": "lagu-populer",
+      "judul": "Lagu populer anak-anak",
+      "penjelasan": [
+        "Lagu populer dikenal banyak orang.",
+        "Lagu populer mudah diingat dan mudah dinyanyikan.",
+        "Ada lagu populer khusus untuk anak-anak.",
+        "Contohnya Bintang Kecil, Balonku, dan Kasih Ibu.",
+        "Liriknya berisi pesan baik.",
+        "Misalnya persahabatan, kerja sama, dan saling membantu."
+      ],
+      "contoh": [
+        "Bintang Kecil bercerita tentang langit.",
+        "Lagu Balonku bercerita tentang balon warna-warni."
+      ],
+      "ideInteraksi": "Anak memilih kartu lagu populer anak, lalu Kak Tata bertanya isi lagunya dengan gambar, misalnya bintang di langit.",
+      "gambar": [
+        "Anak-anak bernyanyi lagu populer anak bersama guru.",
+        "Bintang di langit malam; balon warna-warni."
+      ]
+    },
+    {
+      "id": "tiga-jenis-lagu",
+      "judul": "Nasional, daerah, atau populer?",
+      "penjelasan": [
+        "Kita sudah kenal tiga jenis lagu.",
+        "Lagu nasional, lagu daerah, dan lagu populer.",
+        "Dengarkan lagunya baik-baik.",
+        "Lalu tebak jenis lagunya.",
+        "Maju Tak Gentar adalah lagu nasional.",
+        "Gundhul Pacul adalah lagu daerah.",
+        "Kasih Ibu adalah lagu populer anak-anak."
+      ],
+      "ideInteraksi": "Pilah lagu: kartu lagu muncul satu per satu. Anak memasukkannya ke kotak N, D, atau P.",
+      "gambar": [
+        "Tiga kotak berlabel N (nasional), D (daerah), P (populer) dengan kartu lagu."
+      ]
+    },
+    {
+      "id": "gerak-lagu",
+      "judul": "Bernyanyi sambil bergerak",
+      "penjelasan": [
+        "Bernyanyi bisa sambil bergerak.",
+        "Naik-Naik ke Puncak Gunung: melangkah maju dan mundur.",
+        "Cicak-Cicak di Dinding: gerak merangkak.",
+        "Lalu angkat kedua tangan ke depan.",
+        "Ayo bergerak mengikuti lagu!"
+      ],
+      "ideInteraksi": "Tokoh memperagakan gerak tiap lagu. Anak menirukan di depan layar, lalu memilih gerak yang cocok untuk lagu berikutnya.",
+      "gambar": [
+        "Anak melangkah maju mundur; anak merangkak lalu mengangkat tangan."
+      ]
+    }
+  ],
+  "ideGame": "Pilah Lagu: kartu lagu turun pelan sambil memutar cuplikannya. Anak menyeret kartu ke keranjang Nasional, Daerah, atau Populer. Bila tepat, tokoh bernyanyi dan bergerak mengikuti lagu.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyanyikan lagu nasional, daerah, dan populer anak di rumah, lalu tanyakan isi lagunya.",
+      "belum-konsisten": "Putar satu lagu, lalu ajak anak menebak jenisnya dan cepat lambat temponya.",
+      "perlu-didampingi": "Nyanyikan bersama satu lagu tiap jenis setiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal lagu nasional",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pilih lagu nasional",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu nasional?",
+                "pilihan": [
+                  {
+                    "id": "es-lilin",
+                    "label": "Es Lilin"
+                  },
+                  {
+                    "id": "maju",
+                    "label": "Maju Tak Gentar"
+                  },
+                  {
+                    "id": "balonku",
+                    "label": "Balonku"
+                  }
+                ],
+                "kunci": "maju",
+                "petunjuk": "Lagu mana yang menumbuhkan cinta tanah air?",
+                "alasan": "Maju Tak Gentar adalah lagu nasional."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu nasional?",
+                "pilihan": [
+                  {
+                    "id": "gundhul",
+                    "label": "Gundhul Pacul"
+                  },
+                  {
+                    "id": "kasih-ibu",
+                    "label": "Kasih Ibu"
+                  },
+                  {
+                    "id": "garuda",
+                    "label": "Garuda Pancasila"
+                  }
+                ],
+                "kunci": "garuda",
+                "petunjuk": "Ingat lagu tentang lambang negara kita.",
+                "alasan": "Garuda Pancasila adalah lagu nasional."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu nasional?",
+                "pilihan": [
+                  {
+                    "id": "bagimu",
+                    "label": "Bagimu Negeri"
+                  },
+                  {
+                    "id": "ampar",
+                    "label": "Ampar-Ampar Pisang"
+                  },
+                  {
+                    "id": "bintang",
+                    "label": "Bintang Kecil"
+                  }
+                ],
+                "kunci": "bagimu",
+                "petunjuk": "Lagu mana yang bercerita tentang negeri kita?",
+                "alasan": "Bagimu Negeri adalah lagu nasional."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Isi lagu nasional",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Lagu Bagimu Negeri bercerita tentang apa?",
+                "pilihan": [
+                  {
+                    "id": "orang-tua",
+                    "label": "Cinta kepada orang tua"
+                  },
+                  {
+                    "id": "tanah-air",
+                    "label": "Cinta tanah air"
+                  }
+                ],
+                "kunci": "tanah-air",
+                "petunjuk": "Negeri artinya negara kita.",
+                "alasan": "Bagimu Negeri bercerita tentang cinta tanah air."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Lagu nasional menumbuhkan rasa apa?",
+                "pilihan": [
+                  {
+                    "id": "takut",
+                    "label": "Rasa takut"
+                  },
+                  {
+                    "id": "cinta",
+                    "label": "Cinta tanah air"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Rasa malas"
+                  }
+                ],
+                "kunci": "cinta",
+                "petunjuk": "Lagu nasional bercerita tentang negeri kita.",
+                "alasan": "Lagu nasional menumbuhkan rasa cinta tanah air."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Siapa pencipta lagu Maju Tak Gentar?",
+                "pilihan": [
+                  {
+                    "id": "kusbini",
+                    "label": "Kusbini"
+                  },
+                  {
+                    "id": "prohar",
+                    "label": "Prohar Sudharnoto"
+                  },
+                  {
+                    "id": "cornel",
+                    "label": "Cornel Simanjuntak"
+                  }
+                ],
+                "kunci": "cornel",
+                "petunjuk": "Lihat kartu lagu Maju Tak Gentar.",
+                "alasan": "Maju Tak Gentar diciptakan oleh Cornel Simanjuntak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Mengenal lagu daerah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pilih lagu daerah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "maju",
+                    "label": "Maju Tak Gentar"
+                  },
+                  {
+                    "id": "ayah",
+                    "label": "Ayah"
+                  },
+                  {
+                    "id": "es-lilin",
+                    "label": "Es Lilin"
+                  }
+                ],
+                "kunci": "es-lilin",
+                "petunjuk": "Lagu daerah datang dari provinsi tertentu.",
+                "alasan": "Es Lilin adalah lagu daerah Jawa Barat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "gundhul",
+                    "label": "Gundhul Pacul"
+                  },
+                  {
+                    "id": "garuda",
+                    "label": "Garuda Pancasila"
+                  },
+                  {
+                    "id": "balonku",
+                    "label": "Balonku"
+                  }
+                ],
+                "kunci": "gundhul",
+                "petunjuk": "Lagu daerah datang dari provinsi tertentu.",
+                "alasan": "Gundhul Pacul adalah lagu daerah Jawa Tengah."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu daerah?",
+                "pilihan": [
+                  {
+                    "id": "kasih-ibu",
+                    "label": "Kasih Ibu"
+                  },
+                  {
+                    "id": "bagimu",
+                    "label": "Bagimu Negeri"
+                  },
+                  {
+                    "id": "rek-ayo",
+                    "label": "Rek Ayo Rek"
+                  }
+                ],
+                "kunci": "rek-ayo",
+                "petunjuk": "Lagu daerah datang dari provinsi tertentu.",
+                "alasan": "Rek Ayo Rek adalah lagu daerah Jawa Timur."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Asal lagu daerah",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Yamko Rambe Yamko berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "jabar",
+                    "label": "Jawa Barat"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  }
+                ],
+                "kunci": "papua",
+                "petunjuk": "Ingat peta lagu daerah dari Kak Tata.",
+                "alasan": "Yamko Rambe Yamko adalah lagu daerah Papua."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Ampar-Ampar Pisang berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "kalsel",
+                    "label": "Kalimantan Selatan"
+                  },
+                  {
+                    "id": "lampung",
+                    "label": "Lampung"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  }
+                ],
+                "kunci": "kalsel",
+                "petunjuk": "Ingat peta lagu daerah dari Kak Tata.",
+                "alasan": "Ampar-Ampar Pisang adalah lagu daerah Kalimantan Selatan."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Es Lilin berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "jateng",
+                    "label": "Jawa Tengah"
+                  },
+                  {
+                    "id": "jatim",
+                    "label": "Jawa Timur"
+                  },
+                  {
+                    "id": "jabar",
+                    "label": "Jawa Barat"
+                  }
+                ],
+                "kunci": "jabar",
+                "petunjuk": "Ingat peta lagu daerah dari Kak Tata.",
+                "alasan": "Es Lilin adalah lagu daerah Jawa Barat."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Pasangkan lagu dan daerahnya",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan lagu dengan daerah asalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gundhul Pacul",
+                    "kanan": "Jawa Tengah"
+                  },
+                  {
+                    "kiri": "Rek Ayo Rek",
+                    "kanan": "Jawa Timur"
+                  },
+                  {
+                    "kiri": "Sai Bumi Ruwa Jurai",
+                    "kanan": "Lampung"
+                  }
+                ],
+                "petunjuk": "Lagu daerah sering memakai bahasa daerahnya.",
+                "alasan": "Gundhul Pacul dari Jawa Tengah. Rek Ayo Rek dari Jawa Timur. Sai Bumi Ruwa Jurai dari Lampung."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan lagu dengan daerah asalnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Yamko Rambe Yamko",
+                    "kanan": "Papua"
+                  },
+                  {
+                    "kiri": "Es Lilin",
+                    "kanan": "Jawa Barat"
+                  },
+                  {
+                    "kiri": "Ampar-Ampar Pisang",
+                    "kanan": "Kalimantan Selatan"
+                  }
+                ],
+                "petunjuk": "Ingat peta lagu daerah dari Kak Tata.",
+                "alasan": "Yamko Rambe Yamko dari Papua. Es Lilin dari Jawa Barat. Ampar-Ampar Pisang dari Kalimantan Selatan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Mengenal lagu populer anak-anak",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pilih lagu populer anak",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu populer anak-anak?",
+                "pilihan": [
+                  {
+                    "id": "garuda",
+                    "label": "Garuda Pancasila"
+                  },
+                  {
+                    "id": "bintang",
+                    "label": "Bintang Kecil"
+                  },
+                  {
+                    "id": "yamko",
+                    "label": "Yamko Rambe Yamko"
+                  }
+                ],
+                "kunci": "bintang",
+                "petunjuk": "Lagu populer anak mudah diingat dan dinyanyikan.",
+                "alasan": "Bintang Kecil adalah lagu populer anak-anak."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu populer anak-anak?",
+                "pilihan": [
+                  {
+                    "id": "ayah",
+                    "label": "Ayah"
+                  },
+                  {
+                    "id": "es-lilin",
+                    "label": "Es Lilin"
+                  },
+                  {
+                    "id": "maju",
+                    "label": "Maju Tak Gentar"
+                  }
+                ],
+                "kunci": "ayah",
+                "petunjuk": "Lagu populer anak mudah diingat dan dinyanyikan.",
+                "alasan": "Ayah adalah lagu populer anak-anak."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu populer anak-anak?",
+                "pilihan": [
+                  {
+                    "id": "ampar",
+                    "label": "Ampar-Ampar Pisang"
+                  },
+                  {
+                    "id": "bagimu",
+                    "label": "Bagimu Negeri"
+                  },
+                  {
+                    "id": "balonku",
+                    "label": "Balonku"
+                  }
+                ],
+                "kunci": "balonku",
+                "petunjuk": "Lagu populer anak mudah diingat dan dinyanyikan.",
+                "alasan": "Balonku adalah lagu populer anak-anak."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Isi lagu populer anak",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Lagu Bintang Kecil berhubungan dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "bumi",
+                    "label": "Bumi"
+                  },
+                  {
+                    "id": "langit",
+                    "label": "Langit"
+                  }
+                ],
+                "kunci": "langit",
+                "petunjuk": "Di mana bintang berada?",
+                "alasan": "Bintang ada di langit. Jadi Bintang Kecil berhubungan dengan langit."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Di lagu Balonku, balon warna apa yang meletus?",
+                "pilihan": [
+                  {
+                    "id": "kuning",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Hijau"
+                  }
+                ],
+                "kunci": "hijau",
+                "petunjuk": "Ingat bagian lagu yang berbunyi dar!",
+                "alasan": "Balon hijau yang meletus. Balon kuning, kelabu, merah muda, dan biru tidak."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Lagu populer anak yang baik berisi apa?",
+                "pilihan": [
+                  {
+                    "id": "sahabat",
+                    "label": "Pesan persahabatan"
+                  },
+                  {
+                    "id": "dewasa",
+                    "label": "Cerita orang dewasa",
+                    "kesalahan": "populer-lagu-dewasa"
+                  }
+                ],
+                "kunci": "sahabat",
+                "petunjuk": "Pilih lagu yang cocok untuk anak-anak.",
+                "alasan": "Lagu populer anak berisi pesan baik, seperti persahabatan dan kerja sama."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Nasional, daerah, atau populer",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan lagu dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Maju Tak Gentar",
+                    "kanan": "Lagu nasional"
+                  },
+                  {
+                    "kiri": "Gundhul Pacul",
+                    "kanan": "Lagu daerah"
+                  },
+                  {
+                    "kiri": "Kasih Ibu",
+                    "kanan": "Lagu populer anak"
+                  }
+                ],
+                "petunjuk": "Ada satu lagu untuk tiap jenis.",
+                "alasan": "Maju Tak Gentar lagu nasional. Gundhul Pacul lagu daerah. Kasih Ibu lagu populer anak."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan lagu dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ampar-Ampar Pisang",
+                    "kanan": "Lagu daerah"
+                  },
+                  {
+                    "kiri": "Balonku",
+                    "kanan": "Lagu populer anak"
+                  },
+                  {
+                    "kiri": "Garuda Pancasila",
+                    "kanan": "Lagu nasional"
+                  }
+                ],
+                "petunjuk": "Ada satu lagu untuk tiap jenis.",
+                "alasan": "Ampar-Ampar Pisang lagu daerah. Balonku lagu populer anak. Garuda Pancasila lagu nasional."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Unsur musik: tempo, warna suara, nada",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Tempo lagu",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Lagu Garuda Pancasila temponya bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Coba nyanyikan dalam hati.",
+                "alasan": "Garuda Pancasila bertempo cepat."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Lagu Ampar-Ampar Pisang temponya bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Coba nyanyikan dalam hati.",
+                "alasan": "Ampar-Ampar Pisang bertempo cepat."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa arti tempo?",
+                "pilihan": [
+                  {
+                    "id": "tinggi",
+                    "label": "Tinggi rendahnya nada"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat lambatnya lagu"
+                  },
+                  {
+                    "id": "kata",
+                    "label": "Kata-kata lagu"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Ingat siput dan kelinci.",
+                "alasan": "Tempo adalah cepat lambatnya lagu."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Warna suara dan nada",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Nada ada yang tinggi dan ada yang ...",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "rendah",
+                    "label": "Rendah"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  }
+                ],
+                "kunci": "rendah",
+                "petunjuk": "Ingat anak tangga nada.",
+                "alasan": "Nada ada yang tinggi dan ada yang rendah."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Warna suara disebut juga apa?",
+                "pilihan": [
+                  {
+                    "id": "tempo",
+                    "label": "Tempo"
+                  },
+                  {
+                    "id": "lirik",
+                    "label": "Lirik"
+                  },
+                  {
+                    "id": "timbre",
+                    "label": "Timbre"
+                  }
+                ],
+                "kunci": "timbre",
+                "petunjuk": "Kata ini dimulai dengan huruf t.",
+                "alasan": "Warna suara disebut juga timbre."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh warna suara?",
+                "pilihan": [
+                  {
+                    "id": "nyaring",
+                    "label": "Nyaring"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  }
+                ],
+                "kunci": "nyaring",
+                "petunjuk": "Warna suara bisa nyaring, bening, atau gelap.",
+                "alasan": "Nyaring adalah warna suara. Lambat dan cepat adalah tempo."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Lagu nasional menumbuhkan cinta tanah air.",
+    "Lagu daerah berasal dari banyak provinsi di Indonesia.",
+    "Lagu populer anak mudah diingat dan berisi pesan baik.",
+    "Tempo adalah cepat lambatnya lagu.",
+    "Warna suara bisa nyaring, bening, atau gelap. Nada bisa tinggi atau rendah."
+  ]
+}

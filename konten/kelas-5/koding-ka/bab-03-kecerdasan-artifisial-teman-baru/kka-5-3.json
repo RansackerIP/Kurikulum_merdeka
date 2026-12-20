@@ -1,0 +1,1239 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kka-5-3",
+    "kelas": 5,
+    "mapel": "kka",
+    "nomor": 3,
+    "judul": "Kecerdasan Artifisial: Teman Baru di Dunia Digital",
+    "konsep": "pengertian kecerdasan artifisial (KA) dan cara kerjanya dengan data, perbedaan penginderaan manusia (pancaindra) dan komputer (sensor), perbedaan mesin cerdas dan non-cerdas, serta manfaat dan tantangan KA dalam kehidupan sehari-hari",
+    "tujuan": [
+      "Memahami Kecerdasan Artifisial.",
+      "Memahami perbedaan komputer dan manusia dalam penginderaan.",
+      "Memahami perbedaan mesin cerdas dan mesin non-cerdas.",
+      "Memahami manfaat Kecerdasan Artifisial dalam kehidupan sehari-hari."
+    ],
+    "sumber": "Panduan Guru Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 123-174; Buku Siswa Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 93-134.",
+    "catatan": "Status review-guru. Tujuan persis Tabel 3.1 Buku Guru hlm. 124. Pembagian bagian materi dan sebagian besar varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "kecerdasan artifisial (KA)",
+      "arti": "Bidang ilmu komputer yang membuat mesin bisa belajar dari data dan mengambil keputusan."
+    },
+    {
+      "kata": "data",
+      "arti": "Bahan belajar KA, bisa berupa teks, gambar, suara, atau angka."
+    },
+    {
+      "kata": "penginderaan",
+      "arti": "Cara mengenali lingkungan sekitar, dengan pancaindra pada manusia atau sensor pada komputer."
+    },
+    {
+      "kata": "sensor",
+      "arti": "Perangkat keras yang berfungsi seperti indra, misalnya kamera dan mikrofon."
+    },
+    {
+      "kata": "mesin cerdas",
+      "arti": "Mesin yang bisa memahami perintah, belajar, dan menyesuaikan diri."
+    },
+    {
+      "kata": "mesin non-cerdas",
+      "arti": "Mesin yang hanya bekerja sesuai program dan harus dikendalikan manusia."
+    },
+    {
+      "kata": "rekomendasi",
+      "arti": "Saran dari KA berdasarkan kebiasaan atau pilihan kita sebelumnya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ka-berpikir-seperti-manusia",
+      "anggapan": "KA berpikir dan merasakan persis seperti manusia.",
+      "pelurusan": "KA belajar dari data dan mencari pola. KA tidak punya perasaan atau pengalaman seperti manusia."
+    },
+    {
+      "id": "ka-tanpa-data",
+      "anggapan": "KA tetap bisa menebak dengan tepat walau tidak punya data.",
+      "pelurusan": "Tanpa data, KA tidak bisa belajar. Jika tidak pernah melihat gambar kucing, KA tidak mengenali kucing."
+    },
+    {
+      "id": "otomatis-berarti-cerdas",
+      "anggapan": "Semua mesin yang bergerak sendiri atau memakai listrik adalah mesin cerdas.",
+      "pelurusan": "Mesin cerdas bisa belajar dan menyesuaikan diri. Kipas angin dan setrika hanya bekerja sesuai tombol."
+    },
+    {
+      "id": "ka-selalu-benar",
+      "anggapan": "Jawaban KA pasti benar.",
+      "pelurusan": "KA bisa meleset menebak atau tidak paham. Periksa lagi dan tanyakan kepada orang tua atau guru."
+    },
+    {
+      "id": "sensor-sama-indra",
+      "anggapan": "Sensor komputer memahami makna seperti indra manusia.",
+      "pelurusan": "Sensor menangkap warna, bentuk, atau suara. Manusia bisa memahami makna dan merasakan emosi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "pengertian-ka",
+      "judul": "Apa itu kecerdasan artifisial?",
+      "penjelasan": [
+        "Aplikasi musik bisa menebak lagu favoritmu dari lagu yang sering kamu putar.",
+        "Aplikasi video memberi saran video dari video yang sering kamu pilih.",
+        "Kemampuan seperti itu disebut kecerdasan artifisial, disingkat KA.",
+        "KA adalah bidang ilmu komputer yang membuat mesin atau aplikasi memiliki kecerdasan.",
+        "Mesin dilatih memproses data dengan aturan logis yang disebut algoritma.",
+        "Dengan begitu, mesin bisa mencari pola dan memberi solusi atau prediksi."
+      ],
+      "contoh": [
+        "Asisten virtual menjawab pertanyaan.",
+        "Penerjemah bahasa menerjemahkan dengan cepat.",
+        "Media sosial menampilkan konten sesuai minat.",
+        "Mobil tanpa pengemudi mendeteksi rintangan.",
+        "Toko daring merekomendasikan produk."
+      ],
+      "ideInteraksi": "Galeri alat: anak mengetuk tiap alat dan Koka menunjukkan bagian mana yang memakai KA.",
+      "gambar": [
+        "Arif dan Pepi bercakap dengan wisatawan asing lewat penerjemah suara di ponsel.",
+        "Mobil tanpa pengemudi berhenti di depan rintangan."
+      ]
+    },
+    {
+      "id": "cara-kerja-ka",
+      "judul": "Bagaimana KA bekerja?",
+      "penjelasan": [
+        "KA bekerja dalam tiga langkah: masukan data, pemrosesan dan pembelajaran, lalu hasil.",
+        "Data bisa berupa teks, gambar, atau suara.",
+        "Belajar dengan panduan: KA dilatih dengan data berlabel, misalnya gambar ikan dan bukan ikan.",
+        "Belajar tanpa panduan: KA mencari pola sendiri, misalnya dari pola belanja pembeli.",
+        "Belajar penguatan: KA mencoba dan memperbaiki, seperti robot belajar berjalan.",
+        "Hasilnya bisa menjawab pertanyaan, memprediksi cuaca, atau mengendalikan mobil otomatis.",
+        "KA seperti koki yang membaca resep, mencoba memasak, lalu akhirnya mahir."
+      ],
+      "contoh": [
+        "Masukan teks: chatbot memahami pesan.",
+        "Masukan gambar: kamera ponsel mengenali wajah.",
+        "Masukan suara: asisten suara memahami perintah."
+      ],
+      "ideInteraksi": "Pipa masukan-proses-luaran versi KA: anak memasukkan kartu data, KA berpikir, lalu keluar jawaban atau prediksi.",
+      "gambar": [
+        "Koki kecil membaca resep, mencoba memasak, lalu tersenyum dengan masakan jadi.",
+        "Robot kecil jatuh bangun belajar berjalan."
+      ]
+    },
+    {
+      "id": "pentingnya-data",
+      "judul": "Data membuat KA pintar",
+      "penjelasan": [
+        "KA tidak bisa berpikir sendiri seperti manusia. KA butuh data agar bisa belajar.",
+        "Jika KA tidak pernah melihat gambar kucing, KA tidak bisa mengenali kucing.",
+        "Jika tidak dilatih dengan suara manusia, KA tidak bisa memahami ucapan.",
+        "Makin banyak data yang tepat, makin pandai KA mencari pola.",
+        "Data yang tidak tepat atau terlalu sedikit membuat hasil KA tidak akurat.",
+        "KA dipakai di pendidikan, kesehatan, transportasi, keamanan, dan hiburan."
+      ],
+      "contoh": [
+        "Asisten suara dengan data sedikit sering tidak memahami perintah; dengan data banyak memahami dengan baik.",
+        "Pengenalan gambar dengan data sedikit sulit membedakan objek; dengan data banyak bisa mengenali dengan akurat."
+      ],
+      "ideInteraksi": "Latih robot: anak memberi kartu contoh ikan dan bukan ikan ke robot; makin banyak contoh, tebakan robot makin tepat.",
+      "gambar": [
+        "Robot KA memilah gambar ikan dan sampah di laut.",
+        "Dua robot: satu bingung dengan sedikit data, satu yakin dengan banyak data."
+      ]
+    },
+    {
+      "id": "indra-dan-sensor",
+      "judul": "Pancaindra manusia dan sensor komputer",
+      "penjelasan": [
+        "Manusia punya pancaindra: mata, telinga, hidung, lidah, dan kulit.",
+        "Komputer tidak punya pancaindra, tetapi punya sensor yang berfungsi mirip.",
+        "Kamera seperti mata. Mikrofon seperti telinga.",
+        "GPS membantu komputer mengetahui lokasi, seperti manusia membaca peta.",
+        "Sensor suhu dan sensor sentuh seperti kulit.",
+        "Saat melihat kucing, manusia tahu itu kucing yang lucu. Komputer hanya melihat kumpulan warna dan bentuk.",
+        "Manusia bisa memahami makna dan merasakan emosi dari yang dilihat dan didengar."
+      ],
+      "contoh": [
+        "Telinga bisa menebak asal suara, jauh atau dekat.",
+        "Mikrofon bisa merekam suara dengan tepat dan berulang kali."
+      ],
+      "ideInteraksi": "Tubuh dan robot berdampingan: anak menarik garis dari indra manusia ke sensor komputer yang tugasnya mirip.",
+      "gambar": [
+        "Alya di taman sekolah mendengar burung dan melihat kupu-kupu; Koka merekam dengan kamera dan mikrofon.",
+        "Anak dan komputer sama-sama melihat kucing, dengan gelembung pikiran berbeda."
+      ]
+    },
+    {
+      "id": "telinga-dan-mikrofon",
+      "judul": "Telinga dan mikrofon",
+      "penjelasan": [
+        "Pejamkan mata dan dengarkan suara di sekitarmu selama 10 detik.",
+        "Lalu rekam suara di tempat yang sama dengan aplikasi perekam.",
+        "Tidak semua suara terekam, karena ada yang terlalu pelan, jauh, atau terhalang.",
+        "Manusia unggul menilai arah, jarak, dan makna suara, misalnya mengenali teman yang memanggil di keramaian.",
+        "Mikrofon unggul merekam suara secara tepat dan konsisten untuk waktu lama.",
+        "Teknologi belum bisa menggantikan pendengaran manusia sepenuhnya."
+      ],
+      "contoh": [
+        "Suara lonceng sekolah, teman tertawa, hujan turun."
+      ],
+      "ideInteraksi": "Uji telinga: anak mendengar suasana kelas lalu membandingkannya dengan rekaman; suara yang hilang di rekaman ditandai.",
+      "gambar": [
+        "Anak memejamkan mata mendengarkan, di sebelahnya ponsel merekam suara."
+      ]
+    },
+    {
+      "id": "mesin-cerdas-non-cerdas",
+      "judul": "Mesin cerdas dan mesin non-cerdas",
+      "penjelasan": [
+        "Mesin cerdas bisa memahami perintah manusia.",
+        "Mesin cerdas bisa belajar, makin pintar seiring waktu, dan menyesuaikan diri.",
+        "Contohnya asisten virtual, kamera pengenal wajah, dan mobil tanpa pengemudi.",
+        "Mesin non-cerdas tidak bisa belajar atau berubah sendiri.",
+        "Mesin non-cerdas harus dikendalikan manusia dan hanya bekerja sesuai program.",
+        "Contohnya kipas angin, setrika, senter, penanak nasi, dan jam dinding."
+      ],
+      "contoh": [
+        "Kipas angin tidak bisa menjawab pertanyaan.",
+        "Radio tidak bisa memilih lagu sesuai selera kita."
+      ],
+      "ideInteraksi": "Dua rak Mesin Cerdas dan Mesin Non-Cerdas; anak memilah kartu alat rumah tangga dan alat digital.",
+      "gambar": [
+        "Asisten virtual di ponsel menjawab pertanyaan; kipas angin di sebelahnya diam saja.",
+        "Deretan alat rumah: setrika, penanak nasi, kompor gas, senter, jam dinding."
+      ]
+    },
+    {
+      "id": "cara-kerja-mesin",
+      "judul": "Cara kerja kedua jenis mesin",
+      "penjelasan": [
+        "Mesin cerdas mengumpulkan informasi lewat sensor, kamera, atau mikrofon.",
+        "Lalu menganalisis data dengan program KA.",
+        "Mesin cerdas belajar dari pengalaman, misalnya penerjemah makin tepat karena sering dipakai.",
+        "Akhirnya mesin cerdas memberi jawaban atau melakukan tindakan.",
+        "Mesin non-cerdas menunggu perintah langsung, misalnya tombol ditekan.",
+        "Ia hanya melakukan satu tugas dan tidak bisa mengingat pengalaman.",
+        "Senter tetap menyala sama terang di tempat terang maupun gelap."
+      ],
+      "contoh": [
+        "Asisten virtual mendengar suara lewat mikrofon, mengubahnya jadi teks, lalu menjawab."
+      ],
+      "ideInteraksi": "Eksperimen Siapa yang Lebih Pintar: anak bertanya kepada asisten virtual dan kipas angin di layar, lalu membandingkan responsnya.",
+      "gambar": [
+        "Empat langkah mesin cerdas: mendengar, memahami, belajar, menjawab."
+      ]
+    },
+    {
+      "id": "manfaat-dan-tantangan",
+      "judul": "Manfaat dan tantangan KA",
+      "penjelasan": [
+        "KA membantu mencari informasi lewat asisten suara tanpa mengetik.",
+        "KA memberi rekomendasi video, lagu, atau produk belanja sesuai kebiasaan kita.",
+        "KA mengendalikan mobil pintar dan membantu peringatan dini bencana.",
+        "KA membantu berlatih bahasa dan memeriksa ejaan tulisan.",
+        "Tetapi KA tidak selalu sempurna.",
+        "Privasi: aplikasi kadang meminta informasi pribadi.",
+        "KA bisa meleset menebak lagu atau tidak paham ucapan kita.",
+        "Gunakan KA dengan bijak, cek ulang hasilnya, dan minta pendampingan orang tua."
+      ],
+      "contoh": [
+        "Aplikasi video menampilkan video yang tidak cocok untuk anak: minta orang tua menyalakan mode anak.",
+        "Penerjemah memberi kata aneh: pakai kata sederhana dan cek di kamus."
+      ],
+      "ideInteraksi": "Kartu tantangan KA: anak memilih solusi aman untuk tiap masalah, lalu menyusun saran memakai KA dengan bijak.",
+      "gambar": [
+        "Peta kota kecil dengan ikon manfaat KA: asisten suara, rekomendasi, mobil pintar, peringatan bencana.",
+        "Anak memakai ponsel bersama orang tua."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari tiga alat KA di rumah dan menceritakan cara kerjanya, atau merancang kota masa depan dengan solusi KA.",
+      "belum-konsisten": "Bandingkan dua alat di rumah, misalnya kipas angin dan asisten suara di ponsel. Tanyakan mana yang bisa belajar.",
+      "perlu-didampingi": "Pakai kegiatan memilah kartu gambar buah dan sayur dengan aturan sederhana untuk merasakan cara KA belajar. Bicarakan dengan guru bila masih sulit."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: pengertian dan cara kerja KA (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Pengertian KA",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Alat yang bisa belajar dari pengalaman dan membuat keputusan sendiri punya kemampuan ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "berpikir dan belajar menyerupai manusia"
+                  },
+                  {
+                    "id": "b",
+                    "label": "menjalankan perintah tetap tanpa perubahan"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kemampuan ini dimiliki mesin cerdas.",
+                "alasan": "Belajar dan membuat keputusan sendiri adalah ciri kecerdasan artifisial."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Aplikasi video memberi saran tontonan sesuai kebiasaanmu. Artinya aplikasi itu ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "menampilkan video yang dipilih manual oleh pengguna"
+                  },
+                  {
+                    "id": "b",
+                    "label": "mempelajari kebiasaan pengguna dan memberi saran"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Aplikasi melihat video yang sering kamu pilih.",
+                "alasan": "KA belajar dari kebiasaan pengguna lalu memberi rekomendasi."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Kecerdasan artifisial adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "bidang ilmu komputer yang membuat mesin memiliki kecerdasan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "alat elektronik yang hanya menyala saat tombol ditekan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "aplikasi untuk mengetik dokumen"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat: mesin dilatih memproses data.",
+                "alasan": "KA melatih mesin memproses data dengan algoritma agar bisa mencari pola dan memberi solusi."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Contoh KA sehari-hari",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang memakai KA?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Senter yang menyala saat sakelar ditekan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Setrika yang panas saat dinyalakan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mobil tanpa pengemudi yang mendeteksi rintangan"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Cari alat yang bisa mengambil keputusan sendiri.",
+                "alasan": "Mobil tanpa pengemudi bergerak sendiri dengan mendeteksi rintangan di jalan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang memakai KA?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Penerjemah bahasa di ponsel"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Jam dinding berjarum"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kipas angin"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Alat ini bisa memahami bahasa.",
+                "alasan": "Penerjemah bahasa memakai KA untuk menerjemahkan dengan cepat."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Toko daring menyarankan barang yang mungkin kamu suka. Dari mana sarannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Dari undian acak"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Dari riwayat pencarian dan belanjamu"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Dari warna layar ponsel"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA belajar dari kebiasaan.",
+                "alasan": "KA membaca riwayat pencarian lalu memberi rekomendasi produk."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pentingnya data",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Jika perangkat tidak punya data untuk dipelajari, maka ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "perangkat tidak bisa mengambil keputusan dengan baik"
+                  },
+                  {
+                    "id": "b",
+                    "label": "perangkat tetap bisa menebak dengan tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "KA belajar dari data.",
+                "alasan": "Tanpa data, KA tidak bisa belajar dan memberi jawaban yang tepat."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "KA tidak pernah dilatih dengan gambar kucing. Apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "KA langsung mengenali kucing"
+                  },
+                  {
+                    "id": "b",
+                    "label": "KA tidak bisa mengenali kucing"
+                  },
+                  {
+                    "id": "c",
+                    "label": "KA berubah menjadi kucing"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA hanya tahu yang pernah dipelajarinya.",
+                "alasan": "Jika tidak pernah melihat gambar kucing, KA tidak bisa mengenali kucing."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Saat melatih KA mengenali gambar, apa yang sebaiknya kamu berikan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Contoh gambar yang tidak sesuai"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Penjelasan panjang tanpa gambar"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Contoh gambar yang benar dan sejenis"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "KA belajar dari contoh.",
+                "alasan": "Makin banyak contoh yang benar dan sejenis, klasifikasi makin akurat."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Asisten suara dilatih dengan data sedikit. Apa yang mungkin terjadi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Sering tidak memahami perintah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Memahami semua perintah dengan sempurna"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bisa merasakan emosi pengguna"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan KA dengan data sedikit dan banyak.",
+                "alasan": "Dengan data sedikit, asisten suara sering tidak memahami perintah."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Langkah kerja KA",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara kerja KA.",
+                "butir": [
+                  "Menerima masukan data",
+                  "Memproses data dan belajar mencari pola",
+                  "Memberi hasil atau keputusan"
+                ],
+                "petunjuk": "Sama seperti alur masukan, proses, luaran.",
+                "alasan": "KA menerima data, belajar darinya, lalu memberi hasil."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kisah koki yang belajar memasak, seperti cara KA belajar.",
+                "butir": [
+                  "Membaca resep",
+                  "Mencoba memasak dan belajar dari kesalahan",
+                  "Memasak dengan baik tanpa melihat resep"
+                ],
+                "petunjuk": "Koki mulai dari resep.",
+                "alasan": "Resep adalah masukan data, mencoba adalah pemrosesan, masakan jadi adalah luaran."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara KA belajar mengenali wajah.",
+                "butir": [
+                  "Mengenali wajah dengan ciri umum",
+                  "Mengenali bentuk mata atau warna kulit",
+                  "Membedakan orang yang mirip sekalipun"
+                ],
+                "petunjuk": "Makin banyak data, makin teliti.",
+                "alasan": "Setelah ribuan kali belajar, KA bisa membedakan orang yang mirip."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: penginderaan manusia dan komputer (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Indra dan sensor",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan indra manusia dengan sensor komputer yang mirip.",
+                "pasangan": [
+                  {
+                    "kiri": "Mata",
+                    "kanan": "Kamera"
+                  },
+                  {
+                    "kiri": "Telinga",
+                    "kanan": "Mikrofon"
+                  },
+                  {
+                    "kiri": "Kulit merasakan panas",
+                    "kanan": "Sensor suhu"
+                  }
+                ],
+                "petunjuk": "Pikirkan tugas yang sama.",
+                "alasan": "Kamera melihat, mikrofon mendengar, sensor suhu merasakan panas atau dingin."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sensor komputer dengan fungsinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kamera",
+                    "kanan": "Melihat warna dan bentuk"
+                  },
+                  {
+                    "kiri": "Mikrofon",
+                    "kanan": "Mendengar suara"
+                  },
+                  {
+                    "kiri": "Sensor sentuh",
+                    "kanan": "Merasakan sentuhan di layar"
+                  },
+                  {
+                    "kiri": "GPS",
+                    "kanan": "Mengetahui lokasi"
+                  }
+                ],
+                "petunjuk": "Bayangkan saat ponsel memakainya.",
+                "alasan": "Setiap sensor berfungsi seperti salah satu indra manusia."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Beda cara mengenali",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Perbedaan manusia dan komputer dalam mengenali lingkungan adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "manusia memakai indra, komputer memakai sensor"
+                  },
+                  {
+                    "id": "b",
+                    "label": "komputer punya lebih banyak indra daripada manusia"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Komputer tidak punya pancaindra.",
+                "alasan": "Manusia memakai mata, telinga, dan kulit; komputer memakai kamera dan sensor."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Manusia dan komputer melihat kucing. Apa yang dipikirkan komputer?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kucing ini lucu dan berbulu"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hanya kumpulan warna dan bentuk"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Aku ingin memeluk kucing ini"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Komputer tidak memahami makna seperti manusia.",
+                "alasan": "Komputer menangkap warna dan bentuk; manusia memahami bahwa itu kucing yang lucu."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Ponsel mengenali suara pemiliknya dan menuliskan kata yang diucapkan. Ponsel memakai ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "sensor untuk mendengar dan memproses suara"
+                  },
+                  {
+                    "id": "b",
+                    "label": "penyimpan suara tanpa diproses"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ada sensor dan ada pemrosesan.",
+                "alasan": "Mikrofon menangkap suara, lalu KA memprosesnya menjadi tulisan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Kelebihan manusia dan mikrofon",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Kapan manusia lebih unggul daripada mikrofon?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Merekam percakapan panjang tanpa lelah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Mengenali teman yang memanggil di keramaian"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Merekam suara yang sama berulang kali"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Manusia bisa menilai arah dan makna suara.",
+                "alasan": "Manusia unggul menilai sumber, arah, jarak, dan makna suara."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Kapan mikrofon lebih unggul daripada telinga?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Menebak siapa yang memanggil dari jauh"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Merasakan suara yang menyenangkan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Merekam suara dengan tepat dalam waktu lama"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Mesin tidak lelah dan bisa mengulang.",
+                "alasan": "Mikrofon unggul merekam suara secara presisi, misalnya untuk transkripsi."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa tidak semua suara bisa direkam mikrofon?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Ada suara yang terlalu pelan, jauh, atau terhalang"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Mikrofon hanya merekam suara musik"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mikrofon sengaja menghapus suara"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat percobaan merekam 10 detik.",
+                "alasan": "Suara yang pelan, jauh, atau terhalang tidak tertangkap jelas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: mesin cerdas dan non-cerdas (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Cerdas atau non-cerdas",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk mesin cerdas?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Penanak nasi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kompor gas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kamera pengenal wajah"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Mesin fotokopi"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Mesin cerdas bisa mengenali dan belajar.",
+                "alasan": "Kamera pengenal wajah memakai KA untuk mengenali wajah."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk mesin non-cerdas?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Asisten virtual"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aplikasi penerjemah suara"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mobil tanpa pengemudi"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Setrika"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Mesin non-cerdas hanya bekerja saat tombol ditekan.",
+                "alasan": "Setrika hanya menghasilkan panas saat dinyalakan dan tidak bisa belajar."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Ponsel dengan pemindai sidik jari termasuk mesin ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "cerdas"
+                  },
+                  {
+                    "id": "b",
+                    "label": "non-cerdas"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ponsel itu mengenali sidik jari pemiliknya.",
+                "alasan": "Pemindai sidik jari ada di tabel contoh mesin cerdas."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Ciri mesin cerdas",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana ciri mesin cerdas?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Harus selalu dikendalikan manusia"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Bisa belajar dan makin pintar seiring waktu"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Hanya bekerja sesuai program awal"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Mesin cerdas bisa menyesuaikan diri.",
+                "alasan": "Mesin cerdas bisa memahami perintah, belajar, dan menyesuaikan diri."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Senter tetap menyala sama terang di tempat terang dan gelap. Ini menunjukkan senter ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "sedang belajar dari data"
+                  },
+                  {
+                    "id": "b",
+                    "label": "memakai KA"
+                  },
+                  {
+                    "id": "c",
+                    "label": "tidak bisa menyesuaikan diri"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Mesin non-cerdas tidak mengingat pengalaman.",
+                "alasan": "Senter adalah mesin non-cerdas yang tidak bisa belajar atau menyesuaikan diri."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Semua mesin di sekitar kita pasti mesin cerdas. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat kipas angin dan setrika.",
+                "alasan": "Banyak mesin di sekitar kita hanya bekerja sesuai tombol."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Mesin cerdas bisa belajar dan menyesuaikan diri dengan lingkungannya. Tepatkah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat ciri-ciri mesin cerdas.",
+                "alasan": "Belajar dan menyesuaikan diri adalah ciri mesin cerdas."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Cara kerja mesin",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah kerja mesin cerdas.",
+                "butir": [
+                  "Mengumpulkan informasi lewat sensor",
+                  "Menganalisis dan memahami data",
+                  "Belajar dari pengalaman",
+                  "Mengambil keputusan dan memberi respons"
+                ],
+                "petunjuk": "Mulai dari menerima data.",
+                "alasan": "Mesin cerdas bekerja dengan meniru cara berpikir manusia, langkah demi langkah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah kerja mesin non-cerdas.",
+                "butir": [
+                  "Menerima perintah langsung dari manusia",
+                  "Melakukan tugas sesuai program",
+                  "Tetap sama tanpa belajar dari pengalaman"
+                ],
+                "petunjuk": "Mesin non-cerdas menunggu tombol ditekan.",
+                "alasan": "Mesin non-cerdas hanya menjalankan program dan tidak belajar."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah asisten virtual menjawab pertanyaanmu.",
+                "butir": [
+                  "Mendengar suara lewat mikrofon",
+                  "Mengubah suara menjadi teks",
+                  "Mencari informasi",
+                  "Membacakan jawabannya"
+                ],
+                "petunjuk": "Suara masuk dulu lewat mikrofon.",
+                "alasan": "Asisten virtual mengumpulkan data, memahaminya, lalu merespons."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: manfaat dan tantangan KA (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Aplikasi dan manfaatnya",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis aplikasi KA dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Aplikasi musik",
+                    "kanan": "Memilih lagu sesuai seleramu"
+                  },
+                  {
+                    "kiri": "Aplikasi video",
+                    "kanan": "Menyediakan video yang sering kamu tonton"
+                  },
+                  {
+                    "kiri": "Toko daring",
+                    "kanan": "Menyarankan produk dari riwayat belanja"
+                  },
+                  {
+                    "kiri": "Asisten suara",
+                    "kanan": "Menjawab pertanyaan dengan cepat"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa yang kamu dapat dari tiap aplikasi.",
+                "alasan": "Setiap aplikasi KA membantu dengan cara berbeda."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknologi KA dengan manfaatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Aplikasi pemindai gambar",
+                    "kanan": "Mengenali gambar dan tulisan otomatis"
+                  },
+                  {
+                    "kiri": "Mobil pintar",
+                    "kanan": "Menghindari rintangan di jalan"
+                  },
+                  {
+                    "kiri": "Sistem peringatan dini bencana",
+                    "kanan": "Memberi waktu untuk evakuasi"
+                  },
+                  {
+                    "kiri": "Aplikasi peta pintar",
+                    "kanan": "Menampilkan rute tercepat"
+                  }
+                ],
+                "petunjuk": "Bayangkan di mana teknologi itu dipakai.",
+                "alasan": "KA membantu di transportasi, keamanan, dan pencegahan bencana."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Bidang yang dibantu KA",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "KA mendeteksi penyakit dari hasil rontgen. Ini manfaat KA di bidang ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "kesehatan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "hiburan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "transportasi"
+                  },
+                  {
+                    "id": "d",
+                    "label": "pendidikan"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Rontgen dipakai di rumah sakit.",
+                "alasan": "KA membantu mendeteksi penyakit lebih cepat."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Aplikasi belajar menyesuaikan materi dengan kemampuan anak. Ini manfaat KA di bidang ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "kesehatan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "pendidikan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "keamanan"
+                  },
+                  {
+                    "id": "d",
+                    "label": "hiburan"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Materi dan kemampuan anak berhubungan dengan belajar.",
+                "alasan": "Di pendidikan, KA memberi latihan sesuai kemampuan pengguna."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Pengenalan wajah pada CCTV pintar adalah manfaat KA di bidang ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "pendidikan"
+                  },
+                  {
+                    "id": "b",
+                    "label": "kesehatan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "keamanan"
+                  },
+                  {
+                    "id": "d",
+                    "label": "hiburan"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "CCTV menjaga tempat tetap aman.",
+                "alasan": "Sistem pengenalan wajah dipakai di bidang keamanan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Tantangan KA dan solusinya",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Aplikasi video tiba-tiba menampilkan video yang tidak cocok untuk anak. Apa solusinya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Minta orang tua menyalakan mode anak"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Terus menonton videonya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mengklik semua video yang muncul"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Orang tua bisa membantu mengatur aplikasi.",
+                "alasan": "Mode anak dan tidak mengklik video asing membuat tontonan lebih aman."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Penerjemah memberi kata-kata aneh. Apa yang sebaiknya kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Langsung percaya hasilnya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Memakai kata sederhana dan mengecek di kamus"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Berhenti belajar bahasa"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "KA belum memahami semua konteks.",
+                "alasan": "Jangan langsung percaya 100 persen. Cek kamus atau tanya guru."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Sebuah aplikasi KA meminta banyak informasi pribadi. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Memberikan semuanya agar aplikasinya pintar"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Membagikan kata sandi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak memberikan semua informasi pribadi"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat pelajaran informasi pribadi.",
+                "alasan": "Pakai pengaturan privasi dan bagikan hanya informasi yang penting."
+              },
+              {
+                "id": "p4-c4",
+                "jenis": "pilihan",
+                "tanya": "Pemindai gambar mengira mentimun sebagai pisang. Apa penyebab yang mungkin?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Gambarnya kurang jelas atau cahayanya redup"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Mentimun memang pisang"
+                  },
+                  {
+                    "id": "c",
+                    "label": "KA selalu benar"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kualitas gambar memengaruhi tebakan KA.",
+                "alasan": "Foto ulang dengan cahaya terang dan periksa lagi hasilnya."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Manusia atau KA",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa KA lebih cepat menghitung huruf A dalam satu paragraf panjang?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "KA lebih menikmati membaca cerita"
+                  },
+                  {
+                    "id": "b",
+                    "label": "KA memproses banyak data dengan cepat"
+                  },
+                  {
+                    "id": "c",
+                    "label": "KA bisa merasa bosan"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Komputer tidak lelah memproses data.",
+                "alasan": "KA menghitung dalam hitungan detik, manusia butuh waktu lebih lama."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Dalam hal apa manusia masih lebih baik daripada KA penerjemah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Menerjemahkan banyak kata dengan cepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Menerjemahkan banyak bahasa sekaligus"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Memahami peribahasa, humor, dan budaya"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Manusia memahami konteks.",
+                "alasan": "Manusia lebih tepat memilih kata sesuai situasi, budaya, dan emosi."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kecerdasan artifisial membuat mesin bisa belajar dari data, mencari pola, dan mengambil keputusan.",
+    "Makin banyak data yang tepat, makin pintar KA. Tanpa data, KA tidak bisa belajar.",
+    "Manusia mengindera dengan pancaindra, komputer dengan sensor seperti kamera dan mikrofon.",
+    "Mesin cerdas bisa belajar dan menyesuaikan diri; mesin non-cerdas hanya bekerja sesuai program.",
+    "KA banyak manfaatnya, tetapi tebakannya bisa meleset dan menyangkut privasi, jadi gunakan dengan bijak."
+  ],
+  "ideGame": "Detektif KA (dari Aktivitas 3 dan Pengayaan Kota Masa Depan): anak menjelajah kota dan mengetuk benda untuk menebak apakah memakai KA; benda KA membuka kartu manfaat. Di akhir anak memasang dua solusi KA untuk dua kartu tantangan kota."
+}

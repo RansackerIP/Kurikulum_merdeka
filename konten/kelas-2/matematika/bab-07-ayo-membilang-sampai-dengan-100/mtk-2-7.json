@@ -1,0 +1,1326 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-7",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 7,
+    "judul": "Ayo Membilang sampai dengan 100",
+    "konsep": "bilangan cacah sampai 100: menghitung dengan mengelompokkan sepuluh-sepuluh, puluhan dan satuan, membaca dan menulis lambang bilangan, menebak banyak benda, lebih dari dan kurang dari, membandingkan dan mengurutkan bilangan",
+    "tujuan": [
+      "membilang lambang bilangan cacah sampai dengan 100;",
+      "menuliskan lambang bilangan cacah sampai dengan 100;",
+      "memperkirakan banyak benda (estimasi) sampai dengan 100;",
+      "menunjukkan konsep lebih dari dan kurang dari dua bilangan cacah;",
+      "mengurutkan tiga bilangan cacah."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 143-158; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 191-224.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 144. Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "puluhan",
+      "arti": "Kelompok berisi sepuluh benda."
+    },
+    {
+      "kata": "satuan",
+      "arti": "Benda sisa yang tidak masuk kelompok sepuluh."
+    },
+    {
+      "kata": "seratus",
+      "arti": "Sepuluh kelompok sepuluh, ditulis 100."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Tabel untuk menulis banyak puluhan dan satuan."
+    },
+    {
+      "kata": "menebak",
+      "arti": "Mengira-ngira banyak benda sebelum menghitung."
+    },
+    {
+      "kata": "lebihnya",
+      "arti": "Bilangan sesudahnya bila dihitung maju."
+    },
+    {
+      "kata": "kurangnya",
+      "arti": "Bilangan sebelumnya bila dihitung mundur."
+    },
+    {
+      "kata": "lebih besar",
+      "arti": "Bilangan yang menunjukkan benda lebih banyak."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "tukar-puluhan-satuan",
+      "anggapan": "56 dan 65 dianggap sama karena angkanya sama.",
+      "pelurusan": "Angka kiri adalah puluhan. 65 punya 6 puluhan, 56 hanya 5 puluhan."
+    },
+    {
+      "id": "banding-satuan-dulu",
+      "anggapan": "56 dianggap lebih besar dari 65 karena satuannya 6.",
+      "pelurusan": "Bandingkan puluhannya dulu. Satuan dilihat bila puluhannya sama."
+    },
+    {
+      "id": "seratus-ditulis-salah-tempat",
+      "anggapan": "Sepuluh puluhan ditulis 1000 atau 10.",
+      "pelurusan": "Sepuluh puluhan dan nol satuan adalah 100, dibaca seratus."
+    },
+    {
+      "id": "tebakan-harus-tepat",
+      "anggapan": "Tebakan dianggap tidak berguna bila tidak sama persis.",
+      "pelurusan": "Tebakan boleh tidak tepat. Hitung untuk membuktikan, lalu lihat tebakan yang paling dekat."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kue-cubit",
+      "judul": "Kue cubit Pak Ahmad",
+      "penjelasan": [
+        "Pak Ahmad menjual kue cubit.",
+        "Kue cubit adalah kue tradisional dari Betawi.",
+        "Setiap bungkus berisi 10 kue cubit.",
+        "Satu bungkus adalah 1 puluhan.",
+        "Pak Ahmad punya 10 bungkus.",
+        "Berapa banyak kue cubitnya?"
+      ],
+      "contoh": [
+        "1 bungkus berisi 10 kue cubit."
+      ],
+      "ideInteraksi": "Kue cubit masuk ke bungkus satu per satu. Setiap 10 kue, bungkus tertutup dan bergeser ke rak.",
+      "gambar": [
+        "Pak Ahmad di gerobak kue cubit dengan 10 bungkus kue, masing-masing berisi 10."
+      ]
+    },
+    {
+      "id": "puluhan-sampai-100",
+      "judul": "Sepuluh sampai seratus",
+      "penjelasan": [
+        "Hitung bungkusnya sepuluh-sepuluh.",
+        "Lima bungkus berisi lima puluh kue.",
+        "Enam bungkus berisi enam puluh kue.",
+        "Sembilan bungkus berisi sembilan puluh kue.",
+        "Sepuluh bungkus berisi seratus kue.",
+        "Seratus ditulis 100."
+      ],
+      "contoh": [
+        "10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+        "10 puluhan = 100."
+      ],
+      "ideInteraksi": "Anak menambah satu bungkus setiap ketukan. Kak Tata menyebut puluhannya sampai seratus.",
+      "gambar": [
+        "Deret bungkus kue cubit dari 5 sampai 10 bungkus, label 50 sampai 100."
+      ]
+    },
+    {
+      "id": "puluhan-dan-satuan",
+      "judul": "Puluhan dan satuan",
+      "penjelasan": [
+        "Halim memanen rambutan.",
+        "Setiap keranjang berisi 10 rambutan.",
+        "Ada 5 keranjang dan 3 rambutan.",
+        "5 puluhan dan 3 satuan.",
+        "50 + 3 = 53.",
+        "53 dibaca lima puluh tiga."
+      ],
+      "contoh": [
+        "Ayah Malosi punya 6 kantong kelereng isi 10 dan 7 kelereng.",
+        "6 puluhan dan 7 satuan = 60 + 7 = 67."
+      ],
+      "ideInteraksi": "Anak menarik keranjang ke kolom puluhan dan rambutan lepas ke kolom satuan. Lambang dan cara membaca muncul.",
+      "gambar": [
+        "Lima keranjang rambutan isi 10 dan tiga rambutan lepas, di samping tabel nilai tempat."
+      ]
+    },
+    {
+      "id": "menebak-banyak",
+      "judul": "Menebak banyak benda",
+      "penjelasan": [
+        "Ada banyak ikan di akuarium.",
+        "Kira menebak 50 ikan.",
+        "Malosi menebak 60 ikan.",
+        "Kita buktikan dengan menghitung.",
+        "Kelompokkan setiap 10 ikan.",
+        "Ternyata ada 62 ikan.",
+        "Tebakan Malosi lebih dekat."
+      ],
+      "contoh": [
+        "Tebak dulu banyak lidi dalam genggaman, lalu hitung."
+      ],
+      "ideInteraksi": "Akuarium tampil sebentar lalu tertutup. Anak memilih tebakan, lalu ikan dilingkari sepuluh-sepuluh.",
+      "gambar": [
+        "Akuarium berisi 62 ikan hias warna-warni.",
+        "Garis bilangan 50 sampai 62 dengan tanda tebakan Kira, tebakan Malosi, dan banyak ikan."
+      ]
+    },
+    {
+      "id": "lebih-kurang",
+      "judul": "Lebih dari dan kurang dari",
+      "penjelasan": [
+        "Kupu-kupu ada di antara 57 dan 59.",
+        "Jadi, kupu-kupu di bilangan 58.",
+        "Kupu-kupu maju dua langkah.",
+        "2 lebihnya dari 58 adalah 60.",
+        "Capung ada di bilangan 75.",
+        "Capung mundur tiga langkah.",
+        "3 kurangnya dari 75 adalah 72."
+      ],
+      "contoh": [
+        "2 lebihnya dari 76 adalah 78.",
+        "1 kurangnya dari 67 adalah 66."
+      ],
+      "ideInteraksi": "Kupu-kupu melompat maju di deret bilangan. Capung terbang mundur. Kak Tata menghitung tiap langkah.",
+      "gambar": [
+        "Pohon bilangan 51 sampai 100 dengan kupu-kupu dan capung hinggap di daun."
+      ]
+    },
+    {
+      "id": "membandingkan-dua",
+      "judul": "Membandingkan dua bilangan",
+      "penjelasan": [
+        "Halim punya 56 kelereng.",
+        "Malosi punya 65 kelereng.",
+        "Bandingkan puluhannya dulu.",
+        "65 punya 6 puluhan. 56 punya 5 puluhan.",
+        "Jadi, 65 lebih besar dari 56.",
+        "Bila puluhannya sama, lihat satuannya.",
+        "58 lebih besar dari 54."
+      ],
+      "contoh": [
+        "72 lebih besar dari 67.",
+        "83 lebih besar dari 74."
+      ],
+      "ideInteraksi": "Dua tabel nilai tempat berdampingan. Kolom puluhan menyala dulu, lalu kolom satuan bila puluhannya sama.",
+      "gambar": [
+        "Kantong kelereng Halim (5 kantong dan 6 kelereng) dan Malosi (6 kantong dan 5 kelereng)."
+      ]
+    },
+    {
+      "id": "mengurutkan-tiga",
+      "judul": "Mengurutkan tiga bilangan",
+      "penjelasan": [
+        "Amati 76, 83, dan 57.",
+        "83 punya puluhan paling banyak.",
+        "Jadi, 83 paling besar.",
+        "57 punya puluhan paling sedikit.",
+        "Jadi, 57 paling kecil.",
+        "Urutan dari yang paling kecil: 57, 76, 83."
+      ],
+      "contoh": [
+        "Dari yang paling besar: 86, 79, 77."
+      ],
+      "ideInteraksi": "Tiga kartu bilangan tergantung di tali. Anak menggesernya ke gerbong kereta dari yang paling kecil.",
+      "gambar": [
+        "Tiga kartu bilangan 76, 83, 57 dijepit di tali, dan kereta dengan tiga gerbong kosong."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung benda di rumah sampai 100 dengan mengelompokkan sepuluh-sepuluh, lalu membandingkannya.",
+      "belum-konsisten": "Siapkan lidi dan karet gelang. Minta anak mengikat setiap 10 lidi, menulis bilangannya, lalu membandingkan dua bilangan.",
+      "perlu-didampingi": "Bandingkan bilangan bersama anak memakai kartu bilangan dan tabel nilai tempat. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: menghitung sepuluh-sepuluh sampai 100 dan menulis lambangnya (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menghitung kelompok sepuluh",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 keranjang jeruk. Tiap keranjang 10 jeruk. Berapa semuanya?",
+                "gambar": "Enam keranjang, tiap keranjang berisi 10 jeruk.",
+                "pilihan": [
+                  {
+                    "id": "60",
+                    "label": "60"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "60",
+                "petunjuk": "Hitung sepuluh-sepuluh untuk tiap keranjang.",
+                "alasan": "6 puluhan = 60."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada 8 kotak pensil warna. Tiap kotak 10 pensil. Berapa semuanya?",
+                "gambar": "Delapan kotak pensil warna, tiap kotak berisi 10 pensil.",
+                "pilihan": [
+                  {
+                    "id": "80",
+                    "label": "80"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "80",
+                "petunjuk": "Satu kotak adalah 1 puluhan.",
+                "alasan": "8 puluhan = 80."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada 10 kantong kelereng. Tiap kantong 10 kelereng. Berapa semuanya?",
+                "gambar": "Sepuluh kantong plastik, tiap kantong berisi 10 kelereng.",
+                "pilihan": [
+                  {
+                    "id": "1000",
+                    "label": "1000"
+                  },
+                  {
+                    "id": "100",
+                    "label": "100"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "100",
+                "petunjuk": "Sepuluh puluhan disebut seratus.",
+                "alasan": "10 puluhan = 100."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Ada 7 kantong kelereng. Tiap kantong 10 kelereng. Berapa semuanya?",
+                "gambar": "Tujuh kantong plastik, tiap kantong berisi 10 kelereng.",
+                "pilihan": [
+                  {
+                    "id": "70",
+                    "label": "70"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "17",
+                    "label": "17"
+                  }
+                ],
+                "kunci": "70",
+                "petunjuk": "Hitung: sepuluh, dua puluh, dan seterusnya.",
+                "alasan": "7 puluhan = 70."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menghitung puluhan dan satuan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 ikat wortel isi 10 dan 3 wortel. Berapa semuanya?",
+                "gambar": "Lima ikat wortel isi 10 dan tiga wortel lepas.",
+                "pilihan": [
+                  {
+                    "id": "35",
+                    "label": "35"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "53",
+                    "label": "53"
+                  }
+                ],
+                "kunci": "53",
+                "petunjuk": "Hitung ikatannya dulu, lalu tambah wortel lepas.",
+                "alasan": "5 puluhan dan 3 satuan = 50 + 3 = 53."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 8 kelompok pisang isi 10 dan 4 pisang. Berapa semuanya?",
+                "gambar": "Delapan kelompok pisang isi 10 dan empat pisang lepas.",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "84",
+                    "label": "84"
+                  },
+                  {
+                    "id": "48",
+                    "label": "48"
+                  }
+                ],
+                "kunci": "84",
+                "petunjuk": "Delapan kelompok sepuluh adalah delapan puluh.",
+                "alasan": "8 puluhan dan 4 satuan = 80 + 4 = 84."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada 7 menara balok isi 10 dan 8 balok. Berapa semuanya?",
+                "gambar": "Tujuh menara balok isi 10 dan delapan balok lepas.",
+                "pilihan": [
+                  {
+                    "id": "78",
+                    "label": "78"
+                  },
+                  {
+                    "id": "87",
+                    "label": "87"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "78",
+                "petunjuk": "Menara balok adalah puluhan.",
+                "alasan": "7 puluhan dan 8 satuan = 70 + 8 = 78."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 nampan donat isi 10 dan 8 donat. Berapa semuanya?",
+                "gambar": "Enam nampan donat isi 10 dan delapan donat lepas.",
+                "pilihan": [
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "86",
+                    "label": "86"
+                  },
+                  {
+                    "id": "68",
+                    "label": "68"
+                  }
+                ],
+                "kunci": "68",
+                "petunjuk": "Satu nampan adalah 1 puluhan.",
+                "alasan": "6 puluhan dan 8 satuan = 60 + 8 = 68."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mencocokkan puluhan dan satuan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan bilangan yang tepat.",
+                "pasangan": [
+                  {
+                    "kiri": "9 puluhan dan 2 satuan",
+                    "kanan": "92"
+                  },
+                  {
+                    "kiri": "7 puluhan dan 3 satuan",
+                    "kanan": "73"
+                  },
+                  {
+                    "kiri": "6 puluhan dan 6 satuan",
+                    "kanan": "66"
+                  }
+                ],
+                "petunjuk": "Angka puluhan ditulis di kiri.",
+                "alasan": "9 puluhan 2 satuan = 92. 7 puluhan 3 satuan = 73. 6 puluhan 6 satuan = 66."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan bilangan yang tepat.",
+                "pasangan": [
+                  {
+                    "kiri": "10 puluhan dan 0 satuan",
+                    "kanan": "100"
+                  },
+                  {
+                    "kiri": "8 puluhan dan 7 satuan",
+                    "kanan": "87"
+                  },
+                  {
+                    "kiri": "7 puluhan dan 3 satuan",
+                    "kanan": "73"
+                  }
+                ],
+                "petunjuk": "Sepuluh puluhan adalah seratus.",
+                "alasan": "10 puluhan = 100. 8 puluhan 7 satuan = 87. 7 puluhan 3 satuan = 73."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan bilangan yang tepat.",
+                "pasangan": [
+                  {
+                    "kiri": "6 puluhan dan 6 satuan",
+                    "kanan": "66"
+                  },
+                  {
+                    "kiri": "8 puluhan dan 7 satuan",
+                    "kanan": "87"
+                  },
+                  {
+                    "kiri": "9 puluhan dan 2 satuan",
+                    "kanan": "92"
+                  }
+                ],
+                "petunjuk": "Tulis puluhan dulu, lalu satuan.",
+                "alasan": "6 puluhan 6 satuan = 66. 8 puluhan 7 satuan = 87. 9 puluhan 2 satuan = 92."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: membaca, menulis lambang bilangan, dan menebak banyak benda (TP 1, 2, 3).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menulis lambang bilangan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Enam puluh dua ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "26",
+                    "label": "26"
+                  },
+                  {
+                    "id": "62",
+                    "label": "62"
+                  },
+                  {
+                    "id": "602",
+                    "label": "602"
+                  }
+                ],
+                "kunci": "62",
+                "petunjuk": "Enam puluh adalah 6 puluhan.",
+                "alasan": "Enam puluh dua = 6 puluhan dan 2 satuan = 62."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Lima puluh tiga ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "503",
+                    "label": "503"
+                  },
+                  {
+                    "id": "35",
+                    "label": "35"
+                  },
+                  {
+                    "id": "53",
+                    "label": "53"
+                  }
+                ],
+                "kunci": "53",
+                "petunjuk": "Lima puluh adalah 5 puluhan.",
+                "alasan": "Lima puluh tiga = 5 puluhan dan 3 satuan = 53."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Sembilan puluh dua ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "92",
+                    "label": "92"
+                  },
+                  {
+                    "id": "29",
+                    "label": "29"
+                  },
+                  {
+                    "id": "902",
+                    "label": "902"
+                  }
+                ],
+                "kunci": "92",
+                "petunjuk": "Sembilan puluh adalah 9 puluhan.",
+                "alasan": "Sembilan puluh dua = 9 puluhan dan 2 satuan = 92."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Tujuh puluh delapan ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "708",
+                    "label": "708"
+                  },
+                  {
+                    "id": "78",
+                    "label": "78"
+                  },
+                  {
+                    "id": "87",
+                    "label": "87"
+                  }
+                ],
+                "kunci": "78",
+                "petunjuk": "Tujuh puluh adalah 7 puluhan.",
+                "alasan": "Tujuh puluh delapan = 7 puluhan dan 8 satuan = 78."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mencocokkan nama dan lambang",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama bilangan dengan lambangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "delapan puluh tiga",
+                    "kanan": "83"
+                  },
+                  {
+                    "kiri": "lima puluh tujuh",
+                    "kanan": "57"
+                  },
+                  {
+                    "kiri": "sembilan puluh",
+                    "kanan": "90"
+                  }
+                ],
+                "petunjuk": "Nama bilangan dimulai dari puluhannya.",
+                "alasan": "Delapan puluh tiga 83, lima puluh tujuh 57, sembilan puluh 90."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama bilangan dengan lambangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "tujuh puluh tujuh",
+                    "kanan": "77"
+                  },
+                  {
+                    "kiri": "enam puluh sembilan",
+                    "kanan": "69"
+                  },
+                  {
+                    "kiri": "delapan puluh tiga",
+                    "kanan": "83"
+                  }
+                ],
+                "petunjuk": "Dengar puluhannya dulu, lalu satuannya.",
+                "alasan": "Tujuh puluh tujuh 77, enam puluh sembilan 69, delapan puluh tiga 83."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama bilangan dengan lambangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "sembilan puluh",
+                    "kanan": "90"
+                  },
+                  {
+                    "kiri": "enam puluh sembilan",
+                    "kanan": "69"
+                  },
+                  {
+                    "kiri": "lima puluh tujuh",
+                    "kanan": "57"
+                  }
+                ],
+                "petunjuk": "Sembilan puluh tidak punya satuan.",
+                "alasan": "Sembilan puluh 90, enam puluh sembilan 69, lima puluh tujuh 57."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menebak banyak benda",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada 62 ikan. Tebakan siapa paling dekat?",
+                "gambar": "Akuarium berisi 62 ikan hias.",
+                "pilihan": [
+                  {
+                    "id": "malosi-60",
+                    "label": "Malosi: 60"
+                  },
+                  {
+                    "id": "halim-90",
+                    "label": "Halim: 90"
+                  },
+                  {
+                    "id": "kira-50",
+                    "label": "Kira: 50"
+                  }
+                ],
+                "kunci": "malosi-60",
+                "petunjuk": "Cari tebakan yang paling dekat dengan 62.",
+                "alasan": "60 hanya kurang dua dari 62."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada 65 manik-manik. Tebakan siapa paling dekat?",
+                "gambar": "Kumpulan 65 manik-manik warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "lili-70",
+                    "label": "Lili: 70"
+                  },
+                  {
+                    "id": "upe-40",
+                    "label": "Upe: 40"
+                  },
+                  {
+                    "id": "tika-100",
+                    "label": "Tika: 100"
+                  }
+                ],
+                "kunci": "lili-70",
+                "petunjuk": "Bandingkan tiap tebakan dengan 65.",
+                "alasan": "70 hanya lebih lima dari 65."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada 80 bintang. Tebakan siapa paling dekat?",
+                "gambar": "Kumpulan 80 stiker bintang warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "kira-75",
+                    "label": "Kira: 75"
+                  },
+                  {
+                    "id": "halim-50",
+                    "label": "Halim: 50"
+                  },
+                  {
+                    "id": "malosi-30",
+                    "label": "Malosi: 30"
+                  }
+                ],
+                "kunci": "kira-75",
+                "petunjuk": "Tebakan mana yang selisihnya paling kecil?",
+                "alasan": "75 hanya kurang lima dari 80."
+              },
+              {
+                "id": "p2-c4",
+                "jenis": "pilihan",
+                "tanya": "Ada 98 manik-manik. Tebakan siapa paling dekat?",
+                "gambar": "Kumpulan 98 manik-manik warna-warni.",
+                "pilihan": [
+                  {
+                    "id": "lili-60",
+                    "label": "Lili: 60"
+                  },
+                  {
+                    "id": "upe-100",
+                    "label": "Upe: 100"
+                  },
+                  {
+                    "id": "tika-80",
+                    "label": "Tika: 80"
+                  }
+                ],
+                "kunci": "upe-100",
+                "petunjuk": "Bilangan mana yang paling dekat dengan 98?",
+                "alasan": "100 hanya lebih dua dari 98."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: lebih dari, kurang dari, dan membandingkan dua bilangan (TP 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Memilih bilangan lebih besar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih besar?",
+                "pilihan": [
+                  {
+                    "id": "56",
+                    "label": "56"
+                  },
+                  {
+                    "id": "65",
+                    "label": "65"
+                  }
+                ],
+                "kunci": "65",
+                "petunjuk": "Bandingkan puluhannya dulu.",
+                "alasan": "65 punya 6 puluhan, 56 hanya 5 puluhan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih besar?",
+                "pilihan": [
+                  {
+                    "id": "67",
+                    "label": "67"
+                  },
+                  {
+                    "id": "72",
+                    "label": "72"
+                  }
+                ],
+                "kunci": "72",
+                "petunjuk": "Lihat angka puluhannya.",
+                "alasan": "72 punya 7 puluhan, 67 hanya 6 puluhan."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih besar?",
+                "pilihan": [
+                  {
+                    "id": "83",
+                    "label": "83"
+                  },
+                  {
+                    "id": "74",
+                    "label": "74"
+                  }
+                ],
+                "kunci": "83",
+                "petunjuk": "Puluhan siapa yang lebih banyak?",
+                "alasan": "83 punya 8 puluhan, 74 hanya 7 puluhan."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih besar?",
+                "pilihan": [
+                  {
+                    "id": "58",
+                    "label": "58"
+                  },
+                  {
+                    "id": "54",
+                    "label": "54"
+                  }
+                ],
+                "kunci": "58",
+                "petunjuk": "Puluhannya sama. Bandingkan satuannya.",
+                "alasan": "Puluhan sama-sama 5. Satuan 8 lebih banyak dari 4."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Membandingkan kelereng",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Halim punya 56 kelereng. Malosi punya 65 kelereng. Kelereng siapa lebih banyak?",
+                "gambar": "Kantong kelereng Halim dan Malosi, tiap kantong berisi 10.",
+                "pilihan": [
+                  {
+                    "id": "malosi",
+                    "label": "Malosi"
+                  },
+                  {
+                    "id": "halim",
+                    "label": "Halim"
+                  },
+                  {
+                    "id": "sama-banyak",
+                    "label": "Sama banyak"
+                  }
+                ],
+                "kunci": "malosi",
+                "petunjuk": "Bandingkan 56 dan 65.",
+                "alasan": "65 lebih besar dari 56, jadi kelereng Malosi lebih banyak."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kira punya 54 kelereng. Lili punya 58 kelereng. Kelereng siapa lebih banyak?",
+                "gambar": "Kantong kelereng Kira dan Lili, tiap kantong berisi 10.",
+                "pilihan": [
+                  {
+                    "id": "sama-banyak",
+                    "label": "Sama banyak"
+                  },
+                  {
+                    "id": "lili",
+                    "label": "Lili"
+                  },
+                  {
+                    "id": "kira",
+                    "label": "Kira"
+                  }
+                ],
+                "kunci": "lili",
+                "petunjuk": "Puluhannya sama. Lihat satuannya.",
+                "alasan": "58 lebih besar dari 54, jadi kelereng Lili lebih banyak."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Upe punya 74 kelereng. Tika punya 83 kelereng. Kelereng siapa lebih sedikit?",
+                "gambar": "Kantong kelereng Upe dan Tika, tiap kantong berisi 10.",
+                "pilihan": [
+                  {
+                    "id": "sama-banyak",
+                    "label": "Sama banyak"
+                  },
+                  {
+                    "id": "upe",
+                    "label": "Upe"
+                  },
+                  {
+                    "id": "tika",
+                    "label": "Tika"
+                  }
+                ],
+                "kunci": "upe",
+                "petunjuk": "Bilangan yang lebih kecil berarti lebih sedikit.",
+                "alasan": "74 lebih kecil dari 83, jadi kelereng Upe lebih sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Lebihnya dan kurangnya",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Aku 2 lebihnya dari 76. Bilangan berapakah aku?",
+                "pilihan": [
+                  {
+                    "id": "77",
+                    "label": "77"
+                  },
+                  {
+                    "id": "74",
+                    "label": "74"
+                  },
+                  {
+                    "id": "78",
+                    "label": "78"
+                  }
+                ],
+                "kunci": "78",
+                "petunjuk": "Hitung maju dua langkah dari 76.",
+                "alasan": "76, lalu 77, lalu 78."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Aku 1 kurangnya dari 67. Bilangan berapakah aku?",
+                "pilihan": [
+                  {
+                    "id": "57",
+                    "label": "57"
+                  },
+                  {
+                    "id": "66",
+                    "label": "66"
+                  },
+                  {
+                    "id": "68",
+                    "label": "68"
+                  }
+                ],
+                "kunci": "66",
+                "petunjuk": "Hitung mundur satu langkah dari 67.",
+                "alasan": "Satu sebelum 67 adalah 66."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kira menulis bilangan 1 kurangnya dari 80. Bilangan berapakah itu?",
+                "pilihan": [
+                  {
+                    "id": "79",
+                    "label": "79"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70"
+                  },
+                  {
+                    "id": "81",
+                    "label": "81"
+                  }
+                ],
+                "kunci": "79",
+                "petunjuk": "Hitung mundur satu langkah dari 80.",
+                "alasan": "Satu sebelum 80 adalah 79."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "tanya": "Capung di bilangan 75 mundur 3 langkah. Di bilangan berapa capung sekarang?",
+                "gambar": "Deret bilangan 71 sampai 78 dengan capung di 75.",
+                "pilihan": [
+                  {
+                    "id": "72",
+                    "label": "72"
+                  },
+                  {
+                    "id": "73",
+                    "label": "73"
+                  },
+                  {
+                    "id": "78",
+                    "label": "78"
+                  }
+                ],
+                "kunci": "72",
+                "petunjuk": "Hitung mundur: 74, 73, ...",
+                "alasan": "3 kurangnya dari 75 adalah 72."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Bilangan di antara",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Kupu-kupu di antara 57 dan 59. Di bilangan berapa kupu-kupu?",
+                "gambar": "Deret bilangan 50 sampai 60 dengan kupu-kupu di antara 57 dan 59.",
+                "pilihan": [
+                  {
+                    "id": "56",
+                    "label": "56"
+                  },
+                  {
+                    "id": "58",
+                    "label": "58"
+                  },
+                  {
+                    "id": "60",
+                    "label": "60"
+                  }
+                ],
+                "kunci": "58",
+                "petunjuk": "Bilangan di antara 57 dan 59 hanya satu.",
+                "alasan": "Sesudah 57 adalah 58, lalu 59."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Capung di antara 74 dan 76. Di bilangan berapa capung?",
+                "gambar": "Deret bilangan 71 sampai 78 dengan capung di antara 74 dan 76.",
+                "pilihan": [
+                  {
+                    "id": "75",
+                    "label": "75"
+                  },
+                  {
+                    "id": "77",
+                    "label": "77"
+                  },
+                  {
+                    "id": "73",
+                    "label": "73"
+                  }
+                ],
+                "kunci": "75",
+                "petunjuk": "Hitung maju dari 74.",
+                "alasan": "Sesudah 74 adalah 75, lalu 76."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Kupu-kupu di 58 maju 2 langkah. Di bilangan berapa sekarang?",
+                "gambar": "Deret bilangan 50 sampai 60 dengan kupu-kupu di 58.",
+                "pilihan": [
+                  {
+                    "id": "60",
+                    "label": "60"
+                  },
+                  {
+                    "id": "56",
+                    "label": "56"
+                  },
+                  {
+                    "id": "59",
+                    "label": "59"
+                  }
+                ],
+                "kunci": "60",
+                "petunjuk": "Hitung maju: 59, ...",
+                "alasan": "2 lebihnya dari 58 adalah 60."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: mengurutkan tiga bilangan dan teka-teki bilangan (TP 4, 5).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Urutan dari yang paling kecil",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Urutan dari yang paling kecil?",
+                "pilihan": [
+                  {
+                    "id": "74-65-56",
+                    "label": "74, 65, 56"
+                  },
+                  {
+                    "id": "56-65-74",
+                    "label": "56, 65, 74"
+                  },
+                  {
+                    "id": "65-56-74",
+                    "label": "65, 56, 74"
+                  }
+                ],
+                "kunci": "56-65-74",
+                "petunjuk": "Cari bilangan dengan puluhan paling sedikit.",
+                "alasan": "56 paling kecil, lalu 65, lalu 74."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Urutan dari yang paling kecil?",
+                "pilihan": [
+                  {
+                    "id": "83-76-57",
+                    "label": "83, 76, 57"
+                  },
+                  {
+                    "id": "76-57-83",
+                    "label": "76, 57, 83"
+                  },
+                  {
+                    "id": "57-76-83",
+                    "label": "57, 76, 83"
+                  }
+                ],
+                "kunci": "57-76-83",
+                "petunjuk": "Bandingkan puluhannya: 7, 8, dan 5.",
+                "alasan": "57 punya 5 puluhan, jadi paling kecil. Lalu 76, lalu 83."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Urutan dari yang paling kecil?",
+                "pilihan": [
+                  {
+                    "id": "65-60-56",
+                    "label": "65, 60, 56"
+                  },
+                  {
+                    "id": "60-56-65",
+                    "label": "60, 56, 65"
+                  },
+                  {
+                    "id": "56-60-65",
+                    "label": "56, 60, 65"
+                  }
+                ],
+                "kunci": "56-60-65",
+                "petunjuk": "Puluhan 5 lebih kecil dari puluhan 6.",
+                "alasan": "56 paling kecil. 60 dan 65 sama-sama 6 puluhan, satuan 0 lebih kecil."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Urutan dari yang paling besar",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Urutan dari yang paling besar?",
+                "pilihan": [
+                  {
+                    "id": "77-79-86",
+                    "label": "77, 79, 86"
+                  },
+                  {
+                    "id": "86-79-77",
+                    "label": "86, 79, 77"
+                  },
+                  {
+                    "id": "79-86-77",
+                    "label": "79, 86, 77"
+                  }
+                ],
+                "kunci": "86-79-77",
+                "petunjuk": "Cari bilangan dengan puluhan paling banyak.",
+                "alasan": "86 paling besar. 79 dan 77 sama-sama 7 puluhan, satuan 9 lebih banyak."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Urutan dari yang paling besar?",
+                "pilihan": [
+                  {
+                    "id": "83-76-57",
+                    "label": "83, 76, 57"
+                  },
+                  {
+                    "id": "76-83-57",
+                    "label": "76, 83, 57"
+                  },
+                  {
+                    "id": "57-76-83",
+                    "label": "57, 76, 83"
+                  }
+                ],
+                "kunci": "83-76-57",
+                "petunjuk": "Bandingkan puluhannya dulu.",
+                "alasan": "83 paling besar, lalu 76, lalu 57."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Urutan dari yang paling besar?",
+                "pilihan": [
+                  {
+                    "id": "65-71-79",
+                    "label": "65, 71, 79"
+                  },
+                  {
+                    "id": "71-79-65",
+                    "label": "71, 79, 65"
+                  },
+                  {
+                    "id": "79-71-65",
+                    "label": "79, 71, 65"
+                  }
+                ],
+                "kunci": "79-71-65",
+                "petunjuk": "Puluhan 7 lebih besar dari puluhan 6.",
+                "alasan": "79 dan 71 sama 7 puluhan, satuan 9 lebih banyak. 65 paling kecil."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Teka-teki bilangan Kira",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Kira menambah 4 puluhan dan 3 satuan. Hasilnya 55. Bilangan Kira berapa?",
+                "pilihan": [
+                  {
+                    "id": "98",
+                    "label": "98"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "52",
+                    "label": "52"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "55 punya 5 puluhan dan 5 satuan. Kurangi 4 puluhan dan 3 satuan.",
+                "alasan": "1 puluhan dan 2 satuan = 12. Cek: 12 + 43 = 55."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Kira menambah 2 puluhan dan 1 satuan. Hasilnya 55. Bilangan Kira berapa?",
+                "pilihan": [
+                  {
+                    "id": "32",
+                    "label": "32"
+                  },
+                  {
+                    "id": "34",
+                    "label": "34"
+                  },
+                  {
+                    "id": "76",
+                    "label": "76"
+                  }
+                ],
+                "kunci": "34",
+                "petunjuk": "55 dikurangi 2 puluhan dan 1 satuan.",
+                "alasan": "3 puluhan dan 4 satuan = 34. Cek: 34 + 21 = 55."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Kira menambah 3 puluhan dan 2 satuan. Hasilnya 68. Bilangan Kira berapa?",
+                "pilihan": [
+                  {
+                    "id": "36",
+                    "label": "36"
+                  },
+                  {
+                    "id": "90",
+                    "label": "90"
+                  },
+                  {
+                    "id": "38",
+                    "label": "38"
+                  }
+                ],
+                "kunci": "36",
+                "petunjuk": "68 punya 6 puluhan dan 8 satuan.",
+                "alasan": "3 puluhan dan 6 satuan = 36. Cek: 36 + 32 = 68."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Benda yang banyak dihitung dengan mengelompokkan sepuluh-sepuluh.",
+    "Sepuluh puluhan adalah seratus, ditulis 100.",
+    "Angka kiri adalah puluhan, angka kanan adalah satuan.",
+    "Tebak banyak benda, lalu hitung untuk membuktikan.",
+    "Untuk membandingkan, lihat puluhannya dulu, baru satuannya."
+  ],
+  "ideGame": "Kartu bilangan 1 sampai 9 dan papan nilai tempat: anak dan Kak Tata masing-masing mengambil dua kartu, menyusunnya di papan, lalu menentukan bilangan siapa yang lebih besar (dari Ayo Mencoba BS hlm. 215)."
+}

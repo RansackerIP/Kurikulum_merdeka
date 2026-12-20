@@ -1,0 +1,1039 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-5-4",
+    "kelas": 5,
+    "mapel": "ipas",
+    "nomor": 4,
+    "judul": "Air Sumber Kehidupan",
+    "konsep": "arah aliran air (dari tinggi ke rendah, hulu ke hilir, bermuara ke laut), siklus air (transpirasi, evaporasi, kondensasi, presipitasi, infiltrasi) yang digerakkan panas matahari dan menjaga jumlah air di bumi tetap sama, aktivitas manusia yang memengaruhi siklus air, pencemaran air, syarat air bersih, cara penjernihan air sederhana, dan upaya menjaga ketersediaan air (hemat air, daerah resapan, reboisasi)",
+    "tujuan": [
+      "Peserta didik dapat menjelaskan kembali pemahaman mereka tentang siklus air.",
+      "Peserta didik dapat mengusulkan upaya menjaga ketersediaan air di lingkungan sekitarnya."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas V Edisi Revisi (2024) hlm. 20-21, 107-130; Buku Siswa IPAS SD/MI Kelas V Edisi Revisi (2024) hlm. 69-88.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 4.1 hlm. 113 (TP 5.6 dan 5.7). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "siklus air",
+      "arti": "Perputaran air terus-menerus dari bumi ke atmosfer dan kembali ke bumi."
+    },
+    {
+      "kata": "evaporasi",
+      "arti": "Penguapan air di permukaan bumi karena panas matahari."
+    },
+    {
+      "kata": "transpirasi",
+      "arti": "Penguapan air dari tumbuhan melalui stomata."
+    },
+    {
+      "kata": "kondensasi",
+      "arti": "Pengembunan uap air menjadi butir air yang membentuk awan."
+    },
+    {
+      "kata": "presipitasi",
+      "arti": "Jatuhnya air dari awan berupa hujan, es, atau salju."
+    },
+    {
+      "kata": "infiltrasi",
+      "arti": "Meresapnya air hujan ke dalam tanah."
+    },
+    {
+      "kata": "hulu",
+      "arti": "Bagian awal sungai di tempat tinggi."
+    },
+    {
+      "kata": "hilir",
+      "arti": "Bagian sungai di tempat rendah dekat muara."
+    },
+    {
+      "kata": "pencemaran air",
+      "arti": "Masuknya zat berbahaya ke dalam air sehingga kualitasnya turun."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "air-bisa-habis",
+      "anggapan": "Air di bumi akan habis karena terus dipakai.",
+      "pelurusan": "Jumlah air di bumi selalu sama karena siklus air. Yang berkurang adalah air bersih yang bisa dipakai."
+    },
+    {
+      "id": "air-diam",
+      "anggapan": "Air di danau dan sungai diam di tempatnya.",
+      "pelurusan": "Air terus bergerak: mengalir dari tinggi ke rendah, menguap, dan turun lagi sebagai hujan."
+    },
+    {
+      "id": "jernih-pasti-aman",
+      "anggapan": "Air yang terlihat jernih pasti aman diminum.",
+      "pelurusan": "Air bersih juga harus bebas zat berbahaya dan kuman yang tidak terlihat mata."
+    },
+    {
+      "id": "hujan-dari-langit",
+      "anggapan": "Air hujan datang begitu saja dari langit.",
+      "pelurusan": "Air hujan berasal dari uap air yang mengembun menjadi awan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "air-di-bumi",
+      "judul": "Air ada di mana-mana",
+      "penjelasan": [
+        "Lebih dari 71% bumi tersusun oleh air.",
+        "Air ada di laut, sungai, danau, bendungan, dan di dalam tanah.",
+        "Hampir 70% tubuh kita juga terdiri atas air.",
+        "Air adalah kebutuhan dasar manusia.",
+        "Air dipakai untuk minum, sumber energi, menjaga ekosistem, dan transportasi.",
+        "Tanpa air, tanah menjadi kering dan retak, tumbuhan pun layu."
+      ],
+      "contoh": [
+        "Air Terjun Tanggedu di Sumba Timur dipakai untuk mata air dan irigasi sawah."
+      ],
+      "ideInteraksi": "Anak menyeret tetes air ke bagian bumi di layar (laut, sungai, danau, tubuh manusia). Tiap tempat yang terisi menampilkan manfaat air di sana.",
+      "gambar": [
+        "Bumi dari luar angkasa yang sebagian besar biru; di sampingnya tanah kering retak dengan tanaman layu."
+      ]
+    },
+    {
+      "id": "arah-aliran-air",
+      "judul": "Air mengalir dari tinggi ke rendah",
+      "penjelasan": [
+        "Air mengalir dari tempat tinggi ke tempat rendah.",
+        "Air hujan sebagian meresap ke dalam tanah.",
+        "Sebagian lagi terkumpul di danau atau bendungan.",
+        "Sisanya mengalir ke selokan, lalu ke sungai, dan bermuara ke laut.",
+        "Sungai mengalir dari hulu ke hilir.",
+        "Hulu berada di tempat tinggi, seperti bukit atau pegunungan.",
+        "Hilir berada di tempat rendah, dekat muara sungai."
+      ],
+      "contoh": [
+        "Air dari tempat wudu mengalir ke parit, lalu ke sungai.",
+        "Warga memakai air di bagian hulu sebagai mata air karena kualitasnya lebih terjaga."
+      ],
+      "ideInteraksi": "Anak menuang air di puncak gunung pada peta timbul. Air mengalir mengikuti lereng ke sungai, lalu anak mengetuk label hulu, hilir, dan muara di sepanjang jalannya.",
+      "gambar": [
+        "Penampang sungai dari pegunungan (hulu) berkelok ke dataran rendah (hilir) dan bermuara ke laut."
+      ]
+    },
+    {
+      "id": "tahapan-siklus-air",
+      "judul": "Tahapan siklus air",
+      "penjelasan": [
+        "Siklus air adalah perputaran air terus-menerus dari bumi ke atmosfer lalu kembali ke bumi.",
+        "Siklus air membutuhkan panas matahari.",
+        "Evaporasi adalah penguapan air di permukaan bumi karena panas matahari.",
+        "Transpirasi adalah penguapan air dari tumbuhan melalui stomata di daun.",
+        "Kondensasi adalah uap air yang mendingin menjadi butir air lalu membentuk awan.",
+        "Presipitasi adalah jatuhnya air dari awan berupa hujan, es, atau salju.",
+        "Infiltrasi adalah meresapnya air hujan ke dalam tanah."
+      ],
+      "contoh": [
+        "Pakaian basah yang dijemur menjadi kering karena airnya menguap.",
+        "Air yang meresap ke tanah bisa muncul lagi sebagai mata air."
+      ],
+      "ideInteraksi": "Anak menyalakan matahari, lalu mengetuk tiap tahap secara berurutan: uap naik dari laut dan daun, awan terbentuk, hujan turun, air meresap dan mengalir kembali ke laut.",
+      "gambar": [
+        "Gambar siklus air: matahari, laut, pohon, awan, hujan, gunung, air tanah, dan sungai dengan panah melingkar."
+      ]
+    },
+    {
+      "id": "jumlah-air-tetap",
+      "judul": "Jumlah air di bumi selalu sama",
+      "penjelasan": [
+        "Karena siklus air, air di bumi tidak pernah berkurang.",
+        "Air hanya berpindah tempat dan berubah wujud.",
+        "Air bisa berwujud cair, padat seperti es di kutub, dan gas seperti uap air.",
+        "Saat air laut menguap, garamnya tidak ikut menguap.",
+        "Itulah sebabnya air hujan dan air di darat terasa tawar.",
+        "Sebagian besar air bumi adalah air asin, hanya sedikit yang tawar."
+      ],
+      "contoh": [
+        "Pada percobaan hujan di dalam gelas, uap air mengembun di bawah piring es, lalu menetes kembali ke gelas."
+      ],
+      "ideInteraksi": "Anak menjalankan percobaan \"hujan di dalam gelas\" di layar dan membandingkan tanda tinggi air sebelum dan sesudah.",
+      "gambar": [
+        "Gelas kaca berisi air biru hangat dengan piring berisi es batu di atasnya; tetes air menempel di bawah piring."
+      ]
+    },
+    {
+      "id": "manusia-dan-siklus-air",
+      "judul": "Aktivitas manusia dan siklus air",
+      "penjelasan": [
+        "Siklus air menjaga ketersediaan air bersih, kelembapan, dan keseimbangan ekosistem.",
+        "Aktivitas manusia dapat memengaruhi siklus air.",
+        "Pencemaran air adalah masuknya zat berbahaya ke dalam air.",
+        "Penyebabnya limbah rumah tangga, limbah pabrik, dan pestisida.",
+        "Pengambilan air tanah terus-menerus juga mengurangi air bersih.",
+        "Pencemaran laut merusak terumbu karang dan membunuh hewan laut.",
+        "Daerah resapan air membantu air hujan meresap ke dalam tanah."
+      ],
+      "contoh": [
+        "Sekitar 80% pencemaran laut berasal dari daratan.",
+        "Halaman dengan tanah dan tanaman menyerap air hujan lebih baik daripada halaman yang semuanya disemen."
+      ],
+      "ideInteraksi": "Anak memilah kartu aktivitas (menanam pohon, membuang limbah ke sungai, membuat lubang resapan, menyemen seluruh halaman) ke kotak \"membantu siklus air\" atau \"mengganggu siklus air\".",
+      "gambar": [
+        "Sungai tercemar limbah pabrik dan rumah tangga di sebelah sungai jernih dengan pepohonan."
+      ]
+    },
+    {
+      "id": "syarat-air-bersih",
+      "judul": "Syarat air bersih",
+      "penjelasan": [
+        "Banyak sekali air bersih yang dibutuhkan penduduk Indonesia setiap hari.",
+        "Masih banyak rumah tangga yang belum mendapat air minum dengan baik.",
+        "Air yang aman dipakai harus tidak berbau, tidak berwarna, dan tidak berasa.",
+        "Air bersih juga tidak keruh dan tidak ada endapan.",
+        "Air bersih tidak mengandung logam dan zat kimia berbahaya.",
+        "Air bersih bebas dari kuman yang membahayakan kesehatan.",
+        "Sumber air bersih bisa dari PDAM, air tanah, air sungai, atau membeli."
+      ],
+      "contoh": [
+        "Air tanah di kampung Bu Mira meninggalkan endapan dan noda pada pakaian."
+      ],
+      "ideInteraksi": "Anak memeriksa empat gelas air di layar: mencium, melihat warna, dan melihat endapan. Gelas yang lolos semua syarat diberi tanda air bersih.",
+      "gambar": [
+        "Empat gelas air: jernih, keruh kecokelatan, kekuningan, dan berendapan."
+      ]
+    },
+    {
+      "id": "menjaga-air-bersih",
+      "judul": "Menjernihkan dan menghemat air",
+      "penjelasan": [
+        "Manusia mencari cara memenuhi kebutuhan air bersih.",
+        "Cara paling sederhana adalah mengikat kain di keran untuk menyaring pasir.",
+        "Saringan sederhana bisa dibuat dari kerikil, serabut kelapa, arang, ijuk, dan spons.",
+        "Ada juga yang memakai tawas dan kaporit untuk menjernihkan air.",
+        "Kita perlu menghemat air setiap hari.",
+        "Membuat daerah resapan dan menanam pohon kembali menjaga ketersediaan air.",
+        "Asap kendaraan dan pabrik dapat menyebabkan hujan asam yang merusak tanaman dan bangunan."
+      ],
+      "contoh": [
+        "Pak Anwar memakai 10 gayung untuk mandi dan kini mencuci pakaian tiga hari sekali.",
+        "Keluarga Ian bergiliran mendapat air dari mata air selama 3 jam."
+      ],
+      "ideInteraksi": "Anak menyusun lapisan saringan air di botol bekas, lalu menuang air keruh dan melihat air yang keluar menjadi lebih jernih.",
+      "gambar": [
+        "Botol saringan air berlapis: kerikil, serabut kelapa, arang, ijuk, dan spons."
+      ]
+    }
+  ],
+  "ideGame": "Petualangan Setetes Air: anak menjadi setetes air yang menguap dari laut, menjadi awan, turun sebagai hujan, meresap atau mengalir di sungai, lalu kembali ke laut. Di setiap tahap anak memilih nama prosesnya (dari gambar siklus air BS hlm. 76 dan percobaan hujan di dalam gelas).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung pemakaian air keluarga sehari dengan gayung, lalu memilih satu cara menghemat air.",
+      "belum-konsisten": "Jemur pakaian basah bersama, lalu tanyakan ke mana airnya pergi. Hubungkan dengan evaporasi dan awan.",
+      "perlu-didampingi": "Lakukan percobaan hujan di dalam gelas di rumah dengan air hangat dan es batu. Sebutkan tahapnya pelan-pelan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: air di bumi dan arah aliran air (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Arah aliran air",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Air selalu mengalir dari tempat ...",
+                "pilihan": [
+                  {
+                    "id": "rendah-ke-tempat-tinggi",
+                    "label": "Rendah ke tempat tinggi"
+                  },
+                  {
+                    "id": "laut-ke-gunung",
+                    "label": "Laut ke gunung"
+                  },
+                  {
+                    "id": "datar-ke-tempat-tinggi",
+                    "label": "Datar ke tempat tinggi"
+                  },
+                  {
+                    "id": "tinggi-ke-tempat-rendah",
+                    "label": "Tinggi ke tempat rendah"
+                  }
+                ],
+                "kunci": "tinggi-ke-tempat-rendah",
+                "petunjuk": "Bayangkan air yang dituang di atas papan miring.",
+                "alasan": "Air mengalir dari tempat tinggi ke tempat rendah."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Air sungai biasanya bermuara ke mana?",
+                "pilihan": [
+                  {
+                    "id": "puncak-gunung",
+                    "label": "Puncak gunung"
+                  },
+                  {
+                    "id": "awan",
+                    "label": "Awan"
+                  },
+                  {
+                    "id": "hulu-sungai",
+                    "label": "Hulu sungai"
+                  },
+                  {
+                    "id": "laut",
+                    "label": "Laut"
+                  }
+                ],
+                "kunci": "laut",
+                "petunjuk": "Muara adalah tempat akhir aliran sungai.",
+                "alasan": "Sungai biasanya bermuara ke laut, danau, atau sungai yang lebih besar."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Air bekas wudu masuk ke parit. Ke mana air itu mengalir lebih jauh?",
+                "pilihan": [
+                  {
+                    "id": "kembali-ke-keran",
+                    "label": "Kembali ke keran"
+                  },
+                  {
+                    "id": "ke-sungai",
+                    "label": "Ke sungai"
+                  },
+                  {
+                    "id": "ke-puncak-bukit",
+                    "label": "Ke puncak bukit"
+                  },
+                  {
+                    "id": "ke-awan-langsung",
+                    "label": "Ke awan langsung"
+                  }
+                ],
+                "kunci": "ke-sungai",
+                "petunjuk": "Ikuti arah aliran dari selokan.",
+                "alasan": "Air dari selokan atau parit mengalir ke sungai lalu bermuara ke laut."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Hulu dan hilir",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian sungai dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hulu",
+                    "kanan": "titik awal di tempat tinggi"
+                  },
+                  {
+                    "kiri": "Hilir",
+                    "kanan": "tempat rendah dekat muara"
+                  },
+                  {
+                    "kiri": "Muara",
+                    "kanan": "tempat sungai bertemu laut"
+                  }
+                ],
+                "petunjuk": "Hulu di atas, hilir di bawah, muara di ujung.",
+                "alasan": "Hulu adalah titik awal di bukit atau gunung, hilir di tempat rendah, muara tempat sungai berakhir."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tempat dengan keadaan airnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hulu sungai",
+                    "kanan": "dipakai sebagai mata air"
+                  },
+                  {
+                    "kiri": "Danau atau bendungan",
+                    "kanan": "tempat air hujan terkumpul"
+                  },
+                  {
+                    "kiri": "Tanah",
+                    "kanan": "tempat air hujan meresap"
+                  }
+                ],
+                "petunjuk": "Baca lagi bacaan Arah Aliran Air.",
+                "alasan": "Air di hulu lebih terjaga kualitasnya, air hujan terkumpul di danau atau bendungan, dan sebagian meresap ke tanah."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Air bagi kehidupan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa kira-kira bagian bumi yang tersusun oleh air?",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari-71",
+                    "label": "Lebih dari 71%"
+                  },
+                  {
+                    "id": "sekitar-10",
+                    "label": "Sekitar 10%"
+                  },
+                  {
+                    "id": "sekitar-25",
+                    "label": "Sekitar 25%"
+                  },
+                  {
+                    "id": "tepat-50",
+                    "label": "Tepat 50%"
+                  }
+                ],
+                "kunci": "lebih-dari-71",
+                "petunjuk": "Lihat bumi dari luar angkasa. Warna apa yang paling banyak?",
+                "alasan": "Lebih dari 71% bumi tersusun oleh air."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Tanah di gambar kering dan retak, tanamannya layu. Apa sebabnya?",
+                "pilihan": [
+                  {
+                    "id": "terlalu-banyak-air",
+                    "label": "Terlalu banyak air"
+                  },
+                  {
+                    "id": "terlalu-banyak-tanaman",
+                    "label": "Terlalu banyak tanaman"
+                  },
+                  {
+                    "id": "kekurangan-air",
+                    "label": "Kekurangan air"
+                  },
+                  {
+                    "id": "terlalu-dingin",
+                    "label": "Terlalu dingin"
+                  }
+                ],
+                "kunci": "kekurangan-air",
+                "petunjuk": "Tumbuhan dan tanah butuh sesuatu agar tetap lembap.",
+                "alasan": "Tanpa air, tanah menjadi kering dan retak, tumbuhan pun layu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: tahapan siklus air, jumlah air, dan aktivitas manusia (TP 1-2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Nama tahapan siklus air",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Penguapan air di permukaan bumi karena panas matahari disebut ...",
+                "pilihan": [
+                  {
+                    "id": "kondensasi",
+                    "label": "Kondensasi"
+                  },
+                  {
+                    "id": "presipitasi",
+                    "label": "Presipitasi"
+                  },
+                  {
+                    "id": "evaporasi",
+                    "label": "Evaporasi"
+                  },
+                  {
+                    "id": "infiltrasi",
+                    "label": "Infiltrasi"
+                  }
+                ],
+                "kunci": "evaporasi",
+                "petunjuk": "Contohnya pakaian basah yang menjadi kering.",
+                "alasan": "Evaporasi adalah penguapan air di permukaan bumi oleh panas matahari."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Penguapan air dari daun tumbuhan melalui stomata disebut ...",
+                "pilihan": [
+                  {
+                    "id": "evaporasi",
+                    "label": "Evaporasi"
+                  },
+                  {
+                    "id": "presipitasi",
+                    "label": "Presipitasi"
+                  },
+                  {
+                    "id": "infiltrasi",
+                    "label": "Infiltrasi"
+                  },
+                  {
+                    "id": "transpirasi",
+                    "label": "Transpirasi"
+                  }
+                ],
+                "kunci": "transpirasi",
+                "petunjuk": "Tahap ini terjadi pada tumbuhan.",
+                "alasan": "Transpirasi adalah pelepasan uap air dari tumbuhan melalui stomata."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Uap air mendingin menjadi butir air lalu membentuk awan. Ini disebut ...",
+                "pilihan": [
+                  {
+                    "id": "evaporasi",
+                    "label": "Evaporasi"
+                  },
+                  {
+                    "id": "kondensasi",
+                    "label": "Kondensasi"
+                  },
+                  {
+                    "id": "infiltrasi",
+                    "label": "Infiltrasi"
+                  },
+                  {
+                    "id": "transpirasi",
+                    "label": "Transpirasi"
+                  }
+                ],
+                "kunci": "kondensasi",
+                "petunjuk": "Nama lainnya pengembunan.",
+                "alasan": "Kondensasi atau pengembunan mengubah uap air menjadi butir air yang membentuk awan."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Air hujan meresap ke dalam tanah dan diserap akar. Ini disebut ...",
+                "pilihan": [
+                  {
+                    "id": "presipitasi",
+                    "label": "Presipitasi"
+                  },
+                  {
+                    "id": "kondensasi",
+                    "label": "Kondensasi"
+                  },
+                  {
+                    "id": "infiltrasi",
+                    "label": "Infiltrasi"
+                  },
+                  {
+                    "id": "evaporasi",
+                    "label": "Evaporasi"
+                  }
+                ],
+                "kunci": "infiltrasi",
+                "petunjuk": "Nama lainnya penyerapan.",
+                "alasan": "Infiltrasi adalah penyerapan air hujan oleh tanah dan akar tumbuhan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Urutan siklus air",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan perjalanan air dari laut sampai kembali ke tanah.",
+                "butir": [
+                  "Air laut menguap karena panas matahari",
+                  "Uap air mendingin dan membentuk awan",
+                  "Awan makin berat lalu turun hujan",
+                  "Air hujan meresap ke dalam tanah"
+                ],
+                "petunjuk": "Mulai dari evaporasi, berakhir di infiltrasi.",
+                "alasan": "Evaporasi, kondensasi, presipitasi, lalu infiltrasi."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan istilah siklus air sesuai perjalanan air.",
+                "butir": [
+                  "Evaporasi",
+                  "Kondensasi",
+                  "Presipitasi",
+                  "Infiltrasi"
+                ],
+                "petunjuk": "Menguap, mengembun, turun, meresap.",
+                "alasan": "Air menguap (evaporasi), mengembun (kondensasi), jatuh (presipitasi), lalu meresap (infiltrasi)."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Jumlah air di bumi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apakah air di bumi akan habis?",
+                "pilihan": [
+                  {
+                    "id": "ya-karena-terus-dipakai-manusia",
+                    "label": "Ya, karena terus dipakai manusia"
+                  },
+                  {
+                    "id": "tidak-karena-terus-berputar-dalam-siklus",
+                    "label": "Tidak, karena terus berputar dalam siklus air"
+                  },
+                  {
+                    "id": "ya-karena-menguap-ke-luar-angkasa",
+                    "label": "Ya, karena menguap ke luar angkasa"
+                  },
+                  {
+                    "id": "tidak-karena-air-tidak-pernah-bergerak",
+                    "label": "Tidak, karena air tidak pernah bergerak"
+                  }
+                ],
+                "kunci": "tidak-karena-terus-berputar-dalam-siklus",
+                "petunjuk": "Ingat percobaan hujan di dalam gelas.",
+                "alasan": "Siklus air membuat jumlah air di bumi selalu sama; air hanya berpindah dan berubah wujud."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Pada percobaan hujan di dalam gelas, bagaimana volume air setelah percobaan?",
+                "pilihan": [
+                  {
+                    "id": "hampir-sama-karena-uap-menetes-kembali",
+                    "label": "Hampir sama, karena uap menetes kembali"
+                  },
+                  {
+                    "id": "hilang-semuanya",
+                    "label": "Hilang semuanya"
+                  },
+                  {
+                    "id": "bertambah-dua-kali-lipat",
+                    "label": "Bertambah dua kali lipat"
+                  },
+                  {
+                    "id": "berubah-menjadi-es",
+                    "label": "Berubah menjadi es"
+                  }
+                ],
+                "kunci": "hampir-sama-karena-uap-menetes-kembali",
+                "petunjuk": "Uap air menempel di bawah piring es lalu menetes.",
+                "alasan": "Uap air mengembun lalu menetes kembali, sehingga jumlah air tetap hampir sama."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Kenapa air di darat tawar padahal berasal dari laut yang asin?",
+                "pilihan": [
+                  {
+                    "id": "garam-dimakan-ikan",
+                    "label": "Garam dimakan ikan"
+                  },
+                  {
+                    "id": "garam-tidak-ikut-menguap",
+                    "label": "Garam tidak ikut menguap"
+                  },
+                  {
+                    "id": "awan-membuang-garam",
+                    "label": "Awan membuang garam"
+                  },
+                  {
+                    "id": "air-laut-tidak-pernah-menguap",
+                    "label": "Air laut tidak pernah menguap"
+                  }
+                ],
+                "kunci": "garam-tidak-ikut-menguap",
+                "petunjuk": "Saat air laut menguap, apa yang tertinggal?",
+                "alasan": "Saat evaporasi, hanya air murni yang menguap; garamnya tertinggal di laut."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Aktivitas manusia",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa makin banyak daerah kekurangan air bersih?",
+                "pilihan": [
+                  {
+                    "id": "air-di-bumi-sudah-habis",
+                    "label": "Air di bumi sudah habis"
+                  },
+                  {
+                    "id": "air-tercemar-dan-air-tanah-diambil-terus",
+                    "label": "Air tercemar dan air tanah diambil terus-menerus"
+                  },
+                  {
+                    "id": "hujan-tidak-pernah-turun-lagi",
+                    "label": "Hujan tidak pernah turun lagi"
+                  },
+                  {
+                    "id": "laut-makin-kecil",
+                    "label": "Laut makin kecil"
+                  }
+                ],
+                "kunci": "air-tercemar-dan-air-tanah-diambil-terus",
+                "petunjuk": "Jumlah air tetap, tetapi kualitasnya bisa turun.",
+                "alasan": "Pencemaran dan pengambilan air tanah terus-menerus membuat air bersih yang bisa dipakai berkurang."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Banjir bandang di Palopo terjadi berulang kali. Apa yang mungkin menjadi penyebabnya?",
+                "pilihan": [
+                  {
+                    "id": "terlalu-banyak-pohon",
+                    "label": "Terlalu banyak pohon"
+                  },
+                  {
+                    "id": "hutan-ditebang-dan-daerah-resapan-berkur",
+                    "label": "Hutan ditebang dan daerah resapan berkurang"
+                  },
+                  {
+                    "id": "sungai-terlalu-dalam",
+                    "label": "Sungai terlalu dalam"
+                  },
+                  {
+                    "id": "tanah-terlalu-banyak-menyerap-air",
+                    "label": "Tanah terlalu banyak menyerap air"
+                  }
+                ],
+                "kunci": "hutan-ditebang-dan-daerah-resapan-berkur",
+                "petunjuk": "Banjir itu membawa batang kayu besar.",
+                "alasan": "Curah hujan tinggi, penebangan hutan, dan hilangnya daerah resapan membuat air tidak meresap dan sungai meluap."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Apakah banjir bandang mengubah jumlah air di bumi?",
+                "pilihan": [
+                  {
+                    "id": "ya-jumlah-air-bertambah",
+                    "label": "Ya, jumlah air bertambah"
+                  },
+                  {
+                    "id": "ya-jumlah-air-berkurang",
+                    "label": "Ya, jumlah air berkurang"
+                  },
+                  {
+                    "id": "tidak-airnya-hanya-berpindah-tempat",
+                    "label": "Tidak, airnya hanya berpindah tempat"
+                  },
+                  {
+                    "id": "ya-air-berubah-menjadi-tanah",
+                    "label": "Ya, air berubah menjadi tanah"
+                  }
+                ],
+                "kunci": "tidak-airnya-hanya-berpindah-tempat",
+                "petunjuk": "Ingat bahwa siklus air menjaga jumlah air.",
+                "alasan": "Banjir tidak mengubah jumlah air di bumi; airnya hanya berpindah tempat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: air bersih dan upaya menjaga ketersediaannya (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Syarat air bersih",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana ciri air yang aman dipakai?",
+                "pilihan": [
+                  {
+                    "id": "berwarna-kuning-dan-berbau",
+                    "label": "Berwarna kuning dan berbau"
+                  },
+                  {
+                    "id": "keruh-dan-berendapan",
+                    "label": "Keruh dan berendapan"
+                  },
+                  {
+                    "id": "berasa-asin-dan-pahit",
+                    "label": "Berasa asin dan pahit"
+                  },
+                  {
+                    "id": "tidak-berbau-tidak-berwarna-tidak-berasa",
+                    "label": "Tidak berbau, tidak berwarna, tidak berasa"
+                  }
+                ],
+                "kunci": "tidak-berbau-tidak-berwarna-tidak-berasa",
+                "petunjuk": "Air bersih tampak jernih dan tidak tercium apa-apa.",
+                "alasan": "Air aman dipakai bila tidak berbau, tidak berwarna, tidak berasa, dan tidak keruh."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Air tanah di kampung Bu Mira meninggalkan endapan dan noda. Syarat apa yang belum terpenuhi?",
+                "pilihan": [
+                  {
+                    "id": "tidak-ada-endapan",
+                    "label": "Tidak ada endapan"
+                  },
+                  {
+                    "id": "tidak-berasa",
+                    "label": "Tidak berasa"
+                  },
+                  {
+                    "id": "bebas-dari-kuman",
+                    "label": "Bebas dari kuman"
+                  },
+                  {
+                    "id": "tidak-berbau",
+                    "label": "Tidak berbau"
+                  }
+                ],
+                "kunci": "tidak-ada-endapan",
+                "petunjuk": "Masalahnya ada pada sisa yang mengendap.",
+                "alasan": "Air bersih harus tidak keruh dan tidak ada endapan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menjernihkan air",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Cara paling sederhana menyaring pasir dari air keran adalah ...",
+                "pilihan": [
+                  {
+                    "id": "menambah-pewarna",
+                    "label": "Menambah pewarna"
+                  },
+                  {
+                    "id": "mengikat-kain-di-keran",
+                    "label": "Mengikat kain di keran"
+                  },
+                  {
+                    "id": "merebus-dengan-garam",
+                    "label": "Merebus dengan garam"
+                  },
+                  {
+                    "id": "mendiamkan-di-bawah-matahari",
+                    "label": "Mendiamkan di bawah matahari"
+                  }
+                ],
+                "kunci": "mengikat-kain-di-keran",
+                "petunjuk": "Bacaan menyebut cara ini paling sederhana.",
+                "alasan": "Kain di keran menyaring pasir atau tanah yang terbawa air."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Bahan apa yang dipakai pada saringan air sederhana?",
+                "pilihan": [
+                  {
+                    "id": "plastik-kaca-besi-kertas",
+                    "label": "Plastik, kaca, besi, kertas"
+                  },
+                  {
+                    "id": "gula-garam-minyak-cuka",
+                    "label": "Gula, garam, minyak, cuka"
+                  },
+                  {
+                    "id": "pasir-pantai-cat-lem-tinta",
+                    "label": "Pasir pantai, cat, lem, tinta"
+                  },
+                  {
+                    "id": "kerikil-serabut-kelapa-arang-ijuk",
+                    "label": "Kerikil, serabut kelapa, arang, ijuk"
+                  }
+                ],
+                "kunci": "kerikil-serabut-kelapa-arang-ijuk",
+                "petunjuk": "Lihat gambar botol saringan berlapis.",
+                "alasan": "Saringan sederhana dibuat dari lapisan kerikil, serabut kelapa, arang, ijuk, dan spons."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Bahan kimia yang dipakai untuk menjernihkan air dan menghilangkan bau adalah ...",
+                "pilihan": [
+                  {
+                    "id": "tawas-dan-kaporit",
+                    "label": "Tawas dan kaporit"
+                  },
+                  {
+                    "id": "gula-dan-garam",
+                    "label": "Gula dan garam"
+                  },
+                  {
+                    "id": "sabun-dan-sampo",
+                    "label": "Sabun dan sampo"
+                  },
+                  {
+                    "id": "pewarna-dan-cuka",
+                    "label": "Pewarna dan cuka"
+                  }
+                ],
+                "kunci": "tawas-dan-kaporit",
+                "petunjuk": "Dua bahan ini sering dipakai di pengolahan air.",
+                "alasan": "Tawas dan kaporit dapat menjernihkan air dan menghilangkan bau."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Upaya menjaga air",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana cara menghemat air di rumah?",
+                "pilihan": [
+                  {
+                    "id": "membiarkan-keran-terbuka",
+                    "label": "Membiarkan keran terbuka"
+                  },
+                  {
+                    "id": "mencuci-pakaian-sekaligus-tiga-hari-seka",
+                    "label": "Mencuci pakaian sekaligus tiga hari sekali"
+                  },
+                  {
+                    "id": "mandi-dengan-banyak-gayung-berlebih",
+                    "label": "Mandi dengan banyak gayung berlebih"
+                  },
+                  {
+                    "id": "menyiram-jalan-setiap-jam",
+                    "label": "Menyiram jalan setiap jam"
+                  }
+                ],
+                "kunci": "mencuci-pakaian-sekaligus-tiga-hari-seka",
+                "petunjuk": "Contohnya ada di tabel wawancara Pak Anwar.",
+                "alasan": "Mencuci pakaian sekaligus mengurangi pemakaian air."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana upaya yang membantu air hujan meresap ke tanah?",
+                "pilihan": [
+                  {
+                    "id": "menyemen-seluruh-halaman",
+                    "label": "Menyemen seluruh halaman"
+                  },
+                  {
+                    "id": "menebang-pohon-di-bukit",
+                    "label": "Menebang pohon di bukit"
+                  },
+                  {
+                    "id": "membuang-sampah-ke-selokan",
+                    "label": "Membuang sampah ke selokan"
+                  },
+                  {
+                    "id": "membuat-daerah-resapan-air",
+                    "label": "Membuat daerah resapan air"
+                  }
+                ],
+                "kunci": "membuat-daerah-resapan-air",
+                "petunjuk": "Air butuh tanah terbuka untuk meresap.",
+                "alasan": "Daerah resapan air membantu air hujan meresap dan menjaga ketersediaan air tanah."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Keluarga Ian sering kehabisan stok air sebelum gilirannya tiba. Solusi apa yang masuk akal?",
+                "pilihan": [
+                  {
+                    "id": "membuang-sisa-air-setiap-hari",
+                    "label": "Membuang sisa air setiap hari"
+                  },
+                  {
+                    "id": "membuka-keran-terus-menerus",
+                    "label": "Membuka keran terus-menerus"
+                  },
+                  {
+                    "id": "mencemari-mata-air",
+                    "label": "Mencemari mata air"
+                  },
+                  {
+                    "id": "menampung-air-dan-menghemat-pemakaiannya",
+                    "label": "Menampung air dan menghemat pemakaiannya"
+                  }
+                ],
+                "kunci": "menampung-air-dan-menghemat-pemakaiannya",
+                "petunjuk": "Pikirkan cara agar air yang ada cukup sampai giliran berikutnya.",
+                "alasan": "Menampung air dan memakainya dengan hemat membantu stok cukup sampai giliran berikutnya."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Dampak pencemaran",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sumber masalah dengan dampaknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Limbah pabrik ke sungai",
+                    "kanan": "air sungai tercemar"
+                  },
+                  {
+                    "kiri": "Asap kendaraan dan pabrik",
+                    "kanan": "hujan asam"
+                  },
+                  {
+                    "kiri": "Sampah dari daratan",
+                    "kanan": "terumbu karang rusak"
+                  },
+                  {
+                    "kiri": "Hutan ditebang besar-besaran",
+                    "kanan": "banjir bandang"
+                  }
+                ],
+                "petunjuk": "Hubungkan sebab dengan akibat yang dijelaskan di bab ini.",
+                "alasan": "Limbah mencemari sungai, asap menyebabkan hujan asam, sampah merusak laut, penebangan hutan memicu banjir."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan solusi dengan masalah air yang diatasinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Saringan kerikil dan ijuk",
+                    "kanan": "air keruh"
+                  },
+                  {
+                    "kiri": "Reboisasi",
+                    "kanan": "hutan gundul"
+                  },
+                  {
+                    "kiri": "Mengolah limbah",
+                    "kanan": "sungai tercemar"
+                  },
+                  {
+                    "kiri": "Menghemat air",
+                    "kanan": "stok air cepat habis"
+                  }
+                ],
+                "petunjuk": "Cari solusi yang paling cocok untuk tiap masalah.",
+                "alasan": "Kata kunci solusi buku: menghemat air, daerah resapan, pengolahan limbah, reboisasi, dan penjernihan air."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Air mengalir dari tempat tinggi ke tempat rendah, dari hulu ke hilir, lalu bermuara ke laut.",
+    "Siklus air melalui evaporasi, transpirasi, kondensasi, presipitasi, dan infiltrasi dengan bantuan panas matahari.",
+    "Karena siklus air, jumlah air di bumi selalu sama, tetapi air bersih bisa berkurang.",
+    "Air bersih tidak berbau, tidak berwarna, tidak berasa, dan bebas zat berbahaya.",
+    "Kita menjaga air dengan menghemat, membuat daerah resapan, menanam pohon, dan tidak mencemari air."
+  ]
+}

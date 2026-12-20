@@ -1,0 +1,1316 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kka-5-1",
+    "kelas": 5,
+    "mapel": "kka",
+    "nomor": 1,
+    "judul": "Berpikir Komputasional: Menemukan Solusi",
+    "konsep": "memahami masalah sehari-hari dan penyebab utamanya, empat langkah berpikir komputasional (dekomposisi, pengenalan pola, abstraksi, algoritma), serta menulis instruksi logis dan terstruktur dalam bentuk pseudocode",
+    "tujuan": [
+      "Menerapkan pemecahan masalah dalam kehidupan sehari-hari.",
+      "Memahami konsep berpikir komputasional.",
+      "Menuliskan urutan instruksi secara logis."
+    ],
+    "sumber": "Panduan Guru Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 21-72; Buku Siswa Koding dan Kecerdasan Artifisial SD/MI Kelas V (2025) hlm. 1-52.",
+    "catatan": "Status review-guru. Tujuan persis Tabel 1.1 Buku Guru hlm. 22. Pembagian bagian materi dan sebagian besar varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "berpikir komputasional",
+      "arti": "Cara berpikir teratur, logis, dan sistematis untuk memecahkan masalah."
+    },
+    {
+      "kata": "masalah",
+      "arti": "Keadaan yang tidak sesuai atau membuat kita tidak nyaman."
+    },
+    {
+      "kata": "penyebab utama",
+      "arti": "Alasan paling dasar mengapa sebuah masalah terjadi."
+    },
+    {
+      "kata": "dekomposisi",
+      "arti": "Memecah masalah besar menjadi bagian-bagian kecil."
+    },
+    {
+      "kata": "pola",
+      "arti": "Sesuatu yang berulang atau memiliki kesamaan."
+    },
+    {
+      "kata": "abstraksi",
+      "arti": "Fokus pada hal penting dan mengabaikan yang tidak perlu."
+    },
+    {
+      "kata": "algoritma",
+      "arti": "Urutan langkah untuk menyelesaikan suatu masalah."
+    },
+    {
+      "kata": "pseudocode",
+      "arti": "Cara menulis instruksi berurutan dengan bahasa sehari-hari, dimulai Mulai dan diakhiri Selesai."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "langsung-solusi",
+      "anggapan": "Langsung mencari solusi sebelum tahu penyebab masalahnya.",
+      "pelurusan": "Cari dulu penyebab utamanya. Tanyakan \"mengapa\" berulang kali."
+    },
+    {
+      "id": "komputasional-robot",
+      "anggapan": "Berpikir komputasional berarti berpikir seperti robot atau harus memakai komputer.",
+      "pelurusan": "Berpikir komputasional adalah cara memecahkan masalah dengan langkah logis dan sistematis. Semua orang bisa memakainya."
+    },
+    {
+      "id": "pola-sekali",
+      "anggapan": "Pola dianggap sesuatu yang terjadi sekali saja.",
+      "pelurusan": "Pola adalah hal yang berulang. Karena berulang, kita bisa menebak yang berikutnya."
+    },
+    {
+      "id": "urutan-acak",
+      "anggapan": "Urutan langkah boleh acak asal semua langkah ada.",
+      "pelurusan": "Urutan menentukan hasil. Kabel harus dicolokkan dulu sebelum tombol power ditekan."
+    },
+    {
+      "id": "instruksi-pendek",
+      "anggapan": "Instruksi singkat seperti \"buat jus jeruk\" sudah cukup jelas.",
+      "pelurusan": "Tulis langkah satu per satu dengan kata kerja aktif supaya tidak ada yang terlewat."
+    }
+  ],
+  "materi": [
+    {
+      "id": "memahami-masalah",
+      "judul": "Apa itu masalah?",
+      "penjelasan": [
+        "Arif sudah siap belajar, tetapi bukunya tertinggal di rumah.",
+        "Keadaan yang tidak sesuai atau membuat tidak nyaman disebut masalah.",
+        "Memahami masalah adalah langkah pertama untuk menemukan solusi.",
+        "Mainan Arif rusak. Arif mencari bagian mana yang rusak.",
+        "Ternyata ada baut yang belum terpasang. Setelah dipasang, mainannya berfungsi lagi.",
+        "Kalau penyebabnya jelas, solusinya lebih mudah ditemukan."
+      ],
+      "contoh": [
+        "Apa yang terjadi? Aku lupa membawa buku.",
+        "Mengapa terjadi? Aku tidak menyiapkan barang bawaan.",
+        "Apa akibatnya? Aku tidak bisa ikut pelajaran dengan baik.",
+        "Agar tidak terulang? Siapkan tas sejak hari sebelumnya."
+      ],
+      "ideInteraksi": "Empat kartu pertanyaan (apa yang terjadi, mengapa, apa akibatnya, apa yang bisa dilakukan) dibuka satu per satu untuk cerita Arif.",
+      "gambar": [
+        "Arif panik karena buku tertinggal.",
+        "Tiga panel: Arif bingung mainannya rusak, memeriksa baut, mainan berhasil diperbaiki."
+      ]
+    },
+    {
+      "id": "penyebab-utama",
+      "judul": "Mencari penyebab utama",
+      "penjelasan": [
+        "Satu masalah bisa punya lebih dari satu penyebab.",
+        "Kamar berantakan bisa karena tidak langsung dirapikan, atau lemari sudah penuh.",
+        "Kita perlu mencari penyebab utamanya supaya solusinya tepat.",
+        "Caranya: tanyakan \"Mengapa?\" berulang kali sampai ketemu jawabannya.",
+        "Cara ini disebut Metode Rantai 5 Mengapa.",
+        "Contohnya, kamar berantakan ternyata karena belum tahu cara membuat jadwal harian.",
+        "Solusinya membuat jadwal harian, ada waktu bermain dan waktu merapikan barang."
+      ],
+      "contoh": [
+        "Antrean kantin panjang: anak lama memilih makanan, atau hanya ada satu kasir.",
+        "Macet di jalan: banyak orang berangkat di jam yang sama, atau jalan rusak."
+      ],
+      "ideInteraksi": "Rantai lima mata rantai: tiap kali anak mengetuk \"Mengapa?\", satu jawaban muncul sampai penyebab utama menyala.",
+      "gambar": [
+        "Pepi duduk bingung di kamar berantakan.",
+        "Rantai lima pertanyaan mengapa untuk masalah kamar berantakan."
+      ]
+    },
+    {
+      "id": "berpikir-komputasional",
+      "judul": "Berpikir seperti komputer",
+      "penjelasan": [
+        "Komputer bisa menghitung, mengenali gambar, dan mencari rute tercepat di peta.",
+        "Komputer bekerja dengan cara yang teratur, logis, dan sistematis.",
+        "Cara berpikir seperti itu disebut berpikir komputasional.",
+        "Pepi kesulitan mencari penghapus di meja yang berantakan.",
+        "Pertama cari penyebabnya: barang tidak tersusun rapi.",
+        "Kedua buat solusi: kelompokkan alat tulis di kotak khusus.",
+        "Ketiga terapkan setiap hari: rapikan meja setiap selesai belajar."
+      ],
+      "contoh": [
+        "Masalah Rafi lupa buku: amati masalah, cari penyebab, rencanakan solusi, susun langkah."
+      ],
+      "ideInteraksi": "Meja berantakan: anak menyeret alat tulis ke kotak sesuai kelompoknya, lalu penghapus mudah ditemukan.",
+      "gambar": [
+        "Pepi bingung mencari penghapus di meja penuh alat tulis.",
+        "Empat ikon berpikir komputasional: dekomposisi, pengenalan pola, abstraksi, algoritma."
+      ]
+    },
+    {
+      "id": "dekomposisi",
+      "judul": "Dekomposisi: memecah masalah",
+      "penjelasan": [
+        "Ibu memintamu membereskan kamar. Rasanya banyak sekali yang harus dikerjakan.",
+        "Agar mudah, bagi tugas itu menjadi bagian-bagian kecil.",
+        "Selesaikan bagian kecil satu per satu dengan teratur.",
+        "Cara ini disebut dekomposisi.",
+        "Pepi sering ada barang tertinggal. Masalah itu dipecah jadi bangun terlambat, sarapan tergesa-gesa, dan tidak sempat memeriksa perlengkapan."
+      ],
+      "contoh": [
+        "Jalur Rafi membereskan kamar: ambil sapu, menyapu lantai, merapikan meja, menyusun buku."
+      ],
+      "ideInteraksi": "Peta labirin kamar Rafi: anak memilih jalur yang tugasnya tuntas, bukan jalur bermain gawai lalu tidur.",
+      "gambar": [
+        "Peta labirin kamar Rafi dengan dua jalur: jalur membereskan kamar dan jalur bermain gawai."
+      ]
+    },
+    {
+      "id": "pengenalan-pola",
+      "judul": "Pengenalan pola",
+      "penjelasan": [
+        "Pola adalah hal yang berulang atau memiliki kesamaan.",
+        "Pola bentuk: bola, bintang, segitiga, lalu berulang lagi.",
+        "Pola warna: balon merah, kuning, merah, kuning, dan seterusnya.",
+        "Pola bilangan: 2, 4, 6, 8. Angkanya selalu bertambah 2.",
+        "Jadwal pelajaran juga berulang setiap minggu.",
+        "Dengan mengenali pola, kita bisa menebak yang terjadi berikutnya."
+      ],
+      "contoh": [
+        "Merah, kuning, merah, kuning, merah, kuning ...",
+        "A, C, E, G, I, K ...",
+        "Tok-tok-bam, tok-tok-bim, tok-tok-bum ..."
+      ],
+      "ideInteraksi": "Deret kartu bentuk, warna, angka, dan huruf dengan kotak kosong di ujung. Anak menyeret kartu berikutnya.",
+      "gambar": [
+        "Barisan bola, bintang, dan segitiga berulang.",
+        "Balon dengan warna berselang-seling.",
+        "Papan tulis bertuliskan deret angka genap."
+      ]
+    },
+    {
+      "id": "abstraksi",
+      "judul": "Abstraksi: fokus pada yang penting",
+      "penjelasan": [
+        "Kadang kita mendapat terlalu banyak informasi.",
+        "Abstraksi artinya fokus pada hal penting dan mengabaikan yang tidak perlu.",
+        "Saat mencari nama teman di daftar panjang, kita cukup melihat huruf awalnya.",
+        "Peta sekolah tidak perlu menggambar setiap jendela atau pohon.",
+        "Cukup tunjukkan bagian utama seperti ruang kelas, kantin, dan lapangan.",
+        "Dengan abstraksi, kita berpikir lebih cepat dan tidak bingung."
+      ],
+      "contoh": [
+        "Rafi kehilangan gulungan benang biru. Itu hal paling penting dalam cerita.",
+        "Taman hanya tempat kejadian, tidak terlalu penting."
+      ],
+      "ideInteraksi": "Cerita bergambar Kucing Oren: anak mengetuk kalimat penting sampai menyala, kalimat tidak penting memudar.",
+      "gambar": [
+        "Peta sekolah sederhana: ruang kelas, kantin, lapangan.",
+        "Kucing oren berlari membawa gulungan benang biru ke taman."
+      ]
+    },
+    {
+      "id": "algoritma",
+      "judul": "Algoritma: langkah berurutan",
+      "penjelasan": [
+        "Algoritma adalah urutan langkah untuk menyelesaikan suatu masalah.",
+        "Algoritma bukan hanya milik komputer. Kita memakainya setiap hari.",
+        "Contohnya langkah bersiap ke sekolah dari bangun tidur sampai berangkat.",
+        "Urutan itu penting. Komputer tidak menyala jika tombol power ditekan sebelum kabel dicolokkan.",
+        "Makin jelas algoritmanya, makin mudah tugas diselesaikan.",
+        "Dalam permainan robot, robot hanya bergerak sesuai perintah programmer."
+      ],
+      "contoh": [
+        "Menyikat gigi: ambil sikat dan pasta, oleskan pasta, sikat gigi, kumur, bersihkan sikat.",
+        "Menyiapkan perlengkapan sekolah malam hari: cek jadwal, masukkan buku, siapkan seragam, letakkan tas."
+      ],
+      "ideInteraksi": "Permainan Jadi Robot: anak menyusun kartu perintah, lalu robot di layar menjalankannya satu per satu.",
+      "gambar": [
+        "Tiga kartu kegiatan: menyikat gigi, menyiapkan perlengkapan sekolah, percobaan sains.",
+        "Dua anak bermain peran programmer dan robot."
+      ]
+    },
+    {
+      "id": "instruksi-pseudocode",
+      "judul": "Instruksi logis dan pseudocode",
+      "penjelasan": [
+        "Instruksi yang jelas dan berurutan dapat menjadi algoritma.",
+        "Pepi hanya bilang: ambil gelas, masukkan teh, masukkan gula, tuang air. Tehnya jadi terlalu manis.",
+        "Langkah penting seperti takaran dan mengaduk terlewat.",
+        "Pseudocode adalah cara menulis instruksi berurutan dengan bahasa sehari-hari.",
+        "Awali dengan kata Mulai dan tutup dengan kata Selesai.",
+        "Pakai kata kerja aktif, misalnya ambil, masukkan, tuang, aduk, sajikan.",
+        "Satu langkah untuk satu perintah.",
+        "Instruksi perlu diuji. Jika membingungkan, perbaiki seperti Arif memperbaiki instruksi robot baloknya."
+      ],
+      "contoh": [
+        "Mulai. Ambil gelas. Tuangkan air panas ke dalam gelas. Masukkan teh ke dalam gelas. Selesai."
+      ],
+      "ideInteraksi": "Dapur Koki Master: anak menyusun kartu langkah roti lapis di antara kartu Mulai dan Selesai, lalu menekan Jalankan untuk menguji.",
+      "gambar": [
+        "Pepi dan Alya dengan segelas teh yang terlalu manis.",
+        "Langkah membuat jus jeruk bergambar.",
+        "Robot Arif menyusun balok dari yang paling besar."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menulis pseudocode untuk kegiatan di rumah, misalnya menyiapkan bekal, lalu minta anggota keluarga menjalankannya.",
+      "belum-konsisten": "Ambil satu masalah kecil di rumah. Tanyakan \"mengapa\" bersama anak sampai menemukan penyebab utamanya, lalu susun langkah solusinya.",
+      "perlu-didampingi": "Mulai dari contoh sangat dekat, seperti sepatu hilang sebelah atau membuat teh. Ulangi pelan-pelan dan bicarakan dengan guru bila masih sulit."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: memahami masalah dan penyebab utamanya (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Masalah dan penyebabnya",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan masalah dengan penyebabnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Buku pelajaran tertinggal",
+                    "kanan": "Tidak mengecek jadwal pelajaran"
+                  },
+                  {
+                    "kiri": "Basah kuyup saat hujan",
+                    "kanan": "Tidak membawa jas hujan atau payung"
+                  },
+                  {
+                    "kiri": "Tidak bisa menulis saat pensil patah",
+                    "kanan": "Tidak membawa alat tulis cadangan"
+                  }
+                ],
+                "petunjuk": "Bayangkan kejadiannya. Apa yang lupa disiapkan?",
+                "alasan": "Setiap masalah punya penyebab. Kalau penyebabnya tahu, kita bisa mencegahnya."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan masalah dengan penyebabnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tidak memakai seragam lengkap saat upacara",
+                    "kanan": "Tidak menyiapkan seragam dan atribut sekolah"
+                  },
+                  {
+                    "kiri": "Barang sulit dicari di dalam tas",
+                    "kanan": "Tidak suka merapikan isi tas"
+                  },
+                  {
+                    "kiri": "Buku pelajaran tertinggal",
+                    "kanan": "Tidak mengecek jadwal pelajaran"
+                  }
+                ],
+                "petunjuk": "Hubungkan apa yang terjadi dengan kebiasaan yang menyebabkannya.",
+                "alasan": "Seragam, isi tas, dan jadwal yang tidak disiapkan membuat masalah muncul di sekolah."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Langkah pertama memecahkan masalah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mainan Arif rusak. Apa yang sebaiknya Arif lakukan lebih dulu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Langsung membeli mainan baru"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Membongkar semua bagian sekaligus"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mencari bagian mana yang rusak"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat, pahami dulu masalahnya.",
+                "alasan": "Arif mencari dulu bagian yang rusak. Ternyata bautnya belum terpasang."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa memahami masalah adalah langkah pertama?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Supaya kita tahu penyebab dan cara memperbaikinya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Supaya masalahnya cepat dilupakan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Supaya kita bisa menyalahkan orang lain"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Apa yang terjadi kalau kita tidak tahu penyebabnya?",
+                "alasan": "Jika tidak tahu bagian yang bermasalah dan penyebabnya, kita tidak tahu cara memperbaikinya."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Rafi lupa membawa buku. Pertanyaan mana yang mencari penyebab masalah?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Apa yang sedang terjadi?"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Mengapa ini terjadi?"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Apa akibat dari masalah ini?"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Penyebab menjawab pertanyaan \"mengapa\".",
+                "alasan": "\"Mengapa ini terjadi?\" menuntun kita ke penyebab: barang bawaan tidak disiapkan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Rantai 5 Mengapa",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa gunanya bertanya \"Mengapa?\" berulang kali?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Menemukan penyebab utama masalah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Membuat masalah jadi lebih panjang"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mencari siapa yang membuat masalah"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Makin dalam bertanya, makin dekat ke akar masalah.",
+                "alasan": "Metode Rantai 5 Mengapa membantu menemukan penyebab utama suatu masalah."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Kamar selalu berantakan. Setelah lima kali bertanya mengapa, apa penyebab utamanya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Buru-buru pergi setelah belajar"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tahu cara membuat jadwal harian yang baik"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak merapikan setelah belajar"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Penyebab utama ada di ujung rantai pertanyaan.",
+                "alasan": "Jawaban kelima adalah penyebab utama. Solusinya membuat jadwal harian."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Satu masalah, banyak penyebab",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Antrean di kantin panjang. Mana yang termasuk penyebab masalah itu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kantin menjual banyak makanan enak"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hanya ada satu kasir"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Anak-anak sedang lapar"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari hal yang membuat antrean berjalan lambat.",
+                "alasan": "Satu kasir membuat pembayaran lama. Anak yang lama memilih makanan juga bisa jadi penyebab."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Jalan sering macet. Mana yang termasuk penyebabnya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Jalannya lebar dan mulus"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Banyak pohon di pinggir jalan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Banyak orang berangkat di jam yang sama"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Penyebab adalah hal yang membuat masalah terjadi.",
+                "alasan": "Jam berangkat yang sama, jalan rusak, atau kecelakaan bisa menyebabkan macet."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Alya lupa mengerjakan tugas. Solusi mana yang sesuai penyebabnya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mencatat tugas dan membuat jadwal belajar"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Meminjam jawaban teman"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak masuk sekolah esok hari"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Penyebabnya Alya tidak mencatat tugas atau tidak punya jadwal belajar.",
+                "alasan": "Solusi yang tepat mengatasi penyebabnya: mencatat tugas dan belajar lebih teratur."
+              }
+            ]
+          },
+          {
+            "id": "p1-e",
+            "ringkas": "Urutan memahami masalah",
+            "varian": [
+              {
+                "id": "p1-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan rantai penyebab kamar berantakan, dari masalah ke penyebab utama.",
+                "butir": [
+                  "Kamar berantakan",
+                  "Tidak merapikan setelah belajar",
+                  "Buru-buru pergi",
+                  "Tidak punya jadwal harian teratur",
+                  "Tidak tahu cara membuat jadwal harian"
+                ],
+                "petunjuk": "Setiap butir menjawab \"mengapa\" dari butir sebelumnya.",
+                "alasan": "Rantai bergerak dari yang terlihat ke penyebab paling dasar."
+              },
+              {
+                "id": "p1-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan pertanyaan untuk memahami masalah lupa membawa buku.",
+                "butir": [
+                  "Apa yang sedang terjadi?",
+                  "Mengapa ini terjadi?",
+                  "Apa akibat dari masalah ini?",
+                  "Apa yang bisa aku lakukan agar tidak terulang?"
+                ],
+                "petunjuk": "Mulai dari kejadiannya, akhiri dengan solusinya.",
+                "alasan": "Kita tahu kejadian, penyebab, dan akibat dulu, baru menentukan solusi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: empat langkah berpikir komputasional (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Nama langkah berpikir komputasional",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Memecah masalah besar menjadi bagian kecil disebut ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "abstraksi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "dekomposisi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "algoritma"
+                  },
+                  {
+                    "id": "d",
+                    "label": "pola"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat cara membereskan kamar sedikit demi sedikit.",
+                "alasan": "Dekomposisi memecah masalah besar menjadi bagian-bagian kecil."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Abstraksi membantu kita ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "memperbesar masalah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "mengubah urutan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "fokus pada hal penting saja"
+                  },
+                  {
+                    "id": "d",
+                    "label": "menghapus semua informasi"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Ingat peta sekolah yang hanya berisi bagian utama.",
+                "alasan": "Abstraksi membuat masalah lebih sederhana karena kita fokus pada hal penting."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pola dalam berpikir komputasional berarti ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "langkah untuk menyelesaikan masalah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "hal yang terjadi hanya satu kali"
+                  },
+                  {
+                    "id": "c",
+                    "label": "membuang langkah yang tidak perlu"
+                  },
+                  {
+                    "id": "d",
+                    "label": "sesuatu yang berulang atau memiliki kesamaan"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Pikirkan jadwal pelajaran yang terjadi setiap minggu.",
+                "alasan": "Pola adalah hal yang berulang, sehingga kita bisa menebak yang berikutnya."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Berpikir komputasional adalah ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "cara menyelesaikan masalah dengan langkah logis dan sistematis"
+                  },
+                  {
+                    "id": "b",
+                    "label": "cara berpikir seperti robot yang tidak bisa keliru"
+                  },
+                  {
+                    "id": "c",
+                    "label": "menggunakan komputer untuk semua pekerjaan"
+                  },
+                  {
+                    "id": "d",
+                    "label": "menyalin langkah-langkah dari orang lain"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Berpikir komputasional bisa dilakukan siapa saja, tanpa komputer.",
+                "alasan": "Berpikir komputasional adalah cara memecahkan masalah secara logis dan sistematis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Melanjutkan pola",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan polanya: 2, 4, 6, 8, ...",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "9"
+                  },
+                  {
+                    "id": "b",
+                    "label": "12"
+                  },
+                  {
+                    "id": "c",
+                    "label": "10"
+                  },
+                  {
+                    "id": "d",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Lihat berapa yang ditambahkan setiap langkah.",
+                "alasan": "Setiap angka bertambah 2, jadi sesudah 8 adalah 10."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan polanya: A, C, E, G, ...",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "H"
+                  },
+                  {
+                    "id": "b",
+                    "label": "J"
+                  },
+                  {
+                    "id": "c",
+                    "label": "K"
+                  },
+                  {
+                    "id": "d",
+                    "label": "I"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Ada satu huruf yang dilompati setiap kali.",
+                "alasan": "A, C, E, G, I melompati satu huruf: B, D, F, H."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan polanya: Merah, Kuning, Merah, Kuning, ...",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kuning"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Hijau"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Biru"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Dua warna bergantian.",
+                "alasan": "Warnanya selalu bergantian merah lalu kuning, jadi berikutnya merah."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Lanjutkan polanya: tok-tok-bam, tok-tok-bim, tok-tok-bum, ...",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "tok-tok-bim"
+                  },
+                  {
+                    "id": "b",
+                    "label": "tok-tok-bam"
+                  },
+                  {
+                    "id": "c",
+                    "label": "tok-tok-bum"
+                  },
+                  {
+                    "id": "d",
+                    "label": "bam-bim-bum"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Setelah bum, pola mulai dari awal lagi.",
+                "alasan": "Polanya bam, bim, bum, lalu kembali ke bam."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Memilih informasi penting",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "cerita": "Pepi melihat kucing oren berlari membawa sesuatu ke taman. Di taman, Rafi sedang mencari gulungan benang biru kesayangannya yang hilang.",
+                "tanya": "Apa hal paling penting dari cerita Kucing Oren?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Pepi bermain di halaman rumah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Rafi kehilangan gulungan benang biru"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kucing oren"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari inti masalah dalam cerita.",
+                "alasan": "Kehilangan benang biru adalah inti masalah yang membuat semua kejadian lain terjadi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "cerita": "Pepi melihat kucing oren berlari membawa sesuatu ke taman. Di taman, Rafi sedang mencari gulungan benang biru kesayangannya yang hilang.",
+                "tanya": "Informasi mana yang tidak terlalu penting?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Kucing berlari sambil membawa sesuatu"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pepi melihat kucing di taman"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Terdapat taman"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Mana yang hanya tempat kejadian?",
+                "alasan": "Taman hanya latar cerita dan tidak memengaruhi inti masalah."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "cerita": "Pepi melihat kucing oren berlari membawa sesuatu ke taman. Di taman, Rafi sedang mencari gulungan benang biru kesayangannya yang hilang.",
+                "tanya": "Jika kamu menjadi Pepi, apa yang dilakukan lebih dulu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mengikuti kucing untuk melihat ke mana dia pergi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Membantu mencari di bawah rumput"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Memanggil kucing dengan keras"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Siapa yang mungkin membawa benang biru?",
+                "alasan": "Kucing mungkin membawa benang biru, jadi mengikutinya adalah langkah paling masuk akal."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Mengenali langkah berpikir komputasional",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Rafi mengambil sapu, menyapu lantai, lalu merapikan meja. Ini contoh ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "algoritma"
+                  },
+                  {
+                    "id": "b",
+                    "label": "pola"
+                  },
+                  {
+                    "id": "c",
+                    "label": "abstraksi"
+                  },
+                  {
+                    "id": "d",
+                    "label": "klasifikasi"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Perhatikan langkah-langkah yang berurutan.",
+                "alasan": "Langkah berurutan untuk menyelesaikan tugas disebut algoritma."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Pepi memecah masalah \"barang sering tertinggal\" menjadi bangun terlambat, sarapan tergesa-gesa, dan tidak memeriksa perlengkapan. Ini contoh ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "pola"
+                  },
+                  {
+                    "id": "b",
+                    "label": "dekomposisi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "abstraksi"
+                  },
+                  {
+                    "id": "d",
+                    "label": "algoritma"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Masalah besar dibagi menjadi bagian kecil.",
+                "alasan": "Memecah satu masalah besar menjadi beberapa bagian kecil disebut dekomposisi."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Setiap Pepi bangun terlambat, ia tergesa-gesa dan ada barang tertinggal. Ini contoh mengenali ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "dekomposisi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "abstraksi"
+                  },
+                  {
+                    "id": "c",
+                    "label": "pola"
+                  },
+                  {
+                    "id": "d",
+                    "label": "algoritma"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Kejadian yang selalu berulang.",
+                "alasan": "Bangun terlambat, tergesa-gesa, barang tertinggal terjadi berulang. Itu sebuah pola."
+              },
+              {
+                "id": "p2-d4",
+                "jenis": "pilihan",
+                "tanya": "Mencari nama teman di daftar panjang cukup dengan melihat huruf awalnya. Ini contoh ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "dekomposisi"
+                  },
+                  {
+                    "id": "b",
+                    "label": "pola"
+                  },
+                  {
+                    "id": "c",
+                    "label": "algoritma"
+                  },
+                  {
+                    "id": "d",
+                    "label": "abstraksi"
+                  }
+                ],
+                "kunci": "d",
+                "petunjuk": "Kita hanya memperhatikan bagian yang penting.",
+                "alasan": "Fokus pada huruf awal saja dan mengabaikan yang lain adalah abstraksi."
+              }
+            ]
+          },
+          {
+            "id": "p2-e",
+            "ringkas": "Menyusun algoritma sehari-hari",
+            "varian": [
+              {
+                "id": "p2-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah Rafi membereskan kamar.",
+                "butir": [
+                  "Ambil sapu",
+                  "Menyapu lantai",
+                  "Merapikan meja",
+                  "Menyusun buku"
+                ],
+                "petunjuk": "Mulai dari mengambil alat.",
+                "alasan": "Ini jalur yang benar di Petualangan Peta Labirin. Tugas Rafi selesai dengan rapi."
+              },
+              {
+                "id": "p2-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menyikat gigi.",
+                "butir": [
+                  "Ambil sikat gigi dan pasta gigi",
+                  "Oleskan pasta gigi ke sikat",
+                  "Sikat gigi dari depan, samping, hingga dalam",
+                  "Kumur dengan air bersih",
+                  "Bersihkan sikat gigi dan simpan kembali"
+                ],
+                "petunjuk": "Pasta harus ada di sikat sebelum menyikat.",
+                "alasan": "Urutan yang benar membuat gigi bersih dan sikat tersimpan rapi."
+              },
+              {
+                "id": "p2-e3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menyiapkan perlengkapan sekolah pada malam hari.",
+                "butir": [
+                  "Cek jadwal pelajaran besok",
+                  "Masukkan buku dan alat tulis sesuai jadwal",
+                  "Siapkan seragam dan perlengkapan lain",
+                  "Letakkan tas di tempat yang mudah terlihat"
+                ],
+                "petunjuk": "Kita perlu tahu jadwal dulu sebelum memilih buku.",
+                "alasan": "Dengan jadwal, buku yang dimasukkan sesuai pelajaran besok."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: menulis instruksi logis dan pseudocode (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Langkah yang hilang",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Pepi memberi instruksi: ambil gelas, masukkan teh, masukkan gula, tuang air. Langkah apa yang terlewat?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mengaduk teh sampai gula larut"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Mencuci tangan sebelum minum"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Menyiapkan piring kecil"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Apa yang dilakukan setelah gula dan air masuk?",
+                "alasan": "Menuang air panas dengan benar dan mengaduk hingga gula larut terlewat dari instruksi Pepi."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Arif menulis: Mulai, ambil balok, susun balok, selesai. Baloknya jatuh. Apa yang lupa ditulis?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Memberi warna pada balok"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Mengambil balok dari ukuran paling besar dulu"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Menghitung jumlah semua balok"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Balok besar di bawah membuat susunan stabil.",
+                "alasan": "Arif lupa menulis instruksi menyesuaikan ukuran balok sebelum disusun."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi jika kamu mengikat tali sepatu sebelum memasukkan kaki?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Sepatu menjadi lebih nyaman"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak ada bedanya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kaki tidak bisa masuk ke sepatu"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Bayangkan urutannya dilakukan.",
+                "alasan": "Urutan yang tidak logis membuat tujuan tidak tercapai."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun resep berurutan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat roti lapis Alya.",
+                "butir": [
+                  "Siapkan dua lembar roti tawar",
+                  "Buka tutup toples selai",
+                  "Oleskan selai di salah satu sisi roti",
+                  "Tambahkan sayur, daging, atau sosis",
+                  "Simpan roti kedua di atas roti yang diberi selai",
+                  "Sajikan roti lapis"
+                ],
+                "petunjuk": "Toples harus dibuka sebelum selai dioleskan.",
+                "alasan": "Urutan ini mengikuti kunci Resep Rahasia Koki Master."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat teh manis.",
+                "butir": [
+                  "Siapkan gelas dan sendok",
+                  "Masukkan satu kantong teh ke dalam gelas",
+                  "Tuangkan air panas ke dalam gelas",
+                  "Tambahkan gula secukupnya lalu aduk"
+                ],
+                "petunjuk": "Gula diaduk setelah ada air.",
+                "alasan": "Langkah lengkap membuat teh tidak terlalu manis dan gula larut."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat jus jeruk.",
+                "butir": [
+                  "Cuci tangan dan jeruk hingga bersih",
+                  "Belah jeruk menjadi dua bagian",
+                  "Peras jeruk tanpa bijinya",
+                  "Tuangkan air dan perasan jeruk ke gelas",
+                  "Tambahkan gula lalu aduk",
+                  "Sajikan jus jeruk"
+                ],
+                "petunjuk": "Jeruk dibelah sebelum diperas.",
+                "alasan": "Instruksi berurutan membuat jus jeruk tanpa ada langkah terlewat."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "urutkan",
+                "tanya": "Susun pseudocode membuat teh.",
+                "butir": [
+                  "Mulai",
+                  "Ambil gelas",
+                  "Tuangkan air panas ke dalam gelas",
+                  "Masukkan teh ke dalam gelas",
+                  "Selesai"
+                ],
+                "petunjuk": "Mulai di awal, Selesai di akhir.",
+                "alasan": "Ini contoh cara menulis pseudocode di Buku Siswa."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Aturan menulis pseudocode",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Pseudocode diawali dengan kata ....",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mulai"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Selesai"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Ambil"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Aduk"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kata ini menandai awal semua langkah.",
+                "alasan": "Pseudocode diawali Mulai dan ditutup Selesai."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana langkah pseudocode yang ditulis dengan baik?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tuangkan air panas ke dalam gelas."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Air panas, gelas, teh, gula, lalu sudah."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Ambil gelas, tuang air, masukkan teh, aduk, sajikan."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Satu langkah untuk satu perintah, dengan kata kerja aktif.",
+                "alasan": "Langkah yang baik memakai kata kerja aktif dan hanya berisi satu perintah."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa itu pseudocode?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bahasa pemrograman yang rumit"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Gambar peta labirin"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Instruksi berurutan dengan bahasa sehari-hari"
+                  },
+                  {
+                    "id": "d",
+                    "label": "Kode rahasia di dalam komputer"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Siapa saja bisa membuatnya.",
+                "alasan": "Pseudocode menulis langkah logis dengan bahasa mudah, sebelum dibuat menjadi program komputer."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Menguji dan memperbaiki instruksi",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa artinya menguji instruksi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mencoba atau membayangkan langkahnya satu per satu"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Menghapus semua langkah"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Menyalin instruksi teman"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Kita perlu tahu apakah langkahnya berhasil.",
+                "alasan": "Menguji berarti mencoba langkah satu per satu. Jika membingungkan, instruksinya diperbaiki."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi jika robot diberi instruksi yang tidak jelas?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Robot akan menebak dengan tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Robot bisa bingung dan tugas tidak selesai"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Robot bekerja lebih cepat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Robot hanya melakukan apa yang diperintahkan.",
+                "alasan": "Robot tidak bertindak sendiri. Instruksi tidak jelas membuat tugas tidak selesai."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Urutan langkah yang acak tetap bisa menghasilkan solusi yang benar. Tepatkah pernyataan ini?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Ingat komputer yang tombolnya ditekan sebelum kabel dicolokkan.",
+                "alasan": "Urutan menentukan hasil. Urutan acak membuat tujuan tidak tercapai."
+              },
+              {
+                "id": "p3-d4",
+                "jenis": "pilihan",
+                "tanya": "Semua orang bisa belajar berpikir komputasional, tidak hanya programmer. Tepatkah pernyataan ini?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Berpikir komputasional dipakai dalam kegiatan sehari-hari.",
+                "alasan": "Siapa saja bisa berpikir komputasional, termasuk saat mengerjakan soal cerita matematika."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Masalah dipahami dulu dan dicari penyebab utamanya sebelum mencari solusi.",
+    "Berpikir komputasional adalah cara memecahkan masalah dengan langkah teratur, logis, dan sistematis.",
+    "Empat langkahnya: dekomposisi, pengenalan pola, abstraksi, dan algoritma.",
+    "Pseudocode ditulis berurutan dari Mulai sampai Selesai, satu langkah satu perintah.",
+    "Instruksi perlu diuji dan diperbaiki bila ada langkah yang terlewat."
+  ],
+  "ideGame": "Misi Rahasia Koka di Perpustakaan (dari Tantangan BS hlm. 49-51): empat zona. Zona 1 memecah misi jadi langkah kecil, zona 2 menebak urutan rak dari pola judul, zona 3 memilah benda penting dan tidak penting, zona 4 menyusun algoritma sampai buku Petualangan Robot Pintar ditemukan."
+}

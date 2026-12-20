@@ -1,0 +1,945 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-3-3",
+    "kelas": 3,
+    "mapel": "rupa",
+    "nomor": 3,
+    "judul": "Berkreasi dengan Warna",
+    "konsep": "memakai alat dan bahan dengan tepat dan aman untuk mencetak stensil dan menghias bingkai foto keluarga, lalu mengungkapkan perasaan lewat warna dan ekspresi wajah",
+    "tujuan": [
+      "Menerapkan prosedur penggunaan alat dan bahan berkarya seni rupa secara tepat dan aman, dengan cara menguji coba alat dan bahan yang tersedia di lingkungan sekitar, sesuai jenis karya seni rupa dua dimensi dan tiga dimensi.",
+      "Merespons kejadian sehari-hari dan keadaan lingkungan sekitar melalui karya seni rupa yang memberi dampak bagi perasaan atau emosinya."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas III (Edisi Revisi 2025) hlm. 141-176 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa dan bab ini tidak punya soal tertulis atau kunci; soal disusun dari apersepsi, Kegiatan 1-2, langkah asesmen, pengayaan, dan LKPD Panduan Guru. Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "warna primer",
+      "arti": "Warna dasar: merah, kuning, dan biru."
+    },
+    {
+      "kata": "warna sekunder",
+      "arti": "Warna campuran dua warna primer: hijau, oranye, dan ungu."
+    },
+    {
+      "kata": "stensil",
+      "arti": "Teknik mencetak bentuk dengan mewarnai sekitar pola, lalu pola diangkat."
+    },
+    {
+      "kata": "pola",
+      "arti": "Potongan bentuk dari kertas tebal untuk mencetak."
+    },
+    {
+      "kata": "pigmen",
+      "arti": "Bubuk warna dari batu, tanah, atau tumbuhan."
+    },
+    {
+      "kata": "bingkai",
+      "arti": "Hiasan di sekeliling foto atau gambar."
+    },
+    {
+      "kata": "ekspresi wajah",
+      "arti": "Raut wajah yang menunjukkan perasaan: senang, sedih, marah, terkejut."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "stensil-harus-sama",
+      "anggapan": "Hasil stensil harus sama persis dengan gambar aslinya.",
+      "pelurusan": "Stensil memberi efek cetakan, bukan salinan sempurna."
+    },
+    {
+      "id": "krayon-ditekan-kuat",
+      "anggapan": "Makin kuat krayon ditekan, hasilnya makin baik.",
+      "pelurusan": "Tekanan berlebihan membuat warna tidak rata. Pakai tekanan sedang."
+    },
+    {
+      "id": "pola-harus-sama",
+      "anggapan": "Semua anak harus memakai pola yang sama.",
+      "pelurusan": "Boleh berkreasi dengan bentuk dan warna yang berbeda."
+    },
+    {
+      "id": "bingkai-polos",
+      "anggapan": "Bingkai hanya boleh berwarna polos.",
+      "pelurusan": "Bingkai boleh dihias dengan pola dan warna beragam."
+    },
+    {
+      "id": "foto-harus-tengah",
+      "anggapan": "Foto harus ditempel tepat di tengah bingkai.",
+      "pelurusan": "Letak foto boleh disesuaikan, asal rapi dan indah."
+    },
+    {
+      "id": "cerita-hanya-nama",
+      "anggapan": "Bercerita tentang keluarga cukup menyebut nama.",
+      "pelurusan": "Tambahkan cerita, misalnya hobi ibu atau kebiasaan bersama."
+    }
+  ],
+  "materi": [
+    {
+      "id": "warna-di-sekitar",
+      "judul": "Warna di sekitar kita",
+      "penjelasan": [
+        "Lihat bunga, buah, sayur, dan hewan di sekitarmu.",
+        "Semuanya punya warna yang berbeda-beda.",
+        "Hitung warna di kotak krayonmu.",
+        "Warna di dunia jauh lebih banyak dari itu.",
+        "Warna membuat kita merasakan sesuatu."
+      ],
+      "contoh": [
+        "Burung berbulu merah, kuning, dan biru.",
+        "Sayur bayam berwarna hijau."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di pasar buah virtual dan menyebut warnanya.",
+      "gambar": [
+        "Keranjang buah dan sayur berwarna-warni."
+      ]
+    },
+    {
+      "id": "warna-campuran",
+      "judul": "Warna dasar dan warna campuran",
+      "penjelasan": [
+        "Warna dasar ada tiga: merah, kuning, dan biru.",
+        "Warna dasar disebut warna primer.",
+        "Dua warna primer bisa dicampur.",
+        "Hasilnya hijau, oranye, atau ungu.",
+        "Warna hasil campuran disebut warna sekunder.",
+        "Warna juga bisa dibuat dari bahan alam."
+      ],
+      "contoh": [
+        "Kunyit menghasilkan warna kuning.",
+        "Daun suji menghasilkan hijau, bunga telang menghasilkan biru."
+      ],
+      "ideInteraksi": "Anak menuang dua warna ke palet dan melihat warna barunya.",
+      "gambar": [
+        "Kunyit, daun suji, dan bunga telang dengan warnanya."
+      ]
+    },
+    {
+      "id": "sejarah-stensil",
+      "judul": "Stensil sejak zaman dahulu",
+      "penjelasan": [
+        "Stensil sudah dibuat sejak zaman prasejarah.",
+        "Manusia gua menempelkan tangan di dinding gua.",
+        "Lalu warna ditiup atau dipercikkan di sekitarnya.",
+        "Setelah tangan diangkat, bentuknya tertinggal.",
+        "Pewarnanya disebut pigmen.",
+        "Indonesia punya lukisan tangan gua di Sulawesi Selatan."
+      ],
+      "contoh": [
+        "Cetakan tangan di gua Leang-Leang, Sulawesi Selatan."
+      ],
+      "ideInteraksi": "Anak meletakkan tangan di layar. Warna ditiup di sekitarnya, lalu jejak tangan muncul.",
+      "gambar": [
+        "Dinding gua dengan jejak tangan berwarna."
+      ]
+    },
+    {
+      "id": "alat-stensil",
+      "judul": "Alat dan bahan stensil",
+      "penjelasan": [
+        "Siapkan kertas gambar dan kertas tebal.",
+        "Kertas tebal dipakai agar tidak mudah robek.",
+        "Siapkan krayon dan gunting.",
+        "Pakai gunting anak yang ujungnya tumpul.",
+        "Pakai alas supaya meja tetap bersih."
+      ],
+      "contoh": [
+        "Kertas tebal bisa dari kardus kemasan bekas."
+      ],
+      "ideInteraksi": "Anak memilih alat dan bahan stensil dari rak, lalu menaruhnya di meja kerja.",
+      "gambar": [
+        "Meja kerja: kertas gambar, kertas tebal, krayon, gunting tumpul, alas."
+      ]
+    },
+    {
+      "id": "langkah-stensil",
+      "judul": "Mencetak stensil",
+      "penjelasan": [
+        "Gambar benda dengan krayon di kertas tebal.",
+        "Gunting bagian luar gambar itu.",
+        "Letakkan pola di atas kertas gambar.",
+        "Usap krayon pelan ke arah luar pola.",
+        "Angkat polanya. Bentuknya tercetak!",
+        "Setelah selesai, bersihkan mejamu."
+      ],
+      "contoh": [
+        "Pola daun menghasilkan cetakan daun."
+      ],
+      "ideInteraksi": "Anak menggeser jari ke arah luar pola. Warna menyebar, lalu pola diangkat.",
+      "gambar": [
+        "Lima langkah mencetak stensil dengan pola daun."
+      ]
+    },
+    {
+      "id": "foto-keluargaku",
+      "judul": "Foto keluargaku",
+      "penjelasan": [
+        "Bawa foto keluarga yang kecil.",
+        "Gunting foto setiap anggota keluarga.",
+        "Tempel foto di bidang kosong bingkai.",
+        "Pakai lem secukupnya.",
+        "Warnai dan hias bingkai sesukamu.",
+        "Ceritakan keluargamu kepada teman."
+      ],
+      "contoh": [
+        "Ini ayahku. Ayah suka berkebun."
+      ],
+      "ideInteraksi": "Anak menyeret gambar anggota keluarga ke bingkai, lalu mewarnai bingkainya.",
+      "gambar": [
+        "Bingkai foto keluarga yang dihias warna-warni."
+      ]
+    },
+    {
+      "id": "warna-dan-suasana",
+      "judul": "Warna dan suasana",
+      "penjelasan": [
+        "Warna bisa membuat suasana.",
+        "Kuning menampilkan rasa bahagia.",
+        "Biru muda terasa tenang.",
+        "Warna cerah memberi kesan ceria dan penuh kasih.",
+        "Pilih warna sesuai perasaan yang ingin kamu sampaikan."
+      ],
+      "contoh": [
+        "Bingkai kuning untuk keluarga yang bahagia."
+      ],
+      "ideInteraksi": "Anak mengganti warna latar bingkai dan melihat suasananya berubah.",
+      "gambar": [
+        "Dua bingkai sama dengan latar kuning dan biru muda."
+      ]
+    },
+    {
+      "id": "wajah-ekspresi",
+      "judul": "Wajah penuh ekspresi",
+      "penjelasan": [
+        "Wajah bisa menunjukkan perasaan.",
+        "Ada wajah senang, sedih, marah, dan terkejut.",
+        "Gunting gambar mata, hidung, dan mulut.",
+        "Susun menjadi wajah dengan ekspresi pilihanmu.",
+        "Hias bagian di sekeliling wajah.",
+        "Ceritakan perasaan dari wajah yang kamu buat."
+      ],
+      "contoh": [
+        "Mulut tersenyum membuat wajah tampak senang."
+      ],
+      "ideInteraksi": "Anak merakit wajah dari potongan mata, hidung, dan mulut, lalu memilih nama perasaannya.",
+      "gambar": [
+        "Empat wajah: senang, sedih, marah, terkejut."
+      ]
+    }
+  ],
+  "ideGame": "Bengkel Stensil: anak memilih pola (daun, bunga, ikan), menempatkannya di kertas, lalu mengusap warna ke arah luar. Setiap cetakan rapi masuk ke album warna. Album penuh membuka bingkai foto keluarga untuk dihias.",
+  "rangkuman": [
+    "Warna primer: merah, kuning, biru.",
+    "Warna sekunder adalah hasil campuran dua warna primer.",
+    "Stensil: gambar, gunting, letakkan, usap ke luar, angkat.",
+    "Pakai gunting tumpul dan lem secukupnya.",
+    "Warna dan ekspresi wajah bisa menunjukkan perasaan."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat stensil daun di rumah dan bercerita tentang keluarga.",
+      "belum-konsisten": "Ulangi langkah stensil bersama. Ingatkan usapan ke arah luar pola.",
+      "perlu-didampingi": "Siapkan pola siap pakai dan dampingi saat menggunting. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Warna di sekitar kita",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Warna primer dan sekunder",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Merah, kuning, dan biru disebut warna apa?",
+                "pilihan": [
+                  {
+                    "id": "gelap",
+                    "label": "Warna gelap"
+                  },
+                  {
+                    "id": "primer",
+                    "label": "Warna primer"
+                  },
+                  {
+                    "id": "sekunder",
+                    "label": "Warna sekunder"
+                  }
+                ],
+                "kunci": "primer",
+                "petunjuk": "Warna ini tidak berasal dari campuran.",
+                "alasan": "Merah, kuning, dan biru adalah warna dasar atau primer."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk warna sekunder?",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "Merah"
+                  },
+                  {
+                    "id": "biru",
+                    "label": "Biru"
+                  },
+                  {
+                    "id": "hijau",
+                    "label": "Hijau"
+                  }
+                ],
+                "kunci": "hijau",
+                "petunjuk": "Warna sekunder adalah warna campuran.",
+                "alasan": "Hijau adalah warna sekunder. Merah dan biru warna primer."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Mengamati dan mewarnai",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apakah warna di dunia sebanyak warna di kotak krayonmu?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Ya, sama banyak"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Hanya ada tiga warna"
+                  },
+                  {
+                    "id": "banyak",
+                    "label": "Tidak, jauh lebih banyak"
+                  }
+                ],
+                "kunci": "banyak",
+                "petunjuk": "Ingat warna bunga, hewan, dan langit.",
+                "alasan": "Warna di dunia jauh lebih banyak dari warna di kotak krayon."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana mewarnai kotak dengan rapi?",
+                "pilihan": [
+                  {
+                    "id": "rapi",
+                    "label": "Tidak keluar garis"
+                  },
+                  {
+                    "id": "luar",
+                    "label": "Mewarnai sampai keluar garis"
+                  },
+                  {
+                    "id": "coret",
+                    "label": "Mencoret secepat-cepatnya"
+                  }
+                ],
+                "kunci": "rapi",
+                "petunjuk": "Perhatikan garis tepi kotak.",
+                "alasan": "Mewarnai rapi berarti warna tidak keluar garis."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Membuat warna",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bahan alam dengan warnanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kunyit",
+                    "gambarKiri": "Rimpang kunyit",
+                    "kanan": "Kuning"
+                  },
+                  {
+                    "kiri": "Daun suji",
+                    "gambarKiri": "Daun suji",
+                    "kanan": "Hijau"
+                  },
+                  {
+                    "kiri": "Bunga telang",
+                    "gambarKiri": "Bunga telang",
+                    "kanan": "Biru"
+                  }
+                ],
+                "petunjuk": "Kunyit dipakai untuk memasak nasi kuning.",
+                "alasan": "Kunyit memberi kuning, daun suji hijau, bunga telang biru."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan campuran dengan warna hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Merah dan kuning",
+                    "kanan": "Oranye"
+                  },
+                  {
+                    "kiri": "Merah dan biru",
+                    "kanan": "Ungu"
+                  },
+                  {
+                    "kiri": "Biru dan kuning",
+                    "kanan": "Hijau"
+                  }
+                ],
+                "petunjuk": "Dua warna primer menghasilkan warna sekunder.",
+                "alasan": "Merah dan kuning menjadi oranye. Merah dan biru menjadi ungu. Biru dan kuning menjadi hijau."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Mencetak stensil",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Alat dan bahan yang aman",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kertas apa yang dipakai untuk membuat pola stensil?",
+                "pilihan": [
+                  {
+                    "id": "tisu",
+                    "label": "Kertas tisu"
+                  },
+                  {
+                    "id": "basah",
+                    "label": "Kertas basah"
+                  },
+                  {
+                    "id": "tebal",
+                    "label": "Kertas tebal"
+                  }
+                ],
+                "kunci": "tebal",
+                "petunjuk": "Pola tidak boleh mudah robek.",
+                "alasan": "Kertas tebal dipakai agar pola tidak mudah robek."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gunting apa yang aman untuk anak?",
+                "pilihan": [
+                  {
+                    "id": "besar",
+                    "label": "Gunting dahan pohon"
+                  },
+                  {
+                    "id": "tumpul",
+                    "label": "Gunting berujung tumpul"
+                  },
+                  {
+                    "id": "runcing",
+                    "label": "Gunting berujung runcing"
+                  }
+                ],
+                "kunci": "tumpul",
+                "petunjuk": "Pikirkan ujung guntingnya.",
+                "alasan": "Gunting anak berujung tumpul lebih aman dipakai."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Langkah mencetak stensil",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah mencetak stensil.",
+                "butir": [
+                  "Gambar benda di kertas tebal",
+                  "Gunting bagian luar gambar",
+                  "Letakkan di atas kertas gambar",
+                  "Usap krayon ke arah luar",
+                  "Angkat polanya"
+                ],
+                "petunjuk": "Mulai dari menggambar benda.",
+                "alasan": "Gambar, gunting, letakkan, usap ke luar, lalu angkat pola."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah setelah pola digunting.",
+                "butir": [
+                  "Letakkan pola di kertas",
+                  "Usap krayon ke arah luar",
+                  "Angkat pola",
+                  "Bersihkan meja"
+                ],
+                "petunjuk": "Pola diletakkan dulu.",
+                "alasan": "Pola diletakkan, krayon diusap, pola diangkat, lalu meja dibersihkan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Cara mengusap krayon",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ke mana arah usapan krayon saat mencetak stensil?",
+                "pilihan": [
+                  {
+                    "id": "acak",
+                    "label": "Ke segala arah"
+                  },
+                  {
+                    "id": "luar",
+                    "label": "Ke arah luar pola"
+                  },
+                  {
+                    "id": "tengah",
+                    "label": "Ke tengah pola"
+                  }
+                ],
+                "kunci": "luar",
+                "petunjuk": "Warna harus menyebar di sekitar pola.",
+                "alasan": "Krayon diusap ke arah luar pola supaya bentuknya tercetak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah krayon harus ditekan sekuat-kuatnya?",
+                "pilihan": [
+                  {
+                    "id": "kuat",
+                    "label": "Ya, sekuat-kuatnya"
+                  },
+                  {
+                    "id": "patah",
+                    "label": "Ya, sampai krayon patah"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Tidak, tekanan sedang saja"
+                  }
+                ],
+                "kunci": "sedang",
+                "petunjuk": "Lihat hasil warnanya.",
+                "alasan": "Tekanan berlebihan membuat warna tidak rata. Pakai tekanan sedang."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Stensil zaman dahulu",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Sejak kapan teknik stensil dikenal?",
+                "pilihan": [
+                  {
+                    "id": "prasejarah",
+                    "label": "Zaman prasejarah"
+                  },
+                  {
+                    "id": "kemarin",
+                    "label": "Sejak kemarin"
+                  },
+                  {
+                    "id": "komputer",
+                    "label": "Sejak ada komputer"
+                  }
+                ],
+                "kunci": "prasejarah",
+                "petunjuk": "Manusia gua sudah membuatnya.",
+                "alasan": "Stensil sudah dikenal sejak zaman prasejarah."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama pewarna yang dipakai seniman gua?",
+                "pilihan": [
+                  {
+                    "id": "krayon",
+                    "label": "Krayon"
+                  },
+                  {
+                    "id": "pigmen",
+                    "label": "Pigmen"
+                  },
+                  {
+                    "id": "spidol",
+                    "label": "Spidol"
+                  }
+                ],
+                "kunci": "pigmen",
+                "petunjuk": "Pewarna ini berupa bubuk.",
+                "alasan": "Pigmen adalah bubuk warna dari batu, tanah, atau tumbuhan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Foto keluargaku",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Langkah membuat bingkai",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat Foto Keluargaku.",
+                "butir": [
+                  "Gunting foto keluarga",
+                  "Tempel foto di bingkai",
+                  "Warnai bingkai",
+                  "Ceritakan keluargamu"
+                ],
+                "petunjuk": "Foto digunting lebih dulu.",
+                "alasan": "Gunting foto, tempel di bingkai, warnai bingkai, lalu bercerita."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap membuat bingkai.",
+                "butir": [
+                  "Amati contoh bingkai",
+                  "Coba membuat bingkai",
+                  "Hias dengan kreasi sendiri"
+                ],
+                "petunjuk": "Mulai dengan melihat contoh.",
+                "alasan": "Amati contoh, tirukan langkahnya, lalu tambah kreasi sendiri."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Bekerja dengan rapi",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak lem untuk menempel foto?",
+                "pilihan": [
+                  {
+                    "id": "cukup",
+                    "label": "Secukupnya"
+                  },
+                  {
+                    "id": "banyak",
+                    "label": "Sebanyak-banyaknya"
+                  },
+                  {
+                    "id": "botol",
+                    "label": "Satu botol penuh"
+                  }
+                ],
+                "kunci": "cukup",
+                "petunjuk": "Lem terlalu banyak merusak kertas.",
+                "alasan": "Pakai lem secukupnya agar kertas tidak rusak."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Foto keluarga itu berharga. Bagaimana menjaganya?",
+                "pilihan": [
+                  {
+                    "id": "coret",
+                    "label": "Coret-coret fotonya"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Buang setelah dipakai"
+                  },
+                  {
+                    "id": "hati",
+                    "label": "Simpan dengan hati-hati"
+                  }
+                ],
+                "kunci": "hati",
+                "petunjuk": "Foto bersifat pribadi.",
+                "alasan": "Foto keluarga dijaga dengan hati-hati karena pribadi dan berharga."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menghias dan bercerita",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah bingkai dihias dengan pola dan banyak warna?",
+                "pilihan": [
+                  {
+                    "id": "hitam",
+                    "label": "Tidak, harus hitam"
+                  },
+                  {
+                    "id": "boleh",
+                    "label": "Boleh, beragam warna"
+                  },
+                  {
+                    "id": "polos",
+                    "label": "Tidak, harus polos"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Bingkai adalah tempat berkreasi.",
+                "alasan": "Bingkai boleh dihias dengan pola dan warna beragam."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat bercerita tentang keluarga, apa yang bisa kamu tambahkan?",
+                "pilihan": [
+                  {
+                    "id": "hobi",
+                    "label": "Hobi ibu atau ayah"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Cukup menyebut nama"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Tidak perlu bercerita"
+                  }
+                ],
+                "kunci": "hobi",
+                "petunjuk": "Cerita lebih menarik bila ada detailnya.",
+                "alasan": "Tambahkan detail seperti hobi atau kebiasaan keluarga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Warna, wajah, dan perasaan",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Mengenali ekspresi wajah",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana wajah yang terlihat senang?",
+                "pilihan": [
+                  {
+                    "id": "senang",
+                    "label": "Senang",
+                    "gambar": "Wajah tersenyum lebar"
+                  },
+                  {
+                    "id": "sedih",
+                    "label": "Sedih",
+                    "gambar": "Wajah dengan mulut melengkung ke bawah"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah",
+                    "gambar": "Wajah dengan alis menukik"
+                  }
+                ],
+                "kunci": "senang",
+                "petunjuk": "Lihat bentuk mulutnya.",
+                "alasan": "Wajah senang memiliki mulut tersenyum."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana wajah yang terlihat terkejut?",
+                "pilihan": [
+                  {
+                    "id": "senang",
+                    "label": "Senang",
+                    "gambar": "Wajah tersenyum lebar"
+                  },
+                  {
+                    "id": "sedih",
+                    "label": "Sedih",
+                    "gambar": "Wajah dengan mulut melengkung ke bawah"
+                  },
+                  {
+                    "id": "kaget",
+                    "label": "Terkejut",
+                    "gambar": "Wajah dengan mata bulat dan mulut terbuka"
+                  }
+                ],
+                "kunci": "kaget",
+                "petunjuk": "Lihat mata dan mulutnya.",
+                "alasan": "Wajah terkejut memiliki mata bulat dan mulut terbuka."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Warna dan suasana",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Latar biru muda memberi kesan apa?",
+                "pilihan": [
+                  {
+                    "id": "takut",
+                    "label": "Takut"
+                  },
+                  {
+                    "id": "tenang",
+                    "label": "Tenang"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah"
+                  }
+                ],
+                "kunci": "tenang",
+                "petunjuk": "Bayangkan langit pagi yang cerah.",
+                "alasan": "Latar biru muda memberi kesan tenang."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Hiasan kuning pada bingkai menampilkan rasa apa?",
+                "pilihan": [
+                  {
+                    "id": "bahagia",
+                    "label": "Bahagia"
+                  },
+                  {
+                    "id": "sedih",
+                    "label": "Sedih"
+                  },
+                  {
+                    "id": "takut",
+                    "label": "Takut"
+                  }
+                ],
+                "kunci": "bahagia",
+                "petunjuk": "Kuning adalah warna cerah.",
+                "alasan": "Hiasan kuning menampilkan kebahagiaan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bercerita tentang perasaan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Wajahmu sudah tersusun. Apa yang kamu ceritakan?",
+                "pilihan": [
+                  {
+                    "id": "emosi",
+                    "label": "Perasaan dari wajah itu"
+                  },
+                  {
+                    "id": "lem",
+                    "label": "Jumlah lem yang habis"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Harga guntingnya"
+                  }
+                ],
+                "kunci": "emosi",
+                "petunjuk": "Wajah itu menunjukkan perasaan.",
+                "alasan": "Ceritakan emosi atau perasaan dari wajah yang kamu buat."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Rina menempel mulut melengkung ke bawah. Wajahnya tampak bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "sedih",
+                    "label": "Sedih"
+                  },
+                  {
+                    "id": "senang",
+                    "label": "Senang"
+                  },
+                  {
+                    "id": "kaget",
+                    "label": "Terkejut"
+                  }
+                ],
+                "kunci": "sedih",
+                "petunjuk": "Mulut melengkung ke bawah bukan senyum.",
+                "alasan": "Mulut melengkung ke bawah membuat wajah tampak sedih."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Karya dan perasaan",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita membuat karya Foto Keluargaku?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Supaya cepat pulang"
+                  },
+                  {
+                    "id": "sayang",
+                    "label": "Menunjukkan sayang keluarga"
+                  },
+                  {
+                    "id": "rusak",
+                    "label": "Supaya foto rusak"
+                  }
+                ],
+                "kunci": "sayang",
+                "petunjuk": "Pikirkan perasaanmu pada keluarga.",
+                "alasan": "Karya ini mengungkapkan kasih sayang dan bangga pada keluarga."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang bisa kita ungkapkan lewat karya seni?",
+                "pilihan": [
+                  {
+                    "id": "jam",
+                    "label": "Jam pulang sekolah"
+                  },
+                  {
+                    "id": "rasa",
+                    "label": "Perasaan dan pengalaman"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga alat gambar"
+                  }
+                ],
+                "kunci": "rasa",
+                "petunjuk": "Karya bisa bercerita tentang dirimu.",
+                "alasan": "Karya seni bisa mengungkapkan perasaan dan pengalaman kita."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1113 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-2",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 2,
+    "judul": "KPK dan FPB",
+    "konsep": "kelipatan, kelipatan persekutuan terkecil (KPK), faktor, faktor persekutuan terbesar (FPB), bilangan prima, faktorisasi prima, dan penerapan KPK dan FPB dalam masalah sehari-hari",
+    "tujuan": [
+      "menentukan kelipatan bilangan,",
+      "menentukan kelipatan persekutuan dua bilangan atau lebih,",
+      "menentukan kelipatan persekutuan terkecil dua bilangan atau lebih,",
+      "menentukan faktor suatu bilangan,",
+      "menentukan faktor persekutuan dua bilangan atau lebih,",
+      "menentukan faktor persekutuan terbesar suatu bilangan atau lebih,",
+      "memahami bilangan prima,",
+      "menentukan bilangan prima di bawah 100,",
+      "menentukan faktor prima suatu bilangan,",
+      "menentukan KPK dan FPB dengan menggunakan bilangan prima,",
+      "menyelesaikan masalah yang berkaitan dengan KPK dan FPB,",
+      "membuat kesimpulan dari permasalahan yang berkaitan dengan KPK dan FPB, dan",
+      "mengevaluasi kebenaran pernyataan yang terkait dengan KPK dan FPB."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 43-96; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 29-62.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 43 (nomor 2.1-2.13). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "kelipatan",
+      "arti": "Hasil kali bilangan dengan 1, 2, 3, dan seterusnya. Kelipatan 3: 3, 6, 9, 12, ..."
+    },
+    {
+      "kata": "kelipatan persekutuan",
+      "arti": "Kelipatan yang sama dari dua bilangan atau lebih."
+    },
+    {
+      "kata": "KPK",
+      "arti": "Kelipatan persekutuan terkecil: kelipatan bersama yang paling kecil."
+    },
+    {
+      "kata": "faktor",
+      "arti": "Bilangan yang membagi habis suatu bilangan. Faktor 12: 1, 2, 3, 4, 6, 12."
+    },
+    {
+      "kata": "FPB",
+      "arti": "Faktor persekutuan terbesar: faktor bersama yang paling besar."
+    },
+    {
+      "kata": "bilangan prima",
+      "arti": "Bilangan yang hanya bisa dibagi 1 dan dirinya sendiri. Bilangan 1 bukan prima."
+    },
+    {
+      "kata": "saringan Eratosthenes",
+      "arti": "Cara mencari bilangan prima dengan menghapus kelipatan 2, 3, 5, 7, dan seterusnya."
+    },
+    {
+      "kata": "faktorisasi prima",
+      "arti": "Menulis bilangan sebagai hasil kali bilangan prima, misalnya 12 = 2 × 2 × 3."
+    },
+    {
+      "kata": "pohon faktor",
+      "arti": "Gambar bercabang untuk memecah bilangan menjadi faktor primanya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "kpk-fpb-tertukar",
+      "anggapan": "KPK dan FPB tertukar, misalnya FPB 18 dan 24 dianggap 72.",
+      "pelurusan": "KPK dicari dari kelipatan dan hasilnya besar. FPB dicari dari faktor dan hasilnya kecil."
+    },
+    {
+      "id": "kpk-dikali-langsung",
+      "anggapan": "KPK dua bilangan selalu dihitung dengan mengalikan keduanya.",
+      "pelurusan": "Hasil kali memang kelipatan bersama, tetapi belum tentu yang terkecil. KPK 6 dan 8 adalah 24, bukan 48."
+    },
+    {
+      "id": "kpk-tiga-dua-saja",
+      "anggapan": "KPK tiga bilangan dicari dari dua bilangan saja.",
+      "pelurusan": "Kelipatan bersama harus sama untuk ketiga bilangan."
+    },
+    {
+      "id": "faktor-kelipatan-tertukar",
+      "anggapan": "Yang ditulis kelipatan, padahal yang diminta faktor.",
+      "pelurusan": "Faktor membagi habis bilangan, jadi tidak lebih dari bilangan itu. Kelipatan didapat dari mengalikan."
+    },
+    {
+      "id": "satu-prima",
+      "anggapan": "Bilangan 1 dianggap bilangan prima.",
+      "pelurusan": "Bilangan prima punya tepat dua faktor. Angka 1 hanya punya satu faktor, jadi bukan prima."
+    },
+    {
+      "id": "kpk-faktor-sama-saja",
+      "anggapan": "KPK dengan faktorisasi prima hanya mengalikan faktor yang sama.",
+      "pelurusan": "Faktor yang berpasangan ditulis sekali, lalu semua faktor yang tidak berpasangan juga dikalikan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kelipatan",
+      "judul": "Kelipatan bilangan",
+      "penjelasan": [
+        "Kelipatan 3 adalah hasil kali 3 dengan 1, 2, 3, dan seterusnya.",
+        "Jadi kelipatan 3 adalah 3, 6, 9, 12, 15, dan seterusnya.",
+        "Angka 0 dari 0 × 3 tidak dihitung sebagai kelipatan 3.",
+        "Pada tabel 1-100, kelipatan bilangan membentuk pola yang menarik."
+      ],
+      "contoh": [
+        "Kelipatan 6: 6, 12, 18, 24, 30, 36.",
+        "Kelipatan 8: 8, 16, 24, 32, 40, 48."
+      ],
+      "ideInteraksi": "Tepuk Bilangan Kelipatan: angka berjalan 1, 2, 3, ...; anak mengetuk tombol tepuk tepat pada kelipatan 3.",
+      "gambar": [
+        "Anak-anak duduk melingkar bermain tepuk bilangan kelipatan.",
+        "Tabel bilangan 1-100 dengan kelipatan 3 diwarnai."
+      ]
+    },
+    {
+      "id": "kpk",
+      "judul": "Kelipatan persekutuan terkecil (KPK)",
+      "penjelasan": [
+        "Kelipatan yang sama dari dua bilangan disebut kelipatan persekutuan.",
+        "Kelipatan persekutuan yang paling kecil disebut KPK.",
+        "Tulis kelipatan tiap bilangan, lalu tandai bilangan yang sama.",
+        "Kelipatan 4 dan 5 yang sama adalah 20, 40, dan seterusnya. KPK-nya 20."
+      ],
+      "contoh": [
+        "Tepuk kelipatan 2 dan Hore kelipatan 3: pada 6, 12, 18 kita tepuk dan bilang Hore bersama."
+      ],
+      "ideInteraksi": "Dua baris kelipatan berjalan berdampingan; bilangan yang muncul di kedua baris menyala, yang pertama diberi mahkota KPK."
+    },
+    {
+      "id": "kpk-jadwal",
+      "judul": "KPK untuk jadwal bersama",
+      "penjelasan": [
+        "KPK membantu mencari kapan dua kegiatan terjadi bersama lagi.",
+        "Nisa berenang tiap 3 hari, Yohana tiap 4 hari.",
+        "KPK 3 dan 4 adalah 12.",
+        "Mereka bersama lagi 12 hari setelah 3 Agustus, yaitu 15 Agustus."
+      ],
+      "contoh": [
+        "Dinda les piano tiap 5 hari, Amelia tiap 2 hari. Bersama 14 Juli, bersama lagi 24 Juli."
+      ],
+      "ideInteraksi": "Kalender Agustus: anak menandai jadwal Nisa dan Yohana dengan dua warna; tanggal yang bertanda dua warna menyala.",
+      "gambar": [
+        "Kalender Agustus dengan jadwal latihan renang Nisa dan Yohana."
+      ]
+    },
+    {
+      "id": "faktor",
+      "judul": "Faktor bilangan",
+      "penjelasan": [
+        "Faktor adalah bilangan yang membagi habis tanpa sisa.",
+        "Kertas 12 petak bisa dipotong sama panjang 1, 2, 3, 4, 6, atau 12 petak.",
+        "Jadi faktor 12 adalah 1, 2, 3, 4, 6, dan 12.",
+        "Faktor selalu berpasangan, misalnya 2 × 9 = 18 dan 3 × 6 = 18."
+      ],
+      "contoh": [
+        "Faktor 18: 1, 2, 3, 6, 9, 18."
+      ],
+      "ideInteraksi": "Pita kertas 12 petak dipotong dengan gunting digital; potongan yang tidak bersisa dicatat ke tabel faktor.",
+      "gambar": [
+        "Enam pita kertas berpetak sepanjang 12 petak, tiap pita dipotong sama panjang dengan ukuran berbeda."
+      ]
+    },
+    {
+      "id": "fpb",
+      "judul": "Faktor persekutuan terbesar (FPB)",
+      "penjelasan": [
+        "Faktor yang sama dari dua bilangan disebut faktor persekutuan.",
+        "Faktor persekutuan yang paling besar disebut FPB.",
+        "Faktor 12: 1, 2, 3, 4, 6, 12. Faktor 18: 1, 2, 3, 6, 9, 18.",
+        "Faktor yang sama 1, 2, 3, 6. Jadi FPB 12 dan 18 adalah 6."
+      ],
+      "contoh": [
+        "Lubang congklak bernomor faktor 12 dan faktor 18 yang berisi dua biji: 1, 2, 3, 6."
+      ],
+      "ideInteraksi": "Papan congklak bernomor 1-14: anak menaruh biji merah di faktor 12 dan biji putih di faktor 18; lubang berisi dua biji menyala.",
+      "gambar": [
+        "Dua papan congklak berdekatan dengan lubang bernomor dan biji dua warna."
+      ]
+    },
+    {
+      "id": "fpb-membagi",
+      "judul": "FPB untuk membagi sama banyak",
+      "penjelasan": [
+        "FPB membantu membagi benda ke kelompok sebanyak-banyaknya dengan isi sama.",
+        "Ibu Nisa punya 24 mawar merah dan 18 mawar putih.",
+        "FPB 24 dan 18 adalah 6, jadi paling banyak 6 vas.",
+        "Setiap vas berisi 4 mawar merah dan 3 mawar putih."
+      ],
+      "contoh": [
+        "36 susu, 48 permen, 24 biskuit: FPB 12, jadi 12 paket berisi 3 susu, 4 permen, 2 biskuit."
+      ],
+      "ideInteraksi": "Anak membagi mawar ke vas satu per satu bergiliran; jumlah vas bisa diubah sampai semua vas berisi sama.",
+      "gambar": [
+        "24 tangkai mawar merah dan 18 tangkai mawar putih dibagi ke 6 vas."
+      ]
+    },
+    {
+      "id": "bilangan-prima",
+      "judul": "Bilangan prima",
+      "penjelasan": [
+        "Bilangan prima hanya bisa dibagi 1 dan dirinya sendiri.",
+        "Bilangan 1 bukan bilangan prima.",
+        "Saringan Eratosthenes: hapus 1, lalu hapus kelipatan 2, 3, 5, 7 berikutnya.",
+        "Bilangan yang tersisa pada tabel 1-100 adalah bilangan prima."
+      ],
+      "contoh": [
+        "Bilangan prima terkecil: 2, 3, 5, 7, 11, 13, 17."
+      ],
+      "ideInteraksi": "Tabel 1-100: anak mengetuk 2 lalu semua kelipatan 2 berikutnya tercoret; diulang untuk 3, 5, dan 7.",
+      "gambar": [
+        "Tabel bilangan 1-100 dengan kelipatan 2, 3, 5, 7 tercoret warna berbeda."
+      ]
+    },
+    {
+      "id": "faktorisasi-prima",
+      "judul": "Faktorisasi prima, KPK, dan FPB",
+      "penjelasan": [
+        "Setiap bilangan bisa ditulis sebagai hasil kali bilangan prima.",
+        "Pohon faktor memecah bilangan sampai semua ujungnya bilangan prima.",
+        "FPB: kalikan faktor prima yang berpasangan, cukup sekali.",
+        "KPK: faktor yang berpasangan ditulis sekali, lalu kalikan dengan faktor yang tidak berpasangan."
+      ],
+      "contoh": [
+        "72 = 2 × 2 × 2 × 3 × 3.",
+        "150 = 2 × 3 × 5 × 5.",
+        "FPB 72 dan 150 = 2 × 3 = 6. KPK-nya 1.800."
+      ],
+      "ideInteraksi": "Pohon faktor tumbuh: anak memecah 60 menjadi 2 × 30, lalu terus sampai daun-daunnya bilangan prima berwarna.",
+      "gambar": [
+        "Pohon faktor 196 dan 300."
+      ]
+    }
+  ],
+  "ideGame": "Congklak Faktor: dua pemain menaruh biji di lubang bernomor faktor bilangan masing-masing; lubang berisi dua biji adalah faktor persekutuan, yang bernomor terbesar menjadi FPB (dari Eksplorasi 2.4A).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat papan congklak dari kardus dan gelas bekas, lalu bermain mencari faktor bilangan kurang dari 14 bersama (Interaksi dengan Orang Tua BG hlm. 95).",
+      "belum-konsisten": "Bermain Tepuk Bilangan Kelipatan di rumah, lalu bagi kue atau buah ke piring sama banyak untuk melatih faktor dan FPB.",
+      "perlu-didampingi": "Mulai dari membagi benda: 12 kelereng dibagi ke beberapa gelas tanpa sisa. Catat banyak gelas yang bisa. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A-B: kelipatan dan KPK (TP 1-3, 11).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kelipatan bilangan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang semuanya kelipatan 6?",
+                "pilihan": [
+                  {
+                    "id": "12-18-24-30",
+                    "label": "12, 18, 24, 30"
+                  },
+                  {
+                    "id": "12-18-24-32",
+                    "label": "12, 18, 24, 32"
+                  },
+                  {
+                    "id": "6-8-10-12",
+                    "label": "6, 8, 10, 12"
+                  }
+                ],
+                "kunci": "12-18-24-30",
+                "petunjuk": "Kalikan 6 dengan 2, 3, 4, dan 5.",
+                "alasan": "6 × 2 = 12, 6 × 3 = 18, 6 × 4 = 24, 6 × 5 = 30."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang semuanya kelipatan 8?",
+                "pilihan": [
+                  {
+                    "id": "8-18-28-38",
+                    "label": "8, 18, 28, 38"
+                  },
+                  {
+                    "id": "4-8-12-16",
+                    "label": "4, 8, 12, 16"
+                  },
+                  {
+                    "id": "8-16-24-32",
+                    "label": "8, 16, 24, 32"
+                  }
+                ],
+                "kunci": "8-16-24-32",
+                "petunjuk": "Tambah 8 setiap langkah.",
+                "alasan": "8, 8 + 8 = 16, 16 + 8 = 24, 24 + 8 = 32."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Tepuk Bilangan Kelipatan 3. Pada bilangan mana kita bertepuk?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Kelipatan 3 adalah 3, 6, 9, 12, ...",
+                "alasan": "9 = 3 × 3, jadi 9 kelipatan 3."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menentukan KPK",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa KPK dari 5 dan 7?",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "70",
+                    "label": "70"
+                  },
+                  {
+                    "id": "35",
+                    "label": "35"
+                  }
+                ],
+                "kunci": "35",
+                "petunjuk": "Tulis kelipatan 5 dan 7, cari yang sama paling kecil.",
+                "alasan": "Kelipatan 5: ..., 30, 35. Kelipatan 7: ..., 28, 35. Yang pertama sama adalah 35."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa KPK dari 6 dan 8?",
+                "pilihan": [
+                  {
+                    "id": "48",
+                    "label": "48"
+                  },
+                  {
+                    "id": "24",
+                    "label": "24"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "24",
+                "petunjuk": "Jangan langsung dikali. Cari kelipatan bersama yang paling kecil.",
+                "alasan": "Kelipatan 6: 6, 12, 18, 24. Kelipatan 8: 8, 16, 24. KPK-nya 24."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa KPK dari 3, 4, dan 5?",
+                "pilihan": [
+                  {
+                    "id": "60",
+                    "label": "60"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "60",
+                "petunjuk": "Kelipatan bersama harus sama untuk ketiga bilangan.",
+                "alasan": "60 adalah kelipatan 3, 4, dan 5 yang paling kecil."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Jadwal bersama",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Nisa berenang tiap 3 hari, Yohana tiap 4 hari. Mereka berenang bersama 3 Agustus. Kapan bersama lagi?",
+                "pilihan": [
+                  {
+                    "id": "10-agustus",
+                    "label": "10 Agustus"
+                  },
+                  {
+                    "id": "15-agustus",
+                    "label": "15 Agustus"
+                  },
+                  {
+                    "id": "7-agustus",
+                    "label": "7 Agustus"
+                  }
+                ],
+                "kunci": "15-agustus",
+                "petunjuk": "Cari KPK 3 dan 4, lalu tambahkan ke tanggal 3.",
+                "alasan": "KPK 3 dan 4 = 12. 3 Agustus + 12 hari = 15 Agustus."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Dinda les piano tiap 5 hari, Amelia tiap 2 hari. Mereka berlatih bersama 14 Juli. Kapan bersama lagi?",
+                "pilihan": [
+                  {
+                    "id": "24-juli",
+                    "label": "24 Juli"
+                  },
+                  {
+                    "id": "21-juli",
+                    "label": "21 Juli"
+                  },
+                  {
+                    "id": "16-juli",
+                    "label": "16 Juli"
+                  }
+                ],
+                "kunci": "24-juli",
+                "petunjuk": "Cari KPK 5 dan 2.",
+                "alasan": "KPK 5 dan 2 = 10. 14 Juli + 10 hari = 24 Juli."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Asep berenang tiap 3 hari, Lukas tiap 5 hari. Mereka berenang bersama 20 Agustus. Kapan bersama lagi?",
+                "pilihan": [
+                  {
+                    "id": "28-agustus",
+                    "label": "28 Agustus"
+                  },
+                  {
+                    "id": "4-september",
+                    "label": "4 September"
+                  },
+                  {
+                    "id": "23-agustus",
+                    "label": "23 Agustus"
+                  }
+                ],
+                "kunci": "4-september",
+                "petunjuk": "KPK 3 dan 5 berapa? Agustus punya 31 hari.",
+                "alasan": "KPK 3 dan 5 = 15. 20 Agustus + 15 hari = 4 September."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab C-D: faktor dan FPB (TP 4-6, 11-12).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Faktor bilangan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang semuanya faktor dari 24?",
+                "pilihan": [
+                  {
+                    "id": "1-2-3-4-5-6-12-24",
+                    "label": "1, 2, 3, 4, 5, 6, 12, 24"
+                  },
+                  {
+                    "id": "24-48-72-96",
+                    "label": "24, 48, 72, 96"
+                  },
+                  {
+                    "id": "1-2-3-4-6-8-12-24",
+                    "label": "1, 2, 3, 4, 6, 8, 12, 24"
+                  }
+                ],
+                "kunci": "1-2-3-4-6-8-12-24",
+                "petunjuk": "Cari bilangan yang membagi 24 tanpa sisa.",
+                "alasan": "24 habis dibagi 1, 2, 3, 4, 6, 8, 12, dan 24. Angka 5 tidak membagi habis."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang semuanya faktor dari 18?",
+                "pilihan": [
+                  {
+                    "id": "1-2-3-4-6-18",
+                    "label": "1, 2, 3, 4, 6, 18"
+                  },
+                  {
+                    "id": "1-2-3-6-9-18",
+                    "label": "1, 2, 3, 6, 9, 18"
+                  },
+                  {
+                    "id": "18-36-54",
+                    "label": "18, 36, 54"
+                  }
+                ],
+                "kunci": "1-2-3-6-9-18",
+                "petunjuk": "Faktor saling berpasangan: 1 × 18, 2 × 9, 3 × 6.",
+                "alasan": "Faktor 18 adalah 1, 2, 3, 6, 9, 18."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pita 12 petak dipotong sama panjang tanpa sisa. Ukuran potongan mana yang bisa?",
+                "pilihan": [
+                  {
+                    "id": "5-petak",
+                    "label": "5 petak"
+                  },
+                  {
+                    "id": "7-petak",
+                    "label": "7 petak"
+                  },
+                  {
+                    "id": "4-petak",
+                    "label": "4 petak"
+                  }
+                ],
+                "kunci": "4-petak",
+                "petunjuk": "Ukuran potongan harus membagi 12 tanpa sisa.",
+                "alasan": "12 : 4 = 3 potong tanpa sisa. 5 dan 7 menyisakan kertas."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menentukan FPB",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa FPB dari 15 dan 35?",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "105",
+                    "label": "105"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Tulis faktor 15 dan faktor 35, cari yang sama paling besar.",
+                "alasan": "Faktor 15: 1, 3, 5, 15. Faktor 35: 1, 5, 7, 35. FPB-nya 5."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa FPB dari 12 dan 42?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "84",
+                    "label": "84"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Faktor yang sama: 1, 2, 3, ... Mana yang paling besar?",
+                "alasan": "Faktor persekutuan 12 dan 42: 1, 2, 3, 6. FPB-nya 6."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa FPB dari 8 dan 20?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "40",
+                    "label": "40"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Faktor 8: 1, 2, 4, 8. Cari yang juga faktor 20.",
+                "alasan": "Faktor persekutuan 8 dan 20: 1, 2, 4. FPB-nya 4."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Membagi sama banyak",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada 24 mawar merah dan 18 mawar putih. Isi tiap vas harus sama. Paling banyak berapa vas?",
+                "pilihan": [
+                  {
+                    "id": "3-vas",
+                    "label": "3 vas"
+                  },
+                  {
+                    "id": "42-vas",
+                    "label": "42 vas"
+                  },
+                  {
+                    "id": "6-vas",
+                    "label": "6 vas"
+                  }
+                ],
+                "kunci": "6-vas",
+                "petunjuk": "Cari FPB 24 dan 18.",
+                "alasan": "FPB 24 dan 18 = 6. Tiap vas berisi 4 merah dan 3 putih."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Dania punya 36 susu, 48 permen, dan 24 biskuit. Isi tiap paket sama. Paling banyak berapa paket?",
+                "pilihan": [
+                  {
+                    "id": "6-paket",
+                    "label": "6 paket"
+                  },
+                  {
+                    "id": "12-paket",
+                    "label": "12 paket"
+                  },
+                  {
+                    "id": "24-paket",
+                    "label": "24 paket"
+                  }
+                ],
+                "kunci": "12-paket",
+                "petunjuk": "Cari FPB 36, 48, dan 24.",
+                "alasan": "FPB-nya 12. Tiap paket berisi 3 susu, 4 permen, 2 biskuit."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada 12 siswa perempuan dan 18 siswa laki-laki. Isi tiap kelompok sama. Paling banyak berapa kelompok?",
+                "pilihan": [
+                  {
+                    "id": "3-kelompok",
+                    "label": "3 kelompok"
+                  },
+                  {
+                    "id": "6-kelompok",
+                    "label": "6 kelompok"
+                  },
+                  {
+                    "id": "36-kelompok",
+                    "label": "36 kelompok"
+                  }
+                ],
+                "kunci": "6-kelompok",
+                "petunjuk": "Cari FPB 12 dan 18.",
+                "alasan": "FPB 12 dan 18 = 6. Tiap kelompok berisi 2 perempuan dan 3 laki-laki."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab E: bilangan prima dan faktorisasi prima (TP 7-10, 13).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bilangan prima",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bilangan prima?",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  },
+                  {
+                    "id": "21",
+                    "label": "21"
+                  }
+                ],
+                "kunci": "13",
+                "petunjuk": "Bilangan prima hanya bisa dibagi 1 dan dirinya sendiri.",
+                "alasan": "13 hanya habis dibagi 1 dan 13. 15 = 3 × 5, 21 = 3 × 7."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan bilangan prima?",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Bilangan prima punya tepat dua faktor.",
+                "alasan": "1 hanya punya satu faktor, jadi bukan prima. 2 dan 7 prima."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Saringan Eratosthenes: setelah menghapus 1, kelipatan bilangan apa yang dihapus pertama?",
+                "pilihan": [
+                  {
+                    "id": "kelipatan-1",
+                    "label": "Kelipatan 1"
+                  },
+                  {
+                    "id": "kelipatan-10",
+                    "label": "Kelipatan 10"
+                  },
+                  {
+                    "id": "kelipatan-2",
+                    "label": "Kelipatan 2"
+                  }
+                ],
+                "kunci": "kelipatan-2",
+                "petunjuk": "Ingat langkahnya: ambil bilangan prima terkecil.",
+                "alasan": "Ambil 2, lalu hapus semua kelipatan 2 berikutnya."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Faktorisasi prima",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Faktorisasi prima dari 60 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "2-x-2-x-3-x-5",
+                    "label": "2 × 2 × 3 × 5"
+                  },
+                  {
+                    "id": "2-x-3-x-10",
+                    "label": "2 × 3 × 10"
+                  },
+                  {
+                    "id": "4-x-3-x-5",
+                    "label": "4 × 3 × 5"
+                  }
+                ],
+                "kunci": "2-x-2-x-3-x-5",
+                "petunjuk": "Semua faktornya harus bilangan prima.",
+                "alasan": "60 = 2 × 2 × 3 × 5. Angka 10 dan 4 bukan prima."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Faktorisasi prima dari 96 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "2-x-2-x-2-x-2-x-2-x-3",
+                    "label": "2 × 2 × 2 × 2 × 2 × 3"
+                  },
+                  {
+                    "id": "2-x-2-x-2-x-2-x-3",
+                    "label": "2 × 2 × 2 × 2 × 3"
+                  },
+                  {
+                    "id": "2-x-2-x-2-x-3-x-3",
+                    "label": "2 × 2 × 2 × 3 × 3"
+                  }
+                ],
+                "kunci": "2-x-2-x-2-x-2-x-2-x-3",
+                "petunjuk": "Bagi 96 dengan 2 terus sampai tidak bisa.",
+                "alasan": "96 = 32 × 3 = 2 × 2 × 2 × 2 × 2 × 3."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Faktorisasi prima dari 12 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "2-x-2-x-3",
+                    "label": "2 × 2 × 3"
+                  },
+                  {
+                    "id": "2-x-6",
+                    "label": "2 × 6"
+                  },
+                  {
+                    "id": "3-x-4",
+                    "label": "3 × 4"
+                  }
+                ],
+                "kunci": "2-x-2-x-3",
+                "petunjuk": "Pecah terus sampai semua faktornya prima.",
+                "alasan": "12 = 2 × 6 = 2 × 2 × 3."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "KPK dan FPB faktor prima",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "42 = 2 × 3 × 7 dan 60 = 2 × 2 × 3 × 5. Berapa FPB-nya?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "420",
+                    "label": "420"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Kalikan faktor prima yang berpasangan, cukup sekali.",
+                "alasan": "Yang berpasangan 2 dan 3. FPB = 2 × 3 = 6."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "42 = 2 × 3 × 7 dan 60 = 2 × 2 × 3 × 5. Berapa KPK-nya?",
+                "pilihan": [
+                  {
+                    "id": "420",
+                    "label": "420"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "2520",
+                    "label": "2.520"
+                  }
+                ],
+                "kunci": "420",
+                "petunjuk": "Faktor berpasangan ditulis sekali, lalu kalikan semua sisanya.",
+                "alasan": "KPK = 2 × 3 × 2 × 5 × 7 = 420."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "15 = 3 × 5 dan 28 = 2 × 2 × 7. Berapa FPB-nya?",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "420",
+                    "label": "420"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Adakah faktor prima yang berpasangan?",
+                "alasan": "Tidak ada faktor prima yang sama, jadi FPB-nya 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Masalah KPK dan FPB serta menilai pernyataan (TP 11-13).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Soal cerita KPK",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Lampu merah menyala tiap 15, 24, dan 36 detik. Ketiganya menyala bersama pukul 15.30. Setelah berapa detik menyala bersama lagi?",
+                "pilihan": [
+                  {
+                    "id": "75-detik",
+                    "label": "75 detik"
+                  },
+                  {
+                    "id": "3-detik",
+                    "label": "3 detik"
+                  },
+                  {
+                    "id": "360-detik",
+                    "label": "360 detik"
+                  }
+                ],
+                "kunci": "360-detik",
+                "petunjuk": "Ini soal KPK dari 15, 24, dan 36.",
+                "alasan": "KPK 15, 24, dan 36 = 360. Jadi setelah 360 detik atau 6 menit."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Bus 2B datang tiap 15 menit, 3A tiap 20 menit, 1D tiap 30 menit. Ketiganya datang bersama pukul 10.20. Kapan bersama lagi?",
+                "pilihan": [
+                  {
+                    "id": "1050",
+                    "label": "10.50"
+                  },
+                  {
+                    "id": "1120",
+                    "label": "11.20"
+                  },
+                  {
+                    "id": "1105",
+                    "label": "11.05"
+                  }
+                ],
+                "kunci": "1120",
+                "petunjuk": "Cari KPK 15, 20, dan 30 dalam menit.",
+                "alasan": "KPK-nya 60 menit. 10.20 + 1 jam = 11.20."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Warung menerima telur tiap 3 hari, beras tiap 5 hari, gula tiap 7 hari. Ketiganya datang bersama hari ini. Setelah berapa hari bersama lagi?",
+                "pilihan": [
+                  {
+                    "id": "15-hari",
+                    "label": "15 hari"
+                  },
+                  {
+                    "id": "35-hari",
+                    "label": "35 hari"
+                  },
+                  {
+                    "id": "105-hari",
+                    "label": "105 hari"
+                  }
+                ],
+                "kunci": "105-hari",
+                "petunjuk": "Cari KPK 3, 5, dan 7.",
+                "alasan": "3, 5, dan 7 tidak punya faktor bersama selain 1. KPK = 3 × 5 × 7 = 105."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Soal cerita FPB",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Dania membuat 60 nastar dan 72 kue kacang. Isi tiap kemasan sama. Paling banyak berapa kemasan?",
+                "pilihan": [
+                  {
+                    "id": "6-kemasan",
+                    "label": "6 kemasan"
+                  },
+                  {
+                    "id": "24-kemasan",
+                    "label": "24 kemasan"
+                  },
+                  {
+                    "id": "12-kemasan",
+                    "label": "12 kemasan"
+                  }
+                ],
+                "kunci": "12-kemasan",
+                "petunjuk": "Cari FPB 60 dan 72.",
+                "alasan": "FPB 60 dan 72 = 12. Tiap kemasan berisi 5 nastar dan 6 kue kacang."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 24 siswa laki-laki dan 36 siswa perempuan paduan suara. Tiap baris sama banyak dan tidak campur. Paling banyak berapa siswa per baris?",
+                "pilihan": [
+                  {
+                    "id": "12-siswa",
+                    "label": "12 siswa"
+                  },
+                  {
+                    "id": "6-siswa",
+                    "label": "6 siswa"
+                  },
+                  {
+                    "id": "72-siswa",
+                    "label": "72 siswa"
+                  }
+                ],
+                "kunci": "12-siswa",
+                "petunjuk": "Banyak siswa per baris harus membagi habis 24 dan 36.",
+                "alasan": "FPB 24 dan 36 = 12. Ada 2 baris laki-laki dan 3 baris perempuan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Menilai pernyataan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Asep berkata FPB dari 18 dan 24 adalah 72. Lukas berkata 72 adalah KPK-nya. Siapa yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "asep",
+                    "label": "Asep"
+                  },
+                  {
+                    "id": "keduanya",
+                    "label": "Keduanya"
+                  },
+                  {
+                    "id": "lukas",
+                    "label": "Lukas"
+                  }
+                ],
+                "kunci": "lukas",
+                "petunjuk": "Cek: apakah 72 membagi 18 dan 24, atau habis dibagi keduanya?",
+                "alasan": "72 habis dibagi 18 dan 24, jadi 72 adalah KPK. FPB-nya 6."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah pernyataan ini tepat: FPB dari 30 dan 90 adalah 90?",
+                "pilihan": [
+                  {
+                    "id": "tepat",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "tidak-tepat-fpb-nya-30",
+                    "label": "Tidak tepat, FPB-nya 30"
+                  }
+                ],
+                "kunci": "tidak-tepat-fpb-nya-30",
+                "petunjuk": "FPB tidak mungkin lebih besar dari bilangan terkecilnya.",
+                "alasan": "90 bukan faktor 30. FPB 30 dan 90 adalah 30; 90 adalah KPK-nya."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Apakah pernyataan ini tepat: FPB dari 42 dan 60 adalah 6?",
+                "pilihan": [
+                  {
+                    "id": "tepat",
+                    "label": "Tepat"
+                  },
+                  {
+                    "id": "tidak-tepat",
+                    "label": "Tidak tepat"
+                  }
+                ],
+                "kunci": "tepat",
+                "petunjuk": "Faktor prima yang sama dari 42 dan 60 apa saja?",
+                "alasan": "42 = 2 × 3 × 7 dan 60 = 2 × 2 × 3 × 5. FPB = 2 × 3 = 6."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kelipatan didapat dari mengalikan; faktor adalah bilangan yang membagi habis.",
+    "KPK adalah kelipatan bersama terkecil, dipakai untuk mencari kapan kejadian terjadi bersama lagi.",
+    "FPB adalah faktor bersama terbesar, dipakai untuk membagi benda sama banyak ke kelompok sebanyak-banyaknya.",
+    "Bilangan prima hanya bisa dibagi 1 dan dirinya sendiri; 1 bukan prima.",
+    "KPK dan FPB juga bisa dicari dengan faktorisasi prima dan pohon faktor."
+  ]
+}

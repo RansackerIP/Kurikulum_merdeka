@@ -1,0 +1,467 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "ipas-3-4",
+  "fase": "B",
+  "elemen": [
+    "Pemahaman IPAS",
+    "Keterampilan Proses"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "ipas-3-3"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III (Edisi Revisi)",
+      "penulis": "Aldilla Kusumawardhani, Kristianti Fatimah, Nur Ilmi Setianingsih",
+      "tahun": 2025,
+      "isbn": "978-634-00-2167-7",
+      "file": "sumber/kelas-3/ipas/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III (Edisi Revisi)",
+      "penulis": "Aldilla Kusumawardhani, Kristianti Fatimah, Nur Ilmi Setianingsih",
+      "tahun": 2025,
+      "isbn": "978-634-00-2163-9",
+      "file": "sumber/kelas-3/ipas/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Menganalisis siklus hidup makhluk hidup dan upaya pelestariannya.",
+      "elemen": "Pemahaman IPAS",
+      "halaman": {
+        "bukuGuru": [
+          "6"
+        ]
+      }
+    },
+    {
+      "teks": "Keterampilan Proses: Mampu menerapkan keterampilan proses yang meliputi: Mengamati: Murid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya. Mempertanyakan dan Memprediksi: Secara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya. Merencanakan dan Melakukan Penyelidikan: Dengan panduan guru, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana. Memproses, Menganalisis Data dan Informasi: Dengan panduan guru, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola. Murid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan. Mengevaluasi dan Refleksi: Murid melakukan refleksi terhadap penyelidikan yang sudah dilakukan. Mengomunikasikan Hasil: Murid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+      "elemen": "Keterampilan Proses",
+      "halaman": {
+        "bukuGuru": [
+          "5-6"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Peserta didik dapat menceritakan kembali siklus hidup hewan dan tumbuhan beserta upaya pelestariannya.",
+      "halaman": {
+        "bukuGuru": [
+          "102"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Rahasia Kehidupan Hewan",
+      "pembagian": "buku",
+      "materiId": [
+        "berkembang-biak",
+        "mirip-induk",
+        "metamorfosis",
+        "dua-jenis-metamorfosis",
+        "lestarikan-hewan"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "108-117"
+        ],
+        "bukuSiswa": [
+          "69-80"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Rahasia Tumbuhan Tumbuh",
+      "pembagian": "buku",
+      "materiId": [
+        "bagian-tumbuhan",
+        "siklus-tumbuhan",
+        "faktor-dan-pelestarian-tumbuhan"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "118-129"
+        ],
+        "bukuSiswa": [
+          "80-88"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "70-71"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "72"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "70"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "71"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "69-70"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "72"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "67"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "73"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "73"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "132"
+        ],
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "132"
+        ],
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "74"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "75"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "74-75"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "76"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "78-79"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "77"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "121"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "120-121"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "122"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "121"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "82"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "129"
+        ],
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "124-125"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "124"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "88"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "86"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "85"
+        ],
+        "bukuSiswa": [
+          "81"
+        ]
+      }
+    }
+  ],
+  "alatBantu": [
+    "alat-lingkaran-siklus",
+    "alat-kartu-kebiasaan",
+    "alat-tiga-gelas-tanam",
+    "alat-bagian-tumbuhan"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-B dari buku; pemecahan A menjadi 5 bagian dan B menjadi 3 bagian mengikuti peta materi BG hlm. 102 dan urutan kegiatan Buku Siswa, tetapi pengelompokannya usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari kisah Si Miu, gambar siklus hewan, percobaan tiga gelas, dan diorama siklus."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan semua varian disusun penyusun dari isi Buku Siswa, Panduan Guru, dan Uji Kompetensi; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diturunkan dari percobaan kacang hijau (BS hlm. 84), Memilih Tantangan akuarium ulat, dan Tindak Lanjut Panduan Guru."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab. Kata kunci buku: daur hidup hewan, metamorfosis, daur hidup tumbuhan, kelestarian alam (BS hlm. 68)."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "semua-metamorfosis dari BG hlm. 117 (metamorfosis hanya pada hewan tertentu); siklus-berhenti dan hanya-dari-biji dari Pemantapan Konsep (BG hlm. 129-130); ulat-tak-berguna dari Belajar Lebih Lanjut BS hlm. 78-79."
+    }
+  ],
+  "catatanReview": [
+    "Tabel 4.1 Panduan Guru menulis kode TP '3.4', padahal teksnya sama dengan ATP 3.6 (BG hlm. 8) dan Sumatif bab ini menyebut TP 3.6 (BG hlm. 130). Teks TP ditulis persis; kode dianggap 3.6.",
+    "Buku Siswa menulis metamorfosis sempurna 'ada tahap pupa' (hlm. 74), tetapi kunci Panduan Guru (hlm. 132) menggolongkan katak sebagai metamorfosis sempurna padahal siklus katak tidak punya pupa. Soal app tidak menanyakan jenis metamorfosis katak. Mohon guru memutuskan.",
+    "Kunci Uji Kompetensi capung (telur-nimfa-capung dewasa, tidak sempurna) tidak dijadikan soal karena gambarnya di buku tidak ada di bagian materi; bisa ditambah sebagai varian nanti.",
+    "Fungsi bagian tumbuhan diambil dari Panduan Guru (Tabel 4.7 dan gambar bagian tumbuhan, hlm. 120-122), karena Buku Siswa hanya meminta anak mengamati.",
+    "Banyak soal memakai jenis 'urutkan' (siklus ayam, kucing, kupu-kupu, katak, pepaya, tomat), karena TP menuntut mengurutkan fase. Jenis ini belum tampil di app (Standar v1); slot lain di putaran yang sama menguji isi serupa dengan pilihan.",
+    "Prasyarat ipas-3-3 adalah simpulan penyusun (konsep siklus hidup manusia). Panduan Guru hanya menyebut ciri makhluk hidup sebagai prasyarat.",
+    "Teks PDF Panduan Guru kehilangan sebagian huruf; teks TP dan CP dipulihkan dari kode glif. Mohon dicek ulang ejaannya."
+  ]
+}

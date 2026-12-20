@@ -1,0 +1,975 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-2-3",
+    "kelas": 2,
+    "mapel": "musik",
+    "nomor": 3,
+    "judul": "Berkreasi Menggunakan Alat Musik Sederhana",
+    "konsep": "ragam alat musik ritmis dan melodis: cara memainkan, warna suara, pola irama, serta merawat dan membersihkannya",
+    "tujuan": [
+      "Pada bab ini, peserta didik mengimitasi bunyi menggunakan alat musik melalui pola irama dan bunyi dasar ragam musik berbentuk melodi dan ritmis.",
+      "Peserta didik mempelajari jenis-jenis alat musik, bunyi yang dihasilkan, serta cara merawat dan membersihkannya."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas II (Edisi Revisi 2024) hlm. 81-105 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, asesmen formatif hlm. 91, 97-99, LKPD hlm. 104-105). Subbab A-B = Kegiatan 1-2 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "pola irama",
+      "arti": "Pola ketukan pada lagu."
+    },
+    {
+      "kata": "timbre",
+      "arti": "Warna suara atau ciri bunyi alat musik."
+    },
+    {
+      "kata": "dipetik",
+      "arti": "Senarnya ditarik dengan jari, seperti gitar."
+    },
+    {
+      "kata": "digesek",
+      "arti": "Senarnya digosok dengan penggesek, seperti biola."
+    },
+    {
+      "kata": "ensambel",
+      "arti": "Bermain musik bersama-sama."
+    },
+    {
+      "kata": "merawat",
+      "arti": "Menjaga alat musik tetap bersih dan awet."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "irama-timbre-sama",
+      "anggapan": "Pola irama dan timbre itu sama.",
+      "pelurusan": "Pola irama tentang ketukan. Timbre tentang warna suara."
+    },
+    {
+      "id": "semua-dipukul",
+      "anggapan": "Semua alat musik dimainkan dengan dipukul.",
+      "pelurusan": "Ada yang dipetik, ditiup, digesek, ditekan, dan digoyang."
+    },
+    {
+      "id": "tidak-perlu-dibersihkan",
+      "anggapan": "Alat musik tidak perlu dibersihkan.",
+      "pelurusan": "Alat musik dibersihkan supaya awet dan sehat dipakai."
+    }
+  ],
+  "materi": [
+    {
+      "id": "pola-irama",
+      "judul": "Pola irama",
+      "penjelasan": [
+        "Lagu punya pola ketukan.",
+        "Pola ketukan disebut pola irama.",
+        "Kita bisa menirukannya dengan tepuk tangan.",
+        "Bisa juga dengan entakan kaki atau gerakan.",
+        "Naik-Naik ke Puncak Gunung terasa lebih lambat.",
+        "Kalau Kau Suka Hati terasa lebih cepat.",
+        "Pola irama cocok dimainkan dengan gendang atau rebana."
+      ],
+      "contoh": [
+        "Tepuk tangan mengikuti ketukan Kalau Kau Suka Hati.",
+        "Badan bergoyang kanan kiri mengikuti irama."
+      ],
+      "ideInteraksi": "Dua lagu diputar bergantian. Anak mengetuk gendang di layar mengikuti ketukan, lalu memilih lagu mana yang lebih cepat.",
+      "gambar": [
+        "Anak bertepuk dan bergoyang ke kanan-kiri mengikuti lagu; gendang dan rebana."
+      ]
+    },
+    {
+      "id": "warna-suara-alat",
+      "judul": "Warna suara alat musik",
+      "penjelasan": [
+        "Setiap alat musik punya bunyi khas.",
+        "Bunyi khas itu disebut timbre atau warna suara.",
+        "Bunyi gitar berbeda dengan bunyi drum.",
+        "Bunyi suling berbeda dengan bunyi rebana.",
+        "Dengarkan, lalu ceritakan bedanya dengan kata-katamu."
+      ],
+      "ideInteraksi": "Anak mengetuk kartu alat musik satu per satu untuk mendengar bunyinya, lalu memilih kata untuk bunyinya: nyaring, bening, atau gelap.",
+      "gambar": [
+        "Gitar, drum, suling, dan rebana berjajar dengan gelombang bunyi yang berbeda bentuk."
+      ]
+    },
+    {
+      "id": "jenis-alat-musik",
+      "judul": "Ragam alat musik",
+      "penjelasan": [
+        "Ada alat musik tiup, seperti suling dan trompet.",
+        "Ada alat musik petik, seperti gitar.",
+        "Ada alat musik gesek, seperti biola.",
+        "Ada alat musik perkusi, seperti drum dan gendang.",
+        "Ada juga alat musik yang digoyang, seperti angklung."
+      ],
+      "contoh": [
+        "Suling ditiup.",
+        "Gitar dipetik.",
+        "Biola digesek."
+      ],
+      "ideInteraksi": "Anak menyeret kartu alat musik ke lima rak: tiup, petik, gesek, perkusi, goyang. Tiap kartu berbunyi saat diletakkan.",
+      "gambar": [
+        "Rak alat musik: suling, trompet, gitar, biola, drum, gendang, angklung."
+      ]
+    },
+    {
+      "id": "alat-musik-buatan",
+      "judul": "Alat musik buatan sendiri",
+      "penjelasan": [
+        "Tidak punya alat musik? Kita bisa membuatnya.",
+        "Botol bisa diisi biji-bijian, lalu digoyang.",
+        "Gelas bisa dipukul pelan dengan sendok.",
+        "Meja dan ember juga bisa berbunyi.",
+        "Ayo bermain musik dengan alat buatan sendiri!"
+      ],
+      "contoh": [
+        "Botol plastik berisi kacang hijau.",
+        "Gelas dan sendok."
+      ],
+      "ideInteraksi": "Anak memilih botol dan isinya (beras, kacang, kerikil) lalu menggoyangkannya di layar dan mendengar bunyinya.",
+      "gambar": [
+        "Botol berisi biji-bijian, gelas dan sendok, ember terbalik."
+      ]
+    },
+    {
+      "id": "cara-memainkan",
+      "judul": "Cara memainkan alat musik",
+      "penjelasan": [
+        "Gitar dimainkan dengan dipetik.",
+        "Drum dan rebana dimainkan dengan dipukul.",
+        "Trompet dan suling dimainkan dengan ditiup.",
+        "Biola dimainkan dengan digesek.",
+        "Pianika dan keyboard dimainkan dengan ditekan.",
+        "Angklung dimainkan dengan digoyang."
+      ],
+      "ideInteraksi": "Anak menggerakkan jari di layar sesuai cara memainkan: memetik senar gitar, memukul drum, menggoyang angklung.",
+      "gambar": [
+        "Tangan memetik gitar, memukul drum, meniup trompet, menggesek biola, menekan keyboard, menggoyang angklung."
+      ]
+    },
+    {
+      "id": "ritmis-melodis",
+      "judul": "Bunyi ritmis dan melodis",
+      "penjelasan": [
+        "Alat musik ritmis tidak bernada.",
+        "Contohnya tamborin, gendang, dan rebana.",
+        "Alat musik melodis bernada.",
+        "Contohnya pianika, gitar, keyboard, dan biola.",
+        "Di pianika, nada C ditekan ibu jari kanan.",
+        "Nada D dengan telunjuk, nada E dengan jari tengah."
+      ],
+      "contoh": [
+        "Pola ritmis: tak tak tak di rebana.",
+        "Pola melodi: C D E di pianika."
+      ],
+      "ideInteraksi": "Pianika di layar dengan tuts C, D, E berwarna. Anak menekan tuts sesuai warna jari yang menyala.",
+      "gambar": [
+        "Tangan kanan di atas tuts pianika: ibu jari di C, telunjuk di D, jari tengah di E."
+      ]
+    },
+    {
+      "id": "bermain-bersama",
+      "judul": "Bermain bersama",
+      "penjelasan": [
+        "Ayo bermain musik bersama!",
+        "Guru memainkan melodi lagu.",
+        "Kamu mengiringi dengan alat musik ritmis.",
+        "Setiap alat musik punya tugas.",
+        "Bunyinya jadi indah kalau dimainkan bersama."
+      ],
+      "contoh": [
+        "Guru memainkan melodi Ibu Kita Kartini, anak memukul rebana."
+      ],
+      "ideInteraksi": "Melodi diputar. Anak memilih rebana atau tamborin dan mengetuk mengikuti lampu ketukan.",
+      "gambar": [
+        "Guru memainkan pianika, anak-anak memainkan rebana dan tamborin."
+      ]
+    },
+    {
+      "id": "merawat-alat-musik",
+      "judul": "Merawat alat musik",
+      "penjelasan": [
+        "Alat musik harus dirawat.",
+        "Bersihkan alat musik dengan kain.",
+        "Bersihkan sebelum dan sesudah dipakai.",
+        "Lalu simpan di tempatnya dengan rapi.",
+        "Alat musik bersih jadi awet dan bunyinya bagus.",
+        "Jari kita juga tetap bersih dan sehat."
+      ],
+      "contoh": [
+        "Mengelap pianika dengan kain bersih."
+      ],
+      "ideInteraksi": "Alat musik berdebu muncul di layar. Anak mengusap dengan kain sampai bersih, lalu menyeretnya ke lemari.",
+      "gambar": [
+        "Guru dan anak membersihkan alat musik dengan kain, lalu menyimpannya di lemari."
+      ]
+    }
+  ],
+  "ideGame": "Toko Alat Musik: pembeli datang meminta alat musik yang 'dipetik' atau 'bernada'. Anak memilih alat yang tepat, membersihkannya dengan kain, lalu menyerahkannya. Alat berbunyi saat diserahkan.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat alat musik dari barang di rumah, lalu memainkannya dan membersihkannya bersama.",
+      "belum-konsisten": "Tunjukkan satu alat musik, lalu tanyakan cara memainkannya: dipetik, dipukul, ditiup, atau digesek.",
+      "perlu-didampingi": "Mainkan alat musik sederhana bersama anak tiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Cara memainkan alat musik",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Tebak cara memainkan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Gitar dimainkan dengan cara apa?",
+                "gambar": "Gitar.",
+                "pilihan": [
+                  {
+                    "id": "dipukul",
+                    "label": "Dipukul",
+                    "kesalahan": "semua-dipukul"
+                  },
+                  {
+                    "id": "dipetik",
+                    "label": "Dipetik"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  }
+                ],
+                "kunci": "dipetik",
+                "petunjuk": "Lihat senar gitar.",
+                "alasan": "Gitar dimainkan dengan dipetik."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Drum dimainkan dengan cara apa?",
+                "gambar": "Drum set.",
+                "pilihan": [
+                  {
+                    "id": "dipetik",
+                    "label": "Dipetik"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  },
+                  {
+                    "id": "dipukul",
+                    "label": "Dipukul"
+                  }
+                ],
+                "kunci": "dipukul",
+                "petunjuk": "Drum punya permukaan bulat.",
+                "alasan": "Drum dimainkan dengan dipukul."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Trompet dimainkan dengan cara apa?",
+                "gambar": "Trompet.",
+                "pilihan": [
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  },
+                  {
+                    "id": "digesek",
+                    "label": "Digesek"
+                  },
+                  {
+                    "id": "dipukul",
+                    "label": "Dipukul",
+                    "kesalahan": "semua-dipukul"
+                  }
+                ],
+                "kunci": "ditiup",
+                "petunjuk": "Trompet punya corong untuk mulut.",
+                "alasan": "Trompet dimainkan dengan ditiup."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Biola dimainkan dengan cara apa?",
+                "gambar": "Biola dan penggeseknya.",
+                "pilihan": [
+                  {
+                    "id": "dipukul",
+                    "label": "Dipukul",
+                    "kesalahan": "semua-dipukul"
+                  },
+                  {
+                    "id": "digesek",
+                    "label": "Digesek"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  }
+                ],
+                "kunci": "digesek",
+                "petunjuk": "Biola punya penggesek panjang.",
+                "alasan": "Biola dimainkan dengan digesek."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Cara memainkan alat lain",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Angklung dimainkan dengan cara apa?",
+                "gambar": "Angklung.",
+                "pilihan": [
+                  {
+                    "id": "ditekan",
+                    "label": "Ditekan"
+                  },
+                  {
+                    "id": "dipetik",
+                    "label": "Dipetik"
+                  },
+                  {
+                    "id": "digoyang",
+                    "label": "Digoyang"
+                  }
+                ],
+                "kunci": "digoyang",
+                "petunjuk": "Angklung terbuat dari bambu yang bergetar.",
+                "alasan": "Angklung dimainkan dengan digoyang atau digetarkan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Keyboard dimainkan dengan cara apa?",
+                "gambar": "Keyboard.",
+                "pilihan": [
+                  {
+                    "id": "ditekan",
+                    "label": "Ditekan"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  },
+                  {
+                    "id": "digesek",
+                    "label": "Digesek"
+                  }
+                ],
+                "kunci": "ditekan",
+                "petunjuk": "Keyboard punya tuts.",
+                "alasan": "Keyboard dimainkan dengan menekan tutsnya."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Suling dimainkan dengan cara apa?",
+                "gambar": "Suling bambu.",
+                "pilihan": [
+                  {
+                    "id": "dipukul",
+                    "label": "Dipukul",
+                    "kesalahan": "semua-dipukul"
+                  },
+                  {
+                    "id": "ditiup",
+                    "label": "Ditiup"
+                  },
+                  {
+                    "id": "ditekan",
+                    "label": "Ditekan"
+                  }
+                ],
+                "kunci": "ditiup",
+                "petunjuk": "Suling punya lubang untuk mulut.",
+                "alasan": "Suling dimainkan dengan ditiup."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Pasangkan alat dan caranya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gitar",
+                    "gambarKiri": "Gitar.",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Drum",
+                    "gambarKiri": "Drum.",
+                    "kanan": "Dipukul"
+                  },
+                  {
+                    "kiri": "Trompet",
+                    "gambarKiri": "Trompet.",
+                    "kanan": "Ditiup"
+                  },
+                  {
+                    "kiri": "Biola",
+                    "gambarKiri": "Biola.",
+                    "kanan": "Digesek"
+                  }
+                ],
+                "petunjuk": "Ingat bagian alat yang disentuh.",
+                "alasan": "Gitar dipetik. Drum dipukul. Trompet ditiup. Biola digesek."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat musik dengan cara memainkannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pianika",
+                    "gambarKiri": "Pianika.",
+                    "kanan": "Ditekan"
+                  },
+                  {
+                    "kiri": "Rebana",
+                    "gambarKiri": "Rebana.",
+                    "kanan": "Dipukul"
+                  },
+                  {
+                    "kiri": "Gitar",
+                    "gambarKiri": "Gitar.",
+                    "kanan": "Dipetik"
+                  },
+                  {
+                    "kiri": "Angklung",
+                    "gambarKiri": "Angklung.",
+                    "kanan": "Digoyang"
+                  }
+                ],
+                "petunjuk": "Ingat bagian alat yang disentuh.",
+                "alasan": "Pianika ditekan. Rebana dipukul. Gitar dipetik. Angklung digoyang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Alat musik ritmis dan melodis",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Ritmis atau melodis",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Tamborin termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  }
+                ],
+                "kunci": "ritmis",
+                "petunjuk": "Apakah tamborin punya nada?",
+                "alasan": "Tamborin tidak bernada. Jadi tamborin alat musik ritmis."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Keyboard termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  },
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Apakah keyboard punya nada?",
+                "alasan": "Keyboard bernada. Jadi keyboard alat musik melodis."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Gendang termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  }
+                ],
+                "kunci": "ritmis",
+                "petunjuk": "Apakah gendang punya nada?",
+                "alasan": "Gendang tidak bernada. Jadi gendang alat musik ritmis."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Biola termasuk alat musik apa?",
+                "pilihan": [
+                  {
+                    "id": "ritmis",
+                    "label": "Ritmis"
+                  },
+                  {
+                    "id": "melodis",
+                    "label": "Melodis"
+                  }
+                ],
+                "kunci": "melodis",
+                "petunjuk": "Apakah biola punya nada?",
+                "alasan": "Biola bernada. Jadi biola alat musik melodis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Tugas saat bermain bersama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Saat bermain bersama, rebana memainkan apa?",
+                "pilihan": [
+                  {
+                    "id": "melodi",
+                    "label": "Melodi lagu"
+                  },
+                  {
+                    "id": "iringan",
+                    "label": "Iringan ritmis"
+                  }
+                ],
+                "kunci": "iringan",
+                "petunjuk": "Rebana tidak bernada.",
+                "alasan": "Rebana memainkan iringan ritmis."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Saat bermain bersama, pianika bisa memainkan apa?",
+                "pilihan": [
+                  {
+                    "id": "melodi",
+                    "label": "Melodi lagu"
+                  },
+                  {
+                    "id": "tak",
+                    "label": "Hanya bunyi tak"
+                  }
+                ],
+                "kunci": "melodi",
+                "petunjuk": "Pianika punya nada.",
+                "alasan": "Pianika bisa memainkan melodi lagu."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Jari di pianika",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Tangan kanan di pianika. Nada C ditekan jari apa?",
+                "pilihan": [
+                  {
+                    "id": "ibu-jari",
+                    "label": "Ibu jari"
+                  },
+                  {
+                    "id": "telunjuk",
+                    "label": "Telunjuk"
+                  },
+                  {
+                    "id": "tengah",
+                    "label": "Jari tengah"
+                  }
+                ],
+                "kunci": "ibu-jari",
+                "petunjuk": "C adalah nada pertama.",
+                "alasan": "Nada C ditekan ibu jari."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Tangan kanan di pianika. Nada D ditekan jari apa?",
+                "pilihan": [
+                  {
+                    "id": "ibu-jari",
+                    "label": "Ibu jari"
+                  },
+                  {
+                    "id": "tengah",
+                    "label": "Jari tengah"
+                  },
+                  {
+                    "id": "telunjuk",
+                    "label": "Telunjuk"
+                  }
+                ],
+                "kunci": "telunjuk",
+                "petunjuk": "D ada di sebelah C.",
+                "alasan": "Nada D ditekan jari telunjuk."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Tangan kanan di pianika. Nada E ditekan jari apa?",
+                "pilihan": [
+                  {
+                    "id": "tengah",
+                    "label": "Jari tengah"
+                  },
+                  {
+                    "id": "ibu-jari",
+                    "label": "Ibu jari"
+                  },
+                  {
+                    "id": "telunjuk",
+                    "label": "Telunjuk"
+                  }
+                ],
+                "kunci": "tengah",
+                "petunjuk": "E ada di sebelah D.",
+                "alasan": "Nada E ditekan jari tengah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Pola irama dan warna suara",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Lebih cepat atau lebih lambat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu yang terasa lebih lambat?",
+                "pilihan": [
+                  {
+                    "id": "naik",
+                    "label": "Naik-Naik ke Puncak Gunung"
+                  },
+                  {
+                    "id": "kalau",
+                    "label": "Kalau Kau Suka Hati"
+                  }
+                ],
+                "kunci": "naik",
+                "petunjuk": "Coba nyanyikan keduanya dalam hati.",
+                "alasan": "Naik-Naik ke Puncak Gunung lebih lambat daripada Kalau Kau Suka Hati."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana lagu yang terasa lebih cepat?",
+                "pilihan": [
+                  {
+                    "id": "naik",
+                    "label": "Naik-Naik ke Puncak Gunung"
+                  },
+                  {
+                    "id": "kalau",
+                    "label": "Kalau Kau Suka Hati"
+                  }
+                ],
+                "kunci": "kalau",
+                "petunjuk": "Coba nyanyikan keduanya dalam hati.",
+                "alasan": "Kalau Kau Suka Hati lebih cepat daripada Naik-Naik ke Puncak Gunung."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Timbre",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Timbre artinya apa?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat lambat lagu",
+                    "kesalahan": "irama-timbre-sama"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna suara alat musik"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Nama alat musik"
+                  }
+                ],
+                "kunci": "warna",
+                "petunjuk": "Timbre tentang ciri bunyi.",
+                "alasan": "Timbre adalah warna suara atau ciri bunyi alat musik."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Gitar dan drum dibunyikan. Mengapa bunyinya berbeda?",
+                "pilihan": [
+                  {
+                    "id": "judul",
+                    "label": "Lagunya berbeda"
+                  },
+                  {
+                    "id": "ketukan",
+                    "label": "Ketukannya sama",
+                    "kesalahan": "irama-timbre-sama"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna suaranya berbeda"
+                  }
+                ],
+                "kunci": "warna",
+                "petunjuk": "Setiap alat musik punya bunyi khas.",
+                "alasan": "Bunyinya berbeda karena warna suara atau timbrenya berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Alat musik buatan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Botol diisi biji-bijian bisa jadi apa?",
+                "pilihan": [
+                  {
+                    "id": "minum",
+                    "label": "Tempat minum"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "Alat musik"
+                  },
+                  {
+                    "id": "pot",
+                    "label": "Pot bunga"
+                  }
+                ],
+                "kunci": "alat",
+                "petunjuk": "Coba goyangkan botolnya.",
+                "alasan": "Botol berisi biji-bijian bisa menjadi alat musik."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Gelas dan sendok bisa dipakai untuk apa?",
+                "pilihan": [
+                  {
+                    "id": "alat",
+                    "label": "Membuat alat musik"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tidur siang"
+                  },
+                  {
+                    "id": "gambar",
+                    "label": "Menggambar"
+                  }
+                ],
+                "kunci": "alat",
+                "petunjuk": "Gelas dipukul pelan dengan sendok.",
+                "alasan": "Gelas dan sendok bisa dipakai membuat alat musik sederhana."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Merawat alat musik",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Cara merawat",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Alat musik dibersihkan dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "pasir",
+                    "label": "Pasir"
+                  },
+                  {
+                    "id": "lumpur",
+                    "label": "Lumpur"
+                  },
+                  {
+                    "id": "kain",
+                    "label": "Kain"
+                  }
+                ],
+                "kunci": "kain",
+                "petunjuk": "Pilih yang lembut dan bersih.",
+                "alasan": "Alat musik dibersihkan dengan kain."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kapan alat musik dibersihkan?",
+                "pilihan": [
+                  {
+                    "id": "tidak",
+                    "label": "Tidak perlu dibersihkan",
+                    "kesalahan": "tidak-perlu-dibersihkan"
+                  },
+                  {
+                    "id": "sebelum-sesudah",
+                    "label": "Sebelum dan sesudah dipakai"
+                  }
+                ],
+                "kunci": "sebelum-sesudah",
+                "petunjuk": "Alat musik dipakai bergantian.",
+                "alasan": "Alat musik dibersihkan sebelum dan sesudah dipakai."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa alat musik harus dirawat?",
+                "pilihan": [
+                  {
+                    "id": "awet",
+                    "label": "Supaya awet dan bunyinya bagus"
+                  },
+                  {
+                    "id": "rusak",
+                    "label": "Supaya cepat rusak"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Supaya lebih berat"
+                  }
+                ],
+                "kunci": "awet",
+                "petunjuk": "Pikirkan alat musik yang dipakai lama.",
+                "alasan": "Alat musik dirawat supaya awet dan kualitas suaranya terjaga."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Urutan memakai alat musik",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun urutan memakai alat musik.",
+                "butir": [
+                  "Ambil alat musik",
+                  "Mainkan alat musik",
+                  "Bersihkan dengan kain",
+                  "Simpan di tempatnya"
+                ],
+                "petunjuk": "Simpan adalah langkah terakhir.",
+                "alasan": "Setelah bermain, alat musik dibersihkan lalu disimpan."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun urutan belajar merawat alat musik.",
+                "butir": [
+                  "Guru memberi contoh",
+                  "Kamu mencoba membersihkan",
+                  "Simpan dengan rapi"
+                ],
+                "petunjuk": "Lihat contoh guru dulu.",
+                "alasan": "Guru memberi contoh, kita mencoba, lalu menyimpannya dengan rapi."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bersih dan sehat",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Alat musik kotor bisa membuat apa?",
+                "pilihan": [
+                  {
+                    "id": "sakit",
+                    "label": "Kita bisa sakit"
+                  },
+                  {
+                    "id": "pintar",
+                    "label": "Kita jadi pintar"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Kita jadi tinggi"
+                  }
+                ],
+                "kunci": "sakit",
+                "petunjuk": "Kotoran bisa menempel di jari.",
+                "alasan": "Jari yang terkena kotoran alat musik bisa membuat kita sakit."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Alat musik sekolah dipakai siapa saja?",
+                "pilihan": [
+                  {
+                    "id": "aku",
+                    "label": "Hanya aku"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Semua teman"
+                  }
+                ],
+                "kunci": "semua",
+                "petunjuk": "Alat musik sekolah milik bersama.",
+                "alasan": "Alat musik sekolah dipakai bersama, jadi harus dijaga kebersihannya."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Alat musik ada yang dipetik, dipukul, ditiup, digesek, ditekan, dan digoyang.",
+    "Alat musik ritmis tidak bernada. Alat musik melodis bernada.",
+    "Setiap alat musik punya warna suara atau timbre.",
+    "Kita bisa membuat alat musik dari botol dan biji-bijian.",
+    "Bersihkan alat musik dengan kain, lalu simpan dengan rapi."
+  ]
+}

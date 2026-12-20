@@ -1,0 +1,837 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-1-4",
+    "kelas": 1,
+    "mapel": "big",
+    "nomor": 4,
+    "judul": "My number is ten",
+    "konsep": "bilangan one sampai ten dan kalimat My number is",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu menyebutkan jumlah benda milik mereka yang berjumlah 1-10 dengan menggunakan kata my dan your..",
+      "Children are able to count numbers 1-10.",
+      "Children are able to use possessive pronouns my and your."
+    ],
+    "sumber": "My Next Words Grade I, Teacher's Book (2021) hlm. 22-27; Student's Book hlm. 35-42",
+    "catatan": "Unit 4 buku My Next Words. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi; guru Miss Rahma (Bu Rahma), Miss Nina, Mr. Togar (Pak Togar). Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "number",
+      "arti": "angka, bilangan"
+    },
+    {
+      "kata": "one, two, three",
+      "arti": "satu, dua, tiga"
+    },
+    {
+      "kata": "ten",
+      "arti": "sepuluh"
+    },
+    {
+      "kata": "little",
+      "arti": "kecil"
+    },
+    {
+      "kata": "pencil",
+      "arti": "pensil"
+    },
+    {
+      "kata": "What is your number?",
+      "arti": "Angkamu berapa?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "two-ten",
+      "anggapan": "Two dan ten dianggap sama karena sama-sama berawal t.",
+      "pelurusan": "Two itu dua. Ten itu sepuluh. Dengar bunyi akhirnya."
+    },
+    {
+      "id": "six-seven",
+      "anggapan": "Six dan seven tertukar karena sama-sama berawal s.",
+      "pelurusan": "Six itu enam. Seven itu tujuh, bunyinya lebih panjang."
+    }
+  ],
+  "materi": [
+    {
+      "id": "hitung-ikan",
+      "judul": "Ayo menghitung ikan",
+      "penjelasan": [
+        "Lihat, ada banyak ikan.",
+        "Ayo hitung dalam bahasa Inggris.",
+        "One, two, three, four, five.",
+        "Six, seven, eight, nine, ten.",
+        "Kak Tata sebut angkanya. Kamu tunjuk angkanya."
+      ],
+      "contoh": [
+        "One fish.",
+        "Ten fish."
+      ],
+      "ideInteraksi": "Anak mengetuk ikan satu per satu. Tiap ketukan, Kak Tata menghitung dalam bahasa Inggris.",
+      "gambar": [
+        "Kolam dengan sepuluh ikan berwarna-warni."
+      ]
+    },
+    {
+      "id": "satu-sampai-sepuluh",
+      "judul": "One sampai ten",
+      "penjelasan": [
+        "Ini angka satu. One.",
+        "Dua, two. Tiga, three. Empat, four. Lima, five.",
+        "Enam, six. Tujuh, seven. Delapan, eight.",
+        "Sembilan, nine. Sepuluh, ten.",
+        "Ucapkan bersama Kak Tata, lalu warnai angkanya."
+      ],
+      "contoh": [
+        "1 one",
+        "5 five",
+        "10 ten"
+      ],
+      "ideInteraksi": "Angka 1 sampai 10 bermata lucu. Anak mengetuk angka untuk mendengar namanya, lalu mewarnainya.",
+      "gambar": [
+        "Angka 1-10 bermata dan berkaki, siap diwarnai."
+      ]
+    },
+    {
+      "id": "my-number-is",
+      "judul": "My number is eight",
+      "penjelasan": [
+        "Made mengambil sebuah kartu angka.",
+        "Kartunya bertuliskan angka 8.",
+        "Made bilang: My number is eight.",
+        "Artinya: angkaku delapan.",
+        "Untuk bertanya, kita bilang: What is your number?"
+      ],
+      "contoh": [
+        "My number is eight.",
+        "What is your number?"
+      ],
+      "ideInteraksi": "Anak mengetuk tumpukan kartu. Satu kartu terbuka, anak memilih kalimat My number is yang tepat.",
+      "gambar": [
+        "Made memegang kartu angka 8 dengan gelembung My number is eight."
+      ]
+    },
+    {
+      "id": "survei-angka",
+      "judul": "Survei angka teman",
+      "penjelasan": [
+        "Bagikan kartu angka kepada teman.",
+        "Tanya temanmu: What is your number?",
+        "Temanmu menjawab: My number is, lalu angkanya.",
+        "Tulis nama dan angka temanmu di tabel.",
+        "Contoh: Made, angka 8."
+      ],
+      "contoh": [
+        "Made, 8."
+      ],
+      "ideInteraksi": "Lima tokoh memegang kartu tertutup. Anak bertanya, tokoh menjawab, anak menulis angkanya di tabel.",
+      "gambar": [
+        "Tabel survei No, Name, Number; baris pertama Made, 8."
+      ]
+    },
+    {
+      "id": "lagu-pensil",
+      "judul": "Lagu My Little Pencils",
+      "penjelasan": [
+        "Ayo bernyanyi sambil menghitung pensil.",
+        "One little, two little, three little pencils.",
+        "Four little, five little, six little pencils.",
+        "Seven little, eight little, nine little pencils.",
+        "Ten little pencils."
+      ],
+      "ideInteraksi": "Setiap angka dinyanyikan, satu pensil kecil muncul dan berbaris. Anak ikut mengetuk pensil.",
+      "gambar": [
+        "Sepuluh pensil kecil berbaris dengan not lagu."
+      ]
+    },
+    {
+      "id": "dengar-tulis-angka",
+      "judul": "Dengar, centang, dan tulis",
+      "penjelasan": [
+        "Dengarkan angka yang Kak Tata sebut.",
+        "Kak Tata bilang: It is five.",
+        "Centang angka 5. Angka lain diberi silang.",
+        "Lalu dengar lagi dan tulis angkanya di kotak."
+      ],
+      "ideInteraksi": "Kak Tata menyebut angka. Anak mencentang kartu angka yang tepat, lalu menulis angkanya di kotak dengan jari.",
+      "gambar": [
+        "Angka 1-10 berwarna dengan kotak centang di sampingnya.",
+        "Empat kotak kosong untuk menulis angka."
+      ]
+    }
+  ],
+  "ideGame": "Ambil kartu: anak mengetuk tumpukan kartu angka. Kartu terbuka, anak menyebut My number is lalu angkanya; ikan sebanyak angka itu berenang masuk kolam.",
+  "latihan": {
+    "saran": {
+      "baik": "Hitung benda di rumah dalam bahasa Inggris, misalnya sendok atau sandal, sampai ten.",
+      "belum-konsisten": "Main kartu angka: tunjukkan angka, anak berkata My number is, lalu angkanya.",
+      "perlu-didampingi": "Hitung jari bersama pelan-pelan: one sampai five, lalu six sampai ten. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal nama bilangan one sampai ten",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama angka",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Angka berapa ini?",
+                "kutipan": "7",
+                "pilihan": [
+                  {
+                    "id": "seven",
+                    "label": "seven"
+                  },
+                  {
+                    "id": "six",
+                    "label": "six"
+                  },
+                  {
+                    "id": "eight",
+                    "label": "eight"
+                  }
+                ],
+                "kunci": "seven",
+                "petunjuk": "Hitung: one, two, ... sampai angka ini.",
+                "alasan": "Angka 7 dibaca seven."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Angka berapa ini?",
+                "kutipan": "3",
+                "pilihan": [
+                  {
+                    "id": "four",
+                    "label": "four"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "two",
+                    "label": "two"
+                  }
+                ],
+                "kunci": "three",
+                "petunjuk": "Hitung: one, two, three.",
+                "alasan": "Angka 3 dibaca three."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Angka berapa ini?",
+                "kutipan": "9",
+                "pilihan": [
+                  {
+                    "id": "ten",
+                    "label": "ten"
+                  },
+                  {
+                    "id": "nine",
+                    "label": "nine"
+                  },
+                  {
+                    "id": "five",
+                    "label": "five"
+                  }
+                ],
+                "kunci": "nine",
+                "petunjuk": "Angka ini sebelum ten.",
+                "alasan": "Angka 9 dibaca nine."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Mencari angka yang disebut",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang, It is five. Mana angkanya?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Five itu lima.",
+                "alasan": "Five artinya lima. Jadi, angka 5."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang, It is two. Mana angkanya?",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Two itu dua.",
+                "alasan": "Two artinya dua. Jadi, angka 2."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Kak Tata bilang, It is ten. Mana angkanya?",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Ten itu sepuluh.",
+                "alasan": "Ten artinya sepuluh. Jadi, angka 10."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Angka dan namanya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan angka dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "1",
+                    "kanan": "one"
+                  },
+                  {
+                    "kiri": "2",
+                    "kanan": "two"
+                  },
+                  {
+                    "kiri": "3",
+                    "kanan": "three"
+                  }
+                ],
+                "petunjuk": "Hitung dari one.",
+                "alasan": "1 one, 2 two, 3 three."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan angka dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "4",
+                    "kanan": "four"
+                  },
+                  {
+                    "kiri": "5",
+                    "kanan": "five"
+                  },
+                  {
+                    "kiri": "6",
+                    "kanan": "six"
+                  }
+                ],
+                "petunjuk": "Lanjutkan hitungan dari three.",
+                "alasan": "4 four, 5 five, 6 six."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan angka dengan namanya.",
+                "pasangan": [
+                  {
+                    "kiri": "7",
+                    "kanan": "seven"
+                  },
+                  {
+                    "kiri": "8",
+                    "kanan": "eight"
+                  },
+                  {
+                    "kiri": "9",
+                    "kanan": "nine"
+                  },
+                  {
+                    "kiri": "10",
+                    "kanan": "ten"
+                  }
+                ],
+                "petunjuk": "Lanjutkan hitungan dari six.",
+                "alasan": "7 seven, 8 eight, 9 nine, 10 ten."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memakai My number is dan menghitung benda",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menyebut angka di kartu",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Made memegang kartu 8. Apa kata Made?",
+                "gambar": "Made memegang kartu angka 8.",
+                "pilihan": [
+                  {
+                    "id": "your-number-is-eight",
+                    "label": "Your number is eight."
+                  },
+                  {
+                    "id": "my-number-is-eight",
+                    "label": "My number is eight."
+                  },
+                  {
+                    "id": "my-number-is-three",
+                    "label": "My number is three."
+                  }
+                ],
+                "kunci": "my-number-is-eight",
+                "petunjuk": "Lihat kartu di tangan Made.",
+                "alasan": "Kartunya 8. Jadi, My number is eight."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Cici memegang kartu 4. Apa kata Cici?",
+                "gambar": "Cici memegang kartu angka 4.",
+                "pilihan": [
+                  {
+                    "id": "my-number-is-five",
+                    "label": "My number is five."
+                  },
+                  {
+                    "id": "your-number-is-four",
+                    "label": "Your number is four."
+                  },
+                  {
+                    "id": "my-number-is-four",
+                    "label": "My number is four."
+                  }
+                ],
+                "kunci": "my-number-is-four",
+                "petunjuk": "Lihat kartu di tangan Cici.",
+                "alasan": "Kartunya 4. Jadi, My number is four."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Joshua memegang kartu 6. Apa kata Joshua?",
+                "gambar": "Joshua memegang kartu angka 6.",
+                "pilihan": [
+                  {
+                    "id": "my-name-is-six",
+                    "label": "My name is six."
+                  },
+                  {
+                    "id": "my-number-is-six",
+                    "label": "My number is six."
+                  },
+                  {
+                    "id": "my-number-is-seven",
+                    "label": "My number is seven."
+                  }
+                ],
+                "kunci": "my-number-is-six",
+                "petunjuk": "Lihat kartu di tangan Joshua.",
+                "alasan": "Kartunya 6. Jadi, My number is six."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Bertanya angka teman",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin tahu angka di kartu teman. Apa pertanyaanmu?",
+                "pilihan": [
+                  {
+                    "id": "what-is-your-name",
+                    "label": "What is your name?"
+                  },
+                  {
+                    "id": "how-are-you",
+                    "label": "How are you?"
+                  },
+                  {
+                    "id": "what-is-your-number",
+                    "label": "What is your number?"
+                  }
+                ],
+                "kunci": "what-is-your-number",
+                "petunjuk": "Kamu bertanya tentang angka.",
+                "alasan": "Untuk bertanya angka: What is your number?"
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Aisyah bertanya ke Made tentang kartunya. Apa kata Aisyah?",
+                "gambar": "Aisyah menunjuk kartu tertutup di tangan Made.",
+                "pilihan": [
+                  {
+                    "id": "what-is-your-number",
+                    "label": "What is your number?"
+                  },
+                  {
+                    "id": "my-number-is-eight",
+                    "label": "My number is eight."
+                  },
+                  {
+                    "id": "goodbye-made",
+                    "label": "Goodbye, Made."
+                  }
+                ],
+                "kunci": "what-is-your-number",
+                "petunjuk": "Aisyah bertanya, bukan menjawab.",
+                "alasan": "Untuk bertanya angka: What is your number?"
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Made menjawab, My number is eight. Apa pertanyaannya?",
+                "pilihan": [
+                  {
+                    "id": "how-are-you",
+                    "label": "How are you?"
+                  },
+                  {
+                    "id": "what-is-your-number",
+                    "label": "What is your number?"
+                  },
+                  {
+                    "id": "what-is-your-name",
+                    "label": "What is your name?"
+                  }
+                ],
+                "kunci": "what-is-your-number",
+                "petunjuk": "Jawabannya tentang angka.",
+                "alasan": "My number is eight menjawab What is your number?"
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menghitung benda",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa ikan?",
+                "gambar": "Enam ikan berenang di kolam.",
+                "pilihan": [
+                  {
+                    "id": "seven",
+                    "label": "seven"
+                  },
+                  {
+                    "id": "six",
+                    "label": "six"
+                  },
+                  {
+                    "id": "five",
+                    "label": "five"
+                  }
+                ],
+                "kunci": "six",
+                "petunjuk": "Ketuk ikan satu per satu sambil menghitung.",
+                "alasan": "Ada enam ikan. Enam itu six."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa pensil kecil?",
+                "gambar": "Tiga pensil kecil berbaris.",
+                "pilihan": [
+                  {
+                    "id": "four",
+                    "label": "four"
+                  },
+                  {
+                    "id": "two",
+                    "label": "two"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  }
+                ],
+                "kunci": "three",
+                "petunjuk": "Hitung pensilnya: one, two, ...",
+                "alasan": "Ada tiga pensil. Tiga itu three."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa ikan?",
+                "gambar": "Sembilan ikan berenang di kolam.",
+                "pilihan": [
+                  {
+                    "id": "eight",
+                    "label": "eight"
+                  },
+                  {
+                    "id": "ten",
+                    "label": "ten"
+                  },
+                  {
+                    "id": "nine",
+                    "label": "nine"
+                  }
+                ],
+                "kunci": "nine",
+                "petunjuk": "Ketuk ikan satu per satu sambil menghitung.",
+                "alasan": "Ada sembilan ikan. Sembilan itu nine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Mengurutkan dan menulis nama bilangan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Mengurutkan angka",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang paling kecil.",
+                "butir": [
+                  "one",
+                  "two",
+                  "three",
+                  "four"
+                ],
+                "petunjuk": "Mulai dari one.",
+                "alasan": "Urutannya: one, two, three, four."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang paling kecil.",
+                "butir": [
+                  "five",
+                  "six",
+                  "seven",
+                  "eight"
+                ],
+                "petunjuk": "Mulai dari five.",
+                "alasan": "Urutannya: five, six, seven, eight."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang paling kecil.",
+                "butir": [
+                  "seven",
+                  "eight",
+                  "nine",
+                  "ten"
+                ],
+                "petunjuk": "Ten paling besar.",
+                "alasan": "Urutannya: seven, eight, nine, ten."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi huruf nama angka",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? t_n (10)",
+                "kutipan": "t_n",
+                "pilihan": [
+                  {
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "id": "o",
+                    "label": "o"
+                  },
+                  {
+                    "id": "a",
+                    "label": "a"
+                  }
+                ],
+                "kunci": "e",
+                "petunjuk": "Ten ditulis t, e, n.",
+                "alasan": "Ten ditulis t, e, n."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? s_x (6)",
+                "kutipan": "s_x",
+                "pilihan": [
+                  {
+                    "id": "i",
+                    "label": "i"
+                  },
+                  {
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "id": "a",
+                    "label": "a"
+                  }
+                ],
+                "kunci": "i",
+                "petunjuk": "Six ditulis s, i, x.",
+                "alasan": "Six ditulis s, i, x."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang hilang? fi_e (5)",
+                "kutipan": "fi_e",
+                "pilihan": [
+                  {
+                    "id": "v",
+                    "label": "v"
+                  },
+                  {
+                    "id": "f",
+                    "label": "f"
+                  },
+                  {
+                    "id": "b",
+                    "label": "b"
+                  }
+                ],
+                "kunci": "v",
+                "petunjuk": "Five ditulis f, i, v, e.",
+                "alasan": "Five ditulis f, i, v, e."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Melengkapi lagu pensil",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? One little, two little, ___ little pencils.",
+                "kutipan": "One little, two little, ___ little pencils.",
+                "pilihan": [
+                  {
+                    "id": "three",
+                    "label": "three"
+                  },
+                  {
+                    "id": "four",
+                    "label": "four"
+                  },
+                  {
+                    "id": "ten",
+                    "label": "ten"
+                  }
+                ],
+                "kunci": "three",
+                "petunjuk": "Setelah two adalah ...",
+                "alasan": "Urutannya one, two, three."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Four little, five little, ___ little pencils.",
+                "kutipan": "Four little, five little, ___ little pencils.",
+                "pilihan": [
+                  {
+                    "id": "six",
+                    "label": "six"
+                  },
+                  {
+                    "id": "seven",
+                    "label": "seven"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  }
+                ],
+                "kunci": "six",
+                "petunjuk": "Setelah five adalah ...",
+                "alasan": "Urutannya four, five, six."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat? Seven little, eight little, ___ little pencils.",
+                "kutipan": "Seven little, eight little, ___ little pencils.",
+                "pilihan": [
+                  {
+                    "id": "nine",
+                    "label": "nine"
+                  },
+                  {
+                    "id": "ten",
+                    "label": "ten"
+                  },
+                  {
+                    "id": "six",
+                    "label": "six"
+                  }
+                ],
+                "kunci": "nine",
+                "petunjuk": "Setelah eight adalah ...",
+                "alasan": "Urutannya seven, eight, nine."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "One, two, three, four, five.",
+    "Six, seven, eight, nine, ten.",
+    "Untuk angkaku, kita bilang My number is.",
+    "Untuk bertanya, kita bilang What is your number?"
+  ]
+}

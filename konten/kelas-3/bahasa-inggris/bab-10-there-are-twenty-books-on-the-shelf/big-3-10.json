@@ -1,0 +1,844 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-10",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 10,
+    "judul": "There are twenty books on the shelf",
+    "konsep": "angka 21-50 dalam bahasa Inggris dan kalimat There are ... untuk menyebut jumlah benda di kelas",
+    "tujuan": [
+      "Pada unit 10 peserta didik mampu untuk menyebutkan angka 21–50, menghitung jumlah benda-benda di dalam kelas, mendaftar benda menggunakan angka melalui konsep “there are” (jamak).",
+      "Students are able to mention number 21-50.",
+      "Students are able to count things at the classroom.",
+      "Students are able to list the things in the classroom there is and there are."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 88-97; Student's Book hlm. 128-139",
+    "catatan": "Unit 10 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "twenty-one",
+      "arti": "Dua puluh satu, 21."
+    },
+    {
+      "kata": "thirty",
+      "arti": "Tiga puluh, 30."
+    },
+    {
+      "kata": "forty",
+      "arti": "Empat puluh, 40."
+    },
+    {
+      "kata": "fifty",
+      "arti": "Lima puluh, 50."
+    },
+    {
+      "kata": "There are",
+      "arti": "Ada (untuk benda yang banyak)."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "thirteen-thirty",
+      "anggapan": "Thirteen dan thirty sama saja.",
+      "pelurusan": "Thirteen artinya 13. Thirty artinya 30."
+    },
+    {
+      "id": "fourteen-forty",
+      "anggapan": "Forty ditulis fourty.",
+      "pelurusan": "Empat puluh ditulis forty, tanpa huruf u."
+    },
+    {
+      "id": "there-is-jamak",
+      "anggapan": "Untuk banyak benda dipakai There is.",
+      "pelurusan": "Untuk banyak benda pakai There are: There are ten pencils."
+    }
+  ],
+  "materi": [
+    {
+      "id": "berapa-siswa",
+      "judul": "How many students?",
+      "penjelasan": [
+        "Lihat gambar kelas Cici.",
+        "How many students are there?",
+        "Ayo hitung bersama.",
+        "There are twenty students.",
+        "Ada dua puluh siswa."
+      ],
+      "contoh": [
+        "How many students?",
+        "There are twenty students."
+      ],
+      "ideInteraksi": "Anak mengetuk setiap siswa di gambar kelas. Angka bertambah dan dibacakan sampai twenty.",
+      "gambar": [
+        "Ruang kelas dengan dua puluh siswa dan rak buku."
+      ]
+    },
+    {
+      "id": "angka-21-50",
+      "judul": "Numbers 21-50",
+      "penjelasan": [
+        "Ini angka setelah dua puluh.",
+        "21 twenty-one, 22 twenty-two, 23 twenty-three.",
+        "24 twenty-four sampai 29 twenty-nine.",
+        "30 thirty, 40 forty, 50 fifty.",
+        "Untuk 32 gabungkan: thirty-two."
+      ],
+      "contoh": [
+        "twenty-one",
+        "thirty",
+        "forty-five"
+      ],
+      "ideInteraksi": "Anak mengetuk kartu angka 21-50; angkanya dibacakan dan tulisannya muncul.",
+      "gambar": [
+        "Dua belas kartu angka: 21 sampai 29, 30, 40, 50."
+      ]
+    },
+    {
+      "id": "cari-kata-angka",
+      "judul": "Let's search",
+      "penjelasan": [
+        "Ada kotak berisi huruf acak.",
+        "Di dalamnya tersembunyi kata angka.",
+        "Cari ke bawah atau ke samping.",
+        "Contoh: thirty-two dan twenty-six."
+      ],
+      "contoh": [
+        "thirty-two",
+        "twenty-six",
+        "forty"
+      ],
+      "ideInteraksi": "Anak menggeser jari di kotak huruf untuk menandai kata angka yang ditemukan.",
+      "gambar": [
+        "Kotak huruf 8 x 9 berisi kata angka tersembunyi."
+      ]
+    },
+    {
+      "id": "what-is-my-number",
+      "judul": "What is my number?",
+      "penjelasan": [
+        "Ayo bermain tebak nomor.",
+        "Tanya teman: What is my number?",
+        "Teman menjawab: Your number is thirty-two.",
+        "Lalu laporkan: Her number is thirty-two.",
+        "Untuk anak laki-laki: His number is ..."
+      ],
+      "contoh": [
+        "What is my number?",
+        "Your number is thirty-two.",
+        "Her number is thirty-two."
+      ],
+      "ideInteraksi": "Kak Tata memegang kartu nomor. Anak memilih kalimat jawaban yang cocok dengan angkanya.",
+      "gambar": [
+        "Cici memegang kartu bernomor 32, Made menebak."
+      ]
+    },
+    {
+      "id": "there-are",
+      "judul": "There are ...",
+      "penjelasan": [
+        "Untuk benda yang banyak, pakai There are.",
+        "Hitung dulu bendanya.",
+        "There are ten pencils in the box.",
+        "Sebut juga nomor kotaknya: number forty-five.",
+        "There are seven books on the table."
+      ],
+      "contoh": [
+        "There are ten pencils in the box number forty-five.",
+        "There are seven books on the table."
+      ],
+      "ideInteraksi": "Anak menghitung benda di gambar, lalu menyusun kalimat There are ... dari kartu kata.",
+      "gambar": [
+        "Kotak pensil bernomor 45 berisi sepuluh pensil."
+      ]
+    },
+    {
+      "id": "tulis-angka",
+      "judul": "Menulis angka dengan huruf",
+      "penjelasan": [
+        "Lihat jumlah buku di gambar.",
+        "Tulis angkanya dengan huruf.",
+        "23 ditulis twenty-three.",
+        "Pakai tanda hubung di tengah."
+      ],
+      "contoh": [
+        "23 = twenty-three",
+        "33 = thirty-three"
+      ],
+      "ideInteraksi": "Anak menyeret kartu kata angka ke kolom yang cocok di tabel buku pelajaran.",
+      "gambar": [
+        "Tumpukan buku social 23, math 33, science 48, story 50, art 39, music 21."
+      ]
+    },
+    {
+      "id": "bacaan-schoolyard",
+      "judul": "Bacaan In the schoolyard",
+      "penjelasan": [
+        "Ayo baca bersama.",
+        "It is a schoolyard.",
+        "The schoolyard is large and clean.",
+        "It is in front of the school.",
+        "The students play marbles in the schoolyard.",
+        "They play at breaktime."
+      ],
+      "contoh": [
+        "The students play marbles."
+      ],
+      "ideInteraksi": "Kalimat bacaan menyala satu per satu saat dibacakan. Anak menirukan, lalu menjawab pertanyaan.",
+      "gambar": [
+        "Halaman sekolah luas dan bersih, anak-anak bermain kelereng."
+      ]
+    },
+    {
+      "id": "tulis-kelas",
+      "judul": "Menulis tentang kelas",
+      "penjelasan": [
+        "Lihat gambar kelas.",
+        "Hitung benda yang ada.",
+        "Tulis kalimat dengan There are.",
+        "Contoh: There are twenty chairs in the classroom."
+      ],
+      "contoh": [
+        "There are twenty chairs in the classroom."
+      ],
+      "ideInteraksi": "Anak memilih benda di gambar kelas; app menghitungnya dan anak menyusun kalimat There are ....",
+      "gambar": [
+        "Ruang kelas berisi kursi, meja, buku, dan siswa."
+      ]
+    }
+  ],
+  "ideGame": "Toko alat tulis: pembeli meminta jumlah benda dalam bahasa Inggris (thirty-five pencils). Anak mengisi kotak bernomor dengan jumlah yang tepat.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung benda di rumah dalam bahasa Inggris, lalu berkata There are ... .",
+      "belum-konsisten": "Tunjukkan angka 21-50 di kalender atau jam, minta anak menyebutnya.",
+      "perlu-didampingi": "Bersama anak, latih beda thirteen dan thirty, fourteen dan forty."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal angka 21-50",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Angka ke kata",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Angka ini dibaca apa?",
+                "kutipan": "24",
+                "pilihan": [
+                  {
+                    "id": "twenty-four",
+                    "label": "twenty-four"
+                  },
+                  {
+                    "id": "fourteen",
+                    "label": "fourteen"
+                  },
+                  {
+                    "id": "forty-two",
+                    "label": "forty-two"
+                  }
+                ],
+                "kunci": "twenty-four",
+                "petunjuk": "Dua puluh lebih empat.",
+                "alasan": "24 dibaca twenty-four."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Angka ini dibaca apa?",
+                "kutipan": "30",
+                "pilihan": [
+                  {
+                    "id": "thirteen",
+                    "label": "thirteen"
+                  },
+                  {
+                    "id": "thirty",
+                    "label": "thirty"
+                  },
+                  {
+                    "id": "three",
+                    "label": "three"
+                  }
+                ],
+                "kunci": "thirty",
+                "petunjuk": "Tiga puluh.",
+                "alasan": "30 dibaca thirty. Thirteen itu 13."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Angka ini dibaca apa?",
+                "kutipan": "50",
+                "pilihan": [
+                  {
+                    "id": "fifty",
+                    "label": "fifty"
+                  },
+                  {
+                    "id": "fifteen",
+                    "label": "fifteen"
+                  },
+                  {
+                    "id": "five",
+                    "label": "five"
+                  }
+                ],
+                "kunci": "fifty",
+                "petunjuk": "Lima puluh.",
+                "alasan": "50 dibaca fifty. Fifteen itu 15."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Kata ke angka",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "angka",
+                "cerita": "twenty-seven",
+                "tanya": "Tulis angkanya.",
+                "kunci": 27,
+                "petunjuk": "Twenty itu 20, seven itu 7.",
+                "alasan": "Twenty-seven adalah 27."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "angka",
+                "cerita": "forty",
+                "tanya": "Tulis angkanya.",
+                "kunci": 40,
+                "petunjuk": "Forty itu empat puluh.",
+                "alasan": "Forty adalah 40."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "angka",
+                "cerita": "Your number is thirty-two.",
+                "tanya": "Tulis angkanya.",
+                "kunci": 32,
+                "petunjuk": "Thirty itu 30, two itu 2.",
+                "alasan": "Thirty-two adalah 32."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Kata dan angka",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan angkanya.",
+                "pasangan": [
+                  {
+                    "kiri": "twenty-one",
+                    "kanan": "21"
+                  },
+                  {
+                    "kiri": "thirty",
+                    "kanan": "30"
+                  },
+                  {
+                    "kiri": "fifty",
+                    "kanan": "50"
+                  }
+                ],
+                "petunjuk": "Thirty tiga puluh, fifty lima puluh.",
+                "alasan": "Twenty-one 21, thirty 30, fifty 50."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan angkanya.",
+                "pasangan": [
+                  {
+                    "kiri": "twenty-two",
+                    "kanan": "22"
+                  },
+                  {
+                    "kiri": "twenty-five",
+                    "kanan": "25"
+                  },
+                  {
+                    "kiri": "forty",
+                    "kanan": "40"
+                  }
+                ],
+                "petunjuk": "Two dua, five lima.",
+                "alasan": "Twenty-two 22, twenty-five 25, forty 40."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan angkanya.",
+                "pasangan": [
+                  {
+                    "kiri": "twenty-six",
+                    "kanan": "26"
+                  },
+                  {
+                    "kiri": "twenty-nine",
+                    "kanan": "29"
+                  },
+                  {
+                    "kiri": "twenty-three",
+                    "kanan": "23"
+                  }
+                ],
+                "petunjuk": "Six enam, nine sembilan, three tiga.",
+                "alasan": "Twenty-six 26, twenty-nine 29, twenty-three 23."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menghitung dengan There are",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Berapa bendanya?",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Tujuh buku bertumpuk di atas meja bernomor 28.",
+                "pilihan": [
+                  {
+                    "id": "there-are-seven-books",
+                    "label": "There are seven books."
+                  },
+                  {
+                    "id": "there-are-ten-books",
+                    "label": "There are ten books."
+                  },
+                  {
+                    "id": "there-are-five-books",
+                    "label": "There are five books."
+                  }
+                ],
+                "kunci": "there-are-seven-books",
+                "petunjuk": "Hitung bukunya.",
+                "alasan": "Ada tujuh buku di meja: There are seven books."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Lima gelas di atas meja bernomor 26.",
+                "pilihan": [
+                  {
+                    "id": "there-are-three-glasses",
+                    "label": "There are three glasses."
+                  },
+                  {
+                    "id": "there-are-five-glasses",
+                    "label": "There are five glasses."
+                  },
+                  {
+                    "id": "there-are-ten-glasses",
+                    "label": "There are ten glasses."
+                  }
+                ],
+                "kunci": "there-are-five-glasses",
+                "petunjuk": "Hitung gelasnya.",
+                "alasan": "Ada lima gelas di meja: There are five glasses."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Tiga botol di dalam kardus bernomor 50.",
+                "pilihan": [
+                  {
+                    "id": "there-are-three-bottles",
+                    "label": "There are three bottles."
+                  },
+                  {
+                    "id": "there-are-seven-bottles",
+                    "label": "There are seven bottles."
+                  },
+                  {
+                    "id": "there-are-ten-bottles",
+                    "label": "There are ten bottles."
+                  }
+                ],
+                "kunci": "there-are-three-bottles",
+                "petunjuk": "Hitung botolnya.",
+                "alasan": "Ada tiga botol di kotak: There are three bottles."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Nomor pada gambar",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa nomor mejanya?",
+                "gambar": "Meja bernomor 28 dengan tumpukan buku.",
+                "pilihan": [
+                  {
+                    "id": "twenty-eight",
+                    "label": "twenty-eight"
+                  },
+                  {
+                    "id": "eighteen",
+                    "label": "eighteen"
+                  },
+                  {
+                    "id": "twenty-two",
+                    "label": "twenty-two"
+                  }
+                ],
+                "kunci": "twenty-eight",
+                "petunjuk": "Lihat angka di meja: 28.",
+                "alasan": "28 dibaca twenty-eight: on the table number twenty-eight."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa nomor gelasnya?",
+                "gambar": "Gelas bernomor 49 berisi pensil.",
+                "pilihan": [
+                  {
+                    "id": "forty-nine",
+                    "label": "forty-nine"
+                  },
+                  {
+                    "id": "fourteen",
+                    "label": "fourteen"
+                  },
+                  {
+                    "id": "nineteen",
+                    "label": "nineteen"
+                  }
+                ],
+                "kunci": "forty-nine",
+                "petunjuk": "Lihat angka di gelas: 49.",
+                "alasan": "49 dibaca forty-nine: in the glass number forty-nine."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa nomor tempat pensilnya?",
+                "gambar": "Tempat pensil bernomor 37 berisi pensil.",
+                "pilihan": [
+                  {
+                    "id": "thirty-seven",
+                    "label": "thirty-seven"
+                  },
+                  {
+                    "id": "seventeen",
+                    "label": "seventeen"
+                  },
+                  {
+                    "id": "thirty",
+                    "label": "thirty"
+                  }
+                ],
+                "kunci": "thirty-seven",
+                "petunjuk": "Lihat angka di tempat pensil: 37.",
+                "alasan": "37 dibaca thirty-seven."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Tabel buku pelajaran",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada 33 buku math. Bagaimana menulisnya?",
+                "gambar": "Tumpukan buku math berlabel 33.",
+                "pilihan": [
+                  {
+                    "id": "thirty-three",
+                    "label": "thirty-three"
+                  },
+                  {
+                    "id": "thirteen",
+                    "label": "thirteen"
+                  },
+                  {
+                    "id": "forty-three",
+                    "label": "forty-three"
+                  }
+                ],
+                "kunci": "thirty-three",
+                "petunjuk": "Tiga puluh tiga.",
+                "alasan": "33 ditulis thirty-three."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Ada 48 buku science. Bagaimana menulisnya?",
+                "gambar": "Tumpukan buku science berlabel 48.",
+                "pilihan": [
+                  {
+                    "id": "eighty-four",
+                    "label": "eighty-four"
+                  },
+                  {
+                    "id": "forty-eight",
+                    "label": "forty-eight"
+                  },
+                  {
+                    "id": "fourteen",
+                    "label": "fourteen"
+                  }
+                ],
+                "kunci": "forty-eight",
+                "petunjuk": "Empat puluh delapan.",
+                "alasan": "48 ditulis forty-eight."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada 39 buku art. Bagaimana menulisnya?",
+                "gambar": "Tumpukan buku art berlabel 39.",
+                "pilihan": [
+                  {
+                    "id": "thirty-nine",
+                    "label": "thirty-nine"
+                  },
+                  {
+                    "id": "nineteen",
+                    "label": "nineteen"
+                  },
+                  {
+                    "id": "ninety-three",
+                    "label": "ninety-three"
+                  }
+                ],
+                "kunci": "thirty-nine",
+                "petunjuk": "Tiga puluh sembilan.",
+                "alasan": "39 ditulis thirty-nine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membaca dan menulis",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bacaan In the schoolyard",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "cerita": "It is a schoolyard. The schoolyard is large and clean. It is in front of the school. The students play marbles in the schoolyard. They play at breaktime.",
+                "tanya": "Bagaimana halaman sekolahnya?",
+                "pilihan": [
+                  {
+                    "id": "large-and-clean",
+                    "label": "large and clean"
+                  },
+                  {
+                    "id": "small-and-dirty",
+                    "label": "small and dirty"
+                  },
+                  {
+                    "id": "narrow-and-clean",
+                    "label": "narrow and clean"
+                  }
+                ],
+                "kunci": "large-and-clean",
+                "petunjuk": "Baca kalimat kedua.",
+                "alasan": "The schoolyard is large and clean."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "cerita": "It is a schoolyard. The schoolyard is large and clean. It is in front of the school. The students play marbles in the schoolyard. They play at breaktime.",
+                "tanya": "Di mana halaman sekolahnya?",
+                "pilihan": [
+                  {
+                    "id": "in-front-of-the-school",
+                    "label": "in front of the school"
+                  },
+                  {
+                    "id": "behind-the-canteen",
+                    "label": "behind the canteen"
+                  },
+                  {
+                    "id": "beside-the-library",
+                    "label": "beside the library"
+                  }
+                ],
+                "kunci": "in-front-of-the-school",
+                "petunjuk": "Baca kalimat ketiga.",
+                "alasan": "It is in front of the school."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "cerita": "It is a schoolyard. The schoolyard is large and clean. It is in front of the school. The students play marbles in the schoolyard. They play at breaktime.",
+                "tanya": "Apa yang dimainkan siswa?",
+                "pilihan": [
+                  {
+                    "id": "marbles",
+                    "label": "marbles"
+                  },
+                  {
+                    "id": "football",
+                    "label": "football"
+                  },
+                  {
+                    "id": "kites",
+                    "label": "kites"
+                  }
+                ],
+                "kunci": "marbles",
+                "petunjuk": "Baca kalimat keempat.",
+                "alasan": "The students play marbles. Mereka bermain kelereng."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi kalimat",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "There are seven books on the table number ___.",
+                "gambar": "Tujuh buku di atas meja bernomor 37.",
+                "pilihan": [
+                  {
+                    "id": "thirty-seven",
+                    "label": "thirty-seven"
+                  },
+                  {
+                    "id": "seventeen",
+                    "label": "seventeen"
+                  },
+                  {
+                    "id": "seventy-three",
+                    "label": "seventy-three"
+                  }
+                ],
+                "kunci": "thirty-seven",
+                "petunjuk": "Lihat angka di meja: 37.",
+                "alasan": "There are seven books on the table number thirty-seven."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Siswanya ada di mana?",
+                "kutipan": "There are many students in the ___.",
+                "gambar": "Ruang kelas penuh siswa duduk di bangku, guru di depan papan tulis.",
+                "pilihan": [
+                  {
+                    "id": "in-the-classroom",
+                    "label": "in the classroom"
+                  },
+                  {
+                    "id": "in-the-canteen",
+                    "label": "in the canteen"
+                  },
+                  {
+                    "id": "in-the-library",
+                    "label": "in the library"
+                  }
+                ],
+                "kunci": "in-the-classroom",
+                "petunjuk": "Lihat papan tulis dan bangku.",
+                "alasan": "Ada papan tulis dan bangku. There are students in the classroom."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "There are ten pencils in the box number ___.",
+                "gambar": "Kotak pensil bernomor 45.",
+                "pilihan": [
+                  {
+                    "id": "fifty-four",
+                    "label": "fifty-four"
+                  },
+                  {
+                    "id": "fifteen",
+                    "label": "fifteen"
+                  },
+                  {
+                    "id": "forty-five",
+                    "label": "forty-five"
+                  }
+                ],
+                "kunci": "forty-five",
+                "petunjuk": "Lihat angka di kotak: 45.",
+                "alasan": "There are ten pencils in the box number forty-five."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "There are",
+                  "twenty",
+                  "books",
+                  "on the shelf."
+                ],
+                "petunjuk": "Mulai dari There are.",
+                "alasan": "There are twenty books on the shelf. Ada dua puluh buku di rak."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Her number",
+                  "is",
+                  "thirty-two."
+                ],
+                "petunjuk": "Mulai dari Her number.",
+                "alasan": "Her number is thirty-two. Nomornya tiga puluh dua."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "is",
+                  "my number?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan What.",
+                "alasan": "What is my number? Berapa nomorku?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "21 twenty-one sampai 29 twenty-nine.",
+    "30 thirty, 40 forty, 50 fifty.",
+    "What is my number? Your number is thirty-two.",
+    "There are ten pencils in the box."
+  ]
+}

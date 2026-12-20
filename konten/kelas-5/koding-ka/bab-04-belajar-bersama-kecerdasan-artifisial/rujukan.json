@@ -1,0 +1,874 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "kka-5-4",
+  "fase": "C",
+  "elemen": [
+    "Pemanfaatan dan Pengembangan Kecerdasan Artifisial"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "kka-5-3"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Koding dan Kecerdasan Artifisial untuk SD/MI Kelas V",
+      "penulis": "Cahaya Arifin, Fedora, Muhammad Muslim Machbub Sulthony",
+      "tahun": 2025,
+      "isbn": "978-634-00-2041-0 (jil.1 PDF)",
+      "file": "sumber/kelas-5/koding-ka/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Koding dan Kecerdasan Artifisial untuk SD/MI Kelas V",
+      "penulis": "Cahaya Arifin, Fedora, Muhammad Muslim Machbub Sulthony",
+      "tahun": 2025,
+      "isbn": "978-634-00-2037-3 (jil.1 PDF)",
+      "file": "sumber/kelas-5/koding-ka/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Menyimulasikan secara sederhana kerja KA saat mengenali pola, mengklasifikasi benda konkret berdasarkan sifatnya, dan mengetahui bagaimana prediksi sistem KA dipengaruhi input benda konkret.",
+      "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+      "halaman": {
+        "bukuGuru": [
+          "9"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Menerapkan konsep klasifikasi dalam kehidupan sehari-hari.",
+      "halaman": {
+        "bukuGuru": [
+          "176"
+        ]
+      }
+    },
+    {
+      "teks": "Memahami bagaimana Kecerdasan Artifisial melakukan klasifikasi.",
+      "halaman": {
+        "bukuGuru": [
+          "176"
+        ]
+      }
+    },
+    {
+      "teks": "Menerapkan eksperimen klasifikasi manual vs. klasifikasi oleh Kecerdasan Artifisial.",
+      "halaman": {
+        "bukuGuru": [
+          "176"
+        ]
+      }
+    },
+    {
+      "teks": "Memahami pengaruh data input terhadap hasil klasifikasi Kecerdasan Artifisial.",
+      "halaman": {
+        "bukuGuru": [
+          "176"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Klasifikasi dalam Kehidupan Sehari-Hari",
+      "pembagian": "buku",
+      "materiId": [
+        "apa-itu-klasifikasi",
+        "klasifikasi-berganda"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "191-197"
+        ],
+        "bukuSiswa": [
+          "140-148"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Bagaimana Kecerdasan Artifisial Melakukan Klasifikasi",
+      "pembagian": "buku",
+      "materiId": [
+        "ka-belajar-mengelompokkan",
+        "langkah-ka-klasifikasi",
+        "aturan-klasifikasi"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "198-203"
+        ],
+        "bukuSiswa": [
+          "149-157"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Klasifikasi Manual dan Klasifikasi oleh Kecerdasan Artifisial",
+      "pembagian": "buku",
+      "materiId": [
+        "manual-dan-ka",
+        "ka-bisa-meleset"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "204-209"
+        ],
+        "bukuSiswa": [
+          "158-164"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Pengaruh Data Input terhadap Hasil Klasifikasi Kecerdasan Artifisial",
+      "pembagian": "buku",
+      "materiId": [
+        "data-input-dan-bias"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "209-216"
+        ],
+        "bukuSiswa": [
+          "164-176"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "222"
+        ],
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 1.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Tantangan Awal no. 4.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "140"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Tantangan Awal no. 1.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Tantangan Awal no. 2 (Salah).",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "144"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "145"
+        ]
+      },
+      "catatan": "Aktivitas 2 diskusi akhir.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuGuru": [
+          "222"
+        ],
+        "bukuSiswa": [
+          "171"
+        ]
+      },
+      "catatan": "Uji Kompetensi A no. 3.",
+      "subbab": "A"
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "subbab": "A"
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Tantangan Awal no. 3.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Tantangan Awal no. 5 (Benar).",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "151"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "153"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "217"
+        ],
+        "bukuSiswa": [
+          "150"
+        ]
+      },
+      "catatan": "Aktivitas 4 a.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "217"
+        ],
+        "bukuSiswa": [
+          "150"
+        ]
+      },
+      "catatan": "Aktivitas 4 b.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "217"
+        ],
+        "bukuSiswa": [
+          "150"
+        ]
+      },
+      "catatan": "Aktivitas 4 pertanyaan akhir.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "153"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "218"
+        ],
+        "bukuSiswa": [
+          "152"
+        ]
+      },
+      "catatan": "Aktivitas 5 no. 1; tabel warna buah dari kunci BG.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "218"
+        ],
+        "bukuSiswa": [
+          "152"
+        ]
+      },
+      "catatan": "Aktivitas 5 no. 2.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "218"
+        ],
+        "bukuSiswa": [
+          "152"
+        ]
+      },
+      "catatan": "Aktivitas 5 pertanyaan tambahan.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "153"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "156"
+        ]
+      },
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "222"
+        ],
+        "bukuSiswa": [
+          "171"
+        ]
+      },
+      "catatan": "Uji Kompetensi B.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "222"
+        ],
+        "bukuSiswa": [
+          "171"
+        ]
+      },
+      "catatan": "Uji Kompetensi B.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "222"
+        ],
+        "bukuSiswa": [
+          "171"
+        ]
+      },
+      "catatan": "Uji Kompetensi B.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p2-e4",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "219"
+        ],
+        "bukuSiswa": [
+          "157"
+        ]
+      },
+      "catatan": "Aktivitas 7 diskusi no. 3.",
+      "subbab": "B"
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "223"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 1 (Benar).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "223"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 2 (Salah); nama merek diganti jenis aplikasi.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "158"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-a4",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "158"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "223"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 4 (Salah).",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "223"
+        ],
+        "bukuSiswa": [
+          "158",
+          "172"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 3; kunci BG mencentang dua kolom, jawaban dari BS hlm. 158.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "158"
+        ]
+      },
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "221",
+          "223"
+        ],
+        "bukuSiswa": [
+          "161",
+          "172"
+        ]
+      },
+      "catatan": "Uji Kompetensi C no. 5 (Benar) dan Aktivitas 8 no. 6.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "220"
+        ],
+        "bukuSiswa": [
+          "161"
+        ]
+      },
+      "catatan": "Aktivitas 8 diskusi no. 2.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "220"
+        ],
+        "bukuSiswa": [
+          "161"
+        ]
+      },
+      "catatan": "Aktivitas 8 diskusi no. 5.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-c4",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "221"
+        ],
+        "bukuSiswa": [
+          "162"
+        ]
+      },
+      "catatan": "Kesimpulan Aktivitas 8.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "208"
+        ],
+        "bukuSiswa": [
+          "162"
+        ]
+      },
+      "catatan": "Studi Kasus no. 1.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "208"
+        ],
+        "bukuSiswa": [
+          "162"
+        ]
+      },
+      "catatan": "Studi Kasus no. 3.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "208"
+        ],
+        "bukuSiswa": [
+          "162"
+        ]
+      },
+      "catatan": "Studi Kasus no. 4.",
+      "subbab": "C"
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "223"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Uji Kompetensi D; pasangan disimpulkan dari isi BS hlm. 164-166 karena kunci BG tanpa garis.",
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "164-167"
+        ]
+      },
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "221"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Aktivitas 9 no. 1.",
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "221"
+        ],
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Aktivitas 9 no. 2.",
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "221"
+        ],
+        "bukuSiswa": [
+          "168"
+        ]
+      },
+      "catatan": "Aktivitas 10 no. 1.",
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "halaman": {
+        "bukuGuru": [
+          "221"
+        ],
+        "bukuSiswa": [
+          "168"
+        ]
+      },
+      "catatan": "Aktivitas 10 no. 2.",
+      "subbab": "D"
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "adaptasi",
+      "halaman": {
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "subbab": "D"
+    }
+  ],
+  "alatBantu": [
+    "alat-pemilah-kartu",
+    "alat-klasifikasi-berganda",
+    "alat-latih-robot-ka"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-D dari buku. A dipecah 2 bagian, B 3, C 2, D 1. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun dari aktivitas buku (Permainan Klasifikasi Berganda, Misi Klasifikasi, Eksperimen Klasifikasi, Data Beragam, Permainan Si Cerdas)."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal terbuka dan diskusi diubah menjadi pilihan dengan jawaban dari kunci BG; benar/salah ditulis Tepat/Tidak tepat; nama merek aplikasi diganti jenis aplikasinya."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diturunkan dari Tindak Lanjut dan Pengenalan Ulang Materi BG hlm. 224-226."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi buku."
+    }
+  ],
+  "catatanReview": [
+    "Elemen dari Tabel 3 BG hlm. 9-10: TP bab ini (ATP no. 11-14) masuk elemen Pemanfaatan dan Pengembangan Kecerdasan Artifisial. CP ditulis persis BG hlm. 9.",
+    "Tabel 3 BG hlm. 10 juga mencantumkan TP 'Memahami bagaimana KA belajar dari data', 'Memahami model klasifikasi sederhana', 'Memahami faktor yang memengaruhi Prediksi KA', dan 'Melakukan eksperimen dengan data' pada elemen yang sama, tetapi daftar ATP kelas V dan Tabel 4.1 hanya memuat 4 TP. Yang dipakai 4 TP Tabel 4.1.",
+    "Prasyarat kka-5-3 dari BG hlm. 178 (konsep KA dari bab sebelumnya).",
+    "Kunci Uji Kompetensi B BG hlm. 222 menulis boneka kelinci 'Cokelat' dan boneka beruang 'Putih', padahal cerita BS hlm. 171 menulis boneka beruang coklat dan boneka kelinci putih (kesalahan buku). Soal p2-e tidak memakai warna boneka.",
+    "Kunci Uji Kompetensi C BG hlm. 223 mencentang BENAR dan SALAH sekaligus untuk pernyataan no. 3. Di app dipakai Tepat, sesuai BS hlm. 158 (KA belajar dari data lalu mengelompokkan menurut pola).",
+    "Kunci Uji Kompetensi D BG hlm. 223 hanya mengulang tabel soal tanpa garis pasangan, dan kolom dampak di tabel sengaja diacak. Pasangan p4-a1 disimpulkan dari isi BS hlm. 164-166.",
+    "Warna buah Aktivitas 5 hanya tampak di gambar BS hlm. 152; tabel warnanya diambil dari kunci BG hlm. 218 (melon 'hijau muda', semangka 'hijau' menurut kulit).",
+    "BG hlm. 185 kunci Tantangan Awal no. 2 merujuk 'Aktivitas 2 (Klasifikasi Berganda)'; cocok dengan BS hlm. 144.",
+    "Buku menyebut merek (YouTube, Code.org AI for Oceans, Teachable Machine, Scratch). Di app ditulis jenis aplikasinya. Simulasi daring (AI for Oceans 'level 2 atau 3', Teachable Machine) tidak dijadikan soal karena butuh situs pihak ketiga; mohon guru menilai kesesuaian usia. Kata 'level' dari buku tidak dipakai di app.",
+    "Aktivitas terbuka tanpa kunci tunggal (Aktivitas 1, 3, 6, 11, mini proyek, refleksi) tidak dijadikan soal; dipakai sebagai bahan materi dan ide interaksi.",
+    "BS hlm. 160 menyebut Koka di Aktivitas 4; BG hlm. 198 menyebut Rafi dan Alya mengamati layar (nama ditulis dua kali di BG)."
+  ]
+}

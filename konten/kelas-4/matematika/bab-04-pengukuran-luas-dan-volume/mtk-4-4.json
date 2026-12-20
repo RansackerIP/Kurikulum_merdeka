@@ -1,0 +1,1732 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-4-4",
+    "kelas": 4,
+    "mapel": "mtk",
+    "nomor": 4,
+    "judul": "Pengukuran Luas dan Volume",
+    "konsep": "mengukur dan memperkirakan luas dan volume dengan satuan tidak baku dan satuan baku, serta mengubah satuan baku",
+    "tujuan": [
+      "mengukur luas menggunakan satuan tidak baku dan satuan baku",
+      "mengestimasi luas menggunakan satuan tidak baku dan satuan baku",
+      "mengukur volume menggunakan satuan tidak baku dan satuan baku",
+      "mengestimasi volume menggunakan satuan tidak baku dan satuan baku"
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas IV (2022) hlm. 145-174; Buku Siswa Matematika SD/MI Kelas IV (2022) hlm. 103-138.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 145 (nomor 1.1-1.4 di buku). Satuan ditulis dengan kata (sentimeter persegi, mililiter) agar mudah dibacakan; lambang cm², m², cm³, m³, l, ml hanya di contoh dan gambar."
+  },
+  "kataKunci": [
+    {
+      "kata": "luas",
+      "arti": "Banyaknya satuan luas yang menutupi suatu permukaan tanpa celah."
+    },
+    {
+      "kata": "volume",
+      "arti": "Banyaknya satuan volume yang mengisi suatu wadah sampai penuh."
+    },
+    {
+      "kata": "satuan tidak baku",
+      "arti": "Satuan dari benda sehari-hari, misalnya uang kertas, origami, atau botol; hasilnya bisa berbeda-beda."
+    },
+    {
+      "kata": "satuan baku",
+      "arti": "Satuan yang sudah disepakati, misalnya sentimeter persegi, liter, dan mililiter."
+    },
+    {
+      "kata": "persegi satuan",
+      "arti": "Persegi kecil berukuran sama yang dipakai untuk menghitung luas."
+    },
+    {
+      "kata": "sentimeter persegi",
+      "arti": "Luas persegi bersisi 1 cm, ditulis cm²."
+    },
+    {
+      "kata": "meter persegi",
+      "arti": "Luas persegi bersisi 1 m, ditulis m²; 1 m² = 10.000 cm²."
+    },
+    {
+      "kata": "liter dan mililiter",
+      "arti": "Satuan volume benda cair; 1 liter = 1.000 mililiter."
+    },
+    {
+      "kata": "kubus satuan",
+      "arti": "Kubus kecil berukuran sama untuk menghitung volume; kubus bersisi 1 cm bervolume 1 cm³."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "satuan-dicampur",
+      "anggapan": "Mengukur satu permukaan dengan uang kertas dan origami sekaligus.",
+      "pelurusan": "Pakai satu jenis satuan yang ukurannya seragam."
+    },
+    {
+      "id": "ada-celah",
+      "anggapan": "Benda penutup diletakkan berjarak atau ada bagian yang belum tertutup.",
+      "pelurusan": "Satuan luas harus menutupi seluruh permukaan tanpa celah."
+    },
+    {
+      "id": "hasil-tidak-baku-sama",
+      "anggapan": "Mengira hasil ukur dengan satuan berbeda harus sama.",
+      "pelurusan": "Satuan tidak baku berbeda ukurannya, jadi banyaknya juga berbeda."
+    },
+    {
+      "id": "konversi-luas-100",
+      "anggapan": "Mengubah 1 m² menjadi 100 cm² seperti mengubah panjang.",
+      "pelurusan": "1 m = 100 cm, tetapi 1 m² = 100 x 100 = 10.000 cm²."
+    },
+    {
+      "id": "liter-mililiter",
+      "anggapan": "Menulis 1 liter = 100 mililiter.",
+      "pelurusan": "1 liter = 1.000 mililiter."
+    },
+    {
+      "id": "lupa-menyimpan",
+      "anggapan": "575 ml + 480 ml + 825 ml = 1.880 ml dibiarkan tanpa diubah.",
+      "pelurusan": "Setiap 1.000 ml diubah menjadi 1 liter, jadi 1.880 ml = 1 liter 880 ml."
+    },
+    {
+      "id": "kubus-tersembunyi",
+      "anggapan": "Hanya menghitung kubus yang terlihat di gambar.",
+      "pelurusan": "Hitung juga kubus di bawah dan di belakang, lapis demi lapis."
+    }
+  ],
+  "materi": [
+    {
+      "id": "konsep-luas",
+      "judul": "Luas dengan satuan tidak baku",
+      "penjelasan": [
+        "Helen mengukur permukaan meja lipat kecil dan meja guru.",
+        "Ia menutup meja dengan uang kertas tanpa celah.",
+        "Meja lipat kecil tertutup 8 uang kertas, meja guru 21 uang kertas.",
+        "Satu uang kertas disebut satu satuan luas.",
+        "Dengan kertas origami, meja lipat kecil tertutup 4 lembar dan meja guru 12 lembar.",
+        "Hasilnya berbeda karena satuan luas yang dipakai berbeda.",
+        "Luas adalah banyaknya satuan luas yang menutupi permukaan tanpa celah.",
+        "Uang kertas, origami, dan kartu adalah satuan luas tidak baku."
+      ],
+      "contoh": [
+        "Meja lipat kecil: 8 uang kertas atau 4 kertas origami",
+        "Meja guru: 21 uang kertas atau 12 kertas origami",
+        "Lantai kelas: dihitung dari banyaknya keramik"
+      ],
+      "ideInteraksi": "Anak menyeret uang kertas mainan ke permukaan meja sampai tertutup tanpa celah. Penghitung menampilkan banyaknya; tombol ganti satuan menukar uang kertas dengan origami.",
+      "gambar": [
+        "Meja lipat kecil dan meja guru tertutup uang kertas mainan berjajar rapat.",
+        "Meja yang sama tertutup kertas origami."
+      ]
+    },
+    {
+      "id": "persegi-satuan",
+      "judul": "Persegi satuan",
+      "penjelasan": [
+        "Satuan luas tidak baku bisa berupa persegi satuan yang seragam.",
+        "Kertas persegi dilipat menjadi 4 bagian sama besar.",
+        "Luas kertas itu 4 persegi satuan.",
+        "Dilipat lagi, kertas itu menjadi 16 persegi satuan.",
+        "Untuk menghitung luas bangun, hitung persegi satuan yang menyusunnya.",
+        "Dua bangun berbeda bentuk bisa memiliki luas yang sama."
+      ],
+      "contoh": [
+        "Lipatan 4 bagian: 4 persegi satuan",
+        "Lipatan 16 bagian: 16 persegi satuan",
+        "Bangun A dan B: sama-sama 13 persegi satuan"
+      ],
+      "ideInteraksi": "Anak melipat kertas persegi virtual dua kali dan melihat petak bertambah dari 4 menjadi 16. Lalu anak mengetuk tiap persegi pada bangun mainan bongkar pasang untuk menghitungnya.",
+      "gambar": [
+        "Kertas persegi terlipat menjadi 4 lalu 16 petak.",
+        "Empat bangun dari mainan bongkar pasang persegi berwarna oranye, kuning, merah, dan biru."
+      ]
+    },
+    {
+      "id": "luas-satuan-baku",
+      "judul": "Luas dengan satuan baku",
+      "penjelasan": [
+        "Ukuran persegi satuan bisa berbeda, jadi kita perlu satuan baku.",
+        "Persegi bersisi 1 cm luasnya 1 sentimeter persegi, ditulis 1 cm².",
+        "Sentimeter persegi dipakai untuk benda kecil, misalnya buku tulis.",
+        "Persegi bersisi 1 m luasnya 1 meter persegi, ditulis 1 m².",
+        "Meter persegi dipakai untuk tempat luas, misalnya lapangan bola.",
+        "1 m = 100 cm, sedangkan 1 m² = 10.000 cm².",
+        "Bangun dengan luas 9 cm² bisa dibuat dengan banyak bentuk."
+      ],
+      "contoh": [
+        "1 cm × 1 cm = 1 cm²",
+        "1 m × 1 m = 1 m² = 10.000 cm²",
+        "Bangun (i) dan (ii) pada petak 1 cm: masing-masing 13 cm²",
+        "140.000 cm² = 14 m²"
+      ],
+      "ideInteraksi": "Petak 1 cm x 1 cm. Anak mewarnai 9 petak membentuk bangun apa saja; app menerima semua bentuk yang luasnya 9 cm².",
+      "gambar": [
+        "Persegi kecil bersisi 1 cm dan persegi besar bersisi 1 m dengan label ukurannya.",
+        "Dua bangun pada kertas berpetak, masing-masing 13 petak bernomor."
+      ]
+    },
+    {
+      "id": "konsep-volume",
+      "judul": "Volume dengan satuan tidak baku",
+      "penjelasan": [
+        "Ibu Helen punya tiga botol sabun cair: A besar, B sedang, C kecil.",
+        "Botol A penuh terisi oleh 4 botol B.",
+        "Botol A juga penuh terisi oleh 10 botol C.",
+        "Volume botol A sama dengan 4 botol B atau 10 botol C.",
+        "Hasilnya berbeda karena ukuran botol B dan C berbeda.",
+        "Botol B dan C adalah satuan volume tidak baku.",
+        "Satu botol besar hand sanitizer mengisi penuh 8 botol kecil, jadi volumenya 8 satuan volume."
+      ],
+      "contoh": [
+        "Botol A = 4 botol B",
+        "Botol A = 10 botol C",
+        "1 botol besar hand sanitizer = 8 botol kecil"
+      ],
+      "ideInteraksi": "Anak menuang sabun dari botol A ke botol B satu per satu. Penghitung mencatat banyak botol yang terisi penuh; lalu diulang dengan botol C.",
+      "gambar": [
+        "Tiga botol sabun cair berlabel A, B, C dari besar ke kecil."
+      ]
+    },
+    {
+      "id": "liter-mililiter",
+      "judul": "Liter dan mililiter",
+      "penjelasan": [
+        "Satuan volume baku untuk benda cair adalah liter dan mililiter.",
+        "Sebotol air mineral berisi 1 liter dan sekotak susu UHT berisi 1.000 mililiter.",
+        "Jadi 1 liter = 1.000 mililiter.",
+        "Liter dipakai untuk cairan yang banyak, misalnya ember 10 liter dan tong 150 liter.",
+        "Mililiter dipakai untuk cairan yang sedikit, misalnya sesendok air 5 mililiter.",
+        "Secangkir kopi 240 mililiter dan sebotol minuman 330 mililiter."
+      ],
+      "contoh": [
+        "1 l = 1.000 ml",
+        "Ember 10 l, tong 150 l",
+        "Sendok 5 ml, cangkir 240 ml, botol 330 ml",
+        "Jus buah 256 ml"
+      ],
+      "ideInteraksi": "Anak menuang air dari kotak susu 1.000 ml ke botol 1 liter dan melihat botol tepat penuh. Lalu anak menyeret benda ke rak liter atau rak mililiter.",
+      "gambar": [
+        "Botol air mineral, botol jus buah, dan kotak susu UHT di rak minimarket.",
+        "Sendok, cangkir kopi, dan botol minuman berjajar di samping ember dan tong air."
+      ]
+    },
+    {
+      "id": "hitung-liter-mililiter",
+      "judul": "Menghitung dengan liter dan mililiter",
+      "penjelasan": [
+        "Untuk mengubah mililiter ke liter, pisahkan ribuannya.",
+        "9.485 ml = 9.000 ml + 485 ml = 9 liter 485 ml.",
+        "75.000 ml = 75 x 1.000 ml = 75 liter.",
+        "Saat menjumlah, kumpulkan liter dengan liter dan mililiter dengan mililiter.",
+        "Bila mililiter mencapai 1.000 atau lebih, ubah 1.000 ml menjadi 1 liter.",
+        "Saat mengurangi, 1 liter bisa dipinjam menjadi 1.000 ml."
+      ],
+      "contoh": [
+        "23.456 ml = 23 l 456 ml",
+        "1.880 ml = 1 l 880 ml",
+        "7 l 500 ml - 3 l 700 ml = 3 l 800 ml",
+        "2.225 l - 975 l 325 ml = 1.249 l 675 ml"
+      ],
+      "ideInteraksi": "Dua kolom liter dan mililiter. Saat kolom mililiter mencapai 1.000, seribu mililiter berubah menjadi satu botol liter dan pindah ke kolom liter.",
+      "gambar": [
+        "Tangki air besar dengan pipa pompa, dan penjual susu dengan beberapa jeriken."
+      ]
+    },
+    {
+      "id": "kubus-satuan",
+      "judul": "Volume dengan kubus satuan",
+      "penjelasan": [
+        "Dadu adalah benda pejal, jadi volumenya tidak diukur dengan liter.",
+        "Kita memakai kubus satuan yang ukurannya sama.",
+        "Kubus bersisi 1 cm volumenya 1 sentimeter kubik, ditulis 1 cm³.",
+        "Kubus bersisi 1 m volumenya 1 meter kubik, ditulis 1 m³, untuk wadah besar seperti bak mandi.",
+        "Volume bangun adalah banyaknya kubus satuan yang menyusunnya.",
+        "Hitung kubus lapis demi lapis, termasuk yang tidak terlihat.",
+        "1 cm³ = 1 mililiter dan 1 m³ = 1.000 liter."
+      ],
+      "contoh": [
+        "Bangun (i): 24 cm³",
+        "Bangun (ii): 9 cm³",
+        "1 cm³ = 1 ml",
+        "1 m³ = 1.000 l"
+      ],
+      "ideInteraksi": "Anak menyusun kubus satuan ke dalam kardus sampai penuh. Bangun bisa diputar untuk melihat kubus di belakang; penghitung menampilkan volume dalam cm³.",
+      "gambar": [
+        "Kubus bersisi 1 cm dan kubus bersisi 1 m dengan label rusuknya.",
+        "Bangun dari kubus hijau tersusun dua lapis."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengukur luas meja atau lantai dengan buku tulis, lalu membaca isi kemasan minuman di rumah dalam liter dan mililiter.",
+      "belum-konsisten": "Tutup selembar karton dengan kertas origami tanpa celah, lalu isi botol dengan gelas kecil sambil menghitung bersama anak.",
+      "perlu-didampingi": "Mulai dari benda nyata: hitung keramik lantai dan tuangan gelas ke botol. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengukur dan memperkirakan luas dengan satuan tidak baku dan persegi satuan (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Luas dengan uang kertas dan origami",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa uang kertas menutupi meja lipat kecil?",
+                "gambar": "Meja lipat kecil tertutup 8 uang kertas mainan, 4 kolom 2 baris.",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "21",
+                    "label": "21"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Hitung uang kertas yang menutupi meja tanpa celah.",
+                "alasan": "Ada 8 uang kertas. Luas meja lipat kecil 8 satuan luas."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa kertas origami menutupi meja guru?",
+                "gambar": "Meja guru tertutup 12 kertas origami berjajar rapat.",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Hitung kertas origami di permukaan meja guru.",
+                "alasan": "Ada 12 kertas origami. Luas meja guru 12 satuan luas."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Meja guru 21 uang kertas, tetapi 12 origami. Mengapa berbeda?",
+                "pilihan": [
+                  {
+                    "id": "mejanya-berubah-ukuran",
+                    "label": "mejanya berubah ukuran"
+                  },
+                  {
+                    "id": "ada-yang-salah-hitung",
+                    "label": "ada yang salah hitung",
+                    "kesalahan": "hasil-tidak-baku-sama"
+                  },
+                  {
+                    "id": "satuan-luasnya-berbeda",
+                    "label": "satuan luasnya berbeda"
+                  }
+                ],
+                "kunci": "satuan-luasnya-berbeda",
+                "petunjuk": "Bandingkan ukuran uang kertas dan kertas origami.",
+                "alasan": "Uang kertas dan origami berbeda ukuran. Satuan luas berbeda membuat banyaknya berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Syarat mengukur luas",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Cara menutup karton yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "rapat-tanpa-celah",
+                    "label": "rapat tanpa celah"
+                  },
+                  {
+                    "id": "diberi-jarak-sedikit",
+                    "label": "diberi jarak sedikit",
+                    "kesalahan": "ada-celah"
+                  },
+                  {
+                    "id": "sebagian-saja",
+                    "label": "sebagian saja"
+                  }
+                ],
+                "kunci": "rapat-tanpa-celah",
+                "petunjuk": "Ingat arti luas.",
+                "alasan": "Luas adalah banyaknya satuan luas yang menutupi permukaan tanpa celah."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Satuan mana yang tepat untuk mengukur satu karton?",
+                "pilihan": [
+                  {
+                    "id": "origami-dan-buku-tulis",
+                    "label": "origami dan buku tulis",
+                    "kesalahan": "satuan-dicampur"
+                  },
+                  {
+                    "id": "origami-semua",
+                    "label": "origami semua"
+                  },
+                  {
+                    "id": "buku-dan-uang-kertas",
+                    "label": "buku dan uang kertas",
+                    "kesalahan": "satuan-dicampur"
+                  }
+                ],
+                "kunci": "origami-semua",
+                "petunjuk": "Satuan luas harus satu jenis dan seragam.",
+                "alasan": "Pakai satu jenis satuan yang ukurannya sama, misalnya origami semua."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang dapat dipakai sebagai satuan luas tidak baku?",
+                "pilihan": [
+                  {
+                    "id": "penggaris",
+                    "label": "penggaris"
+                  },
+                  {
+                    "id": "gelas-takar",
+                    "label": "gelas takar"
+                  },
+                  {
+                    "id": "kertas-origami",
+                    "label": "kertas origami"
+                  }
+                ],
+                "kunci": "kertas-origami",
+                "petunjuk": "Satuan luas dipakai untuk menutupi permukaan.",
+                "alasan": "Kertas origami bisa menutupi permukaan. Uang kertas dan kartu juga bisa."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menghitung persegi satuan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa luas bangun oranye?",
+                "gambar": "Bangun oranye dari persegi satuan: kolom kiri 6, kolom tengah 4, kolom kanan 3, rata bawah.",
+                "pilihan": [
+                  {
+                    "id": "13-persegi-satuan",
+                    "label": "13 persegi satuan"
+                  },
+                  {
+                    "id": "12-persegi-satuan",
+                    "label": "12 persegi satuan"
+                  },
+                  {
+                    "id": "15-persegi-satuan",
+                    "label": "15 persegi satuan"
+                  }
+                ],
+                "kunci": "13-persegi-satuan",
+                "petunjuk": "Hitung persegi per kolom, lalu jumlahkan.",
+                "alasan": "6 + 4 + 3 = 13 persegi satuan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapa luas bangun merah?",
+                "gambar": "Bangun merah dari persegi satuan bertangga: baris berisi 1, 2, 4, 2, dan 2 persegi.",
+                "pilihan": [
+                  {
+                    "id": "13-persegi-satuan",
+                    "label": "13 persegi satuan"
+                  },
+                  {
+                    "id": "11-persegi-satuan",
+                    "label": "11 persegi satuan"
+                  },
+                  {
+                    "id": "10-persegi-satuan",
+                    "label": "10 persegi satuan"
+                  }
+                ],
+                "kunci": "11-persegi-satuan",
+                "petunjuk": "Hitung persegi baris demi baris.",
+                "alasan": "1 + 2 + 4 + 2 + 2 = 11 persegi satuan."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa luas bangun biru?",
+                "gambar": "Bangun biru dari persegi satuan seperti huruf J terbalik: atas 3, sisi kiri 3, sisi kanan 4, bawah 5.",
+                "pilihan": [
+                  {
+                    "id": "13-persegi-satuan",
+                    "label": "13 persegi satuan"
+                  },
+                  {
+                    "id": "11-persegi-satuan",
+                    "label": "11 persegi satuan"
+                  },
+                  {
+                    "id": "15-persegi-satuan",
+                    "label": "15 persegi satuan"
+                  }
+                ],
+                "kunci": "15-persegi-satuan",
+                "petunjuk": "Hitung persegi di atas, di kiri, di kanan, dan di bawah.",
+                "alasan": "3 + 3 + 4 + 5 = 15 persegi satuan."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Bangun mana yang luasnya sama?",
+                "pilihan": [
+                  {
+                    "id": "a-dan-b",
+                    "label": "A dan B"
+                  },
+                  {
+                    "id": "a-dan-c",
+                    "label": "A dan C"
+                  },
+                  {
+                    "id": "c-dan-d",
+                    "label": "C dan D"
+                  }
+                ],
+                "kunci": "a-dan-b",
+                "petunjuk": "Bandingkan luas A 13, B 13, C 11, dan D 15.",
+                "alasan": "A dan B sama-sama 13 persegi satuan walau bentuknya berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Melipat persegi satuan",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Kertas persegi dilipat menjadi 4 bagian sama. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "2-persegi-satuan",
+                    "label": "2 persegi satuan"
+                  },
+                  {
+                    "id": "4-persegi-satuan",
+                    "label": "4 persegi satuan"
+                  },
+                  {
+                    "id": "8-persegi-satuan",
+                    "label": "8 persegi satuan"
+                  }
+                ],
+                "kunci": "4-persegi-satuan",
+                "petunjuk": "Hitung petak hasil lipatan.",
+                "alasan": "Ada 4 bagian sama besar, jadi luasnya 4 persegi satuan."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Kertas itu dilipat menjadi 16 bagian sama. Berapa luasnya?",
+                "pilihan": [
+                  {
+                    "id": "8-persegi-satuan",
+                    "label": "8 persegi satuan"
+                  },
+                  {
+                    "id": "4-persegi-satuan",
+                    "label": "4 persegi satuan"
+                  },
+                  {
+                    "id": "16-persegi-satuan",
+                    "label": "16 persegi satuan"
+                  }
+                ],
+                "kunci": "16-persegi-satuan",
+                "petunjuk": "Hitung petak setelah dilipat lagi.",
+                "alasan": "Ada 16 bagian sama besar, jadi luasnya 16 persegi satuan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: mengukur dan memperkirakan luas dengan satuan baku sentimeter persegi dan meter persegi (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Memilih satuan luas baku",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Satuan luas yang cocok untuk lapangan sepak bola?",
+                "gambar": "Lapangan sepak bola hijau.",
+                "pilihan": [
+                  {
+                    "id": "meter-persegi",
+                    "label": "meter persegi"
+                  },
+                  {
+                    "id": "sentimeter-persegi",
+                    "label": "sentimeter persegi"
+                  }
+                ],
+                "kunci": "meter-persegi",
+                "petunjuk": "Lapangan sepak bola sangat luas.",
+                "alasan": "Untuk tempat yang luas dipakai meter persegi."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Satuan luas yang cocok untuk sampul buku tulis?",
+                "gambar": "Buku tulis bersampul oranye.",
+                "pilihan": [
+                  {
+                    "id": "meter-persegi",
+                    "label": "meter persegi"
+                  },
+                  {
+                    "id": "sentimeter-persegi",
+                    "label": "sentimeter persegi"
+                  }
+                ],
+                "kunci": "sentimeter-persegi",
+                "petunjuk": "Buku tulis berukuran kecil.",
+                "alasan": "Untuk permukaan kecil dipakai sentimeter persegi."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Satuan luas yang cocok untuk kolam renang?",
+                "gambar": "Kolam renang biru di halaman.",
+                "pilihan": [
+                  {
+                    "id": "meter-persegi",
+                    "label": "meter persegi"
+                  },
+                  {
+                    "id": "sentimeter-persegi",
+                    "label": "sentimeter persegi"
+                  }
+                ],
+                "kunci": "meter-persegi",
+                "petunjuk": "Bandingkan kolam renang dengan buku.",
+                "alasan": "Kolam renang luas, jadi dipakai meter persegi."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Satuan luas yang cocok untuk cermin kecil?",
+                "gambar": "Cermin kecil berbingkai kayu cokelat.",
+                "pilihan": [
+                  {
+                    "id": "meter-persegi",
+                    "label": "meter persegi"
+                  },
+                  {
+                    "id": "sentimeter-persegi",
+                    "label": "sentimeter persegi"
+                  }
+                ],
+                "kunci": "sentimeter-persegi",
+                "petunjuk": "Cermin ini dapat dipegang.",
+                "alasan": "Cermin kecil diukur dengan sentimeter persegi."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Luas daerah berpetak 1 cm",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa luas bangun kuning?",
+                "gambar": "Kertas berpetak 1 cm. Bangun kuning seperti meja: baris atas 6 petak, baris tengah 1 petak di tiap ujung, baris bawah 2 petak di tiap ujung.",
+                "pilihan": [
+                  {
+                    "id": "10-sentimeter-persegi",
+                    "label": "10 sentimeter persegi"
+                  },
+                  {
+                    "id": "12-sentimeter-persegi",
+                    "label": "12 sentimeter persegi"
+                  },
+                  {
+                    "id": "14-sentimeter-persegi",
+                    "label": "14 sentimeter persegi"
+                  }
+                ],
+                "kunci": "12-sentimeter-persegi",
+                "petunjuk": "Setiap petak 1 cm x 1 cm. Hitung petak kuning.",
+                "alasan": "Baris atas 6, tengah 2, bawah 4. Jadi 6 + 2 + 4 = 12 sentimeter persegi."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa luas segitiga hijau?",
+                "gambar": "Kertas berpetak 1 cm. Segitiga hijau beralas 6 petak dan tinggi 3 petak.",
+                "pilihan": [
+                  {
+                    "id": "6-sentimeter-persegi",
+                    "label": "6 sentimeter persegi"
+                  },
+                  {
+                    "id": "12-sentimeter-persegi",
+                    "label": "12 sentimeter persegi"
+                  },
+                  {
+                    "id": "9-sentimeter-persegi",
+                    "label": "9 sentimeter persegi"
+                  }
+                ],
+                "kunci": "9-sentimeter-persegi",
+                "petunjuk": "Dua setengah petak sama dengan satu petak penuh.",
+                "alasan": "Petak penuh dan setengah petak digabung menjadi 9 sentimeter persegi."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang menutup 5 petak mendatar dan 3 petak menurun. Berapa luasnya?",
+                "gambar": "Persegi panjang biru muda di atas kertas berpetak, menutup 5 x 3 petak.",
+                "pilihan": [
+                  {
+                    "id": "15-persegi-satuan",
+                    "label": "15 persegi satuan"
+                  },
+                  {
+                    "id": "8-persegi-satuan",
+                    "label": "8 persegi satuan"
+                  },
+                  {
+                    "id": "16-persegi-satuan",
+                    "label": "16 persegi satuan"
+                  }
+                ],
+                "kunci": "15-persegi-satuan",
+                "petunjuk": "Hitung petak per baris lalu kalikan banyak baris.",
+                "alasan": "Ada 3 baris berisi 5 petak. 3 x 5 = 15 persegi satuan."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Persegi panjang menutup 12 petak mendatar dan 7 petak menurun. Berapa luasnya?",
+                "gambar": "Persegi panjang biru muda di atas kertas berpetak kecil, menutup 12 x 7 petak.",
+                "pilihan": [
+                  {
+                    "id": "19-persegi-satuan",
+                    "label": "19 persegi satuan"
+                  },
+                  {
+                    "id": "84-persegi-satuan",
+                    "label": "84 persegi satuan"
+                  },
+                  {
+                    "id": "72-persegi-satuan",
+                    "label": "72 persegi satuan"
+                  }
+                ],
+                "kunci": "84-persegi-satuan",
+                "petunjuk": "Ada 7 baris, tiap baris 12 petak.",
+                "alasan": "7 x 12 = 84 persegi satuan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengubah meter persegi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "1 meter persegi sama dengan berapa sentimeter persegi?",
+                "pilihan": [
+                  {
+                    "id": "100",
+                    "label": "100",
+                    "kesalahan": "konversi-luas-100"
+                  },
+                  {
+                    "id": "1-000",
+                    "label": "1.000"
+                  },
+                  {
+                    "id": "10-000",
+                    "label": "10.000"
+                  }
+                ],
+                "kunci": "10-000",
+                "petunjuk": "1 m = 100 cm. Persegi 1 m x 1 m sama dengan 100 cm x 100 cm.",
+                "alasan": "100 x 100 = 10.000. Jadi 1 meter persegi = 10.000 sentimeter persegi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "140.000 sentimeter persegi sama dengan berapa meter persegi?",
+                "pilihan": [
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "140",
+                    "label": "140"
+                  },
+                  {
+                    "id": "1-400",
+                    "label": "1.400",
+                    "kesalahan": "konversi-luas-100"
+                  }
+                ],
+                "kunci": "14",
+                "petunjuk": "Setiap 10.000 sentimeter persegi = 1 meter persegi.",
+                "alasan": "140.000 dibagi 10.000 = 14. Jadi 14 meter persegi."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa sentimeter persegi luas 3 meter persegi?",
+                "pilihan": [
+                  {
+                    "id": "300",
+                    "label": "300",
+                    "kesalahan": "konversi-luas-100"
+                  },
+                  {
+                    "id": "30-000",
+                    "label": "30.000"
+                  },
+                  {
+                    "id": "3-000",
+                    "label": "3.000"
+                  }
+                ],
+                "kunci": "30-000",
+                "petunjuk": "1 meter persegi = 10.000 sentimeter persegi.",
+                "alasan": "3 x 10.000 = 30.000 sentimeter persegi."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Cerita luas",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Berapa meter persegi kebun yang ditanami cabai?",
+                "cerita": "Kebun Ayah luasnya 36 m². Jagung ditanam di 15 m², ketela di 140.000 cm², sisanya cabai.",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "22",
+                    "label": "22",
+                    "kesalahan": "konversi-luas-100"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Ubah 140.000 sentimeter persegi menjadi meter persegi dulu.",
+                "alasan": "Ketela 14 meter persegi. 36 - 15 - 14 = 7 meter persegi."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Bangun mana yang luasnya 9 sentimeter persegi?",
+                "pilihan": [
+                  {
+                    "id": "persegi-3-kali-3-petak",
+                    "label": "persegi 3 kali 3 petak"
+                  },
+                  {
+                    "id": "persegi-2-kali-2-petak",
+                    "label": "persegi 2 kali 2 petak"
+                  },
+                  {
+                    "id": "persegi-panjang-2-kali-3-petak",
+                    "label": "persegi panjang 2 kali 3 petak"
+                  }
+                ],
+                "kunci": "persegi-3-kali-3-petak",
+                "petunjuk": "Hitung petak setiap bangun.",
+                "alasan": "3 x 3 = 9 petak, jadi luasnya 9 sentimeter persegi. Bentuk lain juga bisa asalkan 9 petak."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Dua bangun berbeda bentuk masing-masing 13 petak 1 cm. Bagaimana luasnya?",
+                "pilihan": [
+                  {
+                    "id": "berbeda-karena-bentuknya-beda",
+                    "label": "berbeda karena bentuknya beda"
+                  },
+                  {
+                    "id": "sama-13-sentimeter-persegi",
+                    "label": "sama, 13 sentimeter persegi"
+                  },
+                  {
+                    "id": "tidak-bisa-dihitung",
+                    "label": "tidak bisa dihitung"
+                  }
+                ],
+                "kunci": "sama-13-sentimeter-persegi",
+                "petunjuk": "Luas dihitung dari banyaknya petak, bukan bentuknya.",
+                "alasan": "Keduanya tersusun dari 13 petak 1 cm. Luasnya sama, 13 sentimeter persegi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: mengukur dan memperkirakan volume dengan satuan tidak baku, liter, dan mililiter (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Volume dengan botol",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Botol sabun A diisi dari botol B. Berapa botol B?",
+                "gambar": "Botol sabun A besar di samping 4 botol sabun B sedang.",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Lihat banyak botol B yang dituang ke botol A.",
+                "alasan": "Botol A penuh dengan 4 botol B. Volumenya 4 volume botol B."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Botol A sama dengan 4 botol B atau 10 botol C. Mengapa berbeda?",
+                "pilihan": [
+                  {
+                    "id": "botol-b-dan-c-beda-ukuran",
+                    "label": "botol B dan C beda ukuran"
+                  },
+                  {
+                    "id": "botol-a-berubah-isi",
+                    "label": "botol A berubah isi",
+                    "kesalahan": "hasil-tidak-baku-sama"
+                  },
+                  {
+                    "id": "sabunnya-tumpah",
+                    "label": "sabunnya tumpah"
+                  }
+                ],
+                "kunci": "botol-b-dan-c-beda-ukuran",
+                "petunjuk": "Bandingkan ukuran botol B dan C.",
+                "alasan": "Botol B lebih besar dari botol C, jadi botol B yang dibutuhkan lebih sedikit."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Botol besar hand sanitizer mengisi penuh 8 botol kecil. Berapa volumenya?",
+                "pilihan": [
+                  {
+                    "id": "1-satuan-volume",
+                    "label": "1 satuan volume"
+                  },
+                  {
+                    "id": "8-satuan-volume",
+                    "label": "8 satuan volume"
+                  },
+                  {
+                    "id": "16-satuan-volume",
+                    "label": "16 satuan volume"
+                  }
+                ],
+                "kunci": "8-satuan-volume",
+                "petunjuk": "Satu botol kecil adalah satu satuan volume.",
+                "alasan": "Botol besar mengisi 8 botol kecil, jadi volumenya 8 satuan volume."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Cara mengukur volume kotak makan dengan gelas yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "tuang-sekali-saja",
+                    "label": "tuang sekali saja"
+                  },
+                  {
+                    "id": "isi-setengah-lalu-hitung",
+                    "label": "isi setengah lalu hitung"
+                  },
+                  {
+                    "id": "tuang-sampai-penuh-lalu-hitung",
+                    "label": "tuang sampai penuh lalu hitung"
+                  }
+                ],
+                "kunci": "tuang-sampai-penuh-lalu-hitung",
+                "petunjuk": "Volume adalah isi wadah sampai penuh.",
+                "alasan": "Air dituang dengan gelas sampai kotak makan penuh, lalu banyak tuangan dihitung."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Botol hand sanitizer",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan botol besar dengan botol kecil yang sama volumenya.",
+                "pasangan": [
+                  {
+                    "kiri": "botol berlabel 5 satuan volume",
+                    "kanan": "5 botol kecil"
+                  },
+                  {
+                    "kiri": "botol berlabel 7 satuan volume",
+                    "kanan": "7 botol kecil"
+                  },
+                  {
+                    "kiri": "botol berlabel 3 satuan volume",
+                    "kanan": "3 botol kecil"
+                  },
+                  {
+                    "kiri": "botol berlabel 2 satuan volume",
+                    "kanan": "2 botol kecil"
+                  }
+                ],
+                "petunjuk": "Satu botol kecil adalah satu satuan volume.",
+                "alasan": "Angka di label sama dengan banyak botol kecil: 5, 7, 3, dan 2."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan botol besar dengan botol kecil yang sama volumenya.",
+                "pasangan": [
+                  {
+                    "kiri": "botol berlabel 1 satuan volume",
+                    "kanan": "1 botol kecil"
+                  },
+                  {
+                    "kiri": "botol berlabel 3 satuan volume",
+                    "kanan": "3 botol kecil"
+                  },
+                  {
+                    "kiri": "botol berlabel 5 satuan volume",
+                    "kanan": "5 botol kecil"
+                  },
+                  {
+                    "kiri": "botol berlabel 7 satuan volume",
+                    "kanan": "7 botol kecil"
+                  }
+                ],
+                "petunjuk": "Satu botol kecil adalah satu satuan volume.",
+                "alasan": "Angka di label sama dengan banyak botol kecil: 1, 3, 5, dan 7."
+              }
+            ]
+          },
+          {
+            "id": "p3-e",
+            "ringkas": "Mengurutkan volume botol",
+            "varian": [
+              {
+                "id": "p3-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan botol dari volume paling sedikit.",
+                "butir": [
+                  "botol d, 1 satuan",
+                  "botol e, 2 satuan",
+                  "botol c, 3 satuan",
+                  "botol a, 5 satuan",
+                  "botol b, 7 satuan"
+                ],
+                "petunjuk": "Mulai dari angka label terkecil.",
+                "alasan": "Urutannya d (1), e (2), c (3), a (5), b (7)."
+              },
+              {
+                "id": "p3-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan botol dari volume paling banyak.",
+                "butir": [
+                  "botol b, 7 satuan",
+                  "botol a, 5 satuan",
+                  "botol c, 3 satuan",
+                  "botol e, 2 satuan",
+                  "botol d, 1 satuan"
+                ],
+                "petunjuk": "Mulai dari angka label terbesar.",
+                "alasan": "Urutannya b (7), a (5), c (3), e (2), d (1)."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Liter atau mililiter",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk isi ember?",
+                "gambar": "Ember air.",
+                "pilihan": [
+                  {
+                    "id": "liter",
+                    "label": "liter"
+                  },
+                  {
+                    "id": "mililiter",
+                    "label": "mililiter"
+                  }
+                ],
+                "kunci": "liter",
+                "petunjuk": "Ember menampung banyak air.",
+                "alasan": "Ember menampung sekitar 10 liter. Cairan banyak diukur dengan liter."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk isi sendok?",
+                "gambar": "Sendok makan berisi air.",
+                "pilihan": [
+                  {
+                    "id": "liter",
+                    "label": "liter"
+                  },
+                  {
+                    "id": "mililiter",
+                    "label": "mililiter"
+                  }
+                ],
+                "kunci": "mililiter",
+                "petunjuk": "Sendok hanya berisi sedikit air.",
+                "alasan": "Sesendok air sekitar 5 mililiter. Cairan sedikit diukur dengan mililiter."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk tong air?",
+                "gambar": "Tong air biru besar.",
+                "pilihan": [
+                  {
+                    "id": "liter",
+                    "label": "liter"
+                  },
+                  {
+                    "id": "mililiter",
+                    "label": "mililiter"
+                  }
+                ],
+                "kunci": "liter",
+                "petunjuk": "Tong air sangat besar.",
+                "alasan": "Tong air menampung sekitar 150 liter."
+              },
+              {
+                "id": "p3-c4",
+                "jenis": "pilihan",
+                "tanya": "Satuan yang cocok untuk secangkir kopi?",
+                "gambar": "Cangkir kopi.",
+                "pilihan": [
+                  {
+                    "id": "liter",
+                    "label": "liter"
+                  },
+                  {
+                    "id": "mililiter",
+                    "label": "mililiter"
+                  }
+                ],
+                "kunci": "mililiter",
+                "petunjuk": "Cangkir berisi sedikit minuman.",
+                "alasan": "Secangkir kopi sekitar 240 mililiter."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Hubungan liter dan mililiter",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "1 liter sama dengan berapa mililiter?",
+                "pilihan": [
+                  {
+                    "id": "100",
+                    "label": "100",
+                    "kesalahan": "liter-mililiter"
+                  },
+                  {
+                    "id": "1-000",
+                    "label": "1.000"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "1-000",
+                "petunjuk": "Ingat kotak susu UHT dan botol air mineral.",
+                "alasan": "Kotak susu 1.000 mililiter sama dengan 1 liter."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Kotak susu UHT berisi 1.000 mililiter. Berapa liter?",
+                "pilihan": [
+                  {
+                    "id": "10-liter",
+                    "label": "10 liter"
+                  },
+                  {
+                    "id": "100-liter",
+                    "label": "100 liter"
+                  },
+                  {
+                    "id": "1-liter",
+                    "label": "1 liter"
+                  }
+                ],
+                "kunci": "1-liter",
+                "petunjuk": "1.000 mililiter = 1 liter.",
+                "alasan": "Isi kotak susu UHT sama dengan 1 liter."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa mililiter isi tiga kotak susu 250, 200, dan 1.000 ml?",
+                "gambar": "Tiga kotak susu berlabel 250 ml, 200 ml, dan 1.000 ml.",
+                "pilihan": [
+                  {
+                    "id": "1-450",
+                    "label": "1.450"
+                  },
+                  {
+                    "id": "1-250",
+                    "label": "1.250"
+                  },
+                  {
+                    "id": "450",
+                    "label": "450"
+                  }
+                ],
+                "kunci": "1-450",
+                "petunjuk": "Jumlahkan ketiga isi kotak.",
+                "alasan": "250 + 200 + 1.000 = 1.450 mililiter, yaitu 1 liter 450 mililiter."
+              },
+              {
+                "id": "p3-d4",
+                "jenis": "pilihan",
+                "tanya": "Botol berlabel 5, 7, 3, 1, 2 satuan volume. Mana yang paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "5-satuan-volume",
+                    "label": "5 satuan volume"
+                  },
+                  {
+                    "id": "7-satuan-volume",
+                    "label": "7 satuan volume"
+                  },
+                  {
+                    "id": "1-satuan-volume",
+                    "label": "1 satuan volume"
+                  }
+                ],
+                "kunci": "7-satuan-volume",
+                "petunjuk": "Bandingkan angka pada label.",
+                "alasan": "Paling banyak 7 satuan volume, paling sedikit 1 satuan volume."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: mengubah satuan volume, soal cerita, dan volume dengan kubus satuan (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Mengubah mililiter ke liter",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "9.485 mililiter sama dengan?",
+                "pilihan": [
+                  {
+                    "id": "94-liter-85-ml",
+                    "label": "94 liter 85 ml"
+                  },
+                  {
+                    "id": "948-liter-5-ml",
+                    "label": "948 liter 5 ml"
+                  },
+                  {
+                    "id": "9-liter-485-ml",
+                    "label": "9 liter 485 ml"
+                  }
+                ],
+                "kunci": "9-liter-485-ml",
+                "petunjuk": "Pisahkan 9.000 mililiter dan 485 mililiter.",
+                "alasan": "9.485 = 9.000 + 485. 9.000 mililiter = 9 liter, jadi 9 liter 485 mililiter."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "75.000 mililiter sama dengan berapa liter?",
+                "pilihan": [
+                  {
+                    "id": "75",
+                    "label": "75"
+                  },
+                  {
+                    "id": "750",
+                    "label": "750",
+                    "kesalahan": "liter-mililiter"
+                  },
+                  {
+                    "id": "7-500",
+                    "label": "7.500"
+                  }
+                ],
+                "kunci": "75",
+                "petunjuk": "Setiap 1.000 mililiter = 1 liter.",
+                "alasan": "75.000 = 75 x 1.000, jadi 75 liter."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "23.456 mililiter sama dengan?",
+                "pilihan": [
+                  {
+                    "id": "234-liter-56-ml",
+                    "label": "234 liter 56 ml"
+                  },
+                  {
+                    "id": "23-liter-456-ml",
+                    "label": "23 liter 456 ml"
+                  },
+                  {
+                    "id": "2-liter-3-456-ml",
+                    "label": "2 liter 3.456 ml"
+                  }
+                ],
+                "kunci": "23-liter-456-ml",
+                "petunjuk": "Pisahkan ribuannya.",
+                "alasan": "23.456 = 23.000 + 456, jadi 23 liter 456 mililiter."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Helen menuang 6.340 mililiter air. Berapa liter?",
+                "pilihan": [
+                  {
+                    "id": "63-liter-40-ml",
+                    "label": "63 liter 40 ml"
+                  },
+                  {
+                    "id": "634-liter",
+                    "label": "634 liter"
+                  },
+                  {
+                    "id": "6-liter-340-ml",
+                    "label": "6 liter 340 ml"
+                  }
+                ],
+                "kunci": "6-liter-340-ml",
+                "petunjuk": "6.340 = 6.000 + 340.",
+                "alasan": "6.000 mililiter = 6 liter, jadi 6 liter 340 mililiter."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Cerita liter dan mililiter",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa susu yang tersisa?",
+                "cerita": "Olivia membeli 7 liter 500 ml susu. Ia meminum 3 liter 700 ml di siang hari.",
+                "pilihan": [
+                  {
+                    "id": "3-liter-800-ml",
+                    "label": "3 liter 800 ml"
+                  },
+                  {
+                    "id": "4-liter-200-ml",
+                    "label": "4 liter 200 ml"
+                  },
+                  {
+                    "id": "4-liter-800-ml",
+                    "label": "4 liter 800 ml"
+                  }
+                ],
+                "kunci": "3-liter-800-ml",
+                "petunjuk": "Pinjam 1 liter dari 7 liter menjadi 1.000 mililiter.",
+                "alasan": "7.500 - 3.700 = 3.800 mililiter, yaitu 3 liter 800 mililiter."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa susu yang dibeli Fina selama tiga hari?",
+                "cerita": "Fina membeli susu: Senin 3 liter 250 ml, Rabu 2 liter 750 ml, Jumat 3 liter 500 ml.",
+                "pilihan": [
+                  {
+                    "id": "8-liter-1-500-ml",
+                    "label": "8 liter 1.500 ml",
+                    "kesalahan": "lupa-menyimpan"
+                  },
+                  {
+                    "id": "9-liter-500-ml",
+                    "label": "9 liter 500 ml"
+                  },
+                  {
+                    "id": "8-liter-500-ml",
+                    "label": "8 liter 500 ml"
+                  }
+                ],
+                "kunci": "9-liter-500-ml",
+                "petunjuk": "Jumlahkan liter, lalu mililiter. Ubah 1.000 mililiter menjadi 1 liter.",
+                "alasan": "3 + 2 + 3 = 8 liter. 250 + 750 + 500 = 1.500 mililiter = 1 liter 500 mililiter. Jadi 9 liter 500 mililiter."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa air yang tersisa di tangki?",
+                "cerita": "Tangki berisi 2.225 liter air. Siang hari 975 liter 325 ml air dipompa keluar.",
+                "pilihan": [
+                  {
+                    "id": "1-250-liter-325-ml",
+                    "label": "1.250 liter 325 ml"
+                  },
+                  {
+                    "id": "1-250-liter-675-ml",
+                    "label": "1.250 liter 675 ml"
+                  },
+                  {
+                    "id": "1-249-liter-675-ml",
+                    "label": "1.249 liter 675 ml"
+                  }
+                ],
+                "kunci": "1-249-liter-675-ml",
+                "petunjuk": "2.225 - 975 = 1.250 liter. Pinjam 1 liter untuk dikurangi 325 mililiter.",
+                "alasan": "1.249 liter + 1.000 mililiter - 325 mililiter = 1.249 liter 675 mililiter."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "tanya": "Berapa susu yang dijual selama tiga hari?",
+                "cerita": "Tukang susu menjual 55 liter 575 ml, lalu 40 liter 480 ml, lalu 60 liter 825 ml.",
+                "pilihan": [
+                  {
+                    "id": "156-liter-880-ml",
+                    "label": "156 liter 880 ml"
+                  },
+                  {
+                    "id": "155-liter-1-880-ml",
+                    "label": "155 liter 1.880 ml",
+                    "kesalahan": "lupa-menyimpan"
+                  },
+                  {
+                    "id": "155-liter-880-ml",
+                    "label": "155 liter 880 ml"
+                  }
+                ],
+                "kunci": "156-liter-880-ml",
+                "petunjuk": "Kumpulkan liter dengan liter, mililiter dengan mililiter.",
+                "alasan": "155 liter dan 1.880 mililiter. 1.880 mililiter = 1 liter 880 mililiter, jadi 156 liter 880 mililiter."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Menghitung kubus satuan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Setiap kubus 1 sentimeter kubik. Berapa volume bangun ini?",
+                "gambar": "Bangun satu lapis dari kubus hijau, 3 kubus x 3 kubus.",
+                "pilihan": [
+                  {
+                    "id": "6-sentimeter-kubik",
+                    "label": "6 sentimeter kubik"
+                  },
+                  {
+                    "id": "9-sentimeter-kubik",
+                    "label": "9 sentimeter kubik"
+                  },
+                  {
+                    "id": "3-sentimeter-kubik",
+                    "label": "3 sentimeter kubik"
+                  }
+                ],
+                "kunci": "9-sentimeter-kubik",
+                "petunjuk": "Hitung kubus per baris.",
+                "alasan": "Ada 3 baris berisi 3 kubus. 3 x 3 = 9 sentimeter kubik."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Setiap kubus 1 sentimeter kubik. Berapa volume bangun ini?",
+                "gambar": "Kubus besar dari 2 x 2 x 2 kubus hijau.",
+                "pilihan": [
+                  {
+                    "id": "4-sentimeter-kubik",
+                    "label": "4 sentimeter kubik",
+                    "kesalahan": "kubus-tersembunyi"
+                  },
+                  {
+                    "id": "6-sentimeter-kubik",
+                    "label": "6 sentimeter kubik"
+                  },
+                  {
+                    "id": "8-sentimeter-kubik",
+                    "label": "8 sentimeter kubik"
+                  }
+                ],
+                "kunci": "8-sentimeter-kubik",
+                "petunjuk": "Hitung lapis atas, lalu lapis bawah.",
+                "alasan": "Lapis atas 4 kubus, lapis bawah 4 kubus. 4 + 4 = 8 sentimeter kubik."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Setiap kubus 1 sentimeter kubik. Berapa volume bangun ini?",
+                "gambar": "Balok dua lapis, tiap lapis 3 kubus x 3 kubus.",
+                "pilihan": [
+                  {
+                    "id": "18-sentimeter-kubik",
+                    "label": "18 sentimeter kubik"
+                  },
+                  {
+                    "id": "9-sentimeter-kubik",
+                    "label": "9 sentimeter kubik",
+                    "kesalahan": "kubus-tersembunyi"
+                  },
+                  {
+                    "id": "12-sentimeter-kubik",
+                    "label": "12 sentimeter kubik"
+                  }
+                ],
+                "kunci": "18-sentimeter-kubik",
+                "petunjuk": "Ada dua lapis yang sama.",
+                "alasan": "Setiap lapis 3 x 3 = 9 kubus. 9 + 9 = 18 sentimeter kubik."
+              },
+              {
+                "id": "p4-c4",
+                "jenis": "pilihan",
+                "tanya": "Setiap kubus 1 sentimeter kubik. Berapa volume bangun ini?",
+                "gambar": "Bangun seperti huruf L terbalik: 4 kubus bertumpuk tegak dan 1 kubus di sisi kiri bawah.",
+                "pilihan": [
+                  {
+                    "id": "4-sentimeter-kubik",
+                    "label": "4 sentimeter kubik"
+                  },
+                  {
+                    "id": "5-sentimeter-kubik",
+                    "label": "5 sentimeter kubik"
+                  },
+                  {
+                    "id": "6-sentimeter-kubik",
+                    "label": "6 sentimeter kubik"
+                  }
+                ],
+                "kunci": "5-sentimeter-kubik",
+                "petunjuk": "Hitung kubus yang tegak, lalu kubus di bawah.",
+                "alasan": "Ada 4 kubus bertumpuk dan 1 kubus di kaki. 4 + 1 = 5 sentimeter kubik."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Sentimeter kubik dan meter kubik",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Satuan volume yang cocok untuk dadu?",
+                "gambar": "Dadu mainan.",
+                "pilihan": [
+                  {
+                    "id": "meter-kubik",
+                    "label": "meter kubik"
+                  },
+                  {
+                    "id": "liter",
+                    "label": "liter"
+                  },
+                  {
+                    "id": "sentimeter-kubik",
+                    "label": "sentimeter kubik"
+                  }
+                ],
+                "kunci": "sentimeter-kubik",
+                "petunjuk": "Dadu adalah benda pejal yang kecil.",
+                "alasan": "Liter dipakai untuk benda cair. Dadu kecil diukur dengan sentimeter kubik."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Satuan volume yang cocok untuk bak mandi?",
+                "gambar": "Bak mandi keramik.",
+                "pilihan": [
+                  {
+                    "id": "meter-kubik",
+                    "label": "meter kubik"
+                  },
+                  {
+                    "id": "sentimeter-kubik",
+                    "label": "sentimeter kubik"
+                  },
+                  {
+                    "id": "mililiter",
+                    "label": "mililiter"
+                  }
+                ],
+                "kunci": "meter-kubik",
+                "petunjuk": "Bak mandi adalah wadah besar.",
+                "alasan": "Wadah besar diukur dengan meter kubik."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "1 sentimeter kubik sama dengan berapa mililiter?",
+                "pilihan": [
+                  {
+                    "id": "10-mililiter",
+                    "label": "10 mililiter"
+                  },
+                  {
+                    "id": "1-mililiter",
+                    "label": "1 mililiter"
+                  },
+                  {
+                    "id": "1-000-mililiter",
+                    "label": "1.000 mililiter"
+                  }
+                ],
+                "kunci": "1-mililiter",
+                "petunjuk": "Lihat ilustrasi hubungan satuan volume.",
+                "alasan": "1 sentimeter kubik = 1 mililiter."
+              },
+              {
+                "id": "p4-d4",
+                "jenis": "pilihan",
+                "tanya": "1 meter kubik sama dengan berapa liter?",
+                "pilihan": [
+                  {
+                    "id": "100-liter",
+                    "label": "100 liter"
+                  },
+                  {
+                    "id": "10-liter",
+                    "label": "10 liter"
+                  },
+                  {
+                    "id": "1-000-liter",
+                    "label": "1.000 liter"
+                  }
+                ],
+                "kunci": "1-000-liter",
+                "petunjuk": "Lihat ilustrasi hubungan satuan volume.",
+                "alasan": "1 meter kubik = 1.000 liter."
+              }
+            ]
+          },
+          {
+            "id": "p4-e",
+            "ringkas": "Menyimpan liter dan mengalikan",
+            "varian": [
+              {
+                "id": "p4-e1",
+                "jenis": "pilihan",
+                "tanya": "1 liter 1.450 mililiter sama dengan?",
+                "pilihan": [
+                  {
+                    "id": "2-liter-450-ml",
+                    "label": "2 liter 450 ml"
+                  },
+                  {
+                    "id": "1-liter-450-ml",
+                    "label": "1 liter 450 ml",
+                    "kesalahan": "lupa-menyimpan"
+                  },
+                  {
+                    "id": "2-liter-1-450-ml",
+                    "label": "2 liter 1.450 ml"
+                  }
+                ],
+                "kunci": "2-liter-450-ml",
+                "petunjuk": "1.450 mililiter = 1 liter 450 mililiter.",
+                "alasan": "1 liter + 1 liter + 450 mililiter = 2 liter 450 mililiter."
+              },
+              {
+                "id": "p4-e2",
+                "jenis": "pilihan",
+                "tanya": "Berapa liter isi 144 botol antiseptik?",
+                "cerita": "Sebotol antiseptik berisi 500 ml. Ada 12 lusin atau 144 botol.",
+                "pilihan": [
+                  {
+                    "id": "7-liter-200-ml",
+                    "label": "7 liter 200 ml"
+                  },
+                  {
+                    "id": "72-liter",
+                    "label": "72 liter"
+                  },
+                  {
+                    "id": "720-liter",
+                    "label": "720 liter"
+                  }
+                ],
+                "kunci": "72-liter",
+                "petunjuk": "Kalikan dulu dalam mililiter, lalu ubah ke liter.",
+                "alasan": "144 x 500 = 72.000 mililiter = 72 liter."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Luas adalah banyaknya satuan luas yang menutupi permukaan tanpa celah.",
+    "Satuan tidak baku menghasilkan ukuran berbeda; satuan baku luas adalah cm² dan m², dengan 1 m² = 10.000 cm².",
+    "Volume adalah banyaknya satuan volume yang mengisi wadah sampai penuh.",
+    "Satuan baku volume cairan adalah liter dan mililiter; 1 liter = 1.000 mililiter.",
+    "Volume bangun dihitung dengan kubus satuan; 1 cm³ = 1 ml dan 1 m³ = 1.000 liter."
+  ],
+  "ideGame": "Toko Minimarket: anak menata lantai toko dengan keramik (menghitung luas) dan mengisi rak dengan minuman kemasan, lalu menjumlahkan isi belanjaan dalam liter dan mililiter. Diturunkan dari pertanyaan pembuka bab (BS hlm. 103)."
+}

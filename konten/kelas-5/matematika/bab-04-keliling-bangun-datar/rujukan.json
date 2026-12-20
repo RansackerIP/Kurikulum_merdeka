@@ -1,0 +1,555 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-5-4",
+  "fase": "C",
+  "elemen": [
+    "Pengukuran"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-4-5",
+    "mtk-5-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas V",
+      "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+      "tahun": 2022,
+      "isbn": "978-602-427-899-1",
+      "file": "sumber/kelas-5/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas V",
+      "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+      "tahun": 2022,
+      "isbn": "978-602-427-916-5",
+      "file": "sumber/kelas-5/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir kelas V, peserta didik dapat menentukan keliling dan luas daerah berbagai bentuk bangun datar (segitiga, segi empat, dan segi banyak) serta gabungannya. Mereka juga dapat mengukur besar sudut.",
+      "elemen": "Pengukuran",
+      "halaman": {
+        "bukuGuru": [
+          "4"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir Fase C, peserta didik dapat menentukan keliling dan luas daerah berbagai bentuk bangun datar (segitiga, segi empat, dan segi banyak), serta gabungannya. Mereka dapat menghitung durasi waktu dan mengukur besar sudut.",
+      "elemen": "Pengukuran (Capaian Pembelajaran Per Elemen pada Fase C)",
+      "halaman": {
+        "bukuGuru": [
+          "3"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "4.1 mengenali situasi soal yang melibatkan keliling bangun datar;",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ]
+      }
+    },
+    {
+      "teks": "4.2 menemukan keliling berbagai bangun datar sebagai jumlahan panjang sisi-sisinya;",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ]
+      }
+    },
+    {
+      "teks": "4.2.1 menemukan cara menghitung keliling: segitiga (segitiga sembarang, segitiga sama sisi, segitiga sama kaki), segi empat (segi empat sembarang, persegi, persegi panjang, belah ketupat, jajargenjang, trapesium), segi lima beraturan, segi enam beraturan, segi delapan beraturan; dan",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ]
+      }
+    },
+    {
+      "teks": "4.2.2 mendekomposisi bangun datar gabungan, lalu menemukan cara menentukan kelilingnya.",
+      "halaman": {
+        "bukuGuru": [
+          "113"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Apakah Keliling Bangun Datar Itu?",
+      "pembagian": "buku",
+      "materiId": [
+        "konsep-keliling"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "118-128"
+        ],
+        "bukuSiswa": [
+          "107-114"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Keliling Segitiga",
+      "pembagian": "buku",
+      "materiId": [
+        "keliling-segitiga"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "128-138"
+        ],
+        "bukuSiswa": [
+          "115-117"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Keliling Segi Empat",
+      "pembagian": "buku",
+      "materiId": [
+        "keliling-persegi-panjang",
+        "keliling-persegi",
+        "keliling-trapesium"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "138-154"
+        ],
+        "bukuSiswa": [
+          "118-121"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Keliling Segi Banyak",
+      "pembagian": "buku",
+      "materiId": [
+        "keliling-segi-banyak"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "154-160"
+        ],
+        "bukuSiswa": [
+          "122-124"
+        ]
+      }
+    },
+    {
+      "kode": "E",
+      "judul": "Keliling Bangun Gabungan",
+      "pembagian": "buku",
+      "materiId": [
+        "keliling-gabungan"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "160-167"
+        ],
+        "bukuSiswa": [
+          "125-128"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "110",
+          "113"
+        ]
+      },
+      "catatan": "Eksplorasi 4.1A-4.1B."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Dari Ayo Berpikir Kritis BS hlm. 108."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "113"
+        ]
+      },
+      "catatan": "Eksplorasi 4.1B."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "115"
+        ]
+      },
+      "catatan": "Eksplorasi 4.2A (dihitung penyusun)."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "168"
+        ],
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 1 (kunci BG hlm. 168)."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Eksplorasi 4.2C Ayo Berlatih (dihitung penyusun)."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "116"
+        ]
+      },
+      "catatan": "Eksplorasi 4.2B."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Eksplorasi 4.2C no. 1."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Eksplorasi 4.3A (dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "119"
+        ]
+      },
+      "catatan": "Eksplorasi 4.3B a (dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "168"
+        ],
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2 (kunci BG hlm. 168)."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "119",
+          "120"
+        ]
+      },
+      "catatan": "Eksplorasi 4.3C (dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Usulan penyusun dari Eksplorasi 4.3D (gambar buku tanpa ukuran)."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Kotak kesimpulan BS hlm. 120."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "121"
+        ]
+      },
+      "catatan": "Eksplorasi 4.3E (dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "168"
+        ],
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4 (kunci BG hlm. 168)."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Eksplorasi 4.4 (dihitung penyusun)."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "168"
+        ],
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3 (kunci BG hlm. 168)."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "usulan",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "123",
+          "124"
+        ]
+      },
+      "catatan": "Usulan penyusun dari Eksplorasi 4.4 dan Ayo Merangkum."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "124"
+        ]
+      },
+      "catatan": "Ayo Merangkum BS hlm. 124."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "124"
+        ]
+      },
+      "catatan": "Dari Ayo Merangkum BS hlm. 124."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "169"
+        ],
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5 (kunci BG hlm. 169)."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Eksplorasi 4.5 cara Komang (kunci BG hlm. 165)."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuGuru": [
+          "166"
+        ],
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Dari Eksplorasi 4.5 dan Miskonsepsi BG hlm. 166."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Usulan penyusun dari konteks bingkai foto BS hlm. 108."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Usulan penyusun dari konteks pagar BS hlm. 108."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "E",
+      "halaman": {
+        "bukuGuru": [
+          "173",
+          "174"
+        ]
+      },
+      "catatan": "Dari Soal Pengayaan BG hlm. 173-174. Kunci BG menghitung 20 galon dan menyimpulkan cukup; dengan 18 galon cat tidak cukup (lihat catatan)."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuGuru": [
+          "174"
+        ]
+      },
+      "catatan": "Kunci Soal Pengayaan BG hlm. 174 (20 galon)."
+    }
+  ],
+  "alatBantu": [
+    "alat-penggaris-meteran",
+    "alat-geoboard-garis",
+    "alat-denah-berpetak"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 7 bagian)",
+      "keterangan": "Subbab A-E dari buku; subbab C dipecah 3 bagian mengikuti urutan Eksplorasi 4.3A-4.3E. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 4.1-4.5."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Lima subbab dimuat dalam empat putaran: p1 A-B, p2 C, p3 D-E, p4 penerapan. Beberapa varian usulan karena gambar buku tidak memuat ukuran."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari Panduan Remedial dan Pengayaan serta Interaksi dengan Orang Tua (BG hlm. 172-176), ditambah kegiatan mengukur di rumah usulan penyusun."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi bab. kesalahanUmum keliling-gabungan-dijumlah dan persegi-besar-selalu dari Miskonsepsi BG hlm. 165-167; lainnya usulan penyusun dari Eksplorasi 4.1A dan 4.3."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-4-5 (bangun datar kelas 4) disimpulkan dari BS hlm. 107 dan BG hlm. 114.",
+    "Elemen Pengukuran dari CP Kelas V BG hlm. 4 ('menentukan keliling dan luas daerah berbagai bentuk bangun datar ... serta gabungannya').",
+    "ATP BG hlm. 6 untuk Unit 5 (Luas Daerah) tersalin dari Unit 4 (Keliling). TP bab ini diambil dari halaman awal bab BG hlm. 113.",
+    "Soal Pengayaan BG hlm. 173-174: pertanyaan memakai 18 galon, tetapi kunci menghitung 20 galon (100 m) dan menyimpulkan 'lebih dari cukup'. Dengan 18 galon (90 m) cat tidak cukup untuk keliling 94 m. App memakai keduanya dengan hasil yang tepat.",
+    "Contoh Miskonsepsi BG hlm. 166-167 tidak konsisten: mula-mula 2 x (12 + 20) = 64 cm, lalu memakai sisi atas 18 cm dan CE 10 cm tetapi menjumlah 9. Tidak dipakai di app.",
+    "Ayo Berlatih 4.2C, 4.3B, 4.3D, dan Eksplorasi 4.2A-4.4 tidak punya kunci angka di BG; keliling dihitung penyusun dari ukuran di gambar Buku Siswa. Gambar belah ketupat 4.3D dan segi enam 4.4 tidak berukuran, jadi soalnya usulan.",
+    "Alat bantu alat-penggaris-meteran dan alat-geoboard-garis sama dengan Matematika kelas 3 (PR terpisah)."
+  ]
+}

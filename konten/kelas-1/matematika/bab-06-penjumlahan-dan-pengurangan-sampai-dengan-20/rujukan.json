@@ -1,0 +1,824 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-1-6",
+  "fase": "A",
+  "elemen": [
+    "Bilangan",
+    "Aljabar"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-1-2",
+    "mtk-1-3",
+    "mtk-1-5"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-566-x",
+      "file": "sumber/kelas-1/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas I",
+      "penulis": "Dara Retno Wulan, Rasfaniwaty",
+      "tahun": 2022,
+      "isbn": "978-602-244-877-8",
+      "file": "sumber/kelas-1/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik menunjukkan pemahaman dan memiliki intuisi bilangan (number sense) pada bilangan cacah sampai 20, mereka dapat membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, serta melakukan komposisi (menyusun) dan dekomposisi (mengurai) bilangan. Peserta didik dapat melakukan operasi penjumlahan dan pengurangan menggunakan benda-benda konkret yang banyaknya sampai 20.",
+      "elemen": "Bilangan",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir Fase A, peserta didik dapat menunjukan pemahaman makna simbol matematika “=” dalam suatu kalimat matematika yang terkait dengan penjumlahan dan pengurangan bilangan cacah sampai 20 menggunakan gambar.",
+      "elemen": "Aljabar",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "menunjukkan lebih dari, kurang dari, dan beda atau selisih dari dua kelompok benda menggunakan benda konkret;",
+      "halaman": {
+        "bukuGuru": [
+          "146"
+        ]
+      }
+    },
+    {
+      "teks": "menggunakan berbagai strategi penjumlahan antarbilangan satuan (menghitung maju, menghitung dengan 10, dan penjumlahan berulang);",
+      "halaman": {
+        "bukuGuru": [
+          "146"
+        ]
+      }
+    },
+    {
+      "teks": "menggunakan berbagai strategi penjumlahan antara bilangan puluhan dan bilangan satuan yang hasilnya kurang dari 20 (menghitung maju, pasangan bilangan, dan nilai tempat);",
+      "halaman": {
+        "bukuGuru": [
+          "146"
+        ]
+      }
+    },
+    {
+      "teks": "menggunakan berbagai strategi pengurangan yang hasilnya kurang dari 20 (menghitung mundur, pasangan bilangan, dan nilai tempat).",
+      "halaman": {
+        "bukuGuru": [
+          "146"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Mengenal Konsep Lebih dari, Kurang dari, dan Selisih",
+      "pembagian": "buku",
+      "materiId": [
+        "lebih-kurang-selisih",
+        "selisih-dikurangkan"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "148-152"
+        ],
+        "bukuSiswa": [
+          "177-182"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Penjumlahan yang Hasilnya Kurang dari 20",
+      "pembagian": "buku",
+      "materiId": [
+        "tambah-maju",
+        "tambah-dengan-10",
+        "tambah-berulang",
+        "puluhan-tambah-satuan"
+      ],
+      "tujuanPembelajaran": [
+        2,
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "152-156"
+        ],
+        "bukuSiswa": [
+          "182-189"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Pengurangan yang Hasilnya Kurang dari 20",
+      "pembagian": "buku",
+      "materiId": [
+        "kurang-mundur",
+        "kurang-pasangan-nilai-tempat"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "156-159"
+        ],
+        "bukuSiswa": [
+          "189-193"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "179",
+          "180",
+          "181"
+        ]
+      },
+      "catatan": "Dari cerita bunga dan kupu-kupu serta Ayo Berlatih no. 1 dan 3 (banyak benda dibaca dari kunci BG hlm. 152)."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "179",
+          "180",
+          "181"
+        ]
+      },
+      "catatan": "Dari cerita bunga dan kupu-kupu serta Ayo Berlatih no. 1 dan 3 (banyak benda dibaca dari kunci BG hlm. 152)."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "179",
+          "180",
+          "181"
+        ]
+      },
+      "catatan": "Dari cerita bunga dan kupu-kupu serta Ayo Berlatih no. 1 dan 3 (banyak benda dibaca dari kunci BG hlm. 152)."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "178",
+          "181",
+          "193"
+        ]
+      },
+      "catatan": "Dari donat Ibu-Tika, Ayo Berlatih no. 2, dan Evaluasi no. 1."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "178",
+          "181",
+          "193"
+        ]
+      },
+      "catatan": "Dari donat Ibu-Tika, Ayo Berlatih no. 2, dan Evaluasi no. 1."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "178",
+          "181",
+          "193"
+        ]
+      },
+      "catatan": "Dari donat Ibu-Tika, Ayo Berlatih no. 2, dan Evaluasi no. 1."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "181",
+          "193"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 5 dan Evaluasi no. 2; varian c3 usulan dari kalimat aturan di BS hlm. 178."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "181",
+          "193"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 5 dan Evaluasi no. 2; varian c3 usulan dari kalimat aturan di BS hlm. 178."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "181",
+          "193"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 5 dan Evaluasi no. 2; varian c3 usulan dari kalimat aturan di BS hlm. 178."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "189",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih A no. 7, Ayo Berlatih B no. 5a, Evaluasi no. 7a."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "189",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih A no. 7, Ayo Berlatih B no. 5a, Evaluasi no. 7a."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "189",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih A no. 7, Ayo Berlatih B no. 5a, Evaluasi no. 7a."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "187"
+        ]
+      },
+      "catatan": "Dari menghitung maju 7 + 6 dan Ayo Berlatih no. 1a; varian 8 + 4 usulan."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "187"
+        ]
+      },
+      "catatan": "Dari menghitung maju 7 + 6 dan Ayo Berlatih no. 1a; varian 8 + 4 usulan."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "187"
+        ]
+      },
+      "catatan": "Dari menghitung maju 7 + 6 dan Ayo Berlatih no. 1a; varian 8 + 4 usulan."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "187"
+        ]
+      },
+      "catatan": "Dari menghitung dengan 10 dan Ayo Berlatih no. 1b; varian 8 + 5 usulan."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "187"
+        ]
+      },
+      "catatan": "Dari menghitung dengan 10 dan Ayo Berlatih no. 1b; varian 8 + 5 usulan."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "187"
+        ]
+      },
+      "catatan": "Dari menghitung dengan 10 dan Ayo Berlatih no. 1b; varian 8 + 5 usulan."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "187"
+        ]
+      },
+      "catatan": "Dari penjumlahan berulang dan Ayo Berlatih no. 1c; varian 8 + 7 usulan."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "187"
+        ]
+      },
+      "catatan": "Dari penjumlahan berulang dan Ayo Berlatih no. 1c; varian 8 + 7 usulan."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "183",
+          "187"
+        ]
+      },
+      "catatan": "Dari penjumlahan berulang dan Ayo Berlatih no. 1c; varian 8 + 7 usulan."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "189",
+          "194"
+        ]
+      },
+      "catatan": "Dari donat Ibu-Tika, Ayo Berlatih no. 5b, Evaluasi no. 7b."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "189",
+          "194"
+        ]
+      },
+      "catatan": "Dari donat Ibu-Tika, Ayo Berlatih no. 5b, Evaluasi no. 7b."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "182",
+          "189",
+          "194"
+        ]
+      },
+      "catatan": "Dari donat Ibu-Tika, Ayo Berlatih no. 5b, Evaluasi no. 7b."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "184",
+          "188"
+        ]
+      },
+      "catatan": "Dari menghitung maju 12 + 3 dan Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "184",
+          "188"
+        ]
+      },
+      "catatan": "Dari menghitung maju 12 + 3 dan Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "184",
+          "188"
+        ]
+      },
+      "catatan": "Dari menghitung maju 12 + 3 dan Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "185",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3a-b; varian 12 + 5 dari Evaluasi no. 4c."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "185",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3a-b; varian 12 + 5 dari Evaluasi no. 4c."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "185",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3a-b; varian 12 + 5 dari Evaluasi no. 4c."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "185",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a-b; varian 16 + 3 dari Evaluasi no. 4b."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "185",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a-b; varian 16 + 3 dari Evaluasi no. 4b."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "185",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a-b; varian 16 + 3 dari Evaluasi no. 4b."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "184",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4, Evaluasi no. 6, cerita pensil Upe-Malosi."
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "184",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4, Evaluasi no. 6, cerita pensil Upe-Malosi."
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "184",
+          "188",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4, Evaluasi no. 6, cerita pensil Upe-Malosi."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "190",
+          "191"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1a-b dan contoh 15 - 3."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "190",
+          "191"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1a-b dan contoh 15 - 3."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "190",
+          "191"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1a-b dan contoh 15 - 3."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "191",
+          "192"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a-c."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "191",
+          "192"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a-c."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "191",
+          "192"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a-c."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "192",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3a-b; varian 18 - 5 dari Evaluasi no. 5a."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "192",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3a-b; varian 18 - 5 dari Evaluasi no. 5a."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "192",
+          "194"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3a-b; varian 18 - 5 dari Evaluasi no. 5a."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "189",
+          "192",
+          "193"
+        ]
+      },
+      "catatan": "Cerita apel Tika, Ayo Berlatih no. 4 dan no. 5a."
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "189",
+          "192",
+          "193"
+        ]
+      },
+      "catatan": "Cerita apel Tika, Ayo Berlatih no. 4 dan no. 5a."
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "189",
+          "192",
+          "193"
+        ]
+      },
+      "catatan": "Cerita apel Tika, Ayo Berlatih no. 4 dan no. 5a."
+    },
+    {
+      "varianId": "p4-e1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "194"
+        ]
+      },
+      "catatan": "Evaluasi no. 5a-c."
+    },
+    {
+      "varianId": "p4-e2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "194"
+        ]
+      },
+      "catatan": "Evaluasi no. 5a-c."
+    },
+    {
+      "varianId": "p4-e3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "194"
+        ]
+      },
+      "catatan": "Evaluasi no. 5a-c."
+    }
+  ],
+  "alatBantu": [
+    "alat-bingkai-10",
+    "alat-pasangan-bilangan",
+    "alat-petak-bilangan",
+    "alat-tabel-nilai-tempat",
+    "alat-kartu-bilangan"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-C dari buku; pemecahan per strategi mengikuti urutan Buku Siswa, penamaan bagian oleh penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun dari cerita donat Ibu-Tika, pensil Upe-Malosi, dan apel Tika."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari F Interaksi Guru dengan Orang Tua/Wali (BG hlm. 160) dan Remedial (BG hlm. 161)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari penjelasan buku; kesalahan umum adalah usulan."
+    }
+  ],
+  "catatanReview": [
+    "Strategi 'penjumlahan berulang' di buku (BS hlm. 183, 187) sebenarnya memakai penjumlahan dua bilangan sama (6 + 6, 5 + 5), bukan penjumlahan berulang dalam arti perkalian. Istilah buku dipertahankan; mohon dicek apakah perlu penjelasan tambahan untuk guru.",
+    "Ayo Berlatih no. 1b menyebut 'Penjumlahan 10' sedangkan materi menyebut 'Menghitung dengan 10'; di app dipakai istilah 'menghitung dengan 10'.",
+    "Skema Pembelajaran BG hlm. 148 baris Proyek/Evaluasi mencantumkan TP 'Menunjukkan konsep sama banyak, lebih banyak, dan lebih sedikit dari dua kelompok benda' yang tidak ada di daftar TP hlm. 146; tidak dimasukkan ke bab.tujuan.",
+    "Banyak benda di Ayo Berlatih A no. 1-3 hanya ada di gambar Buku Siswa (8 kelereng merah/7 biru, 6 mangga/8 apel, 6 mobil-mobilan/9 pesawat; dicek dari gambar BS hlm. 180-181 dan kunci BG hlm. 152). Ayo Berlatih no. 4 di BS bergambar 5 penggaris dan 7 pensil, tetapi kunci BG hlm. 152 menggambar 5 penggaris saja; belum dijadikan soal.",
+    "TP 4 dan TP 'pengurangan puluhan dengan satuan' tidak menyebut pengurangan satuan dengan satuan; buku hanya mengingatkan 7 - 6 = 1 dari bab 3.",
+    "Prasyarat: mtk-1-2 dan mtk-1-3 (penjumlahan/pengurangan sampai 10, BG hlm. 146) dan mtk-1-5 (bilangan sampai 20, nilai tempat).",
+    "Soal Ayo Berlatih A no. 4 (bercerita) dan no. 6, Evaluasi no. 3 (menggambar dua kelompok), serta Ayo Berkarya (soal cerita pohon apel) belum menjadi soal app."
+  ]
+}

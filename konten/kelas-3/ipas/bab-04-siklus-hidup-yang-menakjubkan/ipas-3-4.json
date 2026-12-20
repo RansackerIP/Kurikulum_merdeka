@@ -1,0 +1,949 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-4",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 4,
+    "judul": "Siklus Hidup yang Menakjubkan",
+    "konsep": "cara hewan berkembang biak (melahirkan, bertelur, keduanya), siklus hidup hewan yang mirip induk sejak lahir, metamorfosis sempurna dan tidak sempurna, bagian tumbuhan dan fungsinya, siklus hidup tumbuhan dari biji kembali ke biji, faktor yang memengaruhi pertumbuhan tumbuhan, serta upaya melestarikan hewan dan tumbuhan",
+    "tujuan": [
+      "Peserta didik dapat menceritakan kembali siklus hidup hewan dan tumbuhan beserta upaya pelestariannya."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 101-136; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 67-90.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 4.1 hlm. 102 (TP 3.6). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "siklus hidup",
+      "arti": "Tahapan hidup dari lahir sampai dewasa, lalu berulang."
+    },
+    {
+      "kata": "berkembang biak",
+      "arti": "Menghasilkan makhluk hidup baru agar jenisnya tetap ada."
+    },
+    {
+      "kata": "metamorfosis",
+      "arti": "Perubahan bentuk tubuh yang sangat berbeda sampai dewasa."
+    },
+    {
+      "kata": "pupa",
+      "arti": "Masa diam sebelum serangga berubah menjadi dewasa."
+    },
+    {
+      "kata": "nimfa",
+      "arti": "Hewan muda yang bentuknya hampir mirip induknya."
+    },
+    {
+      "kata": "berkecambah",
+      "arti": "Biji mulai tumbuh akar dan batang kecil."
+    },
+    {
+      "kata": "kelestarian",
+      "arti": "Keadaan makhluk hidup tetap terjaga dan tidak punah."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "semua-metamorfosis",
+      "anggapan": "Semua hewan mengalami metamorfosis.",
+      "pelurusan": "Hanya hewan tertentu, terutama serangga dan katak, yang bermetamorfosis."
+    },
+    {
+      "id": "siklus-berhenti",
+      "anggapan": "Siklus tumbuhan berhenti saat tumbuhan dewasa.",
+      "pelurusan": "Tumbuhan dewasa menghasilkan biji yang bisa tumbuh lagi. Dari biji kembali ke biji."
+    },
+    {
+      "id": "hanya-dari-biji",
+      "anggapan": "Semua tumbuhan baru tumbuh dari biji.",
+      "pelurusan": "Ada yang tumbuh dari batang, akar, rimpang, atau umbi, misalnya singkong dan jahe."
+    },
+    {
+      "id": "ulat-tak-berguna",
+      "anggapan": "Ulat hanya merusak daun, jadi tidak berguna.",
+      "pelurusan": "Ulat adalah makanan burung dan tahap hidup kupu-kupu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "berkembang-biak",
+      "judul": "Hewan berkembang biak",
+      "penjelasan": [
+        "Makhluk hidup berkembang biak agar jenisnya tetap ada.",
+        "Ada hewan yang melahirkan, seperti kucing dan paus.",
+        "Ada hewan yang bertelur, seperti ayam.",
+        "Ada juga hewan yang bertelur dan melahirkan.",
+        "Cara berkembang biak membuat siklus hidup hewan beragam."
+      ],
+      "contoh": [
+        "Miu tumbuh dari bayi kucing, kucing remaja, lalu kucing dewasa."
+      ],
+      "ideInteraksi": "Anak menyeret hewan (kucing, ayam, paus, kambing) ke kotak 'melahirkan' atau 'bertelur'.",
+      "gambar": [
+        "Kisah Si Miu: bayi kucing, kucing remaja, kucing dewasa."
+      ]
+    },
+    {
+      "id": "mirip-induk",
+      "judul": "Hewan yang mirip induknya",
+      "penjelasan": [
+        "Siklus hidup adalah tahapan tumbuh dari lahir sampai dewasa.",
+        "Karena berulang, siklus digambarkan seperti lingkaran.",
+        "Sebagian hewan lahir sudah mirip induknya.",
+        "Bedanya, tubuhnya lebih kecil.",
+        "Contohnya sapi, ayam, dan kucing.",
+        "Siklus ayam: telur, anak ayam, ayam dewasa."
+      ],
+      "contoh": [
+        "Anak kelinci punya telinga panjang seperti induknya.",
+        "Paus dewasa hamil, lalu melahirkan anak paus."
+      ],
+      "ideInteraksi": "Lingkaran siklus ayam. Anak mengisi petak kosong dengan telur, anak ayam, atau ayam dewasa.",
+      "gambar": [
+        "Siklus ayam: telur, anak ayam, ayam dewasa.",
+        "Siklus paus: paus dewasa, hamil, dilahirkan, anak paus."
+      ]
+    },
+    {
+      "id": "metamorfosis",
+      "judul": "Berubah bentuk: metamorfosis",
+      "penjelasan": [
+        "Ada hewan yang saat kecil bentuknya sangat berbeda.",
+        "Kecebong hidup di air dan berekor.",
+        "Kecebong tumbuh kaki, lalu menjadi katak.",
+        "Perubahan bentuk besar ini disebut metamorfosis.",
+        "Tidak semua hewan bermetamorfosis.",
+        "Contohnya serangga, katak, dan salamander."
+      ],
+      "contoh": [
+        "Siklus katak: telur, berudu, berudu berkaki, katak muda, katak dewasa."
+      ],
+      "ideInteraksi": "Penggeser waktu: kecebong berenang, tumbuh kaki belakang, kaki depan, ekor memendek, lalu melompat ke daratan.",
+      "gambar": [
+        "Kecebong di air dan katak dewasa di daun teratai."
+      ]
+    },
+    {
+      "id": "dua-jenis-metamorfosis",
+      "judul": "Metamorfosis sempurna dan tidak sempurna",
+      "penjelasan": [
+        "Metamorfosis sempurna punya tahap pupa.",
+        "Pupa adalah masa diam sebelum dewasa.",
+        "Kupu-kupu: telur, larva atau ulat, pupa, kupu-kupu.",
+        "Metamorfosis tidak sempurna tidak punya tahap pupa.",
+        "Anaknya disebut nimfa, bentuknya mirip induk tetapi kecil.",
+        "Kecoak dan jangkrik: telur, nimfa, dewasa."
+      ],
+      "contoh": [
+        "Belalang juga bermetamorfosis tidak sempurna."
+      ],
+      "ideInteraksi": "Dua lingkaran siklus berdampingan. Anak mencari tahap yang hanya ada di kupu-kupu: pupa.",
+      "gambar": [
+        "Siklus kupu-kupu: telur, ulat, pupa, kupu-kupu.",
+        "Siklus jangkrik: telur, nimfa, jangkrik dewasa."
+      ]
+    },
+    {
+      "id": "lestarikan-hewan",
+      "judul": "Menjaga hewan tetap lestari",
+      "penjelasan": [
+        "Kupu-kupu membantu menyebarkan serbuk sari bunga.",
+        "Tanpa kupu-kupu, bunga susah menjadi buah.",
+        "Ulat adalah makanan burung.",
+        "Burung memakan serangga yang merusak tanaman.",
+        "Kandang kotor, perburuan, dan kurang makan membahayakan hewan.",
+        "Kita bisa menanam bunga untuk kupu-kupu."
+      ],
+      "contoh": [
+        "Bila ulat hilang, burung kelaparan dan kupu-kupu tidak ada."
+      ],
+      "ideInteraksi": "Taman yang sepi. Setiap bunga yang ditanam anak mendatangkan kupu-kupu, lalu bunga berubah menjadi buah.",
+      "gambar": [
+        "Kupu-kupu hinggap di bunga; burung memakan ulat di dahan."
+      ]
+    },
+    {
+      "id": "bagian-tumbuhan",
+      "judul": "Bagian tumbuhan dan tugasnya",
+      "penjelasan": [
+        "Akar menyerap air dari tanah dan menopang tumbuhan.",
+        "Batang menegakkan tumbuhan.",
+        "Daun membuat makanan dengan bantuan cahaya matahari.",
+        "Bunga bisa berkembang menjadi buah.",
+        "Buah menyimpan biji.",
+        "Biji bisa tumbuh menjadi tumbuhan baru."
+      ],
+      "contoh": [
+        "Umbi kentang dan ubi menyimpan cadangan makanan."
+      ],
+      "ideInteraksi": "Tumbuhan utuh di layar. Anak mengetuk bagian tumbuhan dan mendengar tugasnya.",
+      "gambar": [
+        "Tumbuhan berbunga dengan akar, batang, daun, bunga, buah, dan biji berlabel."
+      ]
+    },
+    {
+      "id": "siklus-tumbuhan",
+      "judul": "Dari biji kembali ke biji",
+      "penjelasan": [
+        "Siklus tumbuhan dimulai dari biji.",
+        "Biji berkecambah, tumbuh akar dan batang kecil.",
+        "Kecambah tumbuh menjadi tumbuhan muda.",
+        "Tumbuhan muda menjadi tumbuhan dewasa.",
+        "Tumbuhan dewasa berbunga, lalu berbuah.",
+        "Di dalam buah ada biji untuk tumbuh lagi."
+      ],
+      "contoh": [
+        "Biji pepaya hitam berkecambah, tumbuh menjadi pohon, lalu berbuah.",
+        "Tomat: biji, benih, tumbuhan muda, dewasa, bunga, buah."
+      ],
+      "ideInteraksi": "Lingkaran siklus pepaya. Anak menyiram biji, lalu tiap ketukan memunculkan tahap berikutnya sampai biji baru jatuh.",
+      "gambar": [
+        "Siklus hidup tanaman tomat dari biji sampai buah merah.",
+        "Siklus pepaya dari biji hitam sampai buah oranye."
+      ]
+    },
+    {
+      "id": "faktor-dan-pelestarian-tumbuhan",
+      "judul": "Air, cahaya, dan menjaga tumbuhan",
+      "penjelasan": [
+        "Tumbuhan butuh air dan cahaya matahari untuk tumbuh.",
+        "Kacang hijau di tempat gelap tumbuh pucat.",
+        "Kacang hijau tanpa air sulit tumbuh.",
+        "Hujan cukup dan cuaca hangat membuat tumbuhan subur.",
+        "Kemarau panjang membuat tumbuhan layu.",
+        "Pohon yang ditebang perlu ditanam kembali."
+      ],
+      "contoh": [
+        "Gelas A gelap disiram, B terang disiram, C terang tanpa siram.",
+        "Irigasi membantu sawah tetap mendapat air."
+      ],
+      "ideInteraksi": "Tiga gelas kacang hijau. Anak mengatur cahaya dan air untuk tiap gelas, lalu melihat hasilnya seminggu kemudian.",
+      "gambar": [
+        "Tiga gelas plastik berlabel A, B, C berisi kecambah kacang hijau dengan tinggi berbeda."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menanam kacang hijau di kapas dan mencatat tingginya setiap hari.",
+      "belum-konsisten": "Amati bersama satu hewan atau tanaman di sekitar rumah. Minta anak menyebut tahap hidupnya.",
+      "perlu-didampingi": "Pakai gambar telur, ulat, kepompong, dan kupu-kupu. Urutkan bersama anak. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: cara hewan berkembang biak dan siklus hidup hewan yang mirip induk (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Melahirkan atau bertelur",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana ayam berkembang biak?",
+                "pilihan": [
+                  {
+                    "id": "lahir",
+                    "label": "Melahirkan"
+                  },
+                  {
+                    "id": "telur",
+                    "label": "Bertelur"
+                  },
+                  {
+                    "id": "tunas",
+                    "label": "Bertunas"
+                  }
+                ],
+                "kunci": "telur",
+                "petunjuk": "Anak ayam keluar dari sesuatu yang dierami induknya.",
+                "alasan": "Ayam bertelur, lalu telur menetas menjadi anak ayam."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana paus berkembang biak?",
+                "pilihan": [
+                  {
+                    "id": "telur",
+                    "label": "Bertelur"
+                  },
+                  {
+                    "id": "tunas",
+                    "label": "Bertunas"
+                  },
+                  {
+                    "id": "lahir",
+                    "label": "Melahirkan"
+                  }
+                ],
+                "kunci": "lahir",
+                "petunjuk": "Lihat gambar siklus paus: ada paus hamil.",
+                "alasan": "Paus hamil, lalu melahirkan anak paus."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Kenapa hewan berkembang biak?",
+                "pilihan": [
+                  {
+                    "id": "main",
+                    "label": "Agar bisa bermain"
+                  },
+                  {
+                    "id": "ada",
+                    "label": "Agar jenisnya tetap ada"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Agar tubuhnya besar"
+                  }
+                ],
+                "kunci": "ada",
+                "petunjuk": "Pikirkan apa yang terjadi bila tidak ada anak hewan.",
+                "alasan": "Dengan berkembang biak, jenis makhluk hidup terus ada."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Urutan siklus mirip induk",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan siklus hidup ayam.",
+                "butir": [
+                  "Telur",
+                  "Anak ayam",
+                  "Ayam dewasa"
+                ],
+                "petunjuk": "Mulai dari yang dierami induk.",
+                "alasan": "Telur menetas menjadi anak ayam, lalu tumbuh menjadi ayam dewasa."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap hidup kucing Miu.",
+                "butir": [
+                  "Bayi kucing",
+                  "Kucing remaja",
+                  "Kucing dewasa"
+                ],
+                "petunjuk": "Mulai dari Miu yang paling kecil.",
+                "alasan": "Miu tumbuh dari bayi kucing, remaja, lalu dewasa."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mirip induk sejak lahir",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Hewan mana yang lahir sudah mirip induknya?",
+                "pilihan": [
+                  {
+                    "id": "kupu",
+                    "label": "Kupu-kupu"
+                  },
+                  {
+                    "id": "katak",
+                    "label": "Katak"
+                  },
+                  {
+                    "id": "kucing",
+                    "label": "Kucing"
+                  }
+                ],
+                "kunci": "kucing",
+                "petunjuk": "Pikirkan hewan yang anaknya hanya lebih kecil.",
+                "alasan": "Anak kucing mirip induknya, hanya tubuhnya lebih kecil."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa beda anak kelinci dengan induknya?",
+                "pilihan": [
+                  {
+                    "id": "telinga",
+                    "label": "Telinganya pendek"
+                  },
+                  {
+                    "id": "kecil",
+                    "label": "Tubuhnya lebih kecil"
+                  },
+                  {
+                    "id": "sayap",
+                    "label": "Punya sayap"
+                  }
+                ],
+                "kunci": "kecil",
+                "petunjuk": "Anak kelinci sangat mirip induknya.",
+                "alasan": "Anak kelinci mirip induknya, hanya tubuhnya lebih kecil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: metamorfosis sempurna dan tidak sempurna, serta pelestarian hewan (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Mengenal metamorfosis",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kecebong tumbuh menjadi hewan apa?",
+                "pilihan": [
+                  {
+                    "id": "ikan",
+                    "label": "Ikan"
+                  },
+                  {
+                    "id": "katak",
+                    "label": "Katak"
+                  },
+                  {
+                    "id": "cicak",
+                    "label": "Cicak"
+                  }
+                ],
+                "kunci": "katak",
+                "petunjuk": "Kecebong tumbuh kaki lalu ekornya hilang.",
+                "alasan": "Kecebong atau berudu tumbuh menjadi katak."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa nama perubahan bentuk kecebong menjadi katak?",
+                "pilihan": [
+                  {
+                    "id": "metamorfosis",
+                    "label": "Metamorfosis"
+                  },
+                  {
+                    "id": "berkecambah",
+                    "label": "Berkecambah"
+                  },
+                  {
+                    "id": "menetas",
+                    "label": "Menetas"
+                  }
+                ],
+                "kunci": "metamorfosis",
+                "petunjuk": "Kata ini dipakai untuk perubahan bentuk tubuh yang besar.",
+                "alasan": "Perubahan bentuk tubuh yang sangat berbeda disebut metamorfosis."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Siklus kupu-kupu",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan siklus hidup kupu-kupu.",
+                "butir": [
+                  "Telur",
+                  "Ulat",
+                  "Pupa",
+                  "Kupu-kupu"
+                ],
+                "petunjuk": "Kupu-kupu dewasa keluar dari pupa.",
+                "alasan": "Telur menetas menjadi ulat, ulat menjadi pupa, lalu keluar kupu-kupu."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan siklus hidup katak.",
+                "butir": [
+                  "Telur",
+                  "Berudu",
+                  "Katak muda",
+                  "Katak dewasa"
+                ],
+                "petunjuk": "Berudu hidup di air dulu.",
+                "alasan": "Telur menetas jadi berudu, tumbuh kaki jadi katak muda, lalu dewasa."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sempurna atau tidak sempurna",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Tahap apa yang hanya ada pada metamorfosis sempurna?",
+                "pilihan": [
+                  {
+                    "id": "nimfa",
+                    "label": "Nimfa"
+                  },
+                  {
+                    "id": "pupa",
+                    "label": "Pupa"
+                  },
+                  {
+                    "id": "telur",
+                    "label": "Telur"
+                  }
+                ],
+                "kunci": "pupa",
+                "petunjuk": "Tahap ini adalah masa diam sebelum dewasa.",
+                "alasan": "Metamorfosis sempurna punya tahap pupa."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Jangkrik bermetamorfosis tidak sempurna. Tahapnya apa?",
+                "pilihan": [
+                  {
+                    "id": "tlpd",
+                    "label": "Telur, ulat, pupa, dewasa"
+                  },
+                  {
+                    "id": "tnd",
+                    "label": "Telur, nimfa, dewasa"
+                  },
+                  {
+                    "id": "bkt",
+                    "label": "Biji, kecambah, tunas"
+                  }
+                ],
+                "kunci": "tnd",
+                "petunjuk": "Metamorfosis tidak sempurna tidak punya pupa.",
+                "alasan": "Jangkrik: telur, nimfa, lalu jangkrik dewasa."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Hewan mana yang bermetamorfosis sempurna?",
+                "pilihan": [
+                  {
+                    "id": "kecoak",
+                    "label": "Kecoak"
+                  },
+                  {
+                    "id": "jangkrik",
+                    "label": "Jangkrik"
+                  },
+                  {
+                    "id": "kupu",
+                    "label": "Kupu-kupu"
+                  }
+                ],
+                "kunci": "kupu",
+                "petunjuk": "Cari hewan yang punya tahap pupa.",
+                "alasan": "Kupu-kupu punya tahap pupa, jadi metamorfosisnya sempurna."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Melestarikan hewan",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa bantuan kupu-kupu bagi bunga?",
+                "pilihan": [
+                  {
+                    "id": "makan",
+                    "label": "Memakan daun bunga"
+                  },
+                  {
+                    "id": "siram",
+                    "label": "Menyiram bunga"
+                  },
+                  {
+                    "id": "serbuk",
+                    "label": "Menyebarkan serbuk sari"
+                  }
+                ],
+                "kunci": "serbuk",
+                "petunjuk": "Tanpa kupu-kupu, bunga susah menjadi buah.",
+                "alasan": "Kupu-kupu menyebarkan serbuk sari sehingga bunga menjadi buah."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa akibatnya bila tidak ada ulat?",
+                "pilihan": [
+                  {
+                    "id": "lapar",
+                    "label": "Burung kelaparan"
+                  },
+                  {
+                    "id": "subur",
+                    "label": "Kebun makin subur"
+                  },
+                  {
+                    "id": "banyak",
+                    "label": "Kupu-kupu makin banyak"
+                  }
+                ],
+                "kunci": "lapar",
+                "petunjuk": "Ulat adalah makanan kesukaan burung.",
+                "alasan": "Tanpa ulat, burung kelaparan dan kupu-kupu tidak ada."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang bisa kita lakukan untuk kupu-kupu?",
+                "pilihan": [
+                  {
+                    "id": "tangkap",
+                    "label": "Menangkap semua kupu-kupu"
+                  },
+                  {
+                    "id": "tanam",
+                    "label": "Menanam bunga di halaman"
+                  },
+                  {
+                    "id": "cabut",
+                    "label": "Mencabut bunga"
+                  }
+                ],
+                "kunci": "tanam",
+                "petunjuk": "Kupu-kupu suka hinggap di bunga.",
+                "alasan": "Menanam bunga membantu kupu-kupu tetap lestari."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: bagian tumbuhan dan fungsinya (TP 1).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Tugas bagian tumbuhan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian tumbuhan dengan tugasnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Akar",
+                    "kanan": "menyerap air dari tanah"
+                  },
+                  {
+                    "kiri": "Daun",
+                    "kanan": "membuat makanan"
+                  },
+                  {
+                    "kiri": "Batang",
+                    "kanan": "menegakkan tumbuhan"
+                  }
+                ],
+                "petunjuk": "Pikirkan letak tiap bagian.",
+                "alasan": "Akar di tanah menyerap air, batang menegakkan, daun membuat makanan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian tumbuhan dengan tugasnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bunga",
+                    "kanan": "berkembang menjadi buah"
+                  },
+                  {
+                    "kiri": "Buah",
+                    "kanan": "menyimpan biji"
+                  },
+                  {
+                    "kiri": "Umbi",
+                    "kanan": "menyimpan cadangan makanan"
+                  }
+                ],
+                "petunjuk": "Ingat buah yang kamu belah, apa isinya?",
+                "alasan": "Bunga menjadi buah, buah menyimpan biji, umbi menyimpan makanan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Bagian untuk berkembang biak",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagian mana yang membantu tumbuhan berkembang biak?",
+                "pilihan": [
+                  {
+                    "id": "akar",
+                    "label": "Akar"
+                  },
+                  {
+                    "id": "biji",
+                    "label": "Bunga dan biji"
+                  },
+                  {
+                    "id": "batang",
+                    "label": "Batang saja"
+                  }
+                ],
+                "kunci": "biji",
+                "petunjuk": "Biji bisa tumbuh menjadi tanaman baru.",
+                "alasan": "Bunga menjadi buah berbiji, dan biji tumbuh menjadi tanaman baru."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagian mana yang menangkap cahaya matahari?",
+                "pilihan": [
+                  {
+                    "id": "akar",
+                    "label": "Akar"
+                  },
+                  {
+                    "id": "daun",
+                    "label": "Daun"
+                  },
+                  {
+                    "id": "biji",
+                    "label": "Biji"
+                  }
+                ],
+                "kunci": "daun",
+                "petunjuk": "Bagian ini hijau, lebar, dan tipis.",
+                "alasan": "Daun menangkap cahaya matahari untuk membuat makanan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: siklus hidup tumbuhan, faktor pertumbuhan, dan pelestarian tumbuhan (TP 1).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Siklus hidup tumbuhan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan siklus hidup pepaya.",
+                "butir": [
+                  "Biji",
+                  "Kecambah",
+                  "Tanaman dewasa",
+                  "Buah"
+                ],
+                "petunjuk": "Siklus pepaya dimulai dari biji hitam.",
+                "alasan": "Biji berkecambah, tumbuh dewasa, berbunga, lalu berbuah."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan siklus hidup tomat.",
+                "butir": [
+                  "Biji",
+                  "Tumbuhan muda",
+                  "Bunga",
+                  "Buah tomat"
+                ],
+                "petunjuk": "Bunga muncul setelah tanaman dewasa.",
+                "alasan": "Biji tumbuh menjadi tanaman, berbunga, lalu bunga menjadi tomat."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Siklus berulang",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa siklus tumbuhan disebut berulang?",
+                "pilihan": [
+                  {
+                    "id": "mati",
+                    "label": "Tumbuhan tidak pernah mati"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Tumbuhan tidak berubah"
+                  },
+                  {
+                    "id": "biji",
+                    "label": "Bijinya bisa tumbuh lagi"
+                  }
+                ],
+                "kunci": "biji",
+                "petunjuk": "Lihat apa yang ada di dalam buah matang.",
+                "alasan": "Biji dari buah bisa ditanam dan memulai siklus lagi."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Biji ditanam di tanah subur dan disiram. Lalu apa?",
+                "pilihan": [
+                  {
+                    "id": "buah",
+                    "label": "Langsung berbuah"
+                  },
+                  {
+                    "id": "kecambah",
+                    "label": "Berkecambah"
+                  },
+                  {
+                    "id": "bunga",
+                    "label": "Langsung berbunga"
+                  }
+                ],
+                "kunci": "kecambah",
+                "petunjuk": "Tahap pertama setelah biji adalah tumbuh akar kecil.",
+                "alasan": "Biji berkecambah, tumbuh akar dan batang kecil."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Air dan cahaya",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Gelas mana yang kacang hijaunya tumbuh paling baik?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Gelap dan disiram"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Terang dan disiram"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Terang tanpa disiram"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Tumbuhan butuh dua hal: air dan cahaya.",
+                "alasan": "Kacang hijau yang dapat air dan cahaya tumbuh paling baik."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Kacang hijau di tempat gelap tumbuh bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "hijau",
+                    "label": "Hijau dan subur"
+                  },
+                  {
+                    "id": "pucat",
+                    "label": "Pucat atau tidak tumbuh"
+                  },
+                  {
+                    "id": "berbuah",
+                    "label": "Cepat berbuah"
+                  }
+                ],
+                "kunci": "pucat",
+                "petunjuk": "Daun butuh cahaya untuk membuat makanan.",
+                "alasan": "Tanpa cahaya, tanaman tumbuh pucat atau tidak tumbuh."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa akibat kemarau panjang bagi tumbuhan?",
+                "pilihan": [
+                  {
+                    "id": "subur",
+                    "label": "Makin subur"
+                  },
+                  {
+                    "id": "buah",
+                    "label": "Cepat berbuah"
+                  },
+                  {
+                    "id": "layu",
+                    "label": "Layu karena kering"
+                  }
+                ],
+                "kunci": "layu",
+                "petunjuk": "Kemarau artinya lama tidak hujan.",
+                "alasan": "Cuaca panas dan kering membuat tumbuhan layu."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Melestarikan tumbuhan",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Pohon mangga ditebang sembarangan. Apa yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "tanam",
+                    "label": "Menanam kembali"
+                  },
+                  {
+                    "id": "tebang",
+                    "label": "Menebang lebih banyak"
+                  },
+                  {
+                    "id": "biar",
+                    "label": "Dibiarkan saja"
+                  }
+                ],
+                "kunci": "tanam",
+                "petunjuk": "Pikirkan cara agar pohon tetap ada.",
+                "alasan": "Menanam kembali dan melarang penebangan liar menjaga pohon."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang terjadi bila tidak ada tumbuhan?",
+                "pilihan": [
+                  {
+                    "id": "senang",
+                    "label": "Hidup makin mudah"
+                  },
+                  {
+                    "id": "susah",
+                    "label": "Kurang makanan dan udara segar"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Tidak ada bedanya"
+                  }
+                ],
+                "kunci": "susah",
+                "petunjuk": "Tumbuhan memberi makanan dan udara segar.",
+                "alasan": "Tanpa tumbuhan, manusia dan hewan sulit bertahan hidup."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Hewan berkembang biak dengan melahirkan, bertelur, atau keduanya.",
+    "Sebagian hewan lahir mirip induknya, sebagian bermetamorfosis.",
+    "Metamorfosis sempurna punya tahap pupa, yang tidak sempurna tidak.",
+    "Siklus tumbuhan berjalan dari biji kembali ke biji.",
+    "Kita menjaga hewan dan tumbuhan agar siklus hidupnya terus berjalan."
+  ],
+  "ideGame": "Lingkaran Siklus: Kak Tata menampilkan lingkaran siklus yang satu petaknya kosong (ayam, kupu-kupu, katak, jangkrik, tomat, pepaya). Anak memilih gambar yang tepat untuk melengkapinya sebelum lingkaran berputar (dari diorama Ayo, Menyimpulkan BS hlm. 77-78 dan Uji Kompetensi hlm. 89)."
+}

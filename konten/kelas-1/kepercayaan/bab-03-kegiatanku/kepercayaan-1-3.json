@@ -1,0 +1,689 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "kepercayaan-1-3",
+    "kelas": 1,
+    "mapel": "kepercayaan",
+    "nomor": 3,
+    "judul": "Kegiatanku",
+    "konsep": "Aku bertanggung jawab di rumah, di sekolah, dan di lingkungan. Aku membantu, rajin, dan hidup rukun.",
+    "tujuan": [
+      "Peserta didik mampu menentukan perbuatan dan tanggung jawabnya di rumah.",
+      "Peserta didik mampu menyelesaikan latihan kegiatan di sekolah dan menunjukkan sikap tanggung jawabnya di sekolah.",
+      "Peserta didik dapat menyelesaikan latihan dan menunjukkan peran dalam kegiatan bersama teman di lingkungan rumah."
+    ],
+    "sumber": "Buku Panduan Guru Pendidikan Kepercayaan terhadap Tuhan YME dan Budi Pekerti SD Kelas I (2021) hlm. 61-82; Buku Siswa hlm. 45-72",
+    "catatan": "Subbab A-C sesuai subtopik buku. Pembagian bagian materi, rangkuman, konsep, ideInteraksi, ideGame, saran, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "tanggung jawab",
+      "arti": "Mengerjakan tugas kita sampai selesai."
+    },
+    {
+      "kata": "piket",
+      "arti": "Tugas bergiliran membersihkan kelas."
+    },
+    {
+      "kata": "rukun",
+      "arti": "Baik dan damai, tidak bertengkar."
+    },
+    {
+      "kata": "santun",
+      "arti": "Halus dan baik tutur kata serta sikapnya."
+    },
+    {
+      "kata": "berbakti",
+      "arti": "Sayang dan patuh kepada orang tua."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "tugas-ibu",
+      "anggapan": "Pekerjaan rumah hanya tugas ibu.",
+      "pelurusan": "Semua anggota keluarga saling membantu. Aku juga ikut membantu."
+    },
+    {
+      "id": "beda-tidak-rukun",
+      "anggapan": "Teman yang beda suku tidak bisa jadi teman.",
+      "pelurusan": "Kita boleh berbeda. Kita tetap hidup rukun dan saling menghormati."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bantu-ibu",
+      "judul": "Membantu di rumah",
+      "penjelasan": [
+        "Anak yang rajin membantu ibu.",
+        "Kita mencuci piring setelah makan.",
+        "Kita menyapu halaman rumah.",
+        "Kakak mencuci piring.",
+        "Aku mengepel lantai.",
+        "Kami saling membantu."
+      ],
+      "contoh": [
+        "Mencuci piring",
+        "Menyapu halaman",
+        "Mengepel lantai"
+      ],
+      "ideInteraksi": "Dapur dan halaman yang berantakan. Anak mengetuk tugas satu per satu sampai rumah bersih.",
+      "gambar": [
+        "Kakak mencuci piring, adik mengepel lantai."
+      ]
+    },
+    {
+      "id": "senang-membantu",
+      "judul": "Aku senang membantu",
+      "penjelasan": [
+        "Aku senang membantu ibu.",
+        "Kakak pun senang membantu ibu.",
+        "Pekerjaan ibu cepat selesai.",
+        "Ibu pun bahagia.",
+        "Ayah dan ibu merawat kita sejak kecil.",
+        "Kita berbakti kepada orang tua."
+      ],
+      "ideInteraksi": "Wajah ibu makin tersenyum setiap kali anak menyelesaikan satu tugas.",
+      "gambar": [
+        "Ibu tersenyum melihat anak-anak membantu."
+      ]
+    },
+    {
+      "id": "perbuatan-rumah",
+      "judul": "Perbuatan baik di rumah",
+      "penjelasan": [
+        "Anak yang baik membantu di rumah.",
+        "Kita merapikan tempat tidur.",
+        "Kita menyiram tanaman.",
+        "Kita tidak menonton TV saat ibu sibuk bekerja.",
+        "Kita tidak bermain layangan di jalan."
+      ],
+      "ideInteraksi": "Enam kartu perbuatan. Anak mencentang perbuatan anak yang baik.",
+      "gambar": [
+        "Anak membantu ibu menjemur pakaian.",
+        "Anak merapikan tempat tidur.",
+        "Anak menyiram tanaman."
+      ]
+    },
+    {
+      "id": "sekolahku",
+      "judul": "Aku di sekolah",
+      "penjelasan": [
+        "Hai, namaku Nyoman.",
+        "Aku sekolah di SD Bersinar.",
+        "Sekolahku sangat bersih.",
+        "Kami belajar penuh semangat.",
+        "Rajin belajar untuk mencapai cita-cita.",
+        "Guru menyatukan kami walau berbeda."
+      ],
+      "ideInteraksi": "Nyoman mengajak anak berkeliling sekolah. Anak mengetuk kelas, guru, dan teman.",
+      "gambar": [
+        "Nyoman di depan SD Bersinar yang bersih."
+      ]
+    },
+    {
+      "id": "piket-kelas",
+      "judul": "Kewajiban di sekolah",
+      "penjelasan": [
+        "Kelas kami selalu bersih.",
+        "Setiap hari kami melaksanakan piket.",
+        "Kami membersihkan ruang kelas.",
+        "Kami membagi tugas.",
+        "Guru membimbing kami bekerja.",
+        "Kerja bersama terasa ringan."
+      ],
+      "contoh": [
+        "Membersihkan papan tulis",
+        "Membuang sampah ke tempatnya",
+        "Merapikan meja"
+      ],
+      "ideInteraksi": "Anak membagi tugas piket kepada teman-teman: menyapu, mengelap papan, membuang sampah.",
+      "gambar": [
+        "Murid piket: menyapu, mengelap papan tulis, membuang sampah."
+      ]
+    },
+    {
+      "id": "hidup-rukun",
+      "judul": "Hidup rukun",
+      "penjelasan": [
+        "Aku tinggal di kota yang damai.",
+        "Kami hidup saling membantu.",
+        "Kami saling menghormati dan saling memberi.",
+        "Temanku dari berbagai daerah.",
+        "Suku, agama, dan kepercayaan kami berbeda.",
+        "Kami tetap hidup rukun.",
+        "Perbedaan itu indah seperti pelangi."
+      ],
+      "contoh": [
+        "Saling membantu",
+        "Saling menyapa",
+        "Saling memaafkan"
+      ],
+      "ideInteraksi": "Anak-anak berbeda baju daerah bermain di taman. Tiap kali anak memilih sikap rukun, satu warna pelangi muncul.",
+      "gambar": [
+        "Anak-anak dari berbagai daerah bermain di taman, ada pelangi."
+      ]
+    },
+    {
+      "id": "santun",
+      "judul": "Bersikap santun",
+      "penjelasan": [
+        "Hai, namaku Wini.",
+        "Teman-temanku baik dan sopan.",
+        "Kita sopan santun kepada yang lebih tua.",
+        "Sikap santun adalah perbuatan terpuji.",
+        "Orang santun disenangi semua orang."
+      ],
+      "contoh": [
+        "Membantu nenek menyeberang jalan.",
+        "Mengucapkan salam saat lewat di depan orang."
+      ],
+      "ideInteraksi": "Nenek ingin menyeberang jalan. Anak memilih cara membantu nenek dengan santun.",
+      "gambar": [
+        "Anak menggandeng nenek menyeberang jalan."
+      ]
+    }
+  ],
+  "ideGame": "Kota Rukun: anak membantu warga kota. Di rumah, sekolah, dan taman ada tugas kecil. Tiap tugas selesai membuat kota lebih bersih dan pelangi makin lengkap.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menceritakan pengalaman membantu orang tua dan bagaimana perasaannya.",
+      "belum-konsisten": "Beri anak satu tugas rumah kecil setiap hari, misalnya merapikan tempat tidur, lalu puji usahanya.",
+      "perlu-didampingi": "Kerjakan tugas rumah bersama anak sambil bercerita. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: kegiatanku di rumah",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Perbuatan baik di rumah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana perbuatan anak yang baik?",
+                "pilihan": [
+                  {
+                    "id": "tv",
+                    "label": "Menonton TV",
+                    "gambar": "Anak menonton TV, mainan berserakan, ibu menyapu"
+                  },
+                  {
+                    "id": "rapikan",
+                    "label": "Merapikan tempat tidur",
+                    "gambar": "Anak merapikan tempat tidur"
+                  },
+                  {
+                    "id": "layang",
+                    "label": "Main layangan di jalan",
+                    "gambar": "Anak bermain layangan di jalan dekat kabel"
+                  }
+                ],
+                "kunci": "rapikan",
+                "petunjuk": "Pilih anak yang membantu.",
+                "alasan": "Merapikan tempat tidur adalah perbuatan baik."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana perbuatan anak yang baik?",
+                "pilihan": [
+                  {
+                    "id": "tv",
+                    "label": "Menonton TV",
+                    "gambar": "Anak menonton TV, mainan berserakan, ibu menyapu"
+                  },
+                  {
+                    "id": "layang",
+                    "label": "Main layangan di jalan",
+                    "gambar": "Anak bermain layangan di jalan dekat kabel"
+                  },
+                  {
+                    "id": "siram",
+                    "label": "Menyiram tanaman",
+                    "gambar": "Anak menyiram bunga"
+                  }
+                ],
+                "kunci": "siram",
+                "petunjuk": "Pilih anak yang membantu.",
+                "alasan": "Menyiram tanaman adalah perbuatan baik."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Membantu ibu",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Setelah makan, kita membantu ibu ...",
+                "pilihan": [
+                  {
+                    "id": "tidur",
+                    "label": "Tidur siang"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Bermain bola"
+                  },
+                  {
+                    "id": "piring",
+                    "label": "Mencuci piring"
+                  }
+                ],
+                "kunci": "piring",
+                "petunjuk": "Ingat bacaan Mari Menyimak.",
+                "alasan": "Kita mencuci piring setelah makan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kakak mencuci piring. Aku ...",
+                "pilihan": [
+                  {
+                    "id": "pel",
+                    "label": "Mengepel lantai"
+                  },
+                  {
+                    "id": "tv",
+                    "label": "Menonton TV"
+                  },
+                  {
+                    "id": "jajan",
+                    "label": "Pergi jajan"
+                  }
+                ],
+                "kunci": "pel",
+                "petunjuk": "Ingat bacaan Mari Membaca.",
+                "alasan": "Kakak mencuci piring, aku mengepel lantai. Kami saling membantu."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Senang membantu",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kita membantu ibu. Pekerjaan ibu ...",
+                "pilihan": [
+                  {
+                    "id": "lama",
+                    "label": "Makin lama"
+                  },
+                  {
+                    "id": "rusak",
+                    "label": "Jadi rusak"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat selesai"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Baca lagi Mari Bercerita.",
+                "alasan": "Pekerjaan ibu cepat selesai. Ibu pun bahagia."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana perasaan ibu saat kita membantu?",
+                "pilihan": [
+                  {
+                    "id": "bahagia",
+                    "label": "Bahagia"
+                  },
+                  {
+                    "id": "sedih",
+                    "label": "Sedih"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah"
+                  }
+                ],
+                "kunci": "bahagia",
+                "petunjuk": "Ingat cerita Aku Senang Membantu Ibu.",
+                "alasan": "Ibu bahagia karena kita membantu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: aku di sekolah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Kewajiban di sekolah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana kewajiban murid di sekolah?",
+                "pilihan": [
+                  {
+                    "id": "coret",
+                    "label": "Mencoret dinding",
+                    "gambar": "Murid mencoret dinding kelas"
+                  },
+                  {
+                    "id": "ribut",
+                    "label": "Ribut di kelas",
+                    "gambar": "Murid ribut dan berlarian di kelas"
+                  },
+                  {
+                    "id": "sampah",
+                    "label": "Membuang sampah ke tempatnya",
+                    "gambar": "Dua murid membuang sampah ke tempat sampah"
+                  }
+                ],
+                "kunci": "sampah",
+                "petunjuk": "Pilih yang membuat sekolah bersih.",
+                "alasan": "Membuang sampah ke tempatnya adalah kewajiban murid."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana kewajiban murid di sekolah?",
+                "pilihan": [
+                  {
+                    "id": "coret",
+                    "label": "Mencoret dinding",
+                    "gambar": "Murid mencoret dinding kelas"
+                  },
+                  {
+                    "id": "papan",
+                    "label": "Membersihkan kelas",
+                    "gambar": "Murid membersihkan papan tulis dan kelas"
+                  },
+                  {
+                    "id": "ribut",
+                    "label": "Ribut di kelas",
+                    "gambar": "Murid ribut dan berlarian di kelas"
+                  }
+                ],
+                "kunci": "papan",
+                "petunjuk": "Pilih yang membuat kelas bersih.",
+                "alasan": "Membersihkan kelas saat piket adalah kewajiban murid."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Piket kelas",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Setiap hari kami membersihkan kelas. Itu namanya ...",
+                "pilihan": [
+                  {
+                    "id": "libur",
+                    "label": "Libur"
+                  },
+                  {
+                    "id": "upacara",
+                    "label": "Upacara"
+                  },
+                  {
+                    "id": "piket",
+                    "label": "Piket"
+                  }
+                ],
+                "kunci": "piket",
+                "petunjuk": "Ingat bacaan Kewajiban Kita di Sekolah.",
+                "alasan": "Setiap hari kami melaksanakan piket."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Saat piket, kami ...",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Menyuruh satu orang"
+                  },
+                  {
+                    "id": "pulang",
+                    "label": "Pulang duluan"
+                  },
+                  {
+                    "id": "bagi",
+                    "label": "Membagi tugas"
+                  }
+                ],
+                "kunci": "bagi",
+                "petunjuk": "Pekerjaan terasa ringan bila bersama.",
+                "alasan": "Kami membagi tugas. Kerja bersama jadi ringan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Belajar di sekolah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Belajar membuat kami ...",
+                "pilihan": [
+                  {
+                    "id": "malas",
+                    "label": "Malas"
+                  },
+                  {
+                    "id": "pintar",
+                    "label": "Pintar"
+                  },
+                  {
+                    "id": "lapar",
+                    "label": "Lapar"
+                  }
+                ],
+                "kunci": "pintar",
+                "petunjuk": "Baca lagi Mari Membaca.",
+                "alasan": "Belajar membuat kami pintar."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Guru sedang mengajar. Kita ...",
+                "pilihan": [
+                  {
+                    "id": "ribut",
+                    "label": "Ribut",
+                    "gambar": "Murid ribut dan berlarian"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Tidur",
+                    "gambar": "Murid tidur di meja"
+                  },
+                  {
+                    "id": "tertib",
+                    "label": "Duduk tertib",
+                    "gambar": "Murid duduk tertib menulis"
+                  }
+                ],
+                "kunci": "tertib",
+                "petunjuk": "Hormati guru yang sedang mengajar.",
+                "alasan": "Kita duduk tertib dan belajar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: aku di lingkungan rumah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Hidup rukun",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh hidup rukun?",
+                "pilihan": [
+                  {
+                    "id": "tengkar",
+                    "label": "Bertengkar"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Saling mengejek"
+                  },
+                  {
+                    "id": "bantu",
+                    "label": "Saling membantu"
+                  }
+                ],
+                "kunci": "bantu",
+                "petunjuk": "Rukun artinya damai.",
+                "alasan": "Saling membantu adalah contoh hidup rukun."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh hidup rukun?",
+                "pilihan": [
+                  {
+                    "id": "dendam",
+                    "label": "Marah terus"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Tidak menyapa"
+                  },
+                  {
+                    "id": "maaf",
+                    "label": "Saling memaafkan"
+                  }
+                ],
+                "kunci": "maaf",
+                "petunjuk": "Rukun artinya tidak bertengkar.",
+                "alasan": "Saling memaafkan adalah contoh hidup rukun."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menghormati perbedaan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Temanku berbeda suku dan kepercayaan. Kami ...",
+                "pilihan": [
+                  {
+                    "id": "rukun",
+                    "label": "Tetap rukun"
+                  },
+                  {
+                    "id": "jauh",
+                    "label": "Saling menjauh"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Saling mengejek"
+                  }
+                ],
+                "kunci": "rukun",
+                "petunjuk": "Baca lagi Saling Menghormati.",
+                "alasan": "Walau berbeda, kami hidup rukun dan saling mengasihi."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Perbedaan itu indah seperti ...",
+                "pilihan": [
+                  {
+                    "id": "hujan",
+                    "label": "Hujan deras"
+                  },
+                  {
+                    "id": "malam",
+                    "label": "Malam gelap"
+                  },
+                  {
+                    "id": "pelangi",
+                    "label": "Pelangi"
+                  }
+                ],
+                "kunci": "pelangi",
+                "petunjuk": "Pelangi punya banyak warna.",
+                "alasan": "Perbedaan adalah warna yang indah, seperti pelangi ciptaan Tuhan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Sikap santun",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Nenek akan menyeberang jalan. Kita ...",
+                "pilihan": [
+                  {
+                    "id": "lewat",
+                    "label": "Lewat saja",
+                    "gambar": "Anak berlari melewati nenek"
+                  },
+                  {
+                    "id": "bantu",
+                    "label": "Membantu nenek",
+                    "gambar": "Anak menggandeng nenek menyeberang"
+                  },
+                  {
+                    "id": "tertawa",
+                    "label": "Menertawakan",
+                    "gambar": "Anak menunjuk dan tertawa"
+                  }
+                ],
+                "kunci": "bantu",
+                "petunjuk": "Kita santun kepada yang lebih tua.",
+                "alasan": "Kita membantu nenek menyeberang. Itu sikap santun."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Orang yang santun ...",
+                "pilihan": [
+                  {
+                    "id": "disenangi",
+                    "label": "Disenangi semua orang"
+                  },
+                  {
+                    "id": "dijauhi",
+                    "label": "Dijauhi teman"
+                  },
+                  {
+                    "id": "ditegur",
+                    "label": "Selalu ditegur"
+                  }
+                ],
+                "kunci": "disenangi",
+                "petunjuk": "Baca lagi kata Wini.",
+                "alasan": "Jika kita santun, kita disenangi semua orang."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Aku membantu orang tua di rumah.",
+    "Aku rajin belajar dan ikut piket di sekolah.",
+    "Aku hidup rukun dengan teman walau berbeda.",
+    "Aku santun kepada orang yang lebih tua."
+  ]
+}

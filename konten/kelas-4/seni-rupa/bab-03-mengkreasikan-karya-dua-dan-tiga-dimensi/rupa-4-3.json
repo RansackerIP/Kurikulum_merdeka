@@ -1,0 +1,985 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-4-3",
+    "kelas": 4,
+    "mapel": "rupa",
+    "nomor": 3,
+    "judul": "Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi",
+    "konsep": "membuat karya dua dimensi dan tiga dimensi dari kearifan lokal dengan menerapkan lima unsur rupa dan prinsip keseimbangan",
+    "tujuan": [
+      "Membuat karya dengan menerapkan lima unsur rupa dan prinsip keseimbangan."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas IV (Edisi Revisi 2023) hlm. 67-100 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (apersepsi, penilaian awal, Aktivitas 1-3, Aktivitas Alternatif 1-4, miskonsepsi, LKPD, bahan bacaan). Subbab A-D mengikuti aktivitas buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "unsur rupa",
+      "arti": "Bagian pembentuk karya: garis, bidang, bentuk, warna, dan tekstur."
+    },
+    {
+      "kata": "keseimbangan",
+      "arti": "Susunan karya yang terasa tidak berat sebelah."
+    },
+    {
+      "kata": "komposisi",
+      "arti": "Cara menyusun garis, warna, dan bidang supaya karya terasa utuh dan harmonis."
+    },
+    {
+      "kata": "dua dimensi",
+      "arti": "Karya yang punya panjang dan lebar, dilihat dari satu arah, misalnya lukisan."
+    },
+    {
+      "kata": "tiga dimensi",
+      "arti": "Karya yang punya panjang, lebar, dan tinggi, bisa dilihat dari banyak arah."
+    },
+    {
+      "kata": "rumah adat",
+      "arti": "Rumah tradisional khas suatu daerah di Indonesia."
+    },
+    {
+      "kata": "diorama",
+      "arti": "Benda tiga dimensi kecil yang menggambarkan pemandangan atau adegan."
+    },
+    {
+      "kata": "kearifan lokal",
+      "arti": "Kebiasaan dan budaya baik yang khas di daerah tempat tinggal kita."
+    },
+    {
+      "kata": "gradasi",
+      "arti": "Perubahan warna bertahap dari terang ke gelap atau sebaliknya."
+    },
+    {
+      "kata": "replika",
+      "arti": "Tiruan sebuah benda, misalnya tiruan makanan dari bubur kertas."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "rumah-adat-harus-persis",
+      "anggapan": "Gambar rumah adat harus sama persis dengan aslinya.",
+      "pelurusan": "Rumah adat boleh digambar dalam bentuk kartun."
+    },
+    {
+      "id": "tema-wajib-rumah-adat",
+      "anggapan": "Karya bab ini hanya boleh bertema rumah adat.",
+      "pelurusan": "Tema boleh lain. Yang penting lima unsur rupa dan keseimbangan diterapkan."
+    },
+    {
+      "id": "lem-semua-sama",
+      "anggapan": "Semua lem dipakai dengan cara yang sama.",
+      "pelurusan": "Lem kayu putih dioles, double tape disobek, lem serba guna diteteskan dengan didampingi guru."
+    },
+    {
+      "id": "cutter-tegak",
+      "anggapan": "Cutter dipakai berdiri tegak supaya kuat.",
+      "pelurusan": "Cutter dipakai miring sekitar 45 derajat di atas alas keras."
+    }
+  ],
+  "materi": [
+    {
+      "id": "unsur-keseimbangan",
+      "judul": "Lima unsur rupa dan prinsip keseimbangan",
+      "penjelasan": [
+        "Lima unsur rupa dalam karya seni adalah garis, bidang, bentuk, warna, dan tekstur.",
+        "Kamu sudah mengenal unsur-unsur ini di kelas sebelumnya.",
+        "Sekarang kita menerapkannya supaya gambar lebih mendekati nyata.",
+        "Karya juga perlu seimbang, tidak berat sebelah.",
+        "Susunan simetris meletakkan bagian karya sama di kiri dan kanan, terasa tenang dan teratur.",
+        "Susunan asimetris tidak sama di kedua sisi, terasa lebih dinamis."
+      ],
+      "contoh": [
+        "Rumah di tengah dengan pohon di kiri dan kanan terasa simetris."
+      ],
+      "ideInteraksi": "Anak menggeser pohon dan awan di sekitar gambar rumah sampai timbangan di sudut layar seimbang.",
+      "gambar": [
+        "Dua gambar rumah: susunan simetris dan susunan asimetris."
+      ]
+    },
+    {
+      "id": "jenis-komposisi",
+      "judul": "Jenis-jenis komposisi",
+      "penjelasan": [
+        "Komposisi adalah cara menyusun unsur rupa dalam karya.",
+        "Komposisi dominan menonjolkan satu benda sebagai pusat perhatian.",
+        "Komposisi sepertiga bidang membagi gambar menjadi sembilan bagian sama.",
+        "Benda utama diletakkan di salah satu titik pertemuan garisnya.",
+        "Komposisi ritmis mengulang benda tertentu sehingga terasa ada irama.",
+        "Komposisi yang tepat membuat karya menarik dan berkesan."
+      ],
+      "contoh": [
+        "Deretan pohon kelapa yang berulang terasa ritmis."
+      ],
+      "ideInteraksi": "Anak menaruh rumah adat di salah satu titik pada kisi sembilan kotak.",
+      "gambar": [
+        "Kisi sembilan kotak dengan rumah di titik pertemuan garis."
+      ]
+    },
+    {
+      "id": "karya-dua-dimensi",
+      "judul": "Macam-macam karya dua dimensi",
+      "penjelasan": [
+        "Karya dua dimensi hanya punya panjang dan lebar.",
+        "Karya ini dilihat dari satu sisi saja.",
+        "Lukisan dibuat dengan mengusapkan cat pada kertas atau kanvas.",
+        "Kaligrafi menonjolkan keindahan tulisan huruf.",
+        "Poster memadukan gambar dan warna untuk menyampaikan informasi.",
+        "Di kelas 4, kita membuat gambar atau lukisan."
+      ],
+      "contoh": [
+        "Lukisan pemandangan, kaligrafi, poster kebersihan."
+      ],
+      "ideInteraksi": "Anak memilah kartu karya ke dua rak: dua dimensi dan tiga dimensi.",
+      "gambar": [
+        "Lukisan, kaligrafi, dan poster tergantung di dinding."
+      ]
+    },
+    {
+      "id": "karya-tiga-dimensi",
+      "judul": "Macam-macam karya tiga dimensi",
+      "penjelasan": [
+        "Karya tiga dimensi punya panjang, lebar, dan tinggi.",
+        "Seni patung dibuat dari batu, tanah liat, semen, atau gipsum yang dipahat atau dicetak.",
+        "Seni kriya adalah kerajinan tangan, misalnya cangkir, poci, meja, kursi, dan wayang golek.",
+        "Arsitektur adalah seni membuat bangunan.",
+        "Seni instalasi menyusun banyak benda menjadi satu kesatuan.",
+        "Diorama adalah benda kecil yang menggambarkan pemandangan atau adegan."
+      ],
+      "contoh": [
+        "Wayang golek termasuk seni kriya.",
+        "Diorama rumah adat termasuk karya tiga dimensi."
+      ],
+      "ideInteraksi": "Anak memutar karya tiga dimensi untuk melihat depan, samping, dan belakang.",
+      "gambar": [
+        "Patung kecil, poci, wayang golek, dan diorama di atas meja."
+      ]
+    },
+    {
+      "id": "gambar-rumah-adat",
+      "judul": "Menggambar rumah adat",
+      "penjelasan": [
+        "Cari ide dari kearifan lokal di sekitar tempat tinggalmu.",
+        "Diskusikan dengan temanmu, misalnya rumah adat daerahmu.",
+        "Buat sketsa rumah adat dengan atap, dinding, dan lantai.",
+        "Susun gambar dengan komposisi yang seimbang.",
+        "Warnai dengan pewarna yang tersedia.",
+        "Pilih warna latar yang serasi dengan rumahnya.",
+        "Rumah adat boleh digambar dalam bentuk kartun."
+      ],
+      "contoh": [
+        "Rumah gadang dari Sumatera Barat punya atap runcing melengkung."
+      ],
+      "ideInteraksi": "Anak melengkapi sketsa rumah adat dengan kartu atap, dinding, dan lantai, lalu memilih warna latar.",
+      "gambar": [
+        "Tiga tahap: sketsa rumah adat, pewarnaan, gambar jadi."
+      ]
+    },
+    {
+      "id": "teknik-krayon",
+      "judul": "Teknik mewarnai dengan krayon",
+      "penjelasan": [
+        "Gradasi: tekan pelan untuk warna terang, tekan keras untuk warna gelap.",
+        "Lapisan: arsir tipis satu warna, lalu timpa warna lain dengan arah berlawanan.",
+        "Eksplorasi tekstur: warnai dasar dengan warna muda, lalu beri pola garis zig-zag atau gelombang.",
+        "Kontras: arsir warna muda, lalu tebalkan garis tepinya dengan tekanan lebih kuat.",
+        "Pointilisme: arsir warna muda, lalu beri titik-titik warna yang lebih tua.",
+        "Teknik krayon juga bisa dipakai pada pensil warna.",
+        "Spidol biasanya masih menyisakan bagian kertas yang putih."
+      ],
+      "contoh": [
+        "Daun hijau muda diberi garis zig-zag hijau tua."
+      ],
+      "ideInteraksi": "Anak menekan layar pelan atau kuat untuk membuat gradasi warna pada gambar daun.",
+      "gambar": [
+        "Lima kotak contoh teknik krayon."
+      ]
+    },
+    {
+      "id": "diorama-rumah-adat",
+      "judul": "Membuat diorama dan memakai perekat",
+      "penjelasan": [
+        "Diorama dibuat dari bahan yang dikumpulkan dari lingkungan sekitar.",
+        "Cari ide, buat sketsa, lalu bentuk karyamu dari bahan itu.",
+        "Lem kayu putih dioles dengan sendok kecil atau stik, lalu ditunggu sampai merekat.",
+        "Double tape cukup disobek dengan tangan, jangan dipotong gunting.",
+        "Lem serba guna sangat kuat dan cepat kering, jadi harus didampingi guru.",
+        "Kardus tebal dipotong dengan cutter di atas alas keras.",
+        "Pegang cutter miring sekitar 45 derajat supaya ujungnya tidak patah."
+      ],
+      "contoh": [
+        "Atap diorama dari kardus bekas, tiang dari tusuk sate."
+      ],
+      "ideInteraksi": "Anak memilih perekat yang tepat untuk tiap bahan, lalu menyusun diorama di atas alas kardus.",
+      "gambar": [
+        "Diorama rumah adat dari kardus dan bahan bekas.",
+        "Tangan memegang cutter miring di atas alas keras."
+      ]
+    },
+    {
+      "id": "karya-alternatif",
+      "judul": "Karya alternatif: flora fauna, wayang, dan replika",
+      "penjelasan": [
+        "Kamu juga bisa menggambar atau membuat diorama flora atau fauna endemik daerahmu.",
+        "Wayang bisa dibuat dari plastisin dan tusuk sate.",
+        "Bentuk kepala, badan, dan kaki, lalu tusukkan tusuk sate di tengahnya sebagai pegangan.",
+        "Replika makanan bisa dibuat dari bubur kertas bekas.",
+        "Potong kertas kecil-kecil, rendam, peras, lalu aduk dengan lem kayu putih.",
+        "Bentuk makanannya, jemur sampai kering, lalu warnai dengan cat akrilik."
+      ],
+      "contoh": [
+        "Gambar tarsius dari Sulawesi.",
+        "Replika pancake dan buah dari bubur kertas."
+      ],
+      "ideInteraksi": "Anak memilih salah satu proyek, lalu menyusun langkahnya dengan kartu bergambar.",
+      "gambar": [
+        "Wayang plastisin bertusuk sate dan replika makanan dari bubur kertas."
+      ]
+    }
+  ],
+  "ideGame": "Kampung Adat Mini: anak membangun kampung diorama. Setiap rumah adat dimulai dari sketsa, lalu diwarnai dengan teknik krayon pilihan dan dirakit dari bahan bekas dengan perekat yang tepat. Rumah yang seimbang berdiri tegak dan penghuninya keluar menyapa. Kampung bisa ditambah pohon, hewan, dan bunga sebagai pengayaan.",
+  "rangkuman": [
+    "Lima unsur rupa: garis, bidang, bentuk, warna, dan tekstur.",
+    "Karya perlu seimbang, bisa simetris atau asimetris.",
+    "Karya dua dimensi punya panjang dan lebar; tiga dimensi punya panjang, lebar, dan tinggi.",
+    "Ide karya bisa diambil dari kearifan lokal, misalnya rumah adat.",
+    "Pakai perekat dan cutter dengan cara yang aman."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari tahu rumah adat atau budaya daerahnya, lalu membuat gambar atau diorama kecil di rumah.",
+      "belum-konsisten": "Bantu anak mengumpulkan bahan bekas untuk diorama dan memilih perekat yang aman.",
+      "perlu-didampingi": "Mulai dari membuat satu objek sederhana dari koran bekas dan selotip kertas. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Unsur rupa dan keseimbangan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Lima unsur rupa",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk lima unsur rupa menurut bab ini?",
+                "pilihan": [
+                  {
+                    "id": "garis-bidang-bentuk-warna-teks",
+                    "label": "Garis, bidang, bentuk, warna, tekstur"
+                  },
+                  {
+                    "id": "kertas-pensil-gunting-lem-cat",
+                    "label": "Kertas, pensil, gunting, lem, cat"
+                  },
+                  {
+                    "id": "atap-dinding-lantai-pintu-jend",
+                    "label": "Atap, dinding, lantai, pintu, jendela"
+                  }
+                ],
+                "kunci": "garis-bidang-bentuk-warna-teks",
+                "petunjuk": "Unsur rupa adalah bagian pembentuk karya, bukan alat.",
+                "alasan": "Lima unsur rupa dalam karya seni adalah garis, bidang, bentuk, warna, dan tekstur."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Unsur rupa apa yang bisa diraba, misalnya kasar atau halus?",
+                "pilihan": [
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  },
+                  {
+                    "id": "tekstur",
+                    "label": "Tekstur"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  }
+                ],
+                "kunci": "tekstur",
+                "petunjuk": "Bayangkan permukaan kulit kayu.",
+                "alasan": "Tekstur adalah unsur rupa yang berhubungan dengan kesan permukaan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Simetris dan asimetris",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Susunan karya yang sama di kiri dan kanan memberi kesan apa?",
+                "pilihan": [
+                  {
+                    "id": "ramai-dan-kacau",
+                    "label": "Ramai dan kacau"
+                  },
+                  {
+                    "id": "gelap-dan-sedih",
+                    "label": "Gelap dan sedih"
+                  },
+                  {
+                    "id": "tenang-dan-teratur",
+                    "label": "Tenang dan teratur"
+                  }
+                ],
+                "kunci": "tenang-dan-teratur",
+                "petunjuk": "Ingat ciri komposisi simetris.",
+                "alasan": "Komposisi simetris sering memberi perasaan tenang dan teratur."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Susunan karya tidak sama di kiri dan kanan disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "asimetris",
+                    "label": "Asimetris"
+                  },
+                  {
+                    "id": "simetris",
+                    "label": "Simetris"
+                  },
+                  {
+                    "id": "dua-dimensi",
+                    "label": "Dua dimensi"
+                  }
+                ],
+                "kunci": "asimetris",
+                "petunjuk": "Awalan \"a\" berarti tidak.",
+                "alasan": "Komposisi asimetris meletakkan bagian karya tidak sama di kedua sisi. Kesannya lebih dinamis."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Jenis komposisi",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis komposisi dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Dominan",
+                    "kanan": "Satu benda jadi pusat perhatian"
+                  },
+                  {
+                    "kiri": "Ritmis",
+                    "kanan": "Benda diulang sehingga ada irama"
+                  },
+                  {
+                    "kiri": "Sepertiga bidang",
+                    "kanan": "Gambar dibagi sembilan bagian"
+                  }
+                ],
+                "petunjuk": "Ritmis berhubungan dengan irama.",
+                "alasan": "Dominan menonjolkan satu benda, ritmis mengulang benda, sepertiga bidang membagi gambar sembilan bagian."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis komposisi dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Simetris",
+                    "kanan": "Sama di kiri dan kanan"
+                  },
+                  {
+                    "kiri": "Asimetris",
+                    "kanan": "Tidak sama di kedua sisi"
+                  },
+                  {
+                    "kiri": "Dominan",
+                    "kanan": "Satu benda jadi pusat perhatian"
+                  }
+                ],
+                "petunjuk": "Simetris berarti seimbang sama.",
+                "alasan": "Simetris sama kiri kanan, asimetris tidak sama, dominan menonjolkan satu benda."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Karya dua dan tiga dimensi",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Karya dua dimensi",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk karya dua dimensi?",
+                "pilihan": [
+                  {
+                    "id": "poster",
+                    "label": "Poster",
+                    "gambar": "Poster di dinding"
+                  },
+                  {
+                    "id": "patung",
+                    "label": "Patung",
+                    "gambar": "Patung batu"
+                  },
+                  {
+                    "id": "diorama",
+                    "label": "Diorama",
+                    "gambar": "Diorama kecil"
+                  },
+                  {
+                    "id": "poci",
+                    "label": "Poci",
+                    "gambar": "Poci tanah liat"
+                  }
+                ],
+                "kunci": "poster",
+                "petunjuk": "Karya dua dimensi hanya punya panjang dan lebar.",
+                "alasan": "Poster hanya punya panjang dan lebar, jadi termasuk karya dua dimensi."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Seni yang menonjolkan keindahan tulisan huruf disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "diorama",
+                    "label": "Diorama"
+                  },
+                  {
+                    "id": "arsitektur",
+                    "label": "Arsitektur"
+                  },
+                  {
+                    "id": "kaligrafi",
+                    "label": "Kaligrafi"
+                  }
+                ],
+                "kunci": "kaligrafi",
+                "petunjuk": "Seni ini berhubungan dengan tulisan.",
+                "alasan": "Kaligrafi adalah seni yang menonjolkan keindahan tulisan huruf."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Jenis karya tiga dimensi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Benda kecil tiga dimensi yang menggambarkan pemandangan atau adegan disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "diorama",
+                    "label": "Diorama"
+                  },
+                  {
+                    "id": "poster",
+                    "label": "Poster"
+                  },
+                  {
+                    "id": "lukisan",
+                    "label": "Lukisan"
+                  }
+                ],
+                "kunci": "diorama",
+                "petunjuk": "Kamu membuatnya di Aktivitas 2.",
+                "alasan": "Diorama adalah benda tiga dimensi kecil yang menggambarkan pemandangan atau adegan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Cangkir, poci, dan wayang golek termasuk jenis seni apa?",
+                "pilihan": [
+                  {
+                    "id": "seni-instalasi",
+                    "label": "Seni instalasi"
+                  },
+                  {
+                    "id": "seni-kriya",
+                    "label": "Seni kriya"
+                  },
+                  {
+                    "id": "arsitektur",
+                    "label": "Arsitektur"
+                  }
+                ],
+                "kunci": "seni-kriya",
+                "petunjuk": "Kriya adalah kerajinan tangan untuk alat sehari-hari.",
+                "alasan": "Seni kriya adalah kerajinan tangan, misalnya cangkir, poci, dan wayang golek."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Dua atau tiga dimensi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan karya dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar rumah adat",
+                    "kanan": "Dua dimensi"
+                  },
+                  {
+                    "kiri": "Diorama rumah adat",
+                    "kanan": "Tiga dimensi"
+                  }
+                ],
+                "petunjuk": "Mana yang bisa dilihat dari banyak arah?",
+                "alasan": "Gambar rumah adat dua dimensi. Diorama rumah adat tiga dimensi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan karya dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lukisan kanvas",
+                    "kanan": "Dua dimensi"
+                  },
+                  {
+                    "kiri": "Wayang golek",
+                    "kanan": "Tiga dimensi"
+                  }
+                ],
+                "petunjuk": "Wayang golek bisa dipegang dan diputar.",
+                "alasan": "Lukisan di kanvas dua dimensi. Wayang golek tiga dimensi."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis seni tiga dimensi dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Seni kriya",
+                    "kanan": "Cangkir dan poci"
+                  },
+                  {
+                    "kiri": "Arsitektur",
+                    "kanan": "Bangunan tempat tinggal"
+                  },
+                  {
+                    "kiri": "Seni patung",
+                    "kanan": "Patung dari batu"
+                  }
+                ],
+                "petunjuk": "Kriya adalah kerajinan tangan untuk alat sehari-hari.",
+                "alasan": "Cangkir dan poci termasuk kriya, bangunan termasuk arsitektur, patung batu termasuk seni patung."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menggambar dan mewarnai rumah adat",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Langkah menggambar karya dua dimensi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menggambar rumah adat.",
+                "butir": [
+                  "Cari ide dari kearifan lokal",
+                  "Buat sketsa rumah adat",
+                  "Warnai karya"
+                ],
+                "petunjuk": "Sketsa dibuat sebelum diwarnai.",
+                "alasan": "Cari ide dulu, lalu buat sketsa, lalu warnai."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menggambar flora atau fauna endemik.",
+                "butir": [
+                  "Diskusikan ide flora atau fauna endemik",
+                  "Gambar flora atau fauna itu",
+                  "Warnai dengan pewarna yang ada"
+                ],
+                "petunjuk": "Ide dicari bersama teman lebih dulu.",
+                "alasan": "Diskusikan ide, gambar, lalu warnai."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Aturan gambar rumah adat",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bima khawatir gambarnya tidak sama persis dengan rumah adat asli. Apa kata guru?",
+                "pilihan": [
+                  {
+                    "id": "harus-persis-seperti-foto",
+                    "label": "Harus persis seperti foto"
+                  },
+                  {
+                    "id": "lebih-baik-tidak-menggambar",
+                    "label": "Lebih baik tidak menggambar"
+                  },
+                  {
+                    "id": "boleh-digambar-dalam-bentuk-ka",
+                    "label": "Boleh digambar dalam bentuk kartun"
+                  }
+                ],
+                "kunci": "boleh-digambar-dalam-bentuk-ka",
+                "petunjuk": "Ingat pesan guru tentang gambar rumah adat.",
+                "alasan": "Rumah adat tidak harus akurat seperti aslinya. Boleh digambar dalam bentuk kartun."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Siti ingin menggambar tema lain selain rumah adat. Apakah boleh?",
+                "pilihan": [
+                  {
+                    "id": "boleh-asal-unsur-rupa-dan-kese",
+                    "label": "Boleh, asal unsur rupa dan keseimbangan diterapkan"
+                  },
+                  {
+                    "id": "tidak-boleh-sama-sekali",
+                    "label": "Tidak boleh sama sekali"
+                  },
+                  {
+                    "id": "boleh-tanpa-perlu-seimbang",
+                    "label": "Boleh, tanpa perlu seimbang"
+                  }
+                ],
+                "kunci": "boleh-asal-unsur-rupa-dan-kese",
+                "petunjuk": "Tema rumah adat bersifat pilihan.",
+                "alasan": "Tema bersifat opsional. Yang terpenting lima unsur rupa dan keseimbangan diterapkan."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagian umum apa yang harus ada pada gambar rumah adat?",
+                "pilihan": [
+                  {
+                    "id": "mobil-jalan-dan-lampu",
+                    "label": "Mobil, jalan, dan lampu"
+                  },
+                  {
+                    "id": "atap-dinding-dan-lantai",
+                    "label": "Atap, dinding, dan lantai"
+                  },
+                  {
+                    "id": "awan-bulan-dan-bintang",
+                    "label": "Awan, bulan, dan bintang"
+                  }
+                ],
+                "kunci": "atap-dinding-dan-lantai",
+                "petunjuk": "Pikirkan bagian sebuah bangunan.",
+                "alasan": "Gambar rumah adat yang lengkap memuat atap, dinding, dan lantai."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Teknik krayon",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknik krayon dengan caranya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gradasi",
+                    "kanan": "Tekanan pelan sampai keras"
+                  },
+                  {
+                    "kiri": "Pointilisme",
+                    "kanan": "Titik-titik warna tua"
+                  },
+                  {
+                    "kiri": "Lapisan",
+                    "kanan": "Dua warna arah berlawanan"
+                  }
+                ],
+                "petunjuk": "Pointilisme memakai titik.",
+                "alasan": "Gradasi memakai tekanan berbeda, pointilisme memakai titik, lapisan menumpuk warna berlawanan arah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknik krayon dengan caranya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kontras",
+                    "kanan": "Garis tepi ditekan lebih kuat"
+                  },
+                  {
+                    "kiri": "Eksplorasi tekstur",
+                    "kanan": "Pola garis zig-zag atau gelombang"
+                  },
+                  {
+                    "kiri": "Gradasi",
+                    "kanan": "Tekanan pelan sampai keras"
+                  }
+                ],
+                "petunjuk": "Teknik kontras menebalkan garis tepi.",
+                "alasan": "Kontras menebalkan tepi, eksplorasi tekstur memberi pola garis, gradasi memakai tekanan berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Membuat warna gelap",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin warna krayon lebih gelap pada teknik gradasi. Apa yang dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "tekan-krayon-sangat-pelan",
+                    "label": "Tekan krayon sangat pelan"
+                  },
+                  {
+                    "id": "basahi-kertas-dengan-air",
+                    "label": "Basahi kertas dengan air"
+                  },
+                  {
+                    "id": "tekan-krayon-lebih-keras",
+                    "label": "Tekan krayon lebih keras"
+                  }
+                ],
+                "kunci": "tekan-krayon-lebih-keras",
+                "petunjuk": "Tekanan mengubah terang gelapnya warna.",
+                "alasan": "Pada teknik gradasi, tekanan keras menghasilkan warna lebih gelap."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Kamu hanya punya sedikit krayon. Teknik apa yang bisa membuat warna baru?",
+                "pilihan": [
+                  {
+                    "id": "teknik-lapisan",
+                    "label": "Teknik lapisan"
+                  },
+                  {
+                    "id": "teknik-kontras",
+                    "label": "Teknik kontras"
+                  },
+                  {
+                    "id": "teknik-pointilisme",
+                    "label": "Teknik pointilisme"
+                  }
+                ],
+                "kunci": "teknik-lapisan",
+                "petunjuk": "Warna ditumpuk di atas warna lain.",
+                "alasan": "Teknik lapisan menumpuk beberapa warna sehingga muncul warna baru."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Diorama, perekat, dan karya alternatif",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah diorama",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat diorama rumah adat.",
+                "butir": [
+                  "Cari ide dari kearifan lokal",
+                  "Buat sketsa rumah adat",
+                  "Siapkan bahan dari sekitar",
+                  "Bentuk karya menjadi diorama"
+                ],
+                "petunjuk": "Bahan disiapkan sebelum membentuk.",
+                "alasan": "Cari ide, buat sketsa, siapkan bahan, lalu wujudkan dalam diorama."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat wayang plastisin.",
+                "butir": [
+                  "Siapkan plastisin dan tusuk sate",
+                  "Lihat contoh gambar wayang",
+                  "Bentuk kepala, badan, dan kaki",
+                  "Tusukkan tusuk sate sebagai pegangan"
+                ],
+                "petunjuk": "Pegangan dipasang setelah wayang jadi.",
+                "alasan": "Siapkan bahan, amati contoh, bentuk wayang, lalu pasang tusuk sate."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Memakai perekat",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara memotong double tape?",
+                "pilihan": [
+                  {
+                    "id": "dipotong-dengan-gunting",
+                    "label": "Dipotong dengan gunting"
+                  },
+                  {
+                    "id": "disobek-langsung-dengan-tangan",
+                    "label": "Disobek langsung dengan tangan"
+                  },
+                  {
+                    "id": "dipotong-dengan-cutter",
+                    "label": "Dipotong dengan cutter"
+                  }
+                ],
+                "kunci": "disobek-langsung-dengan-tangan",
+                "petunjuk": "Double tape mudah menempel pada logam.",
+                "alasan": "Double tape sebaiknya disobek, karena bekasnya sulit hilang bila menempel pada gunting."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Lem apa yang harus dipakai dengan didampingi guru karena kuat dan cepat kering?",
+                "pilihan": [
+                  {
+                    "id": "lem-kayu-putih",
+                    "label": "Lem kayu putih"
+                  },
+                  {
+                    "id": "double-tape",
+                    "label": "Double tape"
+                  },
+                  {
+                    "id": "lem-serba-guna",
+                    "label": "Lem serba guna"
+                  }
+                ],
+                "kunci": "lem-serba-guna",
+                "petunjuk": "Lem ini kering dalam beberapa detik.",
+                "alasan": "Lem serba guna kering sekitar 7-10 detik dan terasa panas di kulit, jadi harus didampingi guru."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Tanganmu terkena lem kayu putih. Apa yang sebaiknya dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "langsung-cuci-tangan",
+                    "label": "Langsung cuci tangan"
+                  },
+                  {
+                    "id": "biarkan-sampai-kering",
+                    "label": "Biarkan sampai kering"
+                  },
+                  {
+                    "id": "lap-dengan-kertas-gambar",
+                    "label": "Lap dengan kertas gambar"
+                  }
+                ],
+                "kunci": "langsung-cuci-tangan",
+                "petunjuk": "Lem yang mengering di kulit menjadi seperti karet.",
+                "alasan": "Segera cuci tangan, karena lem kayu putih mengering dan berubah seperti karet di kulit."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Memakai cutter",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana posisi cutter yang aman saat memotong kardus?",
+                "pilihan": [
+                  {
+                    "id": "berdiri-tegak-lurus",
+                    "label": "Berdiri tegak lurus"
+                  },
+                  {
+                    "id": "miring-sekitar-45-derajat",
+                    "label": "Miring sekitar 45 derajat"
+                  },
+                  {
+                    "id": "mendatar-di-atas-kardus",
+                    "label": "Mendatar di atas kardus"
+                  }
+                ],
+                "kunci": "miring-sekitar-45-derajat",
+                "petunjuk": "Posisi tegak membuat ujung cutter mudah patah.",
+                "alasan": "Cutter dipegang miring sekitar 45 derajat supaya ujungnya tidak patah."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Di atas apa sebaiknya kamu memotong dengan cutter?",
+                "pilihan": [
+                  {
+                    "id": "kasur-yang-empuk",
+                    "label": "Kasur yang empuk"
+                  },
+                  {
+                    "id": "pangkuan-sendiri",
+                    "label": "Pangkuan sendiri"
+                  },
+                  {
+                    "id": "meja-atau-alas-yang-keras",
+                    "label": "Meja atau alas yang keras"
+                  }
+                ],
+                "kunci": "meja-atau-alas-yang-keras",
+                "petunjuk": "Alas lunak bisa ikut terpotong.",
+                "alasan": "Cutter dipakai di atas alas keras. Alas lunak bisa ikut terpotong."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Replika bubur kertas",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat replika makanan dari bubur kertas.",
+                "butir": [
+                  "Potong kertas lalu rendam",
+                  "Peras dan tiriskan kertas",
+                  "Aduk dengan lem kayu putih",
+                  "Bentuk lalu jemur",
+                  "Warnai dengan cat akrilik"
+                ],
+                "petunjuk": "Pewarnaan setelah replika kering.",
+                "alasan": "Potong dan rendam, peras, aduk dengan lem, bentuk dan jemur, lalu warnai."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat diorama fauna endemik.",
+                "butir": [
+                  "Cari ide fauna endemik daerahmu",
+                  "Buat sketsa fauna",
+                  "Bentuk karya dari bahan sekitar"
+                ],
+                "petunjuk": "Sketsa dibuat sebelum membentuk.",
+                "alasan": "Cari ide, buat sketsa, lalu bentuk dari bahan di sekitar."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

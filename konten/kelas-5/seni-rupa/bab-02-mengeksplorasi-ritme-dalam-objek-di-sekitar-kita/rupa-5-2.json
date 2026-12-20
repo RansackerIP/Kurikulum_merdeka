@@ -1,0 +1,886 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-5-2",
+    "kelas": 5,
+    "mapel": "rupa",
+    "nomor": 2,
+    "judul": "Mengeksplorasi Ritme dalam Objek di Sekitar Kita",
+    "konsep": "menemukan, membandingkan, dan menguraikan ritme pada karya dan benda sekitar, lalu menggambar dengan pengulangan unsur",
+    "tujuan": [
+      "Peserta didik dapat menemukan ritme dalam sebuah karya atau benda-benda bernilai seni yang terdapat di lingkungan sekitar.",
+      "Peserta didik dapat membandingkan ritme unsur tertentu dalam sebuah karya seni atau objek yang terdapat di lingkungan sekitar.",
+      "Peserta didik dapat menguraikan ritme dalam sebuah objek/karya seni rupa.",
+      "Peserta didik dapat menggambar bentuk/objek dengan menerapkan ritme."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 77-92 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pendahuluan, Kegiatan 1-2, materi esensial, uji kompetensi portofolio, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = uji kompetensi, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "ritme",
+      "arti": "Pengulangan unsur visual dalam karya untuk menciptakan gerakan visual, keharmonisan, dan dinamika."
+    },
+    {
+      "kata": "repetisi",
+      "arti": "Pengulangan. Pola repetisi dipakai untuk menciptakan ritme."
+    },
+    {
+      "kata": "gerakan visual",
+      "arti": "Kesan bergerak yang membuat mata menelusuri gambar."
+    },
+    {
+      "kata": "harmonis",
+      "arti": "Selaras, enak dilihat, tidak saling bertabrakan."
+    },
+    {
+      "kata": "pola",
+      "arti": "Susunan unsur yang berulang dengan urutan tertentu."
+    },
+    {
+      "kata": "ritme teratur",
+      "arti": "Pengulangan dengan jarak dan ukuran yang sama."
+    },
+    {
+      "kata": "ritme tidak teratur",
+      "arti": "Pengulangan dengan jarak atau ukuran yang sedikit berubah."
+    },
+    {
+      "kata": "jurnal visual",
+      "arti": "Kumpulan gambar dan catatan karya untuk melihat perkembangan belajar."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ritme-hanya-musik",
+      "anggapan": "Ritme hanya ada di musik.",
+      "pelurusan": "Ritme juga ada di seni rupa, yaitu pengulangan garis, bentuk, atau warna."
+    },
+    {
+      "id": "perubahan-merusak-ritme",
+      "anggapan": "Sedikit perubahan pasti merusak ritme.",
+      "pelurusan": "Sedikit perubahan justru menambah daya tarik. Perubahan yang terlalu besar membuat kesan tidak harmonis."
+    },
+    {
+      "id": "ritme-hanya-bentuk",
+      "anggapan": "Ritme hanya dibentuk dari bentuk benda.",
+      "pelurusan": "Ritme bisa dibentuk dari titik, garis, bidang, bentuk, dan warna."
+    },
+    {
+      "id": "ritme-harus-teratur",
+      "anggapan": "Ritme harus selalu teratur.",
+      "pelurusan": "Ritme bisa teratur, bisa juga tidak teratur."
+    }
+  ],
+  "materi": [
+    {
+      "id": "arti-ritme-karya",
+      "judul": "Ritme dalam karya seni",
+      "penjelasan": [
+        "Ritme adalah pengulangan unsur visual dalam sebuah karya seni.",
+        "Ritme menciptakan gerakan visual, keharmonisan, dan dinamika.",
+        "Ritme mengajak mata bergerak menelusuri gambar.",
+        "Karya dengan ritme punya karakter yang menarik.",
+        "Ritme termasuk prinsip seni rupa."
+      ],
+      "contoh": [
+        "Bunga-bunga yang ditanam berjajar di taman."
+      ],
+      "ideInteraksi": "Kak Tata menggerakkan sorotan mata mengikuti deret bunga di sebuah gambar taman.",
+      "gambar": [
+        "Taman dengan bunga berjajar dan jalan setapak."
+      ]
+    },
+    {
+      "id": "unsur-pembentuk-ritme",
+      "judul": "Unsur pembentuk ritme",
+      "penjelasan": [
+        "Ritme tersusun dari unsur seni rupa yang diulang.",
+        "Unsurnya bisa titik, garis, bidang, bentuk, dan ruang.",
+        "Bisa juga warna, tekstur, dan gelap terang.",
+        "Satu unsur atau beberapa unsur bisa diulang bersama.",
+        "Susunan unsur yang berulang membuat benda tampak indah."
+      ],
+      "contoh": [
+        "Garis-garis pada penyeberangan jalan.",
+        "Kotak merah dan kuning yang bergantian."
+      ],
+      "ideInteraksi": "Anak memilih satu kartu unsur, lalu mengulangnya di papan sampai membentuk ritme.",
+      "gambar": [
+        "Kartu unsur titik, garis, bidang, bentuk, dan warna."
+      ]
+    },
+    {
+      "id": "ritme-di-sekitar",
+      "judul": "Menemukan ritme di sekitar",
+      "penjelasan": [
+        "Ritme bisa ditemukan di taman.",
+        "Ritme juga ada pada penataan kelas.",
+        "Susunan batu di jalan setapak juga membentuk ritme.",
+        "Perhatikan susunan yang ada pada karya atau benda.",
+        "Dari susunan itulah karya bisa bernilai indah."
+      ],
+      "contoh": [
+        "Meja dan kursi kelas yang tersusun berbaris.",
+        "Batu-batu yang disusun berderet."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian taman atau kelas yang berulang untuk menyalakan garis ritme.",
+      "gambar": [
+        "Penataan kelas dengan meja berbaris.",
+        "Susunan batu di jalan setapak."
+      ]
+    },
+    {
+      "id": "membandingkan-ritme",
+      "judul": "Membandingkan ritme",
+      "penjelasan": [
+        "Ritme dapat dilihat dari pengelompokan unsur yang berulang.",
+        "Unsurnya misalnya garis, bentuk, dan warna.",
+        "Ritme teratur punya jarak dan ukuran yang sama.",
+        "Ritme tidak teratur punya jarak atau ukuran yang berubah.",
+        "Sedikit perubahan dalam ritme dapat menambah daya tarik.",
+        "Perubahan yang besar dapat membuat kesan tidak harmonis."
+      ],
+      "contoh": [
+        "Ubin lantai yang sama ukurannya membentuk ritme teratur."
+      ],
+      "ideInteraksi": "Anak menggeser penggeser perubahan dan melihat kapan deret masih terasa berirama.",
+      "gambar": [
+        "Dua deret lingkaran: sama besar dan sedikit membesar."
+      ]
+    },
+    {
+      "id": "menguraikan-ritme",
+      "judul": "Menguraikan ritme",
+      "penjelasan": [
+        "Menguraikan ritme berarti melihat unsur penyusunnya.",
+        "Amati cara unsur disusun dan diatur.",
+        "Unsur yang berbeda bisa saling mengisi dan terpadu.",
+        "Kepuasan saat menikmati lukisan datang dari ritme, keselarasan, gerak, dan pola.",
+        "Ceritakan unsur yang berulang dan cara menyusunnya."
+      ],
+      "contoh": [
+        "Taman ini memakai warna merah dan kuning yang bergantian."
+      ],
+      "ideInteraksi": "Anak menandai unsur yang berulang dengan warna sorotan, lalu memilih kalimat uraiannya.",
+      "gambar": [
+        "Gambar taman dengan penanda unsur yang berulang."
+      ]
+    },
+    {
+      "id": "menggambar-ritme",
+      "judul": "Menggambar dengan ritme",
+      "penjelasan": [
+        "Ritme dapat diciptakan dengan pola repetisi.",
+        "Ulangi satu unsur atau lebih secara terus-menerus.",
+        "Pengulangannya boleh teratur atau tidak teratur.",
+        "Gambar apa saja yang menunjukkan ritme dan pola.",
+        "Pakai alat tulis atau alat mewarnai yang tersedia.",
+        "Arang, kapur, kardus, dan papan kayu juga boleh dipakai."
+      ],
+      "contoh": [
+        "Deretan batu yang digambar berulang di kertas."
+      ],
+      "ideInteraksi": "Anak memilih bentuk dasar dan mengatur jaraknya untuk membuat gambar ritme sendiri.",
+      "gambar": [
+        "Anak menggambar deretan batu dengan krayon."
+      ]
+    },
+    {
+      "id": "ritme-lima-unsur",
+      "judul": "Ritme dari lima unsur",
+      "penjelasan": [
+        "Cobalah membuat ritme dari lima unsur.",
+        "Ritme titik: titik-titik yang diulang.",
+        "Ritme garis: garis yang diulang.",
+        "Ritme bidang dan ritme bentuk: bidang atau bentuk yang diulang.",
+        "Ritme warna: warna yang diulang bergantian."
+      ],
+      "contoh": [
+        "Garis zig-zag yang diulang berderet.",
+        "Segitiga yang berjajar."
+      ],
+      "ideInteraksi": "Lima kotak kosong. Anak mengisi tiap kotak dengan ritme dari unsur yang diminta.",
+      "gambar": [
+        "Lima kotak contoh: ritme titik, garis, bidang, bentuk, warna."
+      ]
+    },
+    {
+      "id": "tunjukkan-ritme",
+      "judul": "Menunjukkan dan mencatat karya",
+      "penjelasan": [
+        "Tunjukkan gambar ritmemu kepada guru dan teman.",
+        "Ceritakan unsur yang kamu ulang.",
+        "Simpan gambar dan catatanmu di jurnal visual.",
+        "Baca catatan guru dengan kesadaran sendiri.",
+        "Perbaiki karyamu sesuai masukan guru.",
+        "Beri tanggal supaya perkembanganmu terlihat."
+      ],
+      "contoh": [
+        "Aku mengulang garis lengkung supaya tampak seperti ombak."
+      ],
+      "ideInteraksi": "Anak menyimpan karyanya ke jurnal visual di app, lengkap dengan tanggal dan catatan singkat.",
+      "gambar": [
+        "Buku jurnal visual berisi gambar ritme dan catatan guru."
+      ]
+    }
+  ],
+  "ideGame": "Pembuat Irama: anak menyusun deret ritme di papan. Setiap pengulangan berbunyi ketukan pelan. Deret yang teratur menghasilkan irama rapi, deret tidak teratur menghasilkan irama variasi. Bila perubahan terlalu besar, irama terdengar kacau dan anak diajak merapikannya.",
+  "rangkuman": [
+    "Ritme adalah pengulangan unsur visual dalam karya.",
+    "Ritme bisa dibentuk dari titik, garis, bidang, bentuk, dan warna.",
+    "Ritme bisa teratur atau tidak teratur.",
+    "Sedikit perubahan menambah daya tarik; perubahan besar membuat kesan tidak harmonis.",
+    "Gambarkan ritme dengan pola repetisi, lalu simpan di jurnal visual."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat ritme dari benda di rumah, misalnya menyusun sendok atau tutup botol berderet.",
+      "belum-konsisten": "Tanyakan, \"Unsur apa yang diulang di sini?\" Bantu anak membandingkan dua deret.",
+      "perlu-didampingi": "Mulai dari mengulang satu garis saja. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Menemukan ritme",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Arti ritme",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud ritme dalam karya seni?",
+                "pilihan": [
+                  {
+                    "id": "ulang",
+                    "label": "Pengulangan unsur visual"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Satu warna yang paling cerah"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Ukuran karya yang besar"
+                  },
+                  {
+                    "id": "bingkai",
+                    "label": "Bingkai di tepi karya"
+                  }
+                ],
+                "kunci": "ulang",
+                "petunjuk": "Ritme selalu ada hubungannya dengan mengulang.",
+                "alasan": "Ritme adalah pengulangan unsur-unsur visual dalam sebuah karya seni."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang diciptakan ritme dalam karya?",
+                "pilihan": [
+                  {
+                    "id": "gerak",
+                    "label": "Gerakan visual dan keharmonisan"
+                  },
+                  {
+                    "id": "gelap",
+                    "label": "Karya menjadi gelap"
+                  },
+                  {
+                    "id": "polos",
+                    "label": "Karya tanpa warna"
+                  },
+                  {
+                    "id": "kecil",
+                    "label": "Ukuran kertas mengecil"
+                  }
+                ],
+                "kunci": "gerak",
+                "petunjuk": "Ritme membuat mata ikut bergerak.",
+                "alasan": "Ritme menciptakan gerakan visual, keharmonisan, dan dinamika."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Ritme di taman dan kelas",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Gambar mana yang memiliki ritme?",
+                "pilihan": [
+                  {
+                    "id": "taman",
+                    "label": "Bunga berjajar",
+                    "gambar": "Taman dengan bunga-bunga berjajar rapi"
+                  },
+                  {
+                    "id": "bunga",
+                    "label": "Satu bunga",
+                    "gambar": "Sekuntum bunga dalam pot"
+                  },
+                  {
+                    "id": "kolam",
+                    "label": "Satu kolam",
+                    "gambar": "Kolam kecil di taman"
+                  }
+                ],
+                "kunci": "taman",
+                "petunjuk": "Cari yang diulang.",
+                "alasan": "Bunga-bunga yang berjajar adalah pengulangan bentuk dan warna. Itu ritme."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Penataan kelas mana yang menunjukkan ritme?",
+                "pilihan": [
+                  {
+                    "id": "baris",
+                    "label": "Meja berbaris",
+                    "gambar": "Meja dan kursi tersusun berbaris rapi"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Satu meja guru",
+                    "gambar": "Sebuah meja guru di depan kelas"
+                  },
+                  {
+                    "id": "papan",
+                    "label": "Papan tulis",
+                    "gambar": "Sebuah papan tulis kosong"
+                  }
+                ],
+                "kunci": "baris",
+                "petunjuk": "Perhatikan susunan yang berulang.",
+                "alasan": "Meja dan kursi yang tersusun berbaris mengulang bentuk yang sama. Itu ritme."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Unsur yang berulang",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "cerita": "Batu-batu pipih disusun berderet di jalan setapak.",
+                "tanya": "Apa yang berulang pada susunan itu?",
+                "pilihan": [
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk batu"
+                  },
+                  {
+                    "id": "suara",
+                    "label": "Suara langkah kaki"
+                  },
+                  {
+                    "id": "bau",
+                    "label": "Bau tanah"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "Tinggi pohon"
+                  }
+                ],
+                "kunci": "bentuk",
+                "petunjuk": "Lihat benda yang disusun.",
+                "alasan": "Batu-batu yang disusun berderet mengulang bentuk. Itu membentuk ritme."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "gambar": "Kain dengan bintik-bintik berderet rapi.",
+                "tanya": "Bintik-bintik pada kain itu berderet rapi. Ritmenya dibentuk unsur apa?",
+                "pilihan": [
+                  {
+                    "id": "titik",
+                    "label": "Titik"
+                  },
+                  {
+                    "id": "ruang",
+                    "label": "Ruang"
+                  },
+                  {
+                    "id": "tekstur",
+                    "label": "Tekstur"
+                  }
+                ],
+                "kunci": "titik",
+                "petunjuk": "Bintik kecil adalah unsur paling sederhana.",
+                "alasan": "Bintik-bintik yang diulang berderet membentuk ritme titik."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Membandingkan ritme",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Perubahan dalam ritme",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa akibat perubahan yang terlalu besar dalam ritme?",
+                "pilihan": [
+                  {
+                    "id": "tidak",
+                    "label": "Kesan tidak harmonis"
+                  },
+                  {
+                    "id": "tambah",
+                    "label": "Daya tarik bertambah"
+                  },
+                  {
+                    "id": "rapi",
+                    "label": "Karya makin rapi"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Ingat perbedaan perubahan kecil dan besar.",
+                "alasan": "Perubahan yang besar dapat menyebabkan kesan tidak harmonis."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "gambar": "Dua deret lingkaran: atas sama besar, bawah sedikit membesar.",
+                "tanya": "Deret A berisi lingkaran sama besar. Deret B berisi lingkaran yang sedikit membesar. Mana yang punya ritme?",
+                "pilihan": [
+                  {
+                    "id": "keduanya",
+                    "label": "Keduanya punya ritme"
+                  },
+                  {
+                    "id": "a",
+                    "label": "Hanya deret A"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Hanya deret B"
+                  }
+                ],
+                "kunci": "keduanya",
+                "petunjuk": "Sedikit perubahan tidak menghapus ritme.",
+                "alasan": "Keduanya mengulang lingkaran. Deret B punya sedikit perubahan yang justru menambah daya tarik."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Unsur pembentuk ritme",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "gambar": "Garis bergelombang hitam yang diulang lima kali.",
+                "tanya": "Ritme pada gambar itu dibentuk oleh unsur apa?",
+                "pilihan": [
+                  {
+                    "id": "garis",
+                    "label": "Garis"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  },
+                  {
+                    "id": "tekstur",
+                    "label": "Tekstur"
+                  },
+                  {
+                    "id": "ruang",
+                    "label": "Ruang"
+                  }
+                ],
+                "kunci": "garis",
+                "petunjuk": "Lihat apa yang diulang.",
+                "alasan": "Gambar itu mengulang garis bergelombang, jadi ritmenya dibentuk unsur garis."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "gambar": "Kotak merah, kuning, merah, kuning berderet.",
+                "tanya": "Dua unsur apa yang berulang pada gambar itu?",
+                "pilihan": [
+                  {
+                    "id": "bidang-warna",
+                    "label": "Bidang dan warna"
+                  },
+                  {
+                    "id": "titik-tekstur",
+                    "label": "Titik dan tekstur"
+                  },
+                  {
+                    "id": "garis-ruang",
+                    "label": "Garis dan ruang"
+                  }
+                ],
+                "kunci": "bidang-warna",
+                "petunjuk": "Lihat bentuk kotaknya dan warnanya.",
+                "alasan": "Kotak adalah bidang, dan merah-kuning bergantian adalah warna. Keduanya diulang."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Teratur atau tidak teratur",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ubin lantai yang sama ukurannya tersusun rapi. Ritmenya termasuk apa?",
+                "pilihan": [
+                  {
+                    "id": "teratur",
+                    "label": "Ritme teratur"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Ritme tidak teratur"
+                  },
+                  {
+                    "id": "bukan",
+                    "label": "Bukan ritme"
+                  }
+                ],
+                "kunci": "teratur",
+                "petunjuk": "Bandingkan jarak dan ukurannya.",
+                "alasan": "Ubin yang sama ukuran dan jaraknya membentuk ritme teratur."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Pohon di kebun tumbuh berderet dengan jarak berbeda-beda. Ritmenya termasuk apa?",
+                "pilihan": [
+                  {
+                    "id": "tidak",
+                    "label": "Ritme tidak teratur"
+                  },
+                  {
+                    "id": "teratur",
+                    "label": "Ritme teratur"
+                  },
+                  {
+                    "id": "bukan",
+                    "label": "Bukan ritme"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Jaraknya tidak sama, tetapi tetap berulang.",
+                "alasan": "Pohon tetap berulang, tetapi jaraknya berbeda. Itu ritme tidak teratur."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menguraikan ritme",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Cara menguraikan ritme",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Saat menguraikan ritme, apa yang diamati?",
+                "pilihan": [
+                  {
+                    "id": "susun",
+                    "label": "Cara unsur disusun dan diatur"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga karya itu"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Nama pembuat karya saja"
+                  }
+                ],
+                "kunci": "susun",
+                "petunjuk": "Ritme berhubungan dengan susunan.",
+                "alasan": "Untuk menguraikan ritme, amati cara penyusunan atau pengaturan unsur-unsur rupa."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Dari apa kepuasan menikmati lukisan diperoleh?",
+                "pilihan": [
+                  {
+                    "id": "kualitas",
+                    "label": "Ritme, keselarasan, gerak, atau pola"
+                  },
+                  {
+                    "id": "bingkai",
+                    "label": "Bingkai yang mahal"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Ukuran lukisan yang besar"
+                  }
+                ],
+                "kunci": "kualitas",
+                "petunjuk": "Pilih yang berhubungan dengan susunan karya.",
+                "alasan": "Kepuasan estetis datang dari mengenali kualitas piktorial: ritme, keselarasan, gerak, atau pola."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Ritme pada taman",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "cerita": "Di taman sekolah, bunga merah dan kuning ditanam bergantian.",
+                "tanya": "Unsur apa yang membentuk ritme taman itu?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Warna"
+                  },
+                  {
+                    "id": "tekstur",
+                    "label": "Tekstur"
+                  },
+                  {
+                    "id": "titik",
+                    "label": "Titik"
+                  }
+                ],
+                "kunci": "warna",
+                "petunjuk": "Perhatikan merah dan kuning.",
+                "alasan": "Merah dan kuning yang bergantian membentuk ritme warna."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Ritme dapat dilihat dari pengelompokan unsur berulang, misalnya apa?",
+                "pilihan": [
+                  {
+                    "id": "gbw",
+                    "label": "Garis, bentuk, dan warna"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Nama, umur, dan alamat"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga, berat, dan suhu"
+                  }
+                ],
+                "kunci": "gbw",
+                "petunjuk": "Pilih yang termasuk unsur seni rupa.",
+                "alasan": "Ritme dapat dilihat dari pengelompokan unsur bentuk yang berulang seperti garis, bentuk, dan warna."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Langkah mengamati ritme",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menguraikan ritme.",
+                "butir": [
+                  "Amati karya dengan cermat",
+                  "Temukan unsur yang berulang",
+                  "Lihat cara unsur itu disusun",
+                  "Ceritakan ritme yang ditemukan"
+                ],
+                "petunjuk": "Mulai dari mengamati.",
+                "alasan": "Amati dulu, temukan unsur berulang, lihat susunannya, lalu ceritakan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap belajar ritme dengan model VAK.",
+                "butir": [
+                  "Melihat contoh ritme dari guru",
+                  "Mendengarkan penjelasan guru",
+                  "Mencoba menggambar ritme sendiri",
+                  "Menunjukkan dan menceritakan gambar"
+                ],
+                "petunjuk": "V = melihat, A = mendengar, K = bergerak.",
+                "alasan": "Model VAK: melihat (visual), mendengar (auditori), berbuat (kinestetik), lalu menampilkan hasil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Menggambar ritme",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Membuat gambar ritme",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Dengan cara apa ritme dapat diciptakan dalam gambar?",
+                "pilihan": [
+                  {
+                    "id": "repetisi",
+                    "label": "Pola repetisi atau pengulangan"
+                  },
+                  {
+                    "id": "hapus",
+                    "label": "Menghapus semua garis"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Memakai satu bentuk saja sekali"
+                  }
+                ],
+                "kunci": "repetisi",
+                "petunjuk": "Repetisi artinya pengulangan.",
+                "alasan": "Ritme dapat diciptakan dengan pola repetisi, yaitu pengulangan satu atau lebih unsur."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana gambar ritme dari unsur titik?",
+                "pilihan": [
+                  {
+                    "id": "titik",
+                    "label": "Titik berderet",
+                    "gambar": "Titik-titik kecil berderet rapi"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Satu titik besar",
+                    "gambar": "Satu titik besar di tengah kertas"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "Garis lurus",
+                    "gambar": "Satu garis lurus panjang"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "Satu segitiga",
+                    "gambar": "Satu segitiga di tengah kertas"
+                  }
+                ],
+                "kunci": "titik",
+                "petunjuk": "Ritme butuh pengulangan.",
+                "alasan": "Titik-titik yang diulang berderet membentuk ritme titik."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Ritme dari berbagai unsur",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis ritme dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ritme garis",
+                    "kanan": "Garis zig-zag yang diulang"
+                  },
+                  {
+                    "kiri": "Ritme bidang",
+                    "kanan": "Segitiga datar yang berjajar"
+                  },
+                  {
+                    "kiri": "Ritme warna",
+                    "kanan": "Merah dan biru bergantian"
+                  }
+                ],
+                "petunjuk": "Lihat unsur yang diulang.",
+                "alasan": "Garis zig-zag diulang membentuk ritme garis. Segitiga berjajar membentuk ritme bidang. Merah-biru bergantian membentuk ritme warna."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis ritme dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ritme titik",
+                    "kanan": "Bintik-bintik yang berderet"
+                  },
+                  {
+                    "kiri": "Ritme bentuk",
+                    "kanan": "Bola-bola yang berjajar"
+                  },
+                  {
+                    "kiri": "Ritme garis",
+                    "kanan": "Garis lengkung yang diulang"
+                  }
+                ],
+                "petunjuk": "Bola punya bentuk, bintik adalah titik.",
+                "alasan": "Bintik berderet adalah ritme titik, bola berjajar adalah ritme bentuk, garis lengkung diulang adalah ritme garis."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Jurnal visual",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Di mana gambar ritme dan catatan gurumu sebaiknya disimpan?",
+                "pilihan": [
+                  {
+                    "id": "jurnal",
+                    "label": "Jurnal visual atau portofolio"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Tempat sampah kelas"
+                  },
+                  {
+                    "id": "laci",
+                    "label": "Laci teman"
+                  }
+                ],
+                "kunci": "jurnal",
+                "petunjuk": "Tempat itu menunjukkan perkembangan belajarmu.",
+                "alasan": "Gambar dan catatan disimpan di jurnal visual atau portofolio supaya perkembangan belajar terlihat."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Guru memberi catatan pada gambarmu. Apa yang sebaiknya kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "baca",
+                    "label": "Membaca catatan dan memperbaiki karya"
+                  },
+                  {
+                    "id": "abaikan",
+                    "label": "Mengabaikan catatan itu"
+                  },
+                  {
+                    "id": "sobek",
+                    "label": "Menyobek gambar itu"
+                  }
+                ],
+                "kunci": "baca",
+                "petunjuk": "Catatan guru membantu karyamu jadi lebih baik.",
+                "alasan": "Peserta didik membaca catatan guru dan menindaklanjutinya untuk memperbaiki karya."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

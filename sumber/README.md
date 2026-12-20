@@ -25,7 +25,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 1 | bahasa-indonesia | `kelas-1/bahasa-indonesia/buku-guru.pdf` (Panduan Guru Aku Bisa!, 304 hlm. PDF, ISBN 978-623-118-510-5) | `kelas-1/bahasa-indonesia/buku-siswa.pdf` (Aku Bisa!, Sofie Dewayani, 248 hlm. PDF, ISBN 978-623-118-362-0) | Edisi Revisi 2023 |
 | 1 | matematika | `kelas-1/matematika/buku-guru.pdf` (Buku Panduan Guru Matematika, Dara Retno Wulan & Rasfaniwaty, 208 hlm. PDF, ISBN 978-602-244-875-4) | `kelas-1/matematika/buku-siswa.pdf` (Matematika, Dara Retno Wulan & Rasfaniwaty, 264 hlm. PDF, ISBN 978-602-244-877-8) | Cetakan pertama 2022 |
 | 1 | pendidikan-pancasila | `kelas-1/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023 (cetakan kedua), 240 hlm.) | `kelas-1/pendidikan-pancasila/buku-siswa.pdf` (Cetakan pertama 2023, 200 hlm.) | lihat kolom |
-| 1 | pjok | `kelas-1/pjok/buku-guru.pdf` (Cetakan pertama 2022, 264 hlm.) | `kelas-1/pjok/buku-siswa.pdf` (Cetakan pertama 2024, 200 hlm.) | lihat kolom |
+| 1 | pjok | `kelas-1/pjok/buku-guru.pdf` (Panduan Guru PJOK SD/MI Kelas I, Umi Hariyani & Puji Rahayu, cetakan pertama 2024, 256 hlm., ISBN 978-623-388-548-5; berkas PJOK_R_BG_KLS_I_Rev.pdf; menggantikan Buku Guru 2022 yang strukturnya 8 unit dan tidak cocok dengan Buku Siswa) | `kelas-1/pjok/buku-siswa.pdf` (Puji Rahayu & Umi Hariyani, cetakan pertama 2024, 200 hlm., ISBN 978-623-388-543-0) | 2024 (sepasang, 6 bab) |
 | 1 | bahasa-inggris | `kelas-1/bahasa-inggris/buku-guru.pdf` (My Next Words Grade 1 Teacher's Book, 2021, 96 hlm.) | `kelas-1/bahasa-inggris/buku-siswa.pdf` (My Next Words Grade 1 Student's Book, 2021, 144 hlm.) | lihat kolom |
 | 1 | seni-musik | `kelas-1/seni-musik/buku-guru.pdf` (Edisi Revisi 2023, 224 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
 | 1 | seni-rupa | `kelas-1/seni-rupa/buku-guru.pdf` (Edisi Revisi 2023, 168 hlm.) | tidak ditemukan di sumber resmi (hanya Panduan Guru) | lihat kolom |
@@ -75,7 +75,7 @@ Jika satu mapel punya lebih dari satu jilid, tambahkan akhiran: `buku-siswa-jili
 | 4 | matematika | `kelas-4/matematika/buku-guru.pdf` (2022, 264 hlm.) | `kelas-4/matematika/buku-siswa.pdf` (2022, 224 hlm.) | lihat kolom |
 | 4 | ipas | `kelas-4/ipas/buku-guru.pdf` (Edisi Revisi 2023, 280 hlm.) | `kelas-4/ipas/buku-siswa.pdf` (Edisi Revisi 2023, 208 hlm.) | lihat kolom |
 | 4 | pendidikan-pancasila | `kelas-4/pendidikan-pancasila/buku-guru.pdf` (Edisi Revisi 2023, 208 hlm.) | `kelas-4/pendidikan-pancasila/buku-siswa.pdf` (2023, 176 hlm.) | lihat kolom |
-| 4 | pjok | `kelas-4/pjok/buku-guru.pdf` (2022, 280 hlm.) | `kelas-4/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
+| 4 | pjok | `kelas-4/pjok/buku-guru.pdf` (2024, 248 hlm., PJOK_R_BG_KLS_IV.pdf; menggantikan edisi 2022 yang tidak sepasang) | `kelas-4/pjok/buku-siswa.pdf` (2024, 208 hlm.) | lihat kolom |
 | 4 | bahasa-inggris | `kelas-4/bahasa-inggris/buku-guru.pdf` (2021, 88 hlm.) | `kelas-4/bahasa-inggris/buku-siswa.pdf` (2021, 152 hlm.) | lihat kolom |
 | 4 | seni-musik | `kelas-4/seni-musik/buku-guru.pdf` (Edisi Revisi 2023, 272 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |
 | 4 | seni-rupa | `kelas-4/seni-rupa/buku-guru.pdf` (Edisi Revisi 2023, 192 hlm.) | tidak ditemukan (hanya Panduan Guru) | lihat kolom |

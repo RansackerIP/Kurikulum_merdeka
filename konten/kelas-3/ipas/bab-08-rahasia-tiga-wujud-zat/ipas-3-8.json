@@ -1,0 +1,1109 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-8",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 8,
+    "judul": "Rahasia Tiga Wujud Zat",
+    "konsep": "zat dan tiga wujudnya (padat, cair, gas), ciri dan susunan partikel tiap wujud, wujud zat di benda sekitar dan kendaraan, zat unik non-Newtonian, perubahan wujud zat (mencair, membeku, menguap, mengembun, menyublim, mengkristal), panas dan dingin sebagai penyebab perubahan wujud, serta pemanfaatan perubahan wujud zat dalam keseharian dan kegiatan ekonomi",
+    "tujuan": [
+      "Peserta didik dapat menganalisis konsep perubahan wujud zat dalam menyelesaikan tantangan keseharian."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 221-256; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 165-186.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 8.1 hlm. 222 (TP 3.11). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "zat",
+      "arti": "Semua yang bisa dipegang, dituang, atau dihirup."
+    },
+    {
+      "kata": "wujud zat",
+      "arti": "Bentuk zat: padat, cair, atau gas."
+    },
+    {
+      "kata": "partikel",
+      "arti": "Bagian sangat kecil penyusun benda, tidak terlihat."
+    },
+    {
+      "kata": "mencair",
+      "arti": "Perubahan padat menjadi cair karena panas."
+    },
+    {
+      "kata": "membeku",
+      "arti": "Perubahan cair menjadi padat karena dingin."
+    },
+    {
+      "kata": "menguap",
+      "arti": "Perubahan cair menjadi gas karena panas."
+    },
+    {
+      "kata": "mengembun",
+      "arti": "Perubahan gas menjadi cair karena dingin."
+    },
+    {
+      "kata": "menyublim",
+      "arti": "Perubahan padat langsung menjadi gas."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "padat-harus-keras",
+      "anggapan": "Zat padat hanya benda keras seperti batu.",
+      "pelurusan": "Spons dan kapas juga padat karena bentuk dan volumenya tetap."
+    },
+    {
+      "id": "cair-sama-gas",
+      "anggapan": "Zat cair dan gas sama karena bentuknya tidak tetap.",
+      "pelurusan": "Volume zat cair tetap. Gas mengisi seluruh ruang."
+    },
+    {
+      "id": "beras-cair",
+      "anggapan": "Beras dan pasir zat cair karena bisa dituang.",
+      "pelurusan": "Beras dan pasir padat berbentuk butiran; tiap butir bentuknya tetap."
+    },
+    {
+      "id": "zat-hilang",
+      "anggapan": "Air yang menguap hilang begitu saja.",
+      "pelurusan": "Hanya wujudnya yang berubah menjadi uap, zatnya tetap ada."
+    },
+    {
+      "id": "karena-waktu",
+      "anggapan": "Es mencair karena terlalu lama di luar.",
+      "pelurusan": "Es mencair karena menerima panas dari sekitarnya."
+    }
+  ],
+  "materi": [
+    {
+      "id": "mengenal-zat",
+      "judul": "Apa itu zat?",
+      "penjelasan": [
+        "Semua yang bisa dipegang, dituang, dan dihirup adalah zat.",
+        "Air, batu, ikan, dan udara di akuarium adalah zat.",
+        "Zat punya tiga wujud: padat, cair, dan gas.",
+        "Batu bisa dipegang, contoh zat padat.",
+        "Air bisa dituang, contoh zat cair.",
+        "Udara tidak terlihat tetapi terasa, contoh zat gas."
+      ],
+      "contoh": [
+        "Tiga sahabat: padat kokoh, cair menyesuaikan bentuk, gas tak terlihat."
+      ],
+      "ideInteraksi": "Bola Wujud Ajaib: benda jatuh satu per satu dan anak memasukkannya ke keranjang padat, cair, atau gas.",
+      "gambar": [
+        "Akuarium berisi air, batu, ikan, tanaman, dan gelembung udara.",
+        "Tiga sahabat padat, cair, gas sebagai tokoh lucu."
+      ]
+    },
+    {
+      "id": "zat-padat",
+      "judul": "Zat padat: tertib dan rapat",
+      "penjelasan": [
+        "Partikel zat padat rapat dan diam seperti anak berbaris.",
+        "Zat padat punya bentuk dan volume tetap.",
+        "Di meja, di tas, atau di kotak, bentuknya sama.",
+        "Zat padat tidak mengikuti bentuk wadah.",
+        "Benda lunak seperti spons dan kapas juga padat.",
+        "Beras dan pasir padat berbentuk butiran."
+      ],
+      "contoh": [
+        "Pensil kayu, botol plastik, kertas, plastisin."
+      ],
+      "ideInteraksi": "Anak memindahkan pensil dari meja ke tas dan kotak; bentuk pensil tetap sama.",
+      "gambar": [
+        "Pensil kayu, botol plastik, kertas, plastisin.",
+        "Partikel rapat berbaris."
+      ]
+    },
+    {
+      "id": "zat-cair",
+      "judul": "Zat cair: mengalir dan santai",
+      "penjelasan": [
+        "Partikel zat cair lebih longgar dan bisa bergerak pelan.",
+        "Zat cair dapat mengalir dan dituang.",
+        "Bentuk zat cair mengikuti bentuk wadahnya.",
+        "Jumlah atau volume zat cair tetap.",
+        "Air di botol, gelas, dan mangkuk berganti bentuk."
+      ],
+      "contoh": [
+        "Air, minyak goreng, dan sirop adalah zat cair."
+      ],
+      "ideInteraksi": "Anak menuang air yang sama ke botol, gelas, dan mangkuk; bentuk berubah, garis jumlah air tetap.",
+      "gambar": [
+        "Air dituang ke botol, gelas, dan mangkuk.",
+        "Partikel agak longgar."
+      ]
+    },
+    {
+      "id": "zat-gas",
+      "judul": "Zat gas: bebas menjelajah",
+      "penjelasan": [
+        "Zat gas tidak terlihat, tetapi dapat dirasakan.",
+        "Partikel gas berlari dan menyebar ke seluruh ruang.",
+        "Gas mengisi ruang dan menekan wadah tertutup.",
+        "Bentuk dan volume gas berubah sesuai ruangnya.",
+        "Gas bisa tercium, misalnya bau masakan."
+      ],
+      "contoh": [
+        "Udara mengisi balon yang ditiup.",
+        "Uap dari panci jagung rebus."
+      ],
+      "ideInteraksi": "Anak meniup balon di layar; partikel udara menyebar dan balon membesar.",
+      "gambar": [
+        "Anak meniup balon.",
+        "Partikel gas tersebar jauh."
+      ]
+    },
+    {
+      "id": "wujud-di-sekitar",
+      "judul": "Wujud zat di sekitar kita",
+      "penjelasan": [
+        "Di pasar ada minyak (cair), botol (padat), dan uap (gas).",
+        "Kendaraan juga punya tiga wujud zat.",
+        "Badan motor padat, bensin cair, udara di ban gas.",
+        "Ada juga zat unik bernama non-Newtonian.",
+        "Ditekan cepat, zat ini cenderung padat.",
+        "Ditekan perlahan, zat ini cenderung cair."
+      ],
+      "contoh": [
+        "Oobleck dari tepung maizena dan air.",
+        "Pasta gigi, saus tomat, dan slime."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian sepeda motor dan memilih wujud zatnya.",
+      "gambar": [
+        "Sepeda motor dengan bensin dan ban.",
+        "Adonan oobleck di mangkuk."
+      ]
+    },
+    {
+      "id": "penyebab-perubahan",
+      "judul": "Mengapa wujud zat berubah?",
+      "penjelasan": [
+        "Panas dan dingin dapat mengubah wujud zat.",
+        "Saat dipanaskan, partikel bergerak cepat dan saling menjauh.",
+        "Saat didinginkan, partikel melambat dan saling mendekat.",
+        "Benda yang dipanaskan menyerap energi panas.",
+        "Benda yang didinginkan melepaskan energi panas.",
+        "Es mencair karena menerima panas, bukan karena waktu."
+      ],
+      "contoh": [
+        "Es batu di meja mencair menjadi air."
+      ],
+      "ideInteraksi": "Penggeser suhu: digeser ke panas, partikel menjauh; digeser ke dingin, partikel mendekat.",
+      "gambar": [
+        "Partikel saat dipanaskan dan saat didinginkan."
+      ]
+    },
+    {
+      "id": "enam-perubahan",
+      "judul": "Enam perubahan wujud zat",
+      "penjelasan": [
+        "Mencair: padat menjadi cair, karena panas.",
+        "Membeku: cair menjadi padat, karena dingin.",
+        "Menguap: cair menjadi gas, karena panas.",
+        "Mengembun: gas menjadi cair, karena dingin.",
+        "Menyublim: padat langsung menjadi gas.",
+        "Mengkristal: gas langsung menjadi padat.",
+        "Zat tidak hilang, hanya wujudnya yang berubah."
+      ],
+      "contoh": [
+        "Es krim meleleh, baju basah menjadi kering, gelas air es berembun."
+      ],
+      "ideInteraksi": "Segitiga perubahan wujud: anak menarik panah dari padat, cair, atau gas dan memilih nama perubahannya.",
+      "gambar": [
+        "Infografik segitiga padat-cair-gas dengan enam panah perubahan.",
+        "Es batu, teh panas beruap, gelas air es berembun."
+      ]
+    },
+    {
+      "id": "manfaat-perubahan",
+      "judul": "Memanfaatkan perubahan wujud",
+      "penjelasan": [
+        "Penjual es membekukan cairan di mesin pembeku.",
+        "Es disimpan di kotak pendingin agar tidak mencair.",
+        "Baju dijemur supaya airnya menguap.",
+        "Kaca kamar mandi basah karena uap mengembun.",
+        "Kapur barus di lemari mengecil karena menyublim.",
+        "Pengetahuan ini membantu memecahkan masalah sehari-hari."
+      ],
+      "contoh": [
+        "Es lilin dibekukan di freezer, bukan kulkas biasa."
+      ],
+      "ideInteraksi": "Penemu cilik: anak memilih cara agar minuman piknik tetap dingin atau baju cepat kering.",
+      "gambar": [
+        "Penjual es dengan kotak pendingin.",
+        "Kaca kamar mandi berembun; kapur barus di lemari."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menunjuk perubahan wujud di dapur: es mencair, air mendidih menguap, tutup panci berembun.",
+      "belum-konsisten": "Bekukan air di cetakan es bersama anak, lalu amati es itu mencair di meja.",
+      "perlu-didampingi": "Pilah benda di rumah menjadi tiga kelompok: padat, cair, gas. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: pengertian zat, tiga wujud zat, dan cirinya (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengenal zat",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa wujud zat yang kita pelajari?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "Dua"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga"
+                  },
+                  {
+                    "id": "lima",
+                    "label": "Lima"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Ingat Tiga Sahabat.",
+                "alasan": "Zat punya tiga wujud: padat, cair, dan gas."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Udara di akuarium termasuk zat apa?",
+                "pilihan": [
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  }
+                ],
+                "kunci": "gas",
+                "petunjuk": "Udara tidak terlihat, tetapi bisa dihirup.",
+                "alasan": "Udara adalah zat gas."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Batu termasuk zat apa?",
+                "pilihan": [
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  }
+                ],
+                "kunci": "padat",
+                "petunjuk": "Batu bisa dipegang dan bentuknya tetap.",
+                "alasan": "Batu adalah zat padat."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Ciri tiap wujud",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Zat apa yang bentuknya mengikuti wadah, tetapi volumenya tetap?",
+                "pilihan": [
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  }
+                ],
+                "kunci": "cair",
+                "petunjuk": "Air di gelas dan mangkuk berbeda bentuk.",
+                "alasan": "Zat cair mengikuti bentuk wadah, volumenya tetap."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Zat apa yang bentuk dan volumenya tetap?",
+                "pilihan": [
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  }
+                ],
+                "kunci": "padat",
+                "petunjuk": "Pensil di meja atau di tas tetap sama.",
+                "alasan": "Zat padat punya bentuk dan volume tetap."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Zat apa yang mengisi seluruh ruang dan menekan wadah?",
+                "pilihan": [
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  },
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  }
+                ],
+                "kunci": "gas",
+                "petunjuk": "Balon membesar saat ditiup.",
+                "alasan": "Zat gas mengisi ruang dan menekan wadah tertutup."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Wujud dan partikelnya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan wujud zat dengan susunan partikelnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Padat",
+                    "kanan": "rapat dan bergetar di tempat"
+                  },
+                  {
+                    "kiri": "Cair",
+                    "kanan": "berdekatan, bisa saling melewati"
+                  },
+                  {
+                    "kiri": "Gas",
+                    "kanan": "tersebar dan bergerak cepat"
+                  }
+                ],
+                "petunjuk": "Ingat bacaan Teman-Teman Kecil.",
+                "alasan": "Padat rapat, cair longgar, gas tersebar jauh."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan wujud zat dengan sifatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Padat",
+                    "kanan": "bentuk tetap kecuali diberi gaya"
+                  },
+                  {
+                    "kiri": "Cair",
+                    "kanan": "mengalir, volume tetap"
+                  },
+                  {
+                    "kiri": "Gas",
+                    "kanan": "volume tidak tetap"
+                  }
+                ],
+                "petunjuk": "Bandingkan bentuk dan volumenya.",
+                "alasan": "Padat bentuk tetap, cair volume tetap, gas volume berubah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: contoh wujud zat di sekitar, kendaraan, dan zat unik (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Contoh di sekitar",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Spons lunak termasuk zat apa?",
+                "pilihan": [
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  }
+                ],
+                "kunci": "padat",
+                "petunjuk": "Bentuk dan volumenya tetap walau lunak.",
+                "alasan": "Zat padat tidak harus keras; spons tetap zat padat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Beras bisa dituang. Beras termasuk zat apa?",
+                "pilihan": [
+                  {
+                    "id": "padat",
+                    "label": "Zat padat berbutir"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  }
+                ],
+                "kunci": "padat",
+                "petunjuk": "Lihat satu butir beras.",
+                "alasan": "Beras padat berbentuk butiran; tiap butir bentuknya tetap."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Uap dari panci jagung rebus termasuk zat apa?",
+                "pilihan": [
+                  {
+                    "id": "gas",
+                    "label": "Zat gas"
+                  },
+                  {
+                    "id": "padat",
+                    "label": "Zat padat"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Zat cair"
+                  }
+                ],
+                "kunci": "gas",
+                "petunjuk": "Uap naik dan menyebar.",
+                "alasan": "Uap adalah zat gas."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Zat di kendaraan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian sepeda motor dengan wujud zatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Badan motor",
+                    "kanan": "padat"
+                  },
+                  {
+                    "kiri": "Bensin",
+                    "kanan": "cair"
+                  },
+                  {
+                    "kiri": "Udara di ban",
+                    "kanan": "gas"
+                  }
+                ],
+                "petunjuk": "Mana yang dipegang, dituang, atau ditiupkan?",
+                "alasan": "Badan motor padat, bensin cair, udara di ban gas."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda di pasar dengan wujud zatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Minyak dalam botol",
+                    "kanan": "cair"
+                  },
+                  {
+                    "kiri": "Botol plastik",
+                    "kanan": "padat"
+                  },
+                  {
+                    "kiri": "Uap dari panci",
+                    "kanan": "gas"
+                  }
+                ],
+                "petunjuk": "Lihat contoh katalog jejak tiga wujud zat.",
+                "alasan": "Minyak cair, botol padat, uap gas."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Zat unik",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Oobleck dipukul dengan cepat. Oobleck cenderung bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "cair",
+                    "label": "Cenderung cair"
+                  },
+                  {
+                    "id": "padat",
+                    "label": "Cenderung padat"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Menjadi gas"
+                  }
+                ],
+                "kunci": "padat",
+                "petunjuk": "Ingat sifat zat non-Newtonian.",
+                "alasan": "Zat non-Newtonian cenderung padat bila ditekan cepat."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Oobleck ditekan pelan-pelan. Oobleck cenderung bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "padat",
+                    "label": "Cenderung padat"
+                  },
+                  {
+                    "id": "gas",
+                    "label": "Menjadi gas"
+                  },
+                  {
+                    "id": "cair",
+                    "label": "Cenderung cair"
+                  }
+                ],
+                "kunci": "cair",
+                "petunjuk": "Kebalikan dari dipukul cepat.",
+                "alasan": "Zat non-Newtonian cenderung cair bila ditekan perlahan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: penyebab dan jenis perubahan wujud zat (TP 1).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Nama perubahan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Es batu di meja berubah menjadi air. Ini disebut?",
+                "pilihan": [
+                  {
+                    "id": "membeku",
+                    "label": "Membeku"
+                  },
+                  {
+                    "id": "mencair",
+                    "label": "Mencair"
+                  },
+                  {
+                    "id": "menguap",
+                    "label": "Menguap"
+                  }
+                ],
+                "kunci": "mencair",
+                "petunjuk": "Padat berubah menjadi cair.",
+                "alasan": "Es mencair karena menerima panas dari sekitarnya."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Air di cetakan es menjadi es batu. Ini disebut?",
+                "pilihan": [
+                  {
+                    "id": "mencair",
+                    "label": "Mencair"
+                  },
+                  {
+                    "id": "mengembun",
+                    "label": "Mengembun"
+                  },
+                  {
+                    "id": "membeku",
+                    "label": "Membeku"
+                  }
+                ],
+                "kunci": "membeku",
+                "petunjuk": "Cair berubah menjadi padat karena dingin.",
+                "alasan": "Air membeku menjadi es di mesin pembeku."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Baju basah dijemur menjadi kering. Airnya mengalami apa?",
+                "pilihan": [
+                  {
+                    "id": "menguap",
+                    "label": "Menguap"
+                  },
+                  {
+                    "id": "membeku",
+                    "label": "Membeku"
+                  },
+                  {
+                    "id": "menyublim",
+                    "label": "Menyublim"
+                  }
+                ],
+                "kunci": "menguap",
+                "petunjuk": "Air berubah menjadi gas karena panas.",
+                "alasan": "Air di baju menguap karena panas matahari."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Arah perubahan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama perubahan dengan arahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Mencair",
+                    "kanan": "padat menjadi cair"
+                  },
+                  {
+                    "kiri": "Menguap",
+                    "kanan": "cair menjadi gas"
+                  },
+                  {
+                    "kiri": "Mengembun",
+                    "kanan": "gas menjadi cair"
+                  }
+                ],
+                "petunjuk": "Lihat infografik Azakabum!",
+                "alasan": "Mencair padat ke cair, menguap cair ke gas, mengembun gas ke cair."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama perubahan dengan arahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Membeku",
+                    "kanan": "cair menjadi padat"
+                  },
+                  {
+                    "kiri": "Menyublim",
+                    "kanan": "padat menjadi gas"
+                  },
+                  {
+                    "kiri": "Mengkristal",
+                    "kanan": "gas menjadi padat"
+                  }
+                ],
+                "petunjuk": "Lihat infografik Azakabum!",
+                "alasan": "Membeku cair ke padat, menyublim padat ke gas, mengkristal gas ke padat."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Penyebab perubahan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang membuat zat berubah wujud?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Warna wadah"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Panas dan dingin"
+                  },
+                  {
+                    "id": "bunyi",
+                    "label": "Bunyi keras"
+                  }
+                ],
+                "kunci": "panas",
+                "petunjuk": "Ingat partikel saat dipanaskan dan didinginkan.",
+                "alasan": "Panas dan dingin dapat membuat zat berubah wujud."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Saat dipanaskan, partikel zat bergerak bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Lebih cepat dan menjauh"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Melambat dan mendekat"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Panas memberi energi pada partikel.",
+                "alasan": "Saat dipanaskan, partikel bergerak cepat dan saling menjauh."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa es di meja mencair?",
+                "pilihan": [
+                  {
+                    "id": "lama",
+                    "label": "Karena terlalu lama"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Karena menerima panas"
+                  },
+                  {
+                    "id": "meja",
+                    "label": "Karena mejanya kotor"
+                  }
+                ],
+                "kunci": "panas",
+                "petunjuk": "Bukan karena waktu saja.",
+                "alasan": "Es mencair karena menerima panas dari lingkungan."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Urutan perubahan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan yang terjadi pada es batu yang terus dipanaskan.",
+                "butir": [
+                  "Es batu padat",
+                  "Es mencair menjadi air",
+                  "Air menguap menjadi uap"
+                ],
+                "petunjuk": "Padat dulu, gas terakhir.",
+                "alasan": "Es mencair menjadi air, lalu air menguap menjadi uap."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kejadian pada gelas teh panas yang ditutup.",
+                "butir": [
+                  "Teh panas mengeluarkan uap",
+                  "Uap menyentuh tutup gelas",
+                  "Tetes air muncul di tutup"
+                ],
+                "petunjuk": "Uap naik lebih dulu.",
+                "alasan": "Air menguap, lalu uap mengembun di tutup gelas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: perubahan wujud dalam kejadian sehari-hari, solusi, dan kegiatan ekonomi (TP 1).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Kejadian sehari-hari",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Kapur barus Dara di lemari mengecil dan hilang. Ini disebut?",
+                "pilihan": [
+                  {
+                    "id": "mencair",
+                    "label": "Mencair"
+                  },
+                  {
+                    "id": "menyublim",
+                    "label": "Menyublim"
+                  },
+                  {
+                    "id": "membeku",
+                    "label": "Membeku"
+                  }
+                ],
+                "kunci": "menyublim",
+                "petunjuk": "Kapur barus tidak menjadi cair dulu.",
+                "alasan": "Kapur barus berubah dari padat langsung menjadi gas."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kaca kamar mandi Banu basah setelah mandi air hangat. Mengapa?",
+                "pilihan": [
+                  {
+                    "id": "embun",
+                    "label": "Uap mengembun di kaca"
+                  },
+                  {
+                    "id": "bocor",
+                    "label": "Atapnya bocor"
+                  },
+                  {
+                    "id": "beku",
+                    "label": "Air membeku"
+                  }
+                ],
+                "kunci": "embun",
+                "petunjuk": "Uap air hangat menyentuh kaca yang dingin.",
+                "alasan": "Air hangat menguap, lalu uap mengembun menjadi tetes di kaca."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Es lilin Aga belum beku di kulkas biasa. Mengapa?",
+                "pilihan": [
+                  {
+                    "id": "panas",
+                    "label": "Kulkas terlalu panas"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "Kurang dingin untuk membeku"
+                  },
+                  {
+                    "id": "sirop",
+                    "label": "Siropnya terlalu manis"
+                  }
+                ],
+                "kunci": "kurang",
+                "petunjuk": "Air butuh tempat paling dingin untuk membeku.",
+                "alasan": "Kulkas biasa kurang dingin; es lilin perlu freezer."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Mencari solusi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana supaya es lilin Aga cepat beku?",
+                "pilihan": [
+                  {
+                    "id": "freezer",
+                    "label": "Masukkan ke freezer"
+                  },
+                  {
+                    "id": "jemur",
+                    "label": "Jemur di bawah matahari"
+                  },
+                  {
+                    "id": "aduk",
+                    "label": "Aduk terus"
+                  }
+                ],
+                "kunci": "freezer",
+                "petunjuk": "Cari tempat paling dingin.",
+                "alasan": "Freezer paling dingin dan bisa membekukan air."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana supaya kaca kamar mandi tidak terus basah?",
+                "pilihan": [
+                  {
+                    "id": "tutup",
+                    "label": "Tutup semua pintu"
+                  },
+                  {
+                    "id": "buka",
+                    "label": "Buka jendela agar uap keluar"
+                  },
+                  {
+                    "id": "panas",
+                    "label": "Mandi lebih lama"
+                  }
+                ],
+                "kunci": "buka",
+                "petunjuk": "Uap perlu jalan keluar.",
+                "alasan": "Buka jendela atau pintu supaya uap bisa keluar."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana agar kapur barus tidak cepat habis?",
+                "pilihan": [
+                  {
+                    "id": "wadah",
+                    "label": "Taruh di wadah tertutup sebagian"
+                  },
+                  {
+                    "id": "jemur",
+                    "label": "Jemur di bawah matahari"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Rendam di air"
+                  }
+                ],
+                "kunci": "wadah",
+                "petunjuk": "Kurangi udara yang membawa gasnya pergi.",
+                "alasan": "Wadah tertutup sebagian membuat kapur barus tidak cepat habis."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Kegiatan ekonomi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Penjual es membuat es dari cairan. Perubahan apa itu?",
+                "pilihan": [
+                  {
+                    "id": "mencair",
+                    "label": "Mencair"
+                  },
+                  {
+                    "id": "menguap",
+                    "label": "Menguap"
+                  },
+                  {
+                    "id": "membeku",
+                    "label": "Membeku"
+                  }
+                ],
+                "kunci": "membeku",
+                "petunjuk": "Cairan dimasukkan ke mesin pembeku.",
+                "alasan": "Penjual es memanfaatkan perubahan cair menjadi padat (membeku)."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa es disimpan di kotak pendingin?",
+                "pilihan": [
+                  {
+                    "id": "cair",
+                    "label": "Agar tidak mencair"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Agar lebih berat"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Agar berwarna"
+                  }
+                ],
+                "kunci": "cair",
+                "petunjuk": "Kotak pendingin menahan panas dari luar.",
+                "alasan": "Kotak pendingin menjaga es supaya tidak mencair."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Zat tidak hilang",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Es mencair menjadi air. Apakah zatnya hilang?",
+                "pilihan": [
+                  {
+                    "id": "tetap",
+                    "label": "Tidak, hanya wujudnya berubah"
+                  },
+                  {
+                    "id": "hilang",
+                    "label": "Ya, hilang"
+                  },
+                  {
+                    "id": "separuh",
+                    "label": "Hilang separuh"
+                  }
+                ],
+                "kunci": "tetap",
+                "petunjuk": "Es menjadi air, bukan lenyap.",
+                "alasan": "Hanya wujudnya yang berubah, jumlah zatnya tetap."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Air di baju yang dijemur pergi ke mana?",
+                "pilihan": [
+                  {
+                    "id": "hilang",
+                    "label": "Hilang begitu saja"
+                  },
+                  {
+                    "id": "uap",
+                    "label": "Menjadi uap di udara"
+                  },
+                  {
+                    "id": "kain",
+                    "label": "Masuk ke dalam kain"
+                  }
+                ],
+                "kunci": "uap",
+                "petunjuk": "Air menguap karena panas.",
+                "alasan": "Air menguap menjadi gas di udara; zatnya tetap ada."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Zat punya tiga wujud: padat, cair, dan gas.",
+    "Padat bentuknya tetap, cair mengikuti wadah, gas mengisi ruang.",
+    "Panas dan dingin dapat mengubah wujud zat.",
+    "Mencair, membeku, menguap, mengembun, menyublim, dan mengkristal adalah perubahan wujud.",
+    "Saat berubah wujud, zat tidak hilang."
+  ],
+  "ideGame": "Misi Penyelamatan Dunia versi app: Kak Tata menampilkan masalah sehari-hari (es lilin belum beku, kaca berembun, kapur barus habis). Anak memilih nama perubahan wujudnya, lalu memilih solusi yang tepat (dari Ayo, Menyimpulkan BS hlm. 182 dan Uji Kompetensi B hlm. 185)."
+}

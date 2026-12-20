@@ -1,0 +1,879 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-5-4",
+    "kelas": 5,
+    "mapel": "rupa",
+    "nomor": 4,
+    "judul": "Mengeksplorasi Simpul dan Berkarya Makrame",
+    "konsep": "mengenal karya seni simpul dan jenis simpul dasar, memilih tali dan alat, lalu membuat makrame sederhana seperti gelang",
+    "tujuan": [
+      "Peserta didik dapat menunjukkan produk karya seni dari menyimpul.",
+      "Peserta didik dapat menganalisis aneka simpul dalam makrame.",
+      "Peserta didik dapat memilih aneka bahan yang digunakan untuk pembuatan karya seni simpul.",
+      "Peserta didik dapat merancang karya seni simpul sesuai ide dan kreativitasnya sendiri.",
+      "Peserta didik dapat menciptakan makrame sesuai ide dan kreativitasnya sendiri."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 111-134 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pendahuluan, Kegiatan 1-2, materi esensial, uji kompetensi praktik, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = uji kompetensi, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "simpul",
+      "arti": "Ikatan pada tali atau benang."
+    },
+    {
+      "kata": "makrame",
+      "arti": "Kerajinan simpul-menyimpul rantaian tali atau benang dari awal sampai akhir."
+    },
+    {
+      "kata": "simpul kepala",
+      "arti": "Simpul awal yang mengaitkan tali pada penahan."
+    },
+    {
+      "kata": "simpul tunggal",
+      "arti": "Simpul yang langkahnya dari satu sisi saja; hasilnya tampak seperti tangga."
+    },
+    {
+      "kata": "simpul ganda",
+      "arti": "Simpul yang langkahnya bergantian dari kanan dan kiri."
+    },
+    {
+      "kata": "simpul mati",
+      "arti": "Ikatan di ujung akhir supaya simpul tidak mudah lepas."
+    },
+    {
+      "kata": "penahan",
+      "arti": "Benda tempat tali dikaitkan, misalnya pensil, kayu, atau ranting."
+    },
+    {
+      "kata": "bahan alternatif",
+      "arti": "Bahan pengganti dari sekitar, misalnya tali ijuk atau serat eceng gondok."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "simpul-hanya-mengikat",
+      "anggapan": "Simpul hanya untuk mengikat barang.",
+      "pelurusan": "Simpul juga bisa menjadi karya seni yang indah, yaitu makrame."
+    },
+    {
+      "id": "tunggal-sama-ganda",
+      "anggapan": "Simpul tunggal dan simpul ganda dibuat dengan cara yang sama.",
+      "pelurusan": "Simpul tunggal dari satu sisi saja. Simpul ganda bergantian dari kanan dan kiri."
+    },
+    {
+      "id": "tali-harus-beli",
+      "anggapan": "Makrame hanya bisa dibuat dengan tali yang dibeli di toko.",
+      "pelurusan": "Tali kasur, ijuk, sabut kelapa, atau serat eceng gondok juga bisa dipakai."
+    },
+    {
+      "id": "semua-tali-cocok",
+      "anggapan": "Semua tali cocok untuk makrame.",
+      "pelurusan": "Pilih tali yang lembut, kuat, dan tidak terlalu elastis."
+    },
+    {
+      "id": "ujung-dibiarkan",
+      "anggapan": "Ujung simpul boleh dibiarkan begitu saja.",
+      "pelurusan": "Ikat ujung dengan simpul mati supaya tidak mudah lepas, lalu rapikan sisa tali."
+    }
+  ],
+  "materi": [
+    {
+      "id": "seni-simpul",
+      "judul": "Seni simpul di sekitar kita",
+      "penjelasan": [
+        "Menyimpul sudah lama dikenal di Indonesia.",
+        "Sebagian nenek moyang kita adalah pelaut yang akrab dengan simpul.",
+        "Simpul ada pada perlengkapan rumah tangga, topi, sarung tangan, tali sepatu, dan tas.",
+        "Kegiatan menyimpul berkembang menjadi kerajinan makrame.",
+        "Setiap simpul punya ciri dan tampilan yang berbeda."
+      ],
+      "contoh": [
+        "Gantungan dari tali yang disimpul.",
+        "Tali sepatu yang diikat."
+      ],
+      "ideInteraksi": "Anak menelusuri rumah virtual dan mengetuk benda yang memakai simpul.",
+      "gambar": [
+        "Kerajinan gantungan dari simpul tunggal dan simpul ganda."
+      ]
+    },
+    {
+      "id": "jenis-simpul",
+      "judul": "Tiga simpul dasar",
+      "penjelasan": [
+        "Ada tiga simpul dasar yang sering dipakai.",
+        "Simpul kepala adalah simpul awal yang mengaitkan tali pada penahan.",
+        "Simpul tunggal dibuat dari satu sisi saja, kiri saja atau kanan saja.",
+        "Hasil simpul tunggal tampak seperti tangga yang berputar.",
+        "Simpul ganda dibuat bergantian dari kanan dan kiri.",
+        "Simpul tunggal dan ganda biasanya diawali simpul kepala."
+      ],
+      "contoh": [
+        "Simpul kepala pada sebatang pensil."
+      ],
+      "ideInteraksi": "Anak memilih jenis simpul, lalu melihat animasi tali membentuk simpul itu.",
+      "gambar": [
+        "Tiga contoh: simpul kepala, simpul tunggal, simpul ganda."
+      ]
+    },
+    {
+      "id": "langkah-simpul",
+      "judul": "Langkah membuat simpul ganda",
+      "penjelasan": [
+        "Siapkan dua tali berbeda warna supaya jalinannya tampak jelas.",
+        "Potong tali, lalu lipat menjadi dua bagian sama panjang.",
+        "Buat simpul kepala pada kayu atau pensil.",
+        "Biarkan tali tengah tergantung bebas.",
+        "Silangkan tali kanan dan kiri bergantian melewati tali tengah.",
+        "Tarik ujung tali supaya simpul kuat dan erat.",
+        "Ulangi untuk membuat simpul yang lebih panjang."
+      ],
+      "contoh": [
+        "Tali merah dan biru yang disimpul bergantian."
+      ],
+      "ideInteraksi": "Papan simpul: anak menyeret tali kanan dan kiri bergantian sesuai petunjuk.",
+      "gambar": [
+        "Langkah bergambar membuat simpul ganda dengan tali dua warna."
+      ]
+    },
+    {
+      "id": "alat-bahan-simpul",
+      "judul": "Alat dan bahan simpul",
+      "penjelasan": [
+        "Alat potong: cutter, gunting, pisau.",
+        "Penahan: pensil, kayu, atau ranting pohon.",
+        "Bahan: benang katun, tali linen, tali cina, tali jute, tali nilon, benang wol, dan lainnya.",
+        "Bahan alternatif: tali kasur, tali ijuk, tali sabut kelapa, tali akar.",
+        "Serat agel, mendong, eceng gondok, atau tali rafia yang dipilin juga bisa.",
+        "Hiasan tambahan: manik-manik, biji-bijian, atau cangkang kerang."
+      ],
+      "contoh": [
+        "Tali sabut kelapa dan manik-manik dari biji-bijian."
+      ],
+      "ideInteraksi": "Anak memilah kartu ke tiga keranjang: alat, bahan tali, dan hiasan.",
+      "gambar": [
+        "Rak alat dan bahan simpul."
+      ]
+    },
+    {
+      "id": "arti-makrame",
+      "judul": "Mengenal makrame",
+      "penjelasan": [
+        "Makrame adalah kerajinan simpul-menyimpul tali atau benang dari awal sampai akhir.",
+        "Makrame termasuk kerajinan kriya tekstil.",
+        "Kata makrame berasal dari bahasa Arab dan Turki.",
+        "Dalam bahasa Turki, makrame berarti rumbai-rumbai.",
+        "Produk makrame: gelang, tas, topi, gesper, kaos kaki, dan hiasan dinding.",
+        "Makrame juga dipakai di industri kreatif, misalnya untuk tirai dan tikar."
+      ],
+      "contoh": [
+        "Hiasan dinding makrame.",
+        "Gelang makrame."
+      ],
+      "ideInteraksi": "Anak membuka etalase produk makrame dan mencocokkan produk dengan fungsinya.",
+      "gambar": [
+        "Beberapa produk makrame: gelang, tas, hiasan dinding."
+      ]
+    },
+    {
+      "id": "memilih-tali",
+      "judul": "Memilih tali makrame",
+      "penjelasan": [
+        "Bahan baku makrame umumnya berbagai macam tali.",
+        "Pilih tali sesuai produk yang akan dibuat.",
+        "Tali yang baik lembut, kuat, dan tidak terlalu elastis.",
+        "Kamu juga boleh memakai bahan yang tersedia di sekitarmu.",
+        "Cobalah beberapa bahan yang berbeda."
+      ],
+      "contoh": [
+        "Benang katun yang lembut untuk gelang."
+      ],
+      "ideInteraksi": "Anak menarik beberapa tali di layar untuk melihat mana yang kuat dan tidak terlalu melar.",
+      "gambar": [
+        "Berbagai jenis tali untuk makrame."
+      ]
+    },
+    {
+      "id": "gelang-makrame",
+      "judul": "Membuat gelang makrame",
+      "penjelasan": [
+        "Potong tali sesuai kebutuhan, lalu lipat sama panjang.",
+        "Buat simpul kepala pada kayu, pensil, atau paku.",
+        "Buat simpul ganda sampai mendapat panjang yang diinginkan.",
+        "Ikat bagian akhir dengan simpul mati supaya tidak mudah lepas.",
+        "Potong sisa tali supaya rapi.",
+        "Coba pada tangan untuk mengukur panjangnya."
+      ],
+      "contoh": [
+        "Gelang tali dengan simpul ganda."
+      ],
+      "ideInteraksi": "Anak merangkai gelang di papan simpul, lalu mencobanya di tangan tokoh.",
+      "gambar": [
+        "Langkah membuat gelang makrame."
+      ]
+    },
+    {
+      "id": "proyek-makrame",
+      "judul": "Proyek makrame",
+      "penjelasan": [
+        "Amati contoh makrame dan demonstrasi guru.",
+        "Rancang makrame sesuai idemu sendiri.",
+        "Susun jadwal dan batas waktu proyek.",
+        "Kerjakan sendiri atau bersama kelompok.",
+        "Jaga keselamatan kerja dan kebersihan.",
+        "Tunjukkan hasilnya dan beri tanggapan pada karya teman."
+      ],
+      "contoh": [
+        "Kelompok membuat gelang untuk pameran kelas."
+      ],
+      "ideInteraksi": "Anak mengisi rencana proyek: produk, bahan, jenis simpul, dan jadwal.",
+      "gambar": [
+        "Anak-anak membuat makrame bersama di kelas."
+      ]
+    }
+  ],
+  "ideGame": "Bengkel Simpul: anak menerima pesanan produk makrame (gelang, gantungan, hiasan dinding). Anak memilih tali yang tepat, alat penahan, dan jenis simpul, lalu merangkai simpul sesuai pola. Produk yang rapi dan kuat dipajang di etalase toko kerajinan kelas.",
+  "rangkuman": [
+    "Menyimpul sudah lama dikenal di Indonesia dan berkembang menjadi makrame.",
+    "Simpul dasar: simpul kepala, simpul tunggal, dan simpul ganda.",
+    "Pilih tali yang lembut, kuat, dan tidak terlalu elastis.",
+    "Bahan alternatif dari sekitar, seperti ijuk dan eceng gondok, juga bisa dipakai.",
+    "Akhiri makrame dengan simpul mati, rapikan, dan jaga keselamatan kerja."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat gelang atau gantungan makrame bersama keluarga di rumah.",
+      "belum-konsisten": "Pakai dua tali berbeda warna. Tanyakan, \"Tali mana yang harus disilangkan sekarang?\"",
+      "perlu-didampingi": "Mulai dari simpul kepala pada pensil. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Karya seni simpul",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Simpul di sekitar kita",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa menyimpul sudah lama dikenal di Indonesia?",
+                "pilihan": [
+                  {
+                    "id": "pelaut",
+                    "label": "Sebagian nenek moyang kita pelaut"
+                  },
+                  {
+                    "id": "pabrik",
+                    "label": "Ada banyak pabrik tali"
+                  },
+                  {
+                    "id": "baru",
+                    "label": "Baru diajarkan di sekolah"
+                  }
+                ],
+                "kunci": "pelaut",
+                "petunjuk": "Ingat pekerjaan nenek moyang kita di laut.",
+                "alasan": "Sebagian nenek moyang kita adalah pelaut yang sangat akrab dengan kegiatan simpul-menyimpul."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang memakai simpul?",
+                "pilihan": [
+                  {
+                    "id": "sepatu",
+                    "label": "Tali sepatu"
+                  },
+                  {
+                    "id": "piring",
+                    "label": "Piring kaca"
+                  },
+                  {
+                    "id": "sendok",
+                    "label": "Sendok besi"
+                  },
+                  {
+                    "id": "bata",
+                    "label": "Batu bata"
+                  }
+                ],
+                "kunci": "sepatu",
+                "petunjuk": "Cari benda yang punya tali.",
+                "alasan": "Tali sepatu diikat dengan simpul. Buku menyebut tali sepatu sebagai contoh simpul sehari-hari."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Produk makrame",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana produk makrame?",
+                "pilihan": [
+                  {
+                    "id": "gelang",
+                    "label": "Gelang tali",
+                    "gambar": "Gelang dari tali yang disimpul"
+                  },
+                  {
+                    "id": "gelas",
+                    "label": "Gelas",
+                    "gambar": "Gelas kaca bening"
+                  },
+                  {
+                    "id": "kursi",
+                    "label": "Kursi",
+                    "gambar": "Kursi plastik"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "Buku",
+                    "gambar": "Buku tulis"
+                  }
+                ],
+                "kunci": "gelang",
+                "petunjuk": "Makrame dibuat dari tali yang disimpul.",
+                "alasan": "Gelang tali yang disimpul termasuk produk makrame."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana produk makrame?",
+                "pilihan": [
+                  {
+                    "id": "hiasan",
+                    "label": "Hiasan dinding tali",
+                    "gambar": "Hiasan dinding dari tali bersimpul dan berumbai"
+                  },
+                  {
+                    "id": "vas",
+                    "label": "Vas",
+                    "gambar": "Vas keramik"
+                  },
+                  {
+                    "id": "piring",
+                    "label": "Piring",
+                    "gambar": "Piring melamin"
+                  },
+                  {
+                    "id": "lampu",
+                    "label": "Lampu",
+                    "gambar": "Lampu meja"
+                  }
+                ],
+                "kunci": "hiasan",
+                "petunjuk": "Cari yang terbuat dari tali.",
+                "alasan": "Hiasan dinding dari tali bersimpul adalah produk makrame."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Arti makrame",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti makrame?",
+                "pilihan": [
+                  {
+                    "id": "simpul",
+                    "label": "Kerajinan simpul-menyimpul tali atau benang"
+                  },
+                  {
+                    "id": "anyam",
+                    "label": "Kerajinan menyilangkan bambu"
+                  },
+                  {
+                    "id": "ukir",
+                    "label": "Kerajinan mengukir kayu"
+                  }
+                ],
+                "kunci": "simpul",
+                "petunjuk": "Makrame berhubungan dengan simpul.",
+                "alasan": "Makrame adalah seni kerajinan simpul-menyimpul rantaian benang dari awal sampai akhir."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Dalam bahasa Turki, kata makrame berarti apa?",
+                "pilihan": [
+                  {
+                    "id": "rumbai",
+                    "label": "Rumbai-rumbai"
+                  },
+                  {
+                    "id": "anyaman",
+                    "label": "Anyaman bambu"
+                  },
+                  {
+                    "id": "ukiran",
+                    "label": "Ukiran kayu"
+                  }
+                ],
+                "kunci": "rumbai",
+                "petunjuk": "Bayangkan ujung tali yang terurai.",
+                "alasan": "Menurut buku, kata makrame dari bahasa Turki berarti rumbai-rumbai."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Jenis simpul",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Ciri tiap simpul",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis simpul dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Simpul kepala",
+                    "kanan": "Simpul awal pada penahan"
+                  },
+                  {
+                    "kiri": "Simpul tunggal",
+                    "kanan": "Dari satu sisi, hasil seperti tangga"
+                  },
+                  {
+                    "kiri": "Simpul ganda",
+                    "kanan": "Bergantian dari kanan dan kiri"
+                  }
+                ],
+                "petunjuk": "Simpul kepala dibuat paling awal.",
+                "alasan": "Simpul kepala adalah simpul awal. Simpul tunggal dari satu sisi. Simpul ganda bergantian kanan dan kiri."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan langkah dengan jenis simpulnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tali dikaitkan pada pensil",
+                    "kanan": "Simpul kepala"
+                  },
+                  {
+                    "kiri": "Hanya dari sisi kiri saja",
+                    "kanan": "Simpul tunggal"
+                  },
+                  {
+                    "kiri": "Kiri lalu kanan bergantian",
+                    "kanan": "Simpul ganda"
+                  }
+                ],
+                "petunjuk": "Perhatikan arah langkahnya.",
+                "alasan": "Mengaitkan pada pensil adalah simpul kepala. Satu sisi saja adalah simpul tunggal. Bergantian adalah simpul ganda."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Simpul kepala dan tunggal",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Simpul apa yang biasanya dibuat pertama kali?",
+                "pilihan": [
+                  {
+                    "id": "kepala",
+                    "label": "Simpul kepala"
+                  },
+                  {
+                    "id": "ganda",
+                    "label": "Simpul ganda"
+                  },
+                  {
+                    "id": "mati",
+                    "label": "Simpul mati"
+                  }
+                ],
+                "kunci": "kepala",
+                "petunjuk": "Namanya seperti bagian paling atas tubuh.",
+                "alasan": "Simpul kepala adalah simpul awal yang sering dipakai dalam membuat makrame."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "gambar": "Simpul tunggal dari tali dua warna yang memutar.",
+                "tanya": "Hasil simpul tunggal tampak seperti apa?",
+                "pilihan": [
+                  {
+                    "id": "tangga",
+                    "label": "Tangga"
+                  },
+                  {
+                    "id": "bintang",
+                    "label": "Bintang"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola"
+                  }
+                ],
+                "kunci": "tangga",
+                "petunjuk": "Bayangkan anak tangga yang berputar.",
+                "alasan": "Hasil simpul tunggal tampak seperti tangga dan bisa diputar ke kiri atau ke kanan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Membedakan simpul",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa beda simpul ganda dari simpul tunggal?",
+                "pilihan": [
+                  {
+                    "id": "gantian",
+                    "label": "Langkahnya bergantian kanan dan kiri"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Langkahnya dari satu sisi saja"
+                  },
+                  {
+                    "id": "tanpa",
+                    "label": "Tidak perlu simpul kepala"
+                  }
+                ],
+                "kunci": "gantian",
+                "petunjuk": "Ganda berarti dua sisi bergantian.",
+                "alasan": "Pada simpul ganda, langkahnya dilakukan bergantian dari kanan dan kiri."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa memakai dua tali berbeda warna saat belajar simpul?",
+                "pilihan": [
+                  {
+                    "id": "jelas",
+                    "label": "Supaya jalinan tali tampak jelas"
+                  },
+                  {
+                    "id": "murah",
+                    "label": "Supaya lebih murah"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Supaya cepat putus"
+                  }
+                ],
+                "kunci": "jelas",
+                "petunjuk": "Warna berbeda memudahkan mata.",
+                "alasan": "Dua utas tali berbeda warna dipakai agar jalinan kedua tali tampak jelas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Alat dan bahan",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Alat simpul",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang dipakai sebagai penahan saat menyimpul?",
+                "pilihan": [
+                  {
+                    "id": "ranting",
+                    "label": "Ranting pohon"
+                  },
+                  {
+                    "id": "manik",
+                    "label": "Manik-manik"
+                  },
+                  {
+                    "id": "wol",
+                    "label": "Benang wol"
+                  }
+                ],
+                "kunci": "ranting",
+                "petunjuk": "Penahan adalah tempat tali dikaitkan.",
+                "alasan": "Pensil, kayu, dan ranting pohon dipakai sebagai penahan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Gunting dan cutter termasuk alat apa?",
+                "pilihan": [
+                  {
+                    "id": "potong",
+                    "label": "Alat potong"
+                  },
+                  {
+                    "id": "penahan",
+                    "label": "Penahan"
+                  },
+                  {
+                    "id": "hiasan",
+                    "label": "Hiasan tambahan"
+                  }
+                ],
+                "kunci": "potong",
+                "petunjuk": "Gunting dipakai untuk memotong tali.",
+                "alasan": "Cutter, gunting, dan pisau termasuk alat potong."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Memilih bahan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Tali untuk makrame sebaiknya bersifat apa?",
+                "pilihan": [
+                  {
+                    "id": "lembut",
+                    "label": "Lembut, kuat, tidak terlalu elastis"
+                  },
+                  {
+                    "id": "kaku",
+                    "label": "Kaku, mudah patah"
+                  },
+                  {
+                    "id": "licin",
+                    "label": "Sangat licin dan melar"
+                  }
+                ],
+                "kunci": "lembut",
+                "petunjuk": "Tali harus enak dipakai dan tidak mudah putus.",
+                "alasan": "Tali yang dipilih umumnya lembut, kuat, dan tidak terlalu elastis."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana bahan alternatif pengganti tali dari alam?",
+                "pilihan": [
+                  {
+                    "id": "eceng",
+                    "label": "Serat eceng gondok"
+                  },
+                  {
+                    "id": "kawat",
+                    "label": "Kawat besi"
+                  },
+                  {
+                    "id": "kaca",
+                    "label": "Pecahan kaca"
+                  }
+                ],
+                "kunci": "eceng",
+                "petunjuk": "Pilih bahan dari tumbuhan.",
+                "alasan": "Serat alam seperti agel, mendong, dan eceng gondok bisa menggantikan tali."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Kelompok bahan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bahan dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tali nilon",
+                    "kanan": "Bahan tali makrame"
+                  },
+                  {
+                    "kiri": "Tali sabut kelapa",
+                    "kanan": "Bahan alternatif"
+                  },
+                  {
+                    "kiri": "Manik-manik",
+                    "kanan": "Hiasan tambahan"
+                  }
+                ],
+                "petunjuk": "Hiasan dipasang untuk memperindah.",
+                "alasan": "Tali nilon bahan makrame, tali sabut kelapa bahan alternatif, manik-manik hiasan tambahan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bahan dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Benang wol",
+                    "kanan": "Bahan tali makrame"
+                  },
+                  {
+                    "kiri": "Tali ijuk",
+                    "kanan": "Bahan alternatif"
+                  },
+                  {
+                    "kiri": "Cangkang kerang",
+                    "kanan": "Hiasan tambahan"
+                  }
+                ],
+                "petunjuk": "Ijuk berasal dari pohon aren di sekitar kita.",
+                "alasan": "Benang wol bahan makrame, tali ijuk bahan alternatif, cangkang kerang hiasan tambahan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Membuat gelang makrame",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Urutan kerja",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat gelang makrame.",
+                "butir": [
+                  "Potong tali dan lipat sama panjang",
+                  "Buat simpul kepala pada kayu atau pensil",
+                  "Buat simpul ganda sampai cukup panjang",
+                  "Ikat ujung akhir dengan simpul mati",
+                  "Potong sisa tali agar rapi"
+                ],
+                "petunjuk": "Simpul kepala dibuat sebelum simpul ganda.",
+                "alasan": "Potong dan lipat tali, simpul kepala, simpul ganda, simpul mati, lalu rapikan."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap proyek makrame.",
+                "butir": [
+                  "Amati contoh makrame",
+                  "Rancang makrame sendiri",
+                  "Susun jadwal proyek",
+                  "Buat makrame",
+                  "Tunjukkan dan tanggapi hasil"
+                ],
+                "petunjuk": "Rancangan dibuat setelah mengamati contoh.",
+                "alasan": "Tahap PjBL: amati, rancang, susun jadwal, buat, lalu tunjukkan hasil."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Menyelesaikan gelang",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa ujung akhir simpul diikat dengan simpul mati?",
+                "pilihan": [
+                  {
+                    "id": "lepas",
+                    "label": "Supaya tidak mudah lepas"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Supaya tali bertambah panjang"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Supaya warnanya berubah"
+                  }
+                ],
+                "kunci": "lepas",
+                "petunjuk": "Pikirkan apa yang terjadi bila ujung dibiarkan.",
+                "alasan": "Bagian akhir diikat dengan simpul mati agar tidak mudah lepas."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana mengukur panjang gelang yang dibutuhkan?",
+                "pilihan": [
+                  {
+                    "id": "coba",
+                    "label": "Mencobanya pada tangan"
+                  },
+                  {
+                    "id": "tebak",
+                    "label": "Menebak saja"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Memakai tali sepanjang mungkin"
+                  }
+                ],
+                "kunci": "coba",
+                "petunjuk": "Gelang dipakai di pergelangan tangan.",
+                "alasan": "Gelang dicoba pada tangan untuk mengukur panjang simpulan yang dibutuhkan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Keselamatan kerja",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Selain hasil karya, apa yang juga dinilai saat membuat makrame?",
+                "pilihan": [
+                  {
+                    "id": "aman",
+                    "label": "Keselamatan kerja dan kebersihan"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga bahan yang dipakai"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Siapa yang paling cepat"
+                  }
+                ],
+                "kunci": "aman",
+                "petunjuk": "Lihat aspek penilaian praktik.",
+                "alasan": "Rubrik menilai persiapan, langkah kerja, keselamatan kerja dan kebersihan, serta hasil produk."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Kamu akan memotong tali dengan cutter. Apa yang sebaiknya kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "hati",
+                    "label": "Memotong hati-hati, jauh dari tangan"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Memotong sambil berjalan"
+                  },
+                  {
+                    "id": "lempar",
+                    "label": "Meletakkan cutter terbuka di lantai"
+                  }
+                ],
+                "kunci": "hati",
+                "petunjuk": "Cutter tajam dan bisa melukai.",
+                "alasan": "Alat dan bahan harus dipakai dengan aman. Potong dengan hati-hati dan jauhkan mata pisau dari tangan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,946 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-9",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 9,
+    "judul": "Bilangan Cacah Sampai 1.000.000",
+    "konsep": "membaca, menulis, dan menentukan nilai tempat bilangan cacah sampai 1.000.000, membandingkan dan mengurutkannya, serta menyusun (komposisi) dan menguraikan (dekomposisi) bilangan, termasuk dengan uang",
+    "tujuan": [
+      "1.1 membaca bilangan cacah sampai 1.000.000,",
+      "1.2 menuliskan bilangan cacah sampai 1.000.000,",
+      "1.3 menentukan nilai tempat bilangan cacah sampai 1.000.000,",
+      "1.4 membandingkan dua bilangan cacah sampai 1.000.000,",
+      "1.5 mengurutkan beberapa bilangan cacah sampai 1.000.000,",
+      "1.6 menyusun/komposisi bilangan cacah sampai 1.000.000,",
+      "1.7 menguraikan/dekomposisi bilangan cacah sampai 1.000.000, dan",
+      "1.8 memecahkan masalah yang berkaitan bilangan sampai dengan 1.000.000."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 395-416; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 273-292.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 395, termasuk nomornya (buku menomori 1.1-1.8 walau ini bab 9). Pembagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "bilangan cacah",
+      "arti": "Bilangan 0, 1, 2, 3, dan seterusnya."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Nilai angka menurut letaknya: satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan."
+    },
+    {
+      "kata": "ratus ribuan",
+      "arti": "Nilai tempat keenam dari kanan; 1 ratus ribuan = 100.000."
+    },
+    {
+      "kata": "komposisi",
+      "arti": "Menyusun bilangan dari bagian-bagiannya, misalnya dari lembar-lembar uang."
+    },
+    {
+      "kata": "dekomposisi",
+      "arti": "Menguraikan bilangan menjadi bagian-bagian menurut nilai tempatnya."
+    },
+    {
+      "kata": "satu juta",
+      "arti": "Bilangan 1.000.000, yaitu 10 ratus ribuan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "nilai-tempat-terpisah",
+      "anggapan": "Angka dibaca terlepas dari nilai tempatnya.",
+      "pelurusan": "Pisahkan tiga angka dengan titik, lalu baca menurut nilai tempatnya."
+    },
+    {
+      "id": "banding-dari-belakang",
+      "anggapan": "Membandingkan bilangan mulai dari angka paling belakang.",
+      "pelurusan": "Bandingkan mulai dari nilai tempat paling kiri (ratus ribuan)."
+    },
+    {
+      "id": "angka-nol-terlewat",
+      "anggapan": "Nilai tempat yang kosong tidak ditulis nol, misalnya 2 ratus ribuan dan 3 ribuan ditulis 23.000.",
+      "pelurusan": "Tulis 0 pada nilai tempat yang kosong: 203.000."
+    },
+    {
+      "id": "soal-cerita",
+      "anggapan": "Kurang terbiasa memakai bilangan besar dalam soal cerita sehari-hari.",
+      "pelurusan": "Latih dengan harga barang, jumlah penduduk, dan uang belanja."
+    }
+  ],
+  "materi": [
+    {
+      "id": "membaca-menulis",
+      "judul": "Membaca dan menulis bilangan besar",
+      "penjelasan": [
+        "Lemari Jepara yang dipilih Nisa seharga Rp979.875,00.",
+        "Pisahkan setiap tiga angka dengan titik supaya mudah dibaca.",
+        "Baca kelompok depan diikuti kata ribu, lalu kelompok belakang.",
+        "979.875 dibaca sembilan ratus tujuh puluh sembilan ribu delapan ratus tujuh puluh lima."
+      ],
+      "contoh": [
+        "875.428: delapan ratus tujuh puluh lima ribu empat ratus dua puluh delapan.",
+        "Penduduk Gianyar tahun 2020: 963.000 jiwa."
+      ],
+      "ideInteraksi": "Anak mengetuk kelompok tiga angka; narator membaca kelompok itu lalu kata ribu.",
+      "gambar": [
+        "Lemari ukir Jepara dengan label harga.",
+        "Peta Kabupaten Gianyar, Bali."
+      ]
+    },
+    {
+      "id": "nilai-tempat",
+      "judul": "Nilai tempat sampai ratus ribuan",
+      "penjelasan": [
+        "Nilai tempat dari kanan: satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan.",
+        "Pada 324.569, angka 3 bernilai tempat ratus ribuan, nilainya 300.000.",
+        "Angka yang sama bisa punya nilai berbeda bila tempatnya berbeda.",
+        "Sepuluh ratus ribuan sama dengan 1.000.000, dibaca satu juta."
+      ],
+      "contoh": [
+        "159.899: angka 9 ada di tempat ribuan, puluhan, dan satuan.",
+        "Enam kartu 1, 2, 3, 4, 5, 6 bisa disusun menjadi 123.456."
+      ],
+      "ideInteraksi": "Kartu angka diseret ke tabel nilai tempat; nilai setiap angka muncul di bawah kolomnya.",
+      "gambar": [
+        "Nota belanja perlengkapan salon Rp324.569,00."
+      ]
+    },
+    {
+      "id": "membandingkan-mengurutkan",
+      "judul": "Membandingkan dan mengurutkan",
+      "penjelasan": [
+        "Tulis bilangan di tabel nilai tempat, satu baris untuk tiap bilangan.",
+        "Bandingkan mulai dari ratus ribuan.",
+        "Bila sama, lanjut ke puluh ribuan, lalu ribuan, dan seterusnya.",
+        "Pakai tanda > (lebih dari), < (kurang dari), atau = (sama dengan)."
+      ],
+      "contoh": [
+        "Sepatu Lukas Rp432.543,00 termahal, sepatu Nisa Rp232.231,00 termurah.",
+        "876.987 > 876.789 karena ratusannya 9 lebih dari 7."
+      ],
+      "ideInteraksi": "Dua bilangan ditumpuk di tabel nilai tempat; kolom dibandingkan dari kiri sampai ada angka yang berbeda.",
+      "gambar": [
+        "Tiga sepatu dengan label harga.",
+        "Grafik wisatawan mancanegara ke Yogyakarta 2016-2020."
+      ]
+    },
+    {
+      "id": "komposisi-dekomposisi",
+      "judul": "Komposisi dan dekomposisi dengan uang",
+      "penjelasan": [
+        "Komposisi berarti menyusun bilangan dari bagian-bagiannya.",
+        "Uang ratus ribuan, puluh ribuan, dan ribuan bisa dijumlahkan menjadi satu bilangan.",
+        "Dekomposisi berarti menguraikan bilangan menurut nilai tempatnya.",
+        "Satu jumlah uang bisa dibayar dengan susunan uang yang berbeda."
+      ],
+      "contoh": [
+        "3 ratus ribuan, 2 puluh ribuan, 7 ribuan, dan 1 ratusan = 327.100.",
+        "Rp345.600,00 = 2 x Rp100.000 + 2 x Rp50.000 + 2 x Rp20.000 + Rp5.000 + Rp500 + Rp100."
+      ],
+      "ideInteraksi": "Anak menyeret lembar dan keping uang mainan ke dompet sampai jumlahnya sama dengan harga.",
+      "gambar": [
+        "Uang Ibu Lukas: Rp100.000, Rp50.000, Rp5.000."
+      ]
+    }
+  ],
+  "ideGame": "Kasir Pasar Mebel: anak membaca harga mebel Jepara, menyusun uang mainan untuk membayar, dan mengurutkan barang dari termurah sampai termahal (dari Eksplorasi 9.1A, 9.2A, 9.3B).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membaca harga barang besar di brosur atau nota belanja, lalu mengurutkannya dari termurah.",
+      "belum-konsisten": "Tulis bilangan enam angka di tabel nilai tempat bersama anak, lalu baca per kelompok tiga angka.",
+      "perlu-didampingi": "Pakai uang mainan: susun Rp100.000, Rp10.000, dan Rp1.000 bersama anak, lalu tulis jumlahnya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: membaca, menulis, dan nilai tempat (TP 1.1-1.3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membaca bilangan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Penduduk Sumba Barat 'seratus empat puluh sembilan ribu enam ratus empat puluh satu' jiwa. Tulis angkanya.",
+                "pilihan": [
+                  {
+                    "id": "149641",
+                    "label": "149.641"
+                  },
+                  {
+                    "id": "149461",
+                    "label": "149.461"
+                  },
+                  {
+                    "id": "140641",
+                    "label": "140.641"
+                  }
+                ],
+                "kunci": "149641",
+                "petunjuk": "149 ribu, lalu 641.",
+                "alasan": "Bacaan buku untuk 149.641 jiwa (Sumba Barat, 2021)."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "'Dua ratus sembilan puluh enam ribu lima ratus tujuh puluh lima' ditulis ...",
+                "pilihan": [
+                  {
+                    "id": "200096575",
+                    "label": "200.096.575"
+                  },
+                  {
+                    "id": "296557",
+                    "label": "296.557"
+                  },
+                  {
+                    "id": "296575",
+                    "label": "296.575"
+                  }
+                ],
+                "kunci": "296575",
+                "petunjuk": "Kata ribu hanya diucapkan sekali.",
+                "alasan": "296 ribu, lalu 575."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 963.000?",
+                "pilihan": [
+                  {
+                    "id": "sembilan-ratus-enam-puluh-tiga",
+                    "label": "Sembilan ratus enam puluh tiga"
+                  },
+                  {
+                    "id": "sembilan-enam-tiga-ribu",
+                    "label": "Sembilan enam tiga ribu"
+                  },
+                  {
+                    "id": "sembilan-ratus-enam-puluh-tiga-ribu",
+                    "label": "Sembilan ratus enam puluh tiga ribu"
+                  }
+                ],
+                "kunci": "sembilan-ratus-enam-puluh-tiga-ribu",
+                "petunjuk": "Tiga angka nol di belakang tidak dibaca.",
+                "alasan": "963 ribu, kelompok belakang 000 tidak dibaca."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menulis bilangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Tulis dengan angka: lima ratus lima puluh ribu tiga ratus tiga.",
+                "pilihan": [
+                  {
+                    "id": "550330",
+                    "label": "550.330"
+                  },
+                  {
+                    "id": "55303",
+                    "label": "55.303"
+                  },
+                  {
+                    "id": "550303",
+                    "label": "550.303"
+                  }
+                ],
+                "kunci": "550303",
+                "petunjuk": "550 ribu, lalu 303.",
+                "alasan": "Lima ratus lima puluh ribu = 550.000, ditambah 303."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Komang punya uang lima ratus enam puluh tujuh ribu rupiah. Bagaimana menulisnya?",
+                "pilihan": [
+                  {
+                    "id": "rp5670-00",
+                    "label": "Rp5.670,00"
+                  },
+                  {
+                    "id": "rp567000-00",
+                    "label": "Rp567.000,00"
+                  },
+                  {
+                    "id": "rp56700-00",
+                    "label": "Rp56.700,00"
+                  }
+                ],
+                "kunci": "rp567000-00",
+                "petunjuk": "567 ribu.",
+                "alasan": "Lima ratus enam puluh tujuh ribu = 567.000."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Tulis dengan angka: sembilan ratus tujuh puluh sembilan ribu delapan ratus tujuh puluh lima.",
+                "pilihan": [
+                  {
+                    "id": "979875",
+                    "label": "979.875"
+                  },
+                  {
+                    "id": "979857",
+                    "label": "979.857"
+                  },
+                  {
+                    "id": "97875",
+                    "label": "97.875"
+                  }
+                ],
+                "kunci": "979875",
+                "petunjuk": "979 ribu, lalu 875.",
+                "alasan": "Harga lemari Jepara: Rp979.875,00."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Nilai tempat",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Pada 324.569, angka 3 menempati nilai tempat ...",
+                "pilihan": [
+                  {
+                    "id": "puluh-ribuan",
+                    "label": "Puluh ribuan"
+                  },
+                  {
+                    "id": "ratus-ribuan",
+                    "label": "Ratus ribuan"
+                  },
+                  {
+                    "id": "ratusan",
+                    "label": "Ratusan"
+                  }
+                ],
+                "kunci": "ratus-ribuan",
+                "petunjuk": "Hitung tempat dari kanan.",
+                "alasan": "Angka 3 di tempat keenam dari kanan: ratus ribuan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Pada harga speaker 296.575, angka 9 menempati nilai tempat ...",
+                "pilihan": [
+                  {
+                    "id": "puluh-ribuan",
+                    "label": "Puluh ribuan"
+                  },
+                  {
+                    "id": "ribuan",
+                    "label": "Ribuan"
+                  },
+                  {
+                    "id": "ratus-ribuan",
+                    "label": "Ratus ribuan"
+                  }
+                ],
+                "kunci": "puluh-ribuan",
+                "petunjuk": "Angka 9 ada di tempat kedua dari kiri.",
+                "alasan": "Nilai angka 9 pada 296.575 adalah 90.000."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Pada harga hardisk 834.759, angka 9 menempati nilai tempat ...",
+                "pilihan": [
+                  {
+                    "id": "puluhan",
+                    "label": "Puluhan"
+                  },
+                  {
+                    "id": "satuan",
+                    "label": "Satuan"
+                  },
+                  {
+                    "id": "ratusan",
+                    "label": "Ratusan"
+                  }
+                ],
+                "kunci": "satuan",
+                "petunjuk": "Lihat angka paling kanan.",
+                "alasan": "Angka 9 paling kanan, jadi satuan."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Pada harga mouse 179.500, angka 9 menempati nilai tempat ...",
+                "pilihan": [
+                  {
+                    "id": "puluh-ribuan",
+                    "label": "Puluh ribuan"
+                  },
+                  {
+                    "id": "ratusan",
+                    "label": "Ratusan"
+                  },
+                  {
+                    "id": "ribuan",
+                    "label": "Ribuan"
+                  }
+                ],
+                "kunci": "ribuan",
+                "petunjuk": "Angka 9 tepat sebelum titik.",
+                "alasan": "Pada 179.500, angka 9 bernilai 9.000."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Uang di dompet",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Di dompet Ibu Lukas ada Rp100.000, Rp50.000, dan Rp5.000. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "rp155000-00",
+                    "label": "Rp155.000,00"
+                  },
+                  {
+                    "id": "rp105500-00",
+                    "label": "Rp105.500,00"
+                  },
+                  {
+                    "id": "rp150500-00",
+                    "label": "Rp150.500,00"
+                  }
+                ],
+                "kunci": "rp155000-00",
+                "petunjuk": "Jumlahkan ketiga lembar uang.",
+                "alasan": "100.000 + 50.000 + 5.000 = 155.000."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Uang Ibu Lukas Rp155.000,00. Berapa uang yang menempati ratus ribuan?",
+                "pilihan": [
+                  {
+                    "id": "rp100000-00",
+                    "label": "Rp100.000,00"
+                  },
+                  {
+                    "id": "rp150000-00",
+                    "label": "Rp150.000,00"
+                  },
+                  {
+                    "id": "rp50000-00",
+                    "label": "Rp50.000,00"
+                  }
+                ],
+                "kunci": "rp100000-00",
+                "petunjuk": "Angka 1 paling kiri.",
+                "alasan": "Pada 155.000, ratus ribuannya 1, bernilai 100.000."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: membandingkan dan mengurutkan (TP 1.4-1.5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Tanda perbandingan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "657.000 ... 675.000",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Bandingkan mulai dari kiri: 6 sama, lalu 5 dan 7.",
+                "alasan": "Puluh ribuan 5 kurang dari 7, jadi 657.000 < 675.000."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "876.987 ... 876.789",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Ratus ribuan, puluh ribuan, dan ribuan sama. Lihat ratusan.",
+                "alasan": "Ratusan 9 lebih dari 7, jadi 876.987 > 876.789."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "126.789 ... 126.789",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "sama-dengan",
+                "petunjuk": "Bandingkan setiap angka.",
+                "alasan": "Semua angkanya sama, jadi sama dengan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Harga sepatu",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan harga sepatu dari yang termurah.",
+                "butir": [
+                  "Rp232.231,00 (Nisa)",
+                  "Rp342.231,00 (Komang)",
+                  "Rp432.543,00 (Lukas)"
+                ],
+                "petunjuk": "Bandingkan ratus ribuannya: 2, 3, 4.",
+                "alasan": "Nisa termurah, lalu Komang, lalu Lukas termahal."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan harga sepatu dari yang termahal.",
+                "butir": [
+                  "Rp432.543,00 (Lukas)",
+                  "Rp342.231,00 (Komang)",
+                  "Rp232.231,00 (Nisa)"
+                ],
+                "petunjuk": "Bandingkan ratus ribuannya.",
+                "alasan": "4 ratus ribuan, 3 ratus ribuan, lalu 2 ratus ribuan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengurutkan bilangan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang terkecil.",
+                "butir": [
+                  "676.785",
+                  "786.897",
+                  "789.867",
+                  "789.876"
+                ],
+                "petunjuk": "Bandingkan dari kiri; dua bilangan terakhir beda di puluhan.",
+                "alasan": "789.867 kurang dari 789.876, jadi urutan buku perlu ditukar."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan banyak wisatawan mancanegara ke Yogyakarta dari yang terbesar.",
+                "butir": [
+                  "433.027",
+                  "416.373",
+                  "397.951",
+                  "355.313",
+                  "69.968"
+                ],
+                "petunjuk": "69.968 hanya lima angka, jadi paling kecil.",
+                "alasan": "Bandingkan ratus ribuan, lalu puluh ribuan."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "urutkan",
+                "tanya": "Lanjutkan barisan: urutkan dari yang terkecil.",
+                "butir": [
+                  "978.500",
+                  "979.500",
+                  "980.500",
+                  "981.500",
+                  "982.500"
+                ],
+                "petunjuk": "Setiap bilangan bertambah 1.000.",
+                "alasan": "Barisan naik seribu-seribu."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Melanjutkan barisan",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "462.350, 462.370, 462.390, ..., 462.430. Bilangan yang hilang adalah ...",
+                "pilihan": [
+                  {
+                    "id": "462400",
+                    "label": "462.400"
+                  },
+                  {
+                    "id": "462410",
+                    "label": "462.410"
+                  },
+                  {
+                    "id": "462420",
+                    "label": "462.420"
+                  }
+                ],
+                "kunci": "462410",
+                "petunjuk": "Setiap bilangan bertambah 20.",
+                "alasan": "462.390 + 20 = 462.410."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Sepatu Komang Rp342.231,00, Lukas Rp432.543,00, Nisa Rp232.231,00. Siapa yang termahal?",
+                "pilihan": [
+                  {
+                    "id": "komang",
+                    "label": "Komang"
+                  },
+                  {
+                    "id": "nisa",
+                    "label": "Nisa"
+                  },
+                  {
+                    "id": "lukas",
+                    "label": "Lukas"
+                  }
+                ],
+                "kunci": "lukas",
+                "petunjuk": "Bandingkan ratus ribuannya: 3, 4, 2.",
+                "alasan": "Ratus ribuan Lukas 4 paling besar."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Wisatawan 2016-2020: 355.313, 397.951, 416.373, 433.027, 69.968. Tahun berapa paling sedikit?",
+                "pilihan": [
+                  {
+                    "id": "2016",
+                    "label": "2016"
+                  },
+                  {
+                    "id": "2019",
+                    "label": "2019"
+                  },
+                  {
+                    "id": "2020",
+                    "label": "2020"
+                  }
+                ],
+                "kunci": "2020",
+                "petunjuk": "Cari bilangan terkecil.",
+                "alasan": "69.968 paling kecil, pada tahun 2020."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C dan Uji Kompetensi: komposisi, dekomposisi, dan soal cerita (TP 1.6-1.8).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Komposisi bilangan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "3 ratus ribuan, 2 puluh ribuan, 7 ribuan, dan 1 ratusan membentuk bilangan ...",
+                "pilihan": [
+                  {
+                    "id": "327100",
+                    "label": "327.100"
+                  },
+                  {
+                    "id": "32710",
+                    "label": "32.710"
+                  },
+                  {
+                    "id": "327010",
+                    "label": "327.010"
+                  }
+                ],
+                "kunci": "327100",
+                "petunjuk": "Tulis 0 pada puluhan dan satuan.",
+                "alasan": "300.000 + 20.000 + 7.000 + 100 = 327.100."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "5 ratus ribuan, 5 ribuan, 4 ratusan, dan 1 satuan membentuk bilangan ...",
+                "pilihan": [
+                  {
+                    "id": "505401",
+                    "label": "505.401"
+                  },
+                  {
+                    "id": "554010",
+                    "label": "554.010"
+                  },
+                  {
+                    "id": "55401",
+                    "label": "55.401"
+                  }
+                ],
+                "kunci": "505401",
+                "petunjuk": "Puluh ribuan dan puluhan kosong, tulis 0.",
+                "alasan": "500.000 + 5.000 + 400 + 1 = 505.401."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "2 ratus ribuan, 3 ribuan, 3 puluhan, dan 5 satuan membentuk bilangan ...",
+                "pilihan": [
+                  {
+                    "id": "203305",
+                    "label": "203.305"
+                  },
+                  {
+                    "id": "2335",
+                    "label": "2.335"
+                  },
+                  {
+                    "id": "203035",
+                    "label": "203.035"
+                  }
+                ],
+                "kunci": "203035",
+                "petunjuk": "Puluh ribuan dan ratusan kosong.",
+                "alasan": "200.000 + 3.000 + 30 + 5 = 203.035, bukan 203.305."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Dekomposisi bilangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: 678.987 terdiri atas 6 ratus ribuan, 7 puluh ribuan, 8 ribuan, 8 ratusan, 8 puluhan, 7 satuan?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "tidak-benar",
+                "petunjuk": "Periksa angka ratusannya.",
+                "alasan": "Ratusan 678.987 adalah 9, bukan 8."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "857.259 = 800.000 + ... + 7.000 + 200 + 50 + 9. Isian titik-titiknya adalah ...",
+                "pilihan": [
+                  {
+                    "id": "50000",
+                    "label": "50.000"
+                  },
+                  {
+                    "id": "5000",
+                    "label": "5.000"
+                  },
+                  {
+                    "id": "500",
+                    "label": "500"
+                  }
+                ],
+                "kunci": "50000",
+                "petunjuk": "Angka 5 di sebelah kiri ada di tempat puluh ribuan.",
+                "alasan": "Uraian lengkap: 800.000 + 50.000 + 7.000 + 200 + 50 + 9."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Komposisi uang",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Yosep punya 5 lembar Rp100.000, 4 lembar Rp20.000, 3 lembar Rp10.000, 1 lembar Rp5.000, dan 4 lembar Rp2.000. Berapa uangnya?",
+                "pilihan": [
+                  {
+                    "id": "rp623000-00",
+                    "label": "Rp623.000,00"
+                  },
+                  {
+                    "id": "rp540000-00",
+                    "label": "Rp540.000,00"
+                  },
+                  {
+                    "id": "rp624000-00",
+                    "label": "Rp624.000,00"
+                  }
+                ],
+                "kunci": "rp623000-00",
+                "petunjuk": "Jumlahkan per jenis uang.",
+                "alasan": "500.000 + 80.000 + 30.000 + 5.000 + 8.000 = 623.000."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Jam Rp345.600,00 dibayar 2 x Rp100.000, 2 x Rp50.000, 2 x Rp20.000, dan Rp5.000. Kurang berapa?",
+                "pilihan": [
+                  {
+                    "id": "rp600-00",
+                    "label": "Rp600,00"
+                  },
+                  {
+                    "id": "rp5600-00",
+                    "label": "Rp5.600,00"
+                  },
+                  {
+                    "id": "rp45600-00",
+                    "label": "Rp45.600,00"
+                  }
+                ],
+                "kunci": "rp600-00",
+                "petunjuk": "Jumlahkan dulu: 345.000.",
+                "alasan": "345.600 − 345.000 = 600, bisa dibayar keping Rp500 dan Rp100."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Soal cerita",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Seragam Rp450.000,00. Ibu punya 4 lembar Rp100.000, 4 lembar Rp10.000, dan 3 lembar Rp1.000. Berapa kurangnya?",
+                "pilihan": [
+                  {
+                    "id": "rp17000-00",
+                    "label": "Rp17.000,00"
+                  },
+                  {
+                    "id": "rp7000-00",
+                    "label": "Rp7.000,00"
+                  },
+                  {
+                    "id": "rp43000-00",
+                    "label": "Rp43.000,00"
+                  }
+                ],
+                "kunci": "rp7000-00",
+                "petunjuk": "Hitung uang Ibu dulu: 443.000.",
+                "alasan": "450.000 − 443.000 = 7.000."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Nisa punya Rp250.000,00 dan menerima kembalian Rp15.400,00. Berapa harga bukunya?",
+                "pilihan": [
+                  {
+                    "id": "rp265400-00",
+                    "label": "Rp265.400,00"
+                  },
+                  {
+                    "id": "rp234600-00",
+                    "label": "Rp234.600,00"
+                  },
+                  {
+                    "id": "rp235400-00",
+                    "label": "Rp235.400,00"
+                  }
+                ],
+                "kunci": "rp234600-00",
+                "petunjuk": "Uang dikurangi kembalian.",
+                "alasan": "250.000 − 15.400 = 234.600."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Kelompok Yohana mengumpulkan Rp345.600,00, kelompok Komang Rp354.500,00. Dana mana yang lebih banyak?",
+                "pilihan": [
+                  {
+                    "id": "rp345600-00",
+                    "label": "Rp345.600,00"
+                  },
+                  {
+                    "id": "rp354500-00",
+                    "label": "Rp354.500,00"
+                  }
+                ],
+                "kunci": "rp354500-00",
+                "petunjuk": "Bandingkan puluh ribuannya: 4 dan 5.",
+                "alasan": "354.500 lebih dari 345.600, jadi dana kelompok Komang lebih banyak."
+              },
+              {
+                "id": "p3-d4",
+                "jenis": "pilihan",
+                "tanya": "Benarkah: sembilan ratus ribu dua puluh lima lebih kecil daripada sembilan ratus ribu lima puluh dua?",
+                "pilihan": [
+                  {
+                    "id": "benar",
+                    "label": "Benar"
+                  },
+                  {
+                    "id": "tidak-benar",
+                    "label": "Tidak benar"
+                  }
+                ],
+                "kunci": "benar",
+                "petunjuk": "Bandingkan 900.025 dan 900.052.",
+                "alasan": "Puluhan 2 kurang dari 5, jadi 900.025 < 900.052."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Pisahkan tiga angka dengan titik untuk membaca bilangan besar.",
+    "Nilai tempat dari kanan: satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan.",
+    "Bandingkan bilangan mulai dari nilai tempat paling kiri; pakai tanda >, <, =.",
+    "Komposisi menyusun bilangan dari bagian-bagiannya; dekomposisi menguraikannya.",
+    "Nilai tempat yang kosong ditulis 0, misalnya 203.035."
+  ]
+}

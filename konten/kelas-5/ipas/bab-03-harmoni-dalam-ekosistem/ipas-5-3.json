@@ -1,0 +1,1212 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-5-3",
+    "kelas": 5,
+    "mapel": "ipas",
+    "nomor": 3,
+    "judul": "Harmoni dalam Ekosistem",
+    "konsep": "komponen biotik dan abiotik, individu-populasi-komunitas-ekosistem, habitat, peran komponen abiotik, rantai makanan (produsen, konsumen tingkat 1-2, konsumen puncak, dekomposer), herbivora-karnivora-omnivora, jaring-jaring makanan, keseimbangan ekosistem, ketidakseimbangan karena bencana alam dan perilaku manusia, perilaku menjaga ekosistem",
+    "tujuan": [
+      "Peserta didik dapat menganalisis hubungan antarkomponen dalam ekosistem.",
+      "Peserta didik dapat mengevaluasi dampak aktivitas manusia terhadap keseimbangan ekosistem."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas V Edisi Revisi (2024) hlm. 19-20, 83-106; Buku Siswa IPAS SD/MI Kelas V Edisi Revisi (2024) hlm. 47-68.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 3.1 hlm. 90 (TP 5.4 dan 5.5). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "ekosistem",
+      "arti": "Sistem tempat makhluk hidup berinteraksi dengan benda tak hidup di sekitarnya."
+    },
+    {
+      "kata": "biotik",
+      "arti": "Komponen ekosistem berupa makhluk hidup."
+    },
+    {
+      "kata": "abiotik",
+      "arti": "Komponen ekosistem berupa benda alam tak hidup."
+    },
+    {
+      "kata": "populasi",
+      "arti": "Kelompok makhluk hidup sejenis yang tinggal bersama."
+    },
+    {
+      "kata": "rantai makanan",
+      "arti": "Urutan makan dan dimakan antarmakhluk hidup."
+    },
+    {
+      "kata": "produsen",
+      "arti": "Makhluk hidup yang membuat makanannya sendiri, yaitu tumbuhan."
+    },
+    {
+      "kata": "konsumen",
+      "arti": "Makhluk hidup yang memakan makhluk hidup lain."
+    },
+    {
+      "kata": "dekomposer",
+      "arti": "Pengurai sisa makhluk hidup, seperti bakteri dan jamur."
+    },
+    {
+      "kata": "keseimbangan",
+      "arti": "Keadaan saat jumlah tiap komponen ekosistem terjaga."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "panah-ke-dimakan",
+      "anggapan": "Anak panah rantai makanan menunjuk ke makhluk yang dimakan.",
+      "pelurusan": "Anak panah menunjuk ke pemakannya, searah perpindahan energi: rumput ke kelinci ke elang."
+    },
+    {
+      "id": "abiotik-tak-penting",
+      "anggapan": "Benda tak hidup seperti batu dan tanah tidak berpengaruh pada makhluk hidup.",
+      "pelurusan": "Tanah, air, udara, dan matahari dibutuhkan makhluk hidup untuk tinggal, bernapas, dan tumbuh."
+    },
+    {
+      "id": "rantai-berhenti",
+      "anggapan": "Rantai makanan berhenti di konsumen puncak.",
+      "pelurusan": "Saat mati, konsumen puncak diuraikan dekomposer menjadi humus untuk tumbuhan, sehingga menjadi siklus."
+    },
+    {
+      "id": "hilang-satu-tak-apa",
+      "anggapan": "Bila satu jenis hewan hilang, ekosistem tetap baik saja.",
+      "pelurusan": "Hewan pemakannya kekurangan makanan dan terjadi persaingan, sehingga ekosistem tidak seimbang."
+    }
+  ],
+  "materi": [
+    {
+      "id": "biotik-abiotik",
+      "judul": "Komponen biotik dan abiotik",
+      "penjelasan": [
+        "Semua makhluk hidup berbagi tempat dengan makhluk hidup lain dan benda tak hidup.",
+        "Makhluk hidup disebut komponen biotik.",
+        "Contohnya manusia, sapi, ikan, rumput, bunga, dan jamur.",
+        "Benda alam tak hidup disebut komponen abiotik.",
+        "Contohnya matahari, air, udara, batu, tanah, dan mineral.",
+        "Di halaman sekolah pun ada komponen biotik dan abiotik."
+      ],
+      "contoh": [
+        "Di sepetak tanah seluas meja ada sekawanan semut dan lebih dari dua puluh batu.",
+        "Di terarium ada daun, kepik, tanah, pasir, dan air."
+      ],
+      "ideInteraksi": "Anak mengetuk benda di gambar taman sekolah dan memilahnya ke kotak biotik atau abiotik. Benda yang kecil atau bersembunyi, seperti semut, ikut dicari.",
+      "gambar": [
+        "Sudut taman sekolah dengan semut, kupu-kupu, rumput, batu, tanah, dan sinar matahari."
+      ]
+    },
+    {
+      "id": "tingkatan-ekosistem",
+      "judul": "Individu, populasi, komunitas, ekosistem",
+      "penjelasan": [
+        "Satu makhluk hidup disebut individu.",
+        "Makhluk hidup sejenis yang tinggal berkelompok disebut populasi.",
+        "Lingkungan tempat tinggal makhluk hidup disebut habitat.",
+        "Beragam populasi yang hidup berdampingan di satu habitat disebut komunitas.",
+        "Komunitas selalu berinteraksi dengan komponen abiotik.",
+        "Sistem tempat biotik dan abiotik saling berinteraksi disebut ekosistem."
+      ],
+      "contoh": [
+        "Di ekosistem danau ada bangau, buaya, ikan, rumput, dan pohon.",
+        "Komponen abiotiknya air, udara, matahari, lumpur, dan batu."
+      ],
+      "ideInteraksi": "Kamera di layar mundur pelan: dari seekor ikan (individu), sekumpulan ikan (populasi), ikan bersama bangau dan rumput (komunitas), sampai seluruh danau dengan air dan matahari (ekosistem).",
+      "gambar": [
+        "Ekosistem danau: bangau, buaya, ikan, rumput, pohon, air, matahari, dan batu."
+      ]
+    },
+    {
+      "id": "peran-abiotik",
+      "judul": "Semua komponen saling terhubung",
+      "penjelasan": [
+        "Komponen biotik dan abiotik saling memengaruhi.",
+        "Makhluk hidup butuh tanah untuk tempat tinggal dan udara untuk bernapas.",
+        "Fotosintesis tumbuhan butuh matahari, air, udara, tanah, dan mineral.",
+        "Matahari memberi cahaya dan panas sehingga bumi hangat.",
+        "Air yang kaya oksigen dan tanah subur membuat tanaman berbuah lebat.",
+        "Kotoran cacing tanah menyuburkan tanah.",
+        "Bila satu komponen hilang atau rusak, komponen lain ikut terdampak."
+      ],
+      "contoh": [
+        "Andaikan air sungai tercemar sampah, ikan mati, burung pemakan ikan kekurangan makanan.",
+        "Tanaman ikut menjaga kualitas air dan struktur tanah."
+      ],
+      "ideInteraksi": "Permainan \"andaikan\": anak menghapus satu komponen (air, pohon, matahari) dari gambar ekosistem, lalu melihat komponen lain yang meredup karena terdampak.",
+      "gambar": [
+        "Tiga ekosistem berdampingan: gurun, danau, padang rumput."
+      ]
+    },
+    {
+      "id": "rantai-makanan",
+      "judul": "Rantai makanan",
+      "penjelasan": [
+        "Makan dan dimakan adalah interaksi antarmakhluk hidup.",
+        "Saat makan, energi berpindah dari makhluk yang dimakan ke pemakannya.",
+        "Urutan makan dan dimakan disebut rantai makanan.",
+        "Tumbuhan membuat makanan sendiri dengan fotosintesis, maka disebut produsen.",
+        "Hewan pemakan produsen disebut konsumen tingkat 1.",
+        "Hewan pemakan konsumen tingkat 1 disebut konsumen tingkat 2.",
+        "Anak panah menunjuk ke arah pemakannya."
+      ],
+      "contoh": [
+        "Rumput dimakan kelinci, kelinci dimakan elang.",
+        "Sawi dimakan belalang, belalang dimakan katak, katak dimakan elang."
+      ],
+      "ideInteraksi": "Anak menyusun kartu rumput, kelinci, dan elang dari kiri ke kanan, lalu menarik anak panah. Energi berupa cahaya kecil mengalir mengikuti panah.",
+      "gambar": [
+        "Rantai rumput, kelinci, elang dengan anak panah dan matahari di atas rumput."
+      ]
+    },
+    {
+      "id": "konsumen-dekomposer",
+      "judul": "Jenis konsumen dan dekomposer",
+      "penjelasan": [
+        "Hewan pemakan tumbuhan disebut herbivora.",
+        "Hewan pemakan daging disebut karnivora.",
+        "Hewan pemakan segala disebut omnivora.",
+        "Konsumen di ujung rantai disebut konsumen puncak dan biasanya tidak dimakan hewan lain.",
+        "Bangkai makhluk hidup diuraikan oleh dekomposer, seperti bakteri dan jamur.",
+        "Hasil penguraian bercampur tanah menjadi humus yang menyuburkan tumbuhan.",
+        "Karena ada dekomposer, makan dan dimakan menjadi siklus yang terus berputar."
+      ],
+      "contoh": [
+        "Jamur di batang kayu lapuk adalah dekomposer.",
+        "Di laut, fitoplankton yang sangat kecil menjadi produsen utama."
+      ],
+      "ideInteraksi": "Anak menyeret hewan ke tiga piring: tumbuhan, daging, atau keduanya. Lalu anak menekan tombol waktu dan melihat jamur menguraikan daun busuk menjadi humus.",
+      "gambar": [
+        "Jamur tumbuh di batang lapuk; daun busuk berubah menjadi tanah gembur."
+      ]
+    },
+    {
+      "id": "jaring-jaring-makanan",
+      "judul": "Jaring-jaring makanan",
+      "penjelasan": [
+        "Di satu ekosistem biasanya ada banyak rantai makanan.",
+        "Satu hewan bisa memakan beberapa jenis makanan.",
+        "Satu makhluk hidup juga bisa dimakan beberapa hewan.",
+        "Kumpulan rantai makanan yang saling berkaitan disebut jaring-jaring makanan.",
+        "Di jaring-jaring makanan, satu konsumen bisa punya peran berbeda.",
+        "Ada juga rantai makanan yang pendek."
+      ],
+      "contoh": [
+        "Bunga didatangi kupu-kupu dan semut; laba-laba memakan kupu-kupu dan semut.",
+        "Gajah memakan pohon akasia dan tidak punya predator alami."
+      ],
+      "ideInteraksi": "Anak menarik garis dari bunga ke kupu-kupu dan semut, lalu ke laba-laba dan kumbang. Jaring yang lengkap menyala, dan anak bisa mengetuk satu hewan untuk melihat semua jalurnya.",
+      "gambar": [
+        "Jaring-jaring makanan: bunga, kupu-kupu, semut, laba-laba, kumbang."
+      ]
+    },
+    {
+      "id": "keseimbangan-ekosistem",
+      "judul": "Keseimbangan ekosistem",
+      "penjelasan": [
+        "Ekosistem harmonis bila jumlah tiap komponen terjaga.",
+        "Jaring-jaring makanan membuat pertumbuhan makhluk hidup tetap terkendali.",
+        "Bila satu sumber makanan hilang, hewan pemakannya bersaing berebut makanan.",
+        "Populasi hewan itu lalu menurun.",
+        "Pemangsanya pun ikut kekurangan makanan.",
+        "Ekosistem menjadi tidak seimbang."
+      ],
+      "contoh": [
+        "Bila kupu-kupu banyak ditangkap, laba-laba sulit mencari makanan.",
+        "Harimau masuk permukiman karena hewan buruannya berkurang dan hutannya dibuka."
+      ],
+      "ideInteraksi": "Anak menggeser penggeser jumlah kupu-kupu di jaring-jaring makanan. Bila kupu-kupu berkurang, laba-laba ikut berkurang; bila katak datang, persaingan baru muncul.",
+      "gambar": [
+        "Jaring-jaring makanan dengan bunga, kupu-kupu, semut, laba-laba, katak, dan burung."
+      ]
+    },
+    {
+      "id": "manusia-dan-ekosistem",
+      "judul": "Manusia menjaga atau merusak",
+      "penjelasan": [
+        "Ketidakseimbangan ekosistem bisa karena bencana alam atau perilaku manusia.",
+        "Gunung meletus merusak ekosistem, tetapi lama-lama menyuburkan tanah.",
+        "Asap kendaraan bermotor yang makin banyak membuat udara buruk.",
+        "Pupuk kimia berlebihan menurunkan kualitas tanah.",
+        "Menebang hutan untuk kebun sawit merusak habitat beruang madu.",
+        "Plastik butuh ratusan sampai ribuan tahun untuk terurai.",
+        "Hewan laut bisa memakan atau terjebak plastik, lalu mati.",
+        "Kita bisa menjaga ekosistem dengan memilah sampah dan membawa wadah sendiri."
+      ],
+      "contoh": [
+        "Beruang madu masuk permukiman karena makanan di habitatnya makin sedikit.",
+        "Membakar sampah membuat asap yang mengganggu pernapasan."
+      ],
+      "ideInteraksi": "Anak memilah kartu perilaku ke dua kotak: \"menjaga ekosistem\" dan \"merusak ekosistem\". Setiap kartu \"menjaga\" membuat gambar laut atau hutan menjadi lebih hijau dan ramai.",
+      "gambar": [
+        "Dua sisi: laut penuh sampah plastik dengan penyu terjerat, dan laut bersih dengan ikan beragam."
+      ]
+    }
+  ],
+  "ideGame": "Oh, Tidak!: anak membangun jaring-jaring makanan di layar, lalu Kak Tata membacakan kejadian (kebakaran hutan, sampah plastik, penebangan). Komponen yang terancam berjongkok dan yang hilang keluar; anak memilih tindakan untuk memulihkannya (dari permainan peran BS hlm. 58-59).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat terarium kecil dari toples bening, lalu mencatat interaksi yang terjadi selama seminggu.",
+      "belum-konsisten": "Amati halaman rumah bersama. Minta anak menunjuk tiga komponen biotik, tiga abiotik, dan satu rantai makanan.",
+      "perlu-didampingi": "Pakai gambar atau benda nyata: daun, ulat, ayam. Susun bersama rantai makanan sederhana dan bahas arah panahnya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: komponen ekosistem dan hubungannya (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Biotik atau abiotik",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk komponen abiotik?",
+                "pilihan": [
+                  {
+                    "id": "jamur",
+                    "label": "Jamur"
+                  },
+                  {
+                    "id": "rumput",
+                    "label": "Rumput"
+                  },
+                  {
+                    "id": "semut",
+                    "label": "Semut"
+                  },
+                  {
+                    "id": "batu",
+                    "label": "Batu"
+                  }
+                ],
+                "kunci": "batu",
+                "petunjuk": "Abiotik adalah benda alam yang tidak hidup.",
+                "alasan": "Batu adalah benda tak hidup, sedangkan jamur, rumput, dan semut adalah makhluk hidup."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk komponen biotik?",
+                "pilihan": [
+                  {
+                    "id": "udara",
+                    "label": "Udara"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  },
+                  {
+                    "id": "mineral",
+                    "label": "Mineral"
+                  },
+                  {
+                    "id": "jamur",
+                    "label": "Jamur"
+                  }
+                ],
+                "kunci": "jamur",
+                "petunjuk": "Biotik adalah makhluk hidup.",
+                "alasan": "Jamur adalah makhluk hidup, sedangkan udara, air, dan mineral tidak hidup."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Di ekosistem danau, mana yang termasuk komponen abiotik?",
+                "pilihan": [
+                  {
+                    "id": "bangau",
+                    "label": "Bangau"
+                  },
+                  {
+                    "id": "lumpur",
+                    "label": "Lumpur"
+                  },
+                  {
+                    "id": "buaya",
+                    "label": "Buaya"
+                  },
+                  {
+                    "id": "ikan",
+                    "label": "Ikan"
+                  }
+                ],
+                "kunci": "lumpur",
+                "petunjuk": "Cari benda yang tidak tumbuh dan tidak bernapas.",
+                "alasan": "Lumpur adalah komponen abiotik; bangau, buaya, dan ikan adalah komponen biotik."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Individu sampai ekosistem",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan istilah dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Individu",
+                    "kanan": "seekor bangau"
+                  },
+                  {
+                    "kiri": "Populasi",
+                    "kanan": "sekawanan semut"
+                  },
+                  {
+                    "kiri": "Komunitas",
+                    "kanan": "ikan, bangau, dan rumput di danau"
+                  },
+                  {
+                    "kiri": "Ekosistem",
+                    "kanan": "danau beserta air, lumpur, dan makhluk hidupnya"
+                  }
+                ],
+                "petunjuk": "Mulai dari yang paling kecil: satu makhluk, sekelompok sejenis, beragam jenis, lalu semuanya dengan benda tak hidup.",
+                "alasan": "Individu satu makhluk, populasi kelompok sejenis, komunitas beragam populasi, ekosistem komunitas bersama komponen abiotik."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan istilah dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Habitat",
+                    "kanan": "lingkungan tempat tinggal makhluk hidup"
+                  },
+                  {
+                    "kiri": "Populasi",
+                    "kanan": "makhluk hidup sejenis yang hidup berkelompok"
+                  },
+                  {
+                    "kiri": "Komunitas",
+                    "kanan": "beragam populasi di satu habitat"
+                  },
+                  {
+                    "kiri": "Individu",
+                    "kanan": "satu makhluk hidup"
+                  }
+                ],
+                "petunjuk": "Perhatikan kata \"sejenis\" dan \"beragam\".",
+                "alasan": "Habitat adalah tempat tinggal; populasi kelompok sejenis; komunitas beragam populasi; individu satu makhluk."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Komponen saling terhubung",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Andaikan air sungai tercemar sampah. Apa yang mungkin terjadi?",
+                "pilihan": [
+                  {
+                    "id": "ikan-mati-dan-burung-pemakan-ikan-kekura",
+                    "label": "Ikan mati dan burung pemakan ikan kekurangan makanan"
+                  },
+                  {
+                    "id": "ikan-bertambah-banyak",
+                    "label": "Ikan bertambah banyak"
+                  },
+                  {
+                    "id": "tidak-ada-yang-terdampak",
+                    "label": "Tidak ada yang terdampak"
+                  },
+                  {
+                    "id": "air-menjadi-lebih-jernih",
+                    "label": "Air menjadi lebih jernih"
+                  }
+                ],
+                "kunci": "ikan-mati-dan-burung-pemakan-ikan-kekura",
+                "petunjuk": "Mulai dari makhluk hidup yang pertama kali terdampak.",
+                "alasan": "Air tercemar merugikan ikan, lalu hewan pemakan ikan juga terdampak."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Komponen abiotik apa saja yang dibutuhkan tumbuhan untuk fotosintesis?",
+                "pilihan": [
+                  {
+                    "id": "hanya-batu-dan-pasir",
+                    "label": "Hanya batu dan pasir"
+                  },
+                  {
+                    "id": "hanya-bulan-dan-bintang",
+                    "label": "Hanya bulan dan bintang"
+                  },
+                  {
+                    "id": "matahari-air-udara-tanah-mineral",
+                    "label": "Matahari, air, udara, tanah, mineral"
+                  },
+                  {
+                    "id": "plastik-dan-kaca",
+                    "label": "Plastik dan kaca"
+                  }
+                ],
+                "kunci": "matahari-air-udara-tanah-mineral",
+                "petunjuk": "Ingat pelajaran fotosintesis di kelas IV.",
+                "alasan": "Fotosintesis bergantung pada matahari, air, oksigen (udara), tanah, dan mineral."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cacing tanah membantu ekosistem?",
+                "pilihan": [
+                  {
+                    "id": "memakan-semua-tanaman",
+                    "label": "Memakan semua tanaman"
+                  },
+                  {
+                    "id": "kotorannya-menyuburkan-tanah",
+                    "label": "Kotorannya menyuburkan tanah"
+                  },
+                  {
+                    "id": "membuat-air-menjadi-asin",
+                    "label": "Membuat air menjadi asin"
+                  },
+                  {
+                    "id": "menghalangi-sinar-matahari",
+                    "label": "Menghalangi sinar matahari"
+                  }
+                ],
+                "kunci": "kotorannya-menyuburkan-tanah",
+                "petunjuk": "Cacing memakan sisa tumbuhan, lalu kotorannya kaya nutrisi.",
+                "alasan": "Kotoran cacing tanah mengandung nutrisi tinggi yang menyuburkan tanah."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Ekosistem dengan komponen khas",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Stalaktit hanya ditemukan di ekosistem ...",
+                "pilihan": [
+                  {
+                    "id": "gua",
+                    "label": "Gua"
+                  },
+                  {
+                    "id": "laut",
+                    "label": "Laut"
+                  },
+                  {
+                    "id": "danau",
+                    "label": "Danau"
+                  },
+                  {
+                    "id": "padang-rumput",
+                    "label": "Padang rumput"
+                  }
+                ],
+                "kunci": "gua",
+                "petunjuk": "Stalaktit menggantung di langit-langit tempat yang gelap.",
+                "alasan": "Stalaktit adalah komponen abiotik khas ekosistem gua."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Terumbu karang, bintang laut, dan teripang ditemukan di ekosistem ...",
+                "pilihan": [
+                  {
+                    "id": "gurun",
+                    "label": "Gurun"
+                  },
+                  {
+                    "id": "laut",
+                    "label": "Laut"
+                  },
+                  {
+                    "id": "tundra",
+                    "label": "Tundra"
+                  },
+                  {
+                    "id": "gua",
+                    "label": "Gua"
+                  }
+                ],
+                "kunci": "laut",
+                "petunjuk": "Semuanya hidup di air asin.",
+                "alasan": "Terumbu karang, kerang, bintang laut, dan teripang adalah komponen khas ekosistem laut."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: rantai makanan, peran komponen biotik, dan jaring-jaring makanan (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Peran dalam rantai makanan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Rumput dimakan kelinci, kelinci dimakan elang. Apa peran rumput?",
+                "pilihan": [
+                  {
+                    "id": "konsumen-tingkat-1",
+                    "label": "Konsumen tingkat 1"
+                  },
+                  {
+                    "id": "konsumen-tingkat-2",
+                    "label": "Konsumen tingkat 2"
+                  },
+                  {
+                    "id": "produsen",
+                    "label": "Produsen"
+                  },
+                  {
+                    "id": "dekomposer",
+                    "label": "Dekomposer"
+                  }
+                ],
+                "kunci": "produsen",
+                "petunjuk": "Siapa yang membuat makanannya sendiri?",
+                "alasan": "Rumput membuat makanan sendiri dengan fotosintesis, jadi berperan sebagai produsen."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Rumput dimakan kelinci, kelinci dimakan elang. Apa peran kelinci?",
+                "pilihan": [
+                  {
+                    "id": "produsen",
+                    "label": "Produsen"
+                  },
+                  {
+                    "id": "konsumen-tingkat-2",
+                    "label": "Konsumen tingkat 2"
+                  },
+                  {
+                    "id": "dekomposer",
+                    "label": "Dekomposer"
+                  },
+                  {
+                    "id": "konsumen-tingkat-1",
+                    "label": "Konsumen tingkat 1"
+                  }
+                ],
+                "kunci": "konsumen-tingkat-1",
+                "petunjuk": "Kelinci memakan produsen.",
+                "alasan": "Hewan yang memakan produsen disebut konsumen tingkat 1."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Sawi dimakan belalang, belalang dimakan katak. Apa peran katak?",
+                "pilihan": [
+                  {
+                    "id": "konsumen-tingkat-1",
+                    "label": "Konsumen tingkat 1"
+                  },
+                  {
+                    "id": "konsumen-tingkat-2",
+                    "label": "Konsumen tingkat 2"
+                  },
+                  {
+                    "id": "produsen",
+                    "label": "Produsen"
+                  },
+                  {
+                    "id": "dekomposer",
+                    "label": "Dekomposer"
+                  }
+                ],
+                "kunci": "konsumen-tingkat-2",
+                "petunjuk": "Katak memakan konsumen tingkat 1.",
+                "alasan": "Hewan yang memakan konsumen tingkat 1 disebut konsumen tingkat 2."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menyusun rantai makanan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan rantai makanan di sawah ini.",
+                "butir": [
+                  "Sawi",
+                  "Belalang",
+                  "Katak",
+                  "Elang"
+                ],
+                "petunjuk": "Mulai dari produsen, lalu siapa memakan siapa.",
+                "alasan": "Sawi dimakan belalang, belalang dimakan katak, katak dimakan elang."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan rantai makanan di laut ini.",
+                "butir": [
+                  "Fitoplankton",
+                  "Zooplankton",
+                  "Ikan kecil",
+                  "Burung pelikan"
+                ],
+                "petunjuk": "Produsen di laut berukuran sangat kecil dan hidup di permukaan air.",
+                "alasan": "Fitoplankton adalah produsen, lalu dimakan zooplankton, ikan kecil, dan burung pelikan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Herbivora, karnivora, omnivora",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis hewan dengan makanannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Herbivora",
+                    "kanan": "tumbuhan"
+                  },
+                  {
+                    "kiri": "Karnivora",
+                    "kanan": "daging"
+                  },
+                  {
+                    "kiri": "Omnivora",
+                    "kanan": "tumbuhan dan daging"
+                  }
+                ],
+                "petunjuk": "Herba berarti tumbuhan, karni berarti daging, omni berarti semua.",
+                "alasan": "Herbivora pemakan tumbuhan, karnivora pemakan daging, omnivora pemakan segala."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan makhluk hidup dengan perannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Rumput",
+                    "kanan": "produsen"
+                  },
+                  {
+                    "kiri": "Kelinci",
+                    "kanan": "herbivora"
+                  },
+                  {
+                    "kiri": "Elang",
+                    "kanan": "karnivora pemangsa"
+                  },
+                  {
+                    "kiri": "Jamur",
+                    "kanan": "dekomposer"
+                  }
+                ],
+                "petunjuk": "Ingat siapa membuat makanan, siapa makan tumbuhan, siapa makan daging, dan siapa mengurai.",
+                "alasan": "Rumput berfotosintesis, kelinci makan tumbuhan, elang memangsa kelinci, jamur mengurai sisa makhluk hidup."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Dekomposer dan jaring-jaring",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Makhluk hidup yang menguraikan bangkai dan daun busuk disebut ...",
+                "pilihan": [
+                  {
+                    "id": "produsen",
+                    "label": "Produsen"
+                  },
+                  {
+                    "id": "dekomposer",
+                    "label": "Dekomposer"
+                  },
+                  {
+                    "id": "konsumen-puncak",
+                    "label": "Konsumen puncak"
+                  },
+                  {
+                    "id": "herbivora",
+                    "label": "Herbivora"
+                  }
+                ],
+                "kunci": "dekomposer",
+                "petunjuk": "Contohnya bakteri dan jamur.",
+                "alasan": "Dekomposer menguraikan sisa makhluk hidup menjadi humus."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa dekomposer membuat rantai makanan menjadi siklus?",
+                "pilihan": [
+                  {
+                    "id": "dekomposer-memakan-elang",
+                    "label": "Dekomposer memakan elang"
+                  },
+                  {
+                    "id": "hasil-uraiannya-menjadi-humus-untuk-tumb",
+                    "label": "Hasil uraiannya menjadi humus untuk tumbuhan"
+                  },
+                  {
+                    "id": "dekomposer-membuat-sinar-matahari",
+                    "label": "Dekomposer membuat sinar matahari"
+                  },
+                  {
+                    "id": "dekomposer-tidak-pernah-mati",
+                    "label": "Dekomposer tidak pernah mati"
+                  }
+                ],
+                "kunci": "hasil-uraiannya-menjadi-humus-untuk-tumb",
+                "petunjuk": "Ke mana hasil penguraian pergi?",
+                "alasan": "Humus dari dekomposer dipakai tumbuhan untuk tumbuh, sehingga rantai kembali ke produsen."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Kumpulan rantai makanan yang saling berkaitan disebut ...",
+                "pilihan": [
+                  {
+                    "id": "piramida-makanan",
+                    "label": "Piramida makanan"
+                  },
+                  {
+                    "id": "habitat",
+                    "label": "Habitat"
+                  },
+                  {
+                    "id": "jaring-jaring-makanan",
+                    "label": "Jaring-jaring makanan"
+                  },
+                  {
+                    "id": "populasi",
+                    "label": "Populasi"
+                  }
+                ],
+                "kunci": "jaring-jaring-makanan",
+                "petunjuk": "Bentuknya seperti jaring laba-laba.",
+                "alasan": "Rantai makanan yang saling berkaitan dalam satu ekosistem disebut jaring-jaring makanan."
+              }
+            ]
+          },
+          {
+            "id": "p2-e",
+            "ringkas": "Teka-teki jaring makanan",
+            "varian": [
+              {
+                "id": "p2-e1",
+                "jenis": "pilihan",
+                "tanya": "C adalah produsen. A dan E memakan C. D memakan A dan C. B memakan E. Hewan D termasuk jenis apa?",
+                "pilihan": [
+                  {
+                    "id": "herbivora",
+                    "label": "Herbivora"
+                  },
+                  {
+                    "id": "omnivora",
+                    "label": "Omnivora"
+                  },
+                  {
+                    "id": "karnivora",
+                    "label": "Karnivora"
+                  },
+                  {
+                    "id": "produsen",
+                    "label": "Produsen"
+                  }
+                ],
+                "kunci": "omnivora",
+                "petunjuk": "D memakan hewan A dan juga tumbuhan C.",
+                "alasan": "D memakan hewan dan tumbuhan, jadi D adalah omnivora."
+              },
+              {
+                "id": "p2-e2",
+                "jenis": "pilihan",
+                "tanya": "C adalah produsen. A dan E memakan C. D memakan A dan C. B memakan E. Hewan B termasuk jenis apa?",
+                "pilihan": [
+                  {
+                    "id": "herbivora",
+                    "label": "Herbivora"
+                  },
+                  {
+                    "id": "karnivora",
+                    "label": "Karnivora"
+                  },
+                  {
+                    "id": "omnivora",
+                    "label": "Omnivora"
+                  },
+                  {
+                    "id": "produsen",
+                    "label": "Produsen"
+                  }
+                ],
+                "kunci": "karnivora",
+                "petunjuk": "B hanya memakan hewan E.",
+                "alasan": "B hanya memakan hewan, jadi B adalah karnivora."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: keseimbangan ekosistem dan dampak perilaku manusia (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bila satu komponen berkurang",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kupu-kupu banyak ditangkap orang. Apa akibatnya bagi laba-laba?",
+                "pilihan": [
+                  {
+                    "id": "laba-laba-bertambah-banyak",
+                    "label": "Laba-laba bertambah banyak"
+                  },
+                  {
+                    "id": "laba-laba-berubah-jadi-produsen",
+                    "label": "Laba-laba berubah jadi produsen"
+                  },
+                  {
+                    "id": "tidak-ada-akibatnya",
+                    "label": "Tidak ada akibatnya"
+                  },
+                  {
+                    "id": "laba-laba-sulit-mencari-makanan",
+                    "label": "Laba-laba sulit mencari makanan"
+                  }
+                ],
+                "kunci": "laba-laba-sulit-mencari-makanan",
+                "petunjuk": "Kupu-kupu adalah makanan laba-laba.",
+                "alasan": "Bila kupu-kupu berkurang, laba-laba sulit mencari makanan dan populasinya menurun."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Dalam teka-teki jaring makanan, populasi D menurun. Apa yang mungkin terjadi?",
+                "pilihan": [
+                  {
+                    "id": "populasi-a-meningkat-dan-c-menurun",
+                    "label": "Populasi A meningkat dan C menurun"
+                  },
+                  {
+                    "id": "populasi-c-meningkat-tajam",
+                    "label": "Populasi C meningkat tajam"
+                  },
+                  {
+                    "id": "semua-hewan-ikut-punah-seketika",
+                    "label": "Semua hewan ikut punah seketika"
+                  },
+                  {
+                    "id": "tidak-ada-yang-berubah",
+                    "label": "Tidak ada yang berubah"
+                  }
+                ],
+                "kunci": "populasi-a-meningkat-dan-c-menurun",
+                "petunjuk": "D memakan A. Bila D sedikit, A jarang dimakan.",
+                "alasan": "A bertambah banyak lalu memakan lebih banyak C, sehingga C menurun dan persaingan A dan E makin ketat."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Lahan tempat bunga tumbuh berkurang. Apa yang terjadi pada kupu-kupu dan semut?",
+                "pilihan": [
+                  {
+                    "id": "bertambah-banyak",
+                    "label": "Bertambah banyak"
+                  },
+                  {
+                    "id": "pindah-ke-laut",
+                    "label": "Pindah ke laut"
+                  },
+                  {
+                    "id": "berubah-menjadi-bunga",
+                    "label": "Berubah menjadi bunga"
+                  },
+                  {
+                    "id": "bersaing-berebut-makanan",
+                    "label": "Bersaing berebut makanan"
+                  }
+                ],
+                "kunci": "bersaing-berebut-makanan",
+                "petunjuk": "Kupu-kupu dan semut sama-sama mencari makanan dari bunga.",
+                "alasan": "Sumber makanan berkurang sehingga terjadi persaingan dan populasi keduanya menurun."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Hewan masuk permukiman",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa harimau bisa masuk ke permukiman warga?",
+                "pilihan": [
+                  {
+                    "id": "harimau-ingin-berteman-dengan-manusia",
+                    "label": "Harimau ingin berteman dengan manusia"
+                  },
+                  {
+                    "id": "hewan-buruannya-berkurang-dan-hutannya-d",
+                    "label": "Hewan buruannya berkurang dan hutannya dibuka"
+                  },
+                  {
+                    "id": "hutan-menjadi-terlalu-lebat",
+                    "label": "Hutan menjadi terlalu lebat"
+                  },
+                  {
+                    "id": "harimau-adalah-herbivora",
+                    "label": "Harimau adalah herbivora"
+                  }
+                ],
+                "kunci": "hewan-buruannya-berkurang-dan-hutannya-d",
+                "petunjuk": "Pikirkan makanan dan tempat tinggal harimau.",
+                "alasan": "Hewan buruan menurun dan habitat rusak karena hutan dibuka manusia, sehingga harimau mencari makan ke permukiman."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa beruang madu masuk ke permukiman?",
+                "pilihan": [
+                  {
+                    "id": "beruang-madu-suka-keramaian",
+                    "label": "Beruang madu suka keramaian"
+                  },
+                  {
+                    "id": "madu-di-hutan-terlalu-banyak",
+                    "label": "Madu di hutan terlalu banyak"
+                  },
+                  {
+                    "id": "ada-salju-di-hutan",
+                    "label": "Ada salju di hutan"
+                  },
+                  {
+                    "id": "hutannya-ditebang-dan-diganti-kebun-sawi",
+                    "label": "Hutannya ditebang dan diganti kebun sawit"
+                  }
+                ],
+                "kunci": "hutannya-ditebang-dan-diganti-kebun-sawi",
+                "petunjuk": "Lihat Gambar 3.9 tentang habitat beruang madu.",
+                "alasan": "Habitat beruang madu rusak karena pohon ditebang dan diganti kelapa sawit, sehingga makanannya makin sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Penyebab ketidakseimbangan",
+            "varian": [
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa sampah plastik berbahaya bagi ekosistem?",
+                "pilihan": [
+                  {
+                    "id": "cepat-hancur-dalam-sehari",
+                    "label": "Cepat hancur dalam sehari"
+                  },
+                  {
+                    "id": "menjadi-makanan-bergizi-bagi-ikan",
+                    "label": "Menjadi makanan bergizi bagi ikan"
+                  },
+                  {
+                    "id": "menyuburkan-tanah",
+                    "label": "Menyuburkan tanah"
+                  },
+                  {
+                    "id": "butuh-ratusan-sampai-ribuan-tahun-untuk",
+                    "label": "Butuh ratusan sampai ribuan tahun untuk terurai"
+                  }
+                ],
+                "kunci": "butuh-ratusan-sampai-ribuan-tahun-untuk",
+                "petunjuk": "Bandingkan dengan sampah sayur yang diuraikan dekomposer.",
+                "alasan": "Plastik sangat lama terurai sehingga mencemari tanah dan laut."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Contoh bencana alam yang awalnya merusak tetapi lama-lama menyuburkan tanah adalah ...",
+                "pilihan": [
+                  {
+                    "id": "pencemaran-plastik",
+                    "label": "Pencemaran plastik"
+                  },
+                  {
+                    "id": "penebangan-hutan",
+                    "label": "Penebangan hutan"
+                  },
+                  {
+                    "id": "asap-kendaraan",
+                    "label": "Asap kendaraan"
+                  },
+                  {
+                    "id": "gunung-meletus",
+                    "label": "Gunung meletus"
+                  }
+                ],
+                "kunci": "gunung-meletus",
+                "petunjuk": "Pilih yang bukan perbuatan manusia.",
+                "alasan": "Abu gunung meletus merusak ekosistem, tetapi dalam waktu lama menyuburkan tanah di sekitarnya."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Perilaku dan dampaknya",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perilaku manusia dengan dampaknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kendaraan bermotor makin banyak",
+                    "kanan": "udara menjadi buruk"
+                  },
+                  {
+                    "kiri": "Pupuk kimia berlebihan",
+                    "kanan": "kualitas tanah menurun"
+                  },
+                  {
+                    "kiri": "Sampah plastik dibuang ke laut",
+                    "kanan": "hewan laut terjebak atau memakannya"
+                  },
+                  {
+                    "kiri": "Hutan ditebang untuk kebun",
+                    "kanan": "habitat hewan rusak"
+                  }
+                ],
+                "petunjuk": "Cari komponen apa yang dirusak tiap perilaku.",
+                "alasan": "Asap merusak udara, pupuk berlebih merusak tanah, plastik membahayakan hewan laut, penebangan merusak habitat."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kejadian dengan penyebab ketidakseimbangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gunung meletus",
+                    "kanan": "bencana alam"
+                  },
+                  {
+                    "kiri": "Membakar sampah",
+                    "kanan": "perilaku manusia yang mencemari udara"
+                  },
+                  {
+                    "kiri": "Kebakaran hutan karena kemarau panjang",
+                    "kanan": "bencana alam yang merusak hutan"
+                  },
+                  {
+                    "kiri": "Menangkap kupu-kupu berlebihan",
+                    "kanan": "perilaku manusia yang mengurangi populasi"
+                  }
+                ],
+                "petunjuk": "Tanyakan: kejadian ini karena alam atau karena perbuatan manusia?",
+                "alasan": "Ketidakseimbangan ekosistem bisa disebabkan bencana alam atau perilaku manusia."
+              }
+            ]
+          },
+          {
+            "id": "p3-e",
+            "ringkas": "Menjaga ekosistem",
+            "varian": [
+              {
+                "id": "p3-e1",
+                "jenis": "pilihan",
+                "tanya": "Banu melihat banyak jentik nyamuk di danau. Hewan apa yang bisa ditambah agar nyamuk berkurang?",
+                "pilihan": [
+                  {
+                    "id": "ikan",
+                    "label": "Ikan"
+                  },
+                  {
+                    "id": "kupu-kupu",
+                    "label": "Kupu-kupu"
+                  },
+                  {
+                    "id": "kelinci",
+                    "label": "Kelinci"
+                  },
+                  {
+                    "id": "semut",
+                    "label": "Semut"
+                  }
+                ],
+                "kunci": "ikan",
+                "petunjuk": "Cari hewan yang memakan jentik di air.",
+                "alasan": "Ikan dan kodok memakan jentik nyamuk, sehingga jumlah nyamuk berkurang lewat rantai makanan."
+              },
+              {
+                "id": "p3-e2",
+                "jenis": "pilihan",
+                "tanya": "Mana perilaku yang menjaga ekosistem taman kota?",
+                "pilihan": [
+                  {
+                    "id": "menangkap-burung-di-taman",
+                    "label": "Menangkap burung di taman"
+                  },
+                  {
+                    "id": "membakar-sampah-daun",
+                    "label": "Membakar sampah daun"
+                  },
+                  {
+                    "id": "membawa-wadah-makan-sendiri-saat-piknik",
+                    "label": "Membawa wadah makan sendiri saat piknik"
+                  },
+                  {
+                    "id": "membuang-plastik-ke-danau",
+                    "label": "Membuang plastik ke danau"
+                  }
+                ],
+                "kunci": "membawa-wadah-makan-sendiri-saat-piknik",
+                "petunjuk": "Pilih perilaku yang mengurangi sampah dan membiarkan hewan hidup bebas.",
+                "alasan": "Membawa wadah sendiri mengurangi sampah; hewan dibiarkan hidup bebas."
+              },
+              {
+                "id": "p3-e3",
+                "jenis": "pilihan",
+                "tanya": "Kenapa masyarakat kota membutuhkan taman kota?",
+                "pilihan": [
+                  {
+                    "id": "agar-kota-lebih-panas",
+                    "label": "Agar kota lebih panas"
+                  },
+                  {
+                    "id": "agar-air-hujan-tidak-meresap",
+                    "label": "Agar air hujan tidak meresap"
+                  },
+                  {
+                    "id": "pohonnya-menjadi-sumber-udara-bersih",
+                    "label": "Pohonnya menjadi sumber udara bersih"
+                  },
+                  {
+                    "id": "supaya-burung-pergi",
+                    "label": "Supaya burung pergi"
+                  }
+                ],
+                "kunci": "pohonnya-menjadi-sumber-udara-bersih",
+                "petunjuk": "Ingat peran pohon dan ruang hijau.",
+                "alasan": "Pohon di taman kota menjadi sumber udara bersih dan ruang hijau membantu menyerap air."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ekosistem terdiri atas komponen biotik (makhluk hidup) dan abiotik (benda tak hidup) yang saling berinteraksi.",
+    "Individu, populasi, dan komunitas hidup bersama di sebuah habitat.",
+    "Rantai makanan dimulai dari produsen, lalu konsumen, dan diuraikan dekomposer.",
+    "Kumpulan rantai makanan yang saling berkaitan membentuk jaring-jaring makanan.",
+    "Bencana alam dan perilaku manusia dapat merusak keseimbangan, dan kita bisa ikut menjaganya."
+  ]
+}
