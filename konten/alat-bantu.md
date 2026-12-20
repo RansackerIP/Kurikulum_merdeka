@@ -10,8 +10,9 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Kristen kelas 4
 
-Alat yang dipakai ulang dari mapel/kelas lain: `alat-kartu-ayat` (kristen-4-1). Bab yang memakainya tercatat di `rujukan.json` masing-masing.
+Alat yang dipakai ulang dari mapel/kelas lain: `alat-kartu-ayat` (kristen-4-1, kristen-4-2). Bab yang memakainya tercatat di `rujukan.json` masing-masing.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-susun-doa` | Susun doa | Pendidikan Agama Kristen kelas 4 | Kartu bagian doa (sapaan kepada Allah, ucapan syukur, permohonan, penutup dalam nama Tuhan Yesus) yang bisa diseret ke urutan yang tepat atau diganti kalimat tulisan anak. Hasil doa dibacakan Kak Tata dan disimpan di galeri. | kristen-4-1 | BS hlm. 6, 9; BG hlm. 43 |
+| `alat-garis-waktu-tumbuh` | Garis waktu tumbuh | Pendidikan Agama Kristen kelas 4 | Garis waktu bergambar: ibu mengandung, bayi, balita, anak sekolah. Tiap tahap punya slot kartu; anak menyeret kartu pemeliharaan Allah (orang tua merawat, sembuh dari sakit, bisa bersekolah) ke tahap yang cocok. | kristen-4-2 | BS hlm. 15; BG hlm. 52-53 |
