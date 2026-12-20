@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pendidikan-agama-hindu | 1 | Tokoh-Tokoh Dharma dalam Mahabharata | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-hindu/bab-01-tokoh-tokoh-dharma-dalam-mahabharata/ |
+| 2 | pendidikan-agama-hindu | 2 | Hyang Widhi Wasa sebagai Sumber Hidup | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-hindu/bab-02-hyang-widhi-wasa-sebagai-sumber-hidup/ |
