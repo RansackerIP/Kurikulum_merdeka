@@ -1,0 +1,20 @@
+# Matematika Kelas 2 — Indeks Bab
+
+Fase: A
+Buku Guru: Buku Panduan Guru Matematika untuk SD/MI Kelas II, Dara Retno Wulan & Rasfaniwaty, 2022 (`sumber/kelas-2/matematika/buku-guru.pdf`)
+Buku Siswa: Matematika untuk SD/MI Kelas II, Dara Retno Wulan & Rasfaniwaty, 2022 (`sumber/kelas-2/matematika/buku-siswa.pdf`)
+
+Urutan mengikuti buku. Kode bab = `mtk-2-<nomor>`. Halaman PDF: Buku Guru = hlm. cetak + 16, Buku Siswa = hlm. cetak + 12.
+
+| No | Bab | Folder | Prasyarat | Status |
+|----|-----|--------|-----------|--------|
+| 1 | Ayo Membilang sampai dengan 50 | `bab-01-ayo-membilang-sampai-dengan-50/` | mtk-1-5 | review-guru |
+| 2 | Penjumlahan dan Pengurangan | – | – | mentah |
+| 3 | Bentuk di Sekitar Kita | – | – | mentah |
+| 4 | Posisi Benda dan Pola di Sekitar Kita | – | – | mentah |
+| 5 | Pecahan | – | – | mentah |
+| 6 | Pengukuran | – | – | mentah |
+| 7 | Ayo Membilang sampai dengan 100 | – | – | mentah |
+| 8 | Berbagai Diagram | – | – | mentah |
+
+Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 2).
