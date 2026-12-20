@@ -21,3 +21,4 @@ Buku tidak memuat kunci jawaban; soal pilihan disusun dari isi buku. Lirik lagu 
 | 8 | Menolak Diskriminasi | `kristen-6-8` | `bab-08-menolak-diskriminasi/` | 99-110 / 135-148 | Manusia dan Nilai-Nilai Kristiani | `kristen-6-2` | review-guru |
 | 9 | Saling Melayani | `kristen-6-9` | `bab-09-saling-melayani/` | 111-124 / 149-162 | Gereja dan Masyarakat Majemuk | `kristen-6-5` | review-guru |
 | 10 | Sikap Toleransi Antarmanusia | `kristen-6-10` | `bab-10-sikap-toleransi-antarmanusia/` | 125-136 / 163-176 | Gereja dan Masyarakat Majemuk | `kristen-6-8` | review-guru |
+| 11 | Tuhan Mencipta, Manusia Mengelola | `kristen-6-11` | `bab-11-tuhan-mencipta-manusia-mengelola/` | 137-148 / 177-188 | Alam dan Lingkungan Hidup | `kristen-6-1` | review-guru |
