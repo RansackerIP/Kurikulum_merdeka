@@ -1,0 +1,686 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "pancasila-2-3",
+  "fase": "A",
+  "elemen": [
+    "Bhinneka Tunggal Ika"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "pancasila-2-2"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Pendidikan Pancasila untuk SD/MI Kelas II",
+      "penulis": "Resha Hadi Sucipto, Soeharti, Shofia Nurun Alanur S",
+      "tahun": 2023,
+      "isbn": "978-623-194-644-7",
+      "file": "sumber/kelas-2/pendidikan-pancasila/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas II",
+      "penulis": "Shofia Nurun Alanur S, Resha Hadi Sucipto, Soeharti",
+      "tahun": 2023,
+      "isbn": "978-623-194-630-0",
+      "file": "sumber/kelas-2/pendidikan-pancasila/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Mengidentifikasi dan menghargai identitas dirinya sesuai dengan jenis kelamin, hobi, bahasa, serta agama dan kepercayaan di lingkungan rumah dan sekolah.",
+      "elemen": "Bhinneka Tunggal Ika",
+      "halaman": {
+        "bukuGuru": [
+          "17"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Menyebutkan identitas diri sesuai hobi di lingkungan rumah dan sekolah.",
+      "halaman": {
+        "bukuGuru": [
+          "28",
+          "114"
+        ]
+      }
+    },
+    {
+      "teks": "Menerima perbedaan dirinya dan orang lain sesuai ciri-ciri fisik, hobi, serta agama dan kepercayaan, baik di rumah maupun di sekolah.",
+      "halaman": {
+        "bukuGuru": [
+          "28",
+          "114"
+        ]
+      }
+    },
+    {
+      "teks": "Mengenal simbol keberagaman antarumat beragama dan kepercayaan di lingkungan rumah dan sekolah.",
+      "halaman": {
+        "bukuGuru": [
+          "28",
+          "114"
+        ]
+      }
+    },
+    {
+      "teks": "Menghargai perbedaan simbol keberagaman antarumat beragama dan kepercayaan di lingkungan rumah dan sekolah.",
+      "halaman": {
+        "bukuGuru": [
+          "28",
+          "114"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Hobi",
+      "pembagian": "buku",
+      "materiId": [
+        "hobi-di-rumah",
+        "hobi-di-sekolah"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "114-128"
+        ],
+        "bukuSiswa": [
+          "79-91"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Berbeda Tetap Bersama",
+      "pembagian": "buku",
+      "materiId": [
+        "ciri-fisik",
+        "berbeda-tetap-bersama",
+        "agama-di-indonesia",
+        "teman-beda-agama"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "128-153"
+        ],
+        "bukuSiswa": [
+          "91-114"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Simbol Keberagaman Agama",
+      "pembagian": "buku",
+      "materiId": [
+        "simbol-agama",
+        "menghargai-simbol"
+      ],
+      "tujuanPembelajaran": [
+        3,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "153-166"
+        ],
+        "bukuSiswa": [
+          "114-126"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118",
+          "167",
+          "172"
+        ],
+        "bukuSiswa": [
+          "82"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "82"
+        ]
+      },
+      "catatan": "Soal pilihan ganda kompleks; dibuat satu kunci."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "118"
+        ],
+        "bukuSiswa": [
+          "82"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "125"
+        ],
+        "bukuSiswa": [
+          "89"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "80"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "81"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "87"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "125"
+        ],
+        "bukuSiswa": [
+          "86",
+          "88"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "169",
+          "172"
+        ],
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "168",
+          "172"
+        ],
+        "bukuSiswa": [
+          "83"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "95"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "140"
+        ],
+        "bukuSiswa": [
+          "102"
+        ]
+      },
+      "catatan": "Pasangan warna kulit dari buku diganti bentuk rambut agar soal tidak berfokus pada warna kulit."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "96"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "140"
+        ],
+        "bukuSiswa": [
+          "102"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "170",
+          "172"
+        ],
+        "bukuSiswa": [
+          "91"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "140"
+        ],
+        "bukuSiswa": [
+          "103"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ],
+        "bukuSiswa": [
+          "97"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "171",
+          "173"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "105"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "139"
+        ],
+        "bukuSiswa": [
+          "105",
+          "108"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ],
+        "bukuSiswa": [
+          "112"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "139"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "139"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ],
+        "bukuSiswa": [
+          "113"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ],
+        "bukuSiswa": [
+          "112"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "112"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "112"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "111"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-e1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "107"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-e2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "107"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "157",
+          "160"
+        ],
+        "bukuSiswa": [
+          "116",
+          "121"
+        ]
+      },
+      "catatan": "Soal pilihan ganda kompleks; dibuat satu kunci."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "171",
+          "173"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "116",
+          "124"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "157",
+          "160"
+        ],
+        "bukuSiswa": [
+          "116",
+          "121"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "120"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "126"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "124",
+          "126"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "125"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "124"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "125"
+        ]
+      }
+    }
+  ],
+  "alatBantu": [
+    "alat-tokoh-pancasila-2",
+    "alat-kartu-simbol-agama"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Subbab A-C dari buku; pemecahan menjadi bagian materi adalah usulan penyusun."
+    },
+    {
+      "bagian": "rangkuman, konsep, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi bab."
+    },
+    {
+      "bagian": "ideInteraksi dan ideGame",
+      "keterangan": "Usulan penyusun; ideGame diambil dari permainan Ini Hobiku Mana Hobimu (BS hlm. 82)."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Usulan penyusun, mengacu ke Mari, Memperkaya Ilmu dan Interaksi dengan Orang Tua (BG hlm. 167)."
+    },
+    {
+      "bagian": "pengecoh",
+      "keterangan": "Sebagian pengecoh pada soal adaptasi dibuat penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Elemen: BG hlm. 112 menyebut bab 3 berhubungan dengan elemen Bhinneka Tunggal Ika. CP diambil dari Tabel 7 BG hlm. 17 (juga dikutip di peta konsep BG hlm. 112).",
+    "TP: memakai ATP 19-22 (BG hlm. 28 dan 114). ATP 20 dipasangkan ke subbab B; ATP 21 dan 22 ke subbab C (usulan penyusun, sesuai peta konsep BG hlm. 112).",
+    "Fakta agama yang perlu dicek guru agama: BS hlm. 123-124 menulis 'Cap Go Meh adalah perayaan tahun baru Imlek' dan 'Imlek menjadi simbol agama Khonghucu'. Cap Go Meh umumnya disebut penutup rangkaian Imlek (hari ke-15). Tidak dijadikan soal.",
+    "BS hlm. 116 dan 121 (kunci BG hlm. 157, 160) menulis Alkitab sebagai kitab suci umat Kristen; Alkitab juga kitab suci umat Katolik. Soal p4-b2 memakai pengecoh Buddha dan Hindu supaya tidak membingungkan.",
+    "BS hlm. 108 no. 2 mencampur nama agama dengan kepercayaan dan agama luar negeri (Sikhisme, Shinto, Parmalin, Marapu). Soal p3-a2 dibuat lebih sederhana: membedakan nama agama dari nama tempat ibadah dan hari raya.",
+    "Soal tentang warna kulit (BS hlm. 96 no. 2, hlm. 102 no. 3) tidak dipakai atau diganti, supaya latihan tidak berfokus pada warna kulit. Cerita teman Bela (p2-c2) tetap dipakai untuk mengajarkan bersyukur.",
+    "Mari, Menebak (BS hlm. 124) tidak punya kunci di Buku Guru. Jawaban Nyepi (Hindu) dipakai di p4-c3; jawaban lain (Lebaran, Weda, gereja, Khonghucu) tidak dipakai.",
+    "Kathina (p4-c3) diambil dari daftar hari raya BS hlm. 126. Mohon dicek apakah cocok untuk kelas 2.",
+    "Lagu 'Berbeda itu Indah' (Resha Hadi Sucipto), puisi 'Aku Bersyukur', dan pantun tidak dikutip di berkas; perlu izin bila dipakai.",
+    "Video atlet Hendra Setiawan dan Moh. Ahsan (BS hlm. 112) tidak diolah."
+  ]
+}
