@@ -19,3 +19,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa dan sujud
 | 6 | Keindahan Negeriku | `kepercayaan-4-6` | `bab-06-keindahan-negeriku/` | 111-132 / 141-170 | Keagungan Tuhan, Martabat Spiritual | `kepercayaan-2-3`, `kepercayaan-4-5` | review-guru |
 | 7 | Indahnya Keragaman | `kepercayaan-4-7` | `bab-07-indahnya-keragaman/` | 133-162 / 171-196 | Martabat Spiritual | `kepercayaan-3-2` | review-guru |
 | 8 | Sejarah Kepercayaan Terhadap Tuhan Yang Maha Esa | `kepercayaan-4-8` | `bab-08-sejarah-kepercayaan/` | 163-180 / 197-216 | Sejarah | `kepercayaan-3-1`, `kepercayaan-3-3` | review-guru |
+| 9 | Mengenal Tokoh-Tokoh Penghayat Kepercayaan | `kepercayaan-4-9` | `bab-09-tokoh-penghayat/` | 181-206 / 217-242 | Sejarah | `kepercayaan-4-8` | review-guru |
