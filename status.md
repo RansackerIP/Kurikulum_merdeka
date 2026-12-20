@@ -137,3 +137,4 @@ Status:
 | 4 | seni-musik | 1 | Irama dan Ragam Alat Musik | review-guru | 2026-12-20 | `konten/kelas-4/seni-musik/bab-01-irama-dan-ragam-alat-musik/` |
 | 4 | seni-musik | 2 | Birama dan Bunyi | review-guru | 2026-12-20 | `konten/kelas-4/seni-musik/bab-02-birama-dan-bunyi/` |
 | 4 | seni-musik | 3 | Melodi dan Notasi Angka | review-guru | 2026-12-20 | `konten/kelas-4/seni-musik/bab-03-melodi-dan-notasi-angka/` |
+| 4 | seni-musik | 4 | Musik Kreasi | review-guru | 2026-12-20 | `konten/kelas-4/seni-musik/bab-04-musik-kreasi/` |
