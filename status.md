@@ -137,3 +137,4 @@ Status:
 | 4 | seni-rupa | 1 | Menggambar Sketsa | review-guru | 2026-12-20 | `konten/kelas-4/seni-rupa/bab-01-menggambar-sketsa/` |
 | 4 | seni-rupa | 2 | Menelaah Karakteristik Alat dan Bahan | review-guru | 2026-12-20 | `konten/kelas-4/seni-rupa/bab-02-menelaah-karakteristik-alat-dan-bahan/` |
 | 4 | seni-rupa | 3 | Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi | review-guru | 2026-12-20 | `konten/kelas-4/seni-rupa/bab-03-mengkreasikan-karya-dua-dan-tiga-dimensi/` |
+| 4 | seni-rupa | 4 | Membuat Konstruksi Sederhana | review-guru | 2026-12-20 | `konten/kelas-4/seni-rupa/bab-04-membuat-konstruksi-sederhana/` |
