@@ -1,7 +1,7 @@
 # Bab 02: Aku Ciptaan Tian
 
 Kelas 2 · Fase A · Pendidikan Agama Khonghucu dan Budi Pekerti · Elemen: Keimanan, Perilaku Junzi, Sejarah Suci  
-Periode: 10 pertemuan x 3 JP (Agustus minggu ke-4 sampai Oktober minggu ke-4), termasuk UTS 1 dan ulangan harian II (Buku Guru hlm. 37)  
+Periode: 9 pertemuan x 3 JP (Agustus minggu ke-4 sampai Oktober minggu ke-4), termasuk UTS 1 dan ulangan harian II (Buku Guru hlm. 37)  
 Status: review-guru
 
 **Prasyarat bab:** `khonghucu-1-1` Aku Karunia Tian dan `khonghucu-1-4` Tian Yang Maha Esa (kelas 1). Disimpulkan penyusun; buku tidak menulis prasyarat.

@@ -1,7 +1,7 @@
 # Bab 04: Aku Beribadah
 
 Kelas 2 · Fase A · Pendidikan Agama Khonghucu dan Budi Pekerti · Elemen: Tata Ibadah, Keimanan  
-Periode: 8 pertemuan x 3 JP (Januari minggu ke-2 sampai Februari minggu ke-4), termasuk ulangan harian I (Buku Guru hlm. 38)  
+Periode: 7 pertemuan x 3 JP (Januari minggu ke-2 sampai Februari minggu ke-3), termasuk ulangan harian I (Buku Guru hlm. 38)  
 Status: review-guru
 
 **Prasyarat bab:** `khonghucu-1-5` Aku Anak Berbakti dan `khonghucu-1-6` Aku Berterima Kasih (kelas 1; sikap doa dan meja altar). Disimpulkan penyusun; buku tidak menulis prasyarat.
