@@ -13,4 +13,4 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 | 3 | Apresiasi Musik | `musik-5-3` | `bab-03-apresiasi-musik/` | 99-138 | Merefleksikan | `musik-5-1`, `musik-5-2` | review-guru |
 | 4 | Bermain Alat Musik Sederhana | `musik-5-4` | `bab-04-bermain-alat-musik-sederhana/` | 139-162 | Berpikir dan bekerja secara artistik | `musik-5-1`, `musik-5-2` | review-guru |
 | 5 | Menyanyikan Lagu | `musik-5-5` | `bab-05-menyanyikan-lagu/` | 163-200 | Berdampak bagi diri sendiri dan orang lain | `musik-5-2`, `musik-5-3` | review-guru |
-| 6 | Membuat Kreasi Musik Sederhana | `musik-5-6` | – | 201-220 | – | – | mentah |
+| 6 | Membuat Kreasi Musik Sederhana | `musik-5-6` | `bab-06-membuat-kreasi-musik-sederhana/` | 201-220 | Menciptakan | `musik-5-1`, `musik-5-4` | review-guru |
