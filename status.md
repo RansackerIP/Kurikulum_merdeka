@@ -139,3 +139,4 @@ Status:
 | 4 | pendidikan-agama-islam | 3 | Indahnya Saling Menghargai dalam Keragaman | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-03-indahnya-saling-menghargai-dalam-keragaman/ |
 | 4 | pendidikan-agama-islam | 4 | Menyambut Usia Balig | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-04-menyambut-usia-balig/ |
 | 4 | pendidikan-agama-islam | 5 | Kisah Hijrah Nabi Muhammad saw. ke Madinah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-05-kisah-hijrah-nabi-muhammad-saw-ke-madinah/ |
+| 4 | pendidikan-agama-islam | 6 | Mari Mengaji dan Mengkaji Q.S. At-Tīn dan Hadis tentang Silaturahmi | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-islam/bab-06-mari-mengaji-dan-mengkaji-qs-at-tin/ |
