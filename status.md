@@ -140,3 +140,4 @@ Status:
 | 1 | bahasa-inggris | 4 | My number is ten | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-04-my-number-is-ten/ |
 | 1 | bahasa-inggris | 5 | I have four books | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-05-i-have-four-books/ |
 | 1 | bahasa-inggris | 6 | My garden is colorful | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-06-my-garden-is-colorful/ |
+| 1 | bahasa-inggris | 7 | It is a big circle | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-07-it-is-a-big-circle/ |
