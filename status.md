@@ -137,3 +137,4 @@ Status:
 | 5 | pendidikan-agama-islam | 2 | Lebih Dekat dengan Nama-Nama Allah | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-02-lebih-dekat-dengan-nama-nama-allah/ |
 | 5 | pendidikan-agama-islam | 3 | Aku Anak Saleh | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-03-aku-anak-saleh/ |
 | 5 | pendidikan-agama-islam | 4 | Hidup Lapang dengan Berbagi | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-04-hidup-lapang-dengan-berbagi/ |
+| 5 | pendidikan-agama-islam | 5 | Meneladani Perjuangan Rasulullah | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-05-meneladani-perjuangan-rasulullah/ |

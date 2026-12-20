@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Islam kelas 5
 
-Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam kelas 1-4): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`, `alat-kartu-asmaulhusna`, `alat-peta-keragaman`.
+Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam kelas 1-4): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`, `alat-kartu-asmaulhusna`, `alat-peta-keragaman`, `alat-peta-hijrah`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
@@ -18,3 +18,4 @@ Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam ke
 | `alat-meja-musyawarah` | Meja musyawarah | Pendidikan Agama Islam kelas 5-6 | Meja bundar dengan 4-6 kursi tokoh anak. Tongkat bicara berpindah giliran; tokoh yang memegangnya berbicara dan tokoh lain menoleh mendengarkan. Kartu pendapat ditaruh di tengah, lalu anak memilih hasil kesepakatan; hasil yang dipilih ditempel di papan dan dijalankan semua tokoh. Dipakai untuk menghargai pendapat dan musyawarah. | islam-5-3, islam-5-8 | BS hlm. 64-66 |
 | `alat-kotak-mustahik` | Delapan kotak penerima zakat | Pendidikan Agama Islam kelas 5-6 | Delapan kotak berlabel golongan penerima zakat (fakir, miskin, amil, mualaf, riqab, garim, sabilillah, ibnu sabil) dengan ikon sederhana (piring kosong, rumah sederhana, papan amil, buku belajar agama, rantai terbuka, catatan utang, papan dakwah, tas perjalanan). Kartu orang yang membutuhkan diseret ke kotak yang tepat; kotak tepat menyala dan namanya dibacakan. Tanpa menggambarkan nabi atau sahabat. | islam-5-4 | BS hlm. 85-86 |
 | `alat-takaran-zakat` | Timbangan dan takaran zakat fitrah | Pendidikan Agama Islam kelas 5-6 | Timbangan dan gelas takar liter. Anak menuang beras sampai jarum menunjuk 2,5 kg (atau 3,5 liter); bila pas, karung terikat dan siap diserahkan ke amil. Pilihan makanan pokok lain (jagung, sagu) untuk daerah tertentu. Dapat dipakai untuk menghitung zakat fitrah sekeluarga (jumlah jiwa x takaran). | islam-5-4 | BS hlm. 83-84 |
+| `alat-garis-waktu-hijriah` | Garis waktu tahun Hijriah | Pendidikan Agama Islam kelas 5-6 | Pita waktu bertanda tahun Hijriah (1 H sampai 40 H, bisa digulir). Kartu peristiwa berupa ikon tempat atau benda (gulungan perjanjian, Kakbah, tenda Arafah, mimbar) diseret ke tahunnya; kartu tepat menempel dan tahunnya dibacakan. Tokoh tidak digambarkan. Dipakai untuk kisah Rasulullah dan Khulafaurrasyidin. | islam-5-5, islam-5-10 | BS hlm. 110-118, 123 |

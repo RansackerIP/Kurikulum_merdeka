@@ -1,0 +1,876 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "islam-5-5",
+    "kelas": 5,
+    "mapel": "islam",
+    "nomor": 5,
+    "judul": "Meneladani Perjuangan Rasulullah",
+    "konsep": "kisah Perjanjian Hudaibiyah, Fathu Makkah, dan Haji Wada serta keteladanan Rasulullah di dalamnya",
+    "tujuan": [
+      "Meyakini peristiwa Fathu Makkah dan Haji Wada dengan benar.",
+      "Membiasakan perilaku pantang menyerah sebagai bukti implementasi makna Fathu Makkah dan Haji Wada dengan benar.",
+      "Menjelaskan pengertian peristiwa Fathu Makkah dan Haji Wada dengan benar.",
+      "Menjelaskan sebab-sebab terjadinya peristiwa Fathu Makkah dengan benar.",
+      "Menentukan perilaku mulia Rasulullah saw. dalam peristiwa Fathu Makkah dan Haji Wada dengan tepat.",
+      "Menemukan perilaku terpuji dalam peristiwa Fathu Makkah dan Haji Wada dengan tepat.",
+      "Menghubungkan peristiwa Fathu Makkah dan Haji Wada dengan perilaku terpuji sehari-hari dengan benar."
+    ],
+    "sumber": "Buku Panduan Guru PAI dan Budi Pekerti SD Kelas V (2021) hlm. 97-118; Buku Siswa (2021) hlm. 107-130",
+    "catatan": "Ayat (an-Naṣr/110:1-3, al-Mā'idah/5:3) hanya dipakai terjemahnya. Nabi Muhammad saw., sahabat (Usman bin Affan, Bilal bin Rabah, Abdullah bin Mas'ud), Malaikat Jibril, dan tokoh Quraisy tidak digambarkan; adegan memakai peta, kota, Kakbah, unta, dan rombongan dari kejauhan tanpa tokoh yang dikenali. Subbab A-C sesuai Buku Siswa; pembagian bagian materi, rangkuman, ideInteraksi, saran, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "Perjanjian Hudaibiyah",
+      "arti": "Perjanjian damai muslim Madinah dan kaum Quraisy Makkah, tahun 6 H."
+    },
+    {
+      "kata": "Fathu Makkah",
+      "arti": "Terbukanya Kota Makkah untuk kaum muslimin, tahun 8 H, dengan damai."
+    },
+    {
+      "kata": "Haji Wada",
+      "arti": "Haji perpisahan, haji terakhir Rasulullah, tahun 10 H."
+    },
+    {
+      "kata": "wukuf",
+      "arti": "Berdiam di Padang Arafah, puncak ibadah haji."
+    },
+    {
+      "kata": "Quraisy",
+      "arti": "Suku penguasa Makkah saat itu."
+    },
+    {
+      "kata": "rahmatan lil 'alamin",
+      "arti": "Rahmat bagi seluruh alam."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "fathu-makkah-perang",
+      "anggapan": "Fathu Makkah adalah perang besar merebut Makkah.",
+      "pelurusan": "Fathu Makkah berjalan damai, tanpa peperangan dan tanpa kerusakan."
+    },
+    {
+      "id": "haji-wada-haji-pertama",
+      "anggapan": "Haji Wada adalah haji pertama umat Islam.",
+      "pelurusan": "Haji Wada adalah haji terakhir Rasulullah, disebut haji perpisahan."
+    },
+    {
+      "id": "hudaibiyah-merugikan",
+      "anggapan": "Perjanjian Hudaibiyah hanya merugikan umat Islam.",
+      "pelurusan": "Perjanjian itu membuat Makkah dan Madinah aman dan dakwah lebih tenang."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kota-makkah",
+      "judul": "Kota Makkah yang istimewa",
+      "penjelasan": [
+        "Makkah adalah kota kelahiran Nabi Muhammad saw.",
+        "Di Makkah ada Masjidil Haram dan Kakbah, kiblat umat Islam.",
+        "Dulu Makkah kota tandus yang disebut Bakkah.",
+        "Kini Makkah menjadi kota yang penuh berkah.",
+        "Jutaan umat Islam ingin berkunjung ke sana."
+      ],
+      "ideInteraksi": "Peta Jazirah Arab: anak mengetuk Makkah dan Madinah; muncul gambar Kakbah dan Masjid Nabawi beserta namanya.",
+      "gambar": [
+        "Masjidil Haram dan Kakbah dari kejauhan."
+      ]
+    },
+    {
+      "id": "hudaibiyah",
+      "judul": "Perjanjian Hudaibiyah",
+      "penjelasan": [
+        "Tahun 6 Hijriah, Nabi dan sahabat dari Madinah hendak beribadah ke Makkah.",
+        "Di Hudaibiyah, rombongan dihadang kaum Quraisy.",
+        "Nabi mengutus Usman bin Affan menjelaskan tujuan ibadah, tetapi tetap ditolak.",
+        "Lahirlah Perjanjian Hudaibiyah, perjanjian damai Quraisy dan muslim Madinah.",
+        "Salah satu isinya: tidak saling menyerang selama 10 tahun.",
+        "Umat Islam boleh umrah tahun berikutnya, paling lama tiga hari.",
+        "Perjanjian ini membuat Makkah dan Madinah aman."
+      ],
+      "ideInteraksi": "Lembar perjanjian: anak memilih butir yang termasuk isi Perjanjian Hudaibiyah dari beberapa kartu.",
+      "gambar": [
+        "Gulungan surat perjanjian dan pena bulu di atas meja."
+      ]
+    },
+    {
+      "id": "sebab-fathu-makkah",
+      "judul": "Sebab terjadinya Fathu Makkah",
+      "penjelasan": [
+        "Kaum Quraisy membantu Bani Bakr menyerang suku Khuza'ah.",
+        "Itu melanggar Perjanjian Hudaibiyah.",
+        "Suku Khuza'ah mengadu kepada Rasulullah.",
+        "Rasulullah menawarkan jalan damai, tetapi Quraisy memilih membatalkan perjanjian.",
+        "Rasulullah menyiapkan 10.000 sahabat menuju Makkah.",
+        "Hatib bin Abi Balta'ah membocorkan berita, tetapi Rasulullah memaafkannya."
+      ],
+      "contoh": [
+        "Ingkar janji membuat orang kehilangan kepercayaan."
+      ],
+      "ideInteraksi": "Garis sebab-akibat: anak menyusun kartu peristiwa dari perjanjian dilanggar sampai rombongan berangkat ke Makkah.",
+      "gambar": [
+        "Rombongan besar berjalan di padang pasir dari kejauhan, tanpa tokoh dikenali."
+      ]
+    },
+    {
+      "id": "fathu-makkah",
+      "judul": "Fathu Makkah: Makkah terbuka dengan damai",
+      "penjelasan": [
+        "Pasukan dibagi empat: dari utara, selatan, barat, dan timur.",
+        "Mereka masuk Makkah dengan takbir dan tahmid, damai tanpa kerusakan.",
+        "Fathu Makkah artinya terbukanya Kota Makkah untuk kaum muslimin.",
+        "Abu Sufyan, tokoh Quraisy, masuk Islam.",
+        "Rasulullah dan sahabat tawaf, lalu patung di sekitar Kakbah dibersihkan.",
+        "Bilal bin Rabah mengumandangkan azan dari atas Kakbah.",
+        "Ribuan orang berbondong-bondong masuk Islam (Q.S. an-Naṣr/110:1-3)."
+      ],
+      "ideInteraksi": "Peta Makkah: empat jalur rombongan bergerak bersamaan ke tengah kota; kota tetap utuh dan suara takbir terdengar.",
+      "gambar": [
+        "Kakbah dengan suasana damai dan suara azan (tanpa tokoh)."
+      ]
+    },
+    {
+      "id": "haji-wada",
+      "judul": "Haji Wada: haji perpisahan",
+      "penjelasan": [
+        "Haji Wada adalah haji terakhir Rasulullah, tahun 10 Hijriah.",
+        "Disebut juga haji perpisahan.",
+        "Sekitar 30.000 orang ikut berhaji bersama Rasulullah dari Madinah.",
+        "Di Arafah, Rasulullah berpidato memberi nasihat.",
+        "Rasulullah meninggalkan dua pedoman: Al-Qur'an dan Sunah.",
+        "Di Arafah turun Q.S. al-Mā'idah/5:3: agama Islam telah sempurna.",
+        "Rasulullah wafat 12 Rabiul Awal tahun 11 Hijriah."
+      ],
+      "ideInteraksi": "Anak memilih dua benda pedoman yang ditinggalkan Rasulullah dari beberapa kartu (Al-Qur'an dan Sunah).",
+      "gambar": [
+        "Padang Arafah dengan Jabal Rahmah dan tenda-tenda putih."
+      ]
+    },
+    {
+      "id": "pesan-haji-wada",
+      "judul": "Pesan Rasulullah di Arafah",
+      "penjelasan": [
+        "Berperilaku baik kepada sesama.",
+        "Mengerjakan perintah Allah dan meninggalkan larangan-Nya.",
+        "Memegang amanat dengan penuh tanggung jawab.",
+        "Melarang riba.",
+        "Menciptakan perdamaian, tidak balas dendam.",
+        "Semua manusia sederajat, yang membedakan hanya takwa.",
+        "Sesama muslim adalah bersaudara."
+      ],
+      "ideInteraksi": "Gulungan pesan: anak membuka tujuh gulungan satu per satu dan menempelkannya di papan kelas.",
+      "gambar": [
+        "Tujuh gulungan kertas berisi pesan."
+      ]
+    },
+    {
+      "id": "hikmah-kisah",
+      "judul": "Hikmah dan teladan",
+      "penjelasan": [
+        "Kita belajar menepati janji; ingkar janji termasuk sifat munafik.",
+        "Kita menebar kasih sayang, seperti Rasulullah yang sabar kepada pengemis buta.",
+        "Kita rendah hati walau kuat dan berprestasi.",
+        "Kita menjaga persaudaraan yang kuat.",
+        "Islam agama yang sempurna dan rahmat bagi seluruh alam.",
+        "Kita makin yakin bahwa kekuasaan Allah di atas segalanya."
+      ],
+      "contoh": [
+        "Menepati janji belajar kelompok.",
+        "Memaafkan teman yang pernah mengejek."
+      ],
+      "ideInteraksi": "Anak memilih tindakan sehari-hari yang meneladani setiap hikmah; tiap pilihan tepat menambah bintang di langit Makkah.",
+      "gambar": [
+        "Anak bersalaman dan saling memaafkan dengan teman."
+      ]
+    }
+  ],
+  "ideGame": "Jejak Damai: anak menelusuri peta dari Madinah ke Makkah. Di tiap pos ada kartu peristiwa (Hudaibiyah, perjanjian dilanggar, Fathu Makkah, Haji Wada) dan pertanyaan teladan.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menceritakan ulang kisah Fathu Makkah dengan bahasanya sendiri dan menyebut satu teladan Rasulullah.",
+      "belum-konsisten": "Latih anak membuat bagan alur peristiwa dari Hudaibiyah sampai Haji Wada.",
+      "perlu-didampingi": "Dampingi anak membaca kembali kisah bagian demi bagian dan membiasakan menepati janji di rumah. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: Hudaibiyah dan sebab Fathu Makkah",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kota Makkah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana pernyataan tentang Kota Makkah yang benar?",
+                "pilihan": [
+                  {
+                    "id": "kota-suci-tempat-masjidil-hara",
+                    "label": "Kota suci tempat Masjidil Haram"
+                  },
+                  {
+                    "id": "tempat-makam-nabi-muhammad",
+                    "label": "Tempat makam Nabi Muhammad"
+                  },
+                  {
+                    "id": "ibu-kota-arab-saudi",
+                    "label": "Ibu kota Arab Saudi"
+                  },
+                  {
+                    "id": "tempat-lahir-nabi-ibrahim",
+                    "label": "Tempat lahir Nabi Ibrahim"
+                  }
+                ],
+                "kunci": "kota-suci-tempat-masjidil-hara",
+                "petunjuk": "Di Makkah ada Kakbah.",
+                "alasan": "Makkah kota suci tempat Masjidil Haram dan Kakbah."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Dulu Makkah adalah kota tandus yang disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "yatsrib",
+                    "label": "Yatsrib"
+                  },
+                  {
+                    "id": "bakkah",
+                    "label": "Bakkah"
+                  },
+                  {
+                    "id": "taif",
+                    "label": "Taif"
+                  },
+                  {
+                    "id": "syam",
+                    "label": "Syam"
+                  }
+                ],
+                "kunci": "bakkah",
+                "petunjuk": "Namanya mirip kata Makkah.",
+                "alasan": "Dulu Makkah disebut Bakkah."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Perjanjian Hudaibiyah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Perjanjian Hudaibiyah adalah perjanjian damai antara siapa?",
+                "pilihan": [
+                  {
+                    "id": "suku-suku-di-madinah",
+                    "label": "Suku-suku di Madinah"
+                  },
+                  {
+                    "id": "muslim-dan-romawi",
+                    "label": "Muslim dan Romawi"
+                  },
+                  {
+                    "id": "quraisy-makkah-dan-muslim-madi",
+                    "label": "Quraisy Makkah dan muslim Madinah"
+                  },
+                  {
+                    "id": "bani-bakr-dan-khuza-ah",
+                    "label": "Bani Bakr dan Khuza'ah"
+                  }
+                ],
+                "kunci": "quraisy-makkah-dan-muslim-madi",
+                "petunjuk": "Ingat siapa yang menghadang di Hudaibiyah.",
+                "alasan": "Perjanjian Hudaibiyah: perjanjian damai muslim Madinah dan kafir Quraisy Makkah."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa manfaat Perjanjian Hudaibiyah?",
+                "pilihan": [
+                  {
+                    "id": "umat-islam-tidak-boleh-ke-makk",
+                    "label": "Umat Islam tidak boleh ke Makkah selamanya"
+                  },
+                  {
+                    "id": "quraisy-bisa-menyusun-kekuatan",
+                    "label": "Quraisy bisa menyusun kekuatan"
+                  },
+                  {
+                    "id": "madinah-menjadi-sepi",
+                    "label": "Madinah menjadi sepi"
+                  },
+                  {
+                    "id": "tidak-ada-perang-sehingga-masy",
+                    "label": "Tidak ada perang sehingga masyarakat aman"
+                  }
+                ],
+                "kunci": "tidak-ada-perang-sehingga-masy",
+                "petunjuk": "Perjanjian damai membawa ...",
+                "alasan": "Perjanjian membuat Makkah dan Madinah aman, Nabi fokus berdakwah."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Perjanjian Hudaibiyah terjadi tahun berapa?",
+                "pilihan": [
+                  {
+                    "id": "tahun-ke-6-hijriah",
+                    "label": "Tahun ke-6 Hijriah"
+                  },
+                  {
+                    "id": "tahun-ke-1-hijriah",
+                    "label": "Tahun ke-1 Hijriah"
+                  },
+                  {
+                    "id": "tahun-ke-8-hijriah",
+                    "label": "Tahun ke-8 Hijriah"
+                  },
+                  {
+                    "id": "tahun-ke-10-hijriah",
+                    "label": "Tahun ke-10 Hijriah"
+                  }
+                ],
+                "kunci": "tahun-ke-6-hijriah",
+                "petunjuk": "Ingat rangkuman bab.",
+                "alasan": "Perjanjian Hudaibiyah terjadi tahun ke-6 Hijriah."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sebab Fathu Makkah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa sebab Fathu Makkah?",
+                "pilihan": [
+                  {
+                    "id": "nabi-ingin-menguasai-harta-mak",
+                    "label": "Nabi ingin menguasai harta Makkah"
+                  },
+                  {
+                    "id": "quraisy-melanggar-perjanjian-h",
+                    "label": "Quraisy melanggar Perjanjian Hudaibiyah"
+                  },
+                  {
+                    "id": "penduduk-madinah-kekurangan-ma",
+                    "label": "Penduduk Madinah kekurangan makanan"
+                  },
+                  {
+                    "id": "musim-haji-telah-tiba",
+                    "label": "Musim haji telah tiba"
+                  }
+                ],
+                "kunci": "quraisy-melanggar-perjanjian-h",
+                "petunjuk": "Ingat serangan kepada suku Khuza'ah.",
+                "alasan": "Quraisy membantu Bani Bakr menyerang Khuza'ah sehingga perjanjian batal."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa akibat bila janji tidak ditepati?",
+                "pilihan": [
+                  {
+                    "id": "mendapat-banyak-teman",
+                    "label": "Mendapat banyak teman"
+                  },
+                  {
+                    "id": "dipuji-orang",
+                    "label": "Dipuji orang"
+                  },
+                  {
+                    "id": "kehilangan-kepercayaan",
+                    "label": "Kehilangan kepercayaan"
+                  },
+                  {
+                    "id": "hidup-makin-tenang",
+                    "label": "Hidup makin tenang"
+                  }
+                ],
+                "kunci": "kehilangan-kepercayaan",
+                "petunjuk": "Pikirkan perasaan orang yang diingkari.",
+                "alasan": "Ingkar janji membuat orang kehilangan kepercayaan dan bisa menimbulkan permusuhan."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Hatib bin Abi Balta'ah membocorkan berita. Apa sikap Rasulullah?",
+                "pilihan": [
+                  {
+                    "id": "menghukumnya-berat",
+                    "label": "Menghukumnya berat"
+                  },
+                  {
+                    "id": "mengusirnya-dari-madinah",
+                    "label": "Mengusirnya dari Madinah"
+                  },
+                  {
+                    "id": "membatalkan-perjalanan",
+                    "label": "Membatalkan perjalanan"
+                  },
+                  {
+                    "id": "memaafkannya",
+                    "label": "Memaafkannya"
+                  }
+                ],
+                "kunci": "memaafkannya",
+                "petunjuk": "Rasulullah berhati lembut.",
+                "alasan": "Rasulullah memaafkan Hatib; beliau berhati lembut dan pemaaf."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A-B: Fathu Makkah dan Haji Wada",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Makna Fathu Makkah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa makna Fathu Makkah?",
+                "pilihan": [
+                  {
+                    "id": "terbukanya-makkah-oleh-nabi-da",
+                    "label": "Terbukanya Makkah oleh Nabi dan sahabat dengan damai"
+                  },
+                  {
+                    "id": "penyerangan-makkah-dengan-keku",
+                    "label": "Penyerangan Makkah dengan kekuatan besar"
+                  },
+                  {
+                    "id": "ibadah-haji-bersama-banyak-sah",
+                    "label": "Ibadah haji bersama banyak sahabat"
+                  },
+                  {
+                    "id": "penaklukan-makkah-oleh-seluruh",
+                    "label": "Penaklukan Makkah oleh seluruh penduduk Madinah"
+                  }
+                ],
+                "kunci": "terbukanya-makkah-oleh-nabi-da",
+                "petunjuk": "Fathu artinya terbuka.",
+                "alasan": "Fathu Makkah adalah terbukanya Kota Makkah dengan damai."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang sesuai dengan peristiwa Fathu Makkah?",
+                "pilihan": [
+                  {
+                    "id": "merusak-tempat-ibadah",
+                    "label": "Merusak tempat ibadah"
+                  },
+                  {
+                    "id": "memaafkan-penduduk-makkah-tanp",
+                    "label": "Memaafkan penduduk Makkah tanpa dendam"
+                  },
+                  {
+                    "id": "membawa-senjata-untuk-berperan",
+                    "label": "Membawa senjata untuk berperang"
+                  },
+                  {
+                    "id": "memaksa-penduduk-ikut-nabi",
+                    "label": "Memaksa penduduk ikut Nabi"
+                  }
+                ],
+                "kunci": "memaafkan-penduduk-makkah-tanp",
+                "petunjuk": "Fathu Makkah berlangsung damai.",
+                "alasan": "Nabi menghormati penduduk Makkah dan memaafkan tanpa dendam."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa penduduk Makkah berbondong-bondong masuk Islam?",
+                "pilihan": [
+                  {
+                    "id": "rasulullah-memaksa-mereka",
+                    "label": "Rasulullah memaksa mereka"
+                  },
+                  {
+                    "id": "mereka-takut-kepada-pasukan",
+                    "label": "Mereka takut kepada pasukan"
+                  },
+                  {
+                    "id": "rasulullah-menghormati-pendudu",
+                    "label": "Rasulullah menghormati penduduk Makkah"
+                  },
+                  {
+                    "id": "keluarga-mereka-terancam",
+                    "label": "Keluarga mereka terancam"
+                  }
+                ],
+                "kunci": "rasulullah-menghormati-pendudu",
+                "petunjuk": "Akhlak membuat orang tertarik.",
+                "alasan": "Sikap menghormati dan damai membuat penduduk tertarik masuk Islam."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Bilal mengumandangkan azan di atas Kakbah. Ini tanda apa?",
+                "pilihan": [
+                  {
+                    "id": "makkah-diambil-alih-dengan-pak",
+                    "label": "Makkah diambil alih dengan paksa"
+                  },
+                  {
+                    "id": "makkah-diserahkan-kepada-romaw",
+                    "label": "Makkah diserahkan kepada Romawi"
+                  },
+                  {
+                    "id": "musim-haji-dimulai",
+                    "label": "Musim haji dimulai"
+                  },
+                  {
+                    "id": "terbukanya-kota-makkah-untuk-k",
+                    "label": "Terbukanya Kota Makkah untuk kaum muslimin"
+                  }
+                ],
+                "kunci": "terbukanya-kota-makkah-untuk-k",
+                "petunjuk": "Ini azan pertama di Makkah.",
+                "alasan": "Azan di atas Kakbah menandai terbukanya Makkah untuk kaum muslimin."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Urutan peristiwa",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan peristiwa Fathu Makkah.",
+                "butir": [
+                  "Quraisy melanggar perjanjian",
+                  "10.000 sahabat berangkat ke Makkah",
+                  "Pasukan masuk dari empat arah dengan damai",
+                  "Tawaf dan azan di Kakbah",
+                  "Penduduk berbondong-bondong masuk Islam"
+                ],
+                "petunjuk": "Mulai dari sebabnya.",
+                "alasan": "Itulah alur Fathu Makkah menurut buku."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan peristiwa dari awal sampai akhir.",
+                "butir": [
+                  "Perjanjian Hudaibiyah (6 H)",
+                  "Fathu Makkah (8 H)",
+                  "Haji Wada (10 H)",
+                  "Rasulullah wafat (11 H)"
+                ],
+                "petunjuk": "Perhatikan tahun Hijriahnya.",
+                "alasan": "Urutan sesuai tahun dalam buku."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Haji Wada",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Haji terakhir Rasulullah dengan pidato di Arafah dikenal sebagai apa?",
+                "pilihan": [
+                  {
+                    "id": "haji-wada",
+                    "label": "Haji Wada"
+                  },
+                  {
+                    "id": "haji-qiran",
+                    "label": "Haji Qiran"
+                  },
+                  {
+                    "id": "haji-tamattu",
+                    "label": "Haji Tamattu'"
+                  },
+                  {
+                    "id": "haji-ifrad",
+                    "label": "Haji Ifrad"
+                  }
+                ],
+                "kunci": "haji-wada",
+                "petunjuk": "Wada artinya perpisahan.",
+                "alasan": "Haji terakhir Rasulullah disebut Haji Wada."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Dua pedoman yang ditinggalkan Rasulullah adalah ...",
+                "pilihan": [
+                  {
+                    "id": "sunah-dan-ijmak",
+                    "label": "Sunah dan Ijmak"
+                  },
+                  {
+                    "id": "al-qur-an-dan-sunah",
+                    "label": "Al-Qur'an dan Sunah"
+                  },
+                  {
+                    "id": "al-qur-an-dan-sahabat",
+                    "label": "Al-Qur'an dan sahabat"
+                  },
+                  {
+                    "id": "sahabat-dan-keluarga-nabi",
+                    "label": "Sahabat dan keluarga Nabi"
+                  }
+                ],
+                "kunci": "al-qur-an-dan-sunah",
+                "petunjuk": "Ingat akhir pidato di Arafah.",
+                "alasan": "Rasulullah berpesan berpegang pada Al-Qur'an dan Sunah."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Ayat apa yang turun di Arafah saat Haji Wada?",
+                "pilihan": [
+                  {
+                    "id": "q-s-an-na-r-110-1-3",
+                    "label": "Q.S. an-Naṣr/110:1-3"
+                  },
+                  {
+                    "id": "q-s-al-m-n-107-1-7",
+                    "label": "Q.S. al-Mā'ūn/107:1-7"
+                  },
+                  {
+                    "id": "q-s-al-m-idah-5-3",
+                    "label": "Q.S. al-Mā'idah/5:3"
+                  },
+                  {
+                    "id": "q-s-al-f-ti-ah-1-1-7",
+                    "label": "Q.S. al-Fātiḥah/1:1-7"
+                  }
+                ],
+                "kunci": "q-s-al-m-idah-5-3",
+                "petunjuk": "Ayat tentang agama yang telah sempurna.",
+                "alasan": "Q.S. al-Mā'idah/5:3 turun di Arafah: Islam telah sempurna."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B-C: pesan dan hikmah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pesan Haji Wada",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Rasulullah berpesan agar hidup berdampingan tanpa permusuhan. Apa sikap anak muslim?",
+                "pilihan": [
+                  {
+                    "id": "berteman-dengan-yang-seagama-s",
+                    "label": "Berteman dengan yang seagama saja"
+                  },
+                  {
+                    "id": "berhaji-setiap-tahun",
+                    "label": "Berhaji setiap tahun"
+                  },
+                  {
+                    "id": "bersyukur-bisa-berangkat-haji",
+                    "label": "Bersyukur bisa berangkat haji"
+                  },
+                  {
+                    "id": "menerima-perbedaan-yang-ada-di",
+                    "label": "Menerima perbedaan yang ada di Nusantara"
+                  }
+                ],
+                "kunci": "menerima-perbedaan-yang-ada-di",
+                "petunjuk": "Pesannya tentang hidup berdampingan.",
+                "alasan": "Hidup berdampingan berarti menerima perbedaan di sekitar kita."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk pesan Rasulullah di Arafah?",
+                "pilihan": [
+                  {
+                    "id": "sesama-muslim-adalah-bersaudar",
+                    "label": "Sesama muslim adalah bersaudara"
+                  },
+                  {
+                    "id": "boleh-membalas-dendam",
+                    "label": "Boleh membalas dendam"
+                  },
+                  {
+                    "id": "orang-kaya-lebih-mulia",
+                    "label": "Orang kaya lebih mulia"
+                  },
+                  {
+                    "id": "riba-diperbolehkan",
+                    "label": "Riba diperbolehkan"
+                  }
+                ],
+                "kunci": "sesama-muslim-adalah-bersaudar",
+                "petunjuk": "Ingat tujuh pesan di Arafah.",
+                "alasan": "Rasulullah berpesan sesama muslim bersaudara dan semua sederajat kecuali takwanya."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Teladan Rasulullah",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa sikap Nabi Muhammad saat Fathu Makkah?",
+                "pilihan": [
+                  {
+                    "id": "sombong-dan-pamer-kekuatan",
+                    "label": "Sombong dan pamer kekuatan"
+                  },
+                  {
+                    "id": "ramah-santun-dan-menghargai",
+                    "label": "Ramah, santun, dan menghargai"
+                  },
+                  {
+                    "id": "membalas-dendam",
+                    "label": "Membalas dendam"
+                  },
+                  {
+                    "id": "memaksa-penduduk",
+                    "label": "Memaksa penduduk"
+                  }
+                ],
+                "kunci": "ramah-santun-dan-menghargai",
+                "petunjuk": "Ingat akhlak Rasulullah di Makkah.",
+                "alasan": "Saat Fathu Makkah Rasulullah ramah, santun, dan menghargai penduduk."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti rendah hati?",
+                "pilihan": [
+                  {
+                    "id": "selalu-ingin-dipuji",
+                    "label": "Selalu ingin dipuji"
+                  },
+                  {
+                    "id": "merasa-paling-pintar",
+                    "label": "Merasa paling pintar"
+                  },
+                  {
+                    "id": "tidak-menunjukkan-kekuatan-dan",
+                    "label": "Tidak menunjukkan kekuatan dan merasa paling bisa"
+                  },
+                  {
+                    "id": "pamer-prestasi",
+                    "label": "Pamer prestasi"
+                  }
+                ],
+                "kunci": "tidak-menunjukkan-kekuatan-dan",
+                "petunjuk": "Lawan dari sombong.",
+                "alasan": "Rendah hati: tidak pamer kekuatan, tidak tinggi hati, tidak merasa paling bisa."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Orang yang tidak menepati janji tergolong orang apa?",
+                "pilihan": [
+                  {
+                    "id": "dermawan",
+                    "label": "Dermawan"
+                  },
+                  {
+                    "id": "jujur",
+                    "label": "Jujur"
+                  },
+                  {
+                    "id": "pemaaf",
+                    "label": "Pemaaf"
+                  },
+                  {
+                    "id": "munafik",
+                    "label": "Munafik"
+                  }
+                ],
+                "kunci": "munafik",
+                "petunjuk": "Ingat hikmah pertama.",
+                "alasan": "Buku menyebut orang yang ingkar janji tergolong munafik."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Hikmah kisah",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hikmah dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Menepati janji",
+                    "kanan": "Datang belajar kelompok sesuai janji"
+                  },
+                  {
+                    "kiri": "Menebar kasih sayang",
+                    "kanan": "Sabar membantu orang yang mencaci"
+                  },
+                  {
+                    "kiri": "Rendah hati",
+                    "kanan": "Tidak pamer setelah menang lomba"
+                  },
+                  {
+                    "kiri": "Persaudaraan",
+                    "kanan": "Menolong teman yang terkena musibah"
+                  }
+                ],
+                "petunjuk": "Cocokkan nilai dengan perbuatannya.",
+                "alasan": "Setiap contoh menunjukkan satu hikmah kisah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan peristiwa dengan tahunnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Perjanjian Hudaibiyah",
+                    "kanan": "6 Hijriah"
+                  },
+                  {
+                    "kiri": "Fathu Makkah",
+                    "kanan": "8 Hijriah"
+                  },
+                  {
+                    "kiri": "Haji Wada",
+                    "kanan": "10 Hijriah"
+                  },
+                  {
+                    "kiri": "Rasulullah wafat",
+                    "kanan": "11 Hijriah"
+                  }
+                ],
+                "petunjuk": "Lihat rangkuman bab.",
+                "alasan": "Tahun-tahun ini sesuai buku."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Tahun 6 H terjadi Perjanjian Hudaibiyah, perjanjian damai muslim Madinah dan Quraisy Makkah.",
+    "Quraisy melanggar perjanjian, lalu tahun 8 H terjadi Fathu Makkah, terbukanya Makkah dengan damai.",
+    "Penduduk Makkah berbondong-bondong masuk Islam karena akhlak Rasulullah yang pemaaf dan menghormati.",
+    "Haji Wada (10 H) adalah haji perpisahan; Rasulullah meninggalkan Al-Qur'an dan Sunah.",
+    "Teladan kisah: menepati janji, kasih sayang, rendah hati, persaudaraan, dan yakin kepada Allah."
+  ]
+}

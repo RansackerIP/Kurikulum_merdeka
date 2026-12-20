@@ -13,3 +13,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 2 | Lebih Dekat dengan Nama-Nama Allah | `islam-5-2` | `bab-02-lebih-dekat-dengan-nama-nama-allah/` | 31-54 / 37-53 | `islam-4-2` `islam-3-2` | review-guru |
 | 3 | Aku Anak Saleh | `islam-5-3` | `bab-03-aku-anak-saleh/` | 55-78 / 55-72 | `islam-4-3` `islam-4-1` | review-guru |
 | 4 | Hidup Lapang dengan Berbagi | `islam-5-4` | `bab-04-hidup-lapang-dengan-berbagi/` | 79-106 / 73-96 | `islam-3-4` `islam-4-4` | review-guru |
+| 5 | Meneladani Perjuangan Rasulullah | `islam-5-5` | `bab-05-meneladani-perjuangan-rasulullah/` | 107-130 / 97-118 | `islam-4-5` `islam-3-10` | review-guru |
