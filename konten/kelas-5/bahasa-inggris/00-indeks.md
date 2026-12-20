@@ -18,7 +18,8 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah
 | 4 | I've got a stomachache | `big-5-4` | `bab-04-ive-got-a-stomachache/` | 38-45 / 33-42 | – | review-guru |
 | 5 | What a nice skirt! | `big-5-5` | `bab-05-what-a-nice-skirt/` | 46-54 / 43-50 | `big-4-1` | review-guru |
 | 6 | Parts of our body that work together | `big-5-6` | `bab-06-parts-of-our-body-that-work-together/` | 55-67 / 51-60 | `big-5-4` | review-guru |
+| 7 | How tall are you? | `big-5-7` | `bab-07-how-tall-are-you/` | 68-76 / 61-68 | `big-2-8`, `big-2-9` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 2-4 (buku tidak menuliskan prasyarat); mohon dicek guru.
 
-Belum diolah: unit 7 (How tall are you?); unit 8 (The giraffe is taller than the deer); unit 9 (The elephant is the biggest); unit 10 (I like playing "balap karung").
+Belum diolah: unit 8 (The giraffe is taller than the deer); unit 9 (The elephant is the biggest); unit 10 (I like playing "balap karung").
