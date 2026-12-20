@@ -138,5 +138,5 @@ Status:
 | 5 | pendidikan-agama-buddha | 2 | Bahasa dan Budaya dalam Agamaku | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-02-bahasa-dan-budaya-dalam-agamaku/ |
 | 5 | pendidikan-agama-buddha | 3 | Meneladan Bodhisattva dan Buddha | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-03-meneladan-bodhisattva-dan-buddha/ |
 | 5 | pendidikan-agama-buddha | 4 | Aku Memuja | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-04-aku-memuja/ |
-| 5 | pendidikan-agama-buddha | 5 | Keragaman dalam Masyarakat | mentah | 2026-12-20 | – |
+| 5 | pendidikan-agama-buddha | 5 | Keragaman dalam Masyarakat | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-buddha/bab-05-keragaman-dalam-masyarakat/ |
 | 5 | pendidikan-agama-buddha | 6 | Lestari Alamku | mentah | 2026-12-20 | – |
