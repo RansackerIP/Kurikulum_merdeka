@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Hindu kelas 3
+
+Tokoh Ayu dan Sudarma memakai `alat-tokoh-ayu-sudarma` dari Pendidikan Agama Hindu kelas 1 (badan disesuaikan untuk kelas 3).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-rak-kitab-purana` | Rak kitab Purana | Pendidikan Agama Hindu (kelas 3 dst.) | Tiga rak berlambang Dewa Wisnu (Sattwika), Dewa Brahma (Rajasika), dan Dewa Siwa (Tamasika), ditambah rak kecil Upapurana. Kitab Purana bernama (Wisnu, Bhagawata, Garuda, Brahma, Brahmanda, Wamana, Siwa, Lingga, Agni, dst.) diseret ke rak kelompoknya; kitab yang tepat membuka cerita singkat di dalamnya. | hindu-3-1 | BS hlm. 5-7 |
+| `alat-kartu-tri-murti` | Kartu Tri Murti | Pendidikan Agama Hindu (semua kelas SD) | Tiga kartu dewa: Brahma, Wisnu, Siwa. Depan: gambar dewa penuh hormat; belakang: tugas (mencipta, memelihara, melebur), dan pada bab berikutnya sakti, kendaraan, senjata, warna, dan arah mata angin. Dipakai untuk memasangkan dewa dengan tugas dan atributnya. Ikonografi dicek guru agama Hindu. | hindu-3-1, hindu-3-2 | BS hlm. 6, 13-15, 34-52 |
