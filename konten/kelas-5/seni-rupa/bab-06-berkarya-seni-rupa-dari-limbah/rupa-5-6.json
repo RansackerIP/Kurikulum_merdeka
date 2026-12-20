@@ -1,0 +1,844 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-5-6",
+    "kelas": 5,
+    "mapel": "rupa",
+    "nomor": 6,
+    "judul": "Berkarya Seni Rupa dari Limbah",
+    "konsep": "menemukan dan memilah limbah di sekitar, menyiapkannya dengan aman, lalu merancang dan membuat karya seni yang bermanfaat, seperti vas bunga dari botol bekas",
+    "tujuan": [
+      "Peserta didik dapat menemukan limbah yang terdapat di lingkungan sekitar.",
+      "Peserta didik dapat menyeleksi limbah yang akan digunakan sebagai bahan karya seni.",
+      "Peserta didik dapat menjelaskan tahapan dalam membuat karya seni dari limbah.",
+      "Peserta didik dapat merancang produk karya seni yang akan dibuat dari limbah.",
+      "Peserta didik dapat menciptakan karya seni dengan memananfaatkan limbah yang tersedia di sekitar kita."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas V (Edisi Revisi 2024) hlm. 161-183 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pendahuluan, Kegiatan 1-2, materi esensial, uji kompetensi praktik, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = uji kompetensi, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "limbah",
+      "arti": "Sisa atau barang yang sudah tidak terpakai, misalnya dari rumah atau sekolah."
+    },
+    {
+      "kata": "memilah",
+      "arti": "Memisahkan limbah menurut jenis dan bentuknya."
+    },
+    {
+      "kata": "menyeleksi",
+      "arti": "Memilih limbah yang layak dijadikan bahan karya."
+    },
+    {
+      "kata": "reduce",
+      "arti": "Mengurangi sampah."
+    },
+    {
+      "kata": "reuse",
+      "arti": "Menggunakan ulang barang."
+    },
+    {
+      "kata": "recycle",
+      "arti": "Mendaur ulang barang menjadi produk baru."
+    },
+    {
+      "kata": "alat pelindung diri",
+      "arti": "Perlengkapan untuk menjaga diri saat bekerja dengan limbah, misalnya sarung tangan."
+    },
+    {
+      "kata": "bahan tambahan",
+      "arti": "Bahan lain untuk melengkapi karya, misalnya cat dan hiasan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "limbah-tidak-berguna",
+      "anggapan": "Limbah sama sekali tidak berguna.",
+      "pelurusan": "Limbah bisa diolah menjadi karya seni yang indah dan bermanfaat."
+    },
+    {
+      "id": "semua-limbah-bisa",
+      "anggapan": "Semua limbah bisa langsung dipakai.",
+      "pelurusan": "Limbah perlu dipilah, diseleksi, dan dibersihkan lebih dulu."
+    },
+    {
+      "id": "tanpa-pelindung",
+      "anggapan": "Berkarya dengan limbah tidak perlu hati-hati.",
+      "pelurusan": "Jaga kebersihan dan keamanan, serta pakai alat pelindung diri."
+    },
+    {
+      "id": "sampah-urusan-pabrik",
+      "anggapan": "Sampah hanya datang dari pabrik.",
+      "pelurusan": "Rumah kita sendiri juga terus menghasilkan limbah setiap hari."
+    }
+  ],
+  "materi": [
+    {
+      "id": "limbah-di-sekitar",
+      "judul": "Limbah di sekitar kita",
+      "penjelasan": [
+        "Rumah kita sendiri terus menghasilkan limbah setiap hari.",
+        "Sekolah juga menghasilkan limbah.",
+        "Dengan mengurangi sampah dari rumah, kita ikut mengurangi sampah dunia.",
+        "Limbah keluarga bisa dijadikan karya seni yang indah.",
+        "Cari limbah di sekolah atau bawa dari rumah."
+      ],
+      "contoh": [
+        "Botol air mineral bekas.",
+        "Kaleng dan kardus bekas."
+      ],
+      "ideInteraksi": "Anak menelusuri dapur dan halaman sekolah virtual untuk menemukan limbah.",
+      "gambar": [
+        "Limbah rumah tangga sehari-hari dalam keranjang."
+      ]
+    },
+    {
+      "id": "manfaat-berkarya-limbah",
+      "judul": "Mengapa berkarya dari limbah?",
+      "penjelasan": [
+        "Membuat produk baru dari limbah ikut menjaga alam.",
+        "Kita mengurangi pemakaian bahan baku baru dan energi.",
+        "Kita juga mengurangi polusi, kerusakan lahan, dan gas rumah kaca.",
+        "Karya dari limbah bisa membawa pesan menjaga lingkungan.",
+        "Limbah sering punya bentuk dan tekstur yang unik.",
+        "Bentuk unik itu memicu imajinasi dan kreativitas."
+      ],
+      "contoh": [
+        "Kaleng bekas yang menjadi tempat pensil."
+      ],
+      "ideInteraksi": "Anak menyeret limbah ke mesin kreasi dan melihat bumi di layar tampak lebih bersih.",
+      "gambar": [
+        "Contoh kreasi karya dari limbah."
+      ]
+    },
+    {
+      "id": "memilah-limbah",
+      "judul": "Memilah limbah",
+      "penjelasan": [
+        "Limbah dipilah menurut jenis dan bentuknya.",
+        "Kelompoknya: limbah organik, limbah anorganik, serta limbah beracun dan berbahaya.",
+        "Pemilahan butuh pengamatan dan pengetahuan tentang jenis limbah.",
+        "Pisahkan limbah padat yang bisa dipakai dan yang tidak.",
+        "Pilih limbah yang akan dipakai sebagai bahan karya."
+      ],
+      "contoh": [
+        "Botol plastik dikumpulkan bersama botol plastik lainnya."
+      ],
+      "ideInteraksi": "Meja pilah: anak menyeret tiap limbah ke wadah kelompoknya.",
+      "gambar": [
+        "Anak memilah sampah ke beberapa wadah."
+      ]
+    },
+    {
+      "id": "tiga-r",
+      "judul": "Mengelola limbah dengan 3R",
+      "penjelasan": [
+        "Pengelolaan limbah dimulai dari pemilahan dan pengumpulan.",
+        "Lalu pemrosesan, pendistribusian, dan pembuatan produk baru.",
+        "Undang-undang meminta sampah dipilah sejak dari sumbernya.",
+        "Prinsipnya reduce, reuse, dan recycle.",
+        "Reduce artinya mengurangi, reuse artinya menggunakan ulang.",
+        "Recycle artinya mendaur ulang."
+      ],
+      "contoh": [
+        "Membawa botol minum sendiri mengurangi sampah botol."
+      ],
+      "ideInteraksi": "Anak menempel kartu reduce, reuse, recycle pada contoh kegiatan yang cocok.",
+      "gambar": [
+        "Tiga ikon 3R: mengurangi, menggunakan ulang, mendaur ulang."
+      ]
+    },
+    {
+      "id": "siapkan-limbah",
+      "judul": "Menyiapkan limbah dengan aman",
+      "penjelasan": [
+        "Seleksi limbah yang bisa dipakai sebagai bahan karya.",
+        "Bersihkan limbah terpilih dari sisa kotoran.",
+        "Tentukan bahan tambahan yang dibutuhkan.",
+        "Jaga kebersihan dan keamanan saat menyentuh limbah.",
+        "Pakai alat dan bahan pelindung diri yang tepat."
+      ],
+      "contoh": [
+        "Mencuci botol bekas sebelum dipotong."
+      ],
+      "ideInteraksi": "Anak memakai sarung tangan virtual, lalu mencuci dan mengeringkan limbah sebelum dipakai.",
+      "gambar": [
+        "Anak bersarung tangan mencuci botol bekas."
+      ]
+    },
+    {
+      "id": "rancang-karya-limbah",
+      "judul": "Merancang karya dari limbah",
+      "penjelasan": [
+        "Gali ide karya yang ingin dibuat.",
+        "Tentukan produk serta alat dan bahan yang dipakai.",
+        "Analisis jenis limbah yang dipakai.",
+        "Pilih teknik yang cocok, misalnya memotong atau merangkai dengan bahan lain.",
+        "Susun jadwal pembuatan dengan batas waktu yang jelas.",
+        "Kerjakan sendiri atau bersama kelompok."
+      ],
+      "contoh": [
+        "Rencana: tempat pensil dari kaleng, dihias kertas warna."
+      ],
+      "ideInteraksi": "Anak mengisi kartu rancangan: limbah, produk, teknik, bahan tambahan.",
+      "gambar": [
+        "Kartu rancangan karya dengan sketsa produk."
+      ]
+    },
+    {
+      "id": "vas-botol",
+      "judul": "Membuat vas bunga dari botol bekas",
+      "penjelasan": [
+        "Siapkan botol bekas air mineral, cat akrilik, kuas, dan hiasan.",
+        "Botol bisa diganti plastik lain, kaleng, atau kertas.",
+        "Gambar pola potongan pada botol.",
+        "Potong mengikuti pola dengan cutter atau pisau, lalu rapikan.",
+        "Warnai dengan cat, lalu hias dengan warna lain.",
+        "Setelah cat kering, vas bisa dipakai untuk menanam bunga."
+      ],
+      "contoh": [
+        "Vas botol bergambar karakter lucu."
+      ],
+      "ideInteraksi": "Anak menggambar pola potong di botol virtual, lalu memilih warna dan hiasan.",
+      "gambar": [
+        "Langkah bergambar membuat vas bunga dari botol."
+      ]
+    },
+    {
+      "id": "pamer-karya-limbah",
+      "judul": "Memamerkan karya dari limbah",
+      "penjelasan": [
+        "Tunjukkan karya yang sudah selesai.",
+        "Ceritakan proses pembuatannya.",
+        "Diskusikan dan beri tanggapan pada karya teman.",
+        "Karya yang baik punya bentuk dan fungsi yang baik.",
+        "Karya bisa dipamerkan di acara sekolah.",
+        "Pameran bisa sekaligus menjadi kampanye mengurangi sampah."
+      ],
+      "contoh": [
+        "Pameran karya daur ulang di halaman sekolah."
+      ],
+      "ideInteraksi": "Anak menata karya di pameran virtual dan menulis satu pesan lingkungan untuk pengunjung.",
+      "gambar": [
+        "Anak menunjukkan karya dari limbah di pameran kelas."
+      ]
+    }
+  ],
+  "ideGame": "Bengkel Daur Kreasi: anak mengumpulkan limbah dari rumah dan sekolah virtual, memilahnya ke wadah yang tepat, membersihkan limbah terpilih, lalu memilih rancangan produk. Setiap karya yang selesai mengurangi tumpukan sampah di peta desa dan menambah pohon hijau.",
+  "rangkuman": [
+    "Rumah dan sekolah menghasilkan limbah setiap hari.",
+    "Limbah dipilah menurut jenis dan bentuknya, lalu diseleksi.",
+    "Limbah terpilih dibersihkan dan disiapkan dengan aman.",
+    "Prinsip mengelola sampah: reduce, reuse, dan recycle.",
+    "Rancang dan buat karya yang indah dan bermanfaat, seperti vas dari botol bekas."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengumpulkan limbah rumah, memilahnya, lalu membuat karya bersama keluarga.",
+      "belum-konsisten": "Tanyakan, \"Limbah ini bisa dipakai untuk apa?\" Bantu anak memilih satu limbah yang aman.",
+      "perlu-didampingi": "Mulai dari mencuci dan memilah botol atau kardus bekas. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Limbah di sekitar kita",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Sumber limbah",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Menurut buku, siapa penghasil limbah yang tidak pernah berhenti?",
+                "pilihan": [
+                  {
+                    "id": "rumah",
+                    "label": "Rumah kita sendiri"
+                  },
+                  {
+                    "id": "hutan",
+                    "label": "Hutan lindung"
+                  },
+                  {
+                    "id": "laut",
+                    "label": "Laut lepas"
+                  }
+                ],
+                "kunci": "rumah",
+                "petunjuk": "Pikirkan tempat kamu tinggal.",
+                "alasan": "Rumah kita sendiri adalah produsen limbah yang tidak pernah berhenti."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa akibatnya bila kita mengurangi sampah dari rumah?",
+                "pilihan": [
+                  {
+                    "id": "global",
+                    "label": "Ikut mengurangi sampah dunia"
+                  },
+                  {
+                    "id": "tambah",
+                    "label": "Sampah dunia bertambah"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Tidak ada pengaruhnya"
+                  }
+                ],
+                "kunci": "global",
+                "petunjuk": "Langkah kecil di rumah berpengaruh luas.",
+                "alasan": "Dengan mengurangi sampah dari rumah, kita ikut berperan mengurangi sampah secara global."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Mengenali limbah",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk limbah?",
+                "pilihan": [
+                  {
+                    "id": "botol",
+                    "label": "Botol plastik bekas",
+                    "gambar": "Botol air mineral yang sudah kosong"
+                  },
+                  {
+                    "id": "gelas",
+                    "label": "Gelas baru",
+                    "gambar": "Gelas baru di lemari"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "Buku baru",
+                    "gambar": "Buku pelajaran baru"
+                  }
+                ],
+                "kunci": "botol",
+                "petunjuk": "Limbah adalah barang yang sudah tidak terpakai.",
+                "alasan": "Botol air mineral yang sudah kosong adalah limbah yang sering dijumpai."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk limbah rumah tangga?",
+                "pilihan": [
+                  {
+                    "id": "kaleng",
+                    "label": "Kaleng bekas",
+                    "gambar": "Kaleng bekas yang sudah kosong"
+                  },
+                  {
+                    "id": "sepatu",
+                    "label": "Sepatu baru",
+                    "gambar": "Sepasang sepatu baru"
+                  },
+                  {
+                    "id": "tas",
+                    "label": "Tas baru",
+                    "gambar": "Tas sekolah baru"
+                  }
+                ],
+                "kunci": "kaleng",
+                "petunjuk": "Cari barang bekas.",
+                "alasan": "Kaleng bekas termasuk limbah rumah tangga dan bisa menjadi bahan karya."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Manfaat berkarya dari limbah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa membuat produk baru dari limbah membantu alam?",
+                "pilihan": [
+                  {
+                    "id": "baku",
+                    "label": "Mengurangi pemakaian bahan baku baru"
+                  },
+                  {
+                    "id": "tambah",
+                    "label": "Menambah tumpukan sampah"
+                  },
+                  {
+                    "id": "boros",
+                    "label": "Memboroskan energi"
+                  }
+                ],
+                "kunci": "baku",
+                "petunjuk": "Limbah dipakai sebagai bahan, jadi bahan baru tidak perlu.",
+                "alasan": "Memakai limbah berarti mengurangi bahan baku baru, energi, polusi, dan kerusakan lahan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa limbah bisa memicu kreativitas?",
+                "pilihan": [
+                  {
+                    "id": "unik",
+                    "label": "Bentuk dan teksturnya sering unik"
+                  },
+                  {
+                    "id": "baru",
+                    "label": "Semua limbah masih baru"
+                  },
+                  {
+                    "id": "mahal",
+                    "label": "Harganya mahal"
+                  }
+                ],
+                "kunci": "unik",
+                "petunjuk": "Perhatikan bentuk limbah yang beragam.",
+                "alasan": "Limbah sering punya bentuk dan tekstur unik yang memicu imajinasi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memilah dan mengelola limbah",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Kelompok limbah",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Limbah dipilah menjadi kelompok apa saja?",
+                "pilihan": [
+                  {
+                    "id": "jenis",
+                    "label": "Organik, anorganik, beracun dan berbahaya"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Besar, sedang, dan kecil"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Merah, kuning, dan hijau"
+                  }
+                ],
+                "kunci": "jenis",
+                "petunjuk": "Lihat peta kompetensi bab ini.",
+                "alasan": "Peta kompetensi bab membagi limbah menjadi organik, anorganik, serta beracun dan berbahaya."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Saat memilah, limbah dikelompokkan menurut apa?",
+                "pilihan": [
+                  {
+                    "id": "jenis",
+                    "label": "Jenis dan bentuknya"
+                  },
+                  {
+                    "id": "pemilik",
+                    "label": "Nama pemiliknya"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "Waktu dibuangnya"
+                  }
+                ],
+                "kunci": "jenis",
+                "petunjuk": "Amati bahan dan wujud limbah.",
+                "alasan": "Limbah diseleksi dengan memilahnya sesuai jenis dan bentuknya."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Prinsip 3R",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan istilah dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Reduce",
+                    "kanan": "Mengurangi"
+                  },
+                  {
+                    "kiri": "Reuse",
+                    "kanan": "Menggunakan ulang"
+                  },
+                  {
+                    "kiri": "Recycle",
+                    "kanan": "Mendaur ulang"
+                  }
+                ],
+                "petunjuk": "Re-use: use artinya pakai.",
+                "alasan": "Reduce mengurangi, reuse menggunakan ulang, recycle mendaur ulang."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan arti dengan istilahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Mendaur ulang",
+                    "kanan": "Recycle"
+                  },
+                  {
+                    "kiri": "Mengurangi",
+                    "kanan": "Reduce"
+                  },
+                  {
+                    "kiri": "Menggunakan ulang",
+                    "kanan": "Reuse"
+                  }
+                ],
+                "petunjuk": "Recycle mengandung kata cycle, artinya putaran.",
+                "alasan": "Mendaur ulang = recycle, mengurangi = reduce, menggunakan ulang = reuse."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Urutan mengelola limbah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan pengelolaan limbah.",
+                "butir": [
+                  "Pemilahan",
+                  "Pengumpulan",
+                  "Pemrosesan",
+                  "Pendistribusian",
+                  "Pembuatan produk baru"
+                ],
+                "petunjuk": "Pemilahan dilakukan paling awal.",
+                "alasan": "Urutan menurut buku: pemilahan, pengumpulan, pemrosesan, pendistribusian, lalu pembuatan produk baru."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan mencari bahan karya dari limbah.",
+                "butir": [
+                  "Cari limbah di sekitar sekolah",
+                  "Identifikasi limbah yang ditemukan",
+                  "Pilah limbah sesuai jenisnya",
+                  "Seleksi limbah untuk bahan karya",
+                  "Bersihkan limbah terpilih"
+                ],
+                "petunjuk": "Limbah dibersihkan setelah dipilih.",
+                "alasan": "Cari, identifikasi, pilah, seleksi, lalu bersihkan limbah terpilih."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menyiapkan bahan dengan aman",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bersih dan aman",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Setelah limbah diseleksi, apa yang dilakukan sebelum dipakai?",
+                "pilihan": [
+                  {
+                    "id": "bersih",
+                    "label": "Dibersihkan dari sisa kotoran"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Langsung dibuang lagi"
+                  },
+                  {
+                    "id": "simpan",
+                    "label": "Disimpan tanpa dicuci"
+                  }
+                ],
+                "kunci": "bersih",
+                "petunjuk": "Bahan karya harus bersih.",
+                "alasan": "Limbah yang terseleksi dibersihkan dari sisa kotoran sebelum dijadikan bahan karya."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang perlu kamu pahami sebelum berkarya dengan limbah?",
+                "pilihan": [
+                  {
+                    "id": "aman",
+                    "label": "Kebersihan, keamanan, dan alat pelindung diri"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga barang bekas"
+                  },
+                  {
+                    "id": "merek",
+                    "label": "Merek botol yang dipakai"
+                  }
+                ],
+                "kunci": "aman",
+                "petunjuk": "Limbah bisa kotor atau berbahaya.",
+                "alasan": "Prasyarat bab ini adalah pengetahuan kebersihan, keamanan, dan penggunaan alat pelindung diri."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyeleksi limbah",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apakah semua limbah dapat dijadikan bahan karya?",
+                "pilihan": [
+                  {
+                    "id": "seleksi",
+                    "label": "Tidak, limbah perlu diseleksi dulu"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Ya, semua langsung bisa dipakai"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak ada yang bisa dipakai"
+                  }
+                ],
+                "kunci": "seleksi",
+                "petunjuk": "Ingat langkah menyeleksi.",
+                "alasan": "Limbah diseleksi dulu: mana yang dapat dipakai sebagai bahan karya dan mana yang tidak."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "cerita": "Dimas menemukan botol plastik, baterai bekas yang bocor, dan pecahan kaca.",
+                "tanya": "Limbah mana yang paling aman dipakai Dimas untuk berkarya?",
+                "pilihan": [
+                  {
+                    "id": "botol",
+                    "label": "Botol plastik yang sudah dicuci"
+                  },
+                  {
+                    "id": "baterai",
+                    "label": "Baterai bekas yang bocor"
+                  },
+                  {
+                    "id": "kaca",
+                    "label": "Pecahan kaca"
+                  }
+                ],
+                "kunci": "botol",
+                "petunjuk": "Pilih yang bersih dan tidak berbahaya.",
+                "alasan": "Botol plastik yang sudah dicuci aman dipakai. Baterai bocor dan pecahan kaca berbahaya."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bahan vas bunga",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Selain botol, bahan apa yang bisa dipakai untuk vas bunga?",
+                "pilihan": [
+                  {
+                    "id": "kaleng",
+                    "label": "Kaleng bekas"
+                  },
+                  {
+                    "id": "es",
+                    "label": "Es batu"
+                  },
+                  {
+                    "id": "roti",
+                    "label": "Roti"
+                  }
+                ],
+                "kunci": "kaleng",
+                "petunjuk": "Pilih limbah yang kuat dan bisa diisi tanah.",
+                "alasan": "Buku menyebut plastik lain, botol lain, kaleng, atau kertas sebagai bahan alternatif."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Pewarna apa yang disebut buku untuk vas botol?",
+                "pilihan": [
+                  {
+                    "id": "akrilik",
+                    "label": "Cat akrilik"
+                  },
+                  {
+                    "id": "teh",
+                    "label": "Air teh"
+                  },
+                  {
+                    "id": "minyak",
+                    "label": "Minyak goreng"
+                  }
+                ],
+                "kunci": "akrilik",
+                "petunjuk": "Cat ini dioles dengan kuas.",
+                "alasan": "Vas diwarnai dengan cat akrilik atau pewarna lain yang tersedia."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Menciptakan karya dari limbah",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah kerja",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat vas bunga dari botol.",
+                "butir": [
+                  "Gambar pola potongan pada botol",
+                  "Potong mengikuti pola",
+                  "Rapikan hasil potongan",
+                  "Warnai dengan cat",
+                  "Hias dengan warna lain",
+                  "Pakai setelah cat kering"
+                ],
+                "petunjuk": "Pola digambar sebelum memotong.",
+                "alasan": "Gambar pola, potong, rapikan, warnai, hias, lalu pakai setelah cat kering."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap proyek karya dari limbah.",
+                "butir": [
+                  "Amati contoh karya dari limbah",
+                  "Rancang produk dan pilih bahan",
+                  "Susun jadwal pembuatan",
+                  "Buat karya dari limbah",
+                  "Tunjukkan dan ceritakan prosesnya"
+                ],
+                "petunjuk": "Rancangan dibuat setelah melihat contoh.",
+                "alasan": "Tahap PjBL: amati, rancang, susun jadwal, buat, lalu tunjukkan hasilnya."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Teknik mengolah limbah",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Sebelum berkarya, apa yang perlu dianalisis dari limbah?",
+                "pilihan": [
+                  {
+                    "id": "jenis",
+                    "label": "Jenis limbah dan teknik yang cocok"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga limbah di pasar"
+                  },
+                  {
+                    "id": "asal",
+                    "label": "Siapa yang membuangnya"
+                  }
+                ],
+                "kunci": "jenis",
+                "petunjuk": "Tiap limbah butuh cara olah berbeda.",
+                "alasan": "Jenis limbah perlu dianalisis supaya teknik dan prosedurnya sesuai."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Teknik apa yang disebut buku untuk mengolah limbah?",
+                "pilihan": [
+                  {
+                    "id": "potong",
+                    "label": "Memotong atau merangkai dengan bahan lain"
+                  },
+                  {
+                    "id": "bakar",
+                    "label": "Membakar sampai habis"
+                  },
+                  {
+                    "id": "timbun",
+                    "label": "Menimbun di tanah"
+                  }
+                ],
+                "kunci": "potong",
+                "petunjuk": "Pilih cara yang menghasilkan karya.",
+                "alasan": "Buku menyebut teknik seperti memotong atau merangkai dengan bahan tambahan lain."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Menilai dan memamerkan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Dalam rubrik, apa yang dinilai dari benda hasil karya limbah?",
+                "pilihan": [
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk dan fungsinya"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Berat limbahnya"
+                  },
+                  {
+                    "id": "asal",
+                    "label": "Tempat limbah ditemukan"
+                  }
+                ],
+                "kunci": "bentuk",
+                "petunjuk": "Karya harus indah dan bermanfaat.",
+                "alasan": "Rubrik menilai persiapan, langkah kerja, keselamatan dan kebersihan, serta bentuk dan fungsi benda."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Pameran karya dari limbah bisa sekaligus menjadi apa?",
+                "pilihan": [
+                  {
+                    "id": "kampanye",
+                    "label": "Kampanye mengurangi sampah"
+                  },
+                  {
+                    "id": "lomba",
+                    "label": "Lomba membuang sampah"
+                  },
+                  {
+                    "id": "pasar",
+                    "label": "Pasar barang baru"
+                  }
+                ],
+                "kunci": "kampanye",
+                "petunjuk": "Karya membawa pesan untuk orang lain.",
+                "alasan": "Pameran karya limbah bisa disertai kampanye kesadaran lingkungan tentang pengurangan sampah."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -139,3 +139,4 @@ Status:
 | 5 | seni-rupa | 3 | Menggambar Objek dengan Proporsi dan Komposisi | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-03-menggambar-objek-dengan-proporsi-dan-komposisi/` |
 | 5 | seni-rupa | 4 | Mengeksplorasi Simpul dan Berkarya Makrame | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-04-mengeksplorasi-simpul-dan-berkarya-makrame/` |
 | 5 | seni-rupa | 5 | Mengeksplorasi dan Berkarya Anyaman | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-05-mengeksplorasi-dan-berkarya-anyaman/` |
+| 5 | seni-rupa | 6 | Berkarya Seni Rupa dari Limbah | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-06-berkarya-seni-rupa-dari-limbah/` |

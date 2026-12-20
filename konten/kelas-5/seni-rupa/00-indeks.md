@@ -13,3 +13,4 @@ Urutan mengikuti buku (6 bab; semester 1 = Bab I-III, semester 2 = Bab IV-VI men
 | 3 | Menggambar Objek dengan Proporsi dan Komposisi | `rupa-5-3` | `bab-03-menggambar-objek-dengan-proporsi-dan-komposisi/` | 93-110 | Mengalami, Merefleksikan, Berdampak | `rupa-5-1`, `rupa-4-1` | review-guru |
 | 4 | Mengeksplorasi Simpul dan Berkarya Makrame | `rupa-5-4` | `bab-04-mengeksplorasi-simpul-dan-berkarya-makrame/` | 111-134 | Merefleksikan, Berpikir dan Bekerja Artistik, Berdampak | `rupa-4-2` | review-guru |
 | 5 | Mengeksplorasi dan Berkarya Anyaman | `rupa-5-5` | `bab-05-mengeksplorasi-dan-berkarya-anyaman/` | 135-160 | Mengalami, Berpikir dan Bekerja Artistik, Menciptakan | `rupa-5-2`, `rupa-4-2` | review-guru |
+| 6 | Berkarya Seni Rupa dari Limbah | `rupa-5-6` | `bab-06-berkarya-seni-rupa-dari-limbah/` | 161-183 | Mengalami, Berpikir dan Bekerja Artistik, Berdampak | `rupa-4-6` | review-guru |
