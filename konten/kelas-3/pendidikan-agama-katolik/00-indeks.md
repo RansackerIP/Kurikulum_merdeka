@@ -14,5 +14,5 @@ Halaman PDF: Buku Guru = halaman cetak + 16; Buku Siswa = halaman cetak + 14.
 | 1 | Aku Tumbuh dan Berkembang dalam Kebaikan | `katolik-3-1` | `bab-01-aku-tumbuh-dan-berkembang-dalam-kebaikan/` | 1-18 / 13-32 | Pribadi Peserta Didik | `katolik-2-1` (disimpulkan) | review-guru |
 | 2 | Allah Menyelamatkan melalui Tokoh-tokoh Perjanjian Lama | `katolik-3-2` | `bab-02-allah-menyelamatkan-melalui-tokoh-tokoh-perjanjian-lama/` | 19-54 / 33-66 | Yesus Kristus | `katolik-2-2` (disimpulkan) | review-guru |
 | 3 | Yesus Tampil di Depan Umum | `katolik-3-3` | `bab-03-yesus-tampil-di-depan-umum/` | 55-84 / 67-102 | Yesus Kristus | `katolik-2-3` (disimpulkan) | review-guru |
-| 4 | Tanda dan Sarana Keselamatan Allah | `katolik-3-4` | – | 85-122 / 103-152 | Gereja | – | mentah |
+| 4 | Tanda dan Sarana Keselamatan Allah | `katolik-3-4` | `bab-04-tanda-dan-sarana-keselamatan-allah/` | 85-122 / 103-152 | Gereja | `katolik-3-3`, `katolik-2-4` (disimpulkan) | review-guru |
 | 5 | Mewujudkan Iman dalam Masyarakat | `katolik-3-5` | – | 123-158 / 153-194 | Masyarakat | – | mentah |
