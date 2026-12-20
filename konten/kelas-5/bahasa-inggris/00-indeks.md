@@ -21,7 +21,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah
 | 7 | How tall are you? | `big-5-7` | `bab-07-how-tall-are-you/` | 68-76 / 61-68 | `big-2-8`, `big-2-9` | review-guru |
 | 8 | The giraffe is taller than the deer | `big-5-8` | `bab-08-the-giraffe-is-taller-than-the-deer/` | 76-85 / 69-76 | `big-5-7` | review-guru |
 | 9 | The elephant is the biggest | `big-5-9` | `bab-09-the-elephant-is-the-biggest/` | 86-98 / 77-86 | `big-5-8` | review-guru |
+| 10 | I like playing "balap karung" | `big-5-10` | `bab-10-i-like-playing-balap-karung/` | 99-110 / 87-98 | `big-3-5`, `big-3-10` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 2-4 (buku tidak menuliskan prasyarat); mohon dicek guru.
-
-Belum diolah: unit 10 (I like playing "balap karung").

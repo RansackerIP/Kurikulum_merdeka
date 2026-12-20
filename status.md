@@ -143,3 +143,4 @@ Status:
 | 5 | bahasa-inggris | 7 | How tall are you? | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-07-how-tall-are-you/ |
 | 5 | bahasa-inggris | 8 | The giraffe is taller than the deer | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-08-the-giraffe-is-taller-than-the-deer/ |
 | 5 | bahasa-inggris | 9 | The elephant is the biggest | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-09-the-elephant-is-the-biggest/ |
+| 5 | bahasa-inggris | 10 | I like playing "balap karung" | review-guru | 2026-12-20 | konten/kelas-5/bahasa-inggris/bab-10-i-like-playing-balap-karung/ |
