@@ -87,7 +87,6 @@ Status:
 | 5 | seni-rupa | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 5 | seni-tari | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
 | 5 | seni-teater | ada (Edisi Revisi 2024) | tidak ditemukan (hanya Panduan Guru) |
-| 5 | pendidikan-agama-islam | ada (2021) | ada (2021) |
 | 5 | pendidikan-agama-kristen | ada (2021) | ada (2021) |
 | 5 | pendidikan-agama-katolik | ada (2021) | ada (2021) |
 | 5 | pendidikan-agama-hindu | ada (2021) | ada (2021) |
@@ -134,3 +133,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 5 | pendidikan-agama-islam | 1 | Menyayangi Anak Yatim | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-01-menyayangi-anak-yatim/ |

@@ -1,0 +1,12 @@
+# Pendidikan Agama Islam dan Budi Pekerti Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Guru: Buku Panduan Guru Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas V, Soleh Baedowi dan Hairil Muhammad Anwar, 2021 (ISBN 978-602-244-726-9) (`sumber/kelas-5/pendidikan-agama-islam/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas V, Soleh Baedowi dan Hairil Muhammad Anwar, 2021 (ISBN 978-602-244-725-5) (`sumber/kelas-5/pendidikan-agama-islam/buku-siswa.pdf`; hasil pindai tanpa lapisan teks, dibaca dengan OCR dan dicek pada gambar halaman)
+
+Urutan mengikuti buku. Bab 1-5 semester 1, bab 6-10 semester 2 (CP per tahun, Buku Guru hlm. 3-5). Subbab A, B, C, ... mengikuti Buku Siswa. Offset halaman PDF: Buku Guru = halaman cetak + 12, Buku Siswa = halaman cetak + 18.
+Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dicocokkan guru dengan buku. Elemen per bab dipetakan penyusun dari CP kelas V per tahun (Buku Guru tidak menulis elemen per bab).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Menyayangi Anak Yatim | `islam-5-1` | `bab-01-menyayangi-anak-yatim/` | 1-30 / 13-36 | `islam-4-6` `islam-3-1` | review-guru |
