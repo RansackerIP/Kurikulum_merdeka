@@ -13,3 +13,4 @@ Halaman PDF: Buku Guru = halaman cetak + 14; Buku Siswa = halaman cetak + 18.
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Aku Warga Indonesia dan Warga Dunia | `katolik-6-1` | `bab-01-aku-warga-indonesia-dan-warga-dunia/` | 1-44 / 17-74 | Pribadi Peserta Didik | `katolik-5-1` (disimpulkan) | review-guru |
 | 2 | Umat Allah Merindukan Juruselamat | `katolik-6-2` | `bab-02-umat-allah-merindukan-juruselamat/` | 45-106 / 75-144 | Yesus Kristus | `katolik-5-2`, `katolik-5-3` (disimpulkan) | review-guru |
+| 3 | Gereja Melanjutkan Karya Sang Juruselamat | `katolik-6-3` | `bab-03-gereja-melanjutkan-karya-sang-juruselamat/` | 107-146 / 145-186 | Gereja | `katolik-5-4` (disimpulkan) | review-guru |
