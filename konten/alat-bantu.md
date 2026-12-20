@@ -4,6 +4,8 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
-| – | – | – | – | – | – |
+| `alat-kartu-ayat-quran` | Kartu ayat surah pendek | Pendidikan Agama Islam (semua kelas SD) | Satu kartu per ayat berisi teks Arab (rasm Mushaf Standar Indonesia seperti Buku Siswa) dan nomor ayat dalam bingkai hias. Kartu diketuk: rekaman qari membacakan ayat. Kartu bisa diacak lalu diseret ke urutan, atau sebagian kata ditutup untuk latihan hafalan. Teks Arab dicek guru. | islam-2-1 | BS kls 2 hlm. 5, 27 |
+| `alat-huruf-sambung` | Tabel huruf hijaiah bersambung | Pendidikan Agama Islam (semua kelas SD) | Tabel bentuk huruf tunggal, di awal, di tengah, dan di akhir kata. Huruf tunggal diseret ke kotak dan berubah bentuk. Enam huruf (ا د ذ ر ز و) menyala berbeda karena tidak bisa disambung ke huruf sesudahnya. Bisa dipakai menyusun kata dari huruf tunggal. | islam-2-1 | BS kls 2 hlm. 14-18 |
+| `alat-peta-makhraj` | Peta tempat keluar huruf (makhārijul ḥurūf) | Pendidikan Agama Islam (semua kelas SD) | Gambar kepala dan mulut dari samping dengan lima daerah: rongga mulut (al-Jauf), tenggorokan (al-Ḥalq), lidah (al-Lisān), dua bibir (asy-Syafatain), hidung (al-Khaisyūm). Daerah diketuk: menyala dan huruf-hurufnya dibacakan. Huruf bisa diseret ke daerahnya. | islam-2-1 | BS kls 2 hlm. 19-21 |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
