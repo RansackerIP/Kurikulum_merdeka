@@ -136,5 +136,5 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | pendidikan-pancasila | 1 | Aku dan Teman-Temanku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-pancasila/bab-01-aku-dan-teman-temanku/ |
 | 1 | pendidikan-pancasila | 2 | Aku Patuh pada Aturan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-pancasila/bab-02-aku-patuh-pada-aturan/ |
-| 1 | pendidikan-pancasila | 3 | Aku Mengenal Indonesia | mentah | 2026-12-20 | – |
+| 1 | pendidikan-pancasila | 3 | Aku Mengenal Indonesia | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-pancasila/bab-03-aku-mengenal-indonesia/ |
 | 1 | pendidikan-pancasila | 4 | Aku dan Lingkunganku | mentah | 2026-12-20 | – |
