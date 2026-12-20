@@ -11,7 +11,7 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 | No | Bab | Id | Folder | Pembelajaran | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|--------------|-----------------|-----------|--------|
 | 1 | Ragam Budaya dan Tokoh Teladan | `buddha-5-1` | `bab-01-ragam-budaya-dan-tokoh-teladan/` | 1-7 | 1-46 / 21-70 | `buddha-4-3` | review-guru |
-| 2 | Bahasa dan Budaya dalam Agamaku | `buddha-5-2` | `bab-02-bahasa-dan-budaya-dalam-agamaku/` | 8-11 | 47-74 / 71-92 | – | mentah |
+| 2 | Bahasa dan Budaya dalam Agamaku | `buddha-5-2` | `bab-02-bahasa-dan-budaya-dalam-agamaku/` | 8-11 | 47-74 / 71-92 | `buddha-4-2`, `buddha-5-1` | review-guru |
 | 3 | Meneladan Bodhisattva dan Buddha | `buddha-5-3` | `bab-03-meneladan-bodhisattva-dan-buddha/` | 12-18 | 75-116 / 93-130 | – | mentah |
 | 4 | Aku Memuja | `buddha-5-4` | `bab-04-aku-memuja/` | 19-24 | 117-158 / 131-164 | – | mentah |
 | 5 | Keragaman dalam Masyarakat | `buddha-5-5` | `bab-05-keragaman-dalam-masyarakat/` | 25-29 | 159-186 / 165-188 | – | mentah |
