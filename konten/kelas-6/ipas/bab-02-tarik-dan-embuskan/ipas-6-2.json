@@ -1,0 +1,1261 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-6-2",
+    "kelas": 6,
+    "mapel": "ipas",
+    "nomor": 2,
+    "judul": "Tarik dan Embuskan",
+    "konsep": "sistem pernapasan manusia: organ pernapasan dan fungsinya, inspirasi dan ekspirasi, pertukaran oksigen dan karbon dioksida di alveoli, polusi udara dan gangguan pernapasan, kapasitas paru-paru, serta gaya hidup sehat untuk pernapasan",
+    "tujuan": [
+      "Peserta didik mampu menerapkan cara menjaga kesehatan diri dengan menggunakan pemahamannya mengenai sistem pernapasan."
+    ],
+    "sumber": "Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI (Edisi Revisi) (2025) hlm. 55-88; Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI (Edisi Revisi) (2025) hlm. 33-60.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru hlm. 56 (TP 6.2). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "sistem pernapasan",
+      "arti": "Rangkaian organ yang memasukkan oksigen dan mengeluarkan karbon dioksida."
+    },
+    {
+      "kata": "oksigen",
+      "arti": "Gas dari udara yang dibutuhkan sel tubuh untuk menghasilkan energi."
+    },
+    {
+      "kata": "karbon dioksida",
+      "arti": "Gas sisa pernapasan yang dikeluarkan saat mengembuskan napas."
+    },
+    {
+      "kata": "alveoli",
+      "arti": "Kantung udara kecil di paru-paru tempat pertukaran gas."
+    },
+    {
+      "kata": "diafragma",
+      "arti": "Otot di bawah paru-paru yang membantu udara masuk dan keluar."
+    },
+    {
+      "kata": "inspirasi",
+      "arti": "Proses menarik napas."
+    },
+    {
+      "kata": "ekspirasi",
+      "arti": "Proses mengembuskan napas."
+    },
+    {
+      "kata": "polutan",
+      "arti": "Zat berbahaya yang mengotori udara."
+    },
+    {
+      "kata": "kapasitas paru-paru",
+      "arti": "Kemampuan paru-paru menampung udara."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "oksigen-dipakai-di-paru",
+      "anggapan": "Oksigen langsung dipakai di paru-paru untuk memberi energi.",
+      "pelurusan": "Oksigen diserap darah di alveoli, lalu dibawa ke seluruh sel tubuh."
+    },
+    {
+      "id": "bernapas-hanya-menghirup",
+      "anggapan": "Bernapas hanya berarti menghirup udara.",
+      "pelurusan": "Bernapas terdiri atas menarik napas dan mengembuskan karbon dioksida."
+    },
+    {
+      "id": "udara-masuk-pasti-bersih",
+      "anggapan": "Semua udara yang masuk ke tubuh pasti bersih karena disaring hidung.",
+      "pelurusan": "Bulu hidung dan lendir hanya bisa menyaring sebagian, jadi udara sekitar harus dijaga bersih."
+    },
+    {
+      "id": "asap-tak-berbau-aman",
+      "anggapan": "Asap yang tidak berbau menyengat tidak berbahaya.",
+      "pelurusan": "Asap tetap mengandung partikel kecil dan karbon monoksida yang merusak saluran napas."
+    },
+    {
+      "id": "masker-cegah-semua",
+      "anggapan": "Memakai masker mencegah semua gangguan pernapasan.",
+      "pelurusan": "Masker hanya mengurangi paparan, sumber polusinya tetap harus dikurangi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "jalan-udara-hidung-trakea",
+      "judul": "Jalan masuk udara",
+      "penjelasan": [
+        "Bernapas adalah kebutuhan dasar makhluk hidup.",
+        "Orang dewasa bernapas sekitar 12 sampai 20 kali per menit, bahkan saat tidur.",
+        "Hidung adalah pintu masuk dan keluar udara.",
+        "Bulu hidung menyaring kotoran dari udara.",
+        "Selaput lendir hidung menghangatkan dan melembapkan udara.",
+        "Laring (pangkal tenggorokan) punya katup epiglotis agar kita tidak tersedak.",
+        "Di laring juga ada pita suara penghasil suara.",
+        "Trakea (batang tenggorokan) mengalirkan udara ke paru-paru dan sebaliknya."
+      ],
+      "contoh": [
+        "Saat napas diembuskan ke kaca, muncul titik-titik air dari uap air napas.",
+        "Kita bisa bersuara karena pita suara di laring."
+      ],
+      "ideInteraksi": "Anak mengikuti butiran udara dari hidung. Bulu hidung menangkap debu, lalu udara turun ke laring dan trakea.",
+      "gambar": [
+        "Kepala dan leher dari samping: rongga hidung, laring dengan epiglotis, trakea."
+      ]
+    },
+    {
+      "id": "paru-paru-dan-alveoli",
+      "judul": "Paru-paru, bronkus, dan alveoli",
+      "penjelasan": [
+        "Trakea bercabang menjadi bronkus ke paru-paru kiri dan kanan.",
+        "Di dalam paru-paru, bronkus bercabang lagi menjadi bronkiolus.",
+        "Bronkiolus bentuknya seperti ranting-ranting pohon.",
+        "Ujung bronkiolus adalah alveoli, kantung-kantung udara kecil.",
+        "Alveoli adalah tempat pertukaran oksigen dan karbon dioksida.",
+        "Diafragma adalah otot di bawah paru-paru dan jantung.",
+        "Diafragma memisahkan rongga dada dan rongga perut.",
+        "Kontraksi dan relaksasi diafragma membuat udara masuk dan keluar."
+      ],
+      "contoh": [
+        "Cabang saluran napas di paru-paru mirip pohon terbalik.",
+        "Pada model botol, balon kecil adalah paru-paru dan balon besar di bawah adalah diafragma."
+      ],
+      "ideInteraksi": "Anak mengetuk trakea, bronkus, bronkiolus, dan alveoli berurutan; cabang saluran makin kecil seperti ranting.",
+      "gambar": [
+        "Diagram paru-paru berlabel: trakea, bronkus, bronkiolus, alveoli, diafragma."
+      ]
+    },
+    {
+      "id": "menarik-dan-mengembuskan-napas",
+      "judul": "Inspirasi dan ekspirasi",
+      "penjelasan": [
+        "Menarik napas disebut inspirasi.",
+        "Saat inspirasi, diafragma berkontraksi dan bergerak ke bawah.",
+        "Otot antartulang rusuk mengangkat tulang rusuk ke atas.",
+        "Rongga dada membesar, udara masuk, dan paru-paru mengembang.",
+        "Mengembuskan napas disebut ekspirasi.",
+        "Saat ekspirasi, diafragma rileks dan kembali ke posisi semula.",
+        "Rongga dada mengecil, paru-paru mengempis, udara terdorong keluar.",
+        "Udara keluar membawa karbon dioksida dan uap air."
+      ],
+      "contoh": [
+        "Saat menarik napas dalam, dada dan perut terlihat naik.",
+        "Pada model botol, menarik balon bawah membuat balon kecil mengembang."
+      ],
+      "ideInteraksi": "Anak menarik penggeser diafragma ke bawah. Rongga dada membesar dan paru-paru mengembang; dilepas, paru-paru mengempis.",
+      "gambar": [
+        "Dua gambar dada berdampingan: inspirasi (diafragma turun) dan ekspirasi (diafragma naik)."
+      ]
+    },
+    {
+      "id": "pertukaran-gas",
+      "judul": "Pertukaran gas di alveoli",
+      "penjelasan": [
+        "Oksigen dari udara masuk ke alveoli.",
+        "Oksigen menembus dinding alveoli masuk ke darah.",
+        "Sel darah merah membawa oksigen ke seluruh tubuh.",
+        "Di sel tubuh, oksigen dipakai untuk menghasilkan energi.",
+        "Darah membawa karbon dioksida kembali ke alveoli.",
+        "Karbon dioksida dikeluarkan saat kita mengembuskan napas.",
+        "Pertukaran ini terjadi tanpa henti."
+      ],
+      "contoh": [
+        "Oksigen tidak langsung dipakai di paru-paru, tetapi dibawa darah ke seluruh sel.",
+        "Karbon dioksida adalah sisa yang harus dikeluarkan agar tidak meracuni tubuh."
+      ],
+      "ideInteraksi": "Butiran oksigen biru masuk dari alveoli ke pembuluh darah, butiran karbon dioksida merah keluar. Anak menukar posisi keduanya.",
+      "gambar": [
+        "Satu alveolus diperbesar dengan pembuluh darah di sekelilingnya; panah oksigen masuk dan karbon dioksida keluar."
+      ]
+    },
+    {
+      "id": "udara-bersih-dan-polusi",
+      "judul": "Udara bersih dan polusi udara",
+      "penjelasan": [
+        "Udara bersih tidak mengandung zat berbahaya atau polutan.",
+        "Polutan seperti kotoran tak terlihat yang bisa membuat tubuh sakit.",
+        "Polutan berasal dari asap kendaraan, asap pabrik, dan pembakaran sampah.",
+        "Contohnya debu sangat kecil, karbon monoksida, dan nitrogen dioksida.",
+        "Hidung bisa menyaring udara, tetapi kemampuannya terbatas.",
+        "Makin buruk kualitas udara, makin besar risiko gangguan pernapasan.",
+        "Asap yang tidak berbau menyengat pun tetap bisa berbahaya."
+      ],
+      "contoh": [
+        "Berdiri lama di pinggir jalan raya bisa membuat sesak atau batuk.",
+        "Membakar sampah rumah tangga menghasilkan asap, jelaga, dan bau menyengat."
+      ],
+      "ideInteraksi": "Anak menggeser penggeser kualitas udara dari bersih ke berpolusi; kapas paru-paru tiruan perlahan menghitam.",
+      "gambar": [
+        "Dua gambar berdampingan: taman hijau berudara bersih dan jalan raya penuh asap kendaraan."
+      ]
+    },
+    {
+      "id": "gangguan-pernapasan",
+      "judul": "Gangguan pernapasan",
+      "penjelasan": [
+        "Gangguan pernapasan dipengaruhi lingkungan, faktor genetik, gaya hidup, dan infeksi.",
+        "Polusi bisa memicu ISPA, iritasi hidung, dan sesak napas.",
+        "Asma membuat saluran napas meradang dan tersumbat.",
+        "Penderita asma peka terhadap debu atau udara dingin.",
+        "Influenza disebabkan virus dan menular lewat percikan batuk atau bersin.",
+        "Pneumonia adalah peradangan alveoli, paling sering karena bakteri.",
+        "Tuberkulosis disebabkan bakteri dan menular lewat percikan dahak.",
+        "Covid-19 disebabkan virus Corona dan menyerang sistem pernapasan."
+      ],
+      "contoh": [
+        "Dara memakai jaket tebal karena asmanya bisa kambuh saat kedinginan.",
+        "Masker dan cuci tangan pakai sabun membantu mencegah penularan."
+      ],
+      "ideInteraksi": "Anak menjadi petugas Pos Klinik: membaca kasus pasien, lalu memilih Kartu Gangguan Pernapasan yang cocok.",
+      "gambar": [
+        "Kartu gangguan: asma, influenza, pneumonia, tuberkulosis, ISPA, masing-masing dengan gejala bergambar."
+      ]
+    },
+    {
+      "id": "kapasitas-paru-paru",
+      "judul": "Kapasitas paru-paru dan olahraga",
+      "penjelasan": [
+        "Kapasitas paru-paru adalah kemampuan paru-paru menampung udara.",
+        "Bayangkan paru-paru seperti balon yang ditiup.",
+        "Aktivitas fisik teratur melatih otot pernapasan.",
+        "Joging, berenang, bersepeda, dan yoga meningkatkan kapasitas paru-paru.",
+        "Kapasitas yang baik membuat tubuh mendapat lebih banyak oksigen.",
+        "Kapasitas paru-paru juga dipengaruhi usia, jenis kelamin, dan kondisi kesehatan."
+      ],
+      "contoh": [
+        "Banu bersepeda ke sekolah setiap pagi untuk melatih paru-paru.",
+        "Kini banyak komunitas olahraga di masyarakat."
+      ],
+      "ideInteraksi": "Anak memilih kegiatan harian tokoh; balon paru-paru makin besar setiap kegiatan olahraga dipilih.",
+      "gambar": [
+        "Balon paru-paru kecil dan besar berdampingan; anak bersepeda, berenang, dan joging."
+      ]
+    },
+    {
+      "id": "gaya-hidup-dan-pernapasan",
+      "judul": "Gaya hidup yang merusak pernapasan",
+      "penjelasan": [
+        "Merokok dan vape menimbulkan ketergantungan.",
+        "Rokok bisa menyebabkan bronkitis, laringitis, dan kanker paru.",
+        "Asap rokok mengandung nikotin, tar, dan karbon monoksida.",
+        "Perokok pasif ikut menghirup asap dan bisa batuk serta sesak.",
+        "Jarang berolahraga membuat paru-paru tidak bekerja maksimal.",
+        "Rumah lembap dan kurang sinar matahari disukai jamur dan bakteri.",
+        "Debu di rumah bisa memicu asma dan alergi.",
+        "Rumah sehat punya ventilasi baik, cahaya cukup, dan bersih."
+      ],
+      "contoh": [
+        "Reno sering sesak karena keluarganya membakar daun dan sampah di halaman.",
+        "Daun kering lebih baik dijadikan kompos daripada dibakar."
+      ],
+      "ideInteraksi": "Anak merancang rumah sehat untuk Aga: memasang jendela, ventilasi, dan tanaman; indikator udara di rumah menjadi segar.",
+      "gambar": [
+        "Rumah dengan jendela terbuka, ventilasi, cahaya matahari, dan tanaman di sekitarnya."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung napasnya dalam satu menit saat diam dan setelah berlari, lalu membandingkannya.",
+      "belum-konsisten": "Buat model paru-paru dari botol dan balon bersama anak, lalu minta ia menunjukkan inspirasi dan ekspirasi.",
+      "perlu-didampingi": "Ajak anak meletakkan tangan di dada saat menarik dan mengembuskan napas, sambil menyebut organ yang dilewati udara. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: organ pernapasan, urutan jalan udara, dan fungsi tiap organ (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Urutan jalan udara",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan jalan udara dari luar sampai tempat pertukaran gas.",
+                "butir": [
+                  "Hidung",
+                  "Laring",
+                  "Trakea",
+                  "Bronkus",
+                  "Bronkiolus",
+                  "Alveoli"
+                ],
+                "petunjuk": "Mulai dari pintu masuk udara.",
+                "alasan": "Udara masuk lewat hidung, laring, trakea, bronkus, bronkiolus, lalu sampai di alveoli."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan saluran udara di dalam dada, dari yang terbesar.",
+                "butir": [
+                  "Trakea",
+                  "Bronkus",
+                  "Bronkiolus",
+                  "Alveoli"
+                ],
+                "petunjuk": "Saluran makin bercabang dan makin kecil.",
+                "alasan": "Trakea bercabang menjadi bronkus, lalu bronkiolus, dan berakhir di alveoli."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap proses pernapasan.",
+                "butir": [
+                  "Menarik napas lewat hidung",
+                  "Pertukaran oksigen dan karbon dioksida di alveoli",
+                  "Mengembuskan karbon dioksida"
+                ],
+                "petunjuk": "Lihat tahap 1, 2, dan 3 di buku.",
+                "alasan": "Pertama menarik napas, lalu gas bertukar di alveoli, lalu karbon dioksida diembuskan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Organ pernapasan dan fungsinya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan organ dengan fungsinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hidung",
+                    "kanan": "Menyaring dan menghangatkan udara"
+                  },
+                  {
+                    "kiri": "Laring",
+                    "kanan": "Tempat pita suara"
+                  },
+                  {
+                    "kiri": "Bronkus",
+                    "kanan": "Mengalirkan udara ke paru-paru kiri dan kanan"
+                  },
+                  {
+                    "kiri": "Alveoli",
+                    "kanan": "Tempat pertukaran gas"
+                  }
+                ],
+                "petunjuk": "Ingat bacaan Mengenal Organ Pernapasan Manusia.",
+                "alasan": "Hidung menyaring, laring punya pita suara, bronkus mengalirkan udara ke dua paru-paru, alveoli tempat pertukaran gas."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan nama dengan sebutan lainnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Laring",
+                    "kanan": "Pangkal tenggorokan"
+                  },
+                  {
+                    "kiri": "Trakea",
+                    "kanan": "Batang tenggorokan"
+                  },
+                  {
+                    "kiri": "Bronkus",
+                    "kanan": "Cabang batang tenggorokan"
+                  },
+                  {
+                    "kiri": "Bronkiolus",
+                    "kanan": "Anak cabang batang tenggorokan"
+                  }
+                ],
+                "petunjuk": "Lihat nama dalam kurung di buku.",
+                "alasan": "Laring pangkal tenggorokan, trakea batang tenggorokan, bronkus cabangnya, bronkiolus anak cabangnya."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bronkiolus",
+                    "kanan": "Bentuknya seperti ranting pohon"
+                  },
+                  {
+                    "kiri": "Alveoli",
+                    "kanan": "Kantung-kantung kecil di paru-paru"
+                  },
+                  {
+                    "kiri": "Diafragma",
+                    "kanan": "Otot di bawah paru-paru"
+                  },
+                  {
+                    "kiri": "Epiglotis",
+                    "kanan": "Katup agar tidak tersedak"
+                  }
+                ],
+                "petunjuk": "Pikirkan bentuk atau letak tiap bagian.",
+                "alasan": "Bronkiolus seperti ranting, alveoli kantung kecil, diafragma otot di bawah paru-paru, epiglotis katup di laring."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bagian penting saluran napas",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagian hidung mana yang menyaring kotoran dari udara?",
+                "pilihan": [
+                  {
+                    "id": "bulu-hidung",
+                    "label": "Bulu hidung"
+                  },
+                  {
+                    "id": "pita-suara",
+                    "label": "Pita suara"
+                  },
+                  {
+                    "id": "diafragma",
+                    "label": "Diafragma"
+                  },
+                  {
+                    "id": "alveoli",
+                    "label": "Alveoli"
+                  }
+                ],
+                "kunci": "bulu-hidung",
+                "petunjuk": "Bagian ini ada di dalam rongga hidung.",
+                "alasan": "Bulu hidung menyaring kotoran yang terbawa udara."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita tidak tersedak saat menelan?",
+                "pilihan": [
+                  {
+                    "id": "ada-bulu-hidung",
+                    "label": "Ada bulu hidung"
+                  },
+                  {
+                    "id": "ada-katup-epiglotis-di-laring",
+                    "label": "Ada katup epiglotis di laring"
+                  },
+                  {
+                    "id": "ada-alveoli",
+                    "label": "Ada alveoli"
+                  },
+                  {
+                    "id": "ada-diafragma",
+                    "label": "Ada diafragma"
+                  }
+                ],
+                "kunci": "ada-katup-epiglotis-di-laring",
+                "petunjuk": "Katup ini menutup jalan napas saat menelan.",
+                "alasan": "Katup epiglotis di laring melindungi kita agar tidak tersedak."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa napas yang diembuskan ke kaca membuat titik-titik air?",
+                "pilihan": [
+                  {
+                    "id": "kaca-mengeluarkan-air",
+                    "label": "Kaca mengeluarkan air"
+                  },
+                  {
+                    "id": "udara-yang-dihirup-berisi-air-hujan",
+                    "label": "Udara yang dihirup berisi air hujan"
+                  },
+                  {
+                    "id": "napas-mengandung-uap-air",
+                    "label": "Napas mengandung uap air"
+                  },
+                  {
+                    "id": "hidung-meneteskan-air",
+                    "label": "Hidung meneteskan air"
+                  }
+                ],
+                "kunci": "napas-mengandung-uap-air",
+                "petunjuk": "Ingat apa yang dikeluarkan saat ekspirasi.",
+                "alasan": "Saat mengembuskan napas, kita mengeluarkan karbon dioksida dan uap air."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: inspirasi, ekspirasi, peran diafragma, model paru-paru, dan pertukaran gas (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Inspirasi dan ekspirasi",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Saat menarik napas, apa yang terjadi pada diafragma?",
+                "pilihan": [
+                  {
+                    "id": "rileks-dan-naik-ke-atas",
+                    "label": "Rileks dan naik ke atas"
+                  },
+                  {
+                    "id": "diam-saja",
+                    "label": "Diam saja"
+                  },
+                  {
+                    "id": "mengempis-seperti-balon",
+                    "label": "Mengempis seperti balon"
+                  },
+                  {
+                    "id": "berkontraksi-dan-bergerak-ke-bawah",
+                    "label": "Berkontraksi dan bergerak ke bawah"
+                  }
+                ],
+                "kunci": "berkontraksi-dan-bergerak-ke-bawah",
+                "petunjuk": "Rongga dada harus membesar agar udara masuk.",
+                "alasan": "Saat inspirasi, diafragma berkontraksi dan turun sehingga rongga dada membesar."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Saat mengembuskan napas, apa yang terjadi pada rongga dada?",
+                "pilihan": [
+                  {
+                    "id": "mengecil-sehingga-udara-terdorong-keluar",
+                    "label": "Mengecil sehingga udara terdorong keluar"
+                  },
+                  {
+                    "id": "membesar-sehingga-udara-masuk",
+                    "label": "Membesar sehingga udara masuk"
+                  },
+                  {
+                    "id": "tetap-sama",
+                    "label": "Tetap sama"
+                  },
+                  {
+                    "id": "terisi-makanan",
+                    "label": "Terisi makanan"
+                  }
+                ],
+                "kunci": "mengecil-sehingga-udara-terdorong-keluar",
+                "petunjuk": "Diafragma rileks dan kembali ke posisi semula.",
+                "alasan": "Saat ekspirasi, rongga dada mengecil dan udara dari paru-paru terdorong keluar."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Tulang rusuk terangkat dan paru-paru mengembang. Proses apa ini?",
+                "pilihan": [
+                  {
+                    "id": "ekspirasi",
+                    "label": "Ekspirasi"
+                  },
+                  {
+                    "id": "inspirasi",
+                    "label": "Inspirasi"
+                  },
+                  {
+                    "id": "pencernaan",
+                    "label": "Pencernaan"
+                  },
+                  {
+                    "id": "peristaltik",
+                    "label": "Peristaltik"
+                  }
+                ],
+                "kunci": "inspirasi",
+                "petunjuk": "Paru-paru mengembang saat udara masuk.",
+                "alasan": "Inspirasi adalah menarik napas; tulang rusuk terangkat dan paru-paru mengembang."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Model paru-paru dari botol",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pada model paru-paru dari botol, balon besar di bawah botol menirukan apa?",
+                "pilihan": [
+                  {
+                    "id": "hidung",
+                    "label": "Hidung"
+                  },
+                  {
+                    "id": "trakea",
+                    "label": "Trakea"
+                  },
+                  {
+                    "id": "diafragma",
+                    "label": "Diafragma"
+                  },
+                  {
+                    "id": "alveoli",
+                    "label": "Alveoli"
+                  }
+                ],
+                "kunci": "diafragma",
+                "petunjuk": "Balon besar ditarik dan dilepas seperti otot.",
+                "alasan": "Balon besar di bawah botol menirukan otot diafragma."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Balon besar di bawah botol ditarik. Apa yang terjadi pada dua balon kecil?",
+                "pilihan": [
+                  {
+                    "id": "mengempis",
+                    "label": "Mengempis"
+                  },
+                  {
+                    "id": "pecah",
+                    "label": "Pecah"
+                  },
+                  {
+                    "id": "tidak-berubah",
+                    "label": "Tidak berubah"
+                  },
+                  {
+                    "id": "mengembang",
+                    "label": "Mengembang"
+                  }
+                ],
+                "kunci": "mengembang",
+                "petunjuk": "Menarik balon bawah sama seperti diafragma turun.",
+                "alasan": "Saat balon bawah ditarik, ruang dalam botol membesar sehingga balon kecil mengembang seperti paru-paru saat inspirasi."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pada model paru-paru, dua sedotan berbentuk huruf Y terbalik menirukan apa?",
+                "pilihan": [
+                  {
+                    "id": "trakea-dan-bronkus",
+                    "label": "Trakea dan bronkus"
+                  },
+                  {
+                    "id": "diafragma",
+                    "label": "Diafragma"
+                  },
+                  {
+                    "id": "tulang-rusuk",
+                    "label": "Tulang rusuk"
+                  },
+                  {
+                    "id": "alveoli",
+                    "label": "Alveoli"
+                  }
+                ],
+                "kunci": "trakea-dan-bronkus",
+                "petunjuk": "Sedotan adalah saluran tempat udara lewat.",
+                "alasan": "Sedotan menirukan trakea yang bercabang menjadi bronkus ke dua paru-paru."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Pertukaran oksigen dan karbon dioksida",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Di mana oksigen dan karbon dioksida bertukar?",
+                "pilihan": [
+                  {
+                    "id": "hidung",
+                    "label": "Hidung"
+                  },
+                  {
+                    "id": "alveoli",
+                    "label": "Alveoli"
+                  },
+                  {
+                    "id": "laring",
+                    "label": "Laring"
+                  },
+                  {
+                    "id": "lambung",
+                    "label": "Lambung"
+                  }
+                ],
+                "kunci": "alveoli",
+                "petunjuk": "Tempatnya berupa kantung-kantung kecil di paru-paru.",
+                "alasan": "Pertukaran oksigen dan karbon dioksida terjadi di alveoli."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Setelah masuk ke darah, oksigen dibawa oleh apa?",
+                "pilihan": [
+                  {
+                    "id": "air-liur",
+                    "label": "Air liur"
+                  },
+                  {
+                    "id": "bulu-hidung",
+                    "label": "Bulu hidung"
+                  },
+                  {
+                    "id": "sel-darah-merah",
+                    "label": "Sel darah merah"
+                  },
+                  {
+                    "id": "diafragma",
+                    "label": "Diafragma"
+                  }
+                ],
+                "kunci": "sel-darah-merah",
+                "petunjuk": "Oksigen beredar bersama darah.",
+                "alasan": "Sel darah merah membawa oksigen ke seluruh tubuh."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apakah oksigen langsung dipakai di paru-paru untuk memberi energi?",
+                "pilihan": [
+                  {
+                    "id": "ya-langsung-di-paru-paru",
+                    "label": "Ya, langsung di paru-paru"
+                  },
+                  {
+                    "id": "ya-di-hidung",
+                    "label": "Ya, di hidung"
+                  },
+                  {
+                    "id": "tidak-oksigen-dibuang-lagi",
+                    "label": "Tidak, oksigen dibuang lagi"
+                  },
+                  {
+                    "id": "tidak-dibawa-darah-ke-sel-sel-tubuh",
+                    "label": "Tidak, dibawa darah ke sel-sel tubuh"
+                  }
+                ],
+                "kunci": "tidak-dibawa-darah-ke-sel-sel-tubuh",
+                "petunjuk": "Ingat ke mana oksigen pergi setelah alveoli.",
+                "alasan": "Oksigen diserap darah di alveoli lalu dibawa ke seluruh sel tubuh untuk menghasilkan energi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: udara bersih dan polutan, faktor dan jenis gangguan pernapasan, serta pencegahannya (TP 1).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Sumber polusi udara",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menjadi sumber polusi udara?",
+                "pilihan": [
+                  {
+                    "id": "asap-pembakaran-sampah",
+                    "label": "Asap pembakaran sampah"
+                  },
+                  {
+                    "id": "pohon-rindang",
+                    "label": "Pohon rindang"
+                  },
+                  {
+                    "id": "hujan-gerimis",
+                    "label": "Hujan gerimis"
+                  },
+                  {
+                    "id": "angin-pantai",
+                    "label": "Angin pantai"
+                  }
+                ],
+                "kunci": "asap-pembakaran-sampah",
+                "petunjuk": "Polutan sering berasal dari asap.",
+                "alasan": "Asap pembakaran sampah menghasilkan polutan dan jelaga."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh polutan dari asap kendaraan bermotor?",
+                "pilihan": [
+                  {
+                    "id": "oksigen",
+                    "label": "Oksigen"
+                  },
+                  {
+                    "id": "karbon-monoksida",
+                    "label": "Karbon monoksida"
+                  },
+                  {
+                    "id": "uap-air-embun",
+                    "label": "Uap air embun"
+                  },
+                  {
+                    "id": "nitrogen-dari-pohon",
+                    "label": "Nitrogen dari pohon"
+                  }
+                ],
+                "kunci": "karbon-monoksida",
+                "petunjuk": "Lihat bacaan Ayo, Mengamati Subbab B.",
+                "alasan": "Asap kendaraan mengandung karbon monoksida dan nitrogen dioksida."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Reno sesak napas sejak keluarganya membakar daun dan sampah. Apa saran yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "bakar-sampah-lebih-sering",
+                    "label": "Bakar sampah lebih sering"
+                  },
+                  {
+                    "id": "tutup-semua-jendela-selamanya",
+                    "label": "Tutup semua jendela selamanya"
+                  },
+                  {
+                    "id": "jadikan-daun-kompos-dan-jangan-membakar",
+                    "label": "Jadikan daun kompos dan jangan membakar sampah"
+                  },
+                  {
+                    "id": "bakar-sampah-di-malam-hari",
+                    "label": "Bakar sampah di malam hari"
+                  }
+                ],
+                "kunci": "jadikan-daun-kompos-dan-jangan-membakar",
+                "petunjuk": "Hilangkan sumber asapnya.",
+                "alasan": "Tidak membakar sampah dan membuat kompos dari daun mencegah asap yang mengganggu pernapasan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Jenis gangguan pernapasan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gangguan dengan penyebabnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Influenza",
+                    "kanan": "Virus"
+                  },
+                  {
+                    "kiri": "Tuberkulosis",
+                    "kanan": "Bakteri Mycobacterium"
+                  },
+                  {
+                    "kiri": "Asma",
+                    "kanan": "Peradangan dan penyumbatan saluran napas"
+                  },
+                  {
+                    "kiri": "ISPA",
+                    "kanan": "Polusi asap"
+                  }
+                ],
+                "petunjuk": "Ingat infografik Gangguan Pernapasan.",
+                "alasan": "Influenza karena virus, tuberkulosis karena bakteri, asma karena saluran napas meradang, ISPA dipicu polusi."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gangguan dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Asma",
+                    "kanan": "Sesak disertai bunyi mengi"
+                  },
+                  {
+                    "kiri": "Pneumonia",
+                    "kanan": "Peradangan pada alveoli"
+                  },
+                  {
+                    "kiri": "Influenza",
+                    "kanan": "Demam, batuk, pilek, menular lewat bersin"
+                  },
+                  {
+                    "kiri": "Tuberkulosis",
+                    "kanan": "Menular lewat percikan dahak"
+                  }
+                ],
+                "petunjuk": "Baca lagi gejala tiap gangguan.",
+                "alasan": "Asma ada mengi, pneumonia meradang di alveoli, influenza demam dan pilek, tuberkulosis menular lewat dahak."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan faktor dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kondisi lingkungan",
+                    "kanan": "Asap pabrik"
+                  },
+                  {
+                    "kiri": "Gaya hidup",
+                    "kanan": "Merokok"
+                  },
+                  {
+                    "kiri": "Infeksi",
+                    "kanan": "Virus influenza"
+                  },
+                  {
+                    "kiri": "Faktor genetik",
+                    "kanan": "Asma"
+                  }
+                ],
+                "petunjuk": "Ada empat faktor gangguan pernapasan.",
+                "alasan": "Asap pabrik faktor lingkungan, merokok gaya hidup, virus infeksi, asma termasuk faktor genetik."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Mencegah gangguan pernapasan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Dara punya asma. Kapan asmanya bisa kambuh?",
+                "pilihan": [
+                  {
+                    "id": "saat-makan-sayur",
+                    "label": "Saat makan sayur"
+                  },
+                  {
+                    "id": "saat-membaca-buku",
+                    "label": "Saat membaca buku"
+                  },
+                  {
+                    "id": "saat-tidur-cukup",
+                    "label": "Saat tidur cukup"
+                  },
+                  {
+                    "id": "saat-kedinginan-atau-dekat-hewan-berbulu",
+                    "label": "Saat kedinginan atau dekat hewan berbulu"
+                  }
+                ],
+                "kunci": "saat-kedinginan-atau-dekat-hewan-berbulu",
+                "petunjuk": "Ingat komik Dara dan Ian.",
+                "alasan": "Asma Dara bisa kambuh saat kedinginan atau dekat hewan berbulu."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Apakah memakai masker mencegah semua gangguan pernapasan?",
+                "pilihan": [
+                  {
+                    "id": "tidak-masker-hanya-mengurangi-paparan",
+                    "label": "Tidak, masker hanya mengurangi paparan"
+                  },
+                  {
+                    "id": "ya-semua-gangguan-tercegah",
+                    "label": "Ya, semua gangguan tercegah"
+                  },
+                  {
+                    "id": "ya-asal-maskernya-berwarna",
+                    "label": "Ya, asal maskernya berwarna"
+                  },
+                  {
+                    "id": "tidak-masker-justru-membuat-sakit",
+                    "label": "Tidak, masker justru membuat sakit"
+                  }
+                ],
+                "kunci": "tidak-masker-hanya-mengurangi-paparan",
+                "petunjuk": "Pikirkan sumber polusinya.",
+                "alasan": "Masker mengurangi paparan, tetapi sumber polusinya tetap perlu dikurangi."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana cara mengendalikan penularan Covid-19?",
+                "pilihan": [
+                  {
+                    "id": "berkerumun-di-tempat-ramai",
+                    "label": "Berkerumun di tempat ramai"
+                  },
+                  {
+                    "id": "memakai-masker-dan-mencuci-tangan-dengan",
+                    "label": "Memakai masker dan mencuci tangan dengan sabun"
+                  },
+                  {
+                    "id": "berbagi-alat-makan",
+                    "label": "Berbagi alat makan"
+                  },
+                  {
+                    "id": "tidak-pernah-membuka-jendela",
+                    "label": "Tidak pernah membuka jendela"
+                  }
+                ],
+                "kunci": "memakai-masker-dan-mencuci-tangan-dengan",
+                "petunjuk": "Lihat bacaan Covid-19.",
+                "alasan": "Masker, cuci tangan pakai sabun, isolasi mandiri, makan bergizi, dan vaksinasi membantu mengendalikan penularan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: kapasitas paru-paru, olahraga, bahaya rokok dan vape, dan rumah sehat (TP 1).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Kapasitas paru-paru",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud kapasitas paru-paru?",
+                "pilihan": [
+                  {
+                    "id": "jumlah-paru-paru-di-tubuh",
+                    "label": "Jumlah paru-paru di tubuh"
+                  },
+                  {
+                    "id": "warna-paru-paru",
+                    "label": "Warna paru-paru"
+                  },
+                  {
+                    "id": "kemampuan-paru-paru-menampung-udara",
+                    "label": "Kemampuan paru-paru menampung udara"
+                  },
+                  {
+                    "id": "berat-paru-paru",
+                    "label": "Berat paru-paru"
+                  }
+                ],
+                "kunci": "kemampuan-paru-paru-menampung-udara",
+                "petunjuk": "Bayangkan balon yang ditiup.",
+                "alasan": "Kapasitas paru-paru adalah kemampuan paru-paru menampung udara."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kegiatan mana yang meningkatkan kapasitas paru-paru?",
+                "pilihan": [
+                  {
+                    "id": "bermain-gim-seharian",
+                    "label": "Bermain gim seharian"
+                  },
+                  {
+                    "id": "tidur-sepanjang-hari",
+                    "label": "Tidur sepanjang hari"
+                  },
+                  {
+                    "id": "duduk-menonton-televisi",
+                    "label": "Duduk menonton televisi"
+                  },
+                  {
+                    "id": "berenang-secara-teratur",
+                    "label": "Berenang secara teratur"
+                  }
+                ],
+                "kunci": "berenang-secara-teratur",
+                "petunjuk": "Pilih aktivitas fisik.",
+                "alasan": "Joging, berenang, bersepeda, dan yoga melatih otot pernapasan."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Banu bersepeda ke sekolah, tetapi jalan pulang ramai dan macet. Apa yang sebaiknya ia lakukan?",
+                "pilihan": [
+                  {
+                    "id": "memakai-masker-dan-memilih-rute-yang-leb",
+                    "label": "Memakai masker dan memilih rute yang lebih rindang"
+                  },
+                  {
+                    "id": "mengikuti-di-belakang-knalpot-bus",
+                    "label": "Mengikuti di belakang knalpot bus"
+                  },
+                  {
+                    "id": "berhenti-bersepeda-selamanya",
+                    "label": "Berhenti bersepeda selamanya"
+                  },
+                  {
+                    "id": "bersepeda-lebih-cepat-di-tengah-asap",
+                    "label": "Bersepeda lebih cepat di tengah asap"
+                  }
+                ],
+                "kunci": "memakai-masker-dan-memilih-rute-yang-leb",
+                "petunjuk": "Kurangi asap yang terhirup.",
+                "alasan": "Memakai masker, memilih rute rindang, dan menjaga jarak dari kendaraan membuat bersepeda tetap sehat."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Bahaya rokok dan vape",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Zat apa dalam rokok yang membuat ketergantungan?",
+                "pilihan": [
+                  {
+                    "id": "oksigen",
+                    "label": "Oksigen"
+                  },
+                  {
+                    "id": "nikotin",
+                    "label": "Nikotin"
+                  },
+                  {
+                    "id": "vitamin",
+                    "label": "Vitamin"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air"
+                  }
+                ],
+                "kunci": "nikotin",
+                "petunjuk": "Lihat bacaan Ancaman dalam Sebatang Rokok.",
+                "alasan": "Nikotin dalam rokok dan vape menyebabkan ketergantungan."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Siapa perokok pasif?",
+                "pilihan": [
+                  {
+                    "id": "orang-yang-merokok-sedikit",
+                    "label": "Orang yang merokok sedikit"
+                  },
+                  {
+                    "id": "orang-yang-menjual-rokok",
+                    "label": "Orang yang menjual rokok"
+                  },
+                  {
+                    "id": "orang-yang-tidak-merokok-tetapi-menghiru",
+                    "label": "Orang yang tidak merokok tetapi menghirup asap rokok"
+                  },
+                  {
+                    "id": "orang-yang-memakai-vape",
+                    "label": "Orang yang memakai vape"
+                  }
+                ],
+                "kunci": "orang-yang-tidak-merokok-tetapi-menghiru",
+                "petunjuk": "Pasif berarti tidak melakukannya sendiri.",
+                "alasan": "Perokok pasif tidak merokok tetapi ikut menghirup asap rokok orang lain."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana perbedaan rokok dan vape menurut buku?",
+                "pilihan": [
+                  {
+                    "id": "vape-tidak-membuat-ketergantungan",
+                    "label": "Vape tidak membuat ketergantungan"
+                  },
+                  {
+                    "id": "rokok-tidak-berbahaya-bagi-paru-paru",
+                    "label": "Rokok tidak berbahaya bagi paru-paru"
+                  },
+                  {
+                    "id": "vape-tidak-mengandung-nikotin",
+                    "label": "Vape tidak mengandung nikotin"
+                  },
+                  {
+                    "id": "rokok-menghasilkan-asap-vape-menghasilka",
+                    "label": "Rokok menghasilkan asap, vape menghasilkan uap"
+                  }
+                ],
+                "kunci": "rokok-menghasilkan-asap-vape-menghasilka",
+                "petunjuk": "Lihat tabel Perbedaan Rokok dan Vape.",
+                "alasan": "Rokok menghasilkan asap dari tembakau, vape menghasilkan uap; keduanya membuat ketergantungan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Rumah sehat untuk pernapasan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Aga ingin rumah impiannya sehat untuk pernapasan. Apa yang perlu ada?",
+                "pilihan": [
+                  {
+                    "id": "ventilasi-udara-yang-baik",
+                    "label": "Ventilasi udara yang baik"
+                  },
+                  {
+                    "id": "ruangan-tanpa-jendela",
+                    "label": "Ruangan tanpa jendela"
+                  },
+                  {
+                    "id": "tempat-membakar-sampah",
+                    "label": "Tempat membakar sampah"
+                  },
+                  {
+                    "id": "tumpukan-barang-berdebu",
+                    "label": "Tumpukan barang berdebu"
+                  }
+                ],
+                "kunci": "ventilasi-udara-yang-baik",
+                "petunjuk": "Udara di dalam rumah harus bisa berganti.",
+                "alasan": "Ventilasi yang baik menjaga udara tetap segar dan tidak lembap."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa rumah perlu cukup sinar matahari?",
+                "pilihan": [
+                  {
+                    "id": "agar-rumah-terasa-dingin",
+                    "label": "Agar rumah terasa dingin"
+                  },
+                  {
+                    "id": "sinar-matahari-membantu-membunuh-kuman-d",
+                    "label": "Sinar matahari membantu membunuh kuman dan jamur"
+                  },
+                  {
+                    "id": "agar-debu-bertambah",
+                    "label": "Agar debu bertambah"
+                  },
+                  {
+                    "id": "agar-dinding-cepat-lembap",
+                    "label": "Agar dinding cepat lembap"
+                  }
+                ],
+                "kunci": "sinar-matahari-membantu-membunuh-kuman-d",
+                "petunjuk": "Jamur dan bakteri suka tempat lembap dan gelap.",
+                "alasan": "Cahaya matahari membantu membunuh kuman dan jamur penyebab gangguan pernapasan."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Mengapa rumah berdebu perlu dibersihkan?",
+                "pilihan": [
+                  {
+                    "id": "debu-menambah-oksigen",
+                    "label": "Debu menambah oksigen"
+                  },
+                  {
+                    "id": "debu-membuat-paru-paru-besar",
+                    "label": "Debu membuat paru-paru besar"
+                  },
+                  {
+                    "id": "debu-bisa-memicu-asma-dan-alergi",
+                    "label": "Debu bisa memicu asma dan alergi"
+                  },
+                  {
+                    "id": "debu-menyehatkan-hidung",
+                    "label": "Debu menyehatkan hidung"
+                  }
+                ],
+                "kunci": "debu-bisa-memicu-asma-dan-alergi",
+                "petunjuk": "Ingat bacaan tempat tinggal lembap dan berdebu.",
+                "alasan": "Debu dapat memicu asma dan alergi, jadi rumah perlu dijaga bersih."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Udara masuk lewat hidung, laring, trakea, bronkus, bronkiolus, lalu sampai di alveoli.",
+    "Diafragma membuat rongga dada membesar saat inspirasi dan mengecil saat ekspirasi.",
+    "Di alveoli oksigen masuk ke darah, dan karbon dioksida dikeluarkan saat mengembuskan napas.",
+    "Polusi, infeksi, faktor genetik, dan gaya hidup bisa menimbulkan gangguan pernapasan.",
+    "Olahraga, udara bersih, rumah sehat, dan menjauhi asap rokok menjaga paru-paru tetap sehat."
+  ],
+  "ideGame": "Petualangan Butir Oksigen: anak menuntun butir oksigen dari hidung ke alveoli sambil menghindari debu dan asap, lalu menukarnya dengan karbon dioksida untuk dibawa keluar. Diturunkan dari bacaan Proses Pernapasan Manusia (BS hlm. 43) dan Pemantapan Konsep (BG hlm. 69)."
+}
