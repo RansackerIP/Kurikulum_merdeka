@@ -139,3 +139,4 @@ Status:
 | 3 | pendidikan-agama-buddha | 4 | Mencintai Keberagaman Budaya | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-04-mencintai-keberagaman-budaya/ |
 | 3 | pendidikan-agama-buddha | 5 | Menghargai Sesama dan Lingkungan | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-05-menghargai-sesama-dan-lingkungan/ |
 | 3 | pendidikan-agama-buddha | 6 | Doa Sehari-hari | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-06-doa-sehari-hari/ |
+| 3 | pendidikan-agama-buddha | 7 | Disiplin di Masyarakat | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-07-disiplin-di-masyarakat/ |
