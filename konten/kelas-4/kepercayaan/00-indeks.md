@@ -17,3 +17,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa dan sujud
 | 4 | Cita-citaku | `kepercayaan-4-4` | `bab-04-cita-citaku/` | 59-86 / 83-112 | Budi Pekerti | `kepercayaan-4-3` | review-guru |
 | 5 | Aku Tahu Kewajibanku | `kepercayaan-4-5` | `bab-05-aku-tahu-kewajibanku/` | 87-110 / 113-140 | Larangan dan Kewajiban, Keagungan Tuhan | `kepercayaan-2-7`, `kepercayaan-4-2` | review-guru |
 | 6 | Keindahan Negeriku | `kepercayaan-4-6` | `bab-06-keindahan-negeriku/` | 111-132 / 141-170 | Keagungan Tuhan, Martabat Spiritual | `kepercayaan-2-3`, `kepercayaan-4-5` | review-guru |
+| 7 | Indahnya Keragaman | `kepercayaan-4-7` | `bab-07-indahnya-keragaman/` | 133-162 / 171-196 | Martabat Spiritual | `kepercayaan-3-2` | review-guru |
