@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-pancasila | 1 | Aku Anak Indonesia | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-pancasila/bab-01-aku-anak-indonesia/ |
+| 3 | pendidikan-pancasila | 2 | Aku Patuh Aturan | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-pancasila/bab-02-aku-patuh-aturan/ |
