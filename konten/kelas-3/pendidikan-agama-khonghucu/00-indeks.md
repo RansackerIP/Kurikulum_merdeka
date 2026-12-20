@@ -17,4 +17,4 @@ Soal asal buku diambil dari Lembar Soal tes tertulis Buku Guru (tanpa kunci di b
 | 3 | Aku Beriman | `khonghucu-3-3` | `bab-03-aku-beriman/` | 77-102 / 97-114 | `khonghucu-3-1` | review-guru |
 | 4 | Kesukaan dalam Hidup | `khonghucu-3-4` | `bab-04-kesukaan-dalam-hidup/` | 103-132 / 115-134 | `khonghucu-3-1` | review-guru |
 | 5 | Teladan Nabi Kongzi | `khonghucu-3-5` | `bab-05-teladan-nabi-kongzi/` | 133-162 / 135-154 | `khonghucu-1-3` | review-guru |
-| 6 | Teladan Murid Nabi Kongzi | `khonghucu-3-6` | `bab-06-teladan-murid-nabi-kongzi/` | 163-212 / 155-186 | `khonghucu-3-5` | mentah |
+| 6 | Teladan Murid Nabi Kongzi | `khonghucu-3-6` | `bab-06-teladan-murid-nabi-kongzi/` | 163-212 / 155-186 | `khonghucu-3-5` | review-guru |

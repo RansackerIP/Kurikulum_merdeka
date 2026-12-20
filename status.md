@@ -139,3 +139,4 @@ Status:
 | 3 | pendidikan-agama-khonghucu | 3 | Aku Beriman | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-khonghucu/bab-03-aku-beriman/ |
 | 3 | pendidikan-agama-khonghucu | 4 | Kesukaan dalam Hidup | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-khonghucu/bab-04-kesukaan-dalam-hidup/ |
 | 3 | pendidikan-agama-khonghucu | 5 | Teladan Nabi Kongzi | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-khonghucu/bab-05-teladan-nabi-kongzi/ |
+| 3 | pendidikan-agama-khonghucu | 6 | Teladan Murid Nabi Kongzi | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-khonghucu/bab-06-teladan-murid-nabi-kongzi/ |
