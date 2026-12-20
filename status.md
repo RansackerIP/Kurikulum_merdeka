@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | seni-tari | 1 | Gerak dan Ekspresi | review-guru | 2026-12-20 | `konten/kelas-3/seni-tari/bab-01-gerak-dan-ekspresi/` |
+| 3 | seni-tari | 2 | Ayo Menari Bersama | review-guru | 2026-12-20 | `konten/kelas-3/seni-tari/bab-02-ayo-menari-bersama/` |

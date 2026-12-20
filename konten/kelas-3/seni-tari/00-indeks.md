@@ -11,5 +11,5 @@ Tiap unit memuat kelima elemen (Mengalami, Menciptakan, Berpikir dan Bekerja Art
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Gerak dan Ekspresi | `tari-3-1` | `bab-01-gerak-dan-ekspresi/` | 11-68 | semua (5 elemen, Tabel 1.1) | `tari-2-1` (kelas 2, disimpulkan) | review-guru |
-| 2 | Ayo Menari Bersama | `tari-3-2` | – | 69-118 | – | `tari-3-1` | mentah |
+| 2 | Ayo Menari Bersama | `tari-3-2` | `bab-02-ayo-menari-bersama/` | 69-118 | semua (5 elemen, Tabel 1.1) | `tari-3-1` | review-guru |
 | 3 | Apresiasi Tari | `tari-3-3` | – | 119-162 | – | `tari-3-2` | mentah |
