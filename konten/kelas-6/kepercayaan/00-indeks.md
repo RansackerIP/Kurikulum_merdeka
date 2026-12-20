@@ -12,5 +12,6 @@ Elemen per pelajaran adalah usulan penyusun: buku tidak menulisnya per pelajaran
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Elemen (usulan) | Status |
 |----|----|----|----|----|----|----|----|
 | 1 | Senangnya Bercerita tentang Kepercayaan | `kepercayaan-6-1` | `bab-01-senangnya-bercerita-tentang-kepercayaan/` | 1-10 / 13-28 | `kepercayaan-5-1`, `kepercayaan-4-8` | Sejarah | review-guru |
+| 2 | Keteladanan Tokoh Kepercayaan | `kepercayaan-6-2` | `bab-02-keteladanan-tokoh-kepercayaan/` | 11-22 / 29-42 | `kepercayaan-5-2`, `kepercayaan-6-1` | Sejarah, Budi Pekerti | review-guru |
 
-Belum diolah (mentah): 2. Keteladanan Tokoh Kepercayaan; 3. Indahnya Berbudi Pekerti Luhur; 4. Rendah Hati dan Berjiwa Besar; 5. Bangsa Berkarakter Luhur; 6. Senangnya Selalu Bersyukur; 7. Indahnya Hidup Rukun; 8. Inspirasi Keterbatasan Diri; 9. Kemahakuasaan Tuhan; 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati
+Belum diolah (mentah): 3. Indahnya Berbudi Pekerti Luhur; 4. Rendah Hati dan Berjiwa Besar; 5. Bangsa Berkarakter Luhur; 6. Senangnya Selalu Bersyukur; 7. Indahnya Hidup Rukun; 8. Inspirasi Keterbatasan Diri; 9. Kemahakuasaan Tuhan; 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati
