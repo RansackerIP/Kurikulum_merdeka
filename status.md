@@ -139,3 +139,4 @@ Status:
 | 4 | matematika | 3 | Pola Gambar dan Pola Bilangan | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-03-pola-gambar-dan-pola-bilangan/` |
 | 4 | matematika | 4 | Pengukuran Luas dan Volume | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-04-pengukuran-luas-dan-volume/` |
 | 4 | matematika | 5 | Bangun Datar | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-05-bangun-datar/` |
+| 4 | matematika | 6 | Piktogram dan Diagram Batang | review-guru | 2026-12-20 | `konten/kelas-4/matematika/bab-06-piktogram-dan-diagram-batang/` |
