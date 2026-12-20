@@ -138,3 +138,4 @@ Status:
 | 1 | pendidikan-agama-kristen | 2 | Bersyukur untuk Mataku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-02-bersyukur-untuk-mataku/ |
 | 1 | pendidikan-agama-kristen | 3 | Mulutku Memuji Tuhan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-03-mulutku-memuji-tuhan/ |
 | 1 | pendidikan-agama-kristen | 4 | Telingaku Mendengar Nasihat | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-04-telingaku-mendengar-nasihat/ |
+| 1 | pendidikan-agama-kristen | 5 | Tanganku untuk Menolong | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-05-tanganku-untuk-menolong/ |
