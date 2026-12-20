@@ -1,0 +1,1001 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-5",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 5,
+    "judul": "Bijak Berbelanja Kebutuhan",
+    "konsep": "uang sebagai alat tukar, nilai nominal dan jenis uang (logam dan kertas), barter dan sejarah alat tukar, menghemat dan menabung, mengenali keaslian uang (dilihat, diraba, diterawang), kebutuhan dan keinginan, kebutuhan primer, sekunder, tersier, nilai guna barang, serta skala prioritas belanja",
+    "tujuan": [
+      "Peserta didik dapat merelasikan nilai mata uang dan fungsinya sebagai alat tukar dalam kehidupan sehari-hari.",
+      "Peserta didik dapat menunjukkan cara mengelola keuangan secara bijak melalui contoh sederhana dalam kehidupan sehari-hari."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 137-166; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 91-114.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 5.1 hlm. 138 (TP 3.7 dan 3.8). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "alat tukar",
+      "arti": "Benda yang dipakai untuk mendapatkan barang atau jasa."
+    },
+    {
+      "kata": "nominal",
+      "arti": "Angka nilai yang tertulis pada uang."
+    },
+    {
+      "kata": "barter",
+      "arti": "Menukar barang dengan barang tanpa uang."
+    },
+    {
+      "kata": "kebutuhan",
+      "arti": "Hal yang harus dipenuhi supaya kita bisa hidup dan belajar."
+    },
+    {
+      "kata": "keinginan",
+      "arti": "Hal yang menyenangkan, tetapi kita tetap bisa hidup tanpanya."
+    },
+    {
+      "kata": "hemat",
+      "arti": "Memakai uang atau barang seperlunya, tidak boros."
+    },
+    {
+      "kata": "nilai guna barang",
+      "arti": "Manfaat sebuah barang bagi pemakainya."
+    },
+    {
+      "kata": "skala prioritas",
+      "arti": "Memilih hal yang paling penting untuk didahulukan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "hemat-pelit",
+      "anggapan": "Hemat berarti tidak mau membeli apa pun dan tidak berbagi.",
+      "pelurusan": "Hemat artinya memakai uang seperlunya. Hemat bukan pelit."
+    },
+    {
+      "id": "ingin-dikira-butuh",
+      "anggapan": "Semua yang aku sukai adalah kebutuhan.",
+      "pelurusan": "Keinginan menyenangkan, tetapi kita tetap bisa hidup dan belajar tanpanya."
+    },
+    {
+      "id": "banyak-koin-banyak-nilai",
+      "anggapan": "Uang yang lembarnya lebih banyak pasti nilainya lebih besar.",
+      "pelurusan": "Lihat angka nominalnya. Satu lembar Rp100.000,00 lebih besar dari tiga lembar Rp1.000,00."
+    },
+    {
+      "id": "bijak-hanya-hemat",
+      "anggapan": "Bijak berarti tidak pernah membeli.",
+      "pelurusan": "Bijak berarti tahu kapan membeli, menunda, menabung, dan berbagi."
+    }
+  ],
+  "materi": [
+    {
+      "id": "uang-alat-tukar",
+      "judul": "Uang sebagai alat tukar",
+      "penjelasan": [
+        "Kita memakai uang saat membeli sesuatu.",
+        "Uang adalah alat tukar.",
+        "Dengan uang, jual beli menjadi mudah.",
+        "Kita tidak perlu membawa barang untuk ditukar.",
+        "Uang dipakai untuk membeli barang dan jasa."
+      ],
+      "contoh": [
+        "Roti Rp4.000,00 dan susu Rp4.000,00. Totalnya Rp8.000,00."
+      ],
+      "ideInteraksi": "Warung kantin di layar. Anak memilih roti dan susu, lalu membayar dengan uang yang jumlahnya pas.",
+      "gambar": [
+        "Anak membeli roti dan susu di kantin sekolah."
+      ]
+    },
+    {
+      "id": "mengenal-uang",
+      "judul": "Mengenal nilai dan jenis uang",
+      "penjelasan": [
+        "Uang punya nilai yang berbeda-beda.",
+        "Angka nilai pada uang disebut nominal.",
+        "Ada uang logam dan ada uang kertas.",
+        "Rp50,00 adalah uang logam bergambar burung.",
+        "Rp1.000,00 ada yang kertas berwarna hijau muda.",
+        "Makin besar nilainya, makin banyak barang yang bisa dibeli."
+      ],
+      "contoh": [
+        "Uang kecil seperti Rp1.000,00, uang besar seperti Rp100.000,00."
+      ],
+      "ideInteraksi": "Anak mengurutkan uang mainan dari nominal kecil ke besar, lalu memilah uang logam dan uang kertas.",
+      "gambar": [
+        "Uang rupiah logam dan kertas berbagai nominal berjajar (gambar netral, tanpa detail pengaman)."
+      ]
+    },
+    {
+      "id": "barter",
+      "judul": "Barter: tukar barang",
+      "penjelasan": [
+        "Dahulu orang belum memakai uang.",
+        "Mereka menukar barang dengan barang.",
+        "Cara ini disebut barter.",
+        "Barter sulit karena nilai barang susah ditentukan.",
+        "Barter hanya bisa bila keduanya saling butuh.",
+        "Barang juga bisa terlalu berat atau cepat busuk."
+      ],
+      "contoh": [
+        "Beras ditukar dengan ikan.",
+        "Ayam ditukar dengan buah."
+      ],
+      "ideInteraksi": "Anak punya sekarung beras dan ingin pensil. Penjual pensil hanya mau ikan, jadi anak mencari jalan tukar.",
+      "gambar": [
+        "Pasar zaman dahulu: orang menukar beras, ikan, buah, dan kain."
+      ]
+    },
+    {
+      "id": "sejarah-uang",
+      "judul": "Dari barang berharga sampai uang",
+      "penjelasan": [
+        "Orang lalu memakai barang berharga sebagai alat tukar.",
+        "Contohnya garam, kulit kerang, dan hasil bumi.",
+        "Kemudian orang memakai logam seperti emas dan perak.",
+        "Uang logam pertama dibuat bangsa Lydia di Turki.",
+        "Uang kertas muncul di Tiongkok pada masa Dinasti Song.",
+        "Uang muncul untuk memudahkan jual beli."
+      ],
+      "contoh": [
+        "Uang logam pertama kecil seperti kacang polong."
+      ],
+      "ideInteraksi": "Garis waktu alat tukar: barter, kulit kerang, emas, uang logam, uang kertas. Anak mengetuk tiap tahap.",
+      "gambar": [
+        "Alat tukar dahulu: kulit kerang, gigi paus, kulit hewan, perhiasan, emas, perak, perunggu."
+      ]
+    },
+    {
+      "id": "hemat-menabung",
+      "judul": "Hemat, menabung, dan uang asli",
+      "penjelasan": [
+        "Menghemat bukan berarti tidak boleh membeli.",
+        "Menghemat artinya memakai uang dengan cermat.",
+        "Bedakan kebutuhan dan keinginan sebelum membeli.",
+        "Catat pengeluaranmu.",
+        "Sisihkan uang untuk menabung, walau sedikit.",
+        "Kenali uang asli dengan dilihat, diraba, dan diterawang."
+      ],
+      "contoh": [
+        "Menabung Rp2.000,00 tiap hari selama 30 hari menjadi Rp60.000,00."
+      ],
+      "ideInteraksi": "Celengan di layar. Tiap hari anak memasukkan koin, lalu celengan penuh dan bisa ditukar barang impian.",
+      "gambar": [
+        "Anak memasukkan uang ke celengan; catatan keuangan sederhana di buku."
+      ]
+    },
+    {
+      "id": "kebutuhan-keinginan",
+      "judul": "Kebutuhan dan keinginan",
+      "penjelasan": [
+        "Kebutuhan harus dipenuhi supaya kita bisa hidup dan belajar.",
+        "Keinginan menyenangkan, tetapi kita tetap bisa hidup tanpanya.",
+        "Kebutuhan primer adalah makanan, pakaian, dan rumah.",
+        "Kebutuhan sekunder melengkapi, misalnya sepatu atau gawai.",
+        "Kebutuhan tersier untuk kesenangan, misalnya kendaraan mewah.",
+        "Penuhi kebutuhan dulu, keinginan bila uang masih ada."
+      ],
+      "contoh": [
+        "Buku tulis, pensil, dan seragam adalah kebutuhan pelajar.",
+        "Tas bergambar tokoh favorit adalah keinginan bila tas lama masih bagus."
+      ],
+      "ideInteraksi": "Mari Berbelanja: anak memasukkan barang ke keranjang kebutuhan atau keranjang keinginan, lalu menjelaskan alasannya.",
+      "gambar": [
+        "Dua keranjang belanja berlabel kebutuhan dan keinginan dengan barang di sekitarnya."
+      ]
+    },
+    {
+      "id": "nilai-guna",
+      "judul": "Nilai guna barang",
+      "penjelasan": [
+        "Setiap barang punya manfaat atau nilai guna.",
+        "Nilai guna tempat: jaket lebih berguna di pegunungan.",
+        "Nilai guna bentuk: kayu besar diubah menjadi kursi.",
+        "Nilai guna waktu: jas hujan berguna saat musim hujan.",
+        "Nilai guna dasar: minyak bumi untuk bahan bakar."
+      ],
+      "contoh": [
+        "Sepatu melindungi kaki saat berjalan."
+      ],
+      "ideInteraksi": "Barang muncul bersama tempat atau waktu. Anak memilih kapan dan di mana barang itu paling berguna.",
+      "gambar": [
+        "Jaket di pegunungan, kursi kayu, jas hujan saat hujan."
+      ]
+    },
+    {
+      "id": "skala-prioritas",
+      "judul": "Memilih yang paling penting",
+      "penjelasan": [
+        "Uang kita terbatas, jadi kita perlu memilih.",
+        "Memilih yang lebih penting disebut skala prioritas.",
+        "Kebutuhan seperti alat tulis dibeli lebih dahulu.",
+        "Keinginan seperti mainan bisa dibeli nanti.",
+        "Tanyakan: apakah aku benar-benar butuh ini?"
+      ],
+      "contoh": [
+        "Tas Dara masih bagus. Dara hanya ingin tas baru yang lucu."
+      ],
+      "ideInteraksi": "Daftar belanja masuk sekolah dan dompet terbatas. Anak mengurutkan barang dari paling penting sampai bisa ditunda.",
+      "gambar": [
+        "Dara menatap tas ungu bergambar beruang di toko; Mia di sebelahnya."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat daftar belanja kecil dan memilah kebutuhan dan keinginan sebelum ke warung.",
+      "belum-konsisten": "Pakai uang saku nyata. Minta anak mencatat uang yang dipakai dan sisanya selama seminggu.",
+      "perlu-didampingi": "Bermain warung-warungan dengan uang mainan bersama anak. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: uang sebagai alat tukar, nominal, dan jenis uang (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Fungsi uang",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa fungsi utama uang dalam jual beli?",
+                "pilihan": [
+                  {
+                    "id": "tukar",
+                    "label": "Alat tukar"
+                  },
+                  {
+                    "id": "hias",
+                    "label": "Hiasan dinding"
+                  },
+                  {
+                    "id": "main",
+                    "label": "Mainan"
+                  }
+                ],
+                "kunci": "tukar",
+                "petunjuk": "Uang diberikan kepada penjual untuk mendapat barang.",
+                "alasan": "Uang adalah alat tukar yang memudahkan jual beli."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa jual beli dengan uang lebih mudah?",
+                "pilihan": [
+                  {
+                    "id": "bawa",
+                    "label": "Tidak perlu membawa barang"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Uang lebih berat"
+                  },
+                  {
+                    "id": "busuk",
+                    "label": "Uang cepat busuk"
+                  }
+                ],
+                "kunci": "bawa",
+                "petunjuk": "Bandingkan dengan menukar roti untuk mendapat pensil.",
+                "alasan": "Dengan uang, kita tidak perlu membawa barang untuk ditukar."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menghitung belanja",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Roti Rp4.000,00 dan susu Rp4.000,00. Berapa totalnya?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "Rp8.000,00"
+                  },
+                  {
+                    "id": "4",
+                    "label": "Rp4.000,00"
+                  },
+                  {
+                    "id": "40",
+                    "label": "Rp40.000,00"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Jumlahkan kedua harga.",
+                "alasan": "Rp4.000,00 ditambah Rp4.000,00 sama dengan Rp8.000,00."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Menabung Rp2.000,00 tiap hari selama 30 hari. Berapa hasilnya?",
+                "pilihan": [
+                  {
+                    "id": "32",
+                    "label": "Rp32.000,00"
+                  },
+                  {
+                    "id": "60",
+                    "label": "Rp60.000,00"
+                  },
+                  {
+                    "id": "20",
+                    "label": "Rp20.000,00"
+                  }
+                ],
+                "kunci": "60",
+                "petunjuk": "Hitung 2.000 sebanyak 30 kali.",
+                "alasan": "30 kali Rp2.000,00 sama dengan Rp60.000,00."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Nilai dan jenis uang",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Uang Rp50,00 di buku terbuat dari apa?",
+                "pilihan": [
+                  {
+                    "id": "kertas",
+                    "label": "Kertas"
+                  },
+                  {
+                    "id": "logam",
+                    "label": "Logam"
+                  },
+                  {
+                    "id": "kain",
+                    "label": "Kain"
+                  }
+                ],
+                "kunci": "logam",
+                "petunjuk": "Uang ini bergambar burung dan berbentuk bulat dari logam.",
+                "alasan": "Rp50,00 adalah uang logam bergambar burung."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Uang mana yang bisa membeli lebih banyak barang?",
+                "pilihan": [
+                  {
+                    "id": "1000",
+                    "label": "Rp1.000,00"
+                  },
+                  {
+                    "id": "5000",
+                    "label": "Rp5.000,00"
+                  },
+                  {
+                    "id": "100000",
+                    "label": "Rp100.000,00"
+                  }
+                ],
+                "kunci": "100000",
+                "petunjuk": "Lihat angka nominalnya.",
+                "alasan": "Makin besar nilainya, makin banyak barang yang bisa dibeli."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Angka nilai yang tertulis pada uang disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "nominal",
+                    "label": "Nominal"
+                  },
+                  {
+                    "id": "barter",
+                    "label": "Barter"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Diskon"
+                  }
+                ],
+                "kunci": "nominal",
+                "petunjuk": "Kata ini ada di tabel pengamatan uang.",
+                "alasan": "Angka nilai pada uang disebut nominal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: barter, sejarah alat tukar, hemat, menabung, dan keaslian uang (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Barter",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti barter?",
+                "pilihan": [
+                  {
+                    "id": "tukar",
+                    "label": "Menukar barang dengan barang"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Menabung uang"
+                  },
+                  {
+                    "id": "pinjam",
+                    "label": "Meminjam uang"
+                  }
+                ],
+                "kunci": "tukar",
+                "petunjuk": "Barter dilakukan sebelum ada uang.",
+                "alasan": "Barter artinya saling menukar barang atau jasa."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa kesulitan barter?",
+                "pilihan": [
+                  {
+                    "id": "mudah",
+                    "label": "Semua barang mudah dibagi"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Nilai barang sulit ditentukan"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Selalu cepat selesai"
+                  }
+                ],
+                "kunci": "nilai",
+                "petunjuk": "Apakah 12 jeruk sama dengan 1 kilogram gandum?",
+                "alasan": "Dalam barter, nilai barang sulit ditentukan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kenapa buah sulit dipakai untuk barter?",
+                "pilihan": [
+                  {
+                    "id": "busuk",
+                    "label": "Cepat busuk"
+                  },
+                  {
+                    "id": "ringan",
+                    "label": "Terlalu ringan"
+                  },
+                  {
+                    "id": "mahal",
+                    "label": "Terlalu bersih"
+                  }
+                ],
+                "kunci": "busuk",
+                "petunjuk": "Buah yang disimpan lama bisa berubah.",
+                "alasan": "Barang seperti buah cepat rusak, jadi sulit ditukar."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Sejarah alat tukar",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan alat tukar dari yang paling dahulu.",
+                "butir": [
+                  "Barter barang",
+                  "Kulit kerang",
+                  "Uang logam",
+                  "Uang kertas"
+                ],
+                "petunjuk": "Uang kertas muncul paling akhir.",
+                "alasan": "Orang barter, lalu memakai barang berharga, uang logam, dan uang kertas."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cerita uang.",
+                "butir": [
+                  "Orang saling menukar barang",
+                  "Orang memakai emas dan perak",
+                  "Uang kertas dibuat"
+                ],
+                "petunjuk": "Mulai dari zaman sebelum ada uang.",
+                "alasan": "Barter lebih dulu, lalu logam mulia, lalu uang kertas."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Uang logam dan kertas",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa uang kertas dibuat?",
+                "pilihan": [
+                  {
+                    "id": "berat",
+                    "label": "Uang logam berat bila banyak"
+                  },
+                  {
+                    "id": "cantik",
+                    "label": "Uang kertas lebih cantik"
+                  },
+                  {
+                    "id": "murah",
+                    "label": "Logam sudah habis"
+                  }
+                ],
+                "kunci": "berat",
+                "petunjuk": "Bayangkan membawa banyak uang logam sekaligus.",
+                "alasan": "Uang kertas diciptakan karena uang logam terlalu berat bila banyak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bangsa mana yang pertama membuat uang logam?",
+                "pilihan": [
+                  {
+                    "id": "lydia",
+                    "label": "Bangsa Lydia"
+                  },
+                  {
+                    "id": "song",
+                    "label": "Dinasti Song"
+                  },
+                  {
+                    "id": "jawa",
+                    "label": "Kerajaan Jawa"
+                  }
+                ],
+                "kunci": "lydia",
+                "petunjuk": "Bangsa ini tinggal di Turki.",
+                "alasan": "Uang logam pertama dibuat bangsa Lydia di Turki."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Hemat dan uang asli",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Mana cara supaya tidak boros?",
+                "pilihan": [
+                  {
+                    "id": "catat",
+                    "label": "Mencatat pengeluaran"
+                  },
+                  {
+                    "id": "habis",
+                    "label": "Menghabiskan uang hari itu"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Membeli semua yang dilihat"
+                  }
+                ],
+                "kunci": "catat",
+                "petunjuk": "Dengan mencatat, kita tahu uang terpakai untuk apa.",
+                "alasan": "Mencatat pengeluaran membantu kita tidak boros."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara mengenali uang asli?",
+                "pilihan": [
+                  {
+                    "id": "3d",
+                    "label": "Dilihat, diraba, diterawang"
+                  },
+                  {
+                    "id": "cium",
+                    "label": "Dicium baunya"
+                  },
+                  {
+                    "id": "lipat",
+                    "label": "Dilipat kecil"
+                  }
+                ],
+                "kunci": "3d",
+                "petunjuk": "Ingat cara 3D.",
+                "alasan": "Uang asli dikenali dengan dilihat, diraba, dan diterawang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: kebutuhan dan keinginan, kebutuhan primer-sekunder-tersier, mencocokkan contoh nilai guna (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Kebutuhan atau keinginan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Nasi termasuk kebutuhan atau keinginan?",
+                "pilihan": [
+                  {
+                    "id": "butuh",
+                    "label": "Kebutuhan"
+                  },
+                  {
+                    "id": "ingin",
+                    "label": "Keinginan"
+                  }
+                ],
+                "kunci": "butuh",
+                "petunjuk": "Tanpa makan, kita lemas dan lapar.",
+                "alasan": "Nasi memberi energi, jadi termasuk kebutuhan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mainan terbaru di toko termasuk apa?",
+                "pilihan": [
+                  {
+                    "id": "butuh",
+                    "label": "Kebutuhan"
+                  },
+                  {
+                    "id": "ingin",
+                    "label": "Keinginan"
+                  }
+                ],
+                "kunci": "ingin",
+                "petunjuk": "Apakah kita tetap bisa belajar tanpa mainan baru?",
+                "alasan": "Mainan terbaru menyenangkan, tetapi kita tetap bisa hidup tanpanya."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Buku tulis dan pensil bagi pelajar termasuk apa?",
+                "pilihan": [
+                  {
+                    "id": "ingin",
+                    "label": "Keinginan"
+                  },
+                  {
+                    "id": "butuh",
+                    "label": "Kebutuhan"
+                  }
+                ],
+                "kunci": "butuh",
+                "petunjuk": "Barang ini dipakai untuk belajar setiap hari.",
+                "alasan": "Buku tulis dan pensil adalah kebutuhan pelajar."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Jenis kebutuhan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Jam tangan mewah termasuk kebutuhan apa?",
+                "pilihan": [
+                  {
+                    "id": "primer",
+                    "label": "Primer"
+                  },
+                  {
+                    "id": "sekunder",
+                    "label": "Sekunder"
+                  },
+                  {
+                    "id": "tersier",
+                    "label": "Tersier"
+                  }
+                ],
+                "kunci": "tersier",
+                "petunjuk": "Barang ini untuk kesenangan, bukan keperluan pokok.",
+                "alasan": "Jam tangan mewah termasuk kebutuhan tersier."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Makan, pakaian, dan rumah termasuk kebutuhan apa?",
+                "pilihan": [
+                  {
+                    "id": "primer",
+                    "label": "Primer"
+                  },
+                  {
+                    "id": "sekunder",
+                    "label": "Sekunder"
+                  },
+                  {
+                    "id": "tersier",
+                    "label": "Tersier"
+                  }
+                ],
+                "kunci": "primer",
+                "petunjuk": "Ini kebutuhan utama atau pokok.",
+                "alasan": "Pangan, sandang, dan papan adalah kebutuhan primer."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Tas Baru Dara",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Tas lama Dara masih bagus. Tas baru itu apa bagi Dara?",
+                "pilihan": [
+                  {
+                    "id": "ingin",
+                    "label": "Keinginan"
+                  },
+                  {
+                    "id": "butuh",
+                    "label": "Kebutuhan"
+                  },
+                  {
+                    "id": "primer",
+                    "label": "Kebutuhan primer"
+                  }
+                ],
+                "kunci": "ingin",
+                "petunjuk": "Tas lama Dara masih bisa dipakai.",
+                "alasan": "Dara hanya ingin tas yang lebih lucu, jadi itu keinginan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang sebaiknya dipenuhi lebih dahulu?",
+                "pilihan": [
+                  {
+                    "id": "ingin",
+                    "label": "Keinginan"
+                  },
+                  {
+                    "id": "butuh",
+                    "label": "Kebutuhan"
+                  },
+                  {
+                    "id": "mewah",
+                    "label": "Barang mewah"
+                  }
+                ],
+                "kunci": "butuh",
+                "petunjuk": "Kebutuhan penting supaya kita bisa hidup dan belajar.",
+                "alasan": "Penuhi kebutuhan dulu, keinginan bila uang masih ada."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Pasangkan contoh",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan jenis kebutuhan dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Primer",
+                    "kanan": "makan, pakaian, rumah"
+                  },
+                  {
+                    "kiri": "Sekunder",
+                    "kanan": "sepatu atau gawai"
+                  },
+                  {
+                    "kiri": "Tersier",
+                    "kanan": "jam tangan mewah"
+                  }
+                ],
+                "petunjuk": "Primer paling utama, tersier paling akhir.",
+                "alasan": "Primer wajib, sekunder melengkapi, tersier untuk kesenangan."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan barang dengan saat paling bergunanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Jas hujan",
+                    "kanan": "musim hujan"
+                  },
+                  {
+                    "kiri": "Jaket",
+                    "kanan": "di pegunungan"
+                  },
+                  {
+                    "kiri": "Kayu besar",
+                    "kanan": "dibuat menjadi kursi"
+                  }
+                ],
+                "petunjuk": "Pikirkan waktu, tempat, atau bentuk yang tepat.",
+                "alasan": "Barang lebih berguna di waktu, tempat, atau bentuk yang tepat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: nilai guna barang, skala prioritas, hemat dan bijak (TP 2).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Nilai guna barang",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Jaket paling berguna dipakai di mana?",
+                "pilihan": [
+                  {
+                    "id": "pantai",
+                    "label": "Pantai yang panas"
+                  },
+                  {
+                    "id": "gunung",
+                    "label": "Pegunungan yang dingin"
+                  },
+                  {
+                    "id": "dapur",
+                    "label": "Dapur"
+                  }
+                ],
+                "kunci": "gunung",
+                "petunjuk": "Ini contoh nilai guna tempat.",
+                "alasan": "Jaket lebih bermanfaat di pegunungan yang dingin."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Jas hujan paling berguna kapan?",
+                "pilihan": [
+                  {
+                    "id": "kemarau",
+                    "label": "Musim kemarau"
+                  },
+                  {
+                    "id": "hujan",
+                    "label": "Musim hujan"
+                  },
+                  {
+                    "id": "malam",
+                    "label": "Saat tidur"
+                  }
+                ],
+                "kunci": "hujan",
+                "petunjuk": "Ini contoh nilai guna waktu.",
+                "alasan": "Jas hujan lebih bermanfaat saat musim hujan."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Skala prioritas",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Pensilmu habis, kamu juga ingin mainan. Mana dibeli dulu?",
+                "pilihan": [
+                  {
+                    "id": "pensil",
+                    "label": "Pensil"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Mainan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Keduanya tanpa pikir"
+                  }
+                ],
+                "kunci": "pensil",
+                "petunjuk": "Mana yang dipakai setiap hari untuk belajar?",
+                "alasan": "Pensil adalah kebutuhan, jadi dibeli lebih dahulu."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Uangmu terbatas. Mana dibeli lebih dahulu?",
+                "pilihan": [
+                  {
+                    "id": "stiker",
+                    "label": "Stiker lucu"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "Buku tulis untuk sekolah"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Mainan kecil"
+                  }
+                ],
+                "kunci": "buku",
+                "petunjuk": "Kebutuhan belajar didahulukan.",
+                "alasan": "Buku tulis adalah kebutuhan; stiker dan mainan bisa ditunda."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Hemat dan bijak",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti hemat?",
+                "pilihan": [
+                  {
+                    "id": "pelit",
+                    "label": "Tidak mau berbagi"
+                  },
+                  {
+                    "id": "perlu",
+                    "label": "Memakai uang seperlunya"
+                  },
+                  {
+                    "id": "tolak",
+                    "label": "Tidak membeli buku pelajaran"
+                  }
+                ],
+                "kunci": "perlu",
+                "petunjuk": "Hemat bukan berarti pelit.",
+                "alasan": "Hemat artinya memakai uang atau barang seperlunya."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Anak yang bijak memakai uang akan bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "habis",
+                    "label": "Menghabiskan semua uang"
+                  },
+                  {
+                    "id": "tunda",
+                    "label": "Menunda keinginan dan menabung"
+                  },
+                  {
+                    "id": "pinjam",
+                    "label": "Selalu meminjam uang"
+                  }
+                ],
+                "kunci": "tunda",
+                "petunjuk": "Bijak berarti tahu kapan membeli dan menabung.",
+                "alasan": "Anak bijak mendahulukan kebutuhan, menunda keinginan, dan menabung."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Uang adalah alat tukar yang memudahkan jual beli.",
+    "Makin besar nominal uang, makin banyak barang yang bisa dibeli.",
+    "Dahulu orang barter, lalu memakai uang logam dan uang kertas.",
+    "Penuhi kebutuhan dulu, keinginan bila uang masih ada.",
+    "Hemat bukan pelit: catat, menabung, dan pikirkan sebelum membeli."
+  ],
+  "ideGame": "Warung Bijak: anak membawa dompet berisi uang mainan. Kak Tata menampilkan daftar belanja; anak memilih barang kebutuhan dulu dan membayar dengan uang yang pas sebelum uangnya habis (dari Siap-Siap Belajar uang mainan dan Memilih Tantangan BS hlm. 93, 103-104)."
+}

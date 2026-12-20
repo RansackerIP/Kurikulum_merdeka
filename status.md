@@ -137,3 +137,4 @@ Status:
 | 3 | ipas | 2 | Dahulu, Kini, dan Nanti | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-02-dahulu-kini-dan-nanti/` |
 | 3 | ipas | 3 | Peduli dan Berbagi | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-03-peduli-dan-berbagi/` |
 | 3 | ipas | 4 | Siklus Hidup yang Menakjubkan | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-04-siklus-hidup-yang-menakjubkan/` |
+| 3 | ipas | 5 | Bijak Berbelanja Kebutuhan | review-guru | 2026-12-20 | `konten/kelas-3/ipas/bab-05-bijak-berbelanja-kebutuhan/` |
