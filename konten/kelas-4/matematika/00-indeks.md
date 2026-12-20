@@ -11,7 +11,7 @@ Urutan mengikuti buku (6 bab). Kode bab = `mtk-4-<nomor>`. Halaman PDF: Buku Gur
 | 1 | Bilangan Cacah sampai 10.000 | `bab-01-bilangan-cacah-sampai-10000/` | mtk-3-1 | review-guru |
 | 2 | Pecahan | `bab-02-pecahan/` | mtk-2-5, mtk-4-1 | review-guru |
 | 3 | Pola Gambar dan Pola Bilangan | `bab-03-pola-gambar-dan-pola-bilangan/` | mtk-2-4, mtk-4-1 | review-guru |
-| 4 | Pengukuran Luas dan Volume | – | – | mentah |
+| 4 | Pengukuran Luas dan Volume | `bab-04-pengukuran-luas-dan-volume/` | mtk-3-3, mtk-4-1 | review-guru |
 | 5 | Bangun Datar | – | – | mentah |
 | 6 | Piktogram dan Diagram Batang | – | – | mentah |
 

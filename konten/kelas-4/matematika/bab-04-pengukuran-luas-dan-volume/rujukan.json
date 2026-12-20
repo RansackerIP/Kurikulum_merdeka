@@ -1,0 +1,996 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-4-4",
+  "fase": "B",
+  "elemen": [
+    "Pengukuran"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-3-3",
+    "mtk-4-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas IV",
+      "penulis": "Hobri, Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Haris Setiya Budi, Moh. Iqbal Helmi",
+      "tahun": 2022,
+      "isbn": "978-602-244-909-6",
+      "file": "sumber/kelas-4/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas IV",
+      "penulis": "Hobri, Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Haris Setiya Budi, Moh. Iqbal Helmi",
+      "tahun": 2022,
+      "isbn": "978-602-244-908-9",
+      "file": "sumber/kelas-4/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir kelas 4, peserta didik dapat mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
+      "elemen": "Pengukuran",
+      "halaman": {
+        "bukuGuru": [
+          "10"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir fase B, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000. Mereka dapat melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 1.000, dapat melakukan operasi perkalian dan pembagian bilangan cacah, dapat mengisi nilai yang belum diketahui dalam sebuah kalimat matematika, dan dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau obyek sederhana dan pola bilangan yang berkaitan dengan penjumlahan dan pengurangan bilangan cacah sampai 1.000. Peserta didik dapat menghitung perkalian dan pembagian bilangan cacah sampai 100. Mereka dapat menyelesaikan masalah berkaitan dengan kelipatan dan faktor, masalah berkaitan dengan uang menggunakan ribuan sebagai satuan. Mereka dapat membandingkan dan mengurutkan antarpecahan, serta dapat mengenali pecahan senilai. Mereka dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal, dan dapat menghubungkan pecahan desimal dan perseratusan dengan persen. Peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku, dan dapat menentukan hubungan antar-satuan baku panjang. Mereka dapat mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah. Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar dan dapat menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan satu cara atau lebih jika memungkinkan. Peserta didik dapat mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data piktogram, dan diagram batang (skala satu satuan).",
+      "elemen": "Capaian Pembelajaran Fase B",
+      "halaman": {
+        "bukuGuru": [
+          "7"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "mengukur luas menggunakan satuan tidak baku dan satuan baku",
+      "halaman": {
+        "bukuGuru": [
+          "145"
+        ]
+      }
+    },
+    {
+      "teks": "mengestimasi luas menggunakan satuan tidak baku dan satuan baku",
+      "halaman": {
+        "bukuGuru": [
+          "145"
+        ]
+      }
+    },
+    {
+      "teks": "mengukur volume menggunakan satuan tidak baku dan satuan baku",
+      "halaman": {
+        "bukuGuru": [
+          "145"
+        ]
+      }
+    },
+    {
+      "teks": "mengestimasi volume menggunakan satuan tidak baku dan satuan baku",
+      "halaman": {
+        "bukuGuru": [
+          "145"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Pengukuran Luas",
+      "pembagian": "buku",
+      "materiId": [
+        "konsep-luas",
+        "persegi-satuan",
+        "luas-satuan-baku"
+      ],
+      "tujuanPembelajaran": [
+        1,
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "148-155"
+        ],
+        "bukuSiswa": [
+          "105-121"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Pengukuran Volume",
+      "pembagian": "buku",
+      "materiId": [
+        "konsep-volume",
+        "liter-mililiter",
+        "hitung-liter-mililiter",
+        "kubus-satuan"
+      ],
+      "tujuanPembelajaran": [
+        3,
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "155-163"
+        ],
+        "bukuSiswa": [
+          "122-137"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "150"
+        ],
+        "bukuSiswa": [
+          "108"
+        ]
+      },
+      "catatan": "Kegiatan A.1."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "150"
+        ],
+        "bukuSiswa": [
+          "109",
+          "110"
+        ]
+      },
+      "catatan": "Kegiatan A.2."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "150"
+        ],
+        "bukuSiswa": [
+          "111"
+        ]
+      },
+      "catatan": "Percakapan Helen dan Slamet."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "150"
+        ],
+        "bukuSiswa": [
+          "106",
+          "111"
+        ]
+      },
+      "catatan": "Aktivitas 1; Miskonsepsi BG no. 2."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "151",
+          "153"
+        ],
+        "bukuSiswa": [
+          "106"
+        ]
+      },
+      "catatan": "Arahan guru Aktivitas 1; Miskonsepsi BG no. 1."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "107",
+          "112"
+        ]
+      },
+      "catatan": "Ayo Mengamati Gambar A.1."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "151"
+        ],
+        "bukuSiswa": [
+          "114",
+          "115"
+        ]
+      },
+      "catatan": "Ayo Berlatih bangun A."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "151"
+        ],
+        "bukuSiswa": [
+          "114",
+          "115"
+        ]
+      },
+      "catatan": "Ayo Berlatih bangun C."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "151"
+        ],
+        "bukuSiswa": [
+          "114",
+          "115"
+        ]
+      },
+      "catatan": "Ayo Berlatih bangun D; BG menulis 'Luas bangun A adalah 15' (maksudnya D)."
+    },
+    {
+      "varianId": "p1-c4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "151"
+        ],
+        "bukuSiswa": [
+          "115"
+        ]
+      },
+      "catatan": "Ayo Berlatih pertanyaan e."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ],
+        "bukuSiswa": [
+          "113",
+          "114"
+        ]
+      },
+      "catatan": "Aktivitas 2 langkah 4-5."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ],
+        "bukuSiswa": [
+          "113",
+          "114"
+        ]
+      },
+      "catatan": "Aktivitas 2 langkah 6."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "153"
+        ],
+        "bukuSiswa": [
+          "116",
+          "120"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "153"
+        ],
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "153"
+        ],
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "153"
+        ],
+        "bukuSiswa": [
+          "120"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1; pasangan cermin dipilih penyusun karena BG tidak menulis kunci."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "153"
+        ],
+        "bukuSiswa": [
+          "121"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "153"
+        ],
+        "bukuSiswa": [
+          "121"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "164"
+        ],
+        "bukuSiswa": [
+          "137"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3A."
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "164"
+        ],
+        "bukuSiswa": [
+          "137"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3B; ukuran 12 x 7 dibaca penyusun dari kunci BG (84)."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "154"
+        ],
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Ingat! BS hlm. 117; Miskonsepsi BG no. 4."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "170"
+        ]
+      },
+      "catatan": "Soal Pengayaan no. 1 (bagian ketela)."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Dari hubungan 1 m² = 10.000 cm²."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "170",
+          "171"
+        ]
+      },
+      "catatan": "Soal Pengayaan no. 1."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ],
+        "bukuSiswa": [
+          "119"
+        ]
+      },
+      "catatan": "Dari Ayo Mencoba no. 2 (soal terbuka luas 9 cm²) dijadikan pilihan."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "152"
+        ],
+        "bukuSiswa": [
+          "117",
+          "118"
+        ]
+      },
+      "catatan": "Ayo Mencoba no. 1 bangun (i) dan (ii)."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "124"
+        ]
+      },
+      "catatan": "Kegiatan B.1."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Percakapan Kegiatan B.1 dan B.2."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "126"
+        ]
+      },
+      "catatan": "Ayo Berlatih (cerita Ibu Helen)."
+    },
+    {
+      "varianId": "p3-a4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "156",
+          "162"
+        ],
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Aktivitas 3; Miskonsepsi volume BG no. 2."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "127"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 (botol a, b, c, e)."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "127"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 (botol d, c, a, b)."
+    },
+    {
+      "varianId": "p3-e1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3; kunci BG tercetak tidak urut (d c e a b), urutan dihitung penyusun dari label botol."
+    },
+    {
+      "varianId": "p3-e2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Kebalikan Ayo Berlatih no. 3."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Ayo Mencoba Gambar B.4."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Ayo Mencoba Gambar B.5."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Ayo Mencoba Gambar B.4."
+    },
+    {
+      "varianId": "p3-c4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "130"
+        ]
+      },
+      "catatan": "Ayo Mencoba Gambar B.5."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "158"
+        ],
+        "bukuSiswa": [
+          "129",
+          "131"
+        ]
+      },
+      "catatan": "Ayo Mengamati satuan baku volume."
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "131"
+        ]
+      },
+      "catatan": "Percakapan Gambar B.3 (3)."
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "158"
+        ],
+        "bukuSiswa": [
+          "132"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1a-b."
+    },
+    {
+      "varianId": "p3-d4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "157"
+        ],
+        "bukuSiswa": [
+          "128"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "158",
+          "159"
+        ],
+        "bukuSiswa": [
+          "132"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2b."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "158"
+        ],
+        "bukuSiswa": [
+          "132"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "159"
+        ],
+        "bukuSiswa": [
+          "132"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2c."
+    },
+    {
+      "varianId": "p4-a4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "138"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 6."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "138"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "166"
+        ],
+        "bukuSiswa": [
+          "138"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 7; BG tidak menulis kunci, dihitung penyusun."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "159"
+        ],
+        "bukuSiswa": [
+          "132"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3 (juga Pengayaan no. 3)."
+    },
+    {
+      "varianId": "p4-b4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "159"
+        ],
+        "bukuSiswa": [
+          "132"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "161"
+        ],
+        "bukuSiswa": [
+          "136"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 bangun A."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "161"
+        ],
+        "bukuSiswa": [
+          "136"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 bangun B."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "161"
+        ],
+        "bukuSiswa": [
+          "136"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 bangun D."
+    },
+    {
+      "varianId": "p4-c4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "161",
+          "162"
+        ],
+        "bukuSiswa": [
+          "137"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2b."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "133",
+          "134"
+        ]
+      },
+      "catatan": "Ayo Mengamati dadu."
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "134"
+        ]
+      },
+      "catatan": "Percakapan wadah besar."
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "160"
+        ],
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Ilustrasi keterkaitan satuan volume."
+    },
+    {
+      "varianId": "p4-d4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "160"
+        ],
+        "bukuSiswa": [
+          "135"
+        ]
+      },
+      "catatan": "Ilustrasi keterkaitan satuan volume."
+    },
+    {
+      "varianId": "p4-e1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "165"
+        ],
+        "bukuSiswa": [
+          "138"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4b."
+    },
+    {
+      "varianId": "p4-e2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "171",
+          "172"
+        ]
+      },
+      "catatan": "Soal Pengayaan no. 4."
+    }
+  ],
+  "alatBantu": [
+    "alat-penutup-luas",
+    "alat-petak-persegi-satuan",
+    "alat-gelas-takar",
+    "alat-kubus-satuan",
+    "alat-uang-rupiah"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 7 bagian)",
+      "keterangan": "Subbab A-B dari buku. A dibagi 3 (tidak baku, persegi satuan, baku); B dibagi 4 (tidak baku, liter-mililiter, menghitung, kubus satuan). Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Aktivitas 1-4 dan pertanyaan pembuka bab."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal isian dan soal terbuka dijadikan pilihan, mencocokkan, atau mengurutkan."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Disusun penyusun dari Diferensiasi BG hlm. 154-155, 162-163 dan Pengayaan BG hlm. 170-173."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "satuan-dicampur, ada-celah, konversi-luas-100 dari Miskonsepsi BG hlm. 153-154 dan 162; sisanya usulan penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-3-3 dan mtk-4-1 disimpulkan penyusun; BG hlm. 152 hanya meminta mengingatkan satuan baku panjang.",
+    "Elemen dari Tabel Tujuan Pembelajaran Berdasar Elemen CP BG hlm. 10: bab 4 = Pengukuran.",
+    "TP butir ke-4 di BS hlm. 104 tertulis 'menduga luas', seharusnya 'menduga volume' (BG hlm. 145 benar). App memakai TP BG.",
+    "Kunci Ayo Berlatih hand sanitizer no. 3 di BG hlm. 157 tercetak 'd c e a b'. Dari label botol (a 5, b 7, c 3, d 1, e 2) urutan yang tepat d, e, c, a, b; app memakai urutan ini.",
+    "Kunci BG hlm. 151 menulis 'Luas bangun A adalah 15 persegi satuan' untuk bangun D; luas bangun dibaca ulang dari gambar BS hlm. 114: A 13, B 13, C 11, D 15.",
+    "Ayo Berlatih luas no. 1 (BS hlm. 120) tidak punya kunci di BG. Penyusun memasangkan lapangan bola dan kolam renang ke meter persegi, cermin dan buku tulis ke sentimeter persegi.",
+    "Uji Kompetensi no. 3B: ukuran 12 x 7 petak disimpulkan dari kunci BG (84); no. 3C-D (12 dan 95) tidak dipakai karena petak sulit dipastikan dari PDF.",
+    "Ayo Berlatih kubus no. 2c-e dan bangun C (BG: 4, 12, 14, 12) tidak dipakai karena sebagian kubus tersembunyi di gambar; yang dipakai A, B, D, dan 2b.",
+    "Uji Kompetensi no. 7 (Fina) tidak punya jawaban di BG; dihitung penyusun: 9 liter 500 ml.",
+    "Pengayaan BG hlm. 172-173 berisi kekeliruan hitung: no. 2 6.350 cm² ditulis 0,623 m² (seharusnya 0,635 m²); no. 5 isi drum ditulis 12 l 156 ml lalu 12 l 136 ml dan 12 x 900 ml ditulis 11.700 ml (seharusnya 10.800 ml). Kedua soal tidak dipakai.",
+    "Uji Kompetensi no. 1-2 (daftar benda seukuran 5 cm, 1 m, contoh benda cm² dan m²) adalah soal terbuka; dipakai sebagai gagasan slot p2-a saja.",
+    "Soal terbuka luas 9 cm² dan volume 12 cm³ (BS hlm. 119, 137) tidak bisa dinilai otomatis; luas 9 cm² diubah menjadi pilihan (p2-d2), volume 12 cm³ tidak dipakai."
+  ]
+}
