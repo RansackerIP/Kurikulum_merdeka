@@ -15,7 +15,8 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 3 | My living room is beside the kitchen | `big-4-3` | `bab-03-my-living-room-is-beside-the-kitchen/` | 21-33 / 11-16 | `big-3-7`, `big-3-9` | review-guru |
 | 4 | Cici cooks in the kitchen | `big-4-4` | `bab-04-cici-cooks-in-the-kitchen/` | 34-44 / 17-22 | `big-4-3` | review-guru |
 | 5 | Where is my pencil? | `big-4-5` | `bab-05-where-is-my-pencil/` | 45-53 / 23-28 | `big-4-3` | review-guru |
+| 6 | The stove is in the kitchen | `big-4-6` | `bab-06-the-stove-is-in-the-kitchen/` | 54-67 / 29-34 | `big-4-4`, `big-4-5` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 3 (buku tidak menuliskan prasyarat); mohon dicek guru.
 
-Unit 6-12 belum diolah.
+Unit 7-12 belum diolah.
