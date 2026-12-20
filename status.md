@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pjok | 1 | Ayo, Gerakkan Badanmu! | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-01-ayo-gerakkan-badanmu/` |
+| 2 | pjok | 2 | Serunya Bermain! | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-02-serunya-bermain/` |
