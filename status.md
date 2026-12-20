@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | pendidikan-agama-kristen | 1 | Aku Istimewa | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-01-aku-istimewa/ |
 | 1 | pendidikan-agama-kristen | 2 | Bersyukur untuk Mataku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-02-bersyukur-untuk-mataku/ |
+| 1 | pendidikan-agama-kristen | 3 | Mulutku Memuji Tuhan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-03-mulutku-memuji-tuhan/ |
