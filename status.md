@@ -139,3 +139,4 @@ Status:
 | 4 | kepercayaan | 3 | Persahabatan | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-03-persahabatan/` |
 | 4 | kepercayaan | 4 | Cita-citaku | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-04-cita-citaku/` |
 | 4 | kepercayaan | 5 | Aku Tahu Kewajibanku | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-05-aku-tahu-kewajibanku/` |
+| 4 | kepercayaan | 6 | Keindahan Negeriku | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-06-keindahan-negeriku/` |
