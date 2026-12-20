@@ -137,3 +137,4 @@ Status:
 | 3 | seni-musik | 1 | Nada, Bunyi dan Irama | review-guru | 2026-12-20 | `konten/kelas-3/seni-musik/bab-01-nada-bunyi-dan-irama/` |
 | 3 | seni-musik | 2 | Karakteristik Alat Musik dan Bunyi | review-guru | 2026-12-20 | `konten/kelas-3/seni-musik/bab-02-karakteristik-alat-musik-dan-bunyi/` |
 | 3 | seni-musik | 3 | Bermusik | review-guru | 2026-12-20 | `konten/kelas-3/seni-musik/bab-03-bermusik/` |
+| 3 | seni-musik | 4 | Aku Suka Musik | review-guru | 2026-12-20 | `konten/kelas-3/seni-musik/bab-04-aku-suka-musik/` |
