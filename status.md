@@ -137,3 +137,4 @@ Status:
 | 6 | pendidikan-agama-katolik | 1 | Aku Warga Indonesia dan Warga Dunia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-katolik/bab-01-aku-warga-indonesia-dan-warga-dunia/ |
 | 6 | pendidikan-agama-katolik | 2 | Umat Allah Merindukan Juruselamat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-katolik/bab-02-umat-allah-merindukan-juruselamat/ |
 | 6 | pendidikan-agama-katolik | 3 | Gereja Melanjutkan Karya Sang Juruselamat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-katolik/bab-03-gereja-melanjutkan-karya-sang-juruselamat/ |
+| 6 | pendidikan-agama-katolik | 4 | Bertindak Adil Menurut Hati Nurani | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-katolik/bab-04-bertindak-adil-menurut-hati-nurani/ |
