@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | seni-teater | 1 | Eksplorasi Gerak dan Suara | review-guru | 2026-12-20 | `konten/kelas-5/seni-teater/bab-01-eksplorasi-gerak-dan-suara/` |
 | 5 | seni-teater | 2 | Eksplorasi Peran | review-guru | 2026-12-20 | `konten/kelas-5/seni-teater/bab-02-eksplorasi-peran/` |
+| 5 | seni-teater | 3 | Menjadi Karakter | review-guru | 2026-12-20 | `konten/kelas-5/seni-teater/bab-03-menjadi-karakter/` |

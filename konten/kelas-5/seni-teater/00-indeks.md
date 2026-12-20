@@ -10,3 +10,4 @@ Urutan mengikuti buku (4 bab). Buku tidak punya subbab A, B, C; tiap Kegiatan di
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Eksplorasi Gerak dan Suara | `teater-5-1` | `bab-01-eksplorasi-gerak-dan-suara/` | 19-82 | Mengalami; Merefleksikan; Berpikir dan Bekerja Secara Artistik; Menciptakan; Berdampak | `teater-4-1`, `teater-4-3` (disimpulkan, hlm. 22) | review-guru |
 | 2 | Eksplorasi Peran | `teater-5-2` | `bab-02-eksplorasi-peran/` | 83-144 | Mengalami; Merefleksikan; Berpikir dan Bekerja Secara Artistik; Menciptakan; Berdampak | `teater-5-1` (buku, hlm. 86) | review-guru |
+| 3 | Menjadi Karakter | `teater-5-3` | `bab-03-menjadi-karakter/` | 145-200 | Mengalami; Merefleksikan; Berpikir dan Bekerja Secara Artistik; Menciptakan; Berdampak | `teater-5-2`, `teater-5-1` (buku, hlm. 147, 184) | review-guru |
