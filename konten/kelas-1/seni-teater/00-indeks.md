@@ -1,0 +1,11 @@
+# Seni Teater Kelas 1 — Indeks Bab
+
+Fase: A
+Buku Guru: Panduan Guru Seni Teater untuk SD/MI Kelas I, Edisi Revisi 2023 (`sumber/kelas-1/seni-teater/buku-guru.pdf`)
+Buku Siswa: tidak ada (Seni Teater kelas 1 hanya punya Panduan Guru). Buku juga tidak punya kunci jawaban; soal disusun dari LKPD, aturan permainan, contoh kegiatan, dan Kamus Teater di Panduan Guru.
+
+Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan dijadikan satu subbab (A, B, C, ...) sesuai urutan buku dan ditandai usulan. TP tiap bab ditulis buku sebagai daftar a-e tanpa label elemen; elemen dipetakan dari Bagan ATP (hlm. 14). Nomor halaman = halaman cetak (halaman PDF = cetak + 12).
+
+| No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|------------|--------|-----------|--------|
+| 1 | Mengenal Dunia Teater | `teater-1-1` | `bab-01-mengenal-dunia-teater/` | 21-92 | Mengalami; Merefleksikan; Berpikir dan Bekerja secara Artistik; Menciptakan; Berdampak | – | review-guru |
