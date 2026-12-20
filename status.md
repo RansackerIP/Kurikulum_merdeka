@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | matematika | 1 | Pecahan dan Desimal | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-01-pecahan-dan-desimal/` |
 | 6 | matematika | 2 | Rasio | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-02-rasio/` |
+| 6 | matematika | 3 | Kubus dan Balok | review-guru | 2026-12-20 | `konten/kelas-6/matematika/bab-03-kubus-dan-balok/` |

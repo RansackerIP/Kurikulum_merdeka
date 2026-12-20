@@ -1,0 +1,761 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-6-3",
+  "fase": "C",
+  "elemen": [
+    "Geometri"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-4-4",
+    "mtk-5-7"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-900-4",
+      "file": "sumber/kelas-6/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-917-2",
+      "file": "sumber/kelas-6/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Di akhir kelas VI, peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping). Mereka dapat membandingkan karakteristik antarbangun ruang, dan menentukan lokasi pada peta yang menggunakan sistem berpetak.",
+      "elemen": "Geometri",
+      "halaman": {
+        "bukuGuru": [
+          "6"
+        ]
+      }
+    },
+    {
+      "teks": "Di akhir fase C, peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping). Mereka dapat membandingkan karakteristik antar bangun datar dan antar bangun ruang. Mereka dapat menentukan lokasi pada peta yang menggunakan sistem berpetak.",
+      "elemen": "Geometri",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "menentukan hasil mengonstruksi dan mengurai kubus, balok, dan gabungannya",
+      "halaman": {
+        "bukuGuru": [
+          "86",
+          "7"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      }
+    },
+    {
+      "teks": "mengonstruksi bangun ruang berdasarkan representasi dua dimensi objek tersebut serta sebaliknya",
+      "halaman": {
+        "bukuGuru": [
+          "86",
+          "7"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      }
+    },
+    {
+      "teks": "Menggunakan sistem berpetak untuk menyatakan lokasi serta mendeskripsikan jalur dan menentukan jarak horizontal dan vertikal antara dua lokasi pada sistem berpetak",
+      "halaman": {
+        "bukuGuru": [
+          "86",
+          "7"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Mengonstruksi dan Mengurai",
+      "pembagian": "buku",
+      "materiId": [
+        "mengenal-bangun-ruang",
+        "mengonstruksi",
+        "mengurai",
+        "menumpuk-hemat-lantai"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "90-96"
+        ],
+        "bukuSiswa": [
+          "80-85"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Visualisasi Spasial",
+      "pembagian": "buku",
+      "materiId": [
+        "tampak-tiga-arah",
+        "dari-tampak-ke-bangun"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "96-100"
+        ],
+        "bukuSiswa": [
+          "85-90"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Lokasi",
+      "pembagian": "buku",
+      "materiId": [
+        "sistem-berpetak",
+        "jalur-dan-jarak"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "100-105"
+        ],
+        "bukuSiswa": [
+          "91-96"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "91"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "catatan": "Ayo Mengingat Kembali f."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "91"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "catatan": "Ayo Mengingat Kembali d."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "91"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "catatan": "Ayo Mengingat Kembali e."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "91"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "catatan": "Ayo Mengingat Kembali b."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "91"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "catatan": "Ayo Mengingat Kembali g."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "91"
+        ],
+        "bukuSiswa": [
+          "79"
+        ]
+      },
+      "catatan": "Ayo Mengingat Kembali c."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "95"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      },
+      "catatan": "Latihan 3.1 no. 3; angka tumpukan dibaca dari gambar BS, kunci BG 8 kardus."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "95"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      },
+      "catatan": "Latihan 3.1 no. 4 (kunci BG 5 kubus); bentuk susunan pada gambar diringkas penyusun."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "105"
+        ],
+        "bukuSiswa": [
+          "97"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 1 (kunci BG 4 kubus); bentuk susunan diringkas penyusun."
+    },
+    {
+      "varianId": "p1-c4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "95"
+        ],
+        "bukuSiswa": [
+          "83-84"
+        ]
+      },
+      "catatan": "Latihan 3.1 no. 2a."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "92-93"
+        ],
+        "bukuSiswa": [
+          "80-81"
+        ]
+      },
+      "catatan": "Eksplorasi 3.1 nomor 1."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "95-96"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      },
+      "catatan": "Latihan 3.1 no. 5; jawaban dari kunci BG."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "95-96"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      },
+      "catatan": "Latihan 3.1 no. 5; jawaban dari kunci BG."
+    },
+    {
+      "varianId": "p1-d4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "95-96"
+        ],
+        "bukuSiswa": [
+          "84"
+        ]
+      },
+      "catatan": "Latihan 3.1 no. 5; jawaban dari kunci BG."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "99"
+        ],
+        "bukuSiswa": [
+          "88"
+        ]
+      },
+      "catatan": "Latihan 3.2 no. 1."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "99"
+        ],
+        "bukuSiswa": [
+          "88"
+        ]
+      },
+      "catatan": "Latihan 3.2 no. 1."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "99"
+        ],
+        "bukuSiswa": [
+          "88"
+        ]
+      },
+      "catatan": "Latihan 3.2 no. 2; kebalikan dari tampak ke kubus."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "97-99"
+        ],
+        "bukuSiswa": [
+          "86-89"
+        ]
+      },
+      "catatan": "Disusun penyusun mengikuti Eksplorasi 3.2 dan Latihan 3.2 no. 3-4."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "97-99"
+        ],
+        "bukuSiswa": [
+          "86-89"
+        ]
+      },
+      "catatan": "Disusun penyusun mengikuti Eksplorasi 3.2 dan Latihan 3.2 no. 3-4."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "97-99"
+        ],
+        "bukuSiswa": [
+          "86-89"
+        ]
+      },
+      "catatan": "Disusun penyusun mengikuti Eksplorasi 3.2 dan Latihan 3.2 no. 3-4."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "99-100"
+        ],
+        "bukuSiswa": [
+          "90"
+        ]
+      },
+      "catatan": "Latihan 3.2 no. 6b (kunci BG 3 mata); sisi pembanding diringkas penyusun."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "99-100"
+        ],
+        "bukuSiswa": [
+          "90"
+        ]
+      },
+      "catatan": "Diturunkan dari aturan dadu Latihan 3.2 no. 6b."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "99-100"
+        ],
+        "bukuSiswa": [
+          "90"
+        ]
+      },
+      "catatan": "Latihan 3.2 no. 6a."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "101"
+        ],
+        "bukuSiswa": [
+          "91-92"
+        ]
+      },
+      "catatan": "Eksplorasi 3.3 Gambar 3.13."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "101"
+        ],
+        "bukuSiswa": [
+          "91-92"
+        ]
+      },
+      "catatan": "Eksplorasi 3.3 Gambar 3.13."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "102"
+        ],
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Latihan 3.3 no. 3; kunci BG."
+    },
+    {
+      "varianId": "p3-a4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "102"
+        ],
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Latihan 3.3 no. 3; kunci BG."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "105"
+        ],
+        "bukuSiswa": [
+          "97"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3; kunci BG (D,4)."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "102"
+        ],
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Eksplorasi 3.4 langkah 2."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "101"
+        ],
+        "bukuSiswa": [
+          "91"
+        ]
+      },
+      "catatan": "Miskonsepsi BG hlm. 101 dan Eksplorasi 3.3."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103"
+        ],
+        "bukuSiswa": [
+          "95"
+        ]
+      },
+      "catatan": "Latihan 3.4 no. 1a-2a."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103"
+        ],
+        "bukuSiswa": [
+          "95"
+        ]
+      },
+      "catatan": "Latihan 3.4 no. 1b-2b."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "102-103"
+        ],
+        "bukuSiswa": [
+          "94-95"
+        ]
+      },
+      "catatan": "Eksplorasi 3.4, Gambar 3.15."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103"
+        ],
+        "bukuSiswa": [
+          "95"
+        ]
+      },
+      "catatan": "Latihan 3.4 no. 2a."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103"
+        ],
+        "bukuSiswa": [
+          "95"
+        ]
+      },
+      "catatan": "Latihan 3.4 no. 2b."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "102-103"
+        ],
+        "bukuSiswa": [
+          "94"
+        ]
+      },
+      "catatan": "Contoh pada Eksplorasi 3.4 (kunci BG)."
+    },
+    {
+      "varianId": "p4-b4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103-105"
+        ],
+        "bukuSiswa": [
+          "97"
+        ]
+      },
+      "catatan": "Pengayaan nomor 1."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103"
+        ],
+        "bukuSiswa": [
+          "95-96"
+        ]
+      },
+      "catatan": "Latihan 3.4 no. 3b; kunci BG."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "102"
+        ],
+        "bukuSiswa": [
+          "93"
+        ]
+      },
+      "catatan": "Eksplorasi 3.4 langkah 2."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "103-105"
+        ],
+        "bukuSiswa": [
+          "97-98"
+        ]
+      },
+      "catatan": "Pengayaan; kunci BG (C,3) = 6 cara."
+    }
+  ],
+  "alatBantu": [
+    "alat-kubus-satuan",
+    "alat-sistem-berpetak",
+    "alat-tampak-tiga-arah"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-C dari buku; isi tiap subbab dibagi penyusun menjadi bagian materi."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 3.1-3.4."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal menggambar dan menyusun di buku dijadikan soal pilihan atau angka dengan gambar."
+    },
+    {
+      "bagian": "varian p2-b1..b3",
+      "keterangan": "Susunan kubus (3 berjajar + 1 di atas) dibuat penyusun karena gambar susunan Latihan 3.2 no. 3-4 tidak berkunci tertulis di BG."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Disusun penyusun dari Diferensiasi BG dan kegiatan buku (denah kelas, kubus)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab dan Kata Kunci BS hlm. 79."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "Dari bagian Miskonsepsi BG hlm. 98 dan 101 serta Diferensiasi BG; dirumuskan ulang penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Elemen Geometri dari CP Kelas VI BG hlm. 6 dan CP Fase C hlm. 5.",
+    "Prasyarat mtk-4-4 dan mtk-5-7 disimpulkan penyusun dari Ayo Mengingat Kembali BS hlm. 79 dan Gambaran Umum BG hlm. 87.",
+    "TP butir ketiga di BG hlm. 86 diawali huruf kapital \"Menggunakan\"; disalin persis.",
+    "Arah tampak: buku memberi label depan, kanan, atas di bawah gambar tampak (BS hlm. 88). App menganggap sisi kiri gambar isometrik = depan dan sisi kanan = kanan, sesuai kunci Latihan 3.2 no. 1 di BG.",
+    "Beberapa soal buku berupa gambar susunan kubus atau dadu. Bentuk susunan dalam varian (p1-c2, p1-c3, p2-c1) diringkas penyusun dalam deskripsi gambar dengan jawaban yang sama dengan kunci BG; guru perlu mencocokkan ilustrasi akhir.",
+    "Latihan 3.3 no. 1-2 (denah kelas sendiri) dan Eksplorasi 3.3 permainan X dan O bergantung pada kelas masing-masing; dipakai sebagai ide interaksi, tidak dibuat soal.",
+    "Latihan 3.4 no. 3c (letak titik P setelah kubus direbahkan) bergantung pada gambar 3D; tidak dibuat soal.",
+    "Pengayaan: kunci BG banyak jalur terpendek (A,1) ke (D,5) = 35 cara; app hanya memakai titik kecil (C,3) = 6 cara agar sesuai usia.",
+    "Ayo Menggunakan Teknologi BS hlm. 82 berisi tautan situs luar; tidak dimasukkan ke app.",
+    "Uji Kompetensi no. 2 (menggambar dadu dari tiga arah) dijawab dengan gambar; tidak dibuat soal terpisah, diwakili p2-c3."
+  ]
+}
