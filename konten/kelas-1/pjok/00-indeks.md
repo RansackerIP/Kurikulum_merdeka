@@ -13,3 +13,4 @@ Urutan mengikuti buku. Subbab A, B, C, ... mengikuti Buku Siswa. Tiap bab punya 
 | 3 | Bergerak Menggunakan Benda | `pjok-1-3` | `bab-03-bergerak-menggunakan-benda/` | 71-104 / 105-139 | Terampil Bergerak | `pjok-1-2` | review-guru |
 | 4 | Bermain Bersama | `pjok-1-4` | `bab-04-bermain-bersama/` | 105-130 / 141-166 | Belajar melalui Gerak | `pjok-1-3` | review-guru |
 | 5 | Sehat dan Bugar | `pjok-1-5` | `bab-05-sehat-dan-bugar/` | 131-150 / 167-193 | Bergaya Hidup Aktif | `pjok-1-2` | review-guru |
+| 6 | Sehat dan Aman | `pjok-1-6` | `bab-06-sehat-dan-aman/` | 151-180 / 195-230 | Memilih Hidup yang Menyehatkan | `pjok-1-5` | review-guru |
