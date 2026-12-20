@@ -145,3 +145,4 @@ Status:
 | 6 | pendidikan-agama-kristen | 9 | Saling Melayani | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-09-saling-melayani/ |
 | 6 | pendidikan-agama-kristen | 10 | Sikap Toleransi Antarmanusia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-10-sikap-toleransi-antarmanusia/ |
 | 6 | pendidikan-agama-kristen | 11 | Tuhan Mencipta, Manusia Mengelola | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-11-tuhan-mencipta-manusia-mengelola/ |
+| 6 | pendidikan-agama-kristen | 12 | Lingkunganku Bersih, Aku pun Sehat | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-12-lingkunganku-bersih-aku-pun-sehat/ |
