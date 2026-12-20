@@ -16,3 +16,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 5 | Jasa Khulafaurrasyidin untuk Dunia | `islam-6-5` | `bab-05-jasa-khulafaurrasyidin-untuk-dunia/` | 83-93 / 73-77 | `islam-5-10` | review-guru |
 | 6 | Mengaji Al-Qur’an Surah Al-A‘la | `islam-6-6` | `bab-06-mengaji-al-quran-surah-al-ala/` | 103-114 / 83-91 | `islam-6-1` | review-guru |
 | 7 | Indahnya Ketetapan Allah | `islam-6-7` | `bab-07-indahnya-ketetapan-allah/` | 125-134 / 99-107 | `islam-5-7` | review-guru |
+| 8 | Peduli Lingkungan | `islam-6-8` | `bab-08-peduli-lingkungan/` | 143-152 / 113-119 | `islam-1-9` | review-guru |
