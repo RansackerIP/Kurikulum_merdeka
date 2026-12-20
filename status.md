@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | seni-teater | 1 | Mengenal Dunia Teater | review-guru | 2026-12-20 | `konten/kelas-1/seni-teater/bab-01-mengenal-dunia-teater/` |
 | 1 | seni-teater | 2 | Serunya Bermain Tablo | review-guru | 2026-12-20 | `konten/kelas-1/seni-teater/bab-02-serunya-bermain-tablo/` |
+| 1 | seni-teater | 3 | Serunya Bermain Pantomim | review-guru | 2026-12-20 | `konten/kelas-1/seni-teater/bab-03-serunya-bermain-pantomim/` |

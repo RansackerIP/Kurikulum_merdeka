@@ -14,6 +14,7 @@ Konteks: kelas, halaman sekolah, rumah, dan pasar yang dikenal anak Indonesia, t
 | `alat-panggung-teater` | Panggung kelas | `menonton-pertunjukan`, `bermain-pertunjukan`, p4 | Area depan kelas sebagai panggung (sungguhan atau imajiner) dan deretan penonton. Ada tombol tepuk tangan penonton. |
 | `alat-wayang-kertas` | Boneka tangan dan wayang kertas | `menonton-pertunjukan` | Tokoh digunting dari kertas dan ditempel pada sedotan atau kardus bekas. Tokoh bab ini: Rusa, Harimau, Kupu-kupu, Monyet, Jerapah, Nenek Sihir, Peri Hutan. |
 | `alat-properti-bekas` | Kotak properti | `bermain-pertunjukan`, p4-b | Kotak berisi mainan dan benda bekas (boneka, kain, alat masak-masakan, mobil-mobilan kardus, sayur dan buah mainan). Anak menyeret properti ke tokoh. |
+| `alat-kotak-undian` | Kertas pembagi pasangan dan kelompok | `cermin-ekspresi`, `bermain-pertunjukan` | Potongan kertas bertuliskan nama wayang (Gatotkaca, Arjuna, Yudistira) untuk mencari pasangan dan sila Pancasila untuk kelompok 4-5 anak. |
 
 ## Ilustrasi
 
