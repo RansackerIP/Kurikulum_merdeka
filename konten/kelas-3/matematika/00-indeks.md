@@ -1,0 +1,17 @@
+# Matematika Kelas 3 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Matematika untuk SD/MI Kelas III, Susanto dkk., 2022 (`sumber/kelas-3/matematika/buku-guru.pdf`)
+Buku Siswa: Matematika untuk SD/MI Kelas III, Susanto dkk., 2022 (`sumber/kelas-3/matematika/buku-siswa.pdf`)
+
+Urutan mengikuti buku (5 bab). Kode bab = `mtk-3-<nomor>`. Halaman PDF: Buku Guru = hlm. cetak + 10, Buku Siswa = hlm. cetak + 10.
+
+| No | Bab | Folder | Prasyarat | Status |
+|----|-----|--------|-----------|--------|
+| 1 | Bilangan Cacah sampai 1.000 | `bab-01-bilangan-cacah-sampai-1000/` | mtk-2-7, mtk-2-2 | review-guru |
+| 2 | Kalimat Matematika | – | – | mentah |
+| 3 | Pengukuran Panjang dan Berat | – | – | mentah |
+| 4 | Unsur-Unsur Bangun Datar | – | – | mentah |
+| 5 | Penyajian Data dalam Tabel | – | – | mentah |
+
+Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 3).

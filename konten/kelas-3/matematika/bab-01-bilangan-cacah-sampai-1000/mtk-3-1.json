@@ -1,0 +1,1683 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-3-1",
+    "kelas": 3,
+    "mapel": "mtk",
+    "nomor": 1,
+    "judul": "Bilangan Cacah sampai 1.000",
+    "konsep": "bilangan cacah sampai 1.000: membaca dan menulis bilangan tiga angka, nilai tempat ratusan, puluhan, satuan, menyusun dan mengurai, membandingkan dan mengurutkan, serta penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah sampai 100",
+    "tujuan": [
+      "Membaca bilangan cacah sampai 1.000 dengan baik dan benar.",
+      "Menuliskan bilangan cacah sampai 1.000 dengan baik dan benar.",
+      "Menentukan nilai tempat bilangan cacah sampai 1.000 dengan baik dan benar.",
+      "Membandingkan dua bilangan cacah sampai 1.000 dengan baik dan benar.",
+      "Mengurutkan beberapa bilangan cacah sampai 1.000 dengan baik dan benar.",
+      "Menentukan hasil penjumlahan dua bilangan cacah sampai 100 dengan baik dan benar.",
+      "Menentukan hasil pengurangan dua bilangan cacah sampai 100 dengan baik dan benar.",
+      "Menentukan hasil perkalian dua bilangan cacah sampai 100 dengan baik dan benar.",
+      "Menentukan hasil pembagian dua bilangan cacah sampai 100 dengan baik dan benar."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas III (2022) hlm. 21-92; Buku Siswa Matematika SD/MI Kelas III (2022) hlm. 1-73.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 21. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "ratusan",
+      "arti": "Kelompok berisi seratus, sama dengan 10 puluhan."
+    },
+    {
+      "kata": "puluhan",
+      "arti": "Kelompok berisi sepuluh satuan."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Tempat angka: ratusan, puluhan, atau satuan."
+    },
+    {
+      "kata": "menyusun bilangan",
+      "arti": "Menjumlahkan ratusan, puluhan, dan satuan menjadi satu bilangan."
+    },
+    {
+      "kata": "mengurai bilangan",
+      "arti": "Memecah bilangan menjadi ratusan, puluhan, dan satuan."
+    },
+    {
+      "kata": "menyimpan",
+      "arti": "Memindahkan sepuluh satuan ke puluhan saat menjumlah."
+    },
+    {
+      "kata": "mengambil",
+      "arti": "Meminjam satu puluhan ke satuan saat mengurangi."
+    },
+    {
+      "kata": "perkalian",
+      "arti": "Penjumlahan berulang dengan bilangan yang sama."
+    },
+    {
+      "kata": "pembagian",
+      "arti": "Pengurangan berulang dengan bilangan yang sama sampai habis."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "nol-dibaca",
+      "anggapan": "Angka 0 ikut dibaca, misalnya 405 dibaca empat ratus nol lima.",
+      "pelurusan": "Angka 0 tidak dibaca. 405 dibaca empat ratus lima."
+    },
+    {
+      "id": "nilai-tempat-ditulis-nilai",
+      "anggapan": "Di tabel nilai tempat, 987 ditulis 900, 80, dan 7.",
+      "pelurusan": "Di tabel cukup tulis angkanya: 9 ratusan, 8 puluhan, 7 satuan."
+    },
+    {
+      "id": "banding-dari-satuan",
+      "anggapan": "Membandingkan bilangan dimulai dari angka satuan.",
+      "pelurusan": "Mulai dari ratusan. Bila sama, lihat puluhan, lalu satuan."
+    },
+    {
+      "id": "jumlah-dari-puluhan",
+      "anggapan": "Menjumlah atau mengurangi dimulai dari puluhan.",
+      "pelurusan": "Mulai dari satuan, supaya bisa menyimpan atau mengambil."
+    },
+    {
+      "id": "lupa-mengambil",
+      "anggapan": "Pada 45 - 19, ditulis 9 - 5 = 4 di satuan.",
+      "pelurusan": "5 kurang dari 9. Ambil 1 puluhan, jadi 15 - 9 = 6."
+    },
+    {
+      "id": "urutan-perkalian",
+      "anggapan": "4 x 5 dianggap 4 + 4 + 4 + 4 + 4.",
+      "pelurusan": "4 x 5 berarti 4 kelompok isi 5: 5 + 5 + 5 + 5. Hasilnya tetap 20."
+    },
+    {
+      "id": "bagi-tidak-rata",
+      "anggapan": "Saat membagi, benda tidak dibagi sama banyak.",
+      "pelurusan": "Bagikan satu per satu ke tiap wadah sampai habis."
+    }
+  ],
+  "materi": [
+    {
+      "id": "ratusan",
+      "judul": "Satuan, puluhan, ratusan",
+      "penjelasan": [
+        "Satu kotak kecil adalah 1 satuan.",
+        "10 satuan disebut 1 puluhan.",
+        "10 puluhan sama dengan 100 satuan.",
+        "100 satuan disebut 1 ratusan.",
+        "1 ratusan dan 5 satuan adalah 105.",
+        "1 ratusan, 1 puluhan, dan 1 satuan adalah 111."
+      ],
+      "contoh": [
+        "22 satuan = 2 puluhan dan 2 satuan.",
+        "1 ratusan dan 1 puluhan adalah 110."
+      ],
+      "ideInteraksi": "Anak mengetuk 10 kotak satuan sampai menjadi satu batang puluhan. Sepuluh batang lalu bergabung menjadi satu papan ratusan.",
+      "gambar": [
+        "Kotak satuan, batang puluhan isi 10, dan papan ratusan isi 100."
+      ]
+    },
+    {
+      "id": "membaca-menulis",
+      "judul": "Membaca dan menulis bilangan tiga angka",
+      "penjelasan": [
+        "Jarak rumah Meutia ke sekolah 671 meter.",
+        "671 dibaca enam ratus tujuh puluh satu.",
+        "Tongkat Pramuka Alfa panjangnya 160 cm.",
+        "160 dibaca seratus enam puluh.",
+        "Untuk menulis, cari angka ratusan, puluhan, lalu satuan.",
+        "Tiga ratus lima puluh empat ditulis 354.",
+        "Angka 0 tidak dibaca, misalnya 703 dibaca tujuh ratus tiga."
+      ],
+      "contoh": [
+        "900 dibaca sembilan ratus.",
+        "Lima ratus tujuh puluh dua ditulis 572."
+      ],
+      "ideInteraksi": "Anak memilih kartu angka 0-9 untuk menyusun jarak rumah Meutia. Kak Tata membacakan bilangan yang tersusun.",
+      "gambar": [
+        "Meutia berjalan kaki ke sekolah dengan papan jarak 671 meter.",
+        "Alfa membawa tongkat Pramuka berbendera."
+      ]
+    },
+    {
+      "id": "nilai-tempat",
+      "judul": "Nilai tempat, menyusun, dan mengurai",
+      "penjelasan": [
+        "Tiap angka punya nilai tempat.",
+        "Pada 251, angka 2 ada di ratusan, nilainya 200.",
+        "Angka 5 ada di puluhan, nilainya 50.",
+        "Angka 1 ada di satuan, nilainya 1.",
+        "200 + 50 + 1 = 251. Ini disebut menyusun bilangan.",
+        "602 = 600 + 0 + 2. Ini disebut mengurai bilangan."
+      ],
+      "contoh": [
+        "Pada 845, angka 8 ada di ratusan.",
+        "3 ratusan + 6 puluhan + 9 satuan = 369."
+      ],
+      "ideInteraksi": "Tiga kaleng berlabel ratusan, puluhan, satuan. Anak mengambil satu kartu dari tiap kaleng, lalu bilangan tersusun dan nilainya menyala.",
+      "gambar": [
+        "Tiga kaleng bekas berlabel ratusan, puluhan, satuan berisi kartu angka.",
+        "Alat ukur tinggi badan di dinding kelas."
+      ]
+    },
+    {
+      "id": "membandingkan-mengurutkan",
+      "judul": "Membandingkan dan mengurutkan",
+      "penjelasan": [
+        "Jarak rumah Alen 339 meter. Jarak rumah Galih 421 meter.",
+        "Bandingkan angka ratusan dulu. 3 kurang dari 4.",
+        "Jadi 339 < 421. Rumah Alen lebih dekat.",
+        "Bila ratusan sama, bandingkan puluhannya.",
+        "Bila puluhan juga sama, bandingkan satuannya.",
+        "Tanda < dibaca kurang dari. Tanda > dibaca lebih dari.",
+        "Dengan cara ini, kita bisa mengurutkan bilangan."
+      ],
+      "contoh": [
+        "583 > 529 karena 8 puluhan lebih dari 2 puluhan.",
+        "Urutan dari terkecil: 639, 709, 720."
+      ],
+      "ideInteraksi": "Dua tabel nilai tempat berdampingan. Kolom ratusan menyala dulu, lalu puluhan, lalu satuan, sampai ada yang berbeda.",
+      "gambar": [
+        "Peta kecil: rumah Alen 339 m dan rumah Galih 421 m dari sekolah.",
+        "Tiga karet penghapus bentuk hewan, buah, dan bunga dengan label harga."
+      ]
+    },
+    {
+      "id": "penjumlahan",
+      "judul": "Penjumlahan sampai 100",
+      "penjelasan": [
+        "Ada 23 buku Matematika dan 16 buku Bahasa Indonesia.",
+        "Susun puluhan lurus dengan puluhan, satuan lurus dengan satuan.",
+        "Jumlahkan satuan dulu: 3 + 6 = 9.",
+        "Lalu jumlahkan puluhan: 2 + 1 = 3. Hasilnya 39.",
+        "48 + 16: satuannya 8 + 6 = 14.",
+        "Tulis 4, simpan 1 di puluhan.",
+        "Puluhannya 1 + 4 + 1 = 6. Hasilnya 64."
+      ],
+      "contoh": [
+        "Susun panjang: (20 + 10) + (3 + 6) = 39.",
+        "54 + 29 = 83."
+      ],
+      "ideInteraksi": "Anak menggeser blok ke tabel nilai tempat. Bila satuan sampai 10, sepuluh blok bergabung jadi satu batang dan pindah ke puluhan.",
+      "gambar": [
+        "Rak perpustakaan berisi 23 buku Matematika dan 16 buku Bahasa Indonesia.",
+        "Siswa berbaris upacara di alun-alun kota."
+      ]
+    },
+    {
+      "id": "pengurangan",
+      "judul": "Pengurangan sampai 100",
+      "penjelasan": [
+        "Galih punya 25 permen. Alfa mengambil 12 permen.",
+        "Kurangkan satuan dulu: 5 - 2 = 3.",
+        "Lalu kurangkan puluhan: 2 - 1 = 1. Sisa 13.",
+        "45 - 19: satuan 5 tidak cukup dikurangi 9.",
+        "Ambil 1 puluhan. Satuannya menjadi 15.",
+        "15 - 9 = 6. Puluhan tinggal 3, lalu 3 - 1 = 2.",
+        "Jadi 45 - 19 = 26."
+      ],
+      "contoh": [
+        "60 - 35 = 25.",
+        "Susun panjang: (20 - 10) + (5 - 2) = 13."
+      ],
+      "ideInteraksi": "Anak mencoret blok sebanyak bilangan pengurang. Bila satuan kurang, satu batang puluhan dipecah jadi 10 blok satuan.",
+      "gambar": [
+        "Kaleng plastik berisi 25 permen.",
+        "Toko alat tulis Pak Bandi dengan tumpukan 45 buku tulis."
+      ]
+    },
+    {
+      "id": "perkalian",
+      "judul": "Perkalian sebagai penjumlahan berulang",
+      "penjelasan": [
+        "Ada 5 kelompok pensil. Tiap kelompok 2 pensil.",
+        "2 + 2 + 2 + 2 + 2 = 10.",
+        "Ditulis 5 x 2 = 10.",
+        "Angka pertama adalah banyak kelompok.",
+        "Angka kedua adalah isi tiap kelompok.",
+        "5 kelompok isi 6 dan 6 kelompok isi 5 sama-sama 30."
+      ],
+      "contoh": [
+        "4 gelas, tiap gelas 7 kerikil: 4 x 7 = 28.",
+        "4 kelompok bunga melati isi 5: 4 x 5 = 20."
+      ],
+      "ideInteraksi": "Anak memasukkan kerikil ke gelas plastik sama banyak. Kalimat penjumlahan berulang dan perkaliannya muncul bersama.",
+      "gambar": [
+        "Lima kelompok pensil, tiap kelompok 2 pensil.",
+        "Lima gelas plastik bekas, tiap gelas berisi 4 kerikil."
+      ]
+    },
+    {
+      "id": "pembagian",
+      "judul": "Pembagian sebagai pengurangan berulang",
+      "penjelasan": [
+        "Ibu punya 12 biskuit untuk 2 anak.",
+        "Ibu membagi 2 biskuit setiap kali sampai habis.",
+        "Biskuit habis setelah 6 kali dibagi.",
+        "Angka 2 dikurangkan 6 kali. Jadi 12 : 2 = 6.",
+        "Pembagian adalah pengurangan berulang sampai habis.",
+        "Hasil bagi dikali pembagi sama dengan bilangan yang dibagi.",
+        "15 : 3 = 5 karena 5 x 3 = 15."
+      ],
+      "contoh": [
+        "28 : 7 = 4. Angka 7 dikurangkan 4 kali.",
+        "6 : 6 = 1."
+      ],
+      "ideInteraksi": "Ketua kelompok membagikan manik-manik satu per satu ke tiga wadah anggota sampai habis. Angka sisa di wadah ketua turun tiap putaran.",
+      "gambar": [
+        "Ibu membagi 12 biskuit ke dua piring anak.",
+        "Satu wadah berisi 15 manik-manik dan tiga wadah kosong."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencari bilangan tiga angka di rumah, misalnya di struk belanja, lalu menyebut nilai tempatnya.",
+      "belum-konsisten": "Buat kartu angka 0-9. Minta anak menyusun bilangan tiga angka, membacanya, lalu membandingkan dua bilangan.",
+      "perlu-didampingi": "Latih dengan benda nyata: ikat lidi per sepuluh, atau bagi kerikil ke gelas. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A-B: membaca, menulis, dan nilai tempat bilangan sampai 1.000 (TP 1, 2, 3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Membaca bilangan tiga angka",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 405?",
+                "pilihan": [
+                  {
+                    "id": "empat-ratus-lima-puluh",
+                    "label": "Empat ratus lima puluh"
+                  },
+                  {
+                    "id": "empat-ratus-lima",
+                    "label": "Empat ratus lima"
+                  },
+                  {
+                    "id": "empat-puluh-lima",
+                    "label": "Empat puluh lima"
+                  }
+                ],
+                "kunci": "empat-ratus-lima",
+                "petunjuk": "Angka puluhannya 0. Nol tidak dibaca.",
+                "alasan": "405 adalah 4 ratusan, 0 puluhan, 5 satuan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 597?",
+                "pilihan": [
+                  {
+                    "id": "lima-ratus-sembilan-puluh-tujuh",
+                    "label": "Lima ratus sembilan puluh tujuh"
+                  },
+                  {
+                    "id": "lima-ratus-tujuh-puluh-sembilan",
+                    "label": "Lima ratus tujuh puluh sembilan"
+                  },
+                  {
+                    "id": "sembilan-ratus-lima-puluh-tujuh",
+                    "label": "Sembilan ratus lima puluh tujuh"
+                  }
+                ],
+                "kunci": "lima-ratus-sembilan-puluh-tujuh",
+                "petunjuk": "Baca ratusan, lalu puluhan, lalu satuan.",
+                "alasan": "5 ratusan, 9 puluhan, 7 satuan."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 220?",
+                "pilihan": [
+                  {
+                    "id": "dua-puluh-dua",
+                    "label": "Dua puluh dua"
+                  },
+                  {
+                    "id": "dua-ratus-dua",
+                    "label": "Dua ratus dua"
+                  },
+                  {
+                    "id": "dua-ratus-dua-puluh",
+                    "label": "Dua ratus dua puluh"
+                  }
+                ],
+                "kunci": "dua-ratus-dua-puluh",
+                "petunjuk": "Angka satuannya 0. Nol tidak dibaca.",
+                "alasan": "220 adalah 2 ratusan dan 2 puluhan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menulis lambang bilangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Tiga ratus lima puluh empat ditulis ....",
+                "pilihan": [
+                  {
+                    "id": "345",
+                    "label": "345"
+                  },
+                  {
+                    "id": "354",
+                    "label": "354"
+                  },
+                  {
+                    "id": "3-054",
+                    "label": "3.054"
+                  }
+                ],
+                "kunci": "354",
+                "petunjuk": "Tulis angka ratusan, puluhan, lalu satuan.",
+                "alasan": "Ratusan 3, puluhan 5, satuan 4. Jadi 354."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Lima ratus tujuh puluh dua ditulis ....",
+                "pilihan": [
+                  {
+                    "id": "572",
+                    "label": "572"
+                  },
+                  {
+                    "id": "527",
+                    "label": "527"
+                  },
+                  {
+                    "id": "752",
+                    "label": "752"
+                  }
+                ],
+                "kunci": "572",
+                "petunjuk": "Cari angka ratusannya dulu.",
+                "alasan": "Ratusan 5, puluhan 7, satuan 2. Jadi 572."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Enam ratus dua ditulis ....",
+                "pilihan": [
+                  {
+                    "id": "620",
+                    "label": "620"
+                  },
+                  {
+                    "id": "62",
+                    "label": "62"
+                  },
+                  {
+                    "id": "602",
+                    "label": "602"
+                  }
+                ],
+                "kunci": "602",
+                "petunjuk": "Tidak ada puluhan. Tulis 0 di tempat puluhan.",
+                "alasan": "Ratusan 6, puluhan 0, satuan 2. Jadi 602."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Mencocokkan lambang dan cara baca",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bilangan dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "903",
+                    "kanan": "Sembilan ratus tiga"
+                  },
+                  {
+                    "kiri": "950",
+                    "kanan": "Sembilan ratus lima puluh"
+                  },
+                  {
+                    "kiri": "145",
+                    "kanan": "Seratus empat puluh lima"
+                  }
+                ],
+                "petunjuk": "Lihat angka puluhannya. Nol tidak dibaca.",
+                "alasan": "903 tidak punya puluhan. 950 tidak punya satuan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bilangan dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "602",
+                    "kanan": "Enam ratus dua"
+                  },
+                  {
+                    "kiri": "620",
+                    "kanan": "Enam ratus dua puluh"
+                  },
+                  {
+                    "kiri": "260",
+                    "kanan": "Dua ratus enam puluh"
+                  }
+                ],
+                "petunjuk": "Baca angka ratusan dulu.",
+                "alasan": "Letak angka mengubah cara membacanya."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bilangan dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "703",
+                    "kanan": "Tujuh ratus tiga"
+                  },
+                  {
+                    "kiri": "900",
+                    "kanan": "Sembilan ratus"
+                  },
+                  {
+                    "kiri": "634",
+                    "kanan": "Enam ratus tiga puluh empat"
+                  }
+                ],
+                "petunjuk": "Angka 0 tidak ikut dibaca.",
+                "alasan": "703 dan 900 punya angka 0 yang tidak dibaca."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Nilai tempat angka",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Pada bilangan 981, angka 8 ada di tempat ....",
+                "pilihan": [
+                  {
+                    "id": "ratusan",
+                    "label": "Ratusan"
+                  },
+                  {
+                    "id": "puluhan",
+                    "label": "Puluhan"
+                  },
+                  {
+                    "id": "satuan",
+                    "label": "Satuan"
+                  }
+                ],
+                "kunci": "puluhan",
+                "petunjuk": "Hitung dari kanan: satuan, puluhan, ratusan.",
+                "alasan": "981 = 9 ratusan, 8 puluhan, 1 satuan."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Pada bilangan 845, angka 8 ada di tempat ....",
+                "pilihan": [
+                  {
+                    "id": "satuan",
+                    "label": "Satuan"
+                  },
+                  {
+                    "id": "ratusan",
+                    "label": "Ratusan"
+                  },
+                  {
+                    "id": "puluhan",
+                    "label": "Puluhan"
+                  }
+                ],
+                "kunci": "ratusan",
+                "petunjuk": "Angka paling kiri adalah ratusan.",
+                "alasan": "845 = 8 ratusan, 4 puluhan, 5 satuan."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Pada bilangan 618, angka 8 ada di tempat ....",
+                "pilihan": [
+                  {
+                    "id": "puluhan",
+                    "label": "Puluhan"
+                  },
+                  {
+                    "id": "satuan",
+                    "label": "Satuan"
+                  },
+                  {
+                    "id": "ratusan",
+                    "label": "Ratusan"
+                  }
+                ],
+                "kunci": "satuan",
+                "petunjuk": "Angka paling kanan adalah satuan.",
+                "alasan": "618 = 6 ratusan, 1 puluhan, 8 satuan."
+              }
+            ]
+          },
+          {
+            "id": "p1-e",
+            "ringkas": "Menyusun dan mengurai bilangan",
+            "varian": [
+              {
+                "id": "p1-e1",
+                "jenis": "pilihan",
+                "tanya": "3 ratusan + 6 puluhan + 9 satuan = ....",
+                "pilihan": [
+                  {
+                    "id": "369",
+                    "label": "369"
+                  },
+                  {
+                    "id": "963",
+                    "label": "963"
+                  },
+                  {
+                    "id": "36",
+                    "label": "36"
+                  }
+                ],
+                "kunci": "369",
+                "petunjuk": "300 + 60 + 9.",
+                "alasan": "300 + 60 + 9 = 369."
+              },
+              {
+                "id": "p1-e2",
+                "jenis": "pilihan",
+                "tanya": "390 = 3 ratusan + ... puluhan + 0 satuan.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "0",
+                    "label": "0"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Lihat angka di tengah.",
+                "alasan": "390 = 300 + 90 + 0. Jadi 9 puluhan."
+              },
+              {
+                "id": "p1-e3",
+                "jenis": "pilihan",
+                "tanya": "8 ratusan + 9 puluhan + 5 satuan = ....",
+                "pilihan": [
+                  {
+                    "id": "859",
+                    "label": "859"
+                  },
+                  {
+                    "id": "895",
+                    "label": "895"
+                  },
+                  {
+                    "id": "985",
+                    "label": "985"
+                  }
+                ],
+                "kunci": "895",
+                "petunjuk": "800 + 90 + 5.",
+                "alasan": "800 + 90 + 5 = 895."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab C: membandingkan dan mengurutkan bilangan sampai 1.000 (TP 4, 5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Memilih tanda <, >, =",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "378 ... 345. Tanda yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "lebih",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "="
+                  }
+                ],
+                "kunci": "lebih",
+                "petunjuk": "Ratusannya sama. Bandingkan puluhannya.",
+                "alasan": "7 puluhan lebih dari 4 puluhan. Jadi 378 > 345."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "189 ... 206. Tanda yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "="
+                  },
+                  {
+                    "id": "lebih",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "<"
+                  }
+                ],
+                "kunci": "kurang",
+                "petunjuk": "Bandingkan ratusannya dulu.",
+                "alasan": "1 ratusan kurang dari 2 ratusan. Jadi 189 < 206."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "275 ... 279. Tanda yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "kurang",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "="
+                  },
+                  {
+                    "id": "lebih",
+                    "label": ">"
+                  }
+                ],
+                "kunci": "kurang",
+                "petunjuk": "Ratusan dan puluhan sama. Lihat satuannya.",
+                "alasan": "5 satuan kurang dari 9 satuan. Jadi 275 < 279."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Siapa lebih dekat atau jauh",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Rumah Meutia 498 m, rumah Galih 508 m. Siapa lebih dekat?",
+                "pilihan": [
+                  {
+                    "id": "meutia",
+                    "label": "Meutia"
+                  },
+                  {
+                    "id": "galih",
+                    "label": "Galih"
+                  },
+                  {
+                    "id": "sama-dekat",
+                    "label": "Sama dekat"
+                  }
+                ],
+                "kunci": "meutia",
+                "petunjuk": "Bandingkan ratusannya: 4 dan 5.",
+                "alasan": "498 < 508. Jadi rumah Meutia lebih dekat."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Rumah Meutia 498 m, rumah Alfa 490 m. Siapa lebih dekat?",
+                "pilihan": [
+                  {
+                    "id": "meutia",
+                    "label": "Meutia"
+                  },
+                  {
+                    "id": "sama-dekat",
+                    "label": "Sama dekat"
+                  },
+                  {
+                    "id": "alfa",
+                    "label": "Alfa"
+                  }
+                ],
+                "kunci": "alfa",
+                "petunjuk": "Ratusan dan puluhan sama. Lihat satuannya.",
+                "alasan": "490 < 498. Jadi rumah Alfa lebih dekat."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Rumah Alen 339 m, rumah Galih 421 m. Siapa lebih jauh?",
+                "pilihan": [
+                  {
+                    "id": "alen",
+                    "label": "Alen"
+                  },
+                  {
+                    "id": "galih",
+                    "label": "Galih"
+                  },
+                  {
+                    "id": "sama-jauh",
+                    "label": "Sama jauh"
+                  }
+                ],
+                "kunci": "galih",
+                "petunjuk": "Bandingkan angka ratusannya.",
+                "alasan": "421 > 339. Jadi rumah Galih lebih jauh."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Paling banyak atau paling sedikit",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Alfa 138, Galih 103, Andi 183 kelereng. Siapa paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "alfa",
+                    "label": "Alfa"
+                  },
+                  {
+                    "id": "andi",
+                    "label": "Andi"
+                  },
+                  {
+                    "id": "galih",
+                    "label": "Galih"
+                  }
+                ],
+                "kunci": "andi",
+                "petunjuk": "Ratusannya sama. Bandingkan puluhannya.",
+                "alasan": "183 punya 8 puluhan, paling banyak."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Alfa 138, Galih 103, Andi 183 kelereng. Siapa paling sedikit?",
+                "pilihan": [
+                  {
+                    "id": "galih",
+                    "label": "Galih"
+                  },
+                  {
+                    "id": "alfa",
+                    "label": "Alfa"
+                  },
+                  {
+                    "id": "andi",
+                    "label": "Andi"
+                  }
+                ],
+                "kunci": "galih",
+                "petunjuk": "Cari puluhan yang paling kecil.",
+                "alasan": "103 punya 0 puluhan, paling sedikit."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Penghapus 850, 825, dan 875 rupiah. Mana paling murah?",
+                "pilihan": [
+                  {
+                    "id": "850-rupiah",
+                    "label": "850 rupiah"
+                  },
+                  {
+                    "id": "875-rupiah",
+                    "label": "875 rupiah"
+                  },
+                  {
+                    "id": "825-rupiah",
+                    "label": "825 rupiah"
+                  }
+                ],
+                "kunci": "825-rupiah",
+                "petunjuk": "Ratusannya sama. Bandingkan puluhannya.",
+                "alasan": "825 punya 2 puluhan, paling sedikit. Jadi paling murah."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Mengurutkan bilangan",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Urutkan 720, 639, 709 dari yang terkecil.",
+                "pilihan": [
+                  {
+                    "id": "639-709-720",
+                    "label": "639, 709, 720"
+                  },
+                  {
+                    "id": "639-720-709",
+                    "label": "639, 720, 709"
+                  },
+                  {
+                    "id": "720-709-639",
+                    "label": "720, 709, 639"
+                  }
+                ],
+                "kunci": "639-709-720",
+                "petunjuk": "Ratusan dulu, lalu puluhan.",
+                "alasan": "639 punya 6 ratusan. 709 punya 0 puluhan, lebih kecil dari 720."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Urutkan 325, 532, 352 dari yang terbesar.",
+                "pilihan": [
+                  {
+                    "id": "532-352-325",
+                    "label": "532, 352, 325"
+                  },
+                  {
+                    "id": "352-532-325",
+                    "label": "352, 532, 325"
+                  },
+                  {
+                    "id": "325-352-532",
+                    "label": "325, 352, 532"
+                  }
+                ],
+                "kunci": "532-352-325",
+                "petunjuk": "Cari ratusan terbesar dulu.",
+                "alasan": "532 punya 5 ratusan. 352 punya 5 puluhan, lebih dari 325."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "Urutkan 537, 518, 601 dari yang terkecil.",
+                "pilihan": [
+                  {
+                    "id": "537-518-601",
+                    "label": "537, 518, 601"
+                  },
+                  {
+                    "id": "518-537-601",
+                    "label": "518, 537, 601"
+                  },
+                  {
+                    "id": "601-537-518",
+                    "label": "601, 537, 518"
+                  }
+                ],
+                "kunci": "518-537-601",
+                "petunjuk": "Ratusan 5 lebih kecil dari 6.",
+                "alasan": "518 dan 537 punya 5 ratusan. 1 puluhan lebih kecil dari 3 puluhan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab D-E: penjumlahan dan pengurangan sampai 100 (TP 6, 7).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Penjumlahan tanpa dan dengan menyimpan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "33 + 28 = ....",
+                "pilihan": [
+                  {
+                    "id": "51",
+                    "label": "51"
+                  },
+                  {
+                    "id": "61",
+                    "label": "61"
+                  },
+                  {
+                    "id": "511",
+                    "label": "511"
+                  }
+                ],
+                "kunci": "61",
+                "petunjuk": "Satuan 3 + 8 = 11. Simpan 1 di puluhan.",
+                "alasan": "Satuan 1, puluhan 3 + 2 + 1 = 6. Jadi 61."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "27 + 46 = ....",
+                "pilihan": [
+                  {
+                    "id": "73",
+                    "label": "73"
+                  },
+                  {
+                    "id": "63",
+                    "label": "63"
+                  },
+                  {
+                    "id": "613",
+                    "label": "613"
+                  }
+                ],
+                "kunci": "73",
+                "petunjuk": "Satuan 7 + 6 = 13. Simpan 1.",
+                "alasan": "Satuan 3, puluhan 2 + 4 + 1 = 7. Jadi 73."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "36 + 21 = ....",
+                "pilihan": [
+                  {
+                    "id": "47",
+                    "label": "47"
+                  },
+                  {
+                    "id": "67",
+                    "label": "67"
+                  },
+                  {
+                    "id": "57",
+                    "label": "57"
+                  }
+                ],
+                "kunci": "57",
+                "petunjuk": "Jumlahkan satuan, lalu puluhan.",
+                "alasan": "6 + 1 = 7 dan 3 + 2 = 5. Jadi 57."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mencocokkan hasil penjumlahan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "69 + 11",
+                    "kanan": "80"
+                  },
+                  {
+                    "kiri": "20 + 30",
+                    "kanan": "50"
+                  },
+                  {
+                    "kiri": "23 + 30 + 12",
+                    "kanan": "65"
+                  }
+                ],
+                "petunjuk": "Jumlahkan satuan dulu, lalu puluhan.",
+                "alasan": "69 + 11 = 80. 20 + 30 = 50. 23 + 30 + 12 = 65."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "21 + 40 + 35",
+                    "kanan": "96"
+                  },
+                  {
+                    "kiri": "16 + 30 + 21",
+                    "kanan": "67"
+                  },
+                  {
+                    "kiri": "20 + 30",
+                    "kanan": "50"
+                  }
+                ],
+                "petunjuk": "Untuk tiga bilangan, jumlahkan dua dulu.",
+                "alasan": "21 + 40 + 35 = 96. 16 + 30 + 21 = 67."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "31 + 51",
+                    "kanan": "82"
+                  },
+                  {
+                    "kiri": "49 + 19",
+                    "kanan": "68"
+                  },
+                  {
+                    "kiri": "70 + 13",
+                    "kanan": "83"
+                  }
+                ],
+                "petunjuk": "Perhatikan apakah satuannya perlu disimpan.",
+                "alasan": "31 + 51 = 82. 49 + 19 = 68. 70 + 13 = 83."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pengurangan tanpa dan dengan mengambil",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "42 - 36 = ....",
+                "pilihan": [
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "2 kurang dari 6. Ambil 1 puluhan.",
+                "alasan": "Satuan 12 - 6 = 6. Puluhan 3 - 3 = 0. Jadi 6."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "64 - 26 = ....",
+                "pilihan": [
+                  {
+                    "id": "38",
+                    "label": "38"
+                  },
+                  {
+                    "id": "42",
+                    "label": "42"
+                  },
+                  {
+                    "id": "48",
+                    "label": "48"
+                  }
+                ],
+                "kunci": "38",
+                "petunjuk": "4 kurang dari 6. Ambil 1 puluhan.",
+                "alasan": "Satuan 14 - 6 = 8. Puluhan 5 - 2 = 3. Jadi 38."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "98 - 21 = ....",
+                "pilihan": [
+                  {
+                    "id": "87",
+                    "label": "87"
+                  },
+                  {
+                    "id": "77",
+                    "label": "77"
+                  },
+                  {
+                    "id": "119",
+                    "label": "119"
+                  }
+                ],
+                "kunci": "77",
+                "petunjuk": "Kurangkan satuan, lalu puluhan.",
+                "alasan": "8 - 1 = 7 dan 9 - 2 = 7. Jadi 77."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Memeriksa hasil pengurangan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "61-21-sama-41",
+                    "label": "61 - 21 = 41"
+                  },
+                  {
+                    "id": "80-12-sama-68",
+                    "label": "80 - 12 = 68"
+                  },
+                  {
+                    "id": "93-21-sama-82",
+                    "label": "93 - 21 = 82"
+                  }
+                ],
+                "kunci": "80-12-sama-68",
+                "petunjuk": "Hitung tiap kalimat satu per satu.",
+                "alasan": "80 - 12 = 68. Sedangkan 61 - 21 = 40 dan 93 - 21 = 72."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "92-20-12-sama-60",
+                    "label": "92 - 20 - 12 = 60"
+                  },
+                  {
+                    "id": "26-17-sama-11",
+                    "label": "26 - 17 = 11"
+                  },
+                  {
+                    "id": "33-28-sama-15",
+                    "label": "33 - 28 = 15"
+                  }
+                ],
+                "kunci": "92-20-12-sama-60",
+                "petunjuk": "Untuk tiga bilangan, kurangkan dari kiri.",
+                "alasan": "92 - 20 = 72, lalu 72 - 12 = 60."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "60-35-sama-35",
+                    "label": "60 - 35 = 35"
+                  },
+                  {
+                    "id": "45-19-sama-26",
+                    "label": "45 - 19 = 26"
+                  },
+                  {
+                    "id": "25-12-sama-37",
+                    "label": "25 - 12 = 37"
+                  }
+                ],
+                "kunci": "45-19-sama-26",
+                "petunjuk": "Ingat cara mengambil 1 puluhan.",
+                "alasan": "45 - 19 = 26. Sedangkan 60 - 35 = 25 dan 25 - 12 = 13."
+              }
+            ]
+          },
+          {
+            "id": "p3-e",
+            "ringkas": "Soal cerita jumlah dan kurang",
+            "varian": [
+              {
+                "id": "p3-e1",
+                "jenis": "pilihan",
+                "cerita": "Andi membeli 25 buku dan 36 pensil.",
+                "tanya": "Berapa jumlah barang yang dibeli Andi?",
+                "pilihan": [
+                  {
+                    "id": "51",
+                    "label": "51"
+                  },
+                  {
+                    "id": "61",
+                    "label": "61"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "61",
+                "petunjuk": "Kata 'jumlah' berarti dijumlahkan.",
+                "alasan": "25 + 36 = 61 barang."
+              },
+              {
+                "id": "p3-e2",
+                "jenis": "pilihan",
+                "cerita": "Pak Doni punya 23 ikan gurami dan 42 ikan nila.",
+                "tanya": "Berapa selisih ikan gurami dan ikan nila?",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "65",
+                    "label": "65"
+                  }
+                ],
+                "kunci": "19",
+                "petunjuk": "Selisih: yang banyak dikurangi yang sedikit.",
+                "alasan": "42 - 23 = 19 ekor."
+              },
+              {
+                "id": "p3-e3",
+                "jenis": "pilihan",
+                "cerita": "Pak Adi punya 15 kambing, 10 sapi, dan 12 domba.",
+                "tanya": "Berapa jumlah semua hewan ternak Pak Adi?",
+                "pilihan": [
+                  {
+                    "id": "27",
+                    "label": "27"
+                  },
+                  {
+                    "id": "37",
+                    "label": "37"
+                  },
+                  {
+                    "id": "25",
+                    "label": "25"
+                  }
+                ],
+                "kunci": "37",
+                "petunjuk": "Jumlahkan ketiga bilangan.",
+                "alasan": "15 + 10 + 12 = 37 ekor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab F-G: perkalian dan pembagian sampai 100 (TP 8, 9).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Penjumlahan berulang jadi perkalian",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "3 + 3 + 3 + 3 sama dengan ....",
+                "gambar": "Empat kelompok, tiap kelompok 3 buah jeruk.",
+                "pilihan": [
+                  {
+                    "id": "3-x-4",
+                    "label": "3 x 4"
+                  },
+                  {
+                    "id": "4-x-3",
+                    "label": "4 x 3"
+                  },
+                  {
+                    "id": "3-4",
+                    "label": "3 + 4"
+                  }
+                ],
+                "kunci": "4-x-3",
+                "petunjuk": "Hitung ada berapa angka 3.",
+                "alasan": "Ada 4 kali angka 3. Jadi 4 x 3 = 12."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 gelas, tiap gelas 4 kerikil. Berapa semuanya?",
+                "gambar": "Lima gelas plastik bekas, tiap gelas berisi 4 kerikil.",
+                "pilihan": [
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  },
+                  {
+                    "id": "45",
+                    "label": "45"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "4 + 4 + 4 + 4 + 4.",
+                "alasan": "5 x 4 = 20 kerikil."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada 4 gelas, tiap gelas 7 kerikil. Berapa semuanya?",
+                "gambar": "Empat gelas plastik bekas, tiap gelas berisi 7 kerikil.",
+                "pilihan": [
+                  {
+                    "id": "28",
+                    "label": "28"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "47",
+                    "label": "47"
+                  }
+                ],
+                "kunci": "28",
+                "petunjuk": "7 + 7 + 7 + 7.",
+                "alasan": "4 x 7 = 28 kerikil."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Mencocokkan penjumlahan berulang",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "5 + 5 + 5 + 5 + 5 + 5 + 5",
+                    "kanan": "35"
+                  },
+                  {
+                    "kiri": "7 + 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7",
+                    "kanan": "63"
+                  },
+                  {
+                    "kiri": "9 + 9 + 9 + 9 + 9 + 9 + 9 + 9",
+                    "kanan": "8 x 9"
+                  }
+                ],
+                "petunjuk": "Hitung ada berapa angka yang dijumlahkan.",
+                "alasan": "Tujuh kali 5 = 35. Sembilan kali 7 = 63. Delapan kali 9 = 8 x 9."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan perkaliannya.",
+                "pasangan": [
+                  {
+                    "kiri": "8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8",
+                    "kanan": "9 x 8"
+                  },
+                  {
+                    "kiri": "2 + 2 + 2 + 2 + 2",
+                    "kanan": "5 x 2"
+                  },
+                  {
+                    "kiri": "6 + 6 + 6 + 6 + 6",
+                    "kanan": "5 x 6"
+                  }
+                ],
+                "petunjuk": "Angka pertama perkalian adalah banyak kelompok.",
+                "alasan": "Sembilan kali 8, lima kali 2, dan lima kali 6."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "5 x 6",
+                    "kanan": "30"
+                  },
+                  {
+                    "kiri": "4 x 5",
+                    "kanan": "20"
+                  },
+                  {
+                    "kiri": "5 x 2",
+                    "kanan": "10"
+                  }
+                ],
+                "petunjuk": "Jumlahkan berulang bila ragu.",
+                "alasan": "5 x 6 = 30. 4 x 5 = 20. 5 x 2 = 10."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Hasil perkalian",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "7 x 8 = ....",
+                "pilihan": [
+                  {
+                    "id": "56",
+                    "label": "56"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  },
+                  {
+                    "id": "54",
+                    "label": "54"
+                  }
+                ],
+                "kunci": "56",
+                "petunjuk": "Jumlahkan 8 sebanyak 7 kali.",
+                "alasan": "Tujuh kali 8 adalah 56."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "SD Pelangi punya 6 kelas. Tiap kelas 2 papan tulis. Berapa semuanya?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "62",
+                    "label": "62"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "6 kelompok, tiap kelompok 2.",
+                "alasan": "6 x 2 = 12 papan tulis."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 kelompok. Tiap kelompok 5 siswa. Berapa semua siswa?",
+                "pilihan": [
+                  {
+                    "id": "30",
+                    "label": "30"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "25",
+                    "label": "25"
+                  }
+                ],
+                "kunci": "30",
+                "petunjuk": "5 + 5 + 5 + 5 + 5 + 5.",
+                "alasan": "6 x 5 = 30 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Hasil pembagian",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "16 : 4 = ....",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "16 dikurangi 4 berulang sampai habis.",
+                "alasan": "16 - 4 - 4 - 4 - 4 = 0. Ada 4 kali."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "48 : 6 = ....",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "42",
+                    "label": "42"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Cari bilangan yang dikali 6 sama dengan 48.",
+                "alasan": "8 x 6 = 48. Jadi 48 : 6 = 8."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "45 : 9 = ....",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "36",
+                    "label": "36"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Ingat hubungan pembagian dan perkalian.",
+                "alasan": "5 x 9 = 45. Jadi 45 : 9 = 5."
+              }
+            ]
+          },
+          {
+            "id": "p4-e",
+            "ringkas": "Soal cerita bagi sama banyak",
+            "varian": [
+              {
+                "id": "p4-e1",
+                "jenis": "pilihan",
+                "cerita": "Ayah punya 24 telur. Telur dimasukkan ke 3 kotak sama banyak.",
+                "tanya": "Berapa telur di setiap kotak?",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "27",
+                    "label": "27"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Bagi 24 sama banyak ke 3 kotak.",
+                "alasan": "24 : 3 = 8 telur."
+              },
+              {
+                "id": "p4-e2",
+                "jenis": "pilihan",
+                "cerita": "Ibu guru membawa 48 buku. Buku ditaruh di 8 meja sama banyak.",
+                "tanya": "Berapa buku di setiap meja?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "40",
+                    "label": "40"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "48 dibagi 8.",
+                "alasan": "48 : 8 = 6 buku, karena 6 x 8 = 48."
+              },
+              {
+                "id": "p4-e3",
+                "jenis": "pilihan",
+                "cerita": "Toko mainan membagikan 63 balon dalam seminggu. Tiap hari sama banyak.",
+                "tanya": "Berapa balon dibagikan setiap hari?",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "56",
+                    "label": "56"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Satu minggu ada 7 hari.",
+                "alasan": "63 : 7 = 9 balon, karena 9 x 7 = 63."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "10 satuan = 1 puluhan, dan 10 puluhan = 1 ratusan.",
+    "Bilangan tiga angka dibaca dari ratusan, puluhan, lalu satuan.",
+    "Untuk membandingkan, lihat ratusan dulu, lalu puluhan, lalu satuan.",
+    "Menjumlah dan mengurangi dimulai dari satuan.",
+    "Perkalian adalah penjumlahan berulang. Pembagian adalah pengurangan berulang."
+  ],
+  "ideGame": "Tiga kaleng ratusan, puluhan, dan satuan berisi kartu angka 0-9: anak dan Kak Tata masing-masing mengambil satu kartu dari tiap kaleng, membaca bilangan yang terbentuk, lalu menentukan siapa yang bilangannya lebih besar (dari Aktivitas 2 dan 3, BS hlm. 19-20, 28-29)."
+}
