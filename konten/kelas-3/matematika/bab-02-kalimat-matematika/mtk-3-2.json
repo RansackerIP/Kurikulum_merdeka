@@ -1,0 +1,1189 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-3-2",
+    "kelas": 3,
+    "mapel": "mtk",
+    "nomor": 2,
+    "judul": "Kalimat Matematika",
+    "konsep": "kalimat matematika penjumlahan dan pengurangan bilangan cacah sampai 100: mengisi bilangan yang belum diketahui di bagian pertama atau kedua, langkah penyelesaiannya, dan banyak kemungkinan pasangan bilangan",
+    "tujuan": [
+      "Menjelaskan langkah-langkah penyelesaian untuk kalimat Matematika dengan penjumlahan pada bilangan cacah sampai 100.",
+      "Mengisi nilai yang belum diketahui dalam kalimat Matematika yang berkaitan dengan penjumlahan pada bilangan cacah sampai 100.",
+      "Menjelaskan langkah-langkah penyelesaian untuk kalimat Matematika dengan pengurangan pada bilangan cacah sampai 100.",
+      "Mengisi nilai yang belum diketahui dalam kalimat Matematika yang berkaitan dengan pengurangan pada bilangan cacah sampai 100."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas III (2022) hlm. 93-118; Buku Siswa Matematika SD/MI Kelas III (2022) hlm. 75-102.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 93. Pembagian 7 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "kalimat matematika",
+      "arti": "Bentuk hitungan dengan angka dan tanda, misalnya 30 + ... = 50."
+    },
+    {
+      "kata": "nilai yang belum diketahui",
+      "arti": "Bilangan yang ditulis titik-titik dan harus dicari."
+    },
+    {
+      "kata": "penjumlahan",
+      "arti": "Menggabungkan dua bilangan."
+    },
+    {
+      "kata": "pengurangan",
+      "arti": "Mengambil sebagian dari suatu bilangan."
+    },
+    {
+      "kata": "sisa",
+      "arti": "Banyak benda setelah sebagian diambil atau dijual."
+    },
+    {
+      "kata": "mula-mula",
+      "arti": "Banyak benda sebelum ada yang diambil."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "jumlahkan-saja",
+      "anggapan": "Pada 30 + ... = 50, anak menulis 80 karena menjumlahkan 30 dan 50.",
+      "pelurusan": "Bilangan hilang di penjumlahan dicari dengan mengurangi: 50 - 30 = 20."
+    },
+    {
+      "id": "kurangi-saja",
+      "anggapan": "Pada ... - 45 = 27, anak menulis 18 karena mengurangi 45 dan 27.",
+      "pelurusan": "Bilangan mula-mula dicari dengan menjumlah: 45 + 27 = 72."
+    },
+    {
+      "id": "tidak-diperiksa",
+      "anggapan": "Jawaban tidak dimasukkan kembali ke kalimat.",
+      "pelurusan": "Masukkan jawaban ke titik-titik, lalu hitung lagi. Hasilnya harus sama."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kalimat-matematika",
+      "judul": "Apa itu kalimat matematika?",
+      "penjelasan": [
+        "Galih punya kelereng di rumah.",
+        "Galih membeli 5 kelereng lagi.",
+        "Sekarang kelerengnya ada 17 butir.",
+        "Berapa kelereng Galih di rumah?",
+        "Kita tulis: ... + 5 = 17.",
+        "Bentuk seperti ini disebut kalimat matematika.",
+        "Titik-titik adalah bilangan yang belum diketahui."
+      ],
+      "contoh": [
+        "1 + ... = 3",
+        "3 - ... = 1"
+      ],
+      "ideInteraksi": "Tabel empat kolom: kelereng anak pertama, anak kedua, dan jumlah. Anak menyeret kelereng ke kolom kosong sampai jumlahnya pas.",
+      "gambar": [
+        "Galih bermain kelereng warna-warni dengan teman-temannya."
+      ]
+    },
+    {
+      "id": "jumlah-bagian-kedua",
+      "judul": "Mencari bagian kedua penjumlahan",
+      "penjelasan": [
+        "Kelereng Galih dan Andi semuanya 50 butir.",
+        "Kelereng Galih 30 butir.",
+        "Kalimat matematikanya: 30 + ... = 50.",
+        "Cara mencari: jumlah semua dikurangi yang diketahui.",
+        "50 - 30 = 20.",
+        "Jadi 30 + 20 = 50. Kelereng Andi 20 butir."
+      ],
+      "contoh": [
+        "8 + ... = 19. Hitung 19 - 8 = 11.",
+        "23 + ... = 45. Hitung 45 - 23 = 22."
+      ],
+      "ideInteraksi": "Pita panjang 50 dibagi dua bagian. Bagian 30 sudah berwarna; anak menebak panjang bagian kosong lalu memeriksanya dengan pengurangan.",
+      "gambar": [
+        "Galih dan Andi bermain kelereng di halaman rumah.",
+        "Pita bilangan 50 terbagi menjadi bagian 30 dan bagian kosong."
+      ]
+    },
+    {
+      "id": "jumlah-bagian-pertama",
+      "judul": "Mencari bagian pertama penjumlahan",
+      "penjelasan": [
+        "Titik-titik bisa ada di depan.",
+        "Contohnya ... + 16 = 54.",
+        "Caranya sama: jumlah dikurangi bilangan yang diketahui.",
+        "54 - 16 = 38.",
+        "Jadi 38 + 16 = 54.",
+        "Periksa lagi dengan menjumlahkan."
+      ],
+      "contoh": [
+        "... + 36 = 68. Hitung 68 - 36 = 32.",
+        "... + 5 = 17. Hitung 17 - 5 = 12."
+      ],
+      "ideInteraksi": "Anak memilih bilangan untuk kotak kosong. Timbangan seimbang bila kedua sisi bernilai sama.",
+      "gambar": [
+        "Timbangan kalimat: sisi kiri kotak kosong + 16, sisi kanan 54."
+      ]
+    },
+    {
+      "id": "jumlah-banyak-kemungkinan",
+      "judul": "Banyak kemungkinan penjumlahan",
+      "penjelasan": [
+        "Perpustakaan punya 100 buku.",
+        "Sebagian dipinjam, sebagian tersisa.",
+        "Ada banyak kemungkinan: 40 + 60 = 100.",
+        "Bisa juga 25 + 75 = 100.",
+        "Kalimatnya ... + ... = 100.",
+        "Pasangan apa pun benar bila jumlahnya 100."
+      ],
+      "contoh": [
+        "Tiket bioskop 95 lembar: 45 laki-laki + 50 perempuan = 95."
+      ],
+      "ideInteraksi": "Dua tumpukan buku di rak. Anak menggeser buku dari satu tumpukan ke tumpukan lain; jumlahnya tetap 100.",
+      "gambar": [
+        "Rak perpustakaan sekolah; sebagian buku dibawa siswa yang meminjam."
+      ]
+    },
+    {
+      "id": "kurang-bagian-kedua",
+      "judul": "Mencari bilangan pengurang",
+      "penjelasan": [
+        "Pak Slamet punya 80 ayam di kandang.",
+        "Sebagian dijual ke pasar. Sisa 45 ayam.",
+        "Kalimatnya: 80 - ... = 45.",
+        "Cara mencari: mula-mula dikurangi sisa.",
+        "80 - 45 = 35.",
+        "Jadi 35 ayam dijual."
+      ],
+      "contoh": [
+        "32 - ... = 15. Hitung 32 - 15 = 17.",
+        "56 - ... = 24. Hitung 56 - 24 = 32."
+      ],
+      "ideInteraksi": "Ayam keluar dari kandang satu per satu ke truk pasar. Anak berhenti saat sisa di kandang 45, lalu menghitung yang dijual.",
+      "gambar": [
+        "Kandang ayam Pak Slamet dan keranjang ayam untuk dibawa ke pasar."
+      ]
+    },
+    {
+      "id": "kurang-bagian-pertama",
+      "judul": "Mencari bilangan mula-mula",
+      "penjelasan": [
+        "Pak Slamet menjual 45 ayam.",
+        "Sisa ayam di kandang 27 ekor.",
+        "Kalimatnya: ... - 45 = 27.",
+        "Cara mencari: yang dijual ditambah sisa.",
+        "45 + 27 = 72.",
+        "Jadi ayam mula-mula 72 ekor."
+      ],
+      "contoh": [
+        "... - 12 = 26. Hitung 26 + 12 = 38.",
+        "... - 23 = 42. Hitung 42 + 23 = 65."
+      ],
+      "ideInteraksi": "Dua kelompok ayam, yang dijual dan yang tersisa, digabung kembali ke kandang. Angka mula-mula muncul.",
+      "gambar": [
+        "Pita bilangan: bagian 45 dan bagian 27 digabung menjadi satu."
+      ]
+    },
+    {
+      "id": "kurang-banyak-kemungkinan",
+      "judul": "Banyak kemungkinan pengurangan",
+      "penjelasan": [
+        "Toko punya 40 televisi.",
+        "Sebagian terjual. Berapa sisanya?",
+        "Bila 10 terjual, sisa 30.",
+        "Bila 16 terjual, sisa 24.",
+        "Kalimatnya 40 - ... = ....",
+        "Terjual dan sisa bila dijumlah selalu 40."
+      ],
+      "contoh": [
+        "40 - 23 = 17",
+        "40 - 34 = 6"
+      ],
+      "ideInteraksi": "Anak menggeser penggeser 'terjual'. Angka sisa ikut berubah, dan kalimat 40 - ... = ... terisi.",
+      "gambar": [
+        "Toko elektronik dengan deretan televisi."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat cerita sendiri dari kegiatan di rumah, misalnya kue yang sudah dimakan, lalu menulis kalimat matematikanya.",
+      "belum-konsisten": "Pakai kelereng atau kerikil. Sembunyikan sebagian, sebut jumlah semuanya, lalu minta anak mencari yang disembunyikan.",
+      "perlu-didampingi": "Mulai dari bilangan kecil sampai 20 dengan benda nyata. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengisi bilangan yang belum diketahui pada penjumlahan (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bagian kedua penjumlahan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "7 + ... = 15",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "22",
+                    "label": "22"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Hitung 15 - 7.",
+                "alasan": "15 - 7 = 8. Jadi 7 + 8 = 15."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "18 + ... = 39",
+                "pilihan": [
+                  {
+                    "id": "57",
+                    "label": "57"
+                  },
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "21",
+                "petunjuk": "Hitung 39 - 18.",
+                "alasan": "39 - 18 = 21. Jadi 18 + 21 = 39."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "38 + ... = 67",
+                "pilihan": [
+                  {
+                    "id": "29",
+                    "label": "29"
+                  },
+                  {
+                    "id": "105",
+                    "label": "105"
+                  },
+                  {
+                    "id": "39",
+                    "label": "39"
+                  }
+                ],
+                "kunci": "29",
+                "petunjuk": "Hitung 67 - 38.",
+                "alasan": "67 - 38 = 29. Jadi 38 + 29 = 67."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bagian pertama penjumlahan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "... + 36 = 62",
+                "pilihan": [
+                  {
+                    "id": "98",
+                    "label": "98"
+                  },
+                  {
+                    "id": "26",
+                    "label": "26"
+                  },
+                  {
+                    "id": "36",
+                    "label": "36"
+                  }
+                ],
+                "kunci": "26",
+                "petunjuk": "Hitung 62 - 36.",
+                "alasan": "62 - 36 = 26. Jadi 26 + 36 = 62."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "... + 48 = 84",
+                "pilihan": [
+                  {
+                    "id": "36",
+                    "label": "36"
+                  },
+                  {
+                    "id": "132",
+                    "label": "132"
+                  },
+                  {
+                    "id": "44",
+                    "label": "44"
+                  }
+                ],
+                "kunci": "36",
+                "petunjuk": "Hitung 84 - 48.",
+                "alasan": "84 - 48 = 36. Jadi 36 + 48 = 84."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "... + 52 = 98",
+                "pilihan": [
+                  {
+                    "id": "150",
+                    "label": "150"
+                  },
+                  {
+                    "id": "56",
+                    "label": "56"
+                  },
+                  {
+                    "id": "46",
+                    "label": "46"
+                  }
+                ],
+                "kunci": "46",
+                "petunjuk": "Hitung 98 - 52.",
+                "alasan": "98 - 52 = 46. Jadi 46 + 52 = 98."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Cara mencari bilangan hilang",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Untuk 30 + ... = 50, kita hitung ....",
+                "pilihan": [
+                  {
+                    "id": "50-30",
+                    "label": "50 + 30"
+                  },
+                  {
+                    "id": "50-30-b",
+                    "label": "50 - 30"
+                  },
+                  {
+                    "id": "30-50",
+                    "label": "30 - 50"
+                  }
+                ],
+                "kunci": "50-30-b",
+                "petunjuk": "Jumlah semua dikurangi bilangan yang diketahui.",
+                "alasan": "50 - 30 = 20. Jadi kelereng Andi 20."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Untuk ... + 16 = 54, kita hitung ....",
+                "pilihan": [
+                  {
+                    "id": "54-16",
+                    "label": "54 - 16"
+                  },
+                  {
+                    "id": "16-54",
+                    "label": "16 + 54"
+                  },
+                  {
+                    "id": "16-54-b",
+                    "label": "16 - 54"
+                  }
+                ],
+                "kunci": "54-16",
+                "petunjuk": "Bilangan hilang = jumlah - bilangan lain.",
+                "alasan": "54 - 16 = 38. Jadi 38 + 16 = 54."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Untuk 23 + ... = 45, kita hitung ....",
+                "pilihan": [
+                  {
+                    "id": "23-45",
+                    "label": "23 + 45"
+                  },
+                  {
+                    "id": "23-45-b",
+                    "label": "23 - 45"
+                  },
+                  {
+                    "id": "45-23",
+                    "label": "45 - 23"
+                  }
+                ],
+                "kunci": "45-23",
+                "petunjuk": "Kurangi jumlahnya dengan 23.",
+                "alasan": "45 - 23 = 22. Jadi 23 + 22 = 45."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Soal cerita penjumlahan",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "cerita": "Pak Budi panen durian. Keranjang pertama 42 buah. Dua keranjang berisi 78 buah.",
+                "tanya": "Berapa durian di keranjang kedua?",
+                "pilihan": [
+                  {
+                    "id": "36",
+                    "label": "36"
+                  },
+                  {
+                    "id": "120",
+                    "label": "120"
+                  },
+                  {
+                    "id": "46",
+                    "label": "46"
+                  }
+                ],
+                "kunci": "36",
+                "petunjuk": "42 + ... = 78. Hitung 78 - 42.",
+                "alasan": "78 - 42 = 36 durian."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "cerita": "Perpustakaan punya 96 buku. Yang masih ada 48 buku.",
+                "tanya": "Berapa buku yang dipinjam siswa?",
+                "pilihan": [
+                  {
+                    "id": "144",
+                    "label": "144"
+                  },
+                  {
+                    "id": "48",
+                    "label": "48"
+                  },
+                  {
+                    "id": "58",
+                    "label": "58"
+                  }
+                ],
+                "kunci": "48",
+                "petunjuk": "... + 48 = 96. Hitung 96 - 48.",
+                "alasan": "96 - 48 = 48 buku."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "cerita": "Galih membeli 5 kelereng. Kelerengnya kini 17 butir.",
+                "tanya": "Berapa kelereng Galih di rumah?",
+                "pilihan": [
+                  {
+                    "id": "22",
+                    "label": "22"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "... + 5 = 17. Hitung 17 - 5.",
+                "alasan": "17 - 5 = 12 kelereng."
+              }
+            ]
+          },
+          {
+            "id": "p1-e",
+            "ringkas": "Pasangan dengan jumlah tertentu",
+            "varian": [
+              {
+                "id": "p1-e1",
+                "jenis": "pilihan",
+                "tanya": "Penonton 95 orang. Pasangan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "45-50",
+                    "label": "45 + 50"
+                  },
+                  {
+                    "id": "45-40",
+                    "label": "45 + 40"
+                  },
+                  {
+                    "id": "50-55",
+                    "label": "50 + 55"
+                  }
+                ],
+                "kunci": "45-50",
+                "petunjuk": "Jumlahkan tiap pasangan. Cari yang 95.",
+                "alasan": "45 + 50 = 95."
+              },
+              {
+                "id": "p1-e2",
+                "jenis": "pilihan",
+                "tanya": "Kelereng semuanya 60. Pasangan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "34-36",
+                    "label": "34 + 36"
+                  },
+                  {
+                    "id": "24-26",
+                    "label": "24 + 26"
+                  },
+                  {
+                    "id": "34-26",
+                    "label": "34 + 26"
+                  }
+                ],
+                "kunci": "34-26",
+                "petunjuk": "Jumlahkan satuan dulu, lalu puluhan.",
+                "alasan": "34 + 26 = 60."
+              },
+              {
+                "id": "p1-e3",
+                "jenis": "pilihan",
+                "tanya": "Buku semuanya 100. Pasangan mana yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "60-50",
+                    "label": "60 + 50"
+                  },
+                  {
+                    "id": "25-75",
+                    "label": "25 + 75"
+                  },
+                  {
+                    "id": "30-60",
+                    "label": "30 + 60"
+                  }
+                ],
+                "kunci": "25-75",
+                "petunjuk": "Cari pasangan yang jumlahnya 100.",
+                "alasan": "25 + 75 = 100."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: mengisi bilangan yang belum diketahui pada pengurangan (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Mencari bilangan pengurang",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "15 - ... = 6",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Hitung 15 - 6.",
+                "alasan": "15 - 6 = 9. Jadi 15 - 9 = 6."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "37 - ... = 24",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "61",
+                    "label": "61"
+                  },
+                  {
+                    "id": "23",
+                    "label": "23"
+                  }
+                ],
+                "kunci": "13",
+                "petunjuk": "Hitung 37 - 24.",
+                "alasan": "37 - 24 = 13. Jadi 37 - 13 = 24."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "83 - ... = 38",
+                "pilihan": [
+                  {
+                    "id": "121",
+                    "label": "121"
+                  },
+                  {
+                    "id": "45",
+                    "label": "45"
+                  },
+                  {
+                    "id": "55",
+                    "label": "55"
+                  }
+                ],
+                "kunci": "45",
+                "petunjuk": "Hitung 83 - 38.",
+                "alasan": "83 - 38 = 45. Jadi 83 - 45 = 38."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Mencari bilangan mula-mula",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "... - 45 = 26",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "71",
+                    "label": "71"
+                  },
+                  {
+                    "id": "61",
+                    "label": "61"
+                  }
+                ],
+                "kunci": "71",
+                "petunjuk": "Hitung 45 + 26.",
+                "alasan": "45 + 26 = 71. Jadi 71 - 45 = 26."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "... - 67 = 24",
+                "pilihan": [
+                  {
+                    "id": "91",
+                    "label": "91"
+                  },
+                  {
+                    "id": "43",
+                    "label": "43"
+                  },
+                  {
+                    "id": "81",
+                    "label": "81"
+                  }
+                ],
+                "kunci": "91",
+                "petunjuk": "Hitung 67 + 24.",
+                "alasan": "67 + 24 = 91. Jadi 91 - 67 = 24."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "... - 31 = 19",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "40",
+                    "label": "40"
+                  },
+                  {
+                    "id": "50",
+                    "label": "50"
+                  }
+                ],
+                "kunci": "50",
+                "petunjuk": "Hitung 31 + 19.",
+                "alasan": "31 + 19 = 50. Jadi 50 - 31 = 19."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Cara mencari bilangan hilang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Untuk 80 - ... = 45, kita hitung ....",
+                "pilihan": [
+                  {
+                    "id": "80-45",
+                    "label": "80 - 45"
+                  },
+                  {
+                    "id": "80-45-b",
+                    "label": "80 + 45"
+                  },
+                  {
+                    "id": "45-80",
+                    "label": "45 - 80"
+                  }
+                ],
+                "kunci": "80-45",
+                "petunjuk": "Mula-mula dikurangi sisa.",
+                "alasan": "80 - 45 = 35. Jadi 35 ayam dijual."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Untuk ... - 45 = 27, kita hitung ....",
+                "pilihan": [
+                  {
+                    "id": "45-27",
+                    "label": "45 - 27"
+                  },
+                  {
+                    "id": "27-45",
+                    "label": "27 - 45"
+                  },
+                  {
+                    "id": "45-27-b",
+                    "label": "45 + 27"
+                  }
+                ],
+                "kunci": "45-27-b",
+                "petunjuk": "Yang dijual ditambah sisa.",
+                "alasan": "45 + 27 = 72. Jadi ayam mula-mula 72."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Untuk ... - 12 = 26, kita hitung ....",
+                "pilihan": [
+                  {
+                    "id": "26-12",
+                    "label": "26 + 12"
+                  },
+                  {
+                    "id": "26-12-b",
+                    "label": "26 - 12"
+                  },
+                  {
+                    "id": "12-26",
+                    "label": "12 - 26"
+                  }
+                ],
+                "kunci": "26-12",
+                "petunjuk": "Bilangan mula-mula dicari dengan menjumlah.",
+                "alasan": "26 + 12 = 38. Jadi 38 - 12 = 26."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Soal cerita pengurangan",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "cerita": "Pak Budi panen 78 manggis. Sebagian dibagikan. Sisanya 42 buah.",
+                "tanya": "Berapa manggis yang dibagikan?",
+                "pilihan": [
+                  {
+                    "id": "36",
+                    "label": "36"
+                  },
+                  {
+                    "id": "120",
+                    "label": "120"
+                  },
+                  {
+                    "id": "46",
+                    "label": "46"
+                  }
+                ],
+                "kunci": "36",
+                "petunjuk": "78 - ... = 42. Hitung 78 - 42.",
+                "alasan": "78 - 42 = 36 manggis."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "cerita": "Rumah sakit merawat 83 pasien. Sebagian sembuh. Yang masih dirawat 35 orang.",
+                "tanya": "Berapa pasien yang sembuh?",
+                "pilihan": [
+                  {
+                    "id": "118",
+                    "label": "118"
+                  },
+                  {
+                    "id": "38",
+                    "label": "38"
+                  },
+                  {
+                    "id": "48",
+                    "label": "48"
+                  }
+                ],
+                "kunci": "48",
+                "petunjuk": "83 - ... = 35. Hitung 83 - 35.",
+                "alasan": "83 - 35 = 48 orang."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "cerita": "Pak Slamet menjual 45 ayam. Sisa di kandang 27 ekor.",
+                "tanya": "Berapa ayam Pak Slamet mula-mula?",
+                "pilihan": [
+                  {
+                    "id": "72",
+                    "label": "72"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "62",
+                    "label": "62"
+                  }
+                ],
+                "kunci": "72",
+                "petunjuk": "... - 45 = 27. Hitung 45 + 27.",
+                "alasan": "45 + 27 = 72 ekor."
+              }
+            ]
+          },
+          {
+            "id": "p2-e",
+            "ringkas": "Sisa yang mungkin",
+            "varian": [
+              {
+                "id": "p2-e1",
+                "jenis": "pilihan",
+                "tanya": "Ada 40 televisi. 16 terjual. Berapa sisanya?",
+                "pilihan": [
+                  {
+                    "id": "24",
+                    "label": "24"
+                  },
+                  {
+                    "id": "56",
+                    "label": "56"
+                  },
+                  {
+                    "id": "34",
+                    "label": "34"
+                  }
+                ],
+                "kunci": "24",
+                "petunjuk": "40 - 16.",
+                "alasan": "40 - 16 = 24 televisi."
+              },
+              {
+                "id": "p2-e2",
+                "jenis": "pilihan",
+                "tanya": "Sisa telur 100. Mana yang mungkin?",
+                "pilihan": [
+                  {
+                    "id": "120-30",
+                    "label": "120 - 30"
+                  },
+                  {
+                    "id": "150-50",
+                    "label": "150 - 50"
+                  },
+                  {
+                    "id": "100-10",
+                    "label": "100 - 10"
+                  }
+                ],
+                "kunci": "150-50",
+                "petunjuk": "Hitung tiap pengurangan. Cari yang hasilnya 100.",
+                "alasan": "150 - 50 = 100."
+              },
+              {
+                "id": "p2-e3",
+                "jenis": "pilihan",
+                "tanya": "Kertas tersisa 39 lembar. Mana yang mungkin?",
+                "pilihan": [
+                  {
+                    "id": "75-46",
+                    "label": "75 - 46"
+                  },
+                  {
+                    "id": "75-36",
+                    "label": "75 - 36"
+                  },
+                  {
+                    "id": "85-36",
+                    "label": "85 - 36"
+                  }
+                ],
+                "kunci": "75-36",
+                "petunjuk": "Hitung tiap pengurangan.",
+                "alasan": "75 - 36 = 39."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab A-B campuran: memilih cara dan memeriksa kalimat matematika (TP 1-4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Kalimat matematika dari cerita",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "cerita": "Kelereng Galih 30. Kelereng Galih dan Andi semuanya 50.",
+                "tanya": "Kalimat matematika yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "30-sama-50",
+                    "label": "30 + ... = 50"
+                  },
+                  {
+                    "id": "50-sama-30",
+                    "label": "50 + ... = 30"
+                  },
+                  {
+                    "id": "30-sama-50-b",
+                    "label": "30 - ... = 50"
+                  }
+                ],
+                "kunci": "30-sama-50",
+                "petunjuk": "Kelereng digabung, jadi penjumlahan.",
+                "alasan": "Galih 30, Andi belum diketahui, semuanya 50."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "cerita": "Keranjang pertama 42 durian. Dua keranjang berisi 78 durian.",
+                "tanya": "Kalimat matematika yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "78-sama-42",
+                    "label": "78 + ... = 42"
+                  },
+                  {
+                    "id": "42-sama-78",
+                    "label": "42 + ... = 78"
+                  },
+                  {
+                    "id": "42-sama-78-b",
+                    "label": "42 - ... = 78"
+                  }
+                ],
+                "kunci": "42-sama-78",
+                "petunjuk": "Durian dua keranjang dijumlah.",
+                "alasan": "Keranjang pertama 42, kedua belum diketahui, semuanya 78."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "cerita": "Ada 96 buku. Sebagian dipinjam. Tersisa 48 buku.",
+                "tanya": "Kalimat matematika yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "48-sama-96",
+                    "label": "... + 48 = 96"
+                  },
+                  {
+                    "id": "96-48-sama",
+                    "label": "96 + 48 = ..."
+                  },
+                  {
+                    "id": "48-sama-96-b",
+                    "label": "48 - ... = 96"
+                  }
+                ],
+                "kunci": "48-sama-96",
+                "petunjuk": "Buku dipinjam ditambah buku tersisa sama dengan semua buku.",
+                "alasan": "Dipinjam belum diketahui, tersisa 48, semuanya 96."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kalimat pengurangan dari cerita",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "cerita": "Ada 80 ayam. Sebagian dijual. Sisa 45 ayam.",
+                "tanya": "Kalimat matematika yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "80-sama-45",
+                    "label": "80 - ... = 45"
+                  },
+                  {
+                    "id": "45-sama-80",
+                    "label": "45 - ... = 80"
+                  },
+                  {
+                    "id": "80-45-sama",
+                    "label": "80 + 45 = ..."
+                  }
+                ],
+                "kunci": "80-sama-45",
+                "petunjuk": "Ayam mula-mula dikurangi ayam dijual.",
+                "alasan": "Mula-mula 80, dijual belum diketahui, sisa 45."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "cerita": "Pak Slamet menjual 45 ayam. Sisa 27 ayam.",
+                "tanya": "Kalimat matematika yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "45-sama-27",
+                    "label": "45 - ... = 27"
+                  },
+                  {
+                    "id": "45-sama-27-b",
+                    "label": "... - 45 = 27"
+                  },
+                  {
+                    "id": "27-45-sama",
+                    "label": "27 - 45 = ..."
+                  }
+                ],
+                "kunci": "45-sama-27-b",
+                "petunjuk": "Bilangan mula-mula belum diketahui.",
+                "alasan": "Mula-mula belum diketahui, dijual 45, sisa 27."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "cerita": "Ada 83 pasien. Sebagian sembuh. Masih dirawat 35 pasien.",
+                "tanya": "Kalimat matematika yang tepat adalah ....",
+                "pilihan": [
+                  {
+                    "id": "83-sama-35",
+                    "label": "83 - ... = 35"
+                  },
+                  {
+                    "id": "35-sama-83",
+                    "label": "35 - ... = 83"
+                  },
+                  {
+                    "id": "83-35-sama",
+                    "label": "83 + 35 = ..."
+                  }
+                ],
+                "kunci": "83-sama-35",
+                "petunjuk": "Pasien mula-mula dikurangi yang sembuh.",
+                "alasan": "Mula-mula 83, sembuh belum diketahui, sisa 35."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Memeriksa jawaban",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "53-21-sama-32",
+                    "label": "53 - 21 = 32"
+                  },
+                  {
+                    "id": "53-21-sama-42",
+                    "label": "53 - 21 = 42"
+                  },
+                  {
+                    "id": "53-21-sama-22",
+                    "label": "53 - 21 = 22"
+                  }
+                ],
+                "kunci": "53-21-sama-32",
+                "petunjuk": "Kurangkan satuan, lalu puluhan.",
+                "alasan": "3 - 1 = 2 dan 5 - 2 = 3. Jadi 32."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "65-23-sama-52",
+                    "label": "65 - 23 = 52"
+                  },
+                  {
+                    "id": "65-23-sama-42",
+                    "label": "65 - 23 = 42"
+                  },
+                  {
+                    "id": "65-23-sama-88",
+                    "label": "65 - 23 = 88"
+                  }
+                ],
+                "kunci": "65-23-sama-42",
+                "petunjuk": "Periksa dengan menjumlah: 42 + 23.",
+                "alasan": "42 + 23 = 65. Jadi 65 - 23 = 42."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "32-36-sama-58",
+                    "label": "32 + 36 = 58"
+                  },
+                  {
+                    "id": "32-36-sama-68",
+                    "label": "32 + 36 = 68"
+                  },
+                  {
+                    "id": "32-36-sama-62",
+                    "label": "32 + 36 = 62"
+                  }
+                ],
+                "kunci": "32-36-sama-68",
+                "petunjuk": "Jumlahkan satuan, lalu puluhan.",
+                "alasan": "2 + 6 = 8 dan 3 + 3 = 6. Jadi 68."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kalimat matematika memakai angka, tanda, dan titik-titik untuk bilangan yang belum diketahui.",
+    "Pada penjumlahan, bilangan yang hilang dicari dengan mengurangi jumlahnya.",
+    "Pada pengurangan, bilangan pengurang dicari dengan mula-mula dikurangi sisa.",
+    "Bilangan mula-mula dicari dengan menjumlahkan pengurang dan sisa.",
+    "Periksa jawaban dengan memasukkannya kembali ke kalimat matematika."
+  ],
+  "ideGame": "Kelereng tersembunyi: Kak Tata menaruh sejumlah kelereng di dua tangan, membuka satu tangan dan menyebut jumlah semuanya; anak menebak isi tangan yang tertutup (dari Aktivitas 1 dan 2, BS hlm. 78-80, 87-89)."
+}

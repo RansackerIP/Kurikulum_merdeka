@@ -9,7 +9,7 @@ Urutan mengikuti buku (5 bab). Kode bab = `mtk-3-<nomor>`. Halaman PDF: Buku Gur
 | No | Bab | Folder | Prasyarat | Status |
 |----|-----|--------|-----------|--------|
 | 1 | Bilangan Cacah sampai 1.000 | `bab-01-bilangan-cacah-sampai-1000/` | mtk-2-7, mtk-2-2 | review-guru |
-| 2 | Kalimat Matematika | – | – | mentah |
+| 2 | Kalimat Matematika | `bab-02-kalimat-matematika/` | mtk-3-1 | review-guru |
 | 3 | Pengukuran Panjang dan Berat | – | – | mentah |
 | 4 | Unsur-Unsur Bangun Datar | – | – | mentah |
 | 5 | Penyajian Data dalam Tabel | – | – | mentah |
