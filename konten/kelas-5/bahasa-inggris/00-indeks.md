@@ -1,0 +1,19 @@
+# Bahasa Inggris Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Guru: My Next Words Grade 5 – Teacher's Book for Elementary School, EYLC Team (penyadur Qorina Utami dan Retno Yunariati), Cetakan Pertama 2021 (`sumber/kelas-5/bahasa-inggris/buku-guru.pdf`)
+Buku Siswa: My Next Words Grade 5 – Student's Book for Elementary School, EYLC Team (penyadur Qorina Utami dan Retno Yunariati), Cetakan Pertama 2021 (`sumber/kelas-5/bahasa-inggris/buku-siswa.pdf`)
+
+Kedua PDF berasal dari salinan pihak ketiga (lihat `sumber/README.md`). Buku Siswa berupa gambar tanpa lapisan teks, jadi dibaca lewat OCR dan pengecekan gambar halaman.
+
+Urutan mengikuti buku: 10 unit, semester 1 = unit 1-5, semester 2 = unit 6-10. Buku tidak memakai subbab A, B, C; tiap kegiatan di Prosedur Kegiatan Buku Guru dijadikan satu subbab (usulan penyusun). Kode mapel `big`. Halaman = nomor cetak (PDF Buku Guru = cetak + 14, PDF Buku Siswa = cetak + 12).
+
+Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah orang dewasa (Bu Rahma, Pak Udin, Bu Neneng, dan lainnya).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | What delicious bakso! | `big-5-1` | `bab-01-what-delicious-bakso/` | 1-12 / 1-12 | `big-2-10`, `big-3-1` | review-guru |
+
+Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 2-4 (buku tidak menuliskan prasyarat); mohon dicek guru.
+
+Belum diolah: unit 2 (I want an ice cream cone); unit 3 (How much is it?); unit 4 (I've got a stomachache); unit 5 (What a nice skirt!); unit 6 (Parts of our body that work together); unit 7 (How tall are you?); unit 8 (The giraffe is taller than the deer); unit 9 (The elephant is the biggest); unit 10 (I like playing "balap karung").

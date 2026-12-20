@@ -7,3 +7,15 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Bahasa Inggris kelas 5
+
+Dipakai ulang dari bagian Bahasa Inggris kelas 1-4 (bila bagian itu belum ada di berkas ini, deskripsi singkatnya):
+
+- `alat-tokoh-my-next-words`: Tokoh buku My Next Words (Made, Joshua, Cici, Aisyah, Lili, Alfonso, kucing Kimi). Dibuat di Bahasa Inggris kelas 1; untuk kelas 5 tokoh yang sama tampil sebagai anak kelas 5. Diketuk: tokoh mengucapkan kalimat Inggrisnya. Dipakai di big-5-1.
+- `alat-tabel-survei`: Tabel survei centang/isian dari Bahasa Inggris kelas 1. Kolom diganti per unit. Dipakai di big-5-1.
+- `alat-kartu-makanan-minuman`: Kartu makanan dan minuman dari Bahasa Inggris kelas 2. Untuk kelas 5 ditambah rasa, satuan hitung, dan harga. Dipakai di big-5-1.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-piring-rasa` | Piring rasa dan ekspresi wajah | Bahasa Inggris kelas 5 | Empat piring berlabel sweet, sour, salty, bitter, masing-masing dengan wajah tokoh yang menunjukkan rasanya (tersenyum, mengernyit, mengecap, meringis). Gambar makanan dari `alat-kartu-makanan-minuman` diseret ke piring yang cocok; piring menyala dan kalimat It tastes ... dibacakan. Diketuk: kata rasa dibacakan dengan ekspresinya. | big-5-1 | BG hlm. 5, 9 (guru menunjukkan ekspresi rasa); BS hlm. 4-5, 9 |
