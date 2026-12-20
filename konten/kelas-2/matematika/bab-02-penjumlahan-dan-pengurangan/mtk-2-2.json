@@ -1,0 +1,1512 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-2-2",
+    "kelas": 2,
+    "mapel": "mtk",
+    "nomor": 2,
+    "judul": "Penjumlahan dan Pengurangan",
+    "konsep": "penjumlahan dan pengurangan sampai 20 dengan tiga cara (menghitung maju atau mundur, bersusun dengan nilai tempat, pasangan bilangan) dan soal cerita dua langkah dengan kata lebihnya, kurangnya, selisih, dan jumlah",
+    "tujuan": [
+      "menggunakan berbagai strategi penjumlahan (menghitung maju, penjumlahan bersusun, dan pasangan bilangan (number bond)) untuk melakukan penjumlahan banyak benda kurang dari 20;",
+      "menggunakan berbagai strategi pengurangan (menghitung mundur, pengurangan bersusun, dan pasangan bilangan (number bond)) untuk melakukan pengurangan banyak benda kurang dari 20;",
+      "menyelesaikan masalah yang berkaitan dengan penjumlahan dan pengurangan dengan dua langkah penyelesaian."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas II (2022) hlm. 43-60; Buku Siswa Matematika SD/MI Kelas II (2022) hlm. 37-64.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 44. Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "menghitung maju",
+      "arti": "Melompat ke depan di garis bilangan untuk menjumlah."
+    },
+    {
+      "kata": "menghitung mundur",
+      "arti": "Melompat ke belakang di garis bilangan untuk mengurangi."
+    },
+    {
+      "kata": "bersusun",
+      "arti": "Bilangan ditulis atas-bawah. Satuan lurus dengan satuan."
+    },
+    {
+      "kata": "pasangan bilangan",
+      "arti": "Bilangan dipisah jadi puluhan dan satuan, mis. 12 jadi 10 dan 2."
+    },
+    {
+      "kata": "lebihnya",
+      "arti": "Lebih banyak dari bilangan lain."
+    },
+    {
+      "kata": "kurangnya",
+      "arti": "Lebih sedikit dari bilangan lain."
+    },
+    {
+      "kata": "selisih",
+      "arti": "Beda banyak dua kelompok."
+    },
+    {
+      "kata": "jumlah",
+      "arti": "Banyak semuanya bila digabung."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bersusun-tidak-lurus",
+      "anggapan": "Saat bersusun, satuan ditulis di bawah puluhan.",
+      "pelurusan": "Satuan lurus dengan satuan, puluhan lurus dengan puluhan."
+    },
+    {
+      "id": "kurang-satuan-terbalik",
+      "anggapan": "12 - 8: satuannya dihitung 8 - 2 = 6.",
+      "pelurusan": "Satuan 2 tidak cukup dikurangi 8. Urai 1 puluhan menjadi 10 satuan, jadi 12 - 8 = 4."
+    },
+    {
+      "id": "lebihnya-selalu-tambah",
+      "anggapan": "Kata 'lebihnya' selalu berarti menjumlah.",
+      "pelurusan": "Baca lagi yang ditanya. Bila yang dicari bilangan yang lebih kecil, kita mengurangi."
+    },
+    {
+      "id": "sama-dengan-hasil",
+      "anggapan": "Tanda = selalu diikuti hasil hitungan, jadi 8 + 3 = 5 + ? dijawab 11.",
+      "pelurusan": "Kiri dan kanan tanda = harus sama banyak. 8 + 3 = 11, jadi 5 + 6 = 11."
+    }
+  ],
+  "materi": [
+    {
+      "id": "tambah-hitung-maju",
+      "judul": "Menjumlah dengan menghitung maju",
+      "penjelasan": [
+        "Tika memetik 12 jambu air.",
+        "Kira memetik 6 lebih banyak.",
+        "Kita jumlahkan 12 dan 6.",
+        "Mulai dari 12 di garis bilangan.",
+        "Melompat 6 langkah ke depan.",
+        "Kita sampai di 18. Jadi, 12 + 6 = 18."
+      ],
+      "contoh": [
+        "15 + 4: dari 15 melompat 4 kali, sampai di 19."
+      ],
+      "ideInteraksi": "Anak mengetuk tombol lompat; Tika melompat satu angka setiap ketukan di garis bilangan 10 sampai 20.",
+      "gambar": [
+        "Pohon jambu air berbuah lebat, Tika dan Kira memetik buah.",
+        "Garis bilangan 10 sampai 20 dengan 6 busur lompatan dari 12 ke 18."
+      ]
+    },
+    {
+      "id": "tambah-bersusun",
+      "judul": "Penjumlahan bersusun",
+      "penjelasan": [
+        "Tulis 12 dan 6 atas-bawah.",
+        "Satuan lurus dengan satuan.",
+        "Jumlahkan satuan dulu: 2 + 6 = 8.",
+        "Lalu jumlahkan puluhan: 1 + 0 = 1.",
+        "Hasilnya 18.",
+        "Bila satuan jadi 10, pindahkan ke puluhan."
+      ],
+      "contoh": [
+        "18 + 2: satuan 8 + 2 = 10. Jadi 2 puluhan, yaitu 20."
+      ],
+      "ideInteraksi": "Anak menarik lidi ke tabel nilai tempat; kolom satuan dijumlah dulu lalu kolom puluhan, angkanya muncul di bawah garis.",
+      "gambar": [
+        "Tabel nilai tempat 12 dan 6 dengan lidi, lalu bentuk bersusun di sebelahnya."
+      ]
+    },
+    {
+      "id": "tambah-pasangan-bilangan",
+      "judul": "Menjumlah dengan pasangan bilangan",
+      "penjelasan": [
+        "12 + 6 = ...",
+        "12 dipisah menjadi 10 dan 2.",
+        "2 dan 6 dijumlah dulu, hasilnya 8.",
+        "Lalu 10 + 8 = 18.",
+        "Jadi, 12 + 6 = 18."
+      ],
+      "contoh": [
+        "14 + 3. Hitung 4 + 3 = 7. Lalu 10 + 7 = 17."
+      ],
+      "ideInteraksi": "Bilangan 12 terbelah menjadi lingkaran 10 dan 2; lingkaran 2 bergabung dengan 6 lalu kembali ke 10.",
+      "gambar": [
+        "Model pasangan bilangan 12 terurai menjadi 10 dan 2, dengan tanda + 6."
+      ]
+    },
+    {
+      "id": "kurang-hitung-mundur",
+      "judul": "Mengurangi dengan menghitung mundur",
+      "penjelasan": [
+        "Kira punya 18 jambu air. Tika punya 12.",
+        "Selisihnya dicari dengan 18 - 12.",
+        "Mulai dari 18 di garis bilangan.",
+        "Melompat 12 langkah ke belakang.",
+        "Kita sampai di 6. Jadi, 18 - 12 = 6."
+      ],
+      "contoh": [
+        "15 - 4: dari 15 mundur 4 kali, sampai di 11."
+      ],
+      "ideInteraksi": "Katak melompat ke kiri satu angka setiap ketukan; angka yang dilewati redup.",
+      "gambar": [
+        "Garis bilangan 5 sampai 20 dengan lompatan mundur dari 18."
+      ]
+    },
+    {
+      "id": "kurang-bersusun",
+      "judul": "Pengurangan bersusun",
+      "penjelasan": [
+        "Tika punya 12 jambu. Ia memberi 8 kepada Lili.",
+        "Satuan 2 tidak cukup dikurangi 8.",
+        "Urai 1 puluhan menjadi 10 satuan.",
+        "Sekarang ada 12 satuan.",
+        "12 satuan dikurangi 8 satuan, sisa 4.",
+        "Jadi, 12 - 8 = 4."
+      ],
+      "contoh": [
+        "14 - 3. Satuan 4 - 3 = 1. Puluhan tetap 1. Hasilnya 11."
+      ],
+      "ideInteraksi": "Anak mengetuk satu ikat lidi di kolom puluhan; ikatan terlepas menjadi 10 lidi di kolom satuan, lalu 8 lidi diambil.",
+      "gambar": [
+        "Tabel nilai tempat: 1 ikat lidi dan 2 lidi, ikatan terlepas menjadi 10 lidi."
+      ]
+    },
+    {
+      "id": "kurang-pasangan-bilangan",
+      "judul": "Mengurangi dengan pasangan bilangan",
+      "penjelasan": [
+        "17 - 12 = ...",
+        "17 adalah 10 dan 7.",
+        "12 adalah 10 dan 2.",
+        "10 - 10 = 0.",
+        "7 - 2 = 5.",
+        "Jadi, 17 - 12 = 5."
+      ],
+      "contoh": [
+        "19 - 15. Hitung 10 - 10 = 0. Lalu 9 - 5 = 4."
+      ],
+      "ideInteraksi": "Dua model pasangan bilangan berdampingan; lingkaran 10 saling menghapus, lalu satuan dikurangi.",
+      "gambar": [
+        "Dua model pasangan bilangan: 17 jadi 10 dan 7, 12 jadi 10 dan 2."
+      ]
+    },
+    {
+      "id": "kata-soal-cerita",
+      "judul": "Lebihnya, kurangnya, selisih, jumlah",
+      "penjelasan": [
+        "Ada 5 burung merah dan 4 burung hijau.",
+        "Burung merah 1 lebihnya dari burung hijau.",
+        "Burung hijau 1 kurangnya dari burung merah.",
+        "Selisih burung merah dan hijau adalah 1.",
+        "Jumlah burung merah dan hijau adalah 9."
+      ],
+      "contoh": [
+        "Selisih dicari dengan mengurangi. Jumlah dicari dengan menjumlah."
+      ],
+      "ideInteraksi": "Burung merah dan hijau berjajar berpasangan; burung tanpa pasangan bersinar untuk menunjukkan selisih.",
+      "gambar": [
+        "5 burung merah dan 4 burung hijau berjajar berpasangan di dahan."
+      ]
+    },
+    {
+      "id": "soal-cerita-dua-langkah",
+      "judul": "Soal cerita dua langkah",
+      "penjelasan": [
+        "Tika punya 12 donat.",
+        "Donat Malosi 5 kurangnya dari donat Tika.",
+        "Langkah 1: 12 - 5 = 7. Donat Malosi 7.",
+        "Langkah 2: 12 + 7 = 19.",
+        "Jadi, jumlah donat mereka 19.",
+        "Tulis diketahui, ditanya, solusi, lalu kesimpulan."
+      ],
+      "contoh": [
+        "Tika 5 boneka, Kira 7, Lili 8. 5 + 7 = 12, lalu 12 + 8 = 20.",
+        "Halim memberi 4 jeruk, sisa 12. Mula-mula 12 + 4 = 16."
+      ],
+      "ideInteraksi": "Cerita muncul per kalimat; anak mengetuk bilangan penting, lalu menyusun dua kalimat hitung berurutan.",
+      "gambar": [
+        "Dua piring donat: 12 donat milik Tika dan 7 donat milik Malosi."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat soal cerita dari benda di rumah, lalu menyelesaikannya dengan cara yang paling mudah baginya.",
+      "belum-konsisten": "Siapkan kartu kata lebihnya, kurangnya, selisih, dan jumlah. Bacakan cerita pendek, minta anak memilih kartunya.",
+      "perlu-didampingi": "Berlatih soal sederhana seperti 12 + 7 dengan lidi dan tabel nilai tempat. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: penjumlahan sampai 20 dengan menghitung maju, bersusun, dan pasangan bilangan (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menjumlah dengan menghitung maju",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "12 + 4 = ...",
+                "gambar": "Garis bilangan 10 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "16",
+                "petunjuk": "Mulai dari 12. Lompat 4 kali ke depan.",
+                "alasan": "13, 14, 15, 16. Jadi 12 + 4 = 16."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "15 + 4 = ...",
+                "gambar": "Garis bilangan 10 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "19",
+                "petunjuk": "Mulai dari 15. Lompat 4 kali.",
+                "alasan": "16, 17, 18, 19. Jadi 15 + 4 = 19."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "11 + 9 = ...",
+                "gambar": "Garis bilangan 10 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "Mulai dari 11. Lompat 9 kali.",
+                "alasan": "Dari 11 melompat 9 langkah sampai di 20."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "13 + 6 = ...",
+                "gambar": "Garis bilangan 10 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "19",
+                "petunjuk": "Mulai dari 13. Lompat 6 kali.",
+                "alasan": "Dari 13 melompat 6 langkah sampai di 19."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Penjumlahan bersusun",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 14 + 3 = ...",
+                "gambar": "Bentuk bersusun 14 di atas 3, satuan lurus dengan satuan.",
+                "pilihan": [
+                  {
+                    "id": "44",
+                    "label": "44"
+                  },
+                  {
+                    "id": "71",
+                    "label": "71"
+                  },
+                  {
+                    "id": "17",
+                    "label": "17"
+                  }
+                ],
+                "kunci": "17",
+                "petunjuk": "Jumlahkan satuan dulu: 4 + 3.",
+                "alasan": "Satuan 4 + 3 = 7, puluhan 1. Hasilnya 17."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 13 + 5 = ...",
+                "gambar": "Bentuk bersusun 13 di atas 5.",
+                "pilihan": [
+                  {
+                    "id": "17",
+                    "label": "17"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "63",
+                    "label": "63"
+                  }
+                ],
+                "kunci": "18",
+                "petunjuk": "Satuan dengan satuan dulu.",
+                "alasan": "Satuan 3 + 5 = 8, puluhan 1. Hasilnya 18."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 16 + 2 = ...",
+                "gambar": "Bentuk bersusun 16 di atas 2.",
+                "pilihan": [
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "36",
+                    "label": "36"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "18",
+                "petunjuk": "Satuan 6 dan 2 dijumlah.",
+                "alasan": "Satuan 6 + 2 = 8, puluhan 1. Hasilnya 18."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 13 + 7 = ...",
+                "gambar": "Bentuk bersusun 13 di atas 7.",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "110",
+                    "label": "110"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "3 + 7 = 10. Sepuluh satuan jadi 1 puluhan.",
+                "alasan": "Satuan jadi 10, pindah ke puluhan. 1 + 1 = 2 puluhan, yaitu 20."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menjumlah dengan pasangan bilangan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "14 + 3. 14 adalah 10 dan 4. Lalu 10 + ... ?",
+                "gambar": "Model pasangan bilangan: 14 terurai menjadi 10 dan 4.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Jumlahkan dulu 4 dan 3.",
+                "alasan": "4 + 3 = 7. Lalu 10 + 7 = 17."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "12 + 3. 12 adalah 10 dan 2. Lalu 10 + ... ?",
+                "gambar": "Model pasangan bilangan: 12 terurai menjadi 10 dan 2.",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Jumlahkan dulu 2 dan 3.",
+                "alasan": "2 + 3 = 5. Lalu 10 + 5 = 15."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "11 + 7. 11 adalah 10 dan 1. Lalu 10 + ... ?",
+                "gambar": "Model pasangan bilangan: 11 terurai menjadi 10 dan 1.",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Jumlahkan dulu 1 dan 7.",
+                "alasan": "1 + 7 = 8. Lalu 10 + 8 = 18."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "16 + 4. 16 adalah 10 dan 6. Lalu 10 + ... ?",
+                "gambar": "Model pasangan bilangan: 16 terurai menjadi 10 dan 6.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Jumlahkan dulu 6 dan 4.",
+                "alasan": "6 + 4 = 10. Lalu 10 + 10 = 20."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Langkah penjumlahan bersusun",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Saat bersusun, mana yang dijumlah dulu?",
+                "pilihan": [
+                  {
+                    "id": "satuan-dengan-satuan",
+                    "label": "Satuan dengan satuan"
+                  },
+                  {
+                    "id": "puluhan-dengan-satuan",
+                    "label": "Puluhan dengan satuan"
+                  },
+                  {
+                    "id": "puluhan-dengan-puluhan",
+                    "label": "Puluhan dengan puluhan"
+                  }
+                ],
+                "kunci": "satuan-dengan-satuan",
+                "petunjuk": "Lihat kolom paling kanan.",
+                "alasan": "Satuan dijumlah dulu, baru puluhan."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Saat bersusun, 6 ditulis di bawah angka apa pada 12?",
+                "pilihan": [
+                  {
+                    "id": "di-bawah-angka-2",
+                    "label": "Di bawah angka 2"
+                  },
+                  {
+                    "id": "di-bawah-angka-1",
+                    "label": "Di bawah angka 1"
+                  },
+                  {
+                    "id": "di-samping-12",
+                    "label": "Di samping 12"
+                  }
+                ],
+                "kunci": "di-bawah-angka-2",
+                "petunjuk": "Satuan lurus dengan satuan.",
+                "alasan": "6 adalah satuan, jadi lurus dengan satuan 2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: pengurangan sampai 20 dengan menghitung mundur, bersusun, dan pasangan bilangan (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Mengurangi dengan menghitung mundur",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "12 - 6 = ...",
+                "gambar": "Garis bilangan 6 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Mulai dari 12. Lompat 6 kali ke belakang.",
+                "alasan": "11, 10, 9, 8, 7, 6. Jadi 12 - 6 = 6."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "18 - 8 = ...",
+                "gambar": "Garis bilangan 6 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "26",
+                    "label": "26"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Mulai dari 18. Lompat mundur 8 kali.",
+                "alasan": "Dari 18 mundur 8 langkah sampai di 10."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "15 - 4 = ...",
+                "gambar": "Garis bilangan 6 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "11",
+                "petunjuk": "Mulai dari 15. Lompat mundur 4 kali.",
+                "alasan": "14, 13, 12, 11. Jadi 15 - 4 = 11."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "20 - 6 = ...",
+                "gambar": "Garis bilangan 6 sampai 20.",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "26",
+                    "label": "26"
+                  }
+                ],
+                "kunci": "14",
+                "petunjuk": "Mulai dari 20. Lompat mundur 6 kali.",
+                "alasan": "Dari 20 mundur 6 langkah sampai di 14."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pengurangan bersusun",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 14 - 3 = ...",
+                "gambar": "Bentuk bersusun 14 di atas 3.",
+                "pilihan": [
+                  {
+                    "id": "17",
+                    "label": "17"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "11",
+                "petunjuk": "Kurangi satuan dulu: 4 - 3.",
+                "alasan": "Satuan 4 - 3 = 1, puluhan 1. Hasilnya 11."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 16 - 2 = ...",
+                "gambar": "Bentuk bersusun 16 di atas 2.",
+                "pilihan": [
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "14",
+                "petunjuk": "Satuan 6 dikurangi 2.",
+                "alasan": "Satuan 6 - 2 = 4, puluhan 1. Hasilnya 14."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 13 - 7 = ...",
+                "gambar": "Bentuk bersusun 13 di atas 7.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Satuan 3 tidak cukup. Urai 1 puluhan.",
+                "alasan": "13 satuan dikurangi 7 satuan, sisa 6."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Hitung bersusun: 13 - 5 = ...",
+                "gambar": "Bentuk bersusun 13 di atas 5.",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Satuan 3 tidak cukup. Urai 1 puluhan.",
+                "alasan": "13 satuan dikurangi 5 satuan, sisa 8."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengurangi dengan pasangan bilangan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "19 - 15. 10 - 10 = 0. Lalu 9 - 5 = ... ?",
+                "gambar": "Dua model pasangan bilangan: 19 jadi 10 dan 9, 15 jadi 10 dan 5.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "19 adalah 10 dan 9. 15 adalah 10 dan 5.",
+                "alasan": "9 - 5 = 4. Jadi 19 - 15 = 4."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "17 - 12. 10 - 10 = 0. Lalu 7 - 2 = ... ?",
+                "gambar": "Dua model pasangan bilangan: 17 jadi 10 dan 7, 12 jadi 10 dan 2.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "17 adalah 10 dan 7. 12 adalah 10 dan 2.",
+                "alasan": "7 - 2 = 5. Jadi 17 - 12 = 5."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "16 - 12. 10 - 10 = 0. Lalu 6 - 2 = ... ?",
+                "gambar": "Dua model pasangan bilangan: 16 jadi 10 dan 6, 12 jadi 10 dan 2.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "16 adalah 10 dan 6. 12 adalah 10 dan 2.",
+                "alasan": "6 - 2 = 4. Jadi 16 - 12 = 4."
+              },
+              {
+                "id": "p2-c4",
+                "jenis": "pilihan",
+                "tanya": "18 - 13. 10 - 10 = 0. Lalu 8 - 3 = ... ?",
+                "gambar": "Dua model pasangan bilangan: 18 jadi 10 dan 8, 13 jadi 10 dan 3.",
+                "pilihan": [
+                  {
+                    "id": "11",
+                    "label": "11"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "18 adalah 10 dan 8. 13 adalah 10 dan 3.",
+                "alasan": "8 - 3 = 5. Jadi 18 - 13 = 5."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Mengurai puluhan saat mengurangi",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "12 - 8: satuan 2 tidak cukup. Apa yang dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "tukar-2-dengan-8",
+                    "label": "Tukar 2 dengan 8"
+                  },
+                  {
+                    "id": "urai-1-puluhan",
+                    "label": "Urai 1 puluhan"
+                  },
+                  {
+                    "id": "lewati-satuannya",
+                    "label": "Lewati satuannya"
+                  }
+                ],
+                "kunci": "urai-1-puluhan",
+                "petunjuk": "Satu puluhan sama dengan 10 satuan.",
+                "alasan": "1 puluhan diurai. Sekarang ada 12 satuan, lalu dikurangi 8."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "12 - 8 = ...",
+                "gambar": "Tabel nilai tempat: 1 ikat lidi terlepas menjadi 10 lidi, ditambah 2 lidi.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Ada 12 satuan. Ambil 8.",
+                "alasan": "12 satuan dikurangi 8 satuan, sisa 4."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "tanya": "11 - 8 = ...",
+                "gambar": "Tabel nilai tempat: 1 ikat lidi dan 1 lidi.",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Urai 1 puluhan. Ada 11 satuan.",
+                "alasan": "11 satuan dikurangi 8 satuan, sisa 3."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: kata lebihnya, kurangnya, selisih, jumlah dalam soal cerita satu langkah (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Lebihnya dan kurangnya",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Tika punya 12 donat. Donat Malosi 5 kurangnya. Berapa donat Malosi?",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "17",
+                    "label": "17"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Kurangnya berarti lebih sedikit. Kurangi 12 dengan 5.",
+                "alasan": "12 - 5 = 7. Jadi, donat Malosi 7."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kira membuat 12 donat. Upe membuat 4 lebih banyak. Berapa donat Upe?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "16",
+                "petunjuk": "Lebih banyak berarti jumlahkan.",
+                "alasan": "12 + 4 = 16. Jadi, donat Upe 16."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Upe dapat 6 ikan. Malosi dapat 4 lebihnya. Berapa ikan Malosi?",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Lebihnya berarti jumlahkan.",
+                "alasan": "6 + 4 = 10. Jadi, ikan Malosi 10."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Bunga Kira 2. Bunga Tika 4 lebihnya. Mana tanaman Tika?",
+                "pilihan": [
+                  {
+                    "id": "pot-berbunga-2",
+                    "label": "Pot berbunga 2",
+                    "gambar": "Pot tanaman dengan 2 bunga merah muda"
+                  },
+                  {
+                    "id": "pot-berbunga-6",
+                    "label": "Pot berbunga 6",
+                    "gambar": "Pot tanaman dengan 6 bunga merah muda"
+                  },
+                  {
+                    "id": "pot-berbunga-4",
+                    "label": "Pot berbunga 4",
+                    "gambar": "Pot tanaman dengan 4 bunga merah muda"
+                  }
+                ],
+                "kunci": "pot-berbunga-6",
+                "petunjuk": "Jumlahkan bunga Kira dengan 4.",
+                "alasan": "2 + 4 = 6. Tanaman Tika berbunga 6."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mencari jumlah",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 mainan pesawat dan 13 mobil-mobilan. Berapa jumlah semua mainan?",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "17",
+                    "label": "17"
+                  }
+                ],
+                "kunci": "19",
+                "petunjuk": "Jumlah berarti digabung semua.",
+                "alasan": "6 + 13 = 19. Jadi, jumlah mainan 19."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 burung merah dan 4 burung hijau. Berapa jumlahnya?",
+                "gambar": "5 burung merah dan 4 burung hijau di dahan.",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Gabungkan burung merah dan hijau.",
+                "alasan": "5 + 4 = 9. Jadi, jumlah burung 9."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Tika memetik 12 jambu. Kira memetik 6. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "18",
+                "petunjuk": "Jumlahkan jambu Tika dan Kira.",
+                "alasan": "12 + 6 = 18. Jadi, jumlah jambu 18."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Mencari selisih",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Ada 6 mainan pesawat dan 13 mobil-mobilan. Berapa selisihnya?",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Selisih dicari dengan mengurangi.",
+                "alasan": "13 - 6 = 7. Jadi, selisihnya 7."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kira punya 18 jambu. Tika punya 12 jambu. Berapa selisihnya?",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "30",
+                    "label": "30"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Kurangi bilangan besar dengan bilangan kecil.",
+                "alasan": "18 - 12 = 6. Jadi, selisihnya 6."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 burung merah dan 4 burung hijau. Berapa selisihnya?",
+                "gambar": "5 burung merah dan 4 burung hijau berjajar berpasangan.",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Pasangkan burung merah dan hijau. Berapa yang sisa?",
+                "alasan": "5 - 4 = 1. Jadi, selisihnya 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: soal cerita dua langkah dan makna tanda sama dengan (TP 3).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Soal cerita dua langkah",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Ibu membuat 19 pisang goreng. Tika makan 3. Adik makan 4. Berapa sisanya?",
+                "pilihan": [
+                  {
+                    "id": "26",
+                    "label": "26"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Kurangi 3 dulu, lalu kurangi 4.",
+                "alasan": "19 - 3 = 16. Lalu 16 - 4 = 12."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada 8 kupu-kupu di bunga, 6 di daun, 4 di rumput. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "18",
+                "petunjuk": "Jumlahkan dua dulu, lalu tambah yang ketiga.",
+                "alasan": "8 + 6 = 14. Lalu 14 + 4 = 18."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Tika bawa 5 boneka. Kira bawa 7. Lili bawa 8. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "15",
+                    "label": "15"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "Jumlahkan boneka Tika dan Kira dulu.",
+                "alasan": "5 + 7 = 12. Lalu 12 + 8 = 20."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Lebihnya lalu jumlah",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Upe dapat 6 ikan. Malosi dapat 4 lebihnya. Berapa jumlah ikan mereka?",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "16",
+                "petunjuk": "Cari ikan Malosi dulu, lalu jumlahkan.",
+                "alasan": "Ikan Malosi 6 + 4 = 10. Lalu 6 + 10 = 16."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Upe punya 11 kelereng. Itu 3 lebihnya dari kelereng Halim. Berapa jumlah kelereng mereka?",
+                "pilihan": [
+                  {
+                    "id": "19",
+                    "label": "19"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  }
+                ],
+                "kunci": "19",
+                "petunjuk": "Kelereng Halim lebih sedikit. Cari dulu dengan 11 - 3.",
+                "alasan": "Kelereng Halim 11 - 3 = 8. Lalu 11 + 8 = 19."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada 5 kupu-kupu merah. Kupu-kupu kuning 2 lebihnya. Berapa jumlah keduanya?",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Cari banyak kupu-kupu kuning dulu.",
+                "alasan": "Kuning 5 + 2 = 7. Lalu 5 + 7 = 12."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Mencari bilangan awal",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Halim memberi 4 jeruk. Jeruknya sisa 12. Berapa jeruk mula-mula?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "16",
+                "petunjuk": "Jeruk mula-mula lebih banyak dari sisanya.",
+                "alasan": "12 + 4 = 16. Jadi, jeruk Halim mula-mula 16."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Tika memberi 8 jambu kepada Lili. Jambunya sisa 4. Berapa jambu mula-mula?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Gabungkan jambu yang diberi dan yang sisa.",
+                "alasan": "4 + 8 = 12. Jadi, jambu Tika mula-mula 12."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Kira makan 3 kue. Kuenya sisa 9. Berapa kue mula-mula?",
+                "pilihan": [
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Jumlahkan kue yang dimakan dan yang sisa.",
+                "alasan": "9 + 3 = 12. Jadi, kue Kira mula-mula 12."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Arti tanda sama dengan",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "8 + 3 = 5 + ? Bilangan untuk ? adalah ...",
+                "pilihan": [
+                  {
+                    "id": "16",
+                    "label": "16"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "11",
+                    "label": "11"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Hitung 8 + 3 dulu.",
+                "alasan": "8 + 3 = 11. Kanan juga harus 11. 5 + 6 = 11."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "10 + 4 = 7 + ? Bilangan untuk ? adalah ...",
+                "pilihan": [
+                  {
+                    "id": "21",
+                    "label": "21"
+                  },
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Hitung 10 + 4 dulu.",
+                "alasan": "10 + 4 = 14. Kanan juga 14. 7 + 7 = 14."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "9 + 6 = 10 + ? Bilangan untuk ? adalah ...",
+                "pilihan": [
+                  {
+                    "id": "15",
+                    "label": "15"
+                  },
+                  {
+                    "id": "25",
+                    "label": "25"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Hitung 9 + 6 dulu.",
+                "alasan": "9 + 6 = 15. Kanan juga 15. 10 + 5 = 15."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kita bisa menjumlah dan mengurangi dengan menghitung maju atau mundur.",
+    "Bersusun: satuan lurus dengan satuan, hitung satuan dulu.",
+    "Pasangan bilangan memisah bilangan menjadi 10 dan satuannya.",
+    "Selisih dicari dengan mengurangi, jumlah dengan menjumlah.",
+    "Soal cerita dua langkah dikerjakan satu per satu."
+  ],
+  "ideGame": "Kartu bilangan 12-15 dan 2-5: anak memilih satu kartu dari tiap kelompok, lalu menjumlah atau mengurangi dengan cara yang ia pilih; Kak Tata menunjukkan dua cara lain (dari Ayo Mencoba BS hlm. 45 dan 51)."
+}
