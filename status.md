@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-agama-katolik | 1 | Aku Tumbuh dan Berkembang dalam Kebaikan | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-01-aku-tumbuh-dan-berkembang-dalam-kebaikan/ |
 | 3 | pendidikan-agama-katolik | 2 | Allah Menyelamatkan melalui Tokoh-tokoh Perjanjian Lama | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-02-allah-menyelamatkan-melalui-tokoh-tokoh-perjanjian-lama/ |
+| 3 | pendidikan-agama-katolik | 3 | Yesus Tampil di Depan Umum | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-katolik/bab-03-yesus-tampil-di-depan-umum/ |
