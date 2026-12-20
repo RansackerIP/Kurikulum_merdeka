@@ -1,0 +1,882 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-4-4",
+    "kelas": 4,
+    "mapel": "rupa",
+    "nomor": 4,
+    "judul": "Membuat Konstruksi Sederhana",
+    "konsep": "menyusun ulang benda bekas berbentuk bangun ruang menjadi miniatur bangunan yang seimbang dan kokoh",
+    "tujuan": [
+      "Menyusun ulang bentuk dan bangun ruang yang tersedia dengan menerapkan prinsip keseimbangan."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas IV (Edisi Revisi 2023) hlm. 101-118 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (apersepsi, penilaian awal tangram, Aktivitas 1-2, Aktivitas Alternatif, miskonsepsi, remedial, LKPD, bahan bacaan). Subbab A-C mengikuti aktivitas buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "konstruksi",
+      "arti": "Susunan beberapa benda yang dirangkai menjadi satu bangunan."
+    },
+    {
+      "kata": "miniatur",
+      "arti": "Tiruan sebuah benda atau bangunan dalam ukuran kecil."
+    },
+    {
+      "kata": "bangun ruang",
+      "arti": "Bentuk yang punya panjang, lebar, dan tinggi, misalnya kubus dan tabung."
+    },
+    {
+      "kata": "tangram",
+      "arti": "Permainan menyusun potongan bangun datar menjadi bentuk tertentu."
+    },
+    {
+      "kata": "keseimbangan",
+      "arti": "Susunan yang tidak berat sebelah sehingga bangunan berdiri kokoh."
+    },
+    {
+      "kata": "benda anorganik",
+      "arti": "Benda bekas buatan manusia, misalnya kardus, botol, dan tutup botol."
+    },
+    {
+      "kata": "benda organik",
+      "arti": "Benda dari alam, misalnya bunga kering, biji buah, dan akar."
+    },
+    {
+      "kata": "dekoratif",
+      "arti": "Bersifat menghias supaya karya tampak lebih indah."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "semua-sampah-bisa",
+      "anggapan": "Semua sampah bisa dijadikan bahan berkarya.",
+      "pelurusan": "Pilih benda yang bersih, masih utuh, dan punya volume dan ruang."
+    },
+    {
+      "id": "susun-asal",
+      "anggapan": "Benda boleh ditumpuk asal saja.",
+      "pelurusan": "Susun dari bawah dengan seimbang supaya bangunan berdiri kokoh."
+    },
+    {
+      "id": "tema-istana-wajib",
+      "anggapan": "Miniatur harus berbentuk istana.",
+      "pelurusan": "Tema boleh lain, misalnya robot atau rumah-rumahan."
+    },
+    {
+      "id": "tempel-langsung",
+      "anggapan": "Benda langsung ditempel tanpa dicoba susunannya.",
+      "pelurusan": "Coba susun dulu sampai seimbang, baru ditempel dan dikeringkan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "barang-bekas-jadi-karya",
+      "judul": "Barang bekas menjadi karya baru",
+      "penjelasan": [
+        "Coba lihat sebuah miniatur bangunan yang lucu.",
+        "Tahukah kamu, miniatur itu terbuat dari apa?",
+        "Ternyata dari barang-barang bekas di sekitar kita.",
+        "Kardus, botol, dan tutup botol bisa diolah menjadi karya baru yang unik.",
+        "Bab ini mengajak kita menyusun ulang benda bekas menjadi bangunan kecil."
+      ],
+      "contoh": [
+        "Kotak sepatu bekas bisa menjadi dinding sekolah mini."
+      ],
+      "ideInteraksi": "Kak Tata menunjukkan miniatur, lalu miniatur itu terurai menjadi barang bekas penyusunnya.",
+      "gambar": [
+        "Miniatur bangunan di samping barang bekas penyusunnya."
+      ]
+    },
+    {
+      "id": "tangram",
+      "judul": "Menyusun tangram",
+      "penjelasan": [
+        "Tangram adalah potongan bangun datar dari kertas.",
+        "Potongan itu disusun menjadi bentuk tertentu.",
+        "Menyusun tangram melatih kita menghubungkan sisi yang sama panjang.",
+        "Kemampuan ini membantu saat menyusun bangun ruang nanti.",
+        "Kalau masih sulit, jodohkan dulu sepasang potongan bangun datar.",
+        "Setelah lancar, coba tangram dengan potongan yang lebih banyak."
+      ],
+      "contoh": [
+        "Dua segitiga kecil bisa disusun menjadi satu persegi."
+      ],
+      "ideInteraksi": "Anak menyeret dan memutar potongan tangram sampai sisi-sisinya pas membentuk gambar.",
+      "gambar": [
+        "Potongan tangram kertas origami warna-warni."
+      ]
+    },
+    {
+      "id": "bentuk-simetris-asimetris",
+      "judul": "Bentuk simetris dan asimetris di sekitar",
+      "penjelasan": [
+        "Benda di sekitar kita ada yang bentuknya simetris.",
+        "Kalau dibagi dua di tengah, kiri dan kanannya sama.",
+        "Ada juga benda yang bentuknya asimetris.",
+        "Kiri dan kanannya tidak sama.",
+        "Kedua jenis bentuk ini bisa melengkapi miniatur yang kita buat."
+      ],
+      "contoh": [
+        "Botol minum dilihat dari depan tampak simetris.",
+        "Akar kering bentuknya asimetris."
+      ],
+      "ideInteraksi": "Anak memilah gambar benda ke rak simetris dan asimetris.",
+      "gambar": [
+        "Baris benda simetris dan baris benda asimetris."
+      ]
+    },
+    {
+      "id": "bangun-ruang-benda",
+      "judul": "Bangun ruang pada benda bekas",
+      "penjelasan": [
+        "Bangun ruang punya panjang, lebar, dan tinggi.",
+        "Banyak benda bekas di sekitar kita berbentuk bangun ruang.",
+        "Kaleng bekas berbentuk tabung.",
+        "Kardus bekas berbentuk kubus atau balok.",
+        "Benda berbentuk bangun ruang mudah disusun menjadi bangunan."
+      ],
+      "contoh": [
+        "Kaleng susu = tabung.",
+        "Kardus kecil = kubus."
+      ],
+      "ideInteraksi": "Anak mencocokkan benda bekas dengan bayangan bangun ruangnya.",
+      "gambar": [
+        "Kaleng, kardus, dan botol di samping bangun ruangnya."
+      ]
+    },
+    {
+      "id": "memilih-bahan",
+      "judul": "Memilih bahan yang tepat",
+      "penjelasan": [
+        "Kumpulkan benda tak terpakai yang punya volume dan ruang.",
+        "Benda anorganik misalnya kardus kecil bekas makanan, tutup botol, dan botol bekas.",
+        "Benda organik misalnya bunga kering, biji buah, dan akar-akaran.",
+        "Pakai benda yang paling banyak ada di lingkungan sekolahmu.",
+        "Kamu juga boleh menggabungkan benda organik dan anorganik.",
+        "Ingat, tidak semua sampah bisa dijadikan bahan berkarya."
+      ],
+      "contoh": [
+        "Tutup botol bersih bisa menjadi jendela.",
+        "Sisa makanan basah tidak dipakai."
+      ],
+      "ideInteraksi": "Anak memilah benda dari keranjang: bisa dipakai atau tidak, lalu organik atau anorganik.",
+      "gambar": [
+        "Keranjang berisi kardus kecil, tutup botol, botol, bunga kering, biji, akar."
+      ]
+    },
+    {
+      "id": "miniatur-istana",
+      "judul": "Mengkreasikan miniatur istana",
+      "penjelasan": [
+        "Keluar kelas dan kumpulkan benda tak terpakai.",
+        "Analisis bentuk benda yang cocok untuk tiap bagian bangunan.",
+        "Susun benda dari bawah hingga menjadi miniatur istana.",
+        "Rekatkan benda supaya terhubung satu sama lain.",
+        "Tema istana tidak mengikat.",
+        "Kamu boleh membuat robot-robotan atau rumah-rumahan."
+      ],
+      "contoh": [
+        "Kardus sebagai badan istana, botol sebagai menara."
+      ],
+      "ideInteraksi": "Anak menumpuk benda bekas menjadi istana. Bila tidak seimbang, menara bergoyang.",
+      "gambar": [
+        "Miniatur istana dari kardus, botol, dan tutup botol."
+      ]
+    },
+    {
+      "id": "bangunan-impian",
+      "judul": "Mengkreasikan miniatur bangunan impian",
+      "penjelasan": [
+        "Siapkan alat dan bahan yang kamu bawa dari rumah.",
+        "Susun benda menjadi bangunan impianmu.",
+        "Perhatikan keseimbangan supaya bangunan berdiri kokoh.",
+        "Setelah susunan pas, tempelkan benda satu per satu.",
+        "Keringkan miniatur yang sudah ditempel.",
+        "Tambahkan dekorasi, misalnya halaman depan atau detail warna."
+      ],
+      "contoh": [
+        "Rumah impian bertingkat dengan atap dari tutup botol."
+      ],
+      "ideInteraksi": "Anak menyusun, menempel, lalu menunggu ikon lem mengering sebelum menambah dekorasi.",
+      "gambar": [
+        "Proses miniatur bangunan impian: susun, tempel, keringkan."
+      ]
+    },
+    {
+      "id": "bangunan-umum",
+      "judul": "Mengkreasikan miniatur bangunan umum",
+      "penjelasan": [
+        "Kegiatan ini dikerjakan berkelompok empat sampai enam anak.",
+        "Pilih satu bangunan umum, misalnya tempat ibadah, sekolah, atau pasar.",
+        "Setiap anggota mengumpulkan bahan dari lingkungan sekitar.",
+        "Susun kerangkanya dulu, lalu lengkapi semua bagiannya.",
+        "Setelah itu tempel benda-benda dan keringkan.",
+        "Contoh sekolah mini: dinding dari kotak sepatu, tiang bendera dari tusuk sate atau ranting kering."
+      ],
+      "contoh": [
+        "Atap dari botol plastik besar atau kertas karton.",
+        "Hiasan dari ilalang atau bunga kering."
+      ],
+      "ideInteraksi": "Kelompok membagi tugas: ada yang mengumpulkan bahan, menyusun kerangka, dan menghias.",
+      "gambar": [
+        "Miniatur sekolah dari kotak sepatu dengan tiang bendera ranting."
+      ]
+    }
+  ],
+  "ideGame": "Kota Daur Ulang: anak memungut barang bekas yang tercecer di taman kota virtual, memilah yang layak, lalu menyusunnya menjadi bangunan (istana, rumah impian, sekolah, pasar). Bangunan yang seimbang berdiri tegak dan menyala lampunya. Bangunan yang miring perlu disusun ulang dari bawah.",
+  "rangkuman": [
+    "Barang bekas bisa disusun ulang menjadi karya baru.",
+    "Banyak benda bekas berbentuk bangun ruang, misalnya kaleng (tabung) dan kardus (kubus).",
+    "Pilih bahan yang punya volume dan ruang; tidak semua sampah bisa dipakai.",
+    "Susun dari bawah dengan seimbang supaya bangunan kokoh.",
+    "Tempel benda dengan kuat, lalu keringkan."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Kumpulkan barang bekas bersih di rumah bersama anak dan buat miniatur bangunan kecil.",
+      "belum-konsisten": "Ajak anak menyusun kardus kecil dan tutup botol sampai berdiri seimbang sebelum ditempel.",
+      "perlu-didampingi": "Mulai dari menyusun satu kubus dan satu kerucut menjadi bangunan sederhana. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Barang bekas dan bangun ruang",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Barang bekas jadi karya",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa pesan guru tentang barang bekas di sekitar kita?",
+                "pilihan": [
+                  {
+                    "id": "bisa-diolah-menjadi-karya-baru",
+                    "label": "Bisa diolah menjadi karya baru yang unik"
+                  },
+                  {
+                    "id": "harus-selalu-dibuang",
+                    "label": "Harus selalu dibuang"
+                  },
+                  {
+                    "id": "tidak-berguna-sama-sekali",
+                    "label": "Tidak berguna sama sekali"
+                  }
+                ],
+                "kunci": "bisa-diolah-menjadi-karya-baru",
+                "petunjuk": "Ingat gambar miniatur di awal pelajaran.",
+                "alasan": "Barang bekas di sekitar kita dapat diolah kembali menjadi karya baru yang unik."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti miniatur?",
+                "pilihan": [
+                  {
+                    "id": "gambar-datar-di-kertas",
+                    "label": "Gambar datar di kertas"
+                  },
+                  {
+                    "id": "tiruan-benda-dalam-ukuran-keci",
+                    "label": "Tiruan benda dalam ukuran kecil"
+                  },
+                  {
+                    "id": "bangunan-yang-sangat-besar",
+                    "label": "Bangunan yang sangat besar"
+                  }
+                ],
+                "kunci": "tiruan-benda-dalam-ukuran-keci",
+                "petunjuk": "Miniatur berhubungan dengan ukuran kecil.",
+                "alasan": "Miniatur adalah tiruan benda atau bangunan dalam ukuran kecil."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Bangun ruang pada benda",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Kaleng bekas berbentuk bangun ruang apa?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus",
+                    "gambar": "Bangun kubus"
+                  },
+                  {
+                    "id": "kerucut",
+                    "label": "Kerucut",
+                    "gambar": "Bangun kerucut"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung",
+                    "gambar": "Bangun tabung"
+                  }
+                ],
+                "kunci": "tabung",
+                "petunjuk": "Kaleng bulat di atas dan bawahnya.",
+                "alasan": "Kaleng bekas berbentuk tabung."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kardus bekas berbentuk bangun ruang apa?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus",
+                    "gambar": "Bangun kubus"
+                  },
+                  {
+                    "id": "tabung",
+                    "label": "Tabung",
+                    "gambar": "Bangun tabung"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola",
+                    "gambar": "Bangun bola"
+                  }
+                ],
+                "kunci": "kubus",
+                "petunjuk": "Kardus punya sisi-sisi datar berbentuk persegi.",
+                "alasan": "Kardus bekas berbentuk kubus (atau balok)."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Simetris dan asimetris",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana benda yang bentuknya asimetris?",
+                "pilihan": [
+                  {
+                    "id": "botol-minum",
+                    "label": "Botol minum",
+                    "gambar": "Botol minum tegak"
+                  },
+                  {
+                    "id": "akar-kering",
+                    "label": "Akar kering",
+                    "gambar": "Akar kering bercabang"
+                  },
+                  {
+                    "id": "kaleng",
+                    "label": "Kaleng",
+                    "gambar": "Kaleng tegak"
+                  }
+                ],
+                "kunci": "akar-kering",
+                "petunjuk": "Asimetris berarti kiri dan kanannya tidak sama.",
+                "alasan": "Akar kering bercabang tidak sama kiri dan kanannya, jadi asimetris."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana benda yang bentuknya simetris?",
+                "pilihan": [
+                  {
+                    "id": "ranting-bengkok",
+                    "label": "Ranting bengkok",
+                    "gambar": "Ranting bengkok"
+                  },
+                  {
+                    "id": "daun-kering-sobek",
+                    "label": "Daun kering sobek",
+                    "gambar": "Daun kering sobek"
+                  },
+                  {
+                    "id": "kaleng",
+                    "label": "Kaleng",
+                    "gambar": "Kaleng tegak"
+                  }
+                ],
+                "kunci": "kaleng",
+                "petunjuk": "Bagi benda di tengah. Apakah kedua sisinya sama?",
+                "alasan": "Kaleng tegak dibagi di tengah sama kiri dan kanannya, jadi simetris."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Menyusun tangram",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Kamu kesulitan menyusun tangram. Apa yang bisa dilakukan dulu?",
+                "pilihan": [
+                  {
+                    "id": "menjodohkan-sepasang-potongan",
+                    "label": "Menjodohkan sepasang potongan bangun datar"
+                  },
+                  {
+                    "id": "merobek-potongan-tangram",
+                    "label": "Merobek potongan tangram"
+                  },
+                  {
+                    "id": "berhenti-mencoba",
+                    "label": "Berhenti mencoba"
+                  }
+                ],
+                "kunci": "menjodohkan-sepasang-potongan",
+                "petunjuk": "Mulai dari dua potongan saja.",
+                "alasan": "Jodohkan dulu sepasang potongan bangun datar, lalu ulangi menyusun tangram."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Kamu sudah lancar menyusun tangram. Tantangan apa berikutnya?",
+                "pilihan": [
+                  {
+                    "id": "tangram-dengan-satu-potongan",
+                    "label": "Tangram dengan satu potongan"
+                  },
+                  {
+                    "id": "tangram-dengan-potongan-lebih",
+                    "label": "Tangram dengan potongan lebih banyak"
+                  },
+                  {
+                    "id": "tidak-perlu-latihan-lagi",
+                    "label": "Tidak perlu latihan lagi"
+                  }
+                ],
+                "kunci": "tangram-dengan-potongan-lebih",
+                "petunjuk": "Tantangan dibuat sedikit lebih sulit.",
+                "alasan": "Anak yang sudah mampu diberi tangram jenis lain dengan potongan lebih banyak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memilih bahan",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Benda organik dan anorganik",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tutup botol",
+                    "kanan": "Anorganik"
+                  },
+                  {
+                    "kiri": "Biji buah",
+                    "kanan": "Organik"
+                  }
+                ],
+                "petunjuk": "Organik berasal dari alam.",
+                "alasan": "Tutup botol termasuk benda anorganik. Biji buah termasuk benda organik."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan jenisnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kardus bekas makanan",
+                    "kanan": "Anorganik"
+                  },
+                  {
+                    "kiri": "Bunga kering",
+                    "kanan": "Organik"
+                  }
+                ],
+                "petunjuk": "Bunga tumbuh di alam.",
+                "alasan": "Kardus bekas makanan anorganik. Bunga kering organik."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Kriteria bahan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Benda tak terpakai seperti apa yang dikumpulkan untuk miniatur?",
+                "pilihan": [
+                  {
+                    "id": "yang-tipis-seperti-selembar-da",
+                    "label": "Yang tipis seperti selembar daun"
+                  },
+                  {
+                    "id": "yang-masih-basah-dan-kotor",
+                    "label": "Yang masih basah dan kotor"
+                  },
+                  {
+                    "id": "yang-punya-volume-dan-ruang",
+                    "label": "Yang punya volume dan ruang"
+                  }
+                ],
+                "kunci": "yang-punya-volume-dan-ruang",
+                "petunjuk": "Bangunan butuh benda yang bisa berdiri.",
+                "alasan": "Benda yang dipilih harus punya volume dan ruang, seperti kardus kecil dan botol."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Dodi ingin memakai semua sampah di tempat sampah. Apa tanggapanmu?",
+                "pilihan": [
+                  {
+                    "id": "tidak-semua-sampah-bisa-dipaka",
+                    "label": "Tidak semua sampah bisa dipakai, pilih yang cocok"
+                  },
+                  {
+                    "id": "semua-sampah-pasti-bisa-dipaka",
+                    "label": "Semua sampah pasti bisa dipakai"
+                  },
+                  {
+                    "id": "sampah-basah-paling-bagus",
+                    "label": "Sampah basah paling bagus"
+                  }
+                ],
+                "kunci": "tidak-semua-sampah-bisa-dipaka",
+                "petunjuk": "Ingat pesan guru tentang kriteria bahan.",
+                "alasan": "Tidak semua sampah bisa dijadikan bahan berkarya. Pilih benda yang sesuai kriteria."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bahan di sekitar sekolah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Di sekitar sekolahmu banyak bunga kering dan biji buah. Benda apa yang sebaiknya dipakai?",
+                "pilihan": [
+                  {
+                    "id": "hanya-benda-yang-dibeli-di-tok",
+                    "label": "Hanya benda yang dibeli di toko"
+                  },
+                  {
+                    "id": "benda-organik-itu",
+                    "label": "Benda organik itu"
+                  },
+                  {
+                    "id": "tidak-ada-yang-bisa-dipakai",
+                    "label": "Tidak ada yang bisa dipakai"
+                  }
+                ],
+                "kunci": "benda-organik-itu",
+                "petunjuk": "Pakai benda yang paling banyak ada di sekitarmu.",
+                "alasan": "Bila banyak benda organik di sekitar sekolah, gunakan benda-benda itu."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bahan di sekitar sekolah terbatas. Apa yang bisa dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "membatalkan-kegiatan",
+                    "label": "Membatalkan kegiatan"
+                  },
+                  {
+                    "id": "mengambil-barang-milik-teman",
+                    "label": "Mengambil barang milik teman"
+                  },
+                  {
+                    "id": "membawa-bahan-bekas-dari-rumah",
+                    "label": "Membawa bahan bekas dari rumah"
+                  }
+                ],
+                "kunci": "membawa-bahan-bekas-dari-rumah",
+                "petunjuk": "Orang tua bisa membantu mencarikan bahan.",
+                "alasan": "Bila bahan terbatas, anak diminta membawa bahan dari rumah dengan bantuan orang tua."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menyusun miniatur yang seimbang",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Alur membuat konstruksi",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan alur membuat konstruksi sederhana.",
+                "butir": [
+                  "Kumpulkan benda tak terpakai",
+                  "Analisis kecocokan bentuknya",
+                  "Susun dari bawah dengan seimbang",
+                  "Rekatkan benda"
+                ],
+                "petunjuk": "Benda dikumpulkan paling awal.",
+                "alasan": "Kumpulkan, analisis bentuk, susun dari bawah, lalu rekatkan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat miniatur bangunan impian.",
+                "butir": [
+                  "Siapkan alat dan bahan",
+                  "Susun benda dengan seimbang",
+                  "Tempelkan benda-benda",
+                  "Keringkan miniatur"
+                ],
+                "petunjuk": "Pengeringan dilakukan paling akhir.",
+                "alasan": "Siapkan bahan, susun seimbang, tempel, lalu keringkan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Supaya bangunan kokoh",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang perlu diperhatikan supaya miniatur berdiri kokoh?",
+                "pilihan": [
+                  {
+                    "id": "keseimbangan-susunan",
+                    "label": "Keseimbangan susunan"
+                  },
+                  {
+                    "id": "jumlah-warna-cat",
+                    "label": "Jumlah warna cat"
+                  },
+                  {
+                    "id": "ukuran-kertas-gambar",
+                    "label": "Ukuran kertas gambar"
+                  }
+                ],
+                "kunci": "keseimbangan-susunan",
+                "petunjuk": "Bangunan yang berat sebelah mudah roboh.",
+                "alasan": "Keseimbangan bangunan diperhatikan agar miniatur dapat berdiri kokoh."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Menara miniaturmu miring dan hampir jatuh. Apa yang sebaiknya dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "tambah-benda-berat-di-atasnya",
+                    "label": "Tambah benda berat di atasnya"
+                  },
+                  {
+                    "id": "susun-ulang-dari-bawah-dengan",
+                    "label": "Susun ulang dari bawah dengan seimbang"
+                  },
+                  {
+                    "id": "biarkan-saja",
+                    "label": "Biarkan saja"
+                  }
+                ],
+                "kunci": "susun-ulang-dari-bawah-dengan",
+                "petunjuk": "Pondasi bangunan ada di bawah.",
+                "alasan": "Konstruksi disusun dari bawah dengan seimbang supaya tidak miring."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Tema miniatur",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Lala ingin membuat robot-robotan, bukan istana. Bolehkah?",
+                "pilihan": [
+                  {
+                    "id": "tidak-boleh",
+                    "label": "Tidak boleh"
+                  },
+                  {
+                    "id": "boleh-asal-tanpa-bahan-bekas",
+                    "label": "Boleh, asal tanpa bahan bekas"
+                  },
+                  {
+                    "id": "boleh-tema-istana-tidak-mengik",
+                    "label": "Boleh, tema istana tidak mengikat"
+                  }
+                ],
+                "kunci": "boleh-tema-istana-tidak-mengik",
+                "petunjuk": "Anak bebas menentukan ide bentuk baru.",
+                "alasan": "Tema istana tidak mengikat. Robot-robotan atau mainan lain tetap diperkenankan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk pengayaan untuk miniatur bangunan impian?",
+                "pilihan": [
+                  {
+                    "id": "menambah-halaman-depan-atau-de",
+                    "label": "Menambah halaman depan atau detail warna"
+                  },
+                  {
+                    "id": "membongkar-miniatur",
+                    "label": "Membongkar miniatur"
+                  },
+                  {
+                    "id": "mengganti-semua-bahan",
+                    "label": "Mengganti semua bahan"
+                  }
+                ],
+                "kunci": "menambah-halaman-depan-atau-de",
+                "petunjuk": "Pengayaan membuat karya makin menarik.",
+                "alasan": "Pengayaan berupa dekorasi tambahan, seperti halaman depan atau detail warna."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Miniatur bangunan umum",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Bangunan umum",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk bangunan umum?",
+                "pilihan": [
+                  {
+                    "id": "kamar-tidur",
+                    "label": "Kamar tidur",
+                    "gambar": "Kamar tidur"
+                  },
+                  {
+                    "id": "pasar",
+                    "label": "Pasar",
+                    "gambar": "Pasar tradisional"
+                  },
+                  {
+                    "id": "lemari-baju",
+                    "label": "Lemari baju",
+                    "gambar": "Lemari baju"
+                  }
+                ],
+                "kunci": "pasar",
+                "petunjuk": "Bangunan umum dipakai banyak orang.",
+                "alasan": "Pasar adalah bangunan umum, seperti tempat ibadah dan sekolah."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa anggota kelompok untuk membuat miniatur bangunan umum?",
+                "pilihan": [
+                  {
+                    "id": "satu-anak-saja",
+                    "label": "Satu anak saja"
+                  },
+                  {
+                    "id": "seluruh-sekolah",
+                    "label": "Seluruh sekolah"
+                  },
+                  {
+                    "id": "empat-sampai-enam-anak",
+                    "label": "Empat sampai enam anak"
+                  }
+                ],
+                "kunci": "empat-sampai-enam-anak",
+                "petunjuk": "Kegiatan ini dikerjakan berkelompok.",
+                "alasan": "Satu kelompok terdiri atas empat sampai enam anak."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Bahan sekolah mini",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian sekolah mini dengan bahannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Dinding",
+                    "kanan": "Kotak sepatu"
+                  },
+                  {
+                    "kiri": "Tiang bendera",
+                    "kanan": "Tusuk sate atau ranting"
+                  },
+                  {
+                    "kiri": "Hiasan",
+                    "kanan": "Ilalang atau bunga kering"
+                  }
+                ],
+                "petunjuk": "Tiang bendera bentuknya panjang dan kecil.",
+                "alasan": "Dinding dari kotak sepatu, tiang dari tusuk sate atau ranting, hiasan dari ilalang atau bunga kering."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian sekolah mini dengan bahannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Atap",
+                    "kanan": "Botol plastik besar atau karton"
+                  },
+                  {
+                    "kiri": "Dinding",
+                    "kanan": "Kotak sepatu"
+                  }
+                ],
+                "petunjuk": "Atap perlu bahan yang cukup besar.",
+                "alasan": "Atap dari botol plastik besar atau karton, dinding dari kotak sepatu."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Langkah kelompok",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat miniatur bangunan umum.",
+                "butir": [
+                  "Tentukan satu bangunan umum",
+                  "Kumpulkan bahan",
+                  "Susun kerangka miniatur",
+                  "Tempel benda-benda",
+                  "Keringkan miniatur"
+                ],
+                "petunjuk": "Kerangka disusun sebelum penempelan.",
+                "alasan": "Tentukan bangunan, kumpulkan bahan, susun kerangka, tempel, lalu keringkan."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat miniatur istana.",
+                "butir": [
+                  "Kumpulkan benda tak terpakai di luar kelas",
+                  "Susun benda menjadi istana",
+                  "Tempelkan benda-benda"
+                ],
+                "petunjuk": "Benda dicari dulu di sekitar sekolah.",
+                "alasan": "Kumpulkan benda, susun menjadi istana, lalu tempelkan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
