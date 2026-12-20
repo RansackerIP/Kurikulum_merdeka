@@ -1,0 +1,1519 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-6-1",
+    "kelas": 6,
+    "mapel": "mtk",
+    "nomor": 1,
+    "judul": "Pecahan dan Desimal",
+    "konsep": "perkalian dan pembagian pecahan dengan bilangan asli, mengubah pecahan menjadi desimal, serta membandingkan dan mengurutkan bilangan desimal",
+    "tujuan": [
+      "memahami perkalian pecahan dengan bilangan asli dan menghitung hasil perkalian tersebut",
+      "memahami pembagian pecahan dengan bilangan asli, dan menghitung hasil pembagian tersebut",
+      "mengubah pecahan menjadi desimal, serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma)"
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD Kelas VI (2022) hlm. 19-56; Buku Siswa Matematika untuk SD/MI Kelas VI (2022) hlm. 1-44.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 20 dan ATP Unit 6.1 hlm. 6. Pecahan ditulis dengan garis miring (3/5) dan desimal dengan koma (0,75); tim app perlu menampilkan pecahan bersusun dan membacakannya dengan kata."
+  },
+  "kataKunci": [
+    {
+      "kata": "pecahan satuan",
+      "arti": "Pecahan dengan pembilang 1, misalnya 1/5. Satu kotak kecil dari lima kotak sama besar."
+    },
+    {
+      "kata": "bilangan asli",
+      "arti": "Bilangan 1, 2, 3, 4, dan seterusnya."
+    },
+    {
+      "kata": "bilangan kebalikan",
+      "arti": "Pecahan yang pembilang dan penyebutnya ditukar. Kebalikan 3/4 adalah 4/3."
+    },
+    {
+      "kata": "desimal",
+      "arti": "Cara menulis pecahan berpenyebut 10, 100, dan seterusnya dengan tanda koma, misalnya 0,5."
+    },
+    {
+      "kata": "persepuluhan",
+      "arti": "Tempat angka pertama di kanan koma. Angka 3 pada 2,3 bernilai 3/10."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Nilai sebuah angka menurut letaknya: puluhan, satuan, persepuluhan, perseratusan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "salah-satuan-pecahan",
+      "anggapan": "Enam kotak yang diarsir dari dua kotak besar ditulis 6/10.",
+      "pelurusan": "Lihat dulu nilai satu kotak kecil. Satu kotak kecil bernilai 1/5, jadi 6 kotak kecil bernilai 6/5."
+    },
+    {
+      "id": "kali-selalu-kecil",
+      "anggapan": "Hasil kali bilangan asli dengan pecahan selalu lebih kecil.",
+      "pelurusan": "Bilangan asli kali pecahan berarti menjumlah pecahan berulang. Hasilnya lebih besar dari pecahannya, misalnya 5 × 1/5 = 1."
+    },
+    {
+      "id": "bagi-tetap-pecahan-awal",
+      "anggapan": "1/2 liter dibagi ke 3 gelas dijawab 1/3 liter tiap gelas.",
+      "pelurusan": "Bayangkan 1 liter utuh. Setengahnya dibagi 3, jadi tiap gelas mendapat 1/6 dari 1 liter."
+    },
+    {
+      "id": "sisa-dari-satuan",
+      "anggapan": "Sisa setengah gelas 2/5 liter ditulis 7 1/5, bukan 7 1/2.",
+      "pelurusan": "Sisa 1/5 liter adalah setengah dari gelas 2/5 liter. Jadi banyak gelasnya 7 1/2."
+    },
+    {
+      "id": "desimal-angka-panjang",
+      "anggapan": "2,49 lebih besar dari 2,9 karena 49 lebih besar dari 9.",
+      "pelurusan": "Bandingkan per nilai tempat dari kiri. Satuannya sama 2, persepuluhannya 4 dan 9, jadi 2,9 lebih besar."
+    }
+  ],
+  "materi": [
+    {
+      "id": "kali-asli-pecahan",
+      "judul": "Bilangan asli dikali pecahan",
+      "penjelasan": [
+        "Satu ember besar air cukup untuk menyiram 2 m² kebun.",
+        "Lima ember besar cukup untuk 5 × 2 = 10 m² kebun.",
+        "Satu ember kecil cukup untuk 3/5 m² kebun.",
+        "Satu kotak 1 m² kita bagi menjadi 5 kotak kecil. Satu kotak kecil bernilai 1/5.",
+        "Dua ember kecil berarti 3/5 + 3/5, yaitu 6 kotak kecil.",
+        "Jadi 2 × 3/5 = 6/5 m².",
+        "Kalikan bilangan asli dengan pembilang. Penyebutnya tetap."
+      ],
+      "contoh": [
+        "2 × 3/5 = 6/5 m² kebun",
+        "4 × 3/4 m pita = 12/4 = 3 m",
+        "5 × 1/5 = 1"
+      ],
+      "ideInteraksi": "Anak mengetuk kotak kecil untuk mengarsir 3/5 pada kotak ember pertama, lalu pada kotak ember kedua. Penghitung kotak kecil yang diarsir bertambah sampai 6.",
+      "gambar": [
+        "Dua kotak 1 m² berdampingan, masing-masing dibagi 5 kotak kecil; 3 kotak kecil di tiap kotak diarsir hijau."
+      ]
+    },
+    {
+      "id": "kali-pecahan-asli",
+      "judul": "Pecahan dikali bilangan asli",
+      "penjelasan": [
+        "Agam punya 15 pohon mangga. Dua pertiganya mangga manalagi.",
+        "Bagi 15 pohon menjadi 3 kelompok sama banyak. Tiap kelompok 5 pohon.",
+        "Ambil 2 kelompok. Ada 10 pohon manalagi.",
+        "Kalimatnya 2/3 × 15 = 30/3 = 10.",
+        "Pecahan kali bilangan asli berarti mencari bagian dari sekumpulan benda.",
+        "Urutan perkalian boleh ditukar: 8 × 3/4 = 3/4 × 8 = 6."
+      ],
+      "contoh": [
+        "2/3 × 15 pohon = 10 pohon",
+        "1/6 × 180 siswa = 30 siswa",
+        "3/4 × 100 porsi = 75 porsi"
+      ],
+      "ideInteraksi": "Anak menyeret 15 pohon mangga ke 3 petak kebun sama banyak, lalu mengetuk 2 petak. Pohon di petak itu berubah warna dan terhitung 10.",
+      "gambar": [
+        "Kebun dengan 15 pohon mangga tersusun 3 baris berisi 5 pohon; dua baris diberi bingkai merah."
+      ]
+    },
+    {
+      "id": "bagi-pecahan-asli",
+      "judul": "Pecahan dibagi bilangan asli",
+      "penjelasan": [
+        "Botol Agam berisi 1 liter air. Air dituang rata ke 3 gelas. Tiap gelas 1/3 liter.",
+        "Kalau botol berisi 1/2 liter dan dituang ke 3 gelas, setengah itu dibagi 3.",
+        "Tiap bagian menjadi 1/6 dari 1 liter.",
+        "Jadi 1/2 ÷ 3 = 1/2 × 1/3 = 1/6.",
+        "Bagiannya makin banyak, tetapi tiap bagian makin kecil."
+      ],
+      "contoh": [
+        "1/2 ÷ 3 = 1/6 liter",
+        "1/3 ÷ 3 = 1/9 liter",
+        "4/3 ÷ 2 = 2/3"
+      ],
+      "ideInteraksi": "Anak memiringkan botol untuk menuang 1/2 liter ke 3 gelas. Kotak 1 liter di samping terbagi menjadi 6 bagian dan satu bagian tiap gelas menyala.",
+      "gambar": [
+        "Botol berisi setengah air dan tiga gelas kosong sama besar di sampingnya."
+      ]
+    },
+    {
+      "id": "bagi-asli-pecahan",
+      "judul": "Bilangan asli dibagi pecahan",
+      "penjelasan": [
+        "Agam punya 3 liter jus jeruk. Satu gelas memuat 1/4 liter.",
+        "Dalam 1 liter ada 4 gelas 1/4 liter.",
+        "Dalam 3 liter ada 3 × 4 = 12 gelas.",
+        "Jadi 3 ÷ 1/4 = 3 × 4 = 12.",
+        "Bagi dengan pecahan sama dengan kali kebalikan pecahannya.",
+        "Kadang tersisa setengah gelas: 3 ÷ 2/5 = 3 × 5/2 = 7 1/2."
+      ],
+      "contoh": [
+        "3 ÷ 1/4 = 12 gelas",
+        "3 ÷ 1/2 = 6 gelas",
+        "3 ÷ 1/5 = 15 gelas",
+        "3 ÷ 2/5 = 7 1/2 gelas"
+      ],
+      "ideInteraksi": "Anak menuang tiga botol 1 liter ke gelas-gelas 1/4 liter. Tiap gelas yang terisi masuk ke rak dan dihitung sampai 12.",
+      "gambar": [
+        "Tiga botol jus jeruk 1 liter dan deretan gelas kecil 1/4 liter."
+      ]
+    },
+    {
+      "id": "pecahan-ke-desimal",
+      "judul": "Mengubah pecahan menjadi desimal",
+      "penjelasan": [
+        "Ibu minta jeruk 1/2 kg. Timbangan toko menunjukkan 0,50 kg.",
+        "Persegi dibagi 10 bagian. Setengahnya 5 bagian, yaitu 5/10 atau 0,5.",
+        "Persegi dibagi 100 bagian. Setengahnya 50 bagian, yaitu 50/100 atau 0,50.",
+        "Jadi 1/2 = 0,5 = 0,50. Luas arsirannya sama.",
+        "Ubah penyebut menjadi 10 atau 100, lalu tulis dengan koma.",
+        "Contohnya 3/4 = 75/100 = 0,75."
+      ],
+      "contoh": [
+        "1/2 = 5/10 = 0,5",
+        "1/5 = 2/10 = 0,2",
+        "3/4 = 75/100 = 0,75",
+        "5 4/5 = 5,8"
+      ],
+      "ideInteraksi": "Anak mengarsir setengah persegi 10 bagian, lalu persegi 100 bagian. Angka 0,5 dan 0,50 muncul di bawahnya dan kedua arsiran ditumpuk untuk menunjukkan sama luas.",
+      "gambar": [
+        "Timbangan buah menunjukkan 0,50 kg jeruk; persegi 10 bagian dan persegi 100 bagian berdampingan."
+      ]
+    },
+    {
+      "id": "nilai-tempat-desimal",
+      "judul": "Membandingkan dua desimal",
+      "penjelasan": [
+        "Angka di kiri koma adalah satuan dan puluhan.",
+        "Angka pertama di kanan koma adalah persepuluhan.",
+        "Bandingkan dua desimal mulai dari nilai tempat paling kiri.",
+        "3,7 dan 3,6 punya satuan sama. Persepuluhannya 7 dan 6, jadi 3,7 lebih besar.",
+        "2,9 dan 2,49: persepuluhannya 9 dan 4, jadi 2,9 lebih besar."
+      ],
+      "contoh": [
+        "3,7 m > 3,6 m",
+        "2,9 > 2,49",
+        "10,9 km < 11,3 km"
+      ],
+      "ideInteraksi": "Anak menyeret angka dua bilangan ke tabel nilai tempat. Kolom dibandingkan dari kiri; kolom pertama yang berbeda menyala dan tanda > atau < muncul.",
+      "gambar": [
+        "Tabel nilai tempat: puluhan, satuan, koma, persepuluhan, perseratusan."
+      ]
+    },
+    {
+      "id": "mengurutkan-desimal",
+      "judul": "Mengurutkan bilangan desimal",
+      "penjelasan": [
+        "Agam mencatat jarak rumah ke sekolah teman-temannya.",
+        "Isi tabel nilai tempat untuk tiap jarak.",
+        "Cari yang satuannya paling kecil, lalu lihat persepuluhannya.",
+        "Urutan dari terdekat: 0,9 km, 1,9 km, 2,3 km, 2,6 km, 3,6 km."
+      ],
+      "contoh": [
+        "Terdekat 0,9 km, terjauh 3,6 km",
+        "Andi 1,5 km paling dekat; Musa 11,3 km paling jauh"
+      ],
+      "ideInteraksi": "Anak menyeret kartu nama teman ke garis jalan dari sekolah. Kartu berhenti di tanda jarak yang sesuai, lalu urutan terbentuk.",
+      "gambar": [
+        "Peta sederhana: sekolah di kiri dan rumah-rumah teman di sepanjang jalan dengan tanda jarak."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak memakai pecahan dan desimal di dapur, misalnya menakar 1/2 kg gula atau membaca 0,5 liter di botol minum.",
+      "belum-konsisten": "Pakai gelas dan botol air. Tuang 1 liter ke gelas 1/4 liter dan hitung gelasnya bersama anak.",
+      "perlu-didampingi": "Mulai dari kertas yang dilipat 2, 4, dan 5 bagian. Arsir bagiannya dan tulis pecahannya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: perkalian bilangan asli dengan pecahan dan pecahan dengan bilangan asli (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bilangan asli kali pecahan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "cerita": "Satu ember kecil air cukup untuk menyiram 3/5 m² kebun.",
+                "tanya": "Berapa luas kebun yang disiram 2 ember kecil?",
+                "gambar": "Dua kotak 1 m², masing-masing dibagi 5 kotak kecil; 3 kotak kecil di tiap kotak diarsir.",
+                "pilihan": [
+                  {
+                    "id": "6-per-10-m2",
+                    "label": "6/10 m²"
+                  },
+                  {
+                    "id": "6-per-5-m2",
+                    "label": "6/5 m²"
+                  },
+                  {
+                    "id": "5-per-6-m2",
+                    "label": "5/6 m²"
+                  }
+                ],
+                "kunci": "6-per-5-m2",
+                "petunjuk": "Satu kotak kecil bernilai 1/5. Hitung semua kotak kecil yang diarsir.",
+                "alasan": "2 × 3/5 = 6/5. Ada enam kotak kecil, masing-masing 1/5."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "cerita": "Hani membuat 4 potong pita. Panjang tiap pita 3/4 m.",
+                "tanya": "Berapa meter panjang pita Hani seluruhnya?",
+                "gambar": "Empat pita masing-masing 1 m dibagi 4 bagian; 3 bagian tiap pita berwarna.",
+                "pilihan": [
+                  {
+                    "id": "3-m",
+                    "label": "3 m"
+                  },
+                  {
+                    "id": "12-m",
+                    "label": "12 m"
+                  },
+                  {
+                    "id": "3-per-16-m",
+                    "label": "3/16 m"
+                  }
+                ],
+                "kunci": "3-m",
+                "petunjuk": "Jumlahkan 3/4 sebanyak 4 kali.",
+                "alasan": "4 × 3/4 = 12/4 = 3. Panjang pita seluruhnya 3 m."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "5 × 1/5 = ...",
+                "pilihan": [
+                  {
+                    "id": "1-per-25",
+                    "label": "1/25"
+                  },
+                  {
+                    "id": "5-per-25",
+                    "label": "5/25"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Jumlahkan 1/5 sebanyak lima kali.",
+                "alasan": "1/5 + 1/5 + 1/5 + 1/5 + 1/5 = 5/5 = 1."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "3 × 2/3 = ...",
+                "pilihan": [
+                  {
+                    "id": "6-per-9",
+                    "label": "6/9"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "5-per-3",
+                    "label": "5/3"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Kalikan 3 dengan pembilangnya. Penyebut tetap.",
+                "alasan": "3 × 2/3 = 6/3 = 2. Sama dengan 2/3 + 2/3 + 2/3."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pecahan dari sekumpulan benda",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "cerita": "Agam punya 15 pohon mangga. Dua pertiganya mangga manalagi.",
+                "tanya": "Berapa pohon mangga manalagi?",
+                "pilihan": [
+                  {
+                    "id": "10-pohon",
+                    "label": "10 pohon"
+                  },
+                  {
+                    "id": "5-pohon",
+                    "label": "5 pohon"
+                  },
+                  {
+                    "id": "13-pohon",
+                    "label": "13 pohon"
+                  }
+                ],
+                "kunci": "10-pohon",
+                "petunjuk": "Bagi 15 pohon menjadi 3 kelompok. Ambil 2 kelompok.",
+                "alasan": "2/3 × 15 = 30/3 = 10 pohon."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "cerita": "Fina membuat 75 kue pastel. Sebanyak 2/15 bagian sudah dimakan keluarganya.",
+                "tanya": "Berapa kue pastel yang sudah dimakan?",
+                "pilihan": [
+                  {
+                    "id": "15-buah",
+                    "label": "15 buah"
+                  },
+                  {
+                    "id": "65-buah",
+                    "label": "65 buah"
+                  },
+                  {
+                    "id": "10-buah",
+                    "label": "10 buah"
+                  }
+                ],
+                "kunci": "10-buah",
+                "petunjuk": "Bagi 75 dengan 15, lalu kalikan 2.",
+                "alasan": "2/15 × 75 = 150/15 = 10 kue pastel."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "cerita": "Ada 180 siswa kelas 6. Sebanyak 1/6 dari mereka memilih ekstrakurikuler musik.",
+                "tanya": "Berapa siswa yang ikut ekstrakurikuler musik?",
+                "pilihan": [
+                  {
+                    "id": "6-siswa",
+                    "label": "6 siswa"
+                  },
+                  {
+                    "id": "30-siswa",
+                    "label": "30 siswa"
+                  },
+                  {
+                    "id": "36-siswa",
+                    "label": "36 siswa"
+                  }
+                ],
+                "kunci": "30-siswa",
+                "petunjuk": "Bagi 180 siswa menjadi 6 kelompok sama banyak.",
+                "alasan": "1/6 × 180 = 30 siswa."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "cerita": "Dini mendapat pesanan 100 porsi nasi kotak. Ia sudah menyelesaikan 3/4 bagian.",
+                "tanya": "Berapa porsi yang sudah selesai?",
+                "pilihan": [
+                  {
+                    "id": "75-porsi",
+                    "label": "75 porsi"
+                  },
+                  {
+                    "id": "25-porsi",
+                    "label": "25 porsi"
+                  },
+                  {
+                    "id": "34-porsi",
+                    "label": "34 porsi"
+                  }
+                ],
+                "kunci": "75-porsi",
+                "petunjuk": "Bagi 100 menjadi 4 bagian, lalu ambil 3 bagian.",
+                "alasan": "3/4 × 100 = 300/4 = 75 porsi."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Soal cerita dua langkah",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "cerita": "Fina membuat 75 kue pastel. Sebanyak 2/15 bagian sudah dimakan keluarganya.",
+                "tanya": "Berapa kue pastel yang belum dimakan?",
+                "pilihan": [
+                  {
+                    "id": "10-buah",
+                    "label": "10 buah"
+                  },
+                  {
+                    "id": "73-buah",
+                    "label": "73 buah"
+                  },
+                  {
+                    "id": "65-buah",
+                    "label": "65 buah"
+                  }
+                ],
+                "kunci": "65-buah",
+                "petunjuk": "Hitung dulu yang sudah dimakan: 2/15 × 75.",
+                "alasan": "Yang dimakan 10 buah. Sisanya 75 − 10 = 65 buah."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "cerita": "Ada 180 siswa kelas 6. Sebanyak 1/6 memilih musik. Dari siswa musik, 2/3 juga memilih melukis.",
+                "tanya": "Berapa siswa yang ikut ekstrakurikuler melukis?",
+                "pilihan": [
+                  {
+                    "id": "30-siswa",
+                    "label": "30 siswa"
+                  },
+                  {
+                    "id": "20-siswa",
+                    "label": "20 siswa"
+                  },
+                  {
+                    "id": "120-siswa",
+                    "label": "120 siswa"
+                  }
+                ],
+                "kunci": "20-siswa",
+                "petunjuk": "Hitung dulu siswa musik: 1/6 × 180.",
+                "alasan": "Siswa musik 30. Lalu 2/3 × 30 = 20 siswa."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "cerita": "Jarak rumah Rani ke rumah kakek 20 km. Rani sudah menempuh 1/4 jarak itu.",
+                "tanya": "Berapa km lagi yang harus ditempuh Rani?",
+                "pilihan": [
+                  {
+                    "id": "15-km",
+                    "label": "15 km"
+                  },
+                  {
+                    "id": "5-km",
+                    "label": "5 km"
+                  },
+                  {
+                    "id": "16-km",
+                    "label": "16 km"
+                  }
+                ],
+                "kunci": "15-km",
+                "petunjuk": "Hitung dulu jarak yang sudah ditempuh: 1/4 × 20.",
+                "alasan": "Sudah ditempuh 1/4 × 20 = 5 km. Sisanya 20 − 5 = 15 km."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Urutan perkalian ditukar",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "8 × 3/4 = 6. Berapa 3/4 × 8?",
+                "pilihan": [
+                  {
+                    "id": "24",
+                    "label": "24"
+                  },
+                  {
+                    "id": "3-per-32",
+                    "label": "3/32"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Apakah urutan perkalian mengubah hasilnya?",
+                "alasan": "3/4 × 8 = 24/4 = 6. Hasilnya sama karena urutan perkalian boleh ditukar."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "2 × 3/5 = 6/5. Berapa 3/5 × 2?",
+                "pilihan": [
+                  {
+                    "id": "6-per-10",
+                    "label": "6/10"
+                  },
+                  {
+                    "id": "6-per-5",
+                    "label": "6/5"
+                  },
+                  {
+                    "id": "3-per-10",
+                    "label": "3/10"
+                  }
+                ],
+                "kunci": "6-per-5",
+                "petunjuk": "Ingat 8 × 3/4 sama dengan 3/4 × 8.",
+                "alasan": "3/5 × 2 = 6/5. Urutan perkalian boleh ditukar."
+              },
+              {
+                "id": "p1-d3",
+                "jenis": "pilihan",
+                "tanya": "Rani butuh 1/4 kg tepung untuk 1 adonan. Berapa kg untuk 20 adonan?",
+                "pilihan": [
+                  {
+                    "id": "5-kg",
+                    "label": "5 kg"
+                  },
+                  {
+                    "id": "4-kg",
+                    "label": "4 kg"
+                  },
+                  {
+                    "id": "20-per-80-kg",
+                    "label": "20/80 kg"
+                  }
+                ],
+                "kunci": "5-kg",
+                "petunjuk": "Kalikan 20 dengan 1/4.",
+                "alasan": "20 × 1/4 = 20/4 = 5 kg. Sama dengan 1/4 × 20."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: pembagian pecahan dengan bilangan asli dan bilangan asli dengan pecahan (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pecahan dibagi bilangan asli",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "cerita": "Botol Agam berisi 1/2 liter air. Air dituang rata ke 3 gelas.",
+                "tanya": "Berapa liter air di tiap gelas?",
+                "pilihan": [
+                  {
+                    "id": "1-per-3-liter",
+                    "label": "1/3 liter"
+                  },
+                  {
+                    "id": "3-per-2-liter",
+                    "label": "3/2 liter"
+                  },
+                  {
+                    "id": "1-per-6-liter",
+                    "label": "1/6 liter"
+                  }
+                ],
+                "kunci": "1-per-6-liter",
+                "petunjuk": "Setengah liter dibagi tiga. Lihat nilainya dari 1 liter utuh.",
+                "alasan": "1/2 ÷ 3 = 1/2 × 1/3 = 1/6 liter."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "cerita": "Botol Agam berisi 1/3 liter air. Air dituang rata ke 3 gelas.",
+                "tanya": "Berapa liter air di tiap gelas?",
+                "pilihan": [
+                  {
+                    "id": "1-per-3-liter",
+                    "label": "1/3 liter"
+                  },
+                  {
+                    "id": "1-per-9-liter",
+                    "label": "1/9 liter"
+                  },
+                  {
+                    "id": "1-liter",
+                    "label": "1 liter"
+                  }
+                ],
+                "kunci": "1-per-9-liter",
+                "petunjuk": "Sepertiga liter dibagi tiga. Lihat nilainya dari 1 liter utuh.",
+                "alasan": "1/3 ÷ 3 = 1/3 × 1/3 = 1/9 liter."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "4/3 ÷ 2 = ...",
+                "pilihan": [
+                  {
+                    "id": "2-per-3",
+                    "label": "2/3"
+                  },
+                  {
+                    "id": "4-per-6",
+                    "label": "4/6"
+                  },
+                  {
+                    "id": "8-per-3",
+                    "label": "8/3"
+                  }
+                ],
+                "kunci": "2-per-3",
+                "petunjuk": "4/3 dibagi menjadi 2 bagian sama besar.",
+                "alasan": "4/3 ÷ 2 = 4/3 × 1/2 = 4/6 = 2/3."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "cerita": "Rania punya 5/8 bagian kue. Kue itu dibagi rata ke 4 kotak.",
+                "tanya": "Berapa bagian kue di tiap kotak?",
+                "pilihan": [
+                  {
+                    "id": "5-per-32",
+                    "label": "5/32"
+                  },
+                  {
+                    "id": "20-per-8",
+                    "label": "20/8"
+                  },
+                  {
+                    "id": "5-per-8",
+                    "label": "5/8"
+                  }
+                ],
+                "kunci": "5-per-32",
+                "petunjuk": "Bagi 5/8 menjadi 4 bagian sama besar.",
+                "alasan": "5/8 ÷ 4 = 5/8 × 1/4 = 5/32."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Cerita pecahan dibagi bilangan asli",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "cerita": "Pak Rudi membagi 1/2 bagian tanahnya kepada 3 anaknya secara adil.",
+                "tanya": "Berapa bagian tanah yang diperoleh tiap anak?",
+                "pilihan": [
+                  {
+                    "id": "1-per-3-bagian",
+                    "label": "1/3 bagian"
+                  },
+                  {
+                    "id": "3-per-2-bagian",
+                    "label": "3/2 bagian"
+                  },
+                  {
+                    "id": "1-per-6-bagian",
+                    "label": "1/6 bagian"
+                  }
+                ],
+                "kunci": "1-per-6-bagian",
+                "petunjuk": "Gambar setengah tanah, lalu bagi menjadi 3.",
+                "alasan": "1/2 ÷ 3 = 1/2 × 1/3 = 1/6 bagian."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "cerita": "Alma punya 1/3 m pita merah. Pita dipotong menjadi 2 bagian sama panjang.",
+                "tanya": "Berapa meter panjang tiap pita?",
+                "pilihan": [
+                  {
+                    "id": "2-per-3-m",
+                    "label": "2/3 m"
+                  },
+                  {
+                    "id": "1-per-6-m",
+                    "label": "1/6 m"
+                  },
+                  {
+                    "id": "1-per-5-m",
+                    "label": "1/5 m"
+                  }
+                ],
+                "kunci": "1-per-6-m",
+                "petunjuk": "Sepertiga meter dibagi 2 sama panjang.",
+                "alasan": "1/3 ÷ 2 = 1/3 × 1/2 = 1/6 m."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "cerita": "Marni punya 1/5 m pita merah. Pita dipotong menjadi 4 bagian sama panjang.",
+                "tanya": "Berapa meter panjang tiap pita?",
+                "pilihan": [
+                  {
+                    "id": "1-per-20-m",
+                    "label": "1/20 m"
+                  },
+                  {
+                    "id": "4-per-5-m",
+                    "label": "4/5 m"
+                  },
+                  {
+                    "id": "1-per-9-m",
+                    "label": "1/9 m"
+                  }
+                ],
+                "kunci": "1-per-20-m",
+                "petunjuk": "Seperlima meter dibagi 4 sama panjang.",
+                "alasan": "1/5 ÷ 4 = 1/5 × 1/4 = 1/20 m."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Bilangan asli dibagi pecahan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "cerita": "Agam punya 3 liter jus jeruk. Jus dituang ke gelas yang memuat 1/4 liter.",
+                "tanya": "Berapa gelas 1/4 liter yang terisi?",
+                "pilihan": [
+                  {
+                    "id": "7-gelas",
+                    "label": "7 gelas"
+                  },
+                  {
+                    "id": "3-per-4-gelas",
+                    "label": "3/4 gelas"
+                  },
+                  {
+                    "id": "12-gelas",
+                    "label": "12 gelas"
+                  }
+                ],
+                "kunci": "12-gelas",
+                "petunjuk": "Ada berapa gelas 1/4 liter dalam 1 liter?",
+                "alasan": "Dalam 1 liter ada 4 gelas. Jadi 3 ÷ 1/4 = 3 × 4 = 12 gelas."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "cerita": "Agam punya 3 liter jus jambu. Jus dituang ke gelas yang memuat 1/2 liter.",
+                "tanya": "Berapa gelas 1/2 liter yang terisi?",
+                "pilihan": [
+                  {
+                    "id": "3-per-2-gelas",
+                    "label": "3/2 gelas"
+                  },
+                  {
+                    "id": "6-gelas",
+                    "label": "6 gelas"
+                  },
+                  {
+                    "id": "5-gelas",
+                    "label": "5 gelas"
+                  }
+                ],
+                "kunci": "6-gelas",
+                "petunjuk": "Ada berapa gelas 1/2 liter dalam 1 liter?",
+                "alasan": "Dalam 1 liter ada 2 gelas. Jadi 3 ÷ 1/2 = 3 × 2 = 6 gelas."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "cerita": "Agam punya 3 liter air mineral. Air dituang ke gelas yang memuat 1/5 liter.",
+                "tanya": "Berapa gelas 1/5 liter yang terisi?",
+                "pilihan": [
+                  {
+                    "id": "15-gelas",
+                    "label": "15 gelas"
+                  },
+                  {
+                    "id": "8-gelas",
+                    "label": "8 gelas"
+                  },
+                  {
+                    "id": "3-per-5-gelas",
+                    "label": "3/5 gelas"
+                  }
+                ],
+                "kunci": "15-gelas",
+                "petunjuk": "Ada berapa gelas 1/5 liter dalam 1 liter?",
+                "alasan": "Dalam 1 liter ada 5 gelas. Jadi 3 ÷ 1/5 = 3 × 5 = 15 gelas."
+              },
+              {
+                "id": "p2-c4",
+                "jenis": "pilihan",
+                "cerita": "Rina punya 6 kg gula pasir. Satu adonan kue bolu butuh 3/4 kg gula.",
+                "tanya": "Berapa kue bolu yang dibuat Rina?",
+                "pilihan": [
+                  {
+                    "id": "4-1-per-2-kue",
+                    "label": "4 1/2 kue"
+                  },
+                  {
+                    "id": "24-kue",
+                    "label": "24 kue"
+                  },
+                  {
+                    "id": "8-kue",
+                    "label": "8 kue"
+                  }
+                ],
+                "kunci": "8-kue",
+                "petunjuk": "Bagi 6 dengan 3/4. Kalikan dengan kebalikannya.",
+                "alasan": "6 ÷ 3/4 = 6 × 4/3 = 24/3 = 8 kue bolu."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Pembagian dengan sisa setengah",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "cerita": "Agam punya 3 liter air. Air dituang ke gelas yang memuat 2/5 liter.",
+                "tanya": "Berapa gelas 2/5 liter yang terisi?",
+                "pilihan": [
+                  {
+                    "id": "7-1-per-5-gelas",
+                    "label": "7 1/5 gelas"
+                  },
+                  {
+                    "id": "7-1-per-2-gelas",
+                    "label": "7 1/2 gelas"
+                  },
+                  {
+                    "id": "6-per-5-gelas",
+                    "label": "6/5 gelas"
+                  }
+                ],
+                "kunci": "7-1-per-2-gelas",
+                "petunjuk": "Dalam 1 liter ada 2 1/2 gelas 2/5 liter.",
+                "alasan": "3 ÷ 2/5 = 3 × 5/2 = 15/2 = 7 1/2 gelas. Sisa 1/5 liter adalah setengah gelas."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "cerita": "Astri punya 5 batang cokelat. Tiap teman diberi 2/3 batang.",
+                "tanya": "Berapa teman Astri yang mendapat cokelat?",
+                "pilihan": [
+                  {
+                    "id": "7-orang",
+                    "label": "7 orang"
+                  },
+                  {
+                    "id": "8-orang",
+                    "label": "8 orang"
+                  },
+                  {
+                    "id": "3-orang",
+                    "label": "3 orang"
+                  }
+                ],
+                "kunci": "7-orang",
+                "petunjuk": "Hitung 5 ÷ 2/3. Teman hanya mendapat bagian utuh 2/3.",
+                "alasan": "5 ÷ 2/3 = 5 × 3/2 = 15/2 = 7 1/2. Jadi 7 teman mendapat cokelat."
+              },
+              {
+                "id": "p2-d3",
+                "jenis": "pilihan",
+                "cerita": "Keluarga Dias memakai 2/3 kg beras sehari. Dias membeli 50 kg beras.",
+                "tanya": "Berapa hari beras itu habis?",
+                "pilihan": [
+                  {
+                    "id": "33-hari",
+                    "label": "33 hari"
+                  },
+                  {
+                    "id": "100-hari",
+                    "label": "100 hari"
+                  },
+                  {
+                    "id": "75-hari",
+                    "label": "75 hari"
+                  }
+                ],
+                "kunci": "75-hari",
+                "petunjuk": "Hitung 50 ÷ 2/3. Kalikan dengan kebalikannya.",
+                "alasan": "50 ÷ 2/3 = 50 × 3/2 = 150/2 = 75 hari."
+              },
+              {
+                "id": "p2-d4",
+                "jenis": "pilihan",
+                "cerita": "Marni punya 4 m pita. Pita dipotong sama panjang, tiap potong 1/5 m.",
+                "tanya": "Berapa potong pita Marni?",
+                "pilihan": [
+                  {
+                    "id": "4-per-5-potong",
+                    "label": "4/5 potong"
+                  },
+                  {
+                    "id": "20-potong",
+                    "label": "20 potong"
+                  },
+                  {
+                    "id": "9-potong",
+                    "label": "9 potong"
+                  }
+                ],
+                "kunci": "20-potong",
+                "petunjuk": "Ada berapa potongan 1/5 m dalam 1 m?",
+                "alasan": "Dalam 1 m ada 5 potong. Jadi 4 ÷ 1/5 = 4 × 5 = 20 potong."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C bagian 1: mengubah pecahan menjadi desimal (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pecahan menjadi desimal",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Bentuk desimal dari 1/2 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "0-koma-5",
+                    "label": "0,5"
+                  },
+                  {
+                    "id": "0-koma-2",
+                    "label": "0,2"
+                  },
+                  {
+                    "id": "1-koma-2",
+                    "label": "1,2"
+                  }
+                ],
+                "kunci": "0-koma-5",
+                "petunjuk": "Ubah 1/2 menjadi pecahan berpenyebut 10.",
+                "alasan": "1/2 = 5/10 = 0,5."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Bentuk desimal dari 1/5 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "0-koma-5",
+                    "label": "0,5"
+                  },
+                  {
+                    "id": "0-koma-15",
+                    "label": "0,15"
+                  },
+                  {
+                    "id": "0-koma-2",
+                    "label": "0,2"
+                  }
+                ],
+                "kunci": "0-koma-2",
+                "petunjuk": "Ubah 1/5 menjadi pecahan berpenyebut 10.",
+                "alasan": "1/5 = 2/10 = 0,2."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Bentuk desimal dari 3/4 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "0-koma-75",
+                    "label": "0,75"
+                  },
+                  {
+                    "id": "0-koma-34",
+                    "label": "0,34"
+                  },
+                  {
+                    "id": "0-koma-7",
+                    "label": "0,7"
+                  }
+                ],
+                "kunci": "0-koma-75",
+                "petunjuk": "Ubah 3/4 menjadi pecahan berpenyebut 100. Kalikan pembilang dan penyebut dengan 25.",
+                "alasan": "3/4 = 75/100 = 0,75."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Bentuk desimal dari 1/10 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "0-koma-01",
+                    "label": "0,01"
+                  },
+                  {
+                    "id": "0-koma-1",
+                    "label": "0,1"
+                  },
+                  {
+                    "id": "1-koma-0",
+                    "label": "1,0"
+                  }
+                ],
+                "kunci": "0-koma-1",
+                "petunjuk": "Satu bagian dari sepuluh bagian ada di tempat persepuluhan.",
+                "alasan": "1/10 = 0,1. Angka 1 menempati tempat persepuluhan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Penyebut 10 atau 100",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "1/2 = .../100. Berapa pembilangnya?",
+                "pilihan": [
+                  {
+                    "id": "50",
+                    "label": "50"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  }
+                ],
+                "kunci": "50",
+                "petunjuk": "Kalikan pembilang dan penyebut 1/2 dengan 50.",
+                "alasan": "1/2 = 50/100. Jadi 1/2 = 0,50."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "1/5 = .../100. Berapa pembilangnya?",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "Kalikan pembilang dan penyebut 1/5 dengan 20.",
+                "alasan": "1/5 = 20/100. Jadi 1/5 = 0,20."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "1/10 = .../100. Berapa pembilangnya?",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "100",
+                    "label": "100"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Persegi 100 bagian. Berapa kotak kecil sama dengan satu bagian dari sepuluh?",
+                "alasan": "10 kotak kecil dari 100 sama dengan 1/10. Jadi 1/10 = 10/100."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Pecahan dan desimal sama nilai",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Ibu minta 1/2 kg jeruk. Timbangan menunjukkan 0,50 kg. Apakah sama?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Sama"
+                  },
+                  {
+                    "id": "tidak-sama",
+                    "label": "Tidak sama"
+                  }
+                ],
+                "kunci": "sama",
+                "petunjuk": "Ubah 1/2 menjadi pecahan berpenyebut 100.",
+                "alasan": "1/2 = 50/100 = 0,50. Jadi beratnya sama."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Ibu minta 1/5 kg salak. Timbangan menunjukkan 0,20 kg. Apakah sama?",
+                "pilihan": [
+                  {
+                    "id": "tidak-sama",
+                    "label": "Tidak sama"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Sama"
+                  }
+                ],
+                "kunci": "sama",
+                "petunjuk": "Ubah 1/5 menjadi pecahan berpenyebut 100.",
+                "alasan": "1/5 = 20/100 = 0,20. Jadi beratnya sama."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Ibu minta 1/2 kg salak. Timbangan menunjukkan 0,20 kg. Apakah sama?",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "Sama"
+                  },
+                  {
+                    "id": "tidak-sama",
+                    "label": "Tidak sama"
+                  }
+                ],
+                "kunci": "tidak-sama",
+                "petunjuk": "Ubah 1/2 menjadi desimal dulu.",
+                "alasan": "1/2 = 0,50, bukan 0,20. Jadi beratnya tidak sama."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Pecahan campuran menjadi desimal",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Pak Made sudah mengecat 5 4/5 m² dinding. Berapa dalam desimal?",
+                "pilihan": [
+                  {
+                    "id": "5-koma-45-m2",
+                    "label": "5,45 m²"
+                  },
+                  {
+                    "id": "5-koma-8-m2",
+                    "label": "5,8 m²"
+                  },
+                  {
+                    "id": "5-koma-4-m2",
+                    "label": "5,4 m²"
+                  }
+                ],
+                "kunci": "5-koma-8-m2",
+                "petunjuk": "Ubah 4/5 menjadi pecahan berpenyebut 10.",
+                "alasan": "4/5 = 8/10 = 0,8. Jadi 5 4/5 = 5,8 m²."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Bentuk desimal dari 2 1/2 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "2-koma-5",
+                    "label": "2,5"
+                  },
+                  {
+                    "id": "2-koma-12",
+                    "label": "2,12"
+                  },
+                  {
+                    "id": "2-koma-2",
+                    "label": "2,2"
+                  }
+                ],
+                "kunci": "2-koma-5",
+                "petunjuk": "Ubah 1/2 menjadi pecahan berpenyebut 10.",
+                "alasan": "1/2 = 5/10 = 0,5. Jadi 2 1/2 = 2,5."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Bentuk desimal dari 1 3/4 adalah ...",
+                "pilihan": [
+                  {
+                    "id": "1-koma-34",
+                    "label": "1,34"
+                  },
+                  {
+                    "id": "1-koma-7",
+                    "label": "1,7"
+                  },
+                  {
+                    "id": "1-koma-75",
+                    "label": "1,75"
+                  }
+                ],
+                "kunci": "1-koma-75",
+                "petunjuk": "Ubah 3/4 menjadi pecahan berpenyebut 100.",
+                "alasan": "3/4 = 75/100 = 0,75. Jadi 1 3/4 = 1,75."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C bagian 2: membandingkan dan mengurutkan bilangan desimal (TP 3).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Membandingkan dua desimal",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "2,49 ... 2,9",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Satuannya sama. Bandingkan angka persepuluhan.",
+                "alasan": "Persepuluhan 2,49 adalah 4. Persepuluhan 2,9 adalah 9. Jadi 2,49 < 2,9."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Lompatan Arman 3,7 m dan Bayu 3,6 m. 3,7 ... 3,6",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "lebih-dari",
+                "petunjuk": "Satuannya sama. Bandingkan angka persepuluhan.",
+                "alasan": "Persepuluhan 7 lebih dari 6. Jadi 3,7 > 3,6."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "0,5 ... 0,50",
+                "pilihan": [
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "sama-dengan",
+                "petunjuk": "Ubah keduanya menjadi pecahan.",
+                "alasan": "0,5 = 5/10 dan 0,50 = 50/100. Luas arsirannya sama, jadi 0,5 = 0,50."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Jarak rumah Budi 10,9 km dan Musa 11,3 km. 10,9 ... 11,3",
+                "pilihan": [
+                  {
+                    "id": "lebih-dari",
+                    "label": ">"
+                  },
+                  {
+                    "id": "kurang-dari",
+                    "label": "<"
+                  },
+                  {
+                    "id": "sama-dengan",
+                    "label": "="
+                  }
+                ],
+                "kunci": "kurang-dari",
+                "petunjuk": "Puluhannya sama. Bandingkan satuannya.",
+                "alasan": "Satuan 10,9 adalah 0 dan satuan 11,3 adalah 1. Jadi 10,9 < 11,3."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Mencari yang terbesar atau terkecil",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "cerita": "Arman melompat 3,7 m, Didi 2,9 m, dan Bayu 3,6 m.",
+                "tanya": "Siapa yang melompat paling jauh?",
+                "pilihan": [
+                  {
+                    "id": "arman",
+                    "label": "Arman"
+                  },
+                  {
+                    "id": "didi",
+                    "label": "Didi"
+                  },
+                  {
+                    "id": "bayu",
+                    "label": "Bayu"
+                  }
+                ],
+                "kunci": "arman",
+                "petunjuk": "Bandingkan satuan, lalu persepuluhan.",
+                "alasan": "3,7 m paling besar. Jadi Arman melompat paling jauh."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "cerita": "Arman melompat 3,7 m, Didi 2,9 m, dan Bayu 3,6 m.",
+                "tanya": "Siapa yang melompat paling dekat?",
+                "pilihan": [
+                  {
+                    "id": "arman",
+                    "label": "Arman"
+                  },
+                  {
+                    "id": "bayu",
+                    "label": "Bayu"
+                  },
+                  {
+                    "id": "didi",
+                    "label": "Didi"
+                  }
+                ],
+                "kunci": "didi",
+                "petunjuk": "Cari bilangan dengan satuan paling kecil.",
+                "alasan": "2,9 m paling kecil karena satuannya 2. Jadi Didi paling dekat."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "cerita": "Ini suhu tertinggi tahun 2015 di empat provinsi.",
+                "tanya": "Provinsi mana yang suhunya paling tinggi?",
+                "gambar": "Tabel suhu: Sumatra Selatan 37,2 °C; Sulawesi Tengah 38,5 °C; Kalimantan Utara 36,8 °C; Nusa Tenggara Timur 36,6 °C.",
+                "pilihan": [
+                  {
+                    "id": "sumatra-selatan",
+                    "label": "Sumatra Selatan"
+                  },
+                  {
+                    "id": "kalimantan-utara",
+                    "label": "Kalimantan Utara"
+                  },
+                  {
+                    "id": "nusa-tenggara-timur",
+                    "label": "Nusa Tenggara Timur"
+                  },
+                  {
+                    "id": "sulawesi-tengah",
+                    "label": "Sulawesi Tengah"
+                  }
+                ],
+                "kunci": "sulawesi-tengah",
+                "petunjuk": "Bandingkan puluhan dan satuan dulu, lalu persepuluhan.",
+                "alasan": "38,5 paling besar. Jadi Sulawesi Tengah paling panas."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "cerita": "Jarak rumah ke sekolah: Anita 1,9 km, Alma 2,3 km, Andi 1,5 km, Rini 2,6 km.",
+                "tanya": "Siapa yang rumahnya paling dekat ke sekolah?",
+                "pilihan": [
+                  {
+                    "id": "anita",
+                    "label": "Anita"
+                  },
+                  {
+                    "id": "andi",
+                    "label": "Andi"
+                  },
+                  {
+                    "id": "alma",
+                    "label": "Alma"
+                  },
+                  {
+                    "id": "rini",
+                    "label": "Rini"
+                  }
+                ],
+                "kunci": "andi",
+                "petunjuk": "Bandingkan satuan dulu, lalu persepuluhan.",
+                "alasan": "Satuan 1,5 dan 1,9 sama-sama 1. Persepuluhan 5 lebih kecil, jadi Andi paling dekat."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Mengurutkan bilangan desimal",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan jarak dari yang terdekat.",
+                "butir": [
+                  "0,9 km",
+                  "1,9 km",
+                  "2,3 km",
+                  "2,6 km",
+                  "3,6 km"
+                ],
+                "petunjuk": "Tulis di tabel nilai tempat. Lihat satuan dulu.",
+                "alasan": "Satuannya 0, 1, 2, 2, 3. Untuk 2,3 dan 2,6 lihat persepuluhan: 3 lebih kecil dari 6."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan suhu dari yang tertinggi.",
+                "butir": [
+                  "38,5 °C",
+                  "37,2 °C",
+                  "36,8 °C",
+                  "36,6 °C",
+                  "33,3 °C"
+                ],
+                "petunjuk": "Bandingkan puluhan dan satuan dulu.",
+                "alasan": "38 lebih dari 37, lalu 36. Untuk 36,8 dan 36,6 lihat persepuluhan. 33,3 paling rendah."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan jarak rumah dari yang terdekat.",
+                "butir": [
+                  "1,5 km",
+                  "1,9 km",
+                  "2,8 km",
+                  "3,1 km",
+                  "4,7 km",
+                  "11,3 km"
+                ],
+                "petunjuk": "Lihat puluhan dan satuan dulu, lalu persepuluhan.",
+                "alasan": "11,3 punya puluhan, jadi paling jauh. Yang lain diurutkan dari satuannya: 1, 1, 2, 3, 4."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Bilangan asli kali pecahan: kalikan dengan pembilangnya, penyebutnya tetap.",
+    "Pecahan kali bilangan asli berarti mencari bagian dari sekumpulan benda.",
+    "Pecahan dibagi bilangan asli membuat bagiannya makin kecil, misalnya 1/2 ÷ 3 = 1/6.",
+    "Bilangan asli dibagi pecahan sama dengan dikali kebalikan pecahannya.",
+    "Pecahan bisa diubah menjadi desimal lewat penyebut 10 atau 100; desimal dibandingkan per nilai tempat dari kiri."
+  ],
+  "ideGame": "Kebun Agam: anak membagi air penampungan ke ember dan gelas berukuran pecahan untuk menyiram petak kebun, lalu membaca angka desimal di timbangan buah (dari Pembuka Bab dan Eksplorasi 1.1-1.5)."
+}

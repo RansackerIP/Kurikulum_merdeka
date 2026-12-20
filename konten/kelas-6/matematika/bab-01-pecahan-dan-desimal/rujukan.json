@@ -1,0 +1,941 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-6-1",
+  "fase": "C",
+  "elemen": [
+    "Bilangan"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-5-3",
+    "mtk-4-2"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-900-4",
+      "file": "sumber/kelas-6/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas VI",
+      "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+      "tahun": 2022,
+      "isbn": "978-602-427-917-2",
+      "file": "sumber/kelas-6/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Di akhir kelas VI, peserta didik dapat melakukan operasi perkalian dan pembagian pecahan dengan bilangan asli. Mereka dapat mengubah pecahan menjadi desimal, serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma).",
+      "elemen": "Bilangan",
+      "halaman": {
+        "bukuGuru": [
+          "5"
+        ]
+      }
+    },
+    {
+      "teks": "Di akhir fase C, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 1.000.000. Mereka dapat membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, melakukan komposisi dan dekomposisi bilangan tersebut. Mereka juga dapat menyelesaikan masalah yang berkaitan dengan uang. Peserta didik dapat membandingkan dan mengurutkan berbagai pecahan termasuk pecahan campuran, melakukan operasi penjumlahan dan pengurangan pecahan, serta melakukan operasi perkalian dan pembagian pecahan dengan bilangan asli. Mereka dapat mengubah pecahan menjadi desimal, serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma).",
+      "elemen": "Bilangan",
+      "halaman": {
+        "bukuGuru": [
+          "4"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "memahami perkalian pecahan dengan bilangan asli dan menghitung hasil perkalian tersebut",
+      "halaman": {
+        "bukuGuru": [
+          "20",
+          "6"
+        ],
+        "bukuSiswa": [
+          "4"
+        ]
+      }
+    },
+    {
+      "teks": "memahami pembagian pecahan dengan bilangan asli, dan menghitung hasil pembagian tersebut",
+      "halaman": {
+        "bukuGuru": [
+          "20",
+          "6"
+        ],
+        "bukuSiswa": [
+          "4"
+        ]
+      }
+    },
+    {
+      "teks": "mengubah pecahan menjadi desimal, serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma)",
+      "halaman": {
+        "bukuGuru": [
+          "20",
+          "6"
+        ],
+        "bukuSiswa": [
+          "4"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Perkalian Pecahan",
+      "pembagian": "buku",
+      "materiId": [
+        "kali-asli-pecahan",
+        "kali-pecahan-asli"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "25-32"
+        ],
+        "bukuSiswa": [
+          "7-16"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Pembagian Pecahan",
+      "pembagian": "buku",
+      "materiId": [
+        "bagi-pecahan-asli",
+        "bagi-asli-pecahan"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "32-43"
+        ],
+        "bukuSiswa": [
+          "16-29"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Bilangan Desimal",
+      "pembagian": "buku",
+      "materiId": [
+        "pecahan-ke-desimal",
+        "nilai-tempat-desimal",
+        "mengurutkan-desimal"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "43-53"
+        ],
+        "bukuSiswa": [
+          "29-42"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "27-28"
+        ],
+        "bukuSiswa": [
+          "7-12"
+        ]
+      },
+      "catatan": "Eksplorasi 1.1 bagian b; pilihan 6/10 dari Miskonsepsi BG hlm. 28."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30",
+          "31"
+        ],
+        "bukuSiswa": [
+          "15"
+        ]
+      },
+      "catatan": "Latihan 1.1 no. 1."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "29"
+        ]
+      },
+      "catatan": "Contoh pada jawaban Ayo Berpikir Kritis BG."
+    },
+    {
+      "varianId": "p1-a4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "22"
+        ]
+      },
+      "catatan": "Contoh pada Konsep Matematika BG."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "29"
+        ],
+        "bukuSiswa": [
+          "13-14"
+        ]
+      },
+      "catatan": "Eksplorasi 1.2."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ],
+        "bukuSiswa": [
+          "15"
+        ]
+      },
+      "catatan": "Latihan 1.1 no. 2a."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ],
+        "bukuSiswa": [
+          "15-16"
+        ]
+      },
+      "catatan": "Latihan 1.1 no. 3a."
+    },
+    {
+      "varianId": "p1-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "42"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ],
+        "bukuSiswa": [
+          "15"
+        ]
+      },
+      "catatan": "Latihan 1.1 no. 2b."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ],
+        "bukuSiswa": [
+          "15-16"
+        ]
+      },
+      "catatan": "Latihan 1.1 no. 3b."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ],
+        "bukuSiswa": [
+          "16"
+        ]
+      },
+      "catatan": "Alternatif soal cerita Latihan 1.1 no. 4a di BG; diubah menjadi soal pilihan."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30"
+        ],
+        "bukuSiswa": [
+          "15"
+        ]
+      },
+      "catatan": "Ayo Berkomunikasi."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "30"
+        ],
+        "bukuSiswa": [
+          "15"
+        ]
+      },
+      "catatan": "Diadaptasi dari Ayo Berkomunikasi dengan bilangan Eksplorasi 1.1."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "31"
+        ],
+        "bukuSiswa": [
+          "16"
+        ]
+      },
+      "catatan": "Alternatif soal cerita Latihan 1.1 no. 4b di BG."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "35"
+        ],
+        "bukuSiswa": [
+          "16",
+          "19"
+        ]
+      },
+      "catatan": "Permasalahan dan Eksplorasi 1.3 bagian b; pilihan 1/3 dari Miskonsepsi BG hlm. 36."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "35"
+        ],
+        "bukuSiswa": [
+          "17",
+          "19"
+        ]
+      },
+      "catatan": "Eksplorasi 1.3 bagian c."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "36"
+        ],
+        "bukuSiswa": [
+          "21"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kritis (cara Rini)."
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "42"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 4; kalimat soal BS kurang jelas, dirumuskan ulang sesuai kunci BG (5/8 ÷ 4 = 5/32)."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "40",
+          "41"
+        ],
+        "bukuSiswa": [
+          "28"
+        ]
+      },
+      "catatan": "Latihan 1.2 no. 1. Teks BS \"24 bagian\" adalah 1/2 bagian (pecahan rusak di PDF; kunci BG 1/6)."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "36"
+        ],
+        "bukuSiswa": [
+          "21"
+        ]
+      },
+      "catatan": "Alternatif jawaban Ayo Berpikir Kreatif BG."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "42"
+        ],
+        "bukuSiswa": [
+          "28"
+        ]
+      },
+      "catatan": "Alternatif jawaban Latihan 1.2 no. 4a di BG."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "37-38"
+        ],
+        "bukuSiswa": [
+          "21",
+          "23",
+          "25"
+        ]
+      },
+      "catatan": "Permasalahan dan Eksplorasi 1.4 bagian a."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "38"
+        ],
+        "bukuSiswa": [
+          "22",
+          "23"
+        ]
+      },
+      "catatan": "Permasalahan dan Eksplorasi 1.4 bagian b."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "38"
+        ],
+        "bukuSiswa": [
+          "22",
+          "24"
+        ]
+      },
+      "catatan": "Permasalahan dan Eksplorasi 1.4 bagian c."
+    },
+    {
+      "varianId": "p2-c4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "41"
+        ],
+        "bukuSiswa": [
+          "28"
+        ]
+      },
+      "catatan": "Latihan 1.2 no. 2."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "39"
+        ],
+        "bukuSiswa": [
+          "22",
+          "24",
+          "26"
+        ]
+      },
+      "catatan": "Eksplorasi 1.4 bagian e; pilihan 7 1/5 dari Miskonsepsi BG hlm. 39."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "42"
+        ],
+        "bukuSiswa": [
+          "28"
+        ]
+      },
+      "catatan": "Latihan 1.2 no. 3a."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "42"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3."
+    },
+    {
+      "varianId": "p2-d4",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "42"
+        ],
+        "bukuSiswa": [
+          "28"
+        ]
+      },
+      "catatan": "Alternatif jawaban Latihan 1.2 no. 4b di BG."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "46"
+        ],
+        "bukuSiswa": [
+          "31"
+        ]
+      },
+      "catatan": "Eksplorasi 1.5 bagian a."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "47"
+        ],
+        "bukuSiswa": [
+          "32"
+        ]
+      },
+      "catatan": "Eksplorasi 1.5 bagian b."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "40"
+        ]
+      },
+      "catatan": "Latihan 1.3 no. 1b."
+    },
+    {
+      "varianId": "p3-a4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "33-34"
+        ]
+      },
+      "catatan": "Pembahasan Subbab C.1."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "46"
+        ],
+        "bukuSiswa": [
+          "31"
+        ]
+      },
+      "catatan": "Eksplorasi 1.5 bagian a (persegi 100 bagian)."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "47"
+        ],
+        "bukuSiswa": [
+          "32"
+        ]
+      },
+      "catatan": "Eksplorasi 1.5 bagian b (persegi 100 bagian)."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "34"
+        ]
+      },
+      "catatan": "Pembahasan Subbab C.1."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "47"
+        ],
+        "bukuSiswa": [
+          "30",
+          "32"
+        ]
+      },
+      "catatan": "Permasalahan Subbab C.1 dan Eksplorasi 1.5 bagian a."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "48"
+        ],
+        "bukuSiswa": [
+          "30",
+          "33"
+        ]
+      },
+      "catatan": "Permasalahan Subbab C.1 dan Eksplorasi 1.5 bagian b."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "45"
+        ],
+        "bukuSiswa": [
+          "30"
+        ]
+      },
+      "catatan": "Diubah dari Permasalahan Subbab C.1 supaya ada pasangan yang tidak sama."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "43"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 5."
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "53"
+        ],
+        "bukuSiswa": [
+          "43"
+        ]
+      },
+      "catatan": "Dibuat setara Uji Kompetensi no. 5."
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "51",
+          "53"
+        ],
+        "bukuSiswa": [
+          "40",
+          "43"
+        ]
+      },
+      "catatan": "Dibuat setara Uji Kompetensi no. 5 dengan pecahan Latihan 1.3 no. 1."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "39"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kritis Subbab C.2."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      },
+      "catatan": "Latihan 1.3 no. 3, dibuat menjadi soal tanda."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "47"
+        ],
+        "bukuSiswa": [
+          "31",
+          "34"
+        ]
+      },
+      "catatan": "Eksplorasi 1.5 dan Ayo Bernalar."
+    },
+    {
+      "varianId": "p4-a4",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "49-50"
+        ],
+        "bukuSiswa": [
+          "35-36"
+        ]
+      },
+      "catatan": "Data Eksplorasi 1.6, dibuat menjadi soal tanda."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      },
+      "catatan": "Latihan 1.3 no. 3."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "52"
+        ],
+        "bukuSiswa": [
+          "41"
+        ]
+      },
+      "catatan": "Latihan 1.3 no. 3."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "40"
+        ]
+      },
+      "catatan": "Latihan 1.3 no. 2 (empat dari lima provinsi)."
+    },
+    {
+      "varianId": "p4-b4",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "50"
+        ],
+        "bukuSiswa": [
+          "35-36"
+        ]
+      },
+      "catatan": "Permasalahan Subbab C.2 dan Eksplorasi 1.6 (empat dari sepuluh siswa)."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "39-40"
+        ]
+      },
+      "catatan": "Contoh pada Pembahasan Subbab C.2."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "40"
+        ]
+      },
+      "catatan": "Latihan 1.3 no. 2 (suhu lima provinsi)."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "50"
+        ],
+        "bukuSiswa": [
+          "35-37"
+        ]
+      },
+      "catatan": "Eksplorasi 1.6 (enam dari sepuluh jarak: Andi, Anita, Fatim, Dias, Fadilah, Musa)."
+    }
+  ],
+  "alatBantu": [
+    "alat-batang-pecahan",
+    "alat-botol-gelas-takar",
+    "alat-petak-seratus",
+    "alat-tabel-nilai-tempat"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 7 bagian)",
+      "keterangan": "Subbab A-C dari buku. A dibagi 2 dan B dibagi 2 sesuai sub-subbab buku; C dibagi 3 (pecahan ke desimal, membandingkan, mengurutkan). Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Eksplorasi 1.1-1.6 dan Pembuka Bab."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal isian dan uraian buku dijadikan soal pilihan atau urutkan."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Disusun penyusun dari Diferensiasi BG (percobaan botol dan gelas) dan kegiatan buku."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci",
+      "keterangan": "Ditulis penyusun dari isi bab, Kata Kunci BS hlm. 5, dan kotak simpulan Pembahasan BS."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "Diambil dari bagian Miskonsepsi BG hlm. 28, 36, 39 dan Ayo Berpikir Kritis BS hlm. 12, 39; dirumuskan ulang penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Halaman Buku Siswa memakai nomor cetak di kaki halaman (Bab 1 mulai hlm. 1). Daftar Isi BS memakai nomor lain (Bab 1 tertulis hlm. 15), jadi tidak dipakai. Halaman PDF: Buku Guru = hlm. cetak + 6, Buku Siswa = hlm. cetak + 14.",
+    "Prasyarat mtk-5-3 dan mtk-4-2 disimpulkan penyusun dari Ayo Mengingat Kembali BS hlm. 5-6, 12, dan 29.",
+    "Elemen Bilangan dari CP Kelas VI BG hlm. 5 (perkalian, pembagian pecahan, desimal).",
+    "Pembahasan BS hlm. 11 menulis \"Jika digunakan 2 ember besar\" padahal yang dibahas 2 ember kecil (3/5 m²). App memakai ember kecil.",
+    "Pembahasan BS hlm. 19 menyebut \"Eksplorasi 1.4 bagian (b) dan (c)\" untuk soal air 1/2 dan 1/3 liter; yang dimaksud Eksplorasi 1.3.",
+    "Latihan 1.2 no. 1 BS: pecahan bagian tanah Pak Rudi tidak terbaca di teks PDF; kunci BG (1/2 dibagi 3 = 1/6) dipakai.",
+    "Latihan 1.2 no. 3b (sisa cokelat Astri): BG menulis \"sisa 1/2 bagian cokelat\"; sisa sebenarnya 1/3 batang, yaitu setengah dari jatah 2/3 batang. App hanya menanyakan banyak teman (7 orang).",
+    "Uji Kompetensi no. 4 BS menulis \"Rania memiliki 5/8 potong kue ... memenuhi 4 kotak\"; kalimatnya membingungkan. App merumuskan ulang sesuai kunci BG: 5/8 ÷ 4 = 5/32.",
+    "Kunci Uji Kompetensi no. 1 BG: 2/5 × 630 = 252 km. Tidak dipakai di app karena slot sudah cukup; bisa ditambah sebagai varian.",
+    "Latihan 1.3 no. 4 (informasi nilai gizi) tidak dipakai karena label gizi di BS berupa gambar dan satuannya campur (g dan mg); kunci BG mengurutkan natrium 88,6 mg sebagai yang terkecil.",
+    "Pengayaan (perkalian dan pembagian pecahan dengan pecahan, 1/3 = 0,333...) di luar TP dan tidak dibuat soal.",
+    "Ayo Menggunakan Teknologi BS hlm. 39 berisi tautan situs luar; tidak dimasukkan ke app.",
+    "Pecahan ditulis dengan garis miring dan desimal dengan koma di teks anak. Tim app perlu menampilkan pecahan bersusun dan Kak Tata membacanya dengan kata (\"tiga per lima\", \"nol koma lima\")."
+  ]
+}
