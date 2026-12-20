@@ -138,3 +138,4 @@ Status:
 | 1 | bahasa-inggris | 2 | Hi, I am Kimi. Meow. | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-02-hi-i-am-kimi-meow/ |
 | 1 | bahasa-inggris | 3 | My name is Joshua | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-03-my-name-is-joshua/ |
 | 1 | bahasa-inggris | 4 | My number is ten | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-04-my-number-is-ten/ |
+| 1 | bahasa-inggris | 5 | I have four books | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-05-i-have-four-books/ |
