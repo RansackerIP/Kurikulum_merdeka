@@ -1,0 +1,12 @@
+# Pendidikan Agama Islam dan Budi Pekerti Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas IV, Ahmad Faozan dan Jamaluddin, cetakan pertama 2021 (`sumber/kelas-4/pendidikan-agama-islam/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas IV, Ahmad Faozan dan Jamaluddin, cetakan pertama 2021 (`sumber/kelas-4/pendidikan-agama-islam/buku-siswa.pdf`)
+
+Urutan mengikuti buku. Bab 1-5 semester 1, bab 6-10 semester 2 (CP per tahun, Buku Guru hlm. 5-7). Subbab A, B, C, ... mengikuti Buku Siswa. Offset halaman PDF: Buku Guru = halaman cetak + 20, Buku Siswa = halaman cetak + 18.
+Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dicocokkan guru dengan buku. Elemen per bab dipetakan penyusun dari lima elemen PAI (Buku Guru hlm. 3). Kolom halaman = rentang halaman subbab.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Mari Mengaji dan Mengkaji Q.S. Al-Ḥujurāt/49:13 dan Hadis tentang Keragaman | `islam-4-1` | `bab-01-mari-mengaji-dan-mengkaji-qs-al-hujurat-49-13/` | 3-17 / 21-44 | `islam-3-1` | review-guru |
