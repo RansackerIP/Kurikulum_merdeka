@@ -11,6 +11,6 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 | 1 | Alat Musik Ritmis dan Melodis | `musik-5-1` | `bab-01-alat-musik-ritmis-dan-melodis/` | 25-62 | Mengalami | `musik-4-1`, `musik-4-3` | review-guru |
 | 2 | Unsur-Unsur Musik | `musik-5-2` | `bab-02-unsur-unsur-musik/` | 63-98 | Mengalami | `musik-5-1` | review-guru |
 | 3 | Apresiasi Musik | `musik-5-3` | `bab-03-apresiasi-musik/` | 99-138 | Merefleksikan | `musik-5-1`, `musik-5-2` | review-guru |
-| 4 | Bermain Alat Musik Sederhana | `musik-5-4` | – | 139-162 | – | – | mentah |
+| 4 | Bermain Alat Musik Sederhana | `musik-5-4` | `bab-04-bermain-alat-musik-sederhana/` | 139-162 | Berpikir dan bekerja secara artistik | `musik-5-1`, `musik-5-2` | review-guru |
 | 5 | Menyanyikan Lagu | `musik-5-5` | – | 163-200 | – | – | mentah |
 | 6 | Membuat Kreasi Musik Sederhana | `musik-5-6` | – | 201-220 | – | – | mentah |

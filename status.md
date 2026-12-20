@@ -137,3 +137,4 @@ Status:
 | 5 | seni-musik | 1 | Alat Musik Ritmis dan Melodis | review-guru | 2026-12-20 | `konten/kelas-5/seni-musik/bab-01-alat-musik-ritmis-dan-melodis/` |
 | 5 | seni-musik | 2 | Unsur-Unsur Musik | review-guru | 2026-12-20 | `konten/kelas-5/seni-musik/bab-02-unsur-unsur-musik/` |
 | 5 | seni-musik | 3 | Apresiasi Musik | review-guru | 2026-12-20 | `konten/kelas-5/seni-musik/bab-03-apresiasi-musik/` |
+| 5 | seni-musik | 4 | Bermain Alat Musik Sederhana | review-guru | 2026-12-20 | `konten/kelas-5/seni-musik/bab-04-bermain-alat-musik-sederhana/` |
