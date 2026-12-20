@@ -13,7 +13,7 @@ Teks PDF Panduan Guru kehilangan ligatur fi/fl (mis. 'Pro l' = Profil, 're eksi'
 | 1 | Makanan Bergizi untuk Kesehatan Pencernaanmu | `bab-01-makanan-bergizi-untuk-kesehatan-pencernaanmu/` | ipas-3-1, ipas-3-6 | review-guru |
 | 2 | Tarik dan Embuskan | `bab-02-tarik-dan-embuskan/` | ipas-6-1, ipas-3-1 | review-guru |
 | 3 | Jejak Sang Pahlawan | `bab-03-jejak-sang-pahlawan/` | ipas-5-5 | review-guru |
-| 4 | Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa | – | – | mentah |
+| 4 | Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa | `bab-04-kearifan-lokal-warisan-leluhur-untuk-persatuan-bangsa/` | ipas-4-5, ipas-5-5 | review-guru |
 | 5 | Energi untuk Masa Depan | – | – | mentah |
 | 6 | Mengembara di Jagat Raya | – | – | mentah |
 
