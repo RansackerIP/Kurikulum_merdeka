@@ -1,0 +1,14 @@
+# Pendidikan Kepercayaan terhadap Tuhan Yang Maha Esa dan Budi Pekerti Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Pendidikan Kepercayaan Terhadap Tuhan Yang Maha Esa dan Budi Pekerti untuk SD Kelas IV, Warsito dan Feby Lestari Supriyono, 2021, ISBN 978-602-244-397-1 (`sumber/kelas-4/kepercayaan/buku-guru.pdf`)
+Buku Siswa: Pendidikan Kepercayaan Terhadap Tuhan Yang Maha Esa dan Budi Pekerti untuk SD Kelas IV, Feby Lestari Supriyono, 2021, ISBN 978-602-244-395-7 (`sumber/kelas-4/kepercayaan/buku-siswa.pdf`)
+
+Urutan mengikuti buku (9 pelajaran; semester 1: pelajaran 1-5, semester 2: pelajaran 6-9). Subbab = subpelajaran buku (A, B, C, D); bagian Evaluasi tiap pelajaran tidak dijadikan subbab, soalnya dipakai di latihan.
+Kode mapel: `kepercayaan`. Nomor halaman PDF = halaman cetak + 8 (Buku Guru) dan + 10 (Buku Siswa).
+Tujuan pembelajaran = daftar Tujuan Pembelajaran tiap subpelajaran (Buku Guru, sama dengan Buku Siswa). CP = Capaian Pembelajaran di halaman pembuka tiap pelajaran; elemen dipetakan penyusun karena buku tidak menulis elemen per pelajaran.
+Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa dan sujud tidak diketik karena berbeda di tiap organisasi penghayat.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|-----------------|--------|-----------|--------|
+| 1 | Keluarga Harmonis | `kepercayaan-4-1` | `bab-01-keluarga-harmonis/` | 1-18 / 17-38 | Budi Pekerti | `kepercayaan-2-1` | review-guru |

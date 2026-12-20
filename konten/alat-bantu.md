@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Kepercayaan kelas 4
+
+Alat baru dari Pendidikan Kepercayaan kelas 4. Kelas 4 juga memakai ulang alat dari kelas sebelumnya: `alat-salam-rahayu` (kepercayaan-4-1).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-pohon-keluarga` | Pohon keluarga | Pendidikan Kepercayaan kelas 4 | Bagan pohon dengan tempat foto bulat di cabang. Anak menyeret foto/nama anggota keluarga ke cabang yang tepat (orang tua di atas, anak di bawah); bisa diperluas ke keluarga besar. Dipakai juga untuk silsilah tokoh. | kepercayaan-4-1 | BS hlm. 3-4; BG hlm. 21 |
+| `alat-peta-salam` | Peta salam Nusantara | Pendidikan Kepercayaan kelas 4 | Peta Indonesia dengan balon salam daerah dan salam agama. Anak mengetuk daerah untuk mendengar salam khasnya, atau menyeret kartu salam ke daerah asalnya. Suara direkam penutur asli. | kepercayaan-4-1 | BS hlm. 13-14; BG hlm. 35, 38 |
