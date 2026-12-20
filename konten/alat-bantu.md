@@ -7,3 +7,11 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Khonghucu kelas 2
+
+Alat baru dari Pendidikan Agama Khonghucu kelas 2. Agama Khonghucu kelas 2 juga memakai ulang alat dari Agama Khonghucu kelas 1: `alat-tokoh-khonghucu` (versi kelas 2: Zhenhui 8 tahun, Chunfang TK B, Ibu Guru Wina), `alat-kartu-renungan-junzi` (juga untuk Dizigui), `alat-kartu-hanzi`, `alat-sikap-hormat` (ditambah gongshou, bai, yi, dingli, jugong, gui, bao xin bade), `alat-pohon-keluarga` (ditambah paman, bibi, sepupu), dan `alat-meja-altar`.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-empat-pantangan` | Empat kartu pantangan | Pendidikan Agama Khonghucu kelas 2 | Empat kartu: yang tidak susila jangan dilihat (ikon mata), didengar (telinga), diucapkan (mulut), dilakukan (tangan). Kartu dibalik menampilkan kalimatnya; anak menyeret gambar perbuatan ke kartu yang cocok. | khonghucu-2-1 | BS hlm. 25, 28-29; BG hlm. 62-63 |
