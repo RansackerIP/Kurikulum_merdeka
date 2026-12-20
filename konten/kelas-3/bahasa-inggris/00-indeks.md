@@ -15,5 +15,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 3 | I have fried chicken for breakfast | `big-3-3` | `bab-03-i-have-fried-chicken-for-breakfast/` | 23-44 / 19-29 | `big-3-1` | review-guru |
 | 4 | Do you like swimming? | `big-3-4` | `bab-04-do-you-like-swimming/` | 45-60 / 30-39 | `big-3-2` | review-guru |
 | 5 | I like riding a bike on Sunday | `big-3-5` | `bab-05-i-like-riding-a-bike-on-sunday/` | 61-72 / 40-49 | `big-3-4` | review-guru |
+| 6 | Is it the canteen? | `big-3-6` | `bab-06-is-it-the-canteen/` | 75-89 / 50-59 | – | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.

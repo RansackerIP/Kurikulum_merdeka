@@ -4,7 +4,7 @@ Kelas 3 · Fase B · Bahasa Inggris · Semester 1 · Elemen: Menyimak – Berbic
 Sumber: Teacher's Book hlm. 1-9 · Student's Book hlm. 1-12
 Status: review-guru
 
-**Prasyarat bab:** tidak ada bab sebelumnya di kelas 3. Unit ini mengulang pola like dari Bahasa Inggris kelas 1 (`big-1-13`, I like fruits), tetapi tidak wajib.
+**Prasyarat bab:** tidak ada. Unit ini mengulang pola like dari Bahasa Inggris kelas 1 (`big-1-13`, I like fruits), tetapi tidak wajib.
 
 **Tokoh:** Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 
