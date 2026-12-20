@@ -1,0 +1,15 @@
+# Bahasa Inggris Kelas 6 — Indeks Bab
+
+Fase: C
+Buku Guru: My Next Words Grade 6 – Teacher's Book for Elementary School, EYLC Team (penyadur Fajar Rosyidah dan Elya Bahadiq), Cetakan Pertama 2022 (`sumber/kelas-6/bahasa-inggris/buku-guru.pdf`)
+Buku Siswa: My Next Words Grade 6 – Student's Book for Elementary School, EYLC Team (penyadur Fajar Rosyidah dan Elya Bahadiq), Cetakan Pertama 2022 (`sumber/kelas-6/bahasa-inggris/buku-siswa.pdf`)
+
+Urutan mengikuti buku: 11 unit, semester 1 = unit 1-6, semester 2 = unit 7-11. Buku tidak memakai subbab A, B, C; tiap kegiatan di Prosedur Kegiatan Buku Guru dijadikan satu subbab (usulan penyusun). Kode mapel `big`. Halaman = nomor cetak (PDF Buku Guru = cetak + 14, PDF Buku Siswa = cetak + 12). Buku Guru tidak punya bagian kunci jawaban terpisah; kunci yang ada tercetak di samping Prosedur Kegiatan.
+
+Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah orang dewasa (Bu Neneng, Pak Udin, dan lainnya).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | I studied last night, but my sister didn't | `big-6-1` | `bab-01-i-studied-last-night-but-my-sister-didnt/` | 1-13 / 1-10 | `big-4-4`, `big-4-10` | review-guru |
+
+Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 4-5 (buku tidak menuliskan prasyarat); mohon dicek guru.
