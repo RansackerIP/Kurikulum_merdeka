@@ -14,5 +14,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah
 | 2 | We went to a museum last week | `big-6-2` | `bab-02-we-went-to-a-museum-last-week/` | 14-27 / 11-18 | `big-6-1` | review-guru |
 | 3 | I was in Bali last week | `big-6-3` | `bab-03-i-was-in-bali-last-week/` | 28-37 / 19-25 | `big-6-2` | review-guru |
 | 4 | How did Cici feel yesterday? | `big-6-4` | `bab-04-how-did-cici-feel-yesterday/` | 38-46 / 26-33 | `big-6-3` | review-guru |
+| 5 | What did you do yesterday? | `big-6-5` | `bab-05-what-did-you-do-yesterday/` | 47-52 / 34-39 | `big-6-2`, `big-6-4` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 4-5 (buku tidak menuliskan prasyarat); mohon dicek guru.
