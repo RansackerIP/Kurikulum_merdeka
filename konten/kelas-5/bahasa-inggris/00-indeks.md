@@ -14,7 +14,8 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | What delicious bakso! | `big-5-1` | `bab-01-what-delicious-bakso/` | 1-12 / 1-12 | `big-2-10`, `big-3-1` | review-guru |
 | 2 | I want an ice cream cone | `big-5-2` | `bab-02-i-want-an-ice-cream-cone/` | 13-22 / 13-22 | `big-5-1` | review-guru |
+| 3 | How much is it? | `big-5-3` | `bab-03-how-much-is-it/` | 22-37 / 23-32 | `big-5-2`, `big-4-2` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 2-4 (buku tidak menuliskan prasyarat); mohon dicek guru.
 
-Belum diolah: unit 3 (How much is it?); unit 4 (I've got a stomachache); unit 5 (What a nice skirt!); unit 6 (Parts of our body that work together); unit 7 (How tall are you?); unit 8 (The giraffe is taller than the deer); unit 9 (The elephant is the biggest); unit 10 (I like playing "balap karung").
+Belum diolah: unit 4 (I've got a stomachache); unit 5 (What a nice skirt!); unit 6 (Parts of our body that work together); unit 7 (How tall are you?); unit 8 (The giraffe is taller than the deer); unit 9 (The elephant is the biggest); unit 10 (I like playing "balap karung").
