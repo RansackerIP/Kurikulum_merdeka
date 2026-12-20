@@ -1,0 +1,1407 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-4-4",
+    "kelas": 4,
+    "mapel": "ipas",
+    "nomor": 4,
+    "judul": "Iklim dan Perubahannya",
+    "konsep": "cuaca, musim, dan iklim; iklim tropis dan subtropis; efek rumah kaca; penyebab dan dampak perubahan iklim; gas karbon dan pencemaran",
+    "tujuan": [
+      "4.6 Peserta didik dapat menelaah masalah yang berkaitan dengan perubahan iklim."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas IV Edisi Revisi (2023) hlm. 105-132; Buku Siswa IPAS SD/MI Kelas IV Edisi Revisi (2023) hlm. 73-94.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 11, 22, 112. Beberapa kalimat Buku Siswa tentang beruang kutub dan lapisan ozon tidak dipakai karena perlu dicek (lihat rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "cuaca",
+      "arti": "Keadaan udara di suatu tempat dalam waktu singkat."
+    },
+    {
+      "kata": "musim",
+      "arti": "Keadaan yang berganti dalam jangka waktu tertentu dalam setahun."
+    },
+    {
+      "kata": "iklim",
+      "arti": "Rata-rata cuaca di suatu tempat dalam waktu sangat lama."
+    },
+    {
+      "kata": "efek rumah kaca",
+      "arti": "Panas matahari tertahan di atmosfer oleh gas seperti karbon dioksida."
+    },
+    {
+      "kata": "pemanasan global",
+      "arti": "Bumi makin panas karena panas yang terperangkap bertambah."
+    },
+    {
+      "kata": "hibernasi",
+      "arti": "Tidur panjang hewan untuk menghemat energi di musim dingin."
+    },
+    {
+      "kata": "polutan",
+      "arti": "Bahan yang mencemari udara, air, atau tanah."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "cuaca-sama-iklim",
+      "anggapan": "Cuaca dan iklim adalah hal yang sama.",
+      "pelurusan": "Cuaca berubah cepat dalam waktu singkat. Iklim adalah rata-rata cuaca selama puluhan tahun."
+    },
+    {
+      "id": "efek-rumah-kaca-selalu-buruk",
+      "anggapan": "Efek rumah kaca selalu buruk.",
+      "pelurusan": "Efek rumah kaca alami membuat Bumi hangat dan layak dihuni. Yang berbahaya adalah gas rumah kaca berlebihan dari kegiatan manusia."
+    },
+    {
+      "id": "perubahan-iklim-hanya-panas",
+      "anggapan": "Perubahan iklim hanya berarti suhu lebih hangat.",
+      "pelurusan": "Kenaikan suhu hanya awal. Perubahan iklim juga membawa kemarau panjang, banjir, es mencair, dan krisis air."
+    }
+  ],
+  "materi": [
+    {
+      "id": "cuaca-musim-iklim",
+      "judul": "Cuaca, musim, dan iklim",
+      "penjelasan": [
+        "Cuaca adalah keadaan udara di suatu tempat dalam waktu singkat.",
+        "Cuaca bisa berubah cepat: pagi cerah, siang berawan, sore hujan.",
+        "Musim adalah keadaan yang berganti dalam jangka waktu tertentu dalam setahun.",
+        "Iklim adalah rata-rata cuaca di suatu tempat dalam waktu sangat lama.",
+        "Iklim suatu daerah baru bisa ditentukan setelah cuaca dicatat sekitar 10 sampai 30 tahun.",
+        "Iklim butuh waktu ratusan sampai jutaan tahun untuk berubah."
+      ],
+      "contoh": [
+        "Hari hujan cocok makan makanan berkuah panas.",
+        "Catatan bulan Oktober: hujan hampir setiap hari, katak banyak bersuara, tanaman hijau. Itu musim hujan."
+      ],
+      "ideInteraksi": "Anak mengisi kalender cuaca satu tahun dengan stiker matahari, awan, dan hujan, lalu melihat pola bulan-bulan hujan dan kemarau di daerahnya.",
+      "gambar": [
+        "Kartu cuaca: cerah, berawan, hujan, berangin, dengan pakaian dan kegiatan anak yang sesuai.",
+        "Ian dan Mia bertanya kenapa di tempat mereka tidak ada salju."
+      ]
+    },
+    {
+      "id": "iklim-tropis-subtropis",
+      "judul": "Iklim tropis dan subtropis",
+      "penjelasan": [
+        "Daerah dekat garis khatulistiwa beriklim tropis, seperti Indonesia.",
+        "Iklim tropis punya dua musim: musim hujan dan musim kemarau.",
+        "Negara yang jauh dari khatulistiwa, seperti Jepang dan Korea, beriklim subtropis.",
+        "Iklim subtropis punya empat musim: dingin, semi, panas, dan gugur.",
+        "Makin dekat ke khatulistiwa, makin banyak sinar matahari yang diterima.",
+        "Hewan dan tumbuhan di daerah subtropis harus beradaptasi dengan pergantian musim."
+      ],
+      "contoh": [
+        "Indonesia: musim hujan dan musim kemarau.",
+        "Jepang: salju di musim dingin, bunga mekar di musim semi."
+      ],
+      "ideInteraksi": "Anak menggeser penanda dari khatulistiwa ke kutub; bola dunia memperlihatkan pita iklim tropis, subtropis, sedang, dan dingin.",
+      "gambar": [
+        "Bola dunia dengan pita iklim dan garis khatulistiwa."
+      ]
+    },
+    {
+      "id": "macam-musim",
+      "judul": "Macam-macam musim",
+      "penjelasan": [
+        "Musim hujan: angin kencang, sering mendung, hujan sering turun, tanaman hijau segar.",
+        "Musim kemarau: matahari terik, udara panas, air berkurang, tanah retak dan kering.",
+        "Musim panas: suhu sangat panas dan lembap, terjadi setelah musim semi.",
+        "Musim gugur: suhu menurun dan banyak daun berguguran.",
+        "Musim dingin: salju menutupi tanah, suhu bisa di bawah nol derajat Celsius.",
+        "Musim semi: bunga bermekaran dan hewan bangun dari hibernasi."
+      ],
+      "contoh": [
+        "Laron berkumpul di dekat lampu saat musim hujan.",
+        "Beruang berhibernasi di musim dingin; siput berestivasi di musim panas.",
+        "Pohon menggugurkan daun saat kemarau untuk beradaptasi."
+      ],
+      "ideInteraksi": "Anak memutar roda musim; pemandangan berubah dan anak memilih pakaian serta kegiatan yang cocok untuk tiap musim.",
+      "gambar": [
+        "Enam panel musim: hujan, kemarau, panas, semi, gugur, dingin."
+      ]
+    },
+    {
+      "id": "perubahan-iklim",
+      "judul": "Perubahan iklim",
+      "penjelasan": [
+        "Perubahan iklim adalah peralihan cuaca yang mencolok antara dua periode di suatu wilayah.",
+        "Contohnya kemarau yang lebih panjang dan hujan yang sangat sedikit sampai terjadi kekeringan.",
+        "Suhu Bumi sekarang sekitar 1,1°C lebih hangat daripada akhir tahun 1800-an.",
+        "Bumi adalah satu sistem. Perubahan di satu tempat memengaruhi tempat lain.",
+        "Kebanyakan penyebab perubahan iklim adalah kegiatan manusia.",
+        "Contohnya menebang hutan untuk membangun perumahan."
+      ],
+      "contoh": [
+        "Hutan menjaga air tanah, kesuburan tanah, dan mencegah banjir serta longsor.",
+        "Es di kutub mencair sehingga tempat tinggal beruang kutub terancam."
+      ],
+      "ideInteraksi": "Anak membandingkan dua gambar desa yang sama, dulu dan sekarang, lalu mengetuk perubahan yang tampak: hutan berkurang, sungai menyusut, udara berasap.",
+      "gambar": [
+        "Beruang kutub di atas es yang retak dan mencair.",
+        "Infografis faktor perubahan iklim: penebangan hutan, asap pabrik, kendaraan."
+      ]
+    },
+    {
+      "id": "efek-rumah-kaca",
+      "judul": "Efek rumah kaca",
+      "penjelasan": [
+        "Rumah kaca di perkebunan melindungi tanaman dari dingin dan hama.",
+        "Dinding kacanya membiarkan sinar matahari masuk, tetapi menahan panas.",
+        "Jadi udara di dalam rumah kaca lebih hangat daripada di luar.",
+        "Atmosfer Bumi bekerja mirip atap kaca.",
+        "Gas seperti karbon dioksida di atmosfer menahan panas matahari.",
+        "Efek ini membuat Bumi tetap hangat di malam hari, jadi Bumi layak dihuni.",
+        "Masalahnya, gas rumah kaca dari kegiatan manusia makin banyak.",
+        "Panas yang terperangkap bertambah, dan Bumi makin panas. Ini disebut pemanasan global."
+      ],
+      "contoh": [
+        "Gas rumah kaca: karbon dioksida (CO2), metana (CH4), dinitrogen oksida (N2O).",
+        "Sumbernya: bahan bakar kendaraan, kotoran ternak, minyak bumi dan batu bara, gas pendingin."
+      ],
+      "ideInteraksi": "Anak menambah asap kendaraan dan pabrik ke langit; panah panas yang memantul keluar berkurang, panah yang terperangkap bertambah, dan termometer Bumi naik.",
+      "gambar": [
+        "Rumah kaca berisi tanaman di perkebunan.",
+        "Infografis matahari, atmosfer, dan panah panas yang dipantulkan dan yang tertahan."
+      ]
+    },
+    {
+      "id": "percobaan-stoples",
+      "judul": "Percobaan stoples dan es mencair",
+      "penjelasan": [
+        "Dalam percobaan, soda kue dicampur cuka menghasilkan gas karbon dioksida.",
+        "Stoples berisi karbon dioksida ditutup lalu dijemur di bawah matahari.",
+        "Udara dalam stoples itu menjadi paling panas.",
+        "Karbon dioksida memerangkap lebih banyak panas matahari.",
+        "Percobaan kedua: es diletakkan di 'daratan' dan di 'laut' dalam mangkuk berisi air.",
+        "Saat es di daratan mencair, permukaan air naik paling tinggi.",
+        "Di Bumi, es kutub yang mencair menaikkan permukaan air laut."
+      ],
+      "contoh": [
+        "Stoples tertutup berisi CO2 di bawah matahari lebih panas dari stoples biasa.",
+        "Air laut naik dapat membanjiri daerah rendah dan pulau kecil."
+      ],
+      "ideInteraksi": "Anak menjemur beberapa stoples virtual dan membaca termometernya; lalu menggeser jam agar es mencair dan mengukur tinggi air di mangkuk.",
+      "gambar": [
+        "Lima stoples berjajar dengan termometer, salah satunya berisi campuran soda kue dan cuka.",
+        "Dua mangkuk kaca: es di atas batu (daratan) dan es mengapung di air (laut)."
+      ]
+    },
+    {
+      "id": "dampak-perubahan-iklim",
+      "judul": "Dampak pemanasan global",
+      "penjelasan": [
+        "Suhu yang naik bisa memicu kebakaran hutan dan kabut asap.",
+        "Es di kutub mencair, permukaan air laut naik, dan pulau kecil terancam tenggelam.",
+        "Hewan kutub kehilangan tempat tinggal dan tempat berburu.",
+        "Suhu yang meningkat bisa membuat kita lebih mudah sakit.",
+        "Pemanasan global bisa memicu krisis air bersih."
+      ],
+      "contoh": [
+        "Kabut asap kebakaran hutan mengganggu pernapasan.",
+        "Beruang kutub sulit berburu karena es mencair."
+      ],
+      "ideInteraksi": "Anak memasangkan kartu penyebab (suhu naik, es mencair) dengan kartu dampak (kebakaran hutan, banjir rob, hewan kutub kehilangan rumah).",
+      "gambar": [
+        "Hutan terbakar dengan asap tebal.",
+        "Pulau kecil yang mulai tergenang air laut."
+      ]
+    },
+    {
+      "id": "gas-karbon-pencemaran",
+      "judul": "Gas karbon dan pencemaran di sekitarku",
+      "penjelasan": [
+        "Banyak kegiatan manusia menghasilkan karbon dioksida.",
+        "Pabrik, kendaraan bermotor, dan pembakaran menghasilkan gas buang.",
+        "Pencemaran udara terjadi karena bahan berbahaya bercampur dengan udara.",
+        "Penyebab pencemaran ada dua: faktor alam dan faktor manusia.",
+        "Letusan gunung api adalah contoh faktor alam.",
+        "Pabrik membuang limbah ke sungai adalah contoh faktor manusia. Sungai menjadi tercemar.",
+        "Sekitar 70% permukaan Bumi tertutup air, tetapi air tawar hanya sekitar 3,5%.",
+        "Bila air tawar tercemar, bisa terjadi krisis air bersih."
+      ],
+      "contoh": [
+        "Bahan pencemar udara: karbon monoksida (CO), karbon dioksida (CO2), CFC, timbal.",
+        "Kurangi kendaraan bermotor: jalan kaki ke tempat yang dekat."
+      ],
+      "ideInteraksi": "Anak menelusuri satu hari kegiatan keluarga dan menandai kegiatan yang menghasilkan karbon dioksida; lalu memilih kegiatan pengganti yang lebih ramah lingkungan.",
+      "gambar": [
+        "Jalan raya macet penuh asap kendaraan.",
+        "Pabrik membuang limbah ke sungai.",
+        "Infografis: 70% permukaan Bumi air, hanya 3,5% air tawar."
+      ]
+    }
+  ],
+  "ideGame": "Penjaga Suhu Bumi: anak mengatur kota virtual. Setiap pilihan (naik motor atau jalan kaki, menebang atau menanam pohon) menggeser termometer Bumi. Anak berusaha menjaga es kutub tetap utuh dan beruang kutub tetap punya rumah.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mencatat suhu dan cuaca di rumah selama seminggu, lalu bandingkan dengan cerita orang tua tentang cuaca saat mereka kecil.",
+      "belum-konsisten": "Ajak anak menunjuk kegiatan keluarga yang menghasilkan asap atau gas buang, lalu pilih satu kegiatan yang bisa dikurangi bersama.",
+      "perlu-didampingi": "Tonton bersama video pendek tentang musim dan iklim, lalu buat gambar sederhana musim hujan dan kemarau. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: cuaca, musim, dan iklim; iklim tropis dan subtropis (TP 4.6).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Cuaca, musim, dan iklim",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Rata-rata cuaca di suatu tempat dalam waktu sangat lama disebut ....",
+                "pilihan": [
+                  {
+                    "id": "cuaca",
+                    "label": "Cuaca",
+                    "kesalahan": "cuaca-sama-iklim"
+                  },
+                  {
+                    "id": "iklim",
+                    "label": "Iklim"
+                  },
+                  {
+                    "id": "musim",
+                    "label": "Musim"
+                  },
+                  {
+                    "id": "suhu",
+                    "label": "Suhu"
+                  }
+                ],
+                "kunci": "iklim",
+                "petunjuk": "Iklim dicatat sampai puluhan tahun.",
+                "alasan": "Iklim adalah rata-rata cuaca di suatu tempat dalam waktu beberapa dekade."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Pagi cerah, siang mendung, sore hujan. Yang berubah itu adalah ....",
+                "pilihan": [
+                  {
+                    "id": "iklim",
+                    "label": "Iklim",
+                    "kesalahan": "cuaca-sama-iklim"
+                  },
+                  {
+                    "id": "letak-geografis",
+                    "label": "Letak geografis"
+                  },
+                  {
+                    "id": "cuaca",
+                    "label": "Cuaca"
+                  },
+                  {
+                    "id": "musim",
+                    "label": "Musim"
+                  }
+                ],
+                "kunci": "cuaca",
+                "petunjuk": "Mana yang bisa berubah dalam sehari?",
+                "alasan": "Cuaca adalah keadaan udara dalam waktu singkat dan bisa berubah cepat."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa lama cuaca perlu dicatat untuk menentukan iklim suatu daerah?",
+                "pilihan": [
+                  {
+                    "id": "satu-minggu",
+                    "label": "Satu minggu"
+                  },
+                  {
+                    "id": "satu-bulan",
+                    "label": "Satu bulan"
+                  },
+                  {
+                    "id": "satu-hari",
+                    "label": "Satu hari"
+                  },
+                  {
+                    "id": "sekitar-10-sampai-30-tahun",
+                    "label": "Sekitar 10 sampai 30 tahun"
+                  }
+                ],
+                "kunci": "sekitar-10-sampai-30-tahun",
+                "petunjuk": "Iklim tidak bisa ditentukan dalam waktu singkat.",
+                "alasan": "Iklim ditentukan setelah pencatatan cuaca sekitar 10 sampai 30 tahun."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Bulan Oktober hujan hampir setiap hari dan katak banyak bersuara. Sedang musim apa?",
+                "pilihan": [
+                  {
+                    "id": "musim-hujan",
+                    "label": "Musim hujan"
+                  },
+                  {
+                    "id": "musim-kemarau",
+                    "label": "Musim kemarau"
+                  },
+                  {
+                    "id": "musim-gugur",
+                    "label": "Musim gugur"
+                  },
+                  {
+                    "id": "musim-dingin",
+                    "label": "Musim dingin"
+                  }
+                ],
+                "kunci": "musim-hujan",
+                "petunjuk": "Perhatikan hujan dan suara katak.",
+                "alasan": "Contoh Buku Siswa: tanda-tanda ini menunjukkan musim hujan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Iklim tropis dan subtropis",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Indonesia dekat garis khatulistiwa. Iklimnya adalah ....",
+                "pilihan": [
+                  {
+                    "id": "subtropis",
+                    "label": "Subtropis"
+                  },
+                  {
+                    "id": "tropis",
+                    "label": "Tropis"
+                  },
+                  {
+                    "id": "dingin",
+                    "label": "Dingin"
+                  },
+                  {
+                    "id": "kutub",
+                    "label": "Kutub"
+                  }
+                ],
+                "kunci": "tropis",
+                "petunjuk": "Daerah dekat khatulistiwa menerima banyak sinar matahari.",
+                "alasan": "Wilayah dekat khatulistiwa beriklim tropis."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Musim di daerah beriklim tropis adalah ....",
+                "pilihan": [
+                  {
+                    "id": "musim-semi-dan-gugur",
+                    "label": "Musim semi dan gugur"
+                  },
+                  {
+                    "id": "musim-dingin-dan-panas",
+                    "label": "Musim dingin dan panas"
+                  },
+                  {
+                    "id": "musim-hujan-dan-kemarau",
+                    "label": "Musim hujan dan kemarau"
+                  },
+                  {
+                    "id": "empat-musim",
+                    "label": "Empat musim"
+                  }
+                ],
+                "kunci": "musim-hujan-dan-kemarau",
+                "petunjuk": "Ingat musim di Indonesia.",
+                "alasan": "Iklim tropis punya dua musim: hujan dan kemarau."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Kenapa tidak ada salju di tempat tinggal Ian dan Mia di Indonesia?",
+                "pilihan": [
+                  {
+                    "id": "karena-tidak-ada-gunung",
+                    "label": "Karena tidak ada gunung"
+                  },
+                  {
+                    "id": "karena-kurang-hujan",
+                    "label": "Karena kurang hujan"
+                  },
+                  {
+                    "id": "karena-terlalu-banyak-sungai",
+                    "label": "Karena terlalu banyak sungai"
+                  },
+                  {
+                    "id": "iklimnya-tropis-tidak-ada-musim-dingin",
+                    "label": "Iklimnya tropis, tidak ada musim dingin"
+                  }
+                ],
+                "kunci": "iklimnya-tropis-tidak-ada-musim-dingin",
+                "petunjuk": "Musim dingin bersalju ada di iklim apa?",
+                "alasan": "Salju turun di musim dingin daerah subtropis. Indonesia beriklim tropis."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Makin dekat suatu wilayah ke khatulistiwa, sinar matahari yang diterima makin ....",
+                "pilihan": [
+                  {
+                    "id": "banyak",
+                    "label": "Banyak"
+                  },
+                  {
+                    "id": "sedikit",
+                    "label": "Sedikit"
+                  },
+                  {
+                    "id": "gelap",
+                    "label": "Gelap"
+                  },
+                  {
+                    "id": "dingin",
+                    "label": "Dingin"
+                  }
+                ],
+                "kunci": "banyak",
+                "petunjuk": "Lihat gambar pengkategorian iklim.",
+                "alasan": "Makin dekat khatulistiwa, makin banyak sinar matahari yang diterima."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Ciri musim",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan musim dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Musim kemarau",
+                    "kanan": "Tanah retak dan kering"
+                  },
+                  {
+                    "kiri": "Musim hujan",
+                    "kanan": "Laron berkumpul di dekat lampu"
+                  },
+                  {
+                    "kiri": "Musim dingin",
+                    "kanan": "Salju menutupi tanah"
+                  }
+                ],
+                "petunjuk": "Ingat Tabel Macam-Macam Musim.",
+                "alasan": "Kemarau membuat tanah kering, laron muncul saat hujan, salju turun di musim dingin."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan musim dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Musim semi",
+                    "kanan": "Bunga bermekaran"
+                  },
+                  {
+                    "kiri": "Musim gugur",
+                    "kanan": "Daun berguguran"
+                  },
+                  {
+                    "kiri": "Musim panas",
+                    "kanan": "Siput melakukan estivasi"
+                  }
+                ],
+                "petunjuk": "Ingat nama lain musim semi: musim bunga.",
+                "alasan": "Bunga mekar di musim semi, daun gugur di musim gugur, siput berestivasi di musim panas."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hewan dengan cara bertahannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Beruang di musim dingin",
+                    "kanan": "Hibernasi"
+                  },
+                  {
+                    "kiri": "Siput di musim panas",
+                    "kanan": "Estivasi"
+                  },
+                  {
+                    "kiri": "Pohon di musim kemarau",
+                    "kanan": "Menggugurkan daun"
+                  }
+                ],
+                "petunjuk": "Hewan dan tumbuhan beradaptasi dengan musim.",
+                "alasan": "Beruang berhibernasi, siput berestivasi, pohon menggugurkan daun."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Urutan empat musim",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan empat musim di daerah subtropis, mulai dari musim dingin.",
+                "butir": [
+                  "Musim dingin",
+                  "Musim semi",
+                  "Musim panas",
+                  "Musim gugur"
+                ],
+                "petunjuk": "Musim semi datang setelah musim dingin usai.",
+                "alasan": "Dingin, lalu semi, lalu panas, lalu gugur."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan empat musim di daerah subtropis, mulai dari musim semi.",
+                "butir": [
+                  "Musim semi",
+                  "Musim panas",
+                  "Musim gugur",
+                  "Musim dingin"
+                ],
+                "petunjuk": "Musim gugur datang setelah musim panas.",
+                "alasan": "Semi, panas, gugur, lalu dingin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A-B: perubahan iklim dan efek rumah kaca (TP 4.6).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Arti perubahan iklim",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kemarau jauh lebih panjang dan hujan sangat sedikit sepanjang tahun. Ini contoh ....",
+                "pilihan": [
+                  {
+                    "id": "cuaca-cerah-biasa",
+                    "label": "Cuaca cerah biasa"
+                  },
+                  {
+                    "id": "perubahan-iklim",
+                    "label": "Perubahan iklim"
+                  },
+                  {
+                    "id": "musim-semi",
+                    "label": "Musim semi"
+                  },
+                  {
+                    "id": "letak-astronomis",
+                    "label": "Letak astronomis"
+                  }
+                ],
+                "kunci": "perubahan-iklim",
+                "petunjuk": "Peralihan cuaca yang mencolok antara dua periode.",
+                "alasan": "Kemarau panjang sampai kekeringan adalah contoh perubahan iklim."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Suhu Bumi sekarang lebih hangat sekitar ... dibanding akhir tahun 1800-an.",
+                "pilihan": [
+                  {
+                    "id": "11-c",
+                    "label": "11°C"
+                  },
+                  {
+                    "id": "0-c",
+                    "label": "0°C"
+                  },
+                  {
+                    "id": "1-1-c",
+                    "label": "1,1°C"
+                  },
+                  {
+                    "id": "50-c",
+                    "label": "50°C"
+                  }
+                ],
+                "kunci": "1-1-c",
+                "petunjuk": "Angkanya kecil tetapi berdampak besar.",
+                "alasan": "Suhu Bumi sekarang 1,1°C lebih hangat daripada akhir tahun 1800-an."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kebanyakan faktor penyebab perubahan iklim berasal dari ....",
+                "pilihan": [
+                  {
+                    "id": "bulan-purnama",
+                    "label": "Bulan purnama"
+                  },
+                  {
+                    "id": "pelangi",
+                    "label": "Pelangi"
+                  },
+                  {
+                    "id": "suara-petir",
+                    "label": "Suara petir"
+                  },
+                  {
+                    "id": "kegiatan-manusia",
+                    "label": "Kegiatan manusia"
+                  }
+                ],
+                "kunci": "kegiatan-manusia",
+                "petunjuk": "Ingat infografis faktor perubahan iklim.",
+                "alasan": "Faktor perubahan iklim kebanyakan akibat kegiatan manusia."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Hutan ditebang untuk perumahan. Fungsi hutan apa yang hilang?",
+                "pilihan": [
+                  {
+                    "id": "mencegah-banjir-dan-longsor",
+                    "label": "Mencegah banjir dan longsor"
+                  },
+                  {
+                    "id": "membuat-udara-berasap",
+                    "label": "Membuat udara berasap"
+                  },
+                  {
+                    "id": "menambah-sampah",
+                    "label": "Menambah sampah"
+                  },
+                  {
+                    "id": "mengeringkan-sungai",
+                    "label": "Mengeringkan sungai"
+                  }
+                ],
+                "kunci": "mencegah-banjir-dan-longsor",
+                "petunjuk": "Apa yang dijaga oleh akar dan pohon hutan?",
+                "alasan": "Hutan menjaga air tanah, kesuburan, serta mencegah banjir dan longsor."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Efek rumah kaca",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa udara di dalam rumah kaca lebih hangat dari luar?",
+                "pilihan": [
+                  {
+                    "id": "ada-pemanas-listrik-di-dalam",
+                    "label": "Ada pemanas listrik di dalam"
+                  },
+                  {
+                    "id": "kaca-membiarkan-sinar-masuk-tapi-menahan",
+                    "label": "Kaca membiarkan sinar masuk tapi menahan panas"
+                  },
+                  {
+                    "id": "tanaman-mengeluarkan-api",
+                    "label": "Tanaman mengeluarkan api"
+                  },
+                  {
+                    "id": "atapnya-terbuka",
+                    "label": "Atapnya terbuka"
+                  }
+                ],
+                "kunci": "kaca-membiarkan-sinar-masuk-tapi-menahan",
+                "petunjuk": "Ingat fungsi dinding kaca.",
+                "alasan": "Sinar matahari masuk, tetapi panasnya tertahan dinding kaca."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Gas di atmosfer yang menahan panas matahari, misalnya ....",
+                "pilihan": [
+                  {
+                    "id": "oksigen-murni",
+                    "label": "Oksigen murni"
+                  },
+                  {
+                    "id": "uap-teh",
+                    "label": "Uap teh"
+                  },
+                  {
+                    "id": "karbon-dioksida",
+                    "label": "Karbon dioksida"
+                  },
+                  {
+                    "id": "angin-laut",
+                    "label": "Angin laut"
+                  }
+                ],
+                "kunci": "karbon-dioksida",
+                "petunjuk": "Gas ini juga kita embuskan saat bernapas.",
+                "alasan": "Gas seperti karbon dioksida (CO2) menahan panas matahari di atmosfer."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa manfaat efek rumah kaca yang alami?",
+                "pilihan": [
+                  {
+                    "id": "bumi-menjadi-sangat-dingin",
+                    "label": "Bumi menjadi sangat dingin",
+                    "kesalahan": "efek-rumah-kaca-selalu-buruk"
+                  },
+                  {
+                    "id": "hujan-berhenti-selamanya",
+                    "label": "Hujan berhenti selamanya"
+                  },
+                  {
+                    "id": "matahari-bersinar-lebih-dekat",
+                    "label": "Matahari bersinar lebih dekat"
+                  },
+                  {
+                    "id": "bumi-tetap-hangat-dan-layak-dihuni",
+                    "label": "Bumi tetap hangat dan layak dihuni"
+                  }
+                ],
+                "kunci": "bumi-tetap-hangat-dan-layak-dihuni",
+                "petunjuk": "Bagaimana malam hari tanpa efek ini?",
+                "alasan": "Efek rumah kaca alami menjaga Bumi tetap hangat di malam hari."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Bila gas rumah kaca makin banyak, apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "bumi-makin-panas",
+                    "label": "Bumi makin panas"
+                  },
+                  {
+                    "id": "bumi-makin-dingin",
+                    "label": "Bumi makin dingin"
+                  },
+                  {
+                    "id": "udara-makin-bersih",
+                    "label": "Udara makin bersih"
+                  },
+                  {
+                    "id": "tidak-terjadi-apa-apa",
+                    "label": "Tidak terjadi apa-apa"
+                  }
+                ],
+                "kunci": "bumi-makin-panas",
+                "petunjuk": "Lebih banyak gas berarti lebih banyak panas tertahan.",
+                "alasan": "Panas yang terperangkap bertambah sehingga terjadi pemanasan global."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Sumber gas rumah kaca",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang menghasilkan gas rumah kaca?",
+                "pilihan": [
+                  {
+                    "id": "air-hujan",
+                    "label": "Air hujan"
+                  },
+                  {
+                    "id": "asap-knalpot-kendaraan",
+                    "label": "Asap knalpot kendaraan"
+                  },
+                  {
+                    "id": "daun-hijau",
+                    "label": "Daun hijau"
+                  },
+                  {
+                    "id": "batu-di-sungai",
+                    "label": "Batu di sungai"
+                  }
+                ],
+                "kunci": "asap-knalpot-kendaraan",
+                "petunjuk": "Lihat infografis efek rumah kaca.",
+                "alasan": "Bahan bakar kendaraan menghasilkan gas rumah kaca."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Gas metana bisa dihasilkan dari ....",
+                "pilihan": [
+                  {
+                    "id": "cahaya-matahari",
+                    "label": "Cahaya matahari"
+                  },
+                  {
+                    "id": "air-laut",
+                    "label": "Air laut"
+                  },
+                  {
+                    "id": "kotoran-ternak",
+                    "label": "Kotoran ternak"
+                  },
+                  {
+                    "id": "pasir-pantai",
+                    "label": "Pasir pantai"
+                  }
+                ],
+                "kunci": "kotoran-ternak",
+                "petunjuk": "Lihat keterangan infografis efek rumah kaca.",
+                "alasan": "Infografis menyebut gas metana dihasilkan dari kotoran ternak."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Gas apa yang keluar saat soda kue dicampur cuka?",
+                "pilihan": [
+                  {
+                    "id": "oksigen",
+                    "label": "Oksigen"
+                  },
+                  {
+                    "id": "uap-air-saja",
+                    "label": "Uap air saja"
+                  },
+                  {
+                    "id": "gas-metana",
+                    "label": "Gas metana"
+                  },
+                  {
+                    "id": "karbon-dioksida",
+                    "label": "Karbon dioksida"
+                  }
+                ],
+                "kunci": "karbon-dioksida",
+                "petunjuk": "Ingat percobaan stoples.",
+                "alasan": "Kunci Buku Guru: soda kue dan cuka menghasilkan gas CO2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: percobaan stoples dan es mencair; dampak pemanasan global (TP 4.6).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Percobaan stoples",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Stoples tertutup berisi CO2 dijemur di bawah matahari. Suhunya ....",
+                "pilihan": [
+                  {
+                    "id": "paling-dingin",
+                    "label": "Paling dingin"
+                  },
+                  {
+                    "id": "sama-dengan-stoples-lain",
+                    "label": "Sama dengan stoples lain"
+                  },
+                  {
+                    "id": "paling-panas",
+                    "label": "Paling panas"
+                  }
+                ],
+                "kunci": "paling-panas",
+                "petunjuk": "CO2 memerangkap panas matahari.",
+                "alasan": "Kunci Buku Guru: stoples 4 berisi CO2 dan tertutup paling panas."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Kenapa udara di stoples berisi CO2 lebih panas?",
+                "pilihan": [
+                  {
+                    "id": "cuka-sangat-panas",
+                    "label": "Cuka sangat panas"
+                  },
+                  {
+                    "id": "co2-memerangkap-panas-matahari",
+                    "label": "CO2 memerangkap panas matahari"
+                  },
+                  {
+                    "id": "stoplesnya-berwarna-hitam",
+                    "label": "Stoplesnya berwarna hitam"
+                  },
+                  {
+                    "id": "ada-api-di-dalamnya",
+                    "label": "Ada api di dalamnya"
+                  }
+                ],
+                "kunci": "co2-memerangkap-panas-matahari",
+                "petunjuk": "Ingat peran gas rumah kaca.",
+                "alasan": "Kunci Buku Guru: CO2 memerangkap panas matahari lebih banyak."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Stoples berisi CO2 dibiarkan terbuka. Apa yang terjadi pada CO2-nya?",
+                "pilihan": [
+                  {
+                    "id": "tetap-terkurung",
+                    "label": "Tetap terkurung"
+                  },
+                  {
+                    "id": "terlepas-ke-luar",
+                    "label": "Terlepas ke luar"
+                  },
+                  {
+                    "id": "berubah-menjadi-es",
+                    "label": "Berubah menjadi es"
+                  }
+                ],
+                "kunci": "terlepas-ke-luar",
+                "petunjuk": "Tutup stoples berguna untuk apa?",
+                "alasan": "Kunci Buku Guru: stoples terbuka membuat CO2 terlepas ke luar."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Es mencair",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Es di 'daratan' dan es di 'laut' mencair. Permukaan air paling naik di wadah mana?",
+                "pilihan": [
+                  {
+                    "id": "wadah-es-laut",
+                    "label": "Wadah es laut"
+                  },
+                  {
+                    "id": "sama-tinggi",
+                    "label": "Sama tinggi"
+                  },
+                  {
+                    "id": "wadah-es-daratan",
+                    "label": "Wadah es daratan"
+                  }
+                ],
+                "kunci": "wadah-es-daratan",
+                "petunjuk": "Es daratan mengalir masuk ke air.",
+                "alasan": "Kunci Buku Guru: permukaan air paling naik di wadah es daratan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Bila permukaan air laut terus naik, daerah rendah bisa ....",
+                "pilihan": [
+                  {
+                    "id": "kebanjiran",
+                    "label": "Kebanjiran"
+                  },
+                  {
+                    "id": "menjadi-gunung",
+                    "label": "Menjadi gunung"
+                  },
+                  {
+                    "id": "turun-salju",
+                    "label": "Turun salju"
+                  },
+                  {
+                    "id": "menjadi-gurun",
+                    "label": "Menjadi gurun"
+                  }
+                ],
+                "kunci": "kebanjiran",
+                "petunjuk": "Ke mana air laut yang naik pergi?",
+                "alasan": "Kunci Buku Guru: daerah rendah bisa banjir bahkan tertutup air."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Es di kutub mencair. Apa akibatnya bagi beruang kutub?",
+                "pilihan": [
+                  {
+                    "id": "mendapat-rumah-baru",
+                    "label": "Mendapat rumah baru"
+                  },
+                  {
+                    "id": "kehilangan-tempat-tinggal-dan-berburu",
+                    "label": "Kehilangan tempat tinggal dan berburu"
+                  },
+                  {
+                    "id": "bisa-terbang",
+                    "label": "Bisa terbang"
+                  },
+                  {
+                    "id": "bulunya-menjadi-tebal",
+                    "label": "Bulunya menjadi tebal"
+                  }
+                ],
+                "kunci": "kehilangan-tempat-tinggal-dan-berburu",
+                "petunjuk": "Beruang kutub hidup di atas es.",
+                "alasan": "Kunci Buku Guru: hewan kutub kehilangan tempat tinggal dan tempat berburu."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Di lokasi yang lebih hangat, es akan mencair ....",
+                "pilihan": [
+                  {
+                    "id": "lebih-lambat",
+                    "label": "Lebih lambat"
+                  },
+                  {
+                    "id": "tidak-mencair",
+                    "label": "Tidak mencair"
+                  },
+                  {
+                    "id": "lebih-cepat",
+                    "label": "Lebih cepat"
+                  }
+                ],
+                "kunci": "lebih-cepat",
+                "petunjuk": "Bandingkan es di tempat panas dan dingin.",
+                "alasan": "Kunci Buku Guru: di lokasi lebih hangat, es mencair lebih cepat."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Dampak pemanasan global",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan penyebab dengan dampaknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Suhu udara naik",
+                    "kanan": "Kebakaran hutan"
+                  },
+                  {
+                    "kiri": "Es kutub mencair",
+                    "kanan": "Air laut naik"
+                  },
+                  {
+                    "kiri": "Sumber air tercemar",
+                    "kanan": "Krisis air bersih"
+                  }
+                ],
+                "petunjuk": "Ingat daftar dampak efek rumah kaca.",
+                "alasan": "Suhu naik memicu kebakaran, es mencair menaikkan air laut, pencemaran memicu krisis air bersih."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kejadian dengan dampaknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kebakaran hutan",
+                    "kanan": "Kabut asap"
+                  },
+                  {
+                    "kiri": "Air laut naik",
+                    "kanan": "Pulau kecil tenggelam"
+                  },
+                  {
+                    "kiri": "Suhu makin panas",
+                    "kanan": "Mudah terkena penyakit"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa yang terjadi setelahnya.",
+                "alasan": "Kebakaran menghasilkan kabut asap, air laut naik menenggelamkan pulau, suhu panas membuat kita rentan sakit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: gas karbon, pencemaran, dan air bersih (TP 4.6).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Pencemaran dari kegiatan manusia",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Pabrik membuang limbah ke sungai. Pencemaran apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "pencemaran-suara",
+                    "label": "Pencemaran suara"
+                  },
+                  {
+                    "id": "pencemaran-cahaya",
+                    "label": "Pencemaran cahaya"
+                  },
+                  {
+                    "id": "tidak-ada-pencemaran",
+                    "label": "Tidak ada pencemaran"
+                  },
+                  {
+                    "id": "pencemaran-air",
+                    "label": "Pencemaran air"
+                  }
+                ],
+                "kunci": "pencemaran-air",
+                "petunjuk": "Limbah masuk ke mana?",
+                "alasan": "Contoh Buku Siswa: sungai menjadi kotor, terjadi pencemaran air."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Letusan gunung api mencemari udara. Ini termasuk faktor ....",
+                "pilihan": [
+                  {
+                    "id": "alam",
+                    "label": "Alam"
+                  },
+                  {
+                    "id": "manusia",
+                    "label": "Manusia"
+                  },
+                  {
+                    "id": "pabrik",
+                    "label": "Pabrik"
+                  },
+                  {
+                    "id": "kendaraan",
+                    "label": "Kendaraan"
+                  }
+                ],
+                "kunci": "alam",
+                "petunjuk": "Siapa yang menyebabkan gunung meletus?",
+                "alasan": "Letusan gunung api adalah faktor alam penyebab pencemaran."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Jalan raya penuh kendaraan bermotor dan asap. Apa yang terjadi?",
+                "pilihan": [
+                  {
+                    "id": "udara-makin-segar",
+                    "label": "Udara makin segar"
+                  },
+                  {
+                    "id": "pencemaran-udara",
+                    "label": "Pencemaran udara"
+                  },
+                  {
+                    "id": "air-sungai-makin-jernih",
+                    "label": "Air sungai makin jernih"
+                  },
+                  {
+                    "id": "hutan-makin-lebat",
+                    "label": "Hutan makin lebat"
+                  }
+                ],
+                "kunci": "pencemaran-udara",
+                "petunjuk": "Asap kendaraan masuk ke udara.",
+                "alasan": "Kunci Buku Guru: kendaraan terlalu banyak menyebabkan pencemaran udara."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Limbah rumah tangga dibuang ke sungai. Apa kerugiannya bagi manusia?",
+                "pilihan": [
+                  {
+                    "id": "mendapat-ikan-lebih-banyak",
+                    "label": "Mendapat ikan lebih banyak"
+                  },
+                  {
+                    "id": "sungai-jadi-lebih-dalam",
+                    "label": "Sungai jadi lebih dalam"
+                  },
+                  {
+                    "id": "kehilangan-sumber-air-bersih",
+                    "label": "Kehilangan sumber air bersih"
+                  },
+                  {
+                    "id": "udara-menjadi-sejuk",
+                    "label": "Udara menjadi sejuk"
+                  }
+                ],
+                "kunci": "kehilangan-sumber-air-bersih",
+                "petunjuk": "Air sungai yang kotor bisa dipakai untuk apa?",
+                "alasan": "Sungai tercemar membuat kita kehilangan sumber air bersih."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Asap kendaraan dan iklim",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Apakah asap kendaraan bisa menyebabkan perubahan iklim?",
+                "pilihan": [
+                  {
+                    "id": "tidak-asap-hilang-begitu-saja",
+                    "label": "Tidak, asap hilang begitu saja"
+                  },
+                  {
+                    "id": "ya-karbon-dioksidanya-menahan-panas",
+                    "label": "Ya, karbon dioksidanya menahan panas"
+                  },
+                  {
+                    "id": "tidak-asap-membuat-bumi-dingin",
+                    "label": "Tidak, asap membuat Bumi dingin"
+                  }
+                ],
+                "kunci": "ya-karbon-dioksidanya-menahan-panas",
+                "petunjuk": "Karbon dioksida adalah gas rumah kaca.",
+                "alasan": "Kunci Buku Guru: karbon dioksida dari kendaraan menyebabkan efek rumah kaca dan pemanasan global."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa dampak asap kendaraan bagi masyarakat sekitar?",
+                "pilihan": [
+                  {
+                    "id": "gangguan-pernapasan",
+                    "label": "Gangguan pernapasan"
+                  },
+                  {
+                    "id": "tubuh-lebih-sehat",
+                    "label": "Tubuh lebih sehat"
+                  },
+                  {
+                    "id": "penglihatan-lebih-tajam",
+                    "label": "Penglihatan lebih tajam"
+                  },
+                  {
+                    "id": "tidur-lebih-nyenyak",
+                    "label": "Tidur lebih nyenyak"
+                  }
+                ],
+                "kunci": "gangguan-pernapasan",
+                "petunjuk": "Asap masuk ke paru-paru saat bernapas.",
+                "alasan": "Kunci Buku Guru: pencemaran udara menyebabkan gangguan pernapasan seperti asma dan batuk."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Cara mengurangi asap kendaraan adalah ....",
+                "pilihan": [
+                  {
+                    "id": "naik-motor-ke-rumah-tetangga",
+                    "label": "Naik motor ke rumah tetangga"
+                  },
+                  {
+                    "id": "jalan-kaki-ke-tempat-yang-dekat",
+                    "label": "Jalan kaki ke tempat yang dekat"
+                  },
+                  {
+                    "id": "memanaskan-mesin-lebih-lama",
+                    "label": "Memanaskan mesin lebih lama"
+                  },
+                  {
+                    "id": "membakar-sampah",
+                    "label": "Membakar sampah"
+                  }
+                ],
+                "kunci": "jalan-kaki-ke-tempat-yang-dekat",
+                "petunjuk": "Pilih cara yang tidak memakai bahan bakar.",
+                "alasan": "Kunci Buku Guru: jalan kaki ke tempat dekat dan memakai kendaraan ramah lingkungan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Air bersih di Bumi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa bagian air tawar dari seluruh air di Bumi?",
+                "pilihan": [
+                  {
+                    "id": "sekitar-70",
+                    "label": "Sekitar 70%"
+                  },
+                  {
+                    "id": "sekitar-50",
+                    "label": "Sekitar 50%"
+                  },
+                  {
+                    "id": "sekitar-3-5",
+                    "label": "Sekitar 3,5%"
+                  },
+                  {
+                    "id": "seluruhnya",
+                    "label": "Seluruhnya"
+                  }
+                ],
+                "kunci": "sekitar-3-5",
+                "petunjuk": "Lihat infografis jumlah air di Bumi.",
+                "alasan": "Hanya sekitar 3,5% air di Bumi yang merupakan air tawar."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Selain pencemaran, penyebab krisis air bersih adalah ....",
+                "pilihan": [
+                  {
+                    "id": "menanam-pohon-di-sekitar-mata-air",
+                    "label": "Menanam pohon di sekitar mata air"
+                  },
+                  {
+                    "id": "menghemat-air",
+                    "label": "Menghemat air"
+                  },
+                  {
+                    "id": "menutup-keran-saat-tidak-dipakai",
+                    "label": "Menutup keran saat tidak dipakai"
+                  },
+                  {
+                    "id": "mengambil-air-tanah-berlebihan",
+                    "label": "Mengambil air tanah berlebihan"
+                  }
+                ],
+                "kunci": "mengambil-air-tanah-berlebihan",
+                "petunjuk": "Apa yang membuat air tanah cepat habis?",
+                "alasan": "Pengambilan air tanah berlebihan dan perusakan mata air menyebabkan krisis air bersih."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Hal sederhana untuk menjaga air bersih adalah ....",
+                "pilihan": [
+                  {
+                    "id": "tidak-membuang-sampah-ke-sungai",
+                    "label": "Tidak membuang sampah ke sungai"
+                  },
+                  {
+                    "id": "membuang-limbah-ke-selokan",
+                    "label": "Membuang limbah ke selokan"
+                  },
+                  {
+                    "id": "membiarkan-keran-terbuka",
+                    "label": "Membiarkan keran terbuka"
+                  },
+                  {
+                    "id": "mencuci-motor-setiap-jam",
+                    "label": "Mencuci motor setiap jam"
+                  }
+                ],
+                "kunci": "tidak-membuang-sampah-ke-sungai",
+                "petunjuk": "Pilih kebiasaan yang menjaga sumber air tetap bersih.",
+                "alasan": "Tidak membuang sampah ke sungai menjaga air tetap bersih."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Cuaca berubah cepat; iklim adalah rata-rata cuaca selama puluhan tahun.",
+    "Indonesia beriklim tropis dengan musim hujan dan kemarau; daerah subtropis punya empat musim.",
+    "Gas rumah kaca seperti karbon dioksida menahan panas matahari di atmosfer.",
+    "Gas rumah kaca yang berlebihan dari kegiatan manusia menyebabkan pemanasan global dan perubahan iklim.",
+    "Dampaknya antara lain es kutub mencair, air laut naik, kebakaran hutan, dan krisis air bersih."
+  ]
+}
