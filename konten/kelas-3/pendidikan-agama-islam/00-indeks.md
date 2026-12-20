@@ -12,7 +12,7 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 1 | Asyiknya Belajar Surah Al-'Alaq | `islam-3-1` | `bab-01-asyiknya-belajar-surah-al-alaq/` | 1-24 / 11-32 | `islam-1-1` | review-guru |
 | 2 | Ayo Mengenal Tuhan Kita | `islam-3-2` | `bab-02-ayo-mengenal-tuhan-kita/` | 25-60 / 33-52 | `islam-1-2` | review-guru |
 | 3 | Perilaku Terpuji Adalah Kepribadianku | `islam-3-3` | `bab-03-perilaku-terpuji-adalah-kepribadianku/` | 61-88 / 53-74 | – | review-guru |
-| 4 | Aku Bangga Mampu Berpuasa | `islam-3-4` | `bab-04-aku-bangga-mampu-berpuasa/` | 89-108 / 75-89 | `islam-1-4` | mentah |
+| 4 | Aku Bangga Mampu Berpuasa | `islam-3-4` | `bab-04-aku-bangga-mampu-berpuasa/` | 89-108 / 75-89 | `islam-1-4` | review-guru |
 | 5 | Aku Suka Belajar Sejarah Islam | `islam-3-5` | `bab-05-aku-suka-belajar-sejarah-islam/` | 109-132 / 91-110 | – | mentah |
 | 6 | Senangnya Belajar Hadis | `islam-3-6` | `bab-06-senangnya-belajar-hadis/` | 137-160 / 111-130 | `islam-3-1` | mentah |
 | 7 | Ayo Beriman Kepada Kitab-Kitab Allah Swt. | `islam-3-7` | `bab-07-ayo-beriman-kepada-kitab-kitab-allah/` | 161-182 / 131-148 | `islam-3-2` | mentah |
