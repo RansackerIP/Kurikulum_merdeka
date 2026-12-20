@@ -139,3 +139,4 @@ Status:
 | 2 | pendidikan-agama-kristen | 3 | Aku Menghormati Guru | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-03-aku-menghormati-guru/ |
 | 2 | pendidikan-agama-kristen | 4 | Tubuhku untuk Berbuat Baik | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-04-tubuhku-untuk-berbuat-baik/ |
 | 2 | pendidikan-agama-kristen | 5 | Hidup Rukun di Rumah | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-05-hidup-rukun-di-rumah/ |
+| 2 | pendidikan-agama-kristen | 6 | Hidup Rukun di Sekolah | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-06-hidup-rukun-di-sekolah/ |
