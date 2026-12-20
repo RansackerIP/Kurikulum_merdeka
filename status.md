@@ -138,3 +138,4 @@ Status:
 | 5 | kepercayaan | 3 | Bahagia Menjadi Kebanggaan Keluarga | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-03-bahagia-menjadi-kebanggaan-keluarga/` |
 | 5 | kepercayaan | 4 | Bakti pada Negeri | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-04-bakti-pada-negeri/` |
 | 5 | kepercayaan | 5 | Menelusuri Karunia Tuhan | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-05-menelusuri-karunia-tuhan/` |
+| 5 | kepercayaan | 6 | Keagungan Tuhan Yang Maha Esa | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-06-keagungan-tuhan-yang-maha-esa/` |
