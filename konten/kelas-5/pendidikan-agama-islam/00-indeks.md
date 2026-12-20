@@ -16,3 +16,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 5 | Meneladani Perjuangan Rasulullah | `islam-5-5` | `bab-05-meneladani-perjuangan-rasulullah/` | 107-130 / 97-118 | `islam-4-5` `islam-3-10` | review-guru |
 | 6 | Hidup Damai dalam Kebersamaan | `islam-5-6` | `bab-06-hidup-damai-dalam-kebersamaan/` | 131-156 / 119-144 | `islam-5-1` `islam-4-1` | review-guru |
 | 7 | Ketika Kehidupan Telah Berhenti | `islam-5-7` | `bab-07-ketika-kehidupan-telah-berhenti/` | 157-184 / 145-163 | `islam-5-2` `islam-4-7` | review-guru |
+| 8 | Senangnya Berteman | `islam-5-8` | `bab-08-senangnya-berteman/` | 185-204 / 165-182 | `islam-5-6` `islam-5-3` | review-guru |

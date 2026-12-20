@@ -140,3 +140,4 @@ Status:
 | 5 | pendidikan-agama-islam | 5 | Meneladani Perjuangan Rasulullah | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-05-meneladani-perjuangan-rasulullah/ |
 | 5 | pendidikan-agama-islam | 6 | Hidup Damai dalam Kebersamaan | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-06-hidup-damai-dalam-kebersamaan/ |
 | 5 | pendidikan-agama-islam | 7 | Ketika Kehidupan Telah Berhenti | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-07-ketika-kehidupan-telah-berhenti/ |
+| 5 | pendidikan-agama-islam | 8 | Senangnya Berteman | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-08-senangnya-berteman/ |
