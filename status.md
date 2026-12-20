@@ -142,3 +142,4 @@ Status:
 | 3 | pendidikan-agama-kristen | 6 | Hidup Disiplin | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-06-hidup-disiplin/ |
 | 3 | pendidikan-agama-kristen | 7 | Melayani di Sekolah Minggu | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-07-melayani-di-sekolah-minggu/ |
 | 3 | pendidikan-agama-kristen | 8 | Menghargai Keragaman | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-08-menghargai-keragaman/ |
+| 3 | pendidikan-agama-kristen | 9 | Allah Hadir dalam Peristiwa Alam | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-09-allah-hadir-dalam-peristiwa-alam/ |
