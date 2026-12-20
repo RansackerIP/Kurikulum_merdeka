@@ -137,3 +137,4 @@ Status:
 | 1 | kepercayaan | 1 | Mengenal Diriku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-01-mengenal-diriku/ |
 | 1 | kepercayaan | 2 | Rasa Sayang | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-02-rasa-sayang/ |
 | 1 | kepercayaan | 3 | Kegiatanku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-03-kegiatanku/ |
+| 1 | kepercayaan | 4 | Indahnya Alamku | review-guru | 2026-12-20 | konten/kelas-1/kepercayaan/bab-04-indahnya-alamku/ |
