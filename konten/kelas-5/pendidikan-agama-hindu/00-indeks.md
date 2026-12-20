@@ -12,7 +12,7 @@ Halaman = nomor cetak. PDF Buku Guru = cetak + 18; PDF Buku Siswa = cetak + 16. 
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Nilai-Nilai dalam Kitab Mahābhārata | `hindu-5-1` | `bab-01-nilai-nilai-dalam-kitab-mahabharata/` | Kitab Suci Weda | 1-28 / 56-85 | `hindu-2-1`, `hindu-4-1` | review-guru |
 | 2 | Unsur-Unsur Pembentuk Alam Semesta | `hindu-5-2` | `bab-02-unsur-unsur-pembentuk-alam-semesta/` | Sraddha dan Bhakti | 29-50 / 56-57, 86-105 | `hindu-3-2`, `hindu-4-2` | review-guru |
-| 3 | Ajaran Catur Asrama dalam Kehidupan | `hindu-5-3` | – | Susila | 51-74 / 57, 106-123 | – | mentah |
+| 3 | Ajaran Catur Asrama dalam Kehidupan | `hindu-5-3` | `bab-03-ajaran-catur-asrama-dalam-kehidupan/` | Susila | 51-74 / 57, 106-123 | `hindu-4-3`, `hindu-5-1` | review-guru |
 | 4 | Pañca Yajña dalam Kehidupan Sehari-Hari | `hindu-5-4` | – | Acara | 75-104 / 57-58, 124-143 | – | mentah |
 | 5 | Sejarah Perkembangan Hindu di Indonesia | `hindu-5-5` | – | Sejarah | 105-142 / 58, 144-162 | – | mentah |
 
