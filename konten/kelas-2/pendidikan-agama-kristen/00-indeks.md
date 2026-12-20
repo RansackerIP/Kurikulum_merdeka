@@ -1,0 +1,14 @@
+# Pendidikan Agama Kristen dan Budi Pekerti Kelas 2 — Indeks Bab
+
+Fase: A
+Buku Guru: Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas II, Veronica Hematang, 2021, ISBN 978-602-244-665-1 (`sumber/kelas-2/pendidikan-agama-kristen/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas II, Veronica Hematang, 2021, ISBN 978-602-244-705-4 (`sumber/kelas-2/pendidikan-agama-kristen/buku-siswa.pdf`)
+
+Urutan mengikuti buku (12 pelajaran). Subbab A-G sesuai Buku Siswa (judul dari Daftar Isi BS hlm. vi-vii). Tokoh buku: Ruben dan Hana (sama dengan kelas 1).
+Kode mapel: `kristen`. Nomor halaman PDF = halaman cetak + 8 (Buku Guru dan Buku Siswa). Kedua PDF berupa gambar tanpa teks; isi dibaca dengan OCR dan dicek dengan gambar halaman.
+Elemen per pelajaran diambil dari bagian Pengantar tiap pelajaran di Buku Guru.
+Buku tidak memuat soal pilihan ganda; kunci hanya untuk teka-teki/permainan tertentu. Soal disusun dari kegiatan, cerita, komik, dan ayat. Kutipan ayat ditulis persis buku. Lirik lagu Kidung Ceria tidak diketik (cek izin).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|-----------------|--------|-----------|--------|
+| 1 | Keluargaku Pemberian Tuhan | `kristen-2-1` | `bab-01-keluargaku-pemberian-tuhan/` | 1-16 / 23-38 | Allah Berkarya (subelemen Allah Pencipta dan Allah Pemelihara) | `kristen-1-7` | review-guru |
