@@ -143,3 +143,4 @@ Status:
 | 6 | kepercayaan | 7 | Indahnya Hidup Rukun | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-07-indahnya-hidup-rukun/` |
 | 6 | kepercayaan | 8 | Inspirasi Keterbatasan Diri | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-08-inspirasi-keterbatasan-diri/` |
 | 6 | kepercayaan | 9 | Kemahakuasaan Tuhan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-09-kemahakuasaan-tuhan/` |
+| 6 | kepercayaan | 10 | Ragam dan Nilai-Nilai Spiritual Kepercayaan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-10-ragam-dan-nilai-nilai-spiritual-kepercayaan/` |
