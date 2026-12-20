@@ -22,3 +22,4 @@ Buku tidak memuat soal tertulis maupun kunci jawaban; soal disusun dari kegiatan
 | 9 | Aku Rajin ke Sekolah Minggu | `kristen-1-9` | `bab-09-aku-rajin-ke-sekolah-minggu/` | 115-132 / 115-128 | `kristen-1-8` | review-guru |
 | 10 | Keragaman Suku dan Agama | `kristen-1-10` | `bab-10-keragaman-suku-dan-agama/` | 133-150 / 129-142 | `kristen-1-8` | review-guru |
 | 11 | Bersyukur untuk Matahari, Bulan, dan Bintang | `kristen-1-11` | `bab-11-bersyukur-untuk-matahari-bulan-dan-bintang/` | 151-168 / 143-156 | `kristen-1-1` | review-guru |
+| 12 | Merawat Tumbuhan di Lingkungan Rumah | `kristen-1-12` | `bab-12-merawat-tumbuhan-di-lingkungan-rumah/` | 169-193 / 157-170 | `kristen-1-11` | review-guru |
