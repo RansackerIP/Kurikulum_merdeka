@@ -10,10 +10,10 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Islam kelas 6
 
-Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam kelas 1-4): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`.
+Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam kelas 1-4): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`, `alat-kartu-asmaulhusna`, `alat-pohon-akhlak`, `alat-pohon-iman`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
-| `alat-tokoh-pai-6` | Tokoh anak PAI kelas 6 | Pendidikan Agama Islam kelas 6 | Anak SD kelas 6: laki-laki berpeci dan perempuan berkerudung, seragam sekolah dan baju muslim, dari berbagai suku. Pose dasar: mengaji, menulis, berdiskusi, berbagi, menanam pohon, berpuasa (memegang kurma saat berbuka). Diketuk: tokoh mengucap salam. Dipakai sebagai pemeran cerita dan soal. | islam-6-1 | BS hlm. 3, 18 |
+| `alat-tokoh-pai-6` | Tokoh anak PAI kelas 6 | Pendidikan Agama Islam kelas 6 | Anak SD kelas 6: laki-laki berpeci dan perempuan berkerudung, seragam sekolah dan baju muslim, dari berbagai suku. Pose dasar: mengaji, menulis, berdiskusi, berbagi, menanam pohon, berpuasa (memegang kurma saat berbuka). Diketuk: tokoh mengucap salam. Dipakai sebagai pemeran cerita dan soal. | islam-6-1, islam-6-2 | BS hlm. 3, 18 |
 | `alat-timbangan-tebal-tipis` | Timbangan tafkhīm-tarqīq | Pendidikan Agama Islam kelas 6 | Timbangan dua piring bertuliskan tafkhīm (tebal) dan tarqīq (tipis). Anak menyeret kartu kata Arab ke piring yang tepat; huruf penentu (huruf istiʿlā', ر, atau lafaz Allah) menyala dan contoh bunyinya diputar. Bisa dipakai untuk surah lain. | islam-6-1 | BS hlm. 9-10 |
 | `alat-kotak-hadiah` | Kotak hadiah tangan di atas | Pendidikan Agama Islam kelas 6 | Kotak hadiah berpita yang dibuka anak setelah menjawab tepat. Isinya bisa potongan ayat, kartu jenis pemberian (sedekah, jariah, hibah, hadiah), atau kartu sikap. Ada versi "tangan di atas, tangan di bawah" (dua tangan tanpa wajah). | islam-6-1 | BS hlm. 18-23 |
