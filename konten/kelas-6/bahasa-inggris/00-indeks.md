@@ -20,5 +20,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Lili, Alfonso, dan kucing Kimi, ditambah
 | 8 | I will go to Dufan | `big-6-8` | `bab-08-i-will-go-to-dufan/` | 74-89 / 53-60 | `big-6-7` | review-guru |
 | 9 | I will study at junior high school next year | `big-6-9` | `bab-09-i-will-study-at-junior-high-school-next-year/` | 90-96 / 61-66 | `big-6-8`, `big-6-7` | review-guru |
 | 10 | I want to be a pilot | `big-6-10` | `bab-10-i-want-to-be-a-pilot/` | 97-113 / 67-74 | `big-6-9`, `big-6-1` | review-guru |
+| 11 | My dream | `big-6-11` | `bab-11-my-dream/` | 114-119 / 75-79 | `big-6-10`, `big-6-9` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 4-5 (buku tidak menuliskan prasyarat); mohon dicek guru.
