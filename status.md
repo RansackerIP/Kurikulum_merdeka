@@ -137,3 +137,4 @@ Status:
 | 2 | seni-teater | 1 | Bermain Suara | review-guru | 2026-12-20 | `konten/kelas-2/seni-teater/bab-01-bermain-suara/` |
 | 2 | seni-teater | 2 | Bermain Peran | review-guru | 2026-12-20 | `konten/kelas-2/seni-teater/bab-02-bermain-peran/` |
 | 2 | seni-teater | 3 | Bermain Imajinasi | review-guru | 2026-12-20 | `konten/kelas-2/seni-teater/bab-03-bermain-imajinasi/` |
+| 2 | seni-teater | 4 | Bercerita | review-guru | 2026-12-20 | `konten/kelas-2/seni-teater/bab-04-bercerita/` |
