@@ -11,3 +11,4 @@ Halaman PDF = halaman cetak + 18 (Buku Guru dan Buku Siswa).
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Mengenal Lingkungan Sekitar | `pancasila-4-1` | `bab-01-mengenal-lingkungan-sekitar/` | Bhinneka Tunggal Ika; NKRI | 1-34 / 21-62 | `pancasila-3-1` (kelas 3) | review-guru |
 | 2 | Aku Anak yang Disiplin | `pancasila-4-2` | `bab-02-aku-anak-yang-disiplin/` | UUD NRI 1945 | 35-62 / 63-90 | `pancasila-4-1`; `pancasila-3-2` (kelas 3) | review-guru |
+| 3 | Kerja Sama di Lingkunganku | `pancasila-4-3` | `bab-03-kerja-sama-di-lingkunganku/` | NKRI; Pancasila | 63-96 / 91-122 | `pancasila-4-2`; `pancasila-3-3` (kelas 3) | review-guru |

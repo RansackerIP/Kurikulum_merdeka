@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-pancasila | 1 | Mengenal Lingkungan Sekitar | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-01-mengenal-lingkungan-sekitar/ |
 | 4 | pendidikan-pancasila | 2 | Aku Anak yang Disiplin | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-02-aku-anak-yang-disiplin/ |
+| 4 | pendidikan-pancasila | 3 | Kerja Sama di Lingkunganku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-pancasila/bab-03-kerja-sama-di-lingkunganku/ |
