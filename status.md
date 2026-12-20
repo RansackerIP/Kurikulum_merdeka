@@ -138,3 +138,4 @@ Status:
 | 3 | pjok | 2 | Ayo, Bermain Strategi! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-02-ayo-bermain-strategi/` |
 | 3 | pjok | 3 | Tim Hebat, Kompak Bergerak! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-03-tim-hebat-kompak-bergerak/` |
 | 3 | pjok | 4 | Aktif dan Sehat Setiap Hari | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-04-aktif-dan-sehat-setiap-hari/` |
+| 3 | pjok | 5 | Yuk, Jaga Tubuh! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-05-yuk-jaga-tubuh/` |

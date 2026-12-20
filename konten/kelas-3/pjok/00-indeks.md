@@ -12,4 +12,4 @@ Urutan mengikuti Buku Siswa. Subbab A, B, C, ... mengikuti Buku Siswa. Nomor hal
 | 2 | Ayo, Bermain Strategi! | `pjok-3-2` | `bab-02-ayo-bermain-strategi/` | 53-104 | Belajar melalui Gerak | `pjok-3-1`, `pjok-2-2` | review-guru |
 | 3 | Tim Hebat, Kompak Bergerak! | `pjok-3-3` | `bab-03-tim-hebat-kompak-bergerak/` | 105-146 | Terampil Bergerak | `pjok-3-1` | review-guru |
 | 4 | Aktif dan Sehat Setiap Hari | `pjok-3-4` | `bab-04-aktif-dan-sehat-setiap-hari/` | 147-190 | Bergaya Hidup Aktif | `pjok-3-1` | review-guru |
-| 5 | Yuk, Jaga Tubuh! | `pjok-3-5` | `bab-05-yuk-jaga-tubuh/` | 191-240 | Memilih Hidup yang Menyehatkan | `pjok-2-4`, `pjok-2-5` | mentah |
+| 5 | Yuk, Jaga Tubuh! | `pjok-3-5` | `bab-05-yuk-jaga-tubuh/` | 191-240 | Memilih Hidup yang Menyehatkan | `pjok-2-4`, `pjok-2-5` | review-guru |
