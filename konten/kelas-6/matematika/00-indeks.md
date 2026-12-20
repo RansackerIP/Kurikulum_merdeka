@@ -9,7 +9,7 @@ Urutan mengikuti buku (4 bab). Kode bab = `mtk-6-<nomor>`. Halaman yang dikutip 
 | No | Bab | Folder | Prasyarat | Status |
 |----|-----|--------|-----------|--------|
 | 1 | Pecahan dan Desimal | `bab-01-pecahan-dan-desimal/` | mtk-5-3, mtk-4-2 | review-guru |
-| 2 | Rasio | – | – | mentah |
+| 2 | Rasio | `bab-02-rasio/` | mtk-5-2, mtk-6-1 | review-guru |
 | 3 | Kubus dan Balok | – | – | mentah |
 | 4 | Peluang | – | – | mentah |
 
