@@ -134,3 +134,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-agama-buddha | 1 | Mengenal Pangeran Siddharta | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-01-mengenal-pangeran-siddharta/ |
+| 3 | pendidikan-agama-buddha | 2 | Mengenal Guru Agung Buddha Gotama | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-buddha/bab-02-mengenal-guru-agung-buddha-gotama/ |
