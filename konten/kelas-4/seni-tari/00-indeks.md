@@ -11,5 +11,5 @@ Tiap bab memuat kelima elemen (Mengalami, Menciptakan, Berpikir dan Bekerja Arti
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Mengenal Gerak dan Makna pada Permainan Tradisional Egrang | `tari-4-1` | `bab-01-gerak-dan-makna-permainan-egrang/` | 13-88 | semua (5 elemen, Tabel 1.1) | `tari-3-2` (kelas 3, disimpulkan) | review-guru |
-| 2 | Mengenal Gerak dan Makna Permainan Tradisional Engklek | `tari-4-2` | `bab-02-gerak-dan-makna-permainan-engklek/` | 89-162 | semua (5 elemen, Tabel 2.1) | `tari-4-1` | mentah |
+| 2 | Mengenal Gerak dan Makna Permainan Tradisional Engklek | `tari-4-2` | `bab-02-gerak-dan-makna-permainan-engklek/` | 89-162 | semua (5 elemen, Tabel 2.1) | `tari-4-1` | review-guru |
 | 3 | Mengenal Tari Melalui Cerita Fabel | `tari-4-3` | `bab-03-tari-melalui-cerita-fabel/` | 163-226 | semua (5 elemen, Tabel 3.1) | `tari-4-2` | mentah |

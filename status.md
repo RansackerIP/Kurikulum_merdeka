@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | seni-tari | 1 | Mengenal Gerak dan Makna pada Permainan Tradisional Egrang | review-guru | 2026-12-20 | `konten/kelas-4/seni-tari/bab-01-gerak-dan-makna-permainan-egrang/` |
+| 4 | seni-tari | 2 | Mengenal Gerak dan Makna Permainan Tradisional Engklek | review-guru | 2026-12-20 | `konten/kelas-4/seni-tari/bab-02-gerak-dan-makna-permainan-engklek/` |
