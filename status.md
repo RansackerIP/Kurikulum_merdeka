@@ -141,3 +141,4 @@ Status:
 | 6 | kepercayaan | 5 | Bangsa Berkarakter Luhur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-05-bangsa-berkarakter-luhur/` |
 | 6 | kepercayaan | 6 | Senangnya Selalu Bersyukur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-06-senangnya-selalu-bersyukur/` |
 | 6 | kepercayaan | 7 | Indahnya Hidup Rukun | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-07-indahnya-hidup-rukun/` |
+| 6 | kepercayaan | 8 | Inspirasi Keterbatasan Diri | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-08-inspirasi-keterbatasan-diri/` |
