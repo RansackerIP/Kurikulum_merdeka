@@ -6,6 +6,7 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-tokoh-jaya-lala` | Tokoh Jaya dan Lala | PJOK kelas 2 | Tokoh utama Buku Siswa PJOK kelas 2: Jaya, Lala, dan teman-teman (mis. Fino) dengan banyak pose gerak. Dipakai untuk cerita pembuka dan memperagakan gerak di semua bab. | pjok-2-1 dst. | BS hlm. 4-10 |
 | `alat-arena-permainan` | Arena permainan | PJOK kelas 2 | Lapangan tampak atas yang bisa disusun: garis, pembatas (kerucut/botol), ban bekas, simpai, kaleng, keranjang, zona aman, kebun. Tokoh bergerak di arena sesuai aturan permainan; anak menyusun zona atau menggerakkan tokoh. | pjok-2-1, pjok-2-2 | BS hlm. 24-26, 34-35, 40, 47 |
+| `alat-piring-gizi` | Piring gizi seimbang | PJOK kelas 2 | Piring Isi Piringku empat bagian (makanan pokok, sayur, lauk pauk, buah) dan kartu makanan lokal yang bisa diseret; tiga keranjang zat gizi (tenaga, pembangun, pelindung). | pjok-2-4 | BS hlm. 147-149 |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
 
