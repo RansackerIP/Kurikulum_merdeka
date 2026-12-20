@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-agama-islam | 1 | Asyiknya Belajar Surah Al-'Alaq | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-01-asyiknya-belajar-surah-al-alaq/ |
 | 3 | pendidikan-agama-islam | 2 | Ayo Mengenal Tuhan Kita | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-02-ayo-mengenal-tuhan-kita/ |
+| 3 | pendidikan-agama-islam | 3 | Perilaku Terpuji Adalah Kepribadianku | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-islam/bab-03-perilaku-terpuji-adalah-kepribadianku/ |
