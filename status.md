@@ -105,7 +105,6 @@ Status:
 | 6 | seni-rupa | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
 | 6 | seni-tari | ada (2022) | tidak ditemukan (hanya Panduan Guru) |
 | 6 | seni-teater | ada (Edisi Revisi 2025) | tidak ditemukan (hanya Panduan Guru) |
-| 6 | pendidikan-agama-islam | ada (2022) | ada (2022) |
 | 6 | pendidikan-agama-kristen | ada (2022) | ada (2022) |
 | 6 | pendidikan-agama-katolik | ada (2022) | ada (2022) |
 | 6 | pendidikan-agama-hindu | ada (2022) | ada (2022) |
@@ -134,3 +133,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 6 | pendidikan-agama-islam | 1 | Belajar Al-Qur’an dan Ḥadiṡ | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-01-belajar-al-quran-dan-hadis/ |
