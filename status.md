@@ -137,3 +137,4 @@ Status:
 | 1 | pendidikan-agama-buddha | 1 | Diriku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-01-diriku/ |
 | 1 | pendidikan-agama-buddha | 2 | Aku dan Teman-Temanku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-02-aku-dan-teman-temanku/ |
 | 1 | pendidikan-agama-buddha | 3 | Menyayangi Diri Sendiri | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-03-menyayangi-diri-sendiri/ |
+| 1 | pendidikan-agama-buddha | 4 | Menghargai Sesama | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-buddha/bab-04-menghargai-sesama/ |
