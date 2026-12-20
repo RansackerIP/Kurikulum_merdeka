@@ -1,0 +1,932 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-4-5",
+  "fase": "B",
+  "elemen": [
+    "Geometri"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-3-4"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas IV",
+      "penulis": "Hobri, Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Haris Setiya Budi, Moh. Iqbal Helmi",
+      "tahun": 2022,
+      "isbn": "978-602-244-909-6",
+      "file": "sumber/kelas-4/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas IV",
+      "penulis": "Hobri, Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Haris Setiya Budi, Moh. Iqbal Helmi",
+      "tahun": 2022,
+      "isbn": "978-602-244-908-9",
+      "file": "sumber/kelas-4/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir kelas 4, peserta didik dapat mengidentifikasi ciri-ciri berbagai bentuk bangun datar (sisi dan sudut) dari segibanyak, menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara jika memungkinkan.",
+      "elemen": "Geometri",
+      "halaman": {
+        "bukuGuru": [
+          "10"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir fase B, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000. Mereka dapat melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 1.000, dapat melakukan operasi perkalian dan pembagian bilangan cacah, dapat mengisi nilai yang belum diketahui dalam sebuah kalimat matematika, dan dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau obyek sederhana dan pola bilangan yang berkaitan dengan penjumlahan dan pengurangan bilangan cacah sampai 1.000. Peserta didik dapat menghitung perkalian dan pembagian bilangan cacah sampai 100. Mereka dapat menyelesaikan masalah berkaitan dengan kelipatan dan faktor, masalah berkaitan dengan uang menggunakan ribuan sebagai satuan. Mereka dapat membandingkan dan mengurutkan antarpecahan, serta dapat mengenali pecahan senilai. Mereka dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal, dan dapat menghubungkan pecahan desimal dan perseratusan dengan persen. Peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku, dan dapat menentukan hubungan antar-satuan baku panjang. Mereka dapat mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah. Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar dan dapat menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan satu cara atau lebih jika memungkinkan. Peserta didik dapat mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data piktogram, dan diagram batang (skala satu satuan).",
+      "elemen": "Capaian Pembelajaran Fase B",
+      "halaman": {
+        "bukuGuru": [
+          "7"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak)",
+      "halaman": {
+        "bukuGuru": [
+          "175"
+        ]
+      }
+    },
+    {
+      "teks": "menyusun (komposisi) berbagai bangun datar dengan lebih dari satu cara (jika memungkinkan)",
+      "halaman": {
+        "bukuGuru": [
+          "175"
+        ]
+      }
+    },
+    {
+      "teks": "mengurai (dekomposisi) bangun datar dengan lebih dari satu cara (jika memungkinkan)",
+      "halaman": {
+        "bukuGuru": [
+          "175"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Ciri-ciri Bangun Datar",
+      "pembagian": "buku",
+      "materiId": [
+        "segi-banyak",
+        "segi-banyak-beraturan",
+        "segitiga-sisi",
+        "segitiga-sudut",
+        "jajargenjang-dan-keluarga",
+        "layang-layang-dan-trapesium"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "178-194"
+        ],
+        "bukuSiswa": [
+          "142-166"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Komposisi (Menyusun) Bangun Datar",
+      "pembagian": "buku",
+      "materiId": [
+        "komposisi"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "195-198"
+        ],
+        "bukuSiswa": [
+          "166-169"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Dekomposisi (Mengurai) Bangun Datar",
+      "pembagian": "buku",
+      "materiId": [
+        "dekomposisi"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "198-202"
+        ],
+        "bukuSiswa": [
+          "170-173"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "182"
+        ],
+        "bukuSiswa": [
+          "146"
+        ]
+      },
+      "catatan": "Latihan 1 no. 1."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "203"
+        ],
+        "bukuSiswa": [
+          "174"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 1 gambar (c)."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "143"
+        ]
+      },
+      "catatan": "Pengertian segi banyak."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "181"
+        ],
+        "bukuSiswa": [
+          "144",
+          "145"
+        ]
+      },
+      "catatan": "Aktivitas 1 tabel no. 3."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "181"
+        ],
+        "bukuSiswa": [
+          "145"
+        ]
+      },
+      "catatan": "Aktivitas 1 tabel no. 4."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "203",
+          "204"
+        ],
+        "bukuSiswa": [
+          "175"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 6."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "182"
+        ],
+        "bukuSiswa": [
+          "146"
+        ]
+      },
+      "catatan": "Latihan 1 no. 2 (jawaban 1 dan 4: persegi dan segitiga sama sisi)."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "182"
+        ],
+        "bukuSiswa": [
+          "147"
+        ]
+      },
+      "catatan": "Latihan 1 no. 3 (jawaban 1 dan 3: segitiga siku-siku dan trapesium)."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "203"
+        ],
+        "bukuSiswa": [
+          "145",
+          "174"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 3."
+    },
+    {
+      "varianId": "p1-c4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "203"
+        ],
+        "bukuSiswa": [
+          "174"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 2 gambar (b)."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1a."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1c."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "183"
+        ],
+        "bukuSiswa": [
+          "152"
+        ]
+      },
+      "catatan": "Ayo Mengamati segitiga sama sisi."
+    },
+    {
+      "varianId": "p1-d4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "184",
+          "185"
+        ]
+      },
+      "catatan": "Ayo Mengamati BG (kesimpulan segitiga sama sisi juga sama kaki)."
+    },
+    {
+      "varianId": "p1-e1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1b."
+    },
+    {
+      "varianId": "p1-e2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1d."
+    },
+    {
+      "varianId": "p1-e3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1e."
+    },
+    {
+      "varianId": "p1-e4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "204"
+        ],
+        "bukuSiswa": [
+          "175"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 9."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1f."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 1g."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "189"
+        ]
+      },
+      "catatan": "Kesimpulan Aktivitas 5."
+    },
+    {
+      "varianId": "p2-a4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "187"
+        ],
+        "bukuSiswa": [
+          "159"
+        ]
+      },
+      "catatan": "Ayo Mengamati persegi panjang."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Ayo Berpikir no. 1."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Ayo Berpikir no. 2."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "188"
+        ],
+        "bukuSiswa": [
+          "164"
+        ]
+      },
+      "catatan": "Hubungan bangun datar no. 5."
+    },
+    {
+      "varianId": "p2-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Ayo Berpikir no. 4."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "194"
+        ],
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Latihan 2 no. 8 (BG no. 7)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "194"
+        ],
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Latihan 2 no. 9 (BG no. 8)."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "189"
+        ],
+        "bukuSiswa": [
+          "161",
+          "162"
+        ]
+      },
+      "catatan": "Aktivitas 5 no. 10b."
+    },
+    {
+      "varianId": "p2-c4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "192"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Ayo Berpikir no. 3."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "193",
+          "194"
+        ],
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Latihan 2 no. 6."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "193"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 4."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "193"
+        ],
+        "bukuSiswa": [
+          "165"
+        ]
+      },
+      "catatan": "Latihan 2 no. 5."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "188"
+        ],
+        "bukuSiswa": [
+          "160"
+        ]
+      },
+      "catatan": "Ayo Mengamati persegi."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "188"
+        ],
+        "bukuSiswa": [
+          "160"
+        ]
+      },
+      "catatan": "Ayo Mengamati belah ketupat."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "189",
+          "190"
+        ],
+        "bukuSiswa": [
+          "163"
+        ]
+      },
+      "catatan": "Ayo Mengamati segiempat sembarang."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "204"
+        ],
+        "bukuSiswa": [
+          "175"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 8."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "155"
+        ]
+      },
+      "catatan": "Aktivitas 3 tabel (segitiga l_1)."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "155"
+        ]
+      },
+      "catatan": "Aktivitas 3 tabel (segitiga l_2)."
+    },
+    {
+      "varianId": "p3-b4",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "185"
+        ],
+        "bukuSiswa": [
+          "155"
+        ]
+      },
+      "catatan": "Aktivitas 3 tabel (segitiga l_3)."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "204"
+        ],
+        "bukuSiswa": [
+          "175"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 10."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "204"
+        ],
+        "bukuSiswa": [
+          "175"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 11."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "204"
+        ],
+        "bukuSiswa": [
+          "175"
+        ]
+      },
+      "catatan": "Uji Kompetensi no. 7."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Pengantar komposisi (tangram)."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Pengantar komposisi (tangram)."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Gambar 5.1 Tangram."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "201"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Latihan 3 no. 1."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "201"
+        ],
+        "bukuSiswa": [
+          "172"
+        ]
+      },
+      "catatan": "Latihan 3 no. 1."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "170",
+          "171"
+        ]
+      },
+      "catatan": "Aktivitas 7 (contoh isian tabel)."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "197"
+        ],
+        "bukuSiswa": [
+          "166"
+        ]
+      },
+      "catatan": "Kesimpulan Aktivitas 6."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "199"
+        ],
+        "bukuSiswa": [
+          "170"
+        ]
+      },
+      "catatan": "Apersepsi dekomposisi BG."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "197"
+        ],
+        "bukuSiswa": [
+          "166",
+          "168"
+        ]
+      },
+      "catatan": "Ayo Berpikir Kreatif dan kesimpulan komposisi."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "196"
+        ],
+        "bukuSiswa": [
+          "167",
+          "168"
+        ]
+      },
+      "catatan": "Aktivitas 6 langkah 2-6."
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "200"
+        ],
+        "bukuSiswa": [
+          "171",
+          "172"
+        ]
+      },
+      "catatan": "Aktivitas 7 langkah 1-5."
+    }
+  ],
+  "alatBantu": [
+    "alat-sedotan-segi-banyak",
+    "alat-busur-derajat",
+    "alat-tabel-ciri-segiempat",
+    "alat-tangram"
+  ],
+  "usulan": [
+    {
+      "bagian": "subbab (A-C)",
+      "keterangan": "BS membagi bab menjadi A (ciri-ciri) dan B (komposisi dan dekomposisi); app memakai tiga topik Skema Pembelajaran BG hlm. 177-178 (A ciri-ciri, B komposisi, C dekomposisi) agar tiap TP punya subbab."
+    },
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A dibagi 6 bagian mengikuti urutan BS (segi banyak, beraturan, segitiga menurut sisi, menurut sudut, jajargenjang dan keluarganya, layang-layang dan trapesium). Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Aktivitas 1-7."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal. Soal uraian dijadikan pilihan atau mengurutkan."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Disusun penyusun dari Diferensiasi BG hlm. 194 dan 198 serta Pengayaan BG hlm. 212."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "trapesium-tanpa-tepat, enggan-nama-lain, susun-asal dari Miskonsepsi BG hlm. 194 dan 198; sisanya usulan penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-3-4 disimpulkan penyusun dari arahan BG hlm. 176 (materi prasyarat) dan Aktivitas 3 (mengingat macam-macam sudut).",
+    "Elemen dari Tabel Tujuan Pembelajaran Berdasar Elemen CP BG hlm. 10: bab 5 = Geometri.",
+    "Pengertian trapesium di buku 'tepat sepasang sisi sejajar' (eksklusif). Sebagian buku lain memakai pengertian inklusif; app mengikuti buku. Mohon guru meninjau.",
+    "Kunci BG hlm. 185 menulis ciri segitiga lancip 'memiliki satu sudut lancip'; kesimpulan BG hlm. 186 yang tepat 'ketiga sudutnya lancip'. App memakai kesimpulan.",
+    "Kunci BG hlm. 193 untuk ciri trapesium tertulis 'memiliki tepat sepasang sisi sama panjang'; seharusnya 'sisi sejajar' (sesuai BS hlm. 162). App memakai 'sisi sejajar'.",
+    "Nomor soal Latihan 2 di BS hlm. 166 melompat dari 6 ke 8 (tidak ada no. 7); BG menomori 7 dan 8. Rujukan soal memakai nomor BS.",
+    "Uji Kompetensi no. 5a: BS menulis 10 sisi, BG 8 sisi. No. 5c 'segi banyak beraturan dengan 5 sudut lancip' tidak mungkin (sudut segilima beraturan tumpul). Soal menggambar no. 4-5, 12-15 tidak dipakai.",
+    "Uji Kompetensi no. 4 (sudut lancip dan tumpul, kunci BG 4 dan 2) tidak dipakai karena bentuk gambar sulit dipastikan dari PDF.",
+    "Pengayaan BG hlm. 212-213 no. 1 menanyakan 'segitiga siku-siku sama sisi' dan menjawab 'Dapat'; ini tidak mungkin (sudut segitiga sama sisi semuanya lancip). Soal tidak dipakai.",
+    "BS hlm. 161 langkah 2 Aktivitas 5 tertulis 'gambar jajargenjang', seharusnya layang-layang (BG hlm. 188 benar).",
+    "Isi tabel bangun datar rumah adat (Aktivitas 7) dan motif paving (Latihan 3 no. 2) tidak punya kunci lengkap di BG; hanya contoh 2 trapesium yang dipakai."
+  ]
+}

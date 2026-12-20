@@ -1,0 +1,1567 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-4-6",
+    "kelas": 4,
+    "mapel": "mtk",
+    "nomor": 6,
+    "judul": "Piktogram dan Diagram Batang",
+    "konsep": "menyajikan dan menafsirkan data dalam piktogram (diagram gambar) dan diagram batang tegak maupun mendatar dengan skala satu satuan",
+    "tujuan": [
+      "menyajikan data dalam bentuk piktogram",
+      "menginterpretasikan data dalam bentuk piktogram",
+      "menyajikan data dalam bentuk diagram batang",
+      "menginterpretasikan data dalam bentuk diagram batang"
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas IV (2022) hlm. 215-238; Buku Siswa Matematika SD/MI Kelas IV (2022) hlm. 177-194.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 215 (nomor 1.1-1.4 di buku). Isi piktogram dan diagram ditulis lengkap di kolom gambar agar aset dibuat dengan angka yang tepat."
+  },
+  "kataKunci": [
+    {
+      "kata": "data",
+      "arti": "Kumpulan keterangan, misalnya banyak alat tulis atau warna kesukaan."
+    },
+    {
+      "kata": "piktogram",
+      "arti": "Diagram yang memakai gambar untuk menunjukkan banyak setiap kategori; disebut juga diagram gambar."
+    },
+    {
+      "kata": "keterangan gambar",
+      "arti": "Petunjuk berapa yang diwakili satu gambar, misalnya satu gambar menyatakan 4 siswa."
+    },
+    {
+      "kata": "diagram batang",
+      "arti": "Diagram yang memakai persegi panjang untuk menunjukkan banyak setiap kategori."
+    },
+    {
+      "kata": "sumbu tegak",
+      "arti": "Garis tegak pada diagram batang, misalnya untuk banyak siswa."
+    },
+    {
+      "kata": "sumbu datar",
+      "arti": "Garis mendatar pada diagram batang, misalnya untuk nama kategori."
+    },
+    {
+      "kata": "kategori",
+      "arti": "Kelompok data, misalnya jenis lomba atau warna bunga."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "piktogram-bukan-diagram",
+      "anggapan": "Mengira piktogram bukan diagram gambar.",
+      "pelurusan": "Piktogram adalah diagram gambar: banyak gambar menunjukkan banyak data."
+    },
+    {
+      "id": "skala-diabaikan",
+      "anggapan": "Menghitung gambar saja tanpa melihat keterangan, misalnya 8 gambar dibaca 8 siswa.",
+      "pelurusan": "Lihat keterangan. Bila satu gambar menyatakan 4 siswa, 8 gambar = 8 x 4 = 32 siswa."
+    },
+    {
+      "id": "baca-batang-tegak",
+      "anggapan": "Membaca diagram batang tegak dari lebar batang.",
+      "pelurusan": "Pada diagram batang tegak, baca tinggi batang pada sumbu tegak."
+    },
+    {
+      "id": "baca-batang-mendatar",
+      "anggapan": "Membaca diagram batang mendatar dari tebal batang.",
+      "pelurusan": "Pada diagram batang mendatar, baca ujung batang pada sumbu datar."
+    },
+    {
+      "id": "salah-kategori",
+      "anggapan": "Menjawab nilai terbanyak, padahal yang ditanya nama kategorinya.",
+      "pelurusan": "Baca pertanyaannya: 'apa' meminta nama kategori, 'berapa' meminta banyaknya."
+    }
+  ],
+  "materi": [
+    {
+      "id": "piktogram",
+      "judul": "Piktogram",
+      "penjelasan": [
+        "Data dapat disajikan dengan gambar.",
+        "Di kelas ada 2 papan tulis, 1 jam dinding, 1 lemari, dan 8 hiasan dinding.",
+        "Setiap benda digambar satu kali di baris kategorinya.",
+        "Diagram seperti ini disebut piktogram atau diagram gambar.",
+        "Piktogram memakai gambar untuk menunjukkan banyak setiap kategori.",
+        "Gambar dalam satu piktogram dibuat sama, misalnya gambar bunga yang sama."
+      ],
+      "contoh": [
+        "Papan tulis: 2 gambar",
+        "Jam dinding: 1 gambar",
+        "Lemari: 1 gambar",
+        "Hiasan dinding: 8 gambar"
+      ],
+      "ideInteraksi": "Anak menyeret benda dari gambar kelas ke baris kategorinya. Setiap benda yang masuk menambah satu gambar di piktogram.",
+      "gambar": [
+        "Piktogram benda di kelas: papan tulis 2, jam dinding 1, lemari 1, hiasan dinding 8."
+      ]
+    },
+    {
+      "id": "membaca-piktogram",
+      "judul": "Membaca piktogram",
+      "penjelasan": [
+        "Membaca piktogram berarti menghitung banyaknya gambar.",
+        "Karel punya 6 mobil, 4 robot, 3 pesawat, 1 puzzle, dan 9 kelereng.",
+        "Mainan paling banyak adalah kelereng, 9 buah.",
+        "Mainan paling sedikit adalah puzzle, 1 buah.",
+        "Jumlah semua mainan 6 + 4 + 3 + 1 + 9 = 23 buah.",
+        "Kita juga bisa mencari kategori dengan banyak tertentu."
+      ],
+      "contoh": [
+        "Warna kesukaan: ungu 4, kuning 2, hitam 1, merah 5",
+        "Paling disukai: merah",
+        "Jumlah siswa: 4 + 2 + 1 + 5 = 12"
+      ],
+      "ideInteraksi": "Anak mengetuk baris piktogram; gambar menyala satu per satu sambil dihitung. Tombol 'jumlahkan' menggabungkan semua baris.",
+      "gambar": [
+        "Piktogram mainan Karel: mobil 6, robot 4, pesawat 3, puzzle 1, kelereng 9.",
+        "Piktogram warna kesukaan siswa: ungu 4, kuning 2, hitam 1, merah 5."
+      ]
+    },
+    {
+      "id": "piktogram-skala",
+      "judul": "Piktogram dengan keterangan",
+      "penjelasan": [
+        "Setiap piktogram punya keterangan arti satu gambar.",
+        "Bila satu gambar menyatakan 1 siswa, banyak gambar sama dengan banyak siswa.",
+        "Bila satu gambar menyatakan 4 siswa, kalikan banyak gambar dengan 4.",
+        "Kelas IV punya 8 gambar, jadi 8 x 4 = 32 siswa.",
+        "Semua kelas punya 39 gambar, jadi 39 x 4 = 156 siswa."
+      ],
+      "contoh": [
+        "Satu gambar = 4 siswa",
+        "6 gambar = 24 siswa",
+        "8 gambar = 32 siswa"
+      ],
+      "ideInteraksi": "Anak mengubah keterangan dari 1 menjadi 4. Angka di samping setiap baris berubah, sedangkan banyak gambar tetap.",
+      "gambar": [
+        "Piktogram siswa per kelas I-VI dengan keterangan satu gambar orang menyatakan 4 siswa."
+      ]
+    },
+    {
+      "id": "diagram-batang-tegak",
+      "judul": "Diagram batang tegak",
+      "penjelasan": [
+        "Diagram batang memakai persegi panjang untuk menunjukkan banyak setiap kategori.",
+        "Diagram batang punya sumbu tegak dan sumbu datar.",
+        "Pada diagram batang tegak, kategori ada di sumbu datar.",
+        "Banyaknya dibaca dari tinggi batang pada sumbu tegak.",
+        "Batang paling tinggi menunjukkan kategori paling banyak.",
+        "Ekstrakurikuler sepak bola diikuti 9 siswa, batangnya paling tinggi."
+      ],
+      "contoh": [
+        "Sepak bola 9, tari 1, menyanyi 5, catur 2, basket 6",
+        "Catur: 2 siswa"
+      ],
+      "ideInteraksi": "Anak menarik ujung atas batang sampai garis angka yang tepat. Garis bantu mendatar muncul dari ujung batang ke sumbu tegak.",
+      "gambar": [
+        "Diagram batang tegak ekstrakurikuler: sepak bola 9, tari 1, menyanyi 5, catur 2, basket 6."
+      ]
+    },
+    {
+      "id": "diagram-batang-mendatar",
+      "judul": "Diagram batang mendatar",
+      "penjelasan": [
+        "Diagram batang juga bisa dibuat mendatar.",
+        "Pada diagram batang mendatar, kategori ada di sumbu tegak.",
+        "Banyaknya dibaca dari ujung batang pada sumbu datar.",
+        "Batang paling panjang menunjukkan kategori paling banyak.",
+        "Lomba menyanyi diikuti 8 siswa, batangnya paling panjang."
+      ],
+      "contoh": [
+        "Menyanyi 8, renang 2, bulu tangkis 5, puisi 7, lari 3, catur 5",
+        "Catur dan renang: 5 + 2 = 7 siswa"
+      ],
+      "ideInteraksi": "Tombol putar mengubah diagram batang tegak menjadi mendatar. Anak melihat bahwa nilai setiap batang tidak berubah.",
+      "gambar": [
+        "Diagram batang mendatar lomba PORSENI dengan enam batang oranye."
+      ]
+    },
+    {
+      "id": "menyajikan-data",
+      "judul": "Menyajikan data",
+      "penjelasan": [
+        "Mulailah dengan mencatat data ke tabel dua kolom: kategori dan banyaknya.",
+        "Untuk piktogram, gambar satu tanda untuk setiap data, lalu tulis keterangannya.",
+        "Untuk diagram batang, buat sumbu tegak dan sumbu datar.",
+        "Gambar batang persegi panjang setinggi banyak setiap kategori.",
+        "Data suku bangsa yang acak dapat dihitung dulu: Jawa 10, Melayu 7, Minang 7."
+      ],
+      "contoh": [
+        "Kelereng Slamet 8: gambar 8 kelereng",
+        "Buku di meja guru 4: batang setinggi 4",
+        "Jawa 10, Melayu 7, Minang 7: jumlah 24"
+      ],
+      "ideInteraksi": "Anak memasukkan data dari tabel. Piktogram dan diagram batang terbentuk berdampingan dari data yang sama.",
+      "gambar": [
+        "Tabel banyak kelereng Azizah 5, Karel 6, Putu 2, Slamet 8, Asep 5, Helen 4 di samping piktogramnya."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mendata sesuatu di rumah, misalnya warna baju di lemari, lalu membuat piktogram atau diagram batang di kertas.",
+      "belum-konsisten": "Hitung bersama alat tulis di tas, catat di tabel, lalu gambar satu tanda untuk setiap benda.",
+      "perlu-didampingi": "Mulai dari dua atau tiga kategori dengan benda nyata yang disusun berjajar seperti batang. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: membaca piktogram dengan satu gambar menyatakan satu (TP 2).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Piktogram perpustakaan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Hari apa buku paling banyak dipinjam?",
+                "gambar": "Piktogram buku dipinjam, satu kotak = 1 buku: Senin 12, Selasa 6, Rabu 9, Kamis 3, Jumat 12, Sabtu 14.",
+                "pilihan": [
+                  {
+                    "id": "sabtu",
+                    "label": "Sabtu"
+                  },
+                  {
+                    "id": "kamis",
+                    "label": "Kamis"
+                  },
+                  {
+                    "id": "jumat",
+                    "label": "Jumat"
+                  }
+                ],
+                "kunci": "sabtu",
+                "petunjuk": "Cari baris dengan kotak paling banyak.",
+                "alasan": "Sabtu ada 14 kotak, paling banyak."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa buku dipinjam hari Selasa?",
+                "gambar": "Piktogram buku dipinjam, satu kotak = 1 buku: Senin 12, Selasa 6, Rabu 9, Kamis 3, Jumat 12, Sabtu 14.",
+                "pilihan": [
+                  {
+                    "id": "9-buku",
+                    "label": "9 buku"
+                  },
+                  {
+                    "id": "6-buku",
+                    "label": "6 buku"
+                  },
+                  {
+                    "id": "3-buku",
+                    "label": "3 buku"
+                  }
+                ],
+                "kunci": "6-buku",
+                "petunjuk": "Hitung kotak di baris Selasa.",
+                "alasan": "Baris Selasa ada 6 kotak. Satu kotak = 1 buku."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Hari apa buku paling sedikit dipinjam?",
+                "gambar": "Piktogram buku dipinjam, satu kotak = 1 buku: Senin 12, Selasa 6, Rabu 9, Kamis 3, Jumat 12, Sabtu 14.",
+                "pilihan": [
+                  {
+                    "id": "selasa",
+                    "label": "Selasa"
+                  },
+                  {
+                    "id": "rabu",
+                    "label": "Rabu"
+                  },
+                  {
+                    "id": "kamis",
+                    "label": "Kamis"
+                  }
+                ],
+                "kunci": "kamis",
+                "petunjuk": "Cari baris dengan kotak paling sedikit.",
+                "alasan": "Kamis hanya 3 kotak, paling sedikit."
+              },
+              {
+                "id": "p1-a4",
+                "jenis": "pilihan",
+                "tanya": "Hari apa buku yang dipinjam sebanyak 14?",
+                "gambar": "Piktogram buku dipinjam, satu kotak = 1 buku: Senin 12, Selasa 6, Rabu 9, Kamis 3, Jumat 12, Sabtu 14.",
+                "pilihan": [
+                  {
+                    "id": "sabtu",
+                    "label": "Sabtu"
+                  },
+                  {
+                    "id": "senin",
+                    "label": "Senin"
+                  },
+                  {
+                    "id": "jumat",
+                    "label": "Jumat"
+                  }
+                ],
+                "kunci": "sabtu",
+                "petunjuk": "Cari baris yang berisi 14 kotak.",
+                "alasan": "Baris Sabtu berisi 14 kotak."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menjumlahkan dari piktogram",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa buku dipinjam hari Kamis dan Jumat?",
+                "gambar": "Piktogram buku dipinjam, satu kotak = 1 buku: Senin 12, Selasa 6, Rabu 9, Kamis 3, Jumat 12, Sabtu 14.",
+                "pilihan": [
+                  {
+                    "id": "12-buku",
+                    "label": "12 buku"
+                  },
+                  {
+                    "id": "15-buku",
+                    "label": "15 buku"
+                  },
+                  {
+                    "id": "9-buku",
+                    "label": "9 buku"
+                  }
+                ],
+                "kunci": "15-buku",
+                "petunjuk": "Hitung kotak Kamis dan Jumat, lalu jumlahkan.",
+                "alasan": "Kamis 3, Jumat 12. 3 + 12 = 15 buku."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa buku dipinjam selama satu minggu?",
+                "gambar": "Piktogram buku dipinjam, satu kotak = 1 buku: Senin 12, Selasa 6, Rabu 9, Kamis 3, Jumat 12, Sabtu 14.",
+                "pilihan": [
+                  {
+                    "id": "50-buku",
+                    "label": "50 buku"
+                  },
+                  {
+                    "id": "44-buku",
+                    "label": "44 buku"
+                  },
+                  {
+                    "id": "56-buku",
+                    "label": "56 buku"
+                  }
+                ],
+                "kunci": "56-buku",
+                "petunjuk": "Jumlahkan keenam hari.",
+                "alasan": "12 + 6 + 9 + 3 + 12 + 14 = 56 buku."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa jumlah semua mainan Karel?",
+                "gambar": "Piktogram mainan Karel: mobil 6, robot 4, pesawat 3, puzzle 1, kelereng 9.",
+                "pilihan": [
+                  {
+                    "id": "23-buah",
+                    "label": "23 buah"
+                  },
+                  {
+                    "id": "19-buah",
+                    "label": "19 buah"
+                  },
+                  {
+                    "id": "9-buah",
+                    "label": "9 buah",
+                    "kesalahan": "salah-kategori"
+                  }
+                ],
+                "kunci": "23-buah",
+                "petunjuk": "Jumlahkan semua baris.",
+                "alasan": "6 + 4 + 3 + 1 + 9 = 23 buah."
+              },
+              {
+                "id": "p1-b4",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa menyukai keempat warna?",
+                "gambar": "Piktogram warna kesukaan, satu gambar = 1 siswa: ungu 4, kuning 2, hitam 1, merah 5.",
+                "pilihan": [
+                  {
+                    "id": "11-siswa",
+                    "label": "11 siswa"
+                  },
+                  {
+                    "id": "12-siswa",
+                    "label": "12 siswa"
+                  },
+                  {
+                    "id": "5-siswa",
+                    "label": "5 siswa"
+                  }
+                ],
+                "kunci": "12-siswa",
+                "petunjuk": "Jumlahkan gambar semua warna.",
+                "alasan": "4 + 2 + 1 + 5 = 12 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Paling banyak dan paling sedikit",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Benda apa yang paling banyak di kelas?",
+                "gambar": "Piktogram benda di kelas: papan tulis 2, jam dinding 1, lemari 1, hiasan dinding 8.",
+                "pilihan": [
+                  {
+                    "id": "papan-tulis",
+                    "label": "papan tulis"
+                  },
+                  {
+                    "id": "lemari",
+                    "label": "lemari"
+                  },
+                  {
+                    "id": "hiasan-dinding",
+                    "label": "hiasan dinding"
+                  }
+                ],
+                "kunci": "hiasan-dinding",
+                "petunjuk": "Bandingkan banyak gambar tiap benda.",
+                "alasan": "Hiasan dinding ada 8, paling banyak."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Warna apa yang paling disukai?",
+                "gambar": "Piktogram warna kesukaan, satu gambar = 1 siswa: ungu 4, kuning 2, hitam 1, merah 5.",
+                "pilihan": [
+                  {
+                    "id": "merah",
+                    "label": "merah"
+                  },
+                  {
+                    "id": "ungu",
+                    "label": "ungu"
+                  },
+                  {
+                    "id": "hitam",
+                    "label": "hitam"
+                  }
+                ],
+                "kunci": "merah",
+                "petunjuk": "Cari baris dengan gambar paling banyak.",
+                "alasan": "Merah ada 5 gambar, paling banyak."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa menyukai warna hitam?",
+                "gambar": "Piktogram warna kesukaan, satu gambar = 1 siswa: ungu 4, kuning 2, hitam 1, merah 5.",
+                "pilihan": [
+                  {
+                    "id": "2-siswa",
+                    "label": "2 siswa"
+                  },
+                  {
+                    "id": "1-siswa",
+                    "label": "1 siswa"
+                  },
+                  {
+                    "id": "5-siswa",
+                    "label": "5 siswa"
+                  }
+                ],
+                "kunci": "1-siswa",
+                "petunjuk": "Hitung gambar pada baris hitam.",
+                "alasan": "Ada 1 gambar, berarti 1 siswa."
+              },
+              {
+                "id": "p1-c4",
+                "jenis": "pilihan",
+                "tanya": "Mainan apa yang paling sedikit dimiliki Karel?",
+                "gambar": "Piktogram mainan Karel: mobil 6, robot 4, pesawat 3, puzzle 1, kelereng 9.",
+                "pilihan": [
+                  {
+                    "id": "pesawat",
+                    "label": "pesawat"
+                  },
+                  {
+                    "id": "kelereng",
+                    "label": "kelereng"
+                  },
+                  {
+                    "id": "puzzle",
+                    "label": "puzzle"
+                  }
+                ],
+                "kunci": "puzzle",
+                "petunjuk": "Cari baris dengan gambar paling sedikit.",
+                "alasan": "Puzzle hanya 1 buah."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Mengenal piktogram",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pilihan",
+                "tanya": "Apa nama lain piktogram?",
+                "pilihan": [
+                  {
+                    "id": "diagram-gambar",
+                    "label": "diagram gambar"
+                  },
+                  {
+                    "id": "diagram-batang",
+                    "label": "diagram batang",
+                    "kesalahan": "piktogram-bukan-diagram"
+                  },
+                  {
+                    "id": "tabel-turus",
+                    "label": "tabel turus"
+                  }
+                ],
+                "kunci": "diagram-gambar",
+                "petunjuk": "Piktogram memakai gambar.",
+                "alasan": "Piktogram disebut juga diagram gambar."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara membaca piktogram?",
+                "pilihan": [
+                  {
+                    "id": "mengukur-tinggi-batang",
+                    "label": "mengukur tinggi batang"
+                  },
+                  {
+                    "id": "menghitung-banyak-gambar",
+                    "label": "menghitung banyak gambar"
+                  },
+                  {
+                    "id": "membaca-warna-gambar",
+                    "label": "membaca warna gambar"
+                  }
+                ],
+                "kunci": "menghitung-banyak-gambar",
+                "petunjuk": "Lihat kotak Ingat di buku.",
+                "alasan": "Membaca piktogram dengan memperhatikan banyaknya gambar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: piktogram dengan keterangan dan menyajikan data ke piktogram (TP 1, 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Satu gambar menyatakan 4 siswa",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak siswa kelas IV?",
+                "gambar": "Piktogram siswa per kelas, satu gambar orang = 4 siswa: kelas I 6 gambar, II 6, III 7, IV 8, V 5, VI 7.",
+                "pilihan": [
+                  {
+                    "id": "8-siswa",
+                    "label": "8 siswa",
+                    "kesalahan": "skala-diabaikan"
+                  },
+                  {
+                    "id": "28-siswa",
+                    "label": "28 siswa"
+                  },
+                  {
+                    "id": "32-siswa",
+                    "label": "32 siswa"
+                  }
+                ],
+                "kunci": "32-siswa",
+                "petunjuk": "Satu gambar menyatakan 4 siswa.",
+                "alasan": "Kelas IV ada 8 gambar. 8 x 4 = 32 siswa."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kelas berapa yang siswanya paling sedikit?",
+                "gambar": "Piktogram siswa per kelas, satu gambar orang = 4 siswa: kelas I 6 gambar, II 6, III 7, IV 8, V 5, VI 7.",
+                "pilihan": [
+                  {
+                    "id": "kelas-v",
+                    "label": "kelas V"
+                  },
+                  {
+                    "id": "kelas-i",
+                    "label": "kelas I"
+                  },
+                  {
+                    "id": "kelas-iii",
+                    "label": "kelas III"
+                  }
+                ],
+                "kunci": "kelas-v",
+                "petunjuk": "Cari baris dengan gambar paling sedikit.",
+                "alasan": "Kelas V hanya 5 gambar, yaitu 20 siswa."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kelas mana yang siswanya 24?",
+                "gambar": "Piktogram siswa per kelas, satu gambar orang = 4 siswa: kelas I 6 gambar, II 6, III 7, IV 8, V 5, VI 7.",
+                "pilihan": [
+                  {
+                    "id": "kelas-iii-dan-vi",
+                    "label": "kelas III dan VI"
+                  },
+                  {
+                    "id": "kelas-i-dan-ii",
+                    "label": "kelas I dan II"
+                  },
+                  {
+                    "id": "kelas-iv",
+                    "label": "kelas IV"
+                  }
+                ],
+                "kunci": "kelas-i-dan-ii",
+                "petunjuk": "24 dibagi 4 = 6 gambar.",
+                "alasan": "Kelas I dan II masing-masing 6 gambar. 6 x 4 = 24 siswa."
+              },
+              {
+                "id": "p2-a4",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak siswa seluruh kelas?",
+                "gambar": "Piktogram siswa per kelas, satu gambar orang = 4 siswa: kelas I 6 gambar, II 6, III 7, IV 8, V 5, VI 7.",
+                "pilihan": [
+                  {
+                    "id": "39-siswa",
+                    "label": "39 siswa",
+                    "kesalahan": "skala-diabaikan"
+                  },
+                  {
+                    "id": "160-siswa",
+                    "label": "160 siswa"
+                  },
+                  {
+                    "id": "156-siswa",
+                    "label": "156 siswa"
+                  }
+                ],
+                "kunci": "156-siswa",
+                "petunjuk": "Hitung semua gambar, lalu kalikan 4.",
+                "alasan": "Ada 39 gambar. 39 x 4 = 156 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Piktogram transportasi",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Transportasi apa yang paling banyak dipakai?",
+                "gambar": "Piktogram alat transportasi, satu gambar orang = 1 siswa: mobil 3, sepeda motor 14, becak 5, jalan kaki 8.",
+                "pilihan": [
+                  {
+                    "id": "sepeda-motor",
+                    "label": "sepeda motor"
+                  },
+                  {
+                    "id": "jalan-kaki",
+                    "label": "jalan kaki"
+                  },
+                  {
+                    "id": "mobil",
+                    "label": "mobil"
+                  }
+                ],
+                "kunci": "sepeda-motor",
+                "petunjuk": "Cari baris dengan gambar paling banyak.",
+                "alasan": "Sepeda motor 14 siswa, paling banyak."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa naik becak atau kendaraan lain?",
+                "gambar": "Piktogram alat transportasi, satu gambar orang = 1 siswa: mobil 3, sepeda motor 14, becak 5, jalan kaki 8.",
+                "pilihan": [
+                  {
+                    "id": "3-siswa",
+                    "label": "3 siswa"
+                  },
+                  {
+                    "id": "5-siswa",
+                    "label": "5 siswa"
+                  },
+                  {
+                    "id": "8-siswa",
+                    "label": "8 siswa"
+                  }
+                ],
+                "kunci": "5-siswa",
+                "petunjuk": "Hitung gambar pada baris becak.",
+                "alasan": "Ada 5 gambar, berarti 5 siswa."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa naik mobil dan jalan kaki?",
+                "gambar": "Piktogram alat transportasi, satu gambar orang = 1 siswa: mobil 3, sepeda motor 14, becak 5, jalan kaki 8.",
+                "pilihan": [
+                  {
+                    "id": "8-siswa",
+                    "label": "8 siswa"
+                  },
+                  {
+                    "id": "17-siswa",
+                    "label": "17 siswa"
+                  },
+                  {
+                    "id": "11-siswa",
+                    "label": "11 siswa"
+                  }
+                ],
+                "kunci": "11-siswa",
+                "petunjuk": "Jumlahkan baris mobil dan jalan kaki.",
+                "alasan": "Mobil 3, jalan kaki 8. 3 + 8 = 11 siswa."
+              },
+              {
+                "id": "p2-b4",
+                "jenis": "pilihan",
+                "tanya": "Berapa jumlah siswa kelas IV?",
+                "gambar": "Piktogram alat transportasi, satu gambar orang = 1 siswa: mobil 3, sepeda motor 14, becak 5, jalan kaki 8.",
+                "pilihan": [
+                  {
+                    "id": "30-siswa",
+                    "label": "30 siswa"
+                  },
+                  {
+                    "id": "27-siswa",
+                    "label": "27 siswa"
+                  },
+                  {
+                    "id": "14-siswa",
+                    "label": "14 siswa"
+                  }
+                ],
+                "kunci": "30-siswa",
+                "petunjuk": "Jumlahkan semua baris.",
+                "alasan": "3 + 14 + 5 + 8 = 30 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menyajikan piktogram",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa gambar kelereng di baris Slamet?",
+                "gambar": "Tabel kelereng: Azizah 5, Karel 6, Putu 2, Slamet 8, Asep 5, Helen 4.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "8",
+                "petunjuk": "Satu gambar menyatakan 1 kelereng.",
+                "alasan": "Slamet punya 8 kelereng, jadi digambar 8 kelereng."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Dua anak barisnya sama panjang. Siapa mereka?",
+                "gambar": "Tabel kelereng: Azizah 5, Karel 6, Putu 2, Slamet 8, Asep 5, Helen 4.",
+                "pilihan": [
+                  {
+                    "id": "karel-dan-helen",
+                    "label": "Karel dan Helen"
+                  },
+                  {
+                    "id": "putu-dan-slamet",
+                    "label": "Putu dan Slamet"
+                  },
+                  {
+                    "id": "azizah-dan-asep",
+                    "label": "Azizah dan Asep"
+                  }
+                ],
+                "kunci": "azizah-dan-asep",
+                "petunjuk": "Cari banyak kelereng yang sama.",
+                "alasan": "Azizah dan Asep sama-sama 5 kelereng."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa gambar buku pada piktogram meja guru?",
+                "gambar": "Tabel benda di meja guru: buku 4, taplak meja 1, spidol 3, penghapus 1, pulpen 2.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Satu gambar menyatakan 1 benda.",
+                "alasan": "Ada 4 buku, jadi digambar 4 buku."
+              },
+              {
+                "id": "p2-c4",
+                "jenis": "pilihan",
+                "tanya": "Satu gambar menyatakan 5 tangkai. Berapa gambar untuk 15 tangkai?",
+                "pilihan": [
+                  {
+                    "id": "15-gambar",
+                    "label": "15 gambar",
+                    "kesalahan": "skala-diabaikan"
+                  },
+                  {
+                    "id": "3-gambar",
+                    "label": "3 gambar"
+                  },
+                  {
+                    "id": "5-gambar",
+                    "label": "5 gambar"
+                  }
+                ],
+                "kunci": "3-gambar",
+                "petunjuk": "15 dibagi 5.",
+                "alasan": "15 : 5 = 3, jadi digambar 3 bunga."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Mengurutkan dari piktogram",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan hari dari buku paling sedikit dipinjam.",
+                "butir": [
+                  "Kamis",
+                  "Selasa",
+                  "Rabu",
+                  "Senin",
+                  "Sabtu"
+                ],
+                "petunjuk": "Hitung kotak setiap hari.",
+                "alasan": "Kamis 3, Selasa 6, Rabu 9, Senin 12, Sabtu 14."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan transportasi dari paling sedikit dipakai.",
+                "butir": [
+                  "mobil",
+                  "becak atau kendaraan lain",
+                  "jalan kaki",
+                  "sepeda motor"
+                ],
+                "petunjuk": "Hitung gambar tiap baris.",
+                "alasan": "Mobil 3, becak 5, jalan kaki 8, sepeda motor 14."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: membaca diagram batang tegak (TP 4).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Diagram batang ekstrakurikuler",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa mengikuti catur?",
+                "gambar": "Diagram batang tegak ekstrakurikuler: sepak bola 9, tari 1, menyanyi 5, catur 2, basket 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "1-siswa",
+                    "label": "1 siswa"
+                  },
+                  {
+                    "id": "5-siswa",
+                    "label": "5 siswa"
+                  },
+                  {
+                    "id": "2-siswa",
+                    "label": "2 siswa"
+                  }
+                ],
+                "kunci": "2-siswa",
+                "petunjuk": "Lihat tinggi batang catur pada sumbu tegak.",
+                "alasan": "Batang catur setinggi 2, jadi 2 siswa."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Ekstrakurikuler apa yang paling banyak diikuti?",
+                "gambar": "Diagram batang tegak ekstrakurikuler: sepak bola 9, tari 1, menyanyi 5, catur 2, basket 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "sepak-bola",
+                    "label": "sepak bola"
+                  },
+                  {
+                    "id": "basket",
+                    "label": "basket"
+                  },
+                  {
+                    "id": "menyanyi",
+                    "label": "menyanyi"
+                  }
+                ],
+                "kunci": "sepak-bola",
+                "petunjuk": "Cari batang paling tinggi.",
+                "alasan": "Batang sepak bola paling tinggi, 9 siswa."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Ekstrakurikuler apa yang paling sedikit diikuti?",
+                "gambar": "Diagram batang tegak ekstrakurikuler: sepak bola 9, tari 1, menyanyi 5, catur 2, basket 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "catur",
+                    "label": "catur"
+                  },
+                  {
+                    "id": "tari",
+                    "label": "tari"
+                  },
+                  {
+                    "id": "menyanyi",
+                    "label": "menyanyi"
+                  }
+                ],
+                "kunci": "tari",
+                "petunjuk": "Cari batang paling rendah.",
+                "alasan": "Batang tari paling rendah, 1 siswa."
+              },
+              {
+                "id": "p3-a4",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa mengikuti basket dan menyanyi?",
+                "gambar": "Diagram batang tegak ekstrakurikuler: sepak bola 9, tari 1, menyanyi 5, catur 2, basket 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "10-siswa",
+                    "label": "10 siswa"
+                  },
+                  {
+                    "id": "6-siswa",
+                    "label": "6 siswa"
+                  },
+                  {
+                    "id": "11-siswa",
+                    "label": "11 siswa"
+                  }
+                ],
+                "kunci": "11-siswa",
+                "petunjuk": "Baca kedua batang lalu jumlahkan.",
+                "alasan": "Basket 6, menyanyi 5. 6 + 5 = 11 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Diagram batang lomba",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Lomba apa yang paling banyak diikuti?",
+                "gambar": "Diagram batang tegak lomba kelas IV, skala 2: Matematika 15, IPA 6, Bahasa Inggris 11, Puisi 3, Pengetahuan Umum 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "matematika",
+                    "label": "Matematika"
+                  },
+                  {
+                    "id": "bahasa-inggris",
+                    "label": "Bahasa Inggris"
+                  },
+                  {
+                    "id": "ipa",
+                    "label": "IPA"
+                  }
+                ],
+                "kunci": "matematika",
+                "petunjuk": "Cari batang paling tinggi.",
+                "alasan": "Batang Matematika paling tinggi, 15 siswa."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Lomba apa yang diikuti 3 siswa?",
+                "gambar": "Diagram batang tegak lomba kelas IV, skala 2: Matematika 15, IPA 6, Bahasa Inggris 11, Puisi 3, Pengetahuan Umum 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "ipa",
+                    "label": "IPA"
+                  },
+                  {
+                    "id": "puisi",
+                    "label": "Puisi"
+                  },
+                  {
+                    "id": "pengetahuan-umum",
+                    "label": "Pengetahuan Umum"
+                  }
+                ],
+                "kunci": "puisi",
+                "petunjuk": "Cari batang setinggi 3.",
+                "alasan": "Batang Puisi berhenti di antara 2 dan 4, yaitu 3."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa ikut lomba IPA dan Pengetahuan Umum?",
+                "gambar": "Diagram batang tegak lomba kelas IV, skala 2: Matematika 15, IPA 6, Bahasa Inggris 11, Puisi 3, Pengetahuan Umum 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "6-siswa",
+                    "label": "6 siswa"
+                  },
+                  {
+                    "id": "17-siswa",
+                    "label": "17 siswa"
+                  },
+                  {
+                    "id": "12-siswa",
+                    "label": "12 siswa"
+                  }
+                ],
+                "kunci": "12-siswa",
+                "petunjuk": "Baca kedua batang lalu jumlahkan.",
+                "alasan": "IPA 6, Pengetahuan Umum 6. 6 + 6 = 12 siswa."
+              },
+              {
+                "id": "p3-b4",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa mengikuti lomba matematika?",
+                "gambar": "Diagram batang tegak lomba kelas IV, skala 2: Matematika 15, IPA 6, Bahasa Inggris 11, Puisi 3, Pengetahuan Umum 6 siswa.",
+                "pilihan": [
+                  {
+                    "id": "15-siswa",
+                    "label": "15 siswa"
+                  },
+                  {
+                    "id": "14-siswa",
+                    "label": "14 siswa"
+                  },
+                  {
+                    "id": "16-siswa",
+                    "label": "16 siswa"
+                  }
+                ],
+                "kunci": "15-siswa",
+                "petunjuk": "Batang Matematika berhenti di antara 14 dan 16.",
+                "alasan": "Batang Matematika menunjukkan 15 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Mengenal diagram batang",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Diagram batang memakai bangun apa?",
+                "pilihan": [
+                  {
+                    "id": "lingkaran",
+                    "label": "lingkaran"
+                  },
+                  {
+                    "id": "persegi-panjang",
+                    "label": "persegi panjang"
+                  },
+                  {
+                    "id": "segitiga",
+                    "label": "segitiga"
+                  }
+                ],
+                "kunci": "persegi-panjang",
+                "petunjuk": "Lihat bentuk batangnya.",
+                "alasan": "Diagram batang memakai persegi panjang untuk menunjukkan banyak tiap kategori."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Diagram batang tegak dibaca dari?",
+                "pilihan": [
+                  {
+                    "id": "lebar-batang",
+                    "label": "lebar batang",
+                    "kesalahan": "baca-batang-tegak"
+                  },
+                  {
+                    "id": "warna-batang",
+                    "label": "warna batang"
+                  },
+                  {
+                    "id": "tinggi-batang",
+                    "label": "tinggi batang"
+                  }
+                ],
+                "kunci": "tinggi-batang",
+                "petunjuk": "Ujung batang menunjuk angka di sumbu tegak.",
+                "alasan": "Diagram batang tegak dibaca dari tinggi persegi panjang."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Pada diagram batang tegak, sumbu tegak menunjukkan?",
+                "pilihan": [
+                  {
+                    "id": "banyaknya",
+                    "label": "banyaknya"
+                  },
+                  {
+                    "id": "nama-kategori",
+                    "label": "nama kategori"
+                  },
+                  {
+                    "id": "warna-batang",
+                    "label": "warna batang"
+                  }
+                ],
+                "kunci": "banyaknya",
+                "petunjuk": "Lihat Aktivitas 3 langkah 4.",
+                "alasan": "Sumbu tegak untuk banyak alat tulis, sumbu datar untuk nama alat tulis."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: diagram batang mendatar dan menyajikan data ke diagram batang (TP 3, 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Diagram batang PORSENI",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Lomba apa yang paling banyak diikuti?",
+                "gambar": "Diagram batang mendatar PORSENI: menyanyi 8, renang 2, bulu tangkis 5, puisi 7, lari 3, catur 5 siswa.",
+                "pilihan": [
+                  {
+                    "id": "puisi",
+                    "label": "puisi"
+                  },
+                  {
+                    "id": "menyanyi",
+                    "label": "menyanyi"
+                  },
+                  {
+                    "id": "bulu-tangkis",
+                    "label": "bulu tangkis"
+                  }
+                ],
+                "kunci": "menyanyi",
+                "petunjuk": "Cari batang paling panjang.",
+                "alasan": "Batang menyanyi paling panjang, 8 siswa."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Lomba apa yang diikuti 3 siswa?",
+                "gambar": "Diagram batang mendatar PORSENI: menyanyi 8, renang 2, bulu tangkis 5, puisi 7, lari 3, catur 5 siswa.",
+                "pilihan": [
+                  {
+                    "id": "renang",
+                    "label": "renang"
+                  },
+                  {
+                    "id": "catur",
+                    "label": "catur"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "lari"
+                  }
+                ],
+                "kunci": "lari",
+                "petunjuk": "Cari batang yang ujungnya di angka 3.",
+                "alasan": "Batang lari berhenti di angka 3."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa ikut lomba catur dan renang?",
+                "gambar": "Diagram batang mendatar PORSENI: menyanyi 8, renang 2, bulu tangkis 5, puisi 7, lari 3, catur 5 siswa.",
+                "pilihan": [
+                  {
+                    "id": "7-siswa",
+                    "label": "7 siswa"
+                  },
+                  {
+                    "id": "5-siswa",
+                    "label": "5 siswa"
+                  },
+                  {
+                    "id": "8-siswa",
+                    "label": "8 siswa"
+                  }
+                ],
+                "kunci": "7-siswa",
+                "petunjuk": "Baca kedua batang lalu jumlahkan.",
+                "alasan": "Catur 5, renang 2. 5 + 2 = 7 siswa."
+              },
+              {
+                "id": "p4-a4",
+                "jenis": "pilihan",
+                "tanya": "Lomba apa yang paling sedikit diikuti?",
+                "gambar": "Diagram batang mendatar PORSENI: menyanyi 8, renang 2, bulu tangkis 5, puisi 7, lari 3, catur 5 siswa.",
+                "pilihan": [
+                  {
+                    "id": "lari",
+                    "label": "lari"
+                  },
+                  {
+                    "id": "renang",
+                    "label": "renang"
+                  },
+                  {
+                    "id": "puisi",
+                    "label": "puisi"
+                  }
+                ],
+                "kunci": "renang",
+                "petunjuk": "Cari batang paling pendek.",
+                "alasan": "Batang renang paling pendek, 2 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Diagram batang bunga",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Bunga apa yang paling banyak di taman?",
+                "gambar": "Diagram batang mendatar bunga di taman: mawar 5, kertas 9, sepatu 4, matahari 3, melati 8, anggrek 7.",
+                "pilihan": [
+                  {
+                    "id": "bunga-melati",
+                    "label": "bunga melati"
+                  },
+                  {
+                    "id": "bunga-anggrek",
+                    "label": "bunga anggrek"
+                  },
+                  {
+                    "id": "bunga-kertas",
+                    "label": "bunga kertas"
+                  }
+                ],
+                "kunci": "bunga-kertas",
+                "petunjuk": "Cari batang paling panjang.",
+                "alasan": "Bunga kertas 9, paling banyak."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Bunga apa yang berjumlah 8?",
+                "gambar": "Diagram batang mendatar bunga di taman: mawar 5, kertas 9, sepatu 4, matahari 3, melati 8, anggrek 7.",
+                "pilihan": [
+                  {
+                    "id": "bunga-melati",
+                    "label": "bunga melati"
+                  },
+                  {
+                    "id": "bunga-anggrek",
+                    "label": "bunga anggrek"
+                  },
+                  {
+                    "id": "bunga-kertas",
+                    "label": "bunga kertas"
+                  }
+                ],
+                "kunci": "bunga-melati",
+                "petunjuk": "Cari batang yang ujungnya di angka 8.",
+                "alasan": "Bunga melati ada 8."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa bunga kertas dan bunga anggrek?",
+                "gambar": "Diagram batang mendatar bunga di taman: mawar 5, kertas 9, sepatu 4, matahari 3, melati 8, anggrek 7.",
+                "pilihan": [
+                  {
+                    "id": "15-bunga",
+                    "label": "15 bunga"
+                  },
+                  {
+                    "id": "16-bunga",
+                    "label": "16 bunga"
+                  },
+                  {
+                    "id": "17-bunga",
+                    "label": "17 bunga"
+                  }
+                ],
+                "kunci": "16-bunga",
+                "petunjuk": "Baca kedua batang lalu jumlahkan.",
+                "alasan": "Kertas 9, anggrek 7. 9 + 7 = 16 bunga."
+              },
+              {
+                "id": "p4-b4",
+                "jenis": "pilihan",
+                "tanya": "Bunga apa yang paling sedikit?",
+                "gambar": "Diagram batang mendatar bunga di taman: mawar 5, kertas 9, sepatu 4, matahari 3, melati 8, anggrek 7.",
+                "pilihan": [
+                  {
+                    "id": "bunga-sepatu",
+                    "label": "bunga sepatu"
+                  },
+                  {
+                    "id": "bunga-mawar",
+                    "label": "bunga mawar"
+                  },
+                  {
+                    "id": "bunga-matahari",
+                    "label": "bunga matahari"
+                  }
+                ],
+                "kunci": "bunga-matahari",
+                "petunjuk": "Cari batang paling pendek.",
+                "alasan": "Bunga matahari 3, paling sedikit."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Dari data ke diagram",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa bersuku Jawa?",
+                "kutipan": "Jawa, Melayu, Minang, Melayu, Jawa, Minang, Jawa, Melayu, Jawa, Jawa, Melayu, Melayu, Jawa, Minang, Minang, Minang, Melayu, Jawa, Minang, Jawa, Melayu, Jawa, Jawa, Minang",
+                "pilihan": [
+                  {
+                    "id": "10-siswa",
+                    "label": "10 siswa"
+                  },
+                  {
+                    "id": "7-siswa",
+                    "label": "7 siswa"
+                  },
+                  {
+                    "id": "24-siswa",
+                    "label": "24 siswa"
+                  }
+                ],
+                "kunci": "10-siswa",
+                "petunjuk": "Hitung kata Jawa satu per satu, pakai turus.",
+                "alasan": "Ada 10 siswa bersuku Jawa, 7 Melayu, dan 7 Minang."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak siswa kelas 4 seluruhnya?",
+                "gambar": "Diagram batang suku bangsa siswa: Jawa 10, Melayu 7, Minang 7.",
+                "pilihan": [
+                  {
+                    "id": "17-siswa",
+                    "label": "17 siswa"
+                  },
+                  {
+                    "id": "24-siswa",
+                    "label": "24 siswa"
+                  },
+                  {
+                    "id": "21-siswa",
+                    "label": "21 siswa"
+                  }
+                ],
+                "kunci": "24-siswa",
+                "petunjuk": "Jumlahkan banyak tiap suku.",
+                "alasan": "10 + 7 + 7 = 24 siswa."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Pada diagram batang meja guru, batang mana paling tinggi?",
+                "gambar": "Tabel benda di meja guru: buku 4, taplak meja 1, spidol 3, penghapus 1, pulpen 2.",
+                "pilihan": [
+                  {
+                    "id": "spidol",
+                    "label": "spidol"
+                  },
+                  {
+                    "id": "pulpen",
+                    "label": "pulpen"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "buku"
+                  }
+                ],
+                "kunci": "buku",
+                "petunjuk": "Banyak terbesar membuat batang paling tinggi.",
+                "alasan": "Buku ada 4, paling banyak, jadi batangnya paling tinggi."
+              },
+              {
+                "id": "p4-c4",
+                "jenis": "pilihan",
+                "tanya": "Dua batang mana yang sama panjang?",
+                "gambar": "Tabel benda di meja guru: buku 4, taplak meja 1, spidol 3, penghapus 1, pulpen 2.",
+                "pilihan": [
+                  {
+                    "id": "taplak-meja-dan-penghapus",
+                    "label": "taplak meja dan penghapus"
+                  },
+                  {
+                    "id": "buku-dan-spidol",
+                    "label": "buku dan spidol"
+                  },
+                  {
+                    "id": "spidol-dan-pulpen",
+                    "label": "spidol dan pulpen"
+                  }
+                ],
+                "kunci": "taplak-meja-dan-penghapus",
+                "petunjuk": "Cari benda yang banyaknya sama.",
+                "alasan": "Taplak meja dan penghapus sama-sama 1."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Membaca diagram mendatar",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Diagram batang mendatar dibaca dari?",
+                "pilihan": [
+                  {
+                    "id": "tebal-batang",
+                    "label": "tebal batang",
+                    "kesalahan": "baca-batang-mendatar"
+                  },
+                  {
+                    "id": "ujung-batang-di-sumbu-datar",
+                    "label": "ujung batang di sumbu datar"
+                  },
+                  {
+                    "id": "warna-batang",
+                    "label": "warna batang"
+                  }
+                ],
+                "kunci": "ujung-batang-di-sumbu-datar",
+                "petunjuk": "Batangnya memanjang ke kanan.",
+                "alasan": "Ujung batang menunjuk angka di sumbu datar. Buku menyebutnya lebar persegi panjang."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Pada diagram batang mendatar bunga, sumbu tegak berisi?",
+                "pilihan": [
+                  {
+                    "id": "banyak-bunga",
+                    "label": "banyak bunga"
+                  },
+                  {
+                    "id": "skala-angka",
+                    "label": "skala angka"
+                  },
+                  {
+                    "id": "warna-bunga",
+                    "label": "warna bunga"
+                  }
+                ],
+                "kunci": "warna-bunga",
+                "petunjuk": "Lihat Aktivitas 4 langkah 3.",
+                "alasan": "Sumbu tegak untuk warna bunga, sumbu datar untuk banyak bunga."
+              }
+            ]
+          },
+          {
+            "id": "p4-e",
+            "ringkas": "Mengurutkan dari diagram batang",
+            "varian": [
+              {
+                "id": "p4-e1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan lomba PORSENI dari paling sedikit peserta.",
+                "butir": [
+                  "renang",
+                  "lari",
+                  "bulu tangkis",
+                  "puisi",
+                  "menyanyi"
+                ],
+                "petunjuk": "Bandingkan panjang batang.",
+                "alasan": "Renang 2, lari 3, bulu tangkis 5, puisi 7, menyanyi 8."
+              },
+              {
+                "id": "p4-e2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan bunga dari yang paling sedikit.",
+                "butir": [
+                  "bunga matahari",
+                  "bunga sepatu",
+                  "bunga mawar",
+                  "bunga anggrek",
+                  "bunga melati",
+                  "bunga kertas"
+                ],
+                "petunjuk": "Bandingkan panjang batang.",
+                "alasan": "Matahari 3, sepatu 4, mawar 5, anggrek 7, melati 8, kertas 9."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Piktogram atau diagram gambar memakai gambar untuk menunjukkan banyak setiap kategori.",
+    "Baca keterangan piktogram: bila satu gambar menyatakan 4, kalikan banyak gambar dengan 4.",
+    "Diagram batang memakai persegi panjang dan punya sumbu tegak serta sumbu datar.",
+    "Diagram batang tegak dibaca dari tinggi batang; diagram batang mendatar dibaca dari ujung batang.",
+    "Dari piktogram dan diagram batang kita mencari data paling banyak, paling sedikit, dan jumlah seluruhnya."
+  ],
+  "ideGame": "Reporter Data Kelas: anak mendata isi tas atau warna bunga di halaman sekolah (Aktivitas 1-4), memilih bentuk sajian piktogram atau diagram batang, lalu menjawab tiga pertanyaan pembaca: paling banyak, paling sedikit, dan jumlah seluruhnya."
+}
