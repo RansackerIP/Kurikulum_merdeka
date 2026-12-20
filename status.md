@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pendidikan-agama-khonghucu | 1 | Semangat Berbakti | review-guru | 2026-12-20 | `konten/kelas-2/pendidikan-agama-khonghucu/bab-01-semangat-berbakti/` |
+| 2 | pendidikan-agama-khonghucu | 2 | Aku Ciptaan Tian | review-guru | 2026-12-20 | `konten/kelas-2/pendidikan-agama-khonghucu/bab-02-aku-ciptaan-tian/` |

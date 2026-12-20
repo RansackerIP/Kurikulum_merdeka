@@ -14,7 +14,7 @@ Prasyarat lintas kelas disimpulkan penyusun (buku tidak menulis prasyarat).
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Semangat Berbakti | `khonghucu-2-1` | `bab-01-semangat-berbakti/` | 1-40 / 47-70 | `khonghucu-1-5` | review-guru |
-| 2 | Aku Ciptaan Tian | `khonghucu-2-2` | `bab-02-aku-ciptaan-tian/` | 41-92 / 71-96 | `khonghucu-1-1`, `khonghucu-1-4` | mentah |
+| 2 | Aku Ciptaan Tian | `khonghucu-2-2` | `bab-02-aku-ciptaan-tian/` | 41-92 / 71-96 | `khonghucu-1-1`, `khonghucu-1-4` | review-guru |
 | 3 | Teladanku | `khonghucu-2-3` | `bab-03-teladanku/` | 93-120 / 97-110 | `khonghucu-1-3` | mentah |
 | 4 | Aku Beribadah | `khonghucu-2-4` | `bab-04-aku-beribadah/` | 121-152 / 111-130 | `khonghucu-1-5`, `khonghucu-1-6` | mentah |
 | 5 | Keluargaku Harmonis | `khonghucu-2-5` | `bab-05-keluargaku-harmonis/` | 153-174 / 131-144 | `khonghucu-2-1` | mentah |

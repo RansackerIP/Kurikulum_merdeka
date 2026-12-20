@@ -15,3 +15,4 @@ Alat baru dari Pendidikan Agama Khonghucu kelas 2. Agama Khonghucu kelas 2 juga 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-kartu-empat-pantangan` | Empat kartu pantangan | Pendidikan Agama Khonghucu kelas 2 | Empat kartu: yang tidak susila jangan dilihat (ikon mata), didengar (telinga), diucapkan (mulut), dilakukan (tangan). Kartu dibalik menampilkan kalimatnya; anak menyeret gambar perbuatan ke kartu yang cocok. | khonghucu-2-1 | BS hlm. 25, 28-29; BG hlm. 62-63 |
+| `alat-jadwal-harian` | Papan jadwal kegiatan sehari-hari | Pendidikan Agama Khonghucu kelas 2 | Papan jam dengan kartu kegiatan (bangun, mandi, sarapan, sekolah, belajar, bermain, tidur). Anak menyusun kartu sesuai urutan waktu; kartu yang tepat terkunci. | khonghucu-2-2 | BS hlm. 55-57, 62; BG hlm. 79-81 |
