@@ -12,7 +12,7 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 1 | Aku Cinta Al-Qur'an | `islam-1-1` | `bab-01-aku-cinta-al-quran/` | 1-16 / 11-34 | – | review-guru |
 | 2 | Mengenal Rukun Iman | `islam-1-2` | `bab-02-mengenal-rukun-iman/` | 17-34 / 35-56 | – | review-guru |
 | 3 | Aku Suka Membaca Basmalah dan Hamdalah | `islam-1-3` | `bab-03-basmalah-dan-hamdalah/` | 35-52 / 57-80 | `islam-1-1` | review-guru |
-| 4 | Mengenal Rukun Islam | `islam-1-4` | `bab-04-mengenal-rukun-islam/` | 53-72 / 81-104 | – | mentah |
+| 4 | Mengenal Rukun Islam | `islam-1-4` | `bab-04-mengenal-rukun-islam/` | 53-72 / 81-104 | `islam-1-2` | review-guru |
 | 5 | Nabi dan Rasul Panutanku | `islam-1-5` | `bab-05-nabi-dan-rasul-panutanku/` | 73-92 / 105-126 | – | mentah |
 | 6 | Al-Qur'an Pedoman Hidupku | `islam-1-6` | `bab-06-al-quran-pedoman-hidupku/` | 97-110 / 129-150 | – | mentah |
 | 7 | Kasih Sayang terhadap Sesama | `islam-1-7` | `bab-07-kasih-sayang-terhadap-sesama/` | 111-128 / 151-172 | – | mentah |

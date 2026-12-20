@@ -137,3 +137,4 @@ Status:
 | 1 | pendidikan-agama-islam | 1 | Aku Cinta Al-Qur'an | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-01-aku-cinta-al-quran/ |
 | 1 | pendidikan-agama-islam | 2 | Mengenal Rukun Iman | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-02-mengenal-rukun-iman/ |
 | 1 | pendidikan-agama-islam | 3 | Aku Suka Membaca Basmalah dan Hamdalah | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-03-basmalah-dan-hamdalah/ |
+| 1 | pendidikan-agama-islam | 4 | Mengenal Rukun Islam | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-04-mengenal-rukun-islam/ |
