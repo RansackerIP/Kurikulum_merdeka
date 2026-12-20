@@ -10,3 +10,4 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Mengenal Musik dan Unsurnya | `musik-2-1` | `bab-01-mengenal-musik-dan-unsurnya/` | 23-54 | Mengalami | `musik-1-1` | review-guru |
 | 2 | Bermain Melalui Musik | `musik-2-2` | `bab-02-bermain-melalui-musik/` | 55-79 | Mengalami; Merefleksikan | `musik-2-1` | review-guru |
+| 3 | Berkreasi Menggunakan Alat Musik Sederhana | `musik-2-3` | `bab-03-berkreasi-menggunakan-alat-musik-sederhana/` | 81-105 | Berpikir dan Bekerja Artistik | `musik-2-2` | review-guru |

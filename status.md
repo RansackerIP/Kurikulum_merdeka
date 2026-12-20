@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | seni-musik | 1 | Mengenal Musik dan Unsurnya | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-01-mengenal-musik-dan-unsurnya/` |
 | 2 | seni-musik | 2 | Bermain Melalui Musik | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-02-bermain-melalui-musik/` |
+| 2 | seni-musik | 3 | Berkreasi Menggunakan Alat Musik Sederhana | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-03-berkreasi-menggunakan-alat-musik-sederhana/` |
