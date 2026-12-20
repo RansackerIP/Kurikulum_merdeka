@@ -142,3 +142,4 @@ Status:
 | 6 | bahasa-inggris | 6 | My friend's experience | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-06-my-friends-experience/ |
 | 6 | bahasa-inggris | 7 | I will go to Bromo | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-07-i-will-go-to-bromo/ |
 | 6 | bahasa-inggris | 8 | I will go to Dufan | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-08-i-will-go-to-dufan/ |
+| 6 | bahasa-inggris | 9 | I will study at junior high school next year | review-guru | 2026-12-20 | konten/kelas-6/bahasa-inggris/bab-09-i-will-study-at-junior-high-school-next-year/ |
