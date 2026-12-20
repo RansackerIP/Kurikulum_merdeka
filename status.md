@@ -138,3 +138,4 @@ Status:
 | 4 | pendidikan-agama-buddha | 2 | Bahasaku Identitasku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-02-bahasaku-identitasku/ |
 | 4 | pendidikan-agama-buddha | 3 | Budayaku Identitasku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-03-budayaku-identitasku/ |
 | 4 | pendidikan-agama-buddha | 4 | Pergaulanku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-04-pergaulanku/ |
+| 4 | pendidikan-agama-buddha | 5 | Beragamnya Kegiatan Keagamaanku | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-buddha/bab-05-beragamnya-kegiatan-keagamaanku/ |
