@@ -17,7 +17,7 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi.
 | 3 | Where is my pen? | `big-2-3` | `bab-03-where-is-my-pen/` | 25-39 / 23-34 | `big-2-1` | review-guru |
 | 4 | How many books are there on the bookshelf? | `big-2-4` | `bab-04-how-many-books-are-there-on-the-bookshelf/` | 40-49 / 35-43 | `big-2-3` | review-guru |
 | 5 | Where is my pencil? | `big-2-5` | `bab-05-where-is-my-pencil/` | 50-65 / 44-58 | `big-2-3`, `big-2-4` | review-guru |
-| 6 | It is my family | `big-2-6` | – | 66-75 / 59-68 | – | mentah |
+| 6 | It is my family | `big-2-6` | `bab-06-it-is-my-family/` | 66-75 / 59-68 | `big-2-2` | review-guru |
 | 7 | She is my sister | `big-2-7` | – | 76-91 / 69-79 | – | mentah |
 | 8 | The elephant is big | `big-2-8` | – | 92-98 / 80-87 | – | mentah |
 | 9 | The giraffe is tall | `big-2-9` | – | 99-110 / 88-95 | – | mentah |

@@ -139,3 +139,4 @@ Status:
 | 2 | bahasa-inggris | 3 | Where is my pen? | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-03-where-is-my-pen/ |
 | 2 | bahasa-inggris | 4 | How many books are there on the bookshelf? | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-04-how-many-books-are-there-on-the-bookshelf/ |
 | 2 | bahasa-inggris | 5 | Where is my pencil? | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-05-where-is-my-pencil/ |
+| 2 | bahasa-inggris | 6 | It is my family | review-guru | 2026-12-20 | konten/kelas-2/bahasa-inggris/bab-06-it-is-my-family/ |
