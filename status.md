@@ -139,3 +139,4 @@ Status:
 | 6 | pendidikan-agama-kristen | 3 | Allah, Sumber Kekuatanku! | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-03-allah-sumber-kekuatanku/ |
 | 6 | pendidikan-agama-kristen | 4 | Aku, Pribadi yang Istimewa | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-04-aku-pribadi-yang-istimewa/ |
 | 6 | pendidikan-agama-kristen | 5 | Yesus Menyelamatkan Manusia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-05-yesus-menyelamatkan-manusia/ |
+| 6 | pendidikan-agama-kristen | 6 | Menjadi Manusia Baru | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-kristen/bab-06-menjadi-manusia-baru/ |
