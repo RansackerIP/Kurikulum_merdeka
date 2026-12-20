@@ -1,0 +1,909 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-6-5",
+    "kelas": 6,
+    "mapel": "rupa",
+    "nomor": 5,
+    "judul": "Aku Seniman Cilik",
+    "konsep": "merencanakan dan menata pameran karya seni rupa, menjelaskan makna karya sebagai pemandu, lalu mengapresiasi dan mengulas karya teman dengan jujur memakai kosakata seni rupa",
+    "tujuan": [
+      "Peserta didik dapat memamerkan karya seni rupa yang mencerminkan minat pribadi, perasaan, emosi, dan harapan secara kreatif, ekspresif, dan orisinal.",
+      "Peserta didik dapat membuat rencana dalam memamerkan karya seni rupa yang mencerminkan minat, perasaan, atau harapannya, serta menjelaskan makna karyanya secara lisan atau tulisan.",
+      "Peserta didik dapat melakukan proses displai karya, penataan data pendukung, dan menambahkan elemen visual lain (deskripsi karya) secara kreatif dan orisinal untuk memperkuat pesan personal yang ingin disampaikan kepada pengunjung pameran.",
+      "Peserta didik dapat menyampaikan apresiasi secara lisan atau tulisan terhadap karya diri dan teman dengan sikap terbuka, jujur, dan menghargai proses kreatif orang lain, serta menggunakan kosakata seni rupa yang sesuai dengan indikator pencapaian kompetensi.",
+      "Peserta didik dapat menyimpulkan terhadap hasil karya sendiri maupun teman dan menyampaikannya dalam bentuk apresiasi secara jujur dan menghargai, serta menggunakan kosakata seni rupa secara tepat dalam deskripsinya.",
+      "Peserta didik dapat menghasilkan ulasan atau tanggapan yang mendalam terhadap karya, dengan mengaitkan unsur dan prinsip seni rupa, serta menunjukkan perasaan dan harapan."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas VI (Edisi Revisi 2025) hlm. 181-214 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pokok materi Kegiatan 1-2, kuis formatif awal berkunci, rubrik, LKPD). Bab ini tidak punya tes tertulis sumatif (penilaian dengan rubrik). Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "pameran",
+      "arti": "Kegiatan memajang karya supaya dilihat dan diapresiasi orang lain."
+    },
+    {
+      "kata": "portofolio",
+      "arti": "Kumpulan karya terbaik yang menunjukkan proses dan kemampuanmu."
+    },
+    {
+      "kata": "tata letak",
+      "arti": "Rencana penempatan karya, urutan, dan jalur pengunjung di ruang pameran."
+    },
+    {
+      "kata": "displai",
+      "arti": "Cara menyajikan karya: penataan, label, pencahayaan, dan elemen pendukung."
+    },
+    {
+      "kata": "narasi karya",
+      "arti": "Teks singkat berisi judul, bahan, ide, proses, dan makna karya."
+    },
+    {
+      "kata": "label karya",
+      "arti": "Kartu kecil di dekat karya yang memuat keterangan karya."
+    },
+    {
+      "kata": "pemandu pameran",
+      "arti": "Orang yang mengantar pengunjung dan menjelaskan karya."
+    },
+    {
+      "kata": "apresiasi",
+      "arti": "Tanggapan jujur dan menghargai terhadap karya."
+    },
+    {
+      "kata": "ulasan",
+      "arti": "Tulisan tentang karya: pengamatan unsur atau prinsip, perasaan, dan harapan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "bagus-hanya-indah",
+      "anggapan": "Karya yang bagus hanyalah yang indah dilihat.",
+      "pelurusan": "Karya juga dinilai dari ide, proses, dan makna personalnya."
+    },
+    {
+      "id": "displai-asal-tempel",
+      "anggapan": "Displai cukup dengan menempel karya.",
+      "pelurusan": "Displai perlu penataan, narasi, dan pesan yang jelas."
+    },
+    {
+      "id": "apresiasi-umum",
+      "anggapan": "Apresiasi cukup berkata \"bagus\".",
+      "pelurusan": "Apresiasi yang baik menyebut unsur atau prinsip seni rupa yang terlihat."
+    },
+    {
+      "id": "hafal-deskripsi",
+      "anggapan": "Penjelasan lisan harus dihafal kata per kata.",
+      "pelurusan": "Siapkan pokok-pokok penting dan kosakata seni rupa, lalu jelaskan dengan bahasamu."
+    }
+  ],
+  "materi": [
+    {
+      "id": "pameran-puncak",
+      "judul": "Pameran, puncak berkarya",
+      "penjelasan": [
+        "Pameran adalah puncak belajar seni rupa di kelas 6.",
+        "Di pameran, kamu memajang karya terbaik yang sudah kamu buat.",
+        "Karya seni tidak berhenti saat selesai dibuat.",
+        "Karya perlu disampaikan, dimaknai, dan diapresiasi orang lain.",
+        "Pengunjungnya bisa guru, teman, adik kelas, orang tua, atau masyarakat.",
+        "Pameran bisa diadakan di dalam kelas maupun di luar kelas."
+      ],
+      "contoh": [
+        "Pameran kelas 6 dengan pengunjung adik-adik kelas 3."
+      ],
+      "ideInteraksi": "Anak membuka pintu galeri mini kelas dan melihat karya-karyanya dari Bab I sampai IV.",
+      "gambar": [
+        "Galeri mini di kelas dengan karya dua dan tiga dimensi."
+      ]
+    },
+    {
+      "id": "merencanakan-pameran",
+      "judul": "Merencanakan pameran",
+      "penjelasan": [
+        "Mulailah dengan memilih karya terbaik yang sudah kamu buat.",
+        "Kelompokkan karya menurut tema, media, atau teknik.",
+        "Susun rencana pameran: tujuan, tema, sasaran pengunjung, dan sarana yang dibutuhkan.",
+        "Beri pameranmu judul yang menarik.",
+        "Buat poster dan undangan pameran.",
+        "Laporkan rencanamu kepada guru untuk mendapat saran."
+      ],
+      "contoh": [
+        "Judul pameran: \"Dunia di Mataku\", tema: hobi dan lingkungan."
+      ],
+      "ideInteraksi": "Anak memilih tiga karya dari rak portofolio, lalu mengisi judul dan tema pameran.",
+      "gambar": [
+        "Anak-anak berdiskusi merencanakan pameran kelas."
+      ]
+    },
+    {
+      "id": "tata-letak-pameran",
+      "judul": "Merancang tata letak",
+      "penjelasan": [
+        "Tata letak adalah rencana penempatan karya di ruang pameran.",
+        "Buat sketsa denah: letak setiap karya dan urutannya.",
+        "Tentukan jalur pengunjung supaya mereka berkeliling dengan nyaman.",
+        "Pikirkan pencahayaan supaya karya terlihat jelas.",
+        "Tambahkan elemen visual pendukung yang memperkuat pesan karya."
+      ],
+      "contoh": [
+        "Karya dua dimensi di dinding, karya tiga dimensi di meja tengah."
+      ],
+      "ideInteraksi": "Anak menyeret karya ke denah kelas, lalu menggambar jalur pengunjung.",
+      "gambar": [
+        "Denah kelas dari atas: dinding, meja, pintu, jalur pengunjung."
+      ]
+    },
+    {
+      "id": "narasi-dan-label",
+      "judul": "Narasi dan label karya",
+      "penjelasan": [
+        "Setiap karya diberi narasi singkat.",
+        "Narasi memuat judul, bahan, ide, proses, dan makna karya.",
+        "Tulis juga perasaan atau harapan yang ingin kamu sampaikan.",
+        "Narasi memberi tahu pengunjung makna atau pesan karyamu.",
+        "Ringkas narasi menjadi label yang ditempel di dekat karya."
+      ],
+      "contoh": [
+        "Judul: Taman Kecilku. Bahan: kardus dan cat. Makna: rasa tenang."
+      ],
+      "ideInteraksi": "Anak mengisi label karya dengan memilih kata dari kartu, lalu Kak Tata membacakannya.",
+      "gambar": [
+        "Label karya berisi judul, bahan, dan makna."
+      ]
+    },
+    {
+      "id": "menata-displai",
+      "judul": "Menata displai",
+      "penjelasan": [
+        "Displai adalah cara menyajikan karya kepada pengunjung.",
+        "Tata karya sesuai rencana tata letak.",
+        "Pasang label, poster, dekorasi, atau media digital bila ada.",
+        "Penyajian karya sama pentingnya dengan pembuatan karya.",
+        "Displai yang baik membuat pengunjung lebih mudah mengapresiasi.",
+        "Minta orang dewasa mendampingi saat menempel karya di tempat tinggi atau memasang lampu."
+      ],
+      "contoh": [
+        "Kode QR di label mengarah ke video proses membuat karya."
+      ],
+      "ideInteraksi": "Anak menyalakan lampu sorot dan memasang label, lalu melihat karya tampil lebih jelas.",
+      "gambar": [
+        "Contoh penataan displai pameran kelas."
+      ]
+    },
+    {
+      "id": "menjadi-pemandu",
+      "judul": "Menjadi pemandu pameran",
+      "penjelasan": [
+        "Saat pameran, setiap anak punya tugas.",
+        "Tugasnya antara lain penerima tamu, pemandu, penjaga displai, dan pengisi acara presentasi.",
+        "Pemandu mengantar pengunjung berkeliling pameran.",
+        "Pemandu menjelaskan ide, proses, makna, serta unsur dan prinsip dalam karya.",
+        "Siapkan pokok-pokok penting dan kosakata seni rupa supaya penjelasanmu mudah dimengerti.",
+        "Bila pengunjung bertanya, jawablah sesuai pemahamanmu dengan sopan."
+      ],
+      "contoh": [
+        "\"Karya ini terinspirasi hobiku berkebun. Warna hijaunya memberi rasa tenang.\""
+      ],
+      "ideInteraksi": "Anak memandu tokoh pengunjung dan memilih kalimat penjelasan yang tepat di depan setiap karya.",
+      "gambar": [
+        "Anak memandu pengunjung di depan karyanya."
+      ]
+    },
+    {
+      "id": "apresiasi-jujur",
+      "judul": "Apresiasi yang jujur dan menghargai",
+      "penjelasan": [
+        "Setelah berkeliling, kelas mengadakan sesi apresiasi.",
+        "Berikan tanggapan yang jujur, sopan, dan menghargai.",
+        "Kaitkan tanggapanmu dengan unsur dan prinsip seni rupa.",
+        "Karya tidak hanya dinilai dari keindahannya.",
+        "Ide, proses, dan makna pribadi juga penting.",
+        "Pertanyaan bantu: unsur apa yang menarik perhatianmu?"
+      ],
+      "contoh": [
+        "\"Keseimbangan karyamu baik. Aku suka bentuk dan garisnya.\""
+      ],
+      "ideInteraksi": "Anak memilih kartu istilah seni rupa untuk merangkai kalimat apresiasi tentang karya teman.",
+      "gambar": [
+        "Sesi apresiasi: anak-anak duduk melingkar di depan karya."
+      ]
+    },
+    {
+      "id": "ulasan-dan-refleksi",
+      "judul": "Ulasan dan refleksi",
+      "penjelasan": [
+        "Pilih satu karya teman yang paling kamu sukai.",
+        "Tulis ulasan singkat berisi tiga hal.",
+        "Pertama, pengamatanmu tentang unsur atau prinsip seni rupa.",
+        "Kedua, perasaanmu ketika melihat karya itu.",
+        "Ketiga, harapan atau pesan yang bisa dipetik.",
+        "Setelah pameran, renungkan kekuatan, kesulitan, dan hal yang bisa diperbaiki.",
+        "Pameran ditutup dengan apresiasi bersama, misalnya tepuk tangan."
+      ],
+      "contoh": [
+        "Hal yang paling kupelajari: berbicara di depan pengunjung."
+      ],
+      "ideInteraksi": "Anak mengisi kerangka ulasan tiga kotak, lalu menulis satu hal yang akan diperbaiki.",
+      "gambar": [
+        "Anak menulis ulasan dan refleksi di jurnal."
+      ]
+    }
+  ],
+  "ideGame": "Galeri Seniman Cilik: anak memilih karya dari rak portofolio, menatanya di denah kelas, memasang label dan lampu, lalu membuka pintu pameran. Tokoh pengunjung datang dan bertanya; anak memilih penjelasan yang tepat. Di akhir, anak menulis ulasan karya teman dan semua karya mendapat tepuk tangan.",
+  "rangkuman": [
+    "Pameran adalah puncak berkarya: karya disampaikan, dimaknai, dan diapresiasi orang lain.",
+    "Rencana pameran memuat tujuan, tema, sasaran pengunjung, sarana, dan tata letak.",
+    "Narasi, label, pencahayaan, dan displai yang tertata memperkuat pesan karya.",
+    "Pemandu menjelaskan ide, proses, makna, serta unsur dan prinsip karya.",
+    "Apresiasi jujur dan ulasan menyebut unsur atau prinsip, perasaan, dan harapan."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengadakan pameran mini di rumah untuk keluarga, lengkap dengan label dan penjelasan lisan.",
+      "belum-konsisten": "Latih anak menjelaskan satu karyanya dengan tiga hal: ide, proses, dan makna.",
+      "perlu-didampingi": "Bantu anak menulis label karya dengan templat judul, bahan, dan makna singkat. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Merencanakan pameran",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Narasi karya",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa tujuan utama menulis deskripsi karya untuk pameran?",
+                "pilihan": [
+                  {
+                    "id": "mahal",
+                    "label": "Membuat karya terlihat lebih mahal"
+                  },
+                  {
+                    "id": "makna",
+                    "label": "Memberi tahu makna atau pesan karya"
+                  },
+                  {
+                    "id": "besar",
+                    "label": "Agar karya terlihat lebih besar"
+                  },
+                  {
+                    "id": "suka",
+                    "label": "Agar semua orang menyukai karya"
+                  }
+                ],
+                "kunci": "makna",
+                "petunjuk": "Deskripsi ditujukan untuk pengunjung.",
+                "alasan": "Deskripsi memberi tahu pengunjung makna atau pesan yang kamu sampaikan."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa saja isi narasi singkat sebuah karya?",
+                "pilihan": [
+                  {
+                    "id": "isi",
+                    "label": "Judul, bahan, makna, perasaan, atau harapan"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga dan nama pembeli"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Nilai rapor pembuatnya"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Daftar nama teman sekelas"
+                  }
+                ],
+                "kunci": "isi",
+                "petunjuk": "Narasi menjelaskan karya itu sendiri.",
+                "alasan": "Buku: narasi berisi judul, bahan, makna, perasaan, atau harapan."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Isi rencana pameran",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk isi rencana pameran?",
+                "pilihan": [
+                  {
+                    "id": "rencana",
+                    "label": "Tujuan, tema, sasaran pengunjung, dan sarana"
+                  },
+                  {
+                    "id": "menu",
+                    "label": "Menu makanan kantin"
+                  },
+                  {
+                    "id": "rapor",
+                    "label": "Nilai ujian semua anak"
+                  },
+                  {
+                    "id": "libur",
+                    "label": "Jadwal libur sekolah"
+                  }
+                ],
+                "kunci": "rencana",
+                "petunjuk": "Rencana menjawab untuk apa, tentang apa, dan untuk siapa.",
+                "alasan": "Buku: rencana meliputi tujuan, tema, sasaran pengunjung, dan sarana prasarana."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Karya yang akan dipamerkan sebaiknya dikelompokkan menurut apa?",
+                "pilihan": [
+                  {
+                    "id": "tema",
+                    "label": "Tema, media, atau teknik"
+                  },
+                  {
+                    "id": "nama",
+                    "label": "Abjad nama pembuat"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Hanya ukuran kertasnya"
+                  },
+                  {
+                    "id": "acak",
+                    "label": "Diacak supaya seru"
+                  }
+                ],
+                "kunci": "tema",
+                "petunjuk": "Pengelompokan membuat tampilan pameran terarah.",
+                "alasan": "Buku: karya dikelompokkan sesuai tema, media, atau teknik."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Tahap persiapan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap persiapan pameran.",
+                "butir": [
+                  "Pilih karya terbaik",
+                  "Kelompokkan karya",
+                  "Susun rencana pameran",
+                  "Rancang tata letak",
+                  "Tulis narasi karya",
+                  "Tata displai"
+                ],
+                "petunjuk": "Karya dipilih paling awal.",
+                "alasan": "Urutan ini mengikuti materi pokok Kegiatan 1."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah proyek pameran.",
+                "butir": [
+                  "Orientasi: melihat contoh pameran",
+                  "Perencanaan: menyusun rencana",
+                  "Pelaksanaan: menyiapkan karya dan displai",
+                  "Penyajian: pameran karya",
+                  "Refleksi dan evaluasi"
+                ],
+                "petunjuk": "Proyek diawali dengan mengenal tantangannya.",
+                "alasan": "Urutannya mengikuti langkah Project Based Learning Kegiatan 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Tata letak dan displai",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Membuat karya tampil jelas",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin karya di pameran kelas terlihat jelas dan menarik. Apa yang kamu tambahkan?",
+                "pilihan": [
+                  {
+                    "id": "gelap",
+                    "label": "Membuat ruangan gelap tanpa cahaya"
+                  },
+                  {
+                    "id": "cahaya",
+                    "label": "Pencahayaan yang tepat dan label di setiap karya"
+                  },
+                  {
+                    "id": "tulisan",
+                    "label": "Tulisan dinding yang tidak berhubungan"
+                  },
+                  {
+                    "id": "acak",
+                    "label": "Menempel semua karya secara acak"
+                  }
+                ],
+                "kunci": "cahaya",
+                "petunjuk": "Pengunjung perlu melihat dan memahami karya.",
+                "alasan": "Pencahayaan membuat karya terlihat, label menjelaskan karya."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Saat merancang tata letak, apa yang perlu kamu tentukan?",
+                "pilihan": [
+                  {
+                    "id": "jalur",
+                    "label": "Penempatan karya dan jalur pengunjung"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga tiket masuk"
+                  },
+                  {
+                    "id": "baju",
+                    "label": "Warna baju pengunjung"
+                  },
+                  {
+                    "id": "menang",
+                    "label": "Karya yang pasti menang"
+                  }
+                ],
+                "kunci": "jalur",
+                "petunjuk": "Bayangkan pengunjung berjalan di ruang pameran.",
+                "alasan": "Buku: sketsa penempatan karya dan jalur pengunjung dibuat saat merancang tata letak."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pentingnya displai",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pendapat mana yang tepat tentang displai karya?",
+                "pilihan": [
+                  {
+                    "id": "tempel",
+                    "label": "Displai cukup dengan menempel karya"
+                  },
+                  {
+                    "id": "tata",
+                    "label": "Displai perlu penataan, narasi, dan pesan yang jelas"
+                  },
+                  {
+                    "id": "mahal",
+                    "label": "Displai harus memakai bahan mahal"
+                  },
+                  {
+                    "id": "guru",
+                    "label": "Displai hanya urusan guru"
+                  }
+                ],
+                "kunci": "tata",
+                "petunjuk": "Displai lebih dari sekadar menempel.",
+                "alasan": "Buku mencatat miskonsepsi displai sekadar menempel; displai perlu penataan, narasi, dan pesan."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa penyajian karya sama pentingnya dengan pembuatan karya?",
+                "pilihan": [
+                  {
+                    "id": "pengalaman",
+                    "label": "Displai memengaruhi pengalaman pengunjung mengapresiasi karya"
+                  },
+                  {
+                    "id": "lama",
+                    "label": "Supaya pameran berlangsung lama"
+                  },
+                  {
+                    "id": "murah",
+                    "label": "Supaya biaya pameran murah"
+                  },
+                  {
+                    "id": "sedikit",
+                    "label": "Supaya pengunjung sedikit"
+                  }
+                ],
+                "kunci": "pengalaman",
+                "petunjuk": "Pikirkan apa yang dirasakan pengunjung.",
+                "alasan": "Buku: kualitas displai memengaruhi pengalaman pengunjung dalam mengapresiasi karya."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Perlengkapan dan peran",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perlengkapan pameran dengan fungsinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Label karya",
+                    "kanan": "Keterangan judul, bahan, dan makna"
+                  },
+                  {
+                    "kiri": "Poster dan undangan",
+                    "kanan": "Mengajak orang datang"
+                  },
+                  {
+                    "kiri": "Denah tata letak",
+                    "kanan": "Mengatur letak karya dan jalur"
+                  }
+                ],
+                "petunjuk": "Lihat untuk siapa setiap benda dibuat.",
+                "alasan": "Fungsi ini sesuai langkah persiapan pameran di buku."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan peran dalam tim pameran dengan tugasnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kurator mini",
+                    "kanan": "Memilih karya yang dipamerkan"
+                  },
+                  {
+                    "kiri": "Penata displai",
+                    "kanan": "Menata karya sesuai tata letak"
+                  },
+                  {
+                    "kiri": "Pembuat label",
+                    "kanan": "Menulis keterangan karya"
+                  },
+                  {
+                    "kiri": "Pemandu pameran",
+                    "kanan": "Menjelaskan karya kepada pengunjung"
+                  }
+                ],
+                "petunjuk": "Nama peran menunjukkan tugasnya.",
+                "alasan": "Buku menyebut tim kecil: kurator mini, penata displai, pembuat label, pemandu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menjadi pemandu pameran",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menjelaskan karya",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kamu menjelaskan karyamu secara lisan. Apa yang membuat penjelasanmu mudah dimengerti?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Berbicara secepat mungkin"
+                  },
+                  {
+                    "id": "hafal",
+                    "label": "Menghafal semua kalimat deskripsi"
+                  },
+                  {
+                    "id": "pokok",
+                    "label": "Menyiapkan pokok penting dan kosakata seni rupa"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Berdiri diam di samping karya"
+                  }
+                ],
+                "kunci": "pokok",
+                "petunjuk": "Penjelasan yang baik disiapkan, bukan dihafal.",
+                "alasan": "Pokok penting dan kosakata yang sesuai membuat penjelasan jelas."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dijelaskan pemandu tentang karyanya?",
+                "pilihan": [
+                  {
+                    "id": "lengkap",
+                    "label": "Ide, proses, makna, serta unsur dan prinsip"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga bahan saja"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Kekurangan karya teman"
+                  },
+                  {
+                    "id": "waktu",
+                    "label": "Jam pulang sekolah"
+                  }
+                ],
+                "kunci": "lengkap",
+                "petunjuk": "Pemandu menceritakan karya dari awal sampai maknanya.",
+                "alasan": "Buku: pemandu menjelaskan ide, proses, makna, dan unsur atau prinsip seni rupa."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Sikap pemandu dan keselamatan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Seorang pengunjung bertanya tentang karyamu. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "jawab",
+                    "label": "Menjawab sopan sesuai pemahamanku"
+                  },
+                  {
+                    "id": "abai",
+                    "label": "Pura-pura tidak mendengar"
+                  },
+                  {
+                    "id": "pergi",
+                    "label": "Meninggalkan karya"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Menyuruhnya membaca label saja"
+                  }
+                ],
+                "kunci": "jawab",
+                "petunjuk": "Pertanyaan pengunjung adalah kesempatan bercerita.",
+                "alasan": "Buku: pengunjung dapat bertanya dan pemandu menjawab sesuai pemahamannya."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kamu perlu menempel karya di dinding yang tinggi. Apa yang sebaiknya dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "dampingi",
+                    "label": "Meminta orang dewasa mendampingi"
+                  },
+                  {
+                    "id": "kursi",
+                    "label": "Memanjat kursi sendirian"
+                  },
+                  {
+                    "id": "lempar",
+                    "label": "Melempar karya ke atas"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Bergegas supaya cepat"
+                  }
+                ],
+                "kunci": "dampingi",
+                "petunjuk": "Ingat aturan keselamatan kerja.",
+                "alasan": "Buku: menempel karya di tempat tinggi perlu pengawasan orang dewasa (K3)."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Alur hari pameran",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan pada hari pameran.",
+                "butir": [
+                  "Pembukaan dan pembagian tugas",
+                  "Memandu pengunjung berkeliling",
+                  "Sesi apresiasi bersama",
+                  "Menulis ulasan singkat",
+                  "Refleksi dan penutup"
+                ],
+                "petunjuk": "Pameran dibuka sebelum pengunjung dipandu.",
+                "alasan": "Urutan ini mengikuti alur kegiatan puncak Kegiatan 2."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan pembukaan pameran.",
+                "butir": [
+                  "Guru membuka puncak pameran",
+                  "Perwakilan menjelaskan persiapan",
+                  "Guru memberi arahan dan etika",
+                  "Siswa membagi tugas",
+                  "Siswa bersiap di posisi displai"
+                ],
+                "petunjuk": "Arahan diberikan sebelum tugas dibagi.",
+                "alasan": "Urutannya mengikuti langkah Pembukaan Aktivitas 5.4."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Apresiasi dan ulasan",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Apresiasi yang menghargai",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang paling tepat untuk mengapresiasi karya teman dengan jujur dan menghargai?",
+                "pilihan": [
+                  {
+                    "id": "kurang",
+                    "label": "\"Saya rasa karya ini kurang bagus.\""
+                  },
+                  {
+                    "id": "warna",
+                    "label": "\"Bagus, tetapi warnanya kurang menarik.\""
+                  },
+                  {
+                    "id": "seimbang",
+                    "label": "\"Keseimbangannya baik, aku suka bentuk dan garisnya.\""
+                  },
+                  {
+                    "id": "bingung",
+                    "label": "\"Saya tidak tahu harus berkata apa.\""
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Apresiasi yang baik menyebut unsur atau prinsip.",
+                "alasan": "Kalimat itu jujur, sopan, dan memakai kosakata seni rupa."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Selain keindahan, apa lagi yang dinilai dari sebuah karya?",
+                "pilihan": [
+                  {
+                    "id": "makna",
+                    "label": "Ide, proses, dan makna pribadinya"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga bingkainya"
+                  },
+                  {
+                    "id": "pembuat",
+                    "label": "Ketenaran pembuatnya"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Ukuran yang paling besar"
+                  }
+                ],
+                "kunci": "makna",
+                "petunjuk": "Karya menyimpan cerita pembuatnya.",
+                "alasan": "Buku: penilaian karya juga mencakup ide, proses, dan makna personal."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Ulasan yang mendalam",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Ulasanmu tentang sebuah karya akan lebih baik bila dikaitkan dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "harga",
+                    "label": "Harga jual karya"
+                  },
+                  {
+                    "id": "populer",
+                    "label": "Popularitas senimannya"
+                  },
+                  {
+                    "id": "unsur",
+                    "label": "Unsur dan prinsip seni rupa yang digunakan"
+                  },
+                  {
+                    "id": "cerita",
+                    "label": "Cerita pribadi senimannya"
+                  }
+                ],
+                "kunci": "unsur",
+                "petunjuk": "Ulasan seni rupa membahas apa yang terlihat di karya.",
+                "alasan": "Ulasan mendalam mengaitkan karya dengan unsur dan prinsip seni rupa."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa saja isi ulasan singkat tentang karya teman?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "Pengamatan unsur atau prinsip, perasaan, dan harapan"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Nilai angka untuk karya"
+                  },
+                  {
+                    "id": "kurang",
+                    "label": "Daftar kekurangan karya saja"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Judul karya saja"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Ada tiga bagian dalam ulasan.",
+                "alasan": "Buku: ulasan berisi pengamatan unsur atau prinsip, perasaan, dan harapan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bagian ulasan dan refleksi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian ulasan dengan contoh kalimatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pengamatan",
+                    "kanan": "Garis lengkungnya membuat karya terasa lembut."
+                  },
+                  {
+                    "kiri": "Perasaan",
+                    "kanan": "Aku merasa tenang melihatnya."
+                  },
+                  {
+                    "kiri": "Harapan",
+                    "kanan": "Semoga kita lebih menjaga taman."
+                  }
+                ],
+                "petunjuk": "Perasaan memakai kata \"aku merasa\".",
+                "alasan": "Tiga bagian ulasan mengikuti langkah ulasan singkat dan LKPD."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pertanyaan refleksi dengan contoh jawabannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Hal yang paling dipelajari",
+                    "kanan": "Berbicara di depan pengunjung"
+                  },
+                  {
+                    "kiri": "Tantangan terbesar",
+                    "kanan": "Menata karya tepat waktu"
+                  },
+                  {
+                    "kiri": "Rencana perbaikan",
+                    "kanan": "Berlatih presentasi sebelum pameran"
+                  }
+                ],
+                "petunjuk": "Rencana perbaikan berisi hal untuk lain kali.",
+                "alasan": "Pertanyaan refleksi diambil dari LKPD bagian Refleksi Diri."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

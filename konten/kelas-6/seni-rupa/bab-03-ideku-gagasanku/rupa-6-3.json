@@ -1,0 +1,915 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-6-3",
+    "kelas": 6,
+    "mapel": "rupa",
+    "nomor": 3,
+    "judul": "Ideku, Gagasanku",
+    "konsep": "menuangkan gagasan dan imajinasi ke dalam diorama tiga dimensi dari bahan sekitar dengan prosedur berkarya bertahap, lalu merefleksikan prosesnya",
+    "tujuan": [
+      "Mengekspresikan gagasan dan perasaan dalam karya seni rupa secara kreatif dan orisinal dengan menerapkan prosedur berkarya menggunakan alat dan bahan yang tersedia di lingkungan sekitar berdasarkan pengamatan dan imajinasi.",
+      "Peserta didik dapat menghasilkan karya seni rupa tiga dimensi yang mencerminkan gagasan dan perasaan dengan menggunakan alat dan bahan dari lingkungan sekitar secara tepat sesuai prosedur berkarya.",
+      "Peserta didik dapat menciptakan karya seni rupa yang orisinal dan kreatif, menggabungkan hasil pengamatan dan imajinasi pribadi, serta menunjukkan pendekatan yang unik dalam memilih bahan dan teknik.",
+      "Merefleksikan proses berkarya untuk memahami perkembangan diri dan meningkatkan kualitas karya pada pembelajaran selanjutnya dengan menggunakan kosakata seni rupa yang sesuai.",
+      "Peserta didik dapat menjelaskan proses berkarya yang telah dilakukan, serta mengidentifikasi kelebihan dan kekurangan karyanya menggunakan kosakata seni rupa secara tepat.",
+      "Peserta didik dapat merefleksikan proses dan hasil karyanya, serta menunjukkan pemahaman yang mendalam tentang unsur dan prinsip rupa yang digunakan."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas VI (Edisi Revisi 2025) hlm. 105-144 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pokok materi Kegiatan 1-2, kuis formatif awal berkunci, asesmen sumatif uraian berkunci, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "diorama",
+      "arti": "Miniatur tiga dimensi yang menggambarkan adegan atau peristiwa nyata maupun imajinatif."
+    },
+    {
+      "kata": "karya tiga dimensi",
+      "arti": "Karya yang punya panjang, lebar, dan tinggi, serta bisa dilihat dari berbagai sisi."
+    },
+    {
+      "kata": "ruang",
+      "arti": "Unsur rupa yang memberi kesan kedalaman atau jarak pandang."
+    },
+    {
+      "kata": "gagasan",
+      "arti": "Ide pokok yang menjadi dasar dan arah karya."
+    },
+    {
+      "kata": "sketsa rancangan",
+      "arti": "Gambar awal untuk menata posisi objek, sudut pandang, dan latar."
+    },
+    {
+      "kata": "latar depan, tengah, belakang",
+      "arti": "Tiga lapis penempatan objek supaya diorama terasa dalam."
+    },
+    {
+      "kata": "finishing",
+      "arti": "Tahap akhir: mewarnai, merapikan, dan memeriksa karya."
+    },
+    {
+      "kata": "refleksi",
+      "arti": "Melihat kembali proses dan hasil karya untuk perbaikan karya berikutnya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "rancangan-harus-sempurna",
+      "anggapan": "Rancangan harus langsung sempurna dan tidak boleh diubah.",
+      "pelurusan": "Rancangan boleh direvisi; ide berkembang dari sketsa kasar ke rencana rinci."
+    },
+    {
+      "id": "merancang-gambar-akhir",
+      "anggapan": "Merancang hanya menggambar bentuk akhir karya.",
+      "pelurusan": "Merancang juga menentukan gagasan, bahan, teknik, dan pesan."
+    },
+    {
+      "id": "harus-mirip-nyata",
+      "anggapan": "Diorama harus tampak bagus dan mirip benda nyata.",
+      "pelurusan": "Makna dan ide pribadi lebih diutamakan daripada kesempurnaan bentuk."
+    },
+    {
+      "id": "bahan-harus-beli",
+      "anggapan": "Bahan karya harus dibeli.",
+      "pelurusan": "Bahan bekas dan bahan alam yang bersih bisa dipakai."
+    }
+  ],
+  "materi": [
+    {
+      "id": "apa-itu-diorama",
+      "judul": "Apa itu diorama?",
+      "penjelasan": [
+        "Diorama adalah miniatur tiga dimensi yang menggambarkan suatu adegan atau peristiwa.",
+        "Adegannya bisa nyata, bisa juga imajinatif.",
+        "Contohnya pemandangan alam, suasana kota, hewan di hutan, atau cerita rakyat.",
+        "Diorama memadukan bentuk, ruang, warna, tekstur, dan komposisi.",
+        "Diorama dipakai di sekolah, museum, teater boneka, dan desain bangunan."
+      ],
+      "contoh": [
+        "Diorama hutan dengan pohon dari ranting dan hewan dari plastisin."
+      ],
+      "ideInteraksi": "Kak Tata memutar sebuah diorama. Anak melihatnya dari depan, samping, dan atas.",
+      "gambar": [
+        "Diorama hutan di dalam kotak kardus."
+      ]
+    },
+    {
+      "id": "karya-tiga-dimensi",
+      "judul": "Karya tiga dimensi",
+      "penjelasan": [
+        "Karya tiga dimensi punya panjang, lebar, dan tinggi.",
+        "Karya ini punya volume atau isi.",
+        "Karya tiga dimensi bisa dilihat dari depan, belakang, atas, dan samping.",
+        "Unsur yang paling banyak dipakai pada diorama: bentuk, ruang, warna, dan tekstur.",
+        "Bentuk untuk objek bervolume. Ruang untuk kesan kedalaman.",
+        "Warna untuk suasana. Tekstur untuk permukaan kasar atau halus."
+      ],
+      "contoh": [
+        "Kubus mainan adalah bentuk tiga dimensi.",
+        "Gambar lingkaran di buku adalah dua dimensi."
+      ],
+      "ideInteraksi": "Anak memilah benda ke dua kotak: dua dimensi dan tiga dimensi.",
+      "gambar": [
+        "Kubus mainan di samping gambar lingkaran di kertas."
+      ]
+    },
+    {
+      "id": "menentukan-gagasan",
+      "judul": "Menentukan gagasan",
+      "penjelasan": [
+        "Gagasan menjadi dasar dan arah karya diorama.",
+        "Gagasan bisa dari pengalaman pribadi, misalnya suasana taman rumah.",
+        "Bisa juga dari cerita atau dongeng, tema lingkungan, atau imajinasi bebas.",
+        "Ubah pengamatan menjadi pertanyaan.",
+        "Contoh: \"Aku melihat tempurung kelapa. Apa yang bisa kubuat dari bentuk bundarnya?\"",
+        "Tulis gagasanmu dalam kalimat singkat atau cerita pendek."
+      ],
+      "contoh": [
+        "Gagasan: hutan yang bersih tempat hewan bermain."
+      ],
+      "ideInteraksi": "Anak memutar roda sumber gagasan, lalu menulis satu kalimat gagasan dari hasil putaran.",
+      "gambar": [
+        "Anak memegang tempurung kelapa sambil berpikir."
+      ]
+    },
+    {
+      "id": "sketsa-dan-bahan",
+      "judul": "Sketsa rancangan dan daftar bahan",
+      "penjelasan": [
+        "Jelajahi kebun, halaman, atau tempat sampah bersih untuk mencari bahan.",
+        "Coba tempel, gosok, lipat, dan gabungkan bahan temuan.",
+        "Buat dua sketsa, lalu pilih satu yang paling mewakili imajinasimu.",
+        "Tentukan letak objek di latar depan, tengah, dan belakang.",
+        "Susun daftar bahan: kardus, kertas, koran bekas, ranting, batu kecil, biji-bijian.",
+        "Siapkan juga lem, cat, dan alat potong.",
+        "Pilih bahan yang aman, bersih, dan mudah didapat."
+      ],
+      "contoh": [
+        "Lembar rancangan: tema, bahan, teknik, unsur, dan pesan karya."
+      ],
+      "ideInteraksi": "Anak mengumpulkan bahan di peta eksplorasi, lalu menyeret bahan ke lembar rancangan.",
+      "gambar": [
+        "Peta eksplorasi sekolah: kebun, halaman belakang, tempat sampah bersih."
+      ]
+    },
+    {
+      "id": "wadah-dan-objek-utama",
+      "judul": "Wadah dan objek utama",
+      "penjelasan": [
+        "Pakai kotak sepatu atau kardus kecil sebagai wadah.",
+        "Buka sisi depannya supaya isi terlihat seperti panggung mini.",
+        "Kotak bisa berdiri atau mendatar sesuai tema.",
+        "Tema \"Pasar Pagi\" cocok dengan kotak mendatar supaya ruangnya lebar.",
+        "Lapisi bagian dalam dengan kertas warna, kain bekas, atau gambar sebagai latar.",
+        "Buat objek utama dari plastisin, kertas lipat, koran, kardus, atau stik es krim.",
+        "Letakkan benda besar di belakang dan benda kecil di depan supaya terasa dalam."
+      ],
+      "contoh": [
+        "Pohon dari ranting, danau dari plastik bening, batu dari gumpalan koran."
+      ],
+      "ideInteraksi": "Anak memilih posisi kotak, lalu menaruh objek di meja diorama dan melihat kesan kedalamannya.",
+      "gambar": [
+        "Kotak sepatu dengan sisi depan terbuka seperti panggung mini."
+      ]
+    },
+    {
+      "id": "detail-dan-finishing",
+      "judul": "Detail, warna, dan finishing",
+      "penjelasan": [
+        "Tambahkan detail kecil supaya karya lebih hidup.",
+        "Rumput dari serutan pensil hijau, awan dari kapas.",
+        "Bintang dari kertas mengilap, jalan dari pasir atau bubuk kopi.",
+        "Kamu bisa membuat mobil kardus yang bisa didorong.",
+        "Warnai dengan cat air, spidol, atau pensil warna.",
+        "Usahakan warna tidak menutupi bentuk benda.",
+        "Periksa lagi: apakah sesuai sketsa dan sudah bercerita?"
+      ],
+      "contoh": [
+        "Langit malam dengan bintang dari kertas mengilap."
+      ],
+      "ideInteraksi": "Anak memilih bahan detail dari rak, lalu menempelkannya ke bagian diorama yang cocok.",
+      "gambar": [
+        "Rak bahan detail: serutan pensil, kapas, pasir, bubuk kopi, kertas mengilap."
+      ]
+    },
+    {
+      "id": "langkah-pemandangan-alam",
+      "judul": "Contoh: diorama pemandangan alam",
+      "penjelasan": [
+        "Siapkan kotak sepatu, kertas warna, gunting, lem, spidol, cat, tanah liat, batu, dan kapas.",
+        "Lapisi dalam kotak: biru untuk langit, hijau untuk tanah.",
+        "Buat gunung dari tanah liat, pohon dari stik es krim, sungai dari kertas biru.",
+        "Tempel gunung di belakang, pohon dan sungai di tengah, batu dan rumput di depan.",
+        "Tambahkan pasir, awan kapas, bunga kertas, dan hewan plastisin.",
+        "Pastikan semua menempel kuat, lalu tunggu lem kering.",
+        "Beri judul, misalnya \"Alam yang Indah\", lalu pamerkan."
+      ],
+      "contoh": [
+        "Judul: \"Pemandangan Pegunungan\"."
+      ],
+      "ideInteraksi": "Anak mengikuti tujuh langkah dengan menyeret bahan ke kotak sampai diorama selesai.",
+      "gambar": [
+        "Diorama pemandangan gunung, sungai, pohon, dan awan kapas."
+      ]
+    },
+    {
+      "id": "pameran-dan-refleksi",
+      "judul": "Pameran mini dan refleksi",
+      "penjelasan": [
+        "Setelah selesai, diorama dipajang di pameran mini.",
+        "Ceritakan karyamu: ide awal, cara membuat, tantangan, dan perasaanmu.",
+        "Terima tanggapan dari teman dan guru.",
+        "Refleksi berarti melihat kembali proses dan hasil karyamu.",
+        "Temukan kelebihan dan kekurangannya supaya karya berikutnya lebih baik.",
+        "Cuci tangan dengan sabun setelah memegang bahan bekas."
+      ],
+      "contoh": [
+        "\"Bagian paling kubanggakan adalah sungai dari plastik bening.\""
+      ],
+      "ideInteraksi": "Anak menjawab tiga kartu refleksi: hal paling menantang, paling dibanggakan, dan yang akan ditingkatkan.",
+      "gambar": [
+        "Anak menunjukkan diorama kepada guru dan teman sekelas."
+      ]
+    }
+  ],
+  "ideGame": "Dunia Kecilku: anak menjelajah peta sekolah untuk mengumpulkan bahan bekas dan bahan alam, lalu membangun diorama sendiri di kotak virtual dalam empat langkah. Diorama yang selesai dipajang di pameran mini dan bisa diputar untuk dilihat dari berbagai sisi.",
+  "rangkuman": [
+    "Diorama adalah miniatur tiga dimensi yang menggambarkan suatu adegan.",
+    "Gagasan bisa dari pengalaman, cerita, lingkungan, atau imajinasi.",
+    "Sketsa menata latar depan, tengah, dan belakang; bahan dipilih dari sekitar.",
+    "Langkah membuat: wadah, objek utama, detail, lalu warna dan finishing.",
+    "Refleksi membantu mengenali kelebihan dan kekurangan untuk karya berikutnya."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat diorama kecil di kotak bekas tentang tempat favoritnya, lalu menceritakan prosesnya.",
+      "belum-konsisten": "Tanyakan, \"Benda apa yang di belakang, tengah, dan depan?\" sambil melihat sketsa anak.",
+      "perlu-didampingi": "Mulai dari satu adegan sederhana dengan tiga benda saja. Dampingi saat memakai gunting atau lem. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Diorama dan karya tiga dimensi",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengenal karya tiga dimensi",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang merupakan contoh bentuk tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "kubus",
+                    "label": "Kubus mainan"
+                  },
+                  {
+                    "id": "bayangan",
+                    "label": "Bayangan bola di lantai"
+                  },
+                  {
+                    "id": "lingkaran",
+                    "label": "Gambar lingkaran di buku"
+                  },
+                  {
+                    "id": "garis",
+                    "label": "Garis lurus di kertas"
+                  }
+                ],
+                "kunci": "kubus",
+                "petunjuk": "Bentuk tiga dimensi punya panjang, lebar, dan tinggi.",
+                "alasan": "Kubus mainan punya volume dan bisa dipegang dari segala sisi."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bahan mana yang paling cocok untuk membuat karya tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "cat",
+                    "label": "Cat air dan kuas"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil dan penghapus"
+                  },
+                  {
+                    "id": "tanah-liat",
+                    "label": "Lilin atau tanah liat"
+                  },
+                  {
+                    "id": "spidol",
+                    "label": "Spidol dan kertas"
+                  }
+                ],
+                "kunci": "tanah-liat",
+                "petunjuk": "Pilih bahan yang bisa dibentuk.",
+                "alasan": "Lilin dan tanah liat bisa dibentuk menjadi benda bervolume."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Pengertian diorama dan 3D",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Miniatur tiga dimensi yang menggambarkan suatu adegan atau peristiwa disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "diorama",
+                    "label": "Diorama"
+                  },
+                  {
+                    "id": "kolase",
+                    "label": "Kolase"
+                  },
+                  {
+                    "id": "poster",
+                    "label": "Poster"
+                  },
+                  {
+                    "id": "sketsa",
+                    "label": "Sketsa"
+                  }
+                ],
+                "kunci": "diorama",
+                "petunjuk": "Karya ini seperti panggung mini di dalam kotak.",
+                "alasan": "Diorama adalah miniatur tiga dimensi sebuah adegan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud dengan karya seni tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "datar",
+                    "label": "Karya datar yang hanya dilihat dari depan"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Punya panjang, lebar, tinggi, dilihat dari berbagai sisi"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Karya yang memakai tiga warna"
+                  },
+                  {
+                    "id": "kertas",
+                    "label": "Karya yang selalu dari kertas"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Ingat kata \"tiga ukuran\".",
+                "alasan": "Karya tiga dimensi punya panjang, lebar, dan tinggi, serta volume."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Unsur dan sumber gagasan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan unsur rupa dengan gunanya pada diorama.",
+                "pasangan": [
+                  {
+                    "kiri": "Bentuk",
+                    "kanan": "Membuat objek bervolume"
+                  },
+                  {
+                    "kiri": "Ruang",
+                    "kanan": "Memberi kesan kedalaman"
+                  },
+                  {
+                    "kiri": "Warna",
+                    "kanan": "Memberi suasana"
+                  },
+                  {
+                    "kiri": "Tekstur",
+                    "kanan": "Membuat permukaan kasar atau halus"
+                  }
+                ],
+                "petunjuk": "Ruang berkaitan dengan jarak pandang.",
+                "alasan": "Kunci buku menyebut empat unsur dominan diorama beserta fungsinya."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sumber gagasan dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pengalaman pribadi",
+                    "kanan": "Suasana taman rumah"
+                  },
+                  {
+                    "kiri": "Cerita atau dongeng",
+                    "kanan": "Kisah petualangan"
+                  },
+                  {
+                    "kiri": "Tema lingkungan",
+                    "kanan": "Hutan bersih atau tercemar"
+                  },
+                  {
+                    "kiri": "Imajinasi bebas",
+                    "kanan": "Dunia fantasi atau mimpi"
+                  }
+                ],
+                "petunjuk": "Dunia fantasi datang dari khayalan.",
+                "alasan": "Contoh ini sesuai daftar sumber gagasan diorama di buku."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Gagasan dan rancangan diorama",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Dari pengamatan ke ide",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin karya tiga dimensi tentang perasaanmu di pantai. Ide mana yang paling tepat?",
+                "pilihan": [
+                  {
+                    "id": "lukis",
+                    "label": "Lukisan pemandangan pantai"
+                  },
+                  {
+                    "id": "patung",
+                    "label": "Patung dari pasir dan kerang"
+                  },
+                  {
+                    "id": "gambar",
+                    "label": "Gambar ombak di buku sketsa"
+                  },
+                  {
+                    "id": "puisi",
+                    "label": "Puisi tentang pantai"
+                  }
+                ],
+                "kunci": "patung",
+                "petunjuk": "Pilih ide yang hasilnya tiga dimensi.",
+                "alasan": "Patung pasir dan kerang adalah karya tiga dimensi dari bahan pantai."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "\"Aku melihat tempurung kelapa.\" Pertanyaan mana yang membantu menemukan ide?",
+                "pilihan": [
+                  {
+                    "id": "harga",
+                    "label": "Berapa harga kelapa di pasar?"
+                  },
+                  {
+                    "id": "bundar",
+                    "label": "Apa yang bisa kubuat dari bentuk bundarnya?"
+                  },
+                  {
+                    "id": "pohon",
+                    "label": "Siapa yang menanam pohon kelapa?"
+                  },
+                  {
+                    "id": "rasa",
+                    "label": "Bagaimana rasa air kelapa?"
+                  }
+                ],
+                "kunci": "bundar",
+                "petunjuk": "Pertanyaan yang baik mengarah ke karya.",
+                "alasan": "Buku mencontohkan pertanyaan ini untuk mengubah pengamatan menjadi ide."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Sketsa dan bahan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Supaya diorama terasa dalam, apa yang perlu dirancang sejak sketsa?",
+                "pilihan": [
+                  {
+                    "id": "lapis",
+                    "label": "Latar depan, tengah, dan belakang"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga semua bahan"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Satu warna untuk semua benda"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Huruf judul yang besar"
+                  }
+                ],
+                "kunci": "lapis",
+                "petunjuk": "Pikirkan tiga lapis jarak.",
+                "alasan": "Penempatan latar depan, tengah, dan belakang memberi kesan kedalaman."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Bahan mana yang berasal dari alam sekitar?",
+                "pilihan": [
+                  {
+                    "id": "ranting",
+                    "label": "Ranting dan batu kecil"
+                  },
+                  {
+                    "id": "lem",
+                    "label": "Lem dan cat"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting dan cutter"
+                  },
+                  {
+                    "id": "spidol",
+                    "label": "Spidol dan penggaris"
+                  }
+                ],
+                "kunci": "ranting",
+                "petunjuk": "Bahan alam bisa ditemukan di kebun atau halaman.",
+                "alasan": "Ranting dan batu kecil adalah bahan alam dari lingkungan sekitar."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Langkah merancang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan merancang diorama.",
+                "butir": [
+                  "Amati contoh diorama",
+                  "Tulis pertanyaan di jurnal ide",
+                  "Jelajahi lingkungan dan kumpulkan bahan",
+                  "Buat dua sketsa, pilih satu",
+                  "Tempel rancangan dan terima masukan"
+                ],
+                "petunjuk": "Pengamatan dilakukan pertama.",
+                "alasan": "Urutannya mengikuti langkah Inquiry Based Learning Kegiatan 1."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menyiapkan rancangan diorama.",
+                "butir": [
+                  "Tentukan gagasan",
+                  "Tulis gagasan dalam kalimat singkat",
+                  "Buat sketsa rancangan",
+                  "Susun daftar alat dan bahan"
+                ],
+                "petunjuk": "Gagasan ditentukan lebih dulu.",
+                "alasan": "Buku menyusun: gagasan, rumusan singkat, sketsa, lalu daftar alat dan bahan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membuat diorama",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Langkah membuat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat diorama.",
+                "butir": [
+                  "Siapkan wadah atau kerangka dasar",
+                  "Buat objek utama",
+                  "Tambahkan detail dan suasana",
+                  "Beri warna dan finishing"
+                ],
+                "petunjuk": "Wadah disiapkan sebelum objek ditempel.",
+                "alasan": "Urutan ini sesuai Gambar 3.5 Langkah-Langkah Membuat Diorama."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah membuat diorama pemandangan alam.",
+                "butir": [
+                  "Siapkan bahan dan alat",
+                  "Lapisi kotak sebagai latar",
+                  "Buat gunung, pohon, dan sungai",
+                  "Tempel semua bagian di kotak",
+                  "Beri judul dan pamerkan"
+                ],
+                "petunjuk": "Latar dibuat sebelum benda ditempel.",
+                "alasan": "Urutan ini mengikuti langkah diorama Pemandangan Alam di buku."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menata ruang dalam kotak",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Supaya diorama punya kedalaman, bagaimana meletakkan benda?",
+                "pilihan": [
+                  {
+                    "id": "besar-belakang",
+                    "label": "Benda besar di belakang, kecil di depan"
+                  },
+                  {
+                    "id": "besar-depan",
+                    "label": "Benda besar di depan, kecil di belakang"
+                  },
+                  {
+                    "id": "tengah",
+                    "label": "Semua benda di tengah"
+                  },
+                  {
+                    "id": "acak",
+                    "label": "Benda diletakkan acak"
+                  }
+                ],
+                "kunci": "besar-belakang",
+                "petunjuk": "Benda kecil di depan tidak menutupi yang lain.",
+                "alasan": "Buku menyarankan benda besar di belakang dan kecil di depan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Diorama bertema \"Pasar Pagi\" berisi banyak lapak. Bagaimana sebaiknya posisi kotak?",
+                "pilihan": [
+                  {
+                    "id": "datar",
+                    "label": "Mendatar supaya ruangnya lebar"
+                  },
+                  {
+                    "id": "berdiri",
+                    "label": "Berdiri tegak"
+                  },
+                  {
+                    "id": "terbalik",
+                    "label": "Terbalik"
+                  },
+                  {
+                    "id": "tutup",
+                    "label": "Tertutup rapat"
+                  }
+                ],
+                "kunci": "datar",
+                "petunjuk": "Pasar butuh ruang yang lebar.",
+                "alasan": "Buku mencontohkan kotak mendatar untuk tema Pasar Pagi."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bahan untuk detail dan latar",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan detail diorama dengan bahannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Rumput",
+                    "kanan": "Serutan pensil hijau"
+                  },
+                  {
+                    "kiri": "Awan",
+                    "kanan": "Kapas"
+                  },
+                  {
+                    "kiri": "Jalan",
+                    "kanan": "Pasir atau bubuk kopi"
+                  },
+                  {
+                    "kiri": "Bintang",
+                    "kanan": "Kertas mengilap"
+                  }
+                ],
+                "petunjuk": "Awan putih dan lembut.",
+                "alasan": "Contoh bahan detail ini sesuai buku."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian pemandangan dengan letaknya di kotak.",
+                "pasangan": [
+                  {
+                    "kiri": "Gunung",
+                    "kanan": "Belakang"
+                  },
+                  {
+                    "kiri": "Pohon dan sungai",
+                    "kanan": "Tengah"
+                  },
+                  {
+                    "kiri": "Batu dan rumput",
+                    "kanan": "Depan"
+                  }
+                ],
+                "petunjuk": "Gunung paling jauh dari kita.",
+                "alasan": "Buku menempel gunung di belakang, pohon dan sungai di tengah, batu dan rumput di depan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Prosedur berkarya dan refleksi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Karya kokoh dan rapi",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Saat membuat karya tiga dimensi, apa yang diperhatikan supaya tidak mudah roboh?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Pewarnaan"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Ukuran"
+                  },
+                  {
+                    "id": "seimbang",
+                    "label": "Keseimbangan"
+                  },
+                  {
+                    "id": "tekstur",
+                    "label": "Tekstur"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Benda roboh bila berat sebelah.",
+                "alasan": "Keseimbangan membuat karya tiga dimensi berdiri kokoh."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Saat mewarnai diorama, hal apa yang perlu dijaga?",
+                "pilihan": [
+                  {
+                    "id": "tutup",
+                    "label": "Warna tidak menutupi bentuk benda"
+                  },
+                  {
+                    "id": "tebal",
+                    "label": "Cat setebal mungkin"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Semua benda satu warna"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Mewarnai secepat mungkin"
+                  }
+                ],
+                "kunci": "tutup",
+                "petunjuk": "Bentuk benda harus tetap terlihat.",
+                "alasan": "Buku mengingatkan supaya warna tidak menutupi bentuk benda."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Prosedur dan refleksi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa manfaat terbesar mengenali kelebihan dan kekurangan karyamu sendiri?",
+                "pilihan": [
+                  {
+                    "id": "pamer",
+                    "label": "Supaya bisa memamerkan karya"
+                  },
+                  {
+                    "id": "tiru",
+                    "label": "Supaya bisa meniru karya teman"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Supaya guru memberi nilai tinggi"
+                  },
+                  {
+                    "id": "perbaiki",
+                    "label": "Supaya tahu yang perlu diperbaiki"
+                  }
+                ],
+                "kunci": "perbaiki",
+                "petunjuk": "Refleksi untuk karya berikutnya.",
+                "alasan": "Mengenali kekurangan membantu memperbaiki karya selanjutnya."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa membuat karya perlu langkah bertahap?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Supaya cepat selesai tanpa rencana"
+                  },
+                  {
+                    "id": "rapi",
+                    "label": "Supaya terencana, rapi, dan tidak ada tahap terlewat"
+                  },
+                  {
+                    "id": "mahal",
+                    "label": "Supaya bahan lebih mahal"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Supaya hasilnya sama dengan teman"
+                  }
+                ],
+                "kunci": "rapi",
+                "petunjuk": "Ingat tahap rancangan, perakitan, dan finishing.",
+                "alasan": "Kunci buku: supaya terencana, hasil maksimal, dan tidak ada tahap penting terlewat."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bahan sekitar dan keselamatan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara yang baik memanfaatkan bahan dari lingkungan sekitar?",
+                "pilihan": [
+                  {
+                    "id": "bekas",
+                    "label": "Pakai bahan bekas dan bahan alam yang bersih"
+                  },
+                  {
+                    "id": "baru",
+                    "label": "Beli semua bahan baru"
+                  },
+                  {
+                    "id": "cabut",
+                    "label": "Cabut tanaman hidup di taman"
+                  },
+                  {
+                    "id": "kotor",
+                    "label": "Pakai bahan apa saja walau kotor"
+                  }
+                ],
+                "kunci": "bekas",
+                "petunjuk": "Pilih yang hemat dan aman.",
+                "alasan": "Kunci buku: memakai bahan bekas atau bahan alam, hemat biaya dan mendukung daur ulang."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang harus dilakukan setelah memegang bahan bekas untuk diorama?",
+                "pilihan": [
+                  {
+                    "id": "cuci",
+                    "label": "Mencuci tangan dengan sabun"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Langsung makan"
+                  },
+                  {
+                    "id": "lap",
+                    "label": "Mengelap tangan ke baju"
+                  },
+                  {
+                    "id": "biar",
+                    "label": "Membiarkan saja"
+                  }
+                ],
+                "kunci": "cuci",
+                "petunjuk": "Bahan bekas bisa membawa kotoran.",
+                "alasan": "Buku menekankan cuci tangan dengan sabun setelah memegang bahan bekas."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

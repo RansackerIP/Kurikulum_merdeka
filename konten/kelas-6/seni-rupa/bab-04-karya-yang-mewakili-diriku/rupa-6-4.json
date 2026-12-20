@@ -1,0 +1,914 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-6-4",
+    "kelas": 6,
+    "mapel": "rupa",
+    "nomor": 4,
+    "judul": "Karya yang Mewakili Diriku",
+    "konsep": "menggali ide dari pengalaman, hobi, dan minat, menghubungkannya dengan perasaan atau harapan, lalu merancang dan mewujudkan karya tiga dimensi dengan teknik, alat, dan bahan yang aman",
+    "tujuan": [
+      "Peserta didik dapat menemukan ide dan inspirasi dari pengalaman, hobi, atau hal-hal yang disukai sebagai dasar dalam berkarya seni rupa yang dapat mewakili perasaan, emosi dan harapan.",
+      "Peserta didik dapat menemukan dan menggali ide berkarya berdasarkan pengalaman pribadi, hobi, atau hal-hal yang disukai, serta menjelaskan hubungan antara ide tersebut dengan perasaan atau harapannya.",
+      "Peserta didik dapat menarik kesimpulan dari ide yang bersifat personal dan orisinal untuk digunakan sebagai dasar karya seni rupa yang mencerminkan perasaan, emosi, atau harapan secara kreatif.",
+      "Peserta didik dapat mengekspresikan gagasan dan perasaan dalam merancang karya seni rupa sketsa kreatif tiga dimensi dengan menggunakan teknik, alat, dan bahan yang sesuai.",
+      "Peserta didik dapat merancang karya sketsa kreatif tiga dimensi yang mengekspresikan gagasan atau perasaannya, menggunakan teknik, alat, serta bahan secara tepat dan sesuai prosedur.",
+      "Peserta didik dapat menghasilkan rancangan karya sketsa kreatif tiga dimensi yang orisinal dan kreatif dengan pendekatan visual dan teknis yang unik, serta menunjukkan hubungan antara ide pribadi dan bentuk karya."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas VI (Edisi Revisi 2025) hlm. 145-180 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (pokok materi Kegiatan 1-2, kuis formatif awal berkunci, asesmen tertulis uraian berkunci, LKPD). Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif, refleksi, pengayaan, LKPD (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "sumber ide",
+      "arti": "Asal gagasan karya: pengalaman pribadi, hobi, minat, atau kenangan."
+    },
+    {
+      "kata": "konsep visual",
+      "arti": "Ide yang sudah disusun dengan unsur rupa dan prinsip desain."
+    },
+    {
+      "kata": "sketsa kreatif tiga dimensi",
+      "arti": "Rancangan karya tiga dimensi yang menunjukkan bentuk, ukuran, dan proporsinya."
+    },
+    {
+      "kata": "cetak biru",
+      "arti": "Gambaran awal di kertas sebelum karya dibuat."
+    },
+    {
+      "kata": "papan ide",
+      "arti": "Kumpulan gambar referensi, palet warna, sketsa, dan keterangan makna karya."
+    },
+    {
+      "kata": "finishing",
+      "arti": "Tahap akhir: mengecat, melapisi, atau menambah hiasan supaya indah dan awet."
+    },
+    {
+      "kata": "uji pesan",
+      "arti": "Teman menebak ide atau perasaan dalam karyamu, lalu dibandingkan dengan tujuanmu."
+    },
+    {
+      "kata": "portofolio",
+      "arti": "Kumpulan foto dan catatan karya yang menunjukkan proses dan kemampuanmu."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ide-harus-rumit",
+      "anggapan": "Ide karya harus rumit supaya bagus.",
+      "pelurusan": "Ide sederhana dengan makna kuat bisa lebih mudah dipahami."
+    },
+    {
+      "id": "lewati-sketsa",
+      "anggapan": "Sketsa manual tidak perlu karena ada desain digital.",
+      "pelurusan": "Sketsa adalah tahap penting untuk mematangkan konsep."
+    },
+    {
+      "id": "finishing-tidak-penting",
+      "anggapan": "Tahap finishing tidak terlalu penting.",
+      "pelurusan": "Finishing memperindah karya dan melindungi permukaannya."
+    },
+    {
+      "id": "abaikan-k3",
+      "anggapan": "Aturan keselamatan kerja boleh diabaikan.",
+      "pelurusan": "Prosedur K3 mencegah luka dan paparan bahan berbahaya."
+    },
+    {
+      "id": "presentasi-pamer",
+      "anggapan": "Presentasi hanya untuk memamerkan hasil.",
+      "pelurusan": "Presentasi menjelaskan hubungan ide awal, proses, dan bentuk akhir."
+    }
+  ],
+  "materi": [
+    {
+      "id": "ide-dari-diriku",
+      "judul": "Ide dari diriku",
+      "penjelasan": [
+        "Ide adalah titik awal setiap karya seni.",
+        "Ide bisa muncul dari pengalaman pribadi, hobi, minat, atau kenangan yang berkesan.",
+        "Hubungkan ide itu dengan perasaan atau harapanmu.",
+        "Contoh: anak yang gemar berkebun membuat karya terinspirasi keindahan taman.",
+        "Karya itu bisa menjadi simbol ketenangan dan kesuburan.",
+        "Ide sederhana dengan makna kuat bisa sangat menarik."
+      ],
+      "contoh": [
+        "Suka kereta api: membuat miniatur stasiun kereta."
+      ],
+      "ideInteraksi": "Anak memilih kartu hobi, lalu memilih kartu perasaan yang cocok untuk membentuk ide karya.",
+      "gambar": [
+        "Anak-anak dengan hobi berbeda: berkebun, bersepeda, melihat bintang, kereta api."
+      ]
+    },
+    {
+      "id": "karya-tiga-dimensi-bercerita",
+      "judul": "Karya tiga dimensi untuk bercerita",
+      "penjelasan": [
+        "Kadang orang lain sulit memahami cerita tentang hobi atau perasaan kita.",
+        "Karya tiga dimensi bisa membantu kita bercerita.",
+        "Dalam kelompok, setiap anggota menceritakan pengalaman atau hobi yang bermakna.",
+        "Kelompok memilih satu ide yang paling menarik.",
+        "Cari inspirasi dari buku, internet, atau wawancara dengan teman dan keluarga."
+      ],
+      "contoh": [
+        "Rasa takjub pada bintang diwujudkan menjadi patung astronot melayang."
+      ],
+      "ideInteraksi": "Anak mendengar tiga cerita singkat tokoh, lalu memilih ide yang paling cocok dijadikan karya.",
+      "gambar": [
+        "Kelompok kecil bercerita tentang hobi masing-masing."
+      ]
+    },
+    {
+      "id": "ide-jadi-konsep",
+      "judul": "Dari ide menjadi konsep visual",
+      "penjelasan": [
+        "Susun ide menjadi konsep visual dengan unsur rupa.",
+        "Unsur rupa: garis, bentuk, warna, tekstur, dan ruang.",
+        "Unsur adalah bahan dasar penyusun karya, misalnya bentuk kubus atau warna merah.",
+        "Prinsip desain adalah aturan mengatur unsur supaya karya indah, teratur, dan seimbang.",
+        "Prinsip yang dipakai antara lain keseimbangan, proporsi, irama, harmoni, dan penekanan.",
+        "Pilih bentuk, warna, dan tekstur yang mewakili perasaanmu."
+      ],
+      "contoh": [
+        "Sedih dan rapuh: kertas bekas yang disobek dan dikusutkan."
+      ],
+      "ideInteraksi": "Anak memilih perasaan, lalu mencoba bahan dan bentuk yang paling mewakilinya.",
+      "gambar": [
+        "Kartu perasaan dan contoh bentuk: patung menunduk, kertas kusut, bunga mekar."
+      ]
+    },
+    {
+      "id": "sketsa-dan-papan-ide",
+      "judul": "Sketsa dan papan ide",
+      "penjelasan": [
+        "Sketsa manual adalah cetak biru awal karyamu.",
+        "Sketsa tidak harus sempurna, tetapi jelas menunjukkan bentuk, ukuran, dan proporsi.",
+        "Coba beberapa variasi bentuk sebelum memilih yang terbaik.",
+        "Susun papan ide berisi gambar referensi, palet warna, sketsa, dan makna karya.",
+        "Presentasikan papan ide untuk mendapat masukan sebelum membuat karya."
+      ],
+      "contoh": [
+        "Dua sketsa miniatur stasiun: tampak depan dan tampak samping."
+      ],
+      "ideInteraksi": "Anak menyusun papan ide dengan menyeret gambar referensi, warna, dan sketsa ke kolomnya.",
+      "gambar": [
+        "Papan ide berisi gambar referensi, palet warna, dan sketsa."
+      ]
+    },
+    {
+      "id": "bahan-dan-alat",
+      "judul": "Memilih bahan dan alat",
+      "penjelasan": [
+        "Pilih bahan yang sesuai dengan karakter karya dan tujuan penggunaannya.",
+        "Bahan ringan seperti kardus, busa, atau foam board mudah dipotong dan dibentuk.",
+        "Untuk detail kecil, tanah liat bisa menjadi pilihan.",
+        "Kamu juga bisa memakai plastisin, kayu, atau gabungan bahan bekas.",
+        "Alat yang dipakai antara lain cutter, gunting, lem, dan kuas.",
+        "Bila bahan terbatas, pakai kertas karton, kardus bekas, atau bahan alam."
+      ],
+      "contoh": [
+        "Patung hewan dari botol plastik bekas diberi kapas supaya berbulu."
+      ],
+      "ideInteraksi": "Anak memilih bahan untuk tiga karya berbeda dan melihat apakah bahannya cocok.",
+      "gambar": [
+        "Bahan karya tiga dimensi: kardus, busa, tanah liat, plastisin, kayu, botol bekas."
+      ]
+    },
+    {
+      "id": "merakit-dengan-aman",
+      "judul": "Merakit dengan aman",
+      "penjelasan": [
+        "Tinjau lagi sketsamu, lalu tulis langkah kerja.",
+        "Pilih teknik: potong, lipat, sambung, ukir, atau cat.",
+        "Bila berkelompok, bagi peran: pemotong, pembentuk, dan pemberi warna.",
+        "Susun jadwal supaya setiap tahap selesai tepat waktu.",
+        "Pegang cutter dengan benar dan potong menjauhi tubuh atau jari.",
+        "Pakai lem secukupnya, pakai alas kerja, dan jaga kebersihan area kerja.",
+        "Pakai masker dan sarung tangan saat memakai cat atau lem."
+      ],
+      "contoh": [
+        "Catat hambatan di buku kerja proyek, lalu cari solusinya."
+      ],
+      "ideInteraksi": "Anak memilih cara memegang cutter yang aman dari tiga gambar, lalu memotong garis putus-putus virtual.",
+      "gambar": [
+        "Anak memotong kardus menjauhi tubuh, memakai alas kerja."
+      ]
+    },
+    {
+      "id": "finishing-dan-dokumentasi",
+      "judul": "Finishing dan dokumentasi",
+      "penjelasan": [
+        "Finishing meliputi pengecatan, pelapisan, atau penambahan hiasan.",
+        "Finishing memperindah karya dan melindungi permukaannya supaya awet.",
+        "Pilih warna yang punya makna. Hijau menenangkan, merah menunjukkan semangat.",
+        "Dokumentasikan prosesmu dengan foto, video singkat, atau catatan tahapan.",
+        "Dokumentasi menjadi portofolio yang menunjukkan cara berpikir dan keterampilanmu."
+      ],
+      "contoh": [
+        "Foto tahap 1 sampai 4: memotong, merakit, mengecat, karya jadi."
+      ],
+      "ideInteraksi": "Anak memotret karyanya di setiap tahap dan menyusun foto menjadi portofolio mini.",
+      "gambar": [
+        "Empat foto proses pembuatan karya tiga dimensi."
+      ]
+    },
+    {
+      "id": "uji-pesan-dan-presentasi",
+      "judul": "Uji pesan dan presentasi",
+      "penjelasan": [
+        "Setelah karya selesai, lakukan uji pesan.",
+        "Kelompok lain mengamati karyamu dan menebak ide atau perasaannya.",
+        "Catat tebakan teman, lalu bandingkan dengan tujuan awalmu.",
+        "Presentasikan karya: ide awal, proses, teknik, dan maknanya.",
+        "Tulis refleksi: apa yang berhasil, apa yang sulit, dan apa yang akan diperbaiki."
+      ],
+      "contoh": [
+        "Teman menebak: \"Karyamu tentang rasa bebas saat bersepeda.\""
+      ],
+      "ideInteraksi": "Tokoh teman menebak pesan karya. Anak memilih apakah tebakannya sesuai tujuan atau perlu diperjelas.",
+      "gambar": [
+        "Anak presentasi di depan kelas dengan karya tiga dimensinya."
+      ]
+    }
+  ],
+  "ideGame": "Studio Diriku: anak memilih hobi dan perasaan untuk membuka ide, menyusun papan ide, lalu merakit karya tiga dimensi di studio virtual dengan alat yang dipakai secara aman. Di akhir, tokoh teman menebak pesan karya; tebakan yang cocok membuka bingkai portofolio.",
+  "rangkuman": [
+    "Ide karya bisa dari pengalaman, hobi, minat, atau kenangan, lalu dihubungkan dengan perasaan.",
+    "Unsur adalah bahan dasar, prinsip adalah aturan menyusunnya.",
+    "Sketsa manual menjadi cetak biru; papan ide membantu menyampaikan rancangan.",
+    "Pilih bahan sesuai karakter karya dan pakai alat dengan aman.",
+    "Finishing, dokumentasi, uji pesan, dan presentasi menuntaskan karya."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat karya tiga dimensi kecil tentang hobinya dari bahan bekas, lalu memotret setiap tahapnya.",
+      "belum-konsisten": "Tanyakan, \"Hobimu apa? Perasaan apa yang muncul saat melakukannya? Bentuk apa yang cocok?\"",
+      "perlu-didampingi": "Mulai dari satu bahan yang mudah dibentuk, misalnya plastisin. Dampingi saat memakai cutter dan lem. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Menggali ide dari diri sendiri",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Ide dan perasaan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin membuat karya tentang hobi bersepeda. Hal apa yang paling tepat diekspresikan?",
+                "pilihan": [
+                  {
+                    "id": "bentuk",
+                    "label": "Bentuk sepeda yang kamu punya"
+                  },
+                  {
+                    "id": "perasaan",
+                    "label": "Rasa gembira dan bebas saat mengayuh"
+                  },
+                  {
+                    "id": "sejarah",
+                    "label": "Sejarah sepeda"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga sepeda"
+                  }
+                ],
+                "kunci": "perasaan",
+                "petunjuk": "Karya yang mewakili diri berkaitan dengan perasaan.",
+                "alasan": "Perasaan gembira dan bebas menghubungkan hobi dengan dirimu."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Kamu takjub melihat bintang. Karya tiga dimensi apa yang paling tepat?",
+                "pilihan": [
+                  {
+                    "id": "gambar",
+                    "label": "Menggambar bintang di kertas"
+                  },
+                  {
+                    "id": "astronot",
+                    "label": "Patung astronot melayang di angkasa"
+                  },
+                  {
+                    "id": "puisi",
+                    "label": "Menulis puisi tentang bintang"
+                  },
+                  {
+                    "id": "awan",
+                    "label": "Melukis awan berbentuk aneh"
+                  }
+                ],
+                "kunci": "astronot",
+                "petunjuk": "Pilih yang berupa karya tiga dimensi.",
+                "alasan": "Patung astronot adalah karya tiga dimensi yang menunjukkan rasa takjub pada angkasa."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Sumber ide",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk sumber ide untuk karya tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "hobi",
+                    "label": "Pengalaman pribadi dan hobi"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga bahan di toko"
+                  },
+                  {
+                    "id": "terkenal",
+                    "label": "Karya yang paling mahal"
+                  },
+                  {
+                    "id": "acak",
+                    "label": "Pilihan acak tanpa alasan"
+                  }
+                ],
+                "kunci": "hobi",
+                "petunjuk": "Ide yang mewakili diri datang dari dirimu.",
+                "alasan": "Kunci buku: ide dari pengalaman pribadi, hobi, minat, atau kenangan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Anak yang gemar berkebun membuat karya taman. Karya itu bisa menjadi simbol apa?",
+                "pilihan": [
+                  {
+                    "id": "tenang",
+                    "label": "Ketenangan dan kesuburan"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Kemarahan"
+                  },
+                  {
+                    "id": "ramai",
+                    "label": "Keramaian kota"
+                  },
+                  {
+                    "id": "dingin",
+                    "label": "Musim dingin"
+                  }
+                ],
+                "kunci": "tenang",
+                "petunjuk": "Taman terasa sejuk dan hijau.",
+                "alasan": "Buku menyebut karya taman sebagai simbol ketenangan dan kesuburan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Unsur, prinsip, dan sketsa",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan istilah dengan perannya dalam merancang karya.",
+                "pasangan": [
+                  {
+                    "kiri": "Unsur rupa",
+                    "kanan": "Bahan dasar penyusun karya"
+                  },
+                  {
+                    "kiri": "Prinsip desain",
+                    "kanan": "Aturan mengatur unsur supaya indah"
+                  },
+                  {
+                    "kiri": "Sketsa",
+                    "kanan": "Cetak biru awal di kertas"
+                  }
+                ],
+                "petunjuk": "Unsur adalah bahannya, prinsip adalah aturannya.",
+                "alasan": "Kunci buku membedakan peran unsur, prinsip, dan sketsa."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hobi dengan ide karyanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Suka kereta api",
+                    "kanan": "Miniatur stasiun kereta"
+                  },
+                  {
+                    "kiri": "Gemar berkebun",
+                    "kanan": "Karya taman yang tenang"
+                  },
+                  {
+                    "kiri": "Suka melihat bintang",
+                    "kanan": "Patung astronot melayang"
+                  }
+                ],
+                "petunjuk": "Ide karya mengambil benda dari hobinya.",
+                "alasan": "Contoh ini diambil dari kunci jawaban, materi pokok, dan kuis buku."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Merancang sketsa kreatif",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bahan dan simbol perasaan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Karyamu mencerminkan rasa sedih. Bahan apa yang paling cocok untuk kesan rapuh dan patah?",
+                "pilihan": [
+                  {
+                    "id": "liat",
+                    "label": "Tanah liat yang mudah dibentuk"
+                  },
+                  {
+                    "id": "kawat",
+                    "label": "Kawat yang kuat"
+                  },
+                  {
+                    "id": "kertas",
+                    "label": "Kertas bekas disobek dan dikusutkan"
+                  },
+                  {
+                    "id": "kardus",
+                    "label": "Kardus yang tebal"
+                  }
+                ],
+                "kunci": "kertas",
+                "petunjuk": "Pilih bahan yang tampak mudah rusak.",
+                "alasan": "Kertas yang disobek dan dikusutkan memberi kesan rapuh."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin karya tentang perasaan setelah kalah dalam lomba. Simbol apa yang paling cocok?",
+                "pilihan": [
+                  {
+                    "id": "piala",
+                    "label": "Piala tinggi dan utuh"
+                  },
+                  {
+                    "id": "bunga",
+                    "label": "Bunga mekar penuh dan cerah"
+                  },
+                  {
+                    "id": "menunduk",
+                    "label": "Patung yang menunduk"
+                  },
+                  {
+                    "id": "rumah",
+                    "label": "Rumah kokoh berdiri tegak"
+                  }
+                ],
+                "kunci": "menunduk",
+                "petunjuk": "Bayangkan sikap tubuh orang yang kecewa.",
+                "alasan": "Patung yang menunduk mewakili rasa kecewa."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pentingnya sketsa",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa sketsa manual penting sebelum memotong bahan?",
+                "pilihan": [
+                  {
+                    "id": "biru",
+                    "label": "Sebagai cetak biru untuk menuangkan ide"
+                  },
+                  {
+                    "id": "hias",
+                    "label": "Sebagai hiasan karya"
+                  },
+                  {
+                    "id": "ganti",
+                    "label": "Supaya tidak perlu membuat karya"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Supaya nilai lebih tinggi"
+                  }
+                ],
+                "kunci": "biru",
+                "petunjuk": "Sketsa adalah gambaran awal.",
+                "alasan": "Kunci buku: sketsa berfungsi sebagai cetak biru atau gambaran awal ide."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Hal apa yang bisa kamu tentukan saat membuat sketsa?",
+                "pilihan": [
+                  {
+                    "id": "ukuran",
+                    "label": "Perkiraan bentuk, ukuran, dan proporsi"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "Harga jual karya"
+                  },
+                  {
+                    "id": "penonton",
+                    "label": "Jumlah penonton"
+                  },
+                  {
+                    "id": "lem",
+                    "label": "Jenis lem paling mahal"
+                  }
+                ],
+                "kunci": "ukuran",
+                "petunjuk": "Sketsa menggambarkan wujud karya.",
+                "alasan": "Kunci buku: sketsa menggambarkan perkiraan bentuk, ukuran, dan proporsi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Langkah merancang",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan kelompok saat merancang karya tiga dimensi.",
+                "butir": [
+                  "Ceritakan pengalaman atau hobi",
+                  "Pilih satu ide paling menarik",
+                  "Cari inspirasi visual",
+                  "Buat rancangan sketsa",
+                  "Presentasikan ke kelompok lain",
+                  "Perbaiki berdasarkan masukan"
+                ],
+                "petunjuk": "Ide dipilih setelah semua bercerita.",
+                "alasan": "Urutannya mengikuti langkah Problem Based Learning Kegiatan 1."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah dari ide sampai papan ide.",
+                "butir": [
+                  "Gali ide dari pengalaman atau hobi",
+                  "Hubungkan dengan perasaan atau harapan",
+                  "Susun konsep dengan unsur dan prinsip",
+                  "Buat sketsa manual",
+                  "Presentasikan papan ide"
+                ],
+                "petunjuk": "Perasaan dihubungkan setelah ide ditemukan.",
+                "alasan": "Urutan ini sesuai alur materi pokok Kegiatan 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Mewujudkan karya dengan aman",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Memilih bahan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa yang perlu dipertimbangkan saat memilih bahan karya tiga dimensi?",
+                "pilihan": [
+                  {
+                    "id": "karakter",
+                    "label": "Karakter karya dan tujuan penggunaannya"
+                  },
+                  {
+                    "id": "mahal",
+                    "label": "Bahan yang paling mahal"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Bahan yang sama dengan teman"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Hanya warna bahannya"
+                  }
+                ],
+                "kunci": "karakter",
+                "petunjuk": "Pikirkan karya ini untuk apa.",
+                "alasan": "Kunci buku: bahan sesuai karakter karya dan tujuan penggunaannya."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Bahan ringan apa yang mudah dipotong dan dibentuk untuk sketsa kreatif?",
+                "pilihan": [
+                  {
+                    "id": "ringan",
+                    "label": "Kardus, busa, atau foam board"
+                  },
+                  {
+                    "id": "besi",
+                    "label": "Lempeng besi"
+                  },
+                  {
+                    "id": "kaca",
+                    "label": "Kaca tebal"
+                  },
+                  {
+                    "id": "batu",
+                    "label": "Batu besar"
+                  }
+                ],
+                "kunci": "ringan",
+                "petunjuk": "Pilih bahan yang bisa dipotong cutter.",
+                "alasan": "Buku menyebut kardus, busa, dan foam board karena ringan dan mudah dibentuk."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Keselamatan kerja",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana cara memakai cutter dengan aman?",
+                "pilihan": [
+                  {
+                    "id": "jauh",
+                    "label": "Memotong menjauhi tubuh dan jari"
+                  },
+                  {
+                    "id": "dekat",
+                    "label": "Memotong ke arah tubuh"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Membawa cutter sambil berlari"
+                  },
+                  {
+                    "id": "pinjam",
+                    "label": "Melempar cutter ke teman"
+                  }
+                ],
+                "kunci": "jauh",
+                "petunjuk": "Arah potongan menentukan keamanan.",
+                "alasan": "Kunci buku: memotong menjauhi tubuh atau jari."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana memakai lem dengan benar?",
+                "pilihan": [
+                  {
+                    "id": "cukup",
+                    "label": "Secukupnya dan tidak berlebihan"
+                  },
+                  {
+                    "id": "banyak",
+                    "label": "Sebanyak mungkin supaya kuat"
+                  },
+                  {
+                    "id": "tangan",
+                    "label": "Diratakan dengan jari tanpa alas"
+                  },
+                  {
+                    "id": "cium",
+                    "label": "Dicium baunya dulu"
+                  }
+                ],
+                "kunci": "cukup",
+                "petunjuk": "Lem berlebihan membuat karya kotor.",
+                "alasan": "Kunci buku: menggunakan lem secukupnya dan tidak berlebihan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Teknik dan kerja kelompok",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Patung hewan dari botol bekas ingin dibuat tampak lembut dan berbulu. Teknik apa yang dipakai?",
+                "pilihan": [
+                  {
+                    "id": "cat",
+                    "label": "Mengecat dengan warna terang"
+                  },
+                  {
+                    "id": "pola",
+                    "label": "Menggambar pola di permukaan"
+                  },
+                  {
+                    "id": "lem",
+                    "label": "Memakai lem saja"
+                  },
+                  {
+                    "id": "kapas",
+                    "label": "Menempelkan kapas atau bulu bekas"
+                  }
+                ],
+                "kunci": "kapas",
+                "petunjuk": "Tekstur berbulu bisa diraba.",
+                "alasan": "Kapas atau bulu yang ditempel menimbulkan tekstur lembut dan berbulu."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Bila berkarya berkelompok, bagaimana membagi pekerjaan?",
+                "pilihan": [
+                  {
+                    "id": "peran",
+                    "label": "Membagi peran: pemotong, pembentuk, pemberi warna"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Satu orang mengerjakan semua"
+                  },
+                  {
+                    "id": "tunggu",
+                    "label": "Menunggu guru mengerjakan"
+                  },
+                  {
+                    "id": "bebas",
+                    "label": "Semua memotong bahan yang sama"
+                  }
+                ],
+                "kunci": "peran",
+                "petunjuk": "Setiap anggota punya tugas.",
+                "alasan": "Buku menyarankan pembagian peran supaya kerja kelompok lancar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Finishing, dokumentasi, dan uji pesan",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Tahap finishing",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Kegiatan mana yang termasuk tahap finishing?",
+                "pilihan": [
+                  {
+                    "id": "cat",
+                    "label": "Pengecatan, pelapisan, dan hiasan akhir"
+                  },
+                  {
+                    "id": "ide",
+                    "label": "Menggali ide"
+                  },
+                  {
+                    "id": "sketsa",
+                    "label": "Membuat sketsa"
+                  },
+                  {
+                    "id": "beli",
+                    "label": "Membeli bahan"
+                  }
+                ],
+                "kunci": "cat",
+                "petunjuk": "Finishing dilakukan setelah bentuk dasar jadi.",
+                "alasan": "Kunci buku: finishing meliputi pengecatan, pelapisan, atau detail dekoratif."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa tahap finishing penting?",
+                "pilihan": [
+                  {
+                    "id": "awet",
+                    "label": "Memperindah karya dan melindungi permukaannya"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Supaya cepat selesai"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Supaya karya lebih berat"
+                  },
+                  {
+                    "id": "tutup",
+                    "label": "Supaya bentuk tertutup cat"
+                  }
+                ],
+                "kunci": "awet",
+                "petunjuk": "Pikirkan keindahan dan daya tahan.",
+                "alasan": "Kunci buku: finishing memperindah dan melindungi permukaan supaya awet."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Warna dan dokumentasi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Pada karya, warna hijau sering dipakai untuk kesan apa?",
+                "pilihan": [
+                  {
+                    "id": "tenang",
+                    "label": "Menenangkan"
+                  },
+                  {
+                    "id": "semangat",
+                    "label": "Semangat"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah"
+                  },
+                  {
+                    "id": "takut",
+                    "label": "Takut"
+                  }
+                ],
+                "kunci": "tenang",
+                "petunjuk": "Ingat warna daun dan taman.",
+                "alasan": "Buku memberi contoh hijau untuk menenangkan dan merah untuk semangat."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Untuk apa foto dan catatan proses pembuatan karya dikumpulkan?",
+                "pilihan": [
+                  {
+                    "id": "porto",
+                    "label": "Menjadi portofolio proses dan keterampilan"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Untuk dibuang setelah selesai"
+                  },
+                  {
+                    "id": "lomba",
+                    "label": "Supaya pasti menang lomba"
+                  },
+                  {
+                    "id": "ganti",
+                    "label": "Pengganti karya asli"
+                  }
+                ],
+                "kunci": "porto",
+                "petunjuk": "Dokumentasi menunjukkan perjalanan berkarya.",
+                "alasan": "Buku menyebut dokumentasi sebagai bagian portofolio."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Dari rencana sampai presentasi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah proyek karya tiga dimensi.",
+                "butir": [
+                  "Tinjau kembali sketsa",
+                  "Tentukan bahan dan teknik",
+                  "Susun jadwal kerja",
+                  "Buat karya sesuai rencana",
+                  "Lakukan uji pesan",
+                  "Presentasikan karya"
+                ],
+                "petunjuk": "Sketsa ditinjau sebelum memilih bahan.",
+                "alasan": "Urutannya mengikuti langkah Project Based Learning Kegiatan 2."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap mewujudkan karya.",
+                "butir": [
+                  "Siapkan alat dan bahan",
+                  "Bentuk atau rakit bagian karya",
+                  "Lakukan finishing",
+                  "Presentasikan karya"
+                ],
+                "petunjuk": "Finishing dilakukan setelah bentuk dasar jadi.",
+                "alasan": "Buku menyusun: persiapan, merakit, finishing, lalu presentasi."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
