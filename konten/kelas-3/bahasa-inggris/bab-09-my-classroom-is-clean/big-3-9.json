@@ -1,0 +1,875 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-3-9",
+    "kelas": 3,
+    "mapel": "big",
+    "nomor": 9,
+    "judul": "My classroom is clean",
+    "konsep": "kata sifat kondisi ruangan (large, big, small, narrow, clean, dirty) untuk menggambarkan ruangan sekolah",
+    "tujuan": [
+      "Peserta didik mampu mengenal dan menyebutkan kondisi ruangan di sekolah.",
+      "Students are able to identify the condition of rooms at school.",
+      "Students are able to describe the rooms condition."
+    ],
+    "sumber": "My Next Words Grade 3, Teacher's Book (2022) hlm. 79-87; Student's Book hlm. 115-127",
+    "catatan": "Unit 9 buku My Next Words Grade 3. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "clean",
+      "arti": "Bersih."
+    },
+    {
+      "kata": "dirty",
+      "arti": "Kotor."
+    },
+    {
+      "kata": "narrow",
+      "arti": "Sempit."
+    },
+    {
+      "kata": "large",
+      "arti": "Luas."
+    },
+    {
+      "kata": "small",
+      "arti": "Kecil."
+    },
+    {
+      "kata": "How is the canteen?",
+      "arti": "Bagaimana keadaan kantinnya?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "narrow-luas",
+      "anggapan": "Narrow artinya luas.",
+      "pelurusan": "Narrow artinya sempit. Luas adalah large atau wide."
+    },
+    {
+      "id": "clean-dirty",
+      "anggapan": "Clean dan dirty artinya sama.",
+      "pelurusan": "Clean bersih, dirty kotor. Keduanya berlawanan."
+    },
+    {
+      "id": "tanpa-is",
+      "anggapan": "Kalimatnya ditulis The office small.",
+      "pelurusan": "Pakai is: The office is small."
+    }
+  ],
+  "materi": [
+    {
+      "id": "bersih-bersih",
+      "judul": "Membersihkan kelas",
+      "penjelasan": [
+        "Cici dan teman-teman ada di kelas.",
+        "Mereka sedang membersihkan kelas.",
+        "What does the classroom look like? It is clean.",
+        "Kelasnya bersih.",
+        "Apa yang bisa kamu lakukan agar sekolah selalu bersih?"
+      ],
+      "contoh": [
+        "They are cleaning the classroom.",
+        "It is clean."
+      ],
+      "ideInteraksi": "Anak menyapu sampah di kelas dengan menggeser jari. Setelah bersih, Kak Tata berkata It is clean.",
+      "gambar": [
+        "Cici dan teman-teman menyapu dan mengelap meja di kelas."
+      ]
+    },
+    {
+      "id": "kata-kondisi",
+      "judul": "Room condition",
+      "penjelasan": [
+        "Ini kata untuk keadaan ruangan.",
+        "Large luas. Big besar. Small kecil.",
+        "Narrow sempit.",
+        "Clean bersih. Dirty kotor.",
+        "Ayo susun huruf acak jadi kata."
+      ],
+      "contoh": [
+        "large",
+        "narrow",
+        "dirty"
+      ],
+      "ideInteraksi": "Anak mengetuk gambar ruangan; kata sifatnya muncul dan dibacakan. Lalu huruf acak diseret membentuk katanya.",
+      "gambar": [
+        "Enam gambar ruangan: luas, sempit, kecil, bersih, kotor, besar."
+      ]
+    },
+    {
+      "id": "how-is",
+      "judul": "How is the canteen?",
+      "penjelasan": [
+        "Untuk bertanya keadaan ruangan: How is the canteen?",
+        "Jawab: It is small.",
+        "Bisa juga dua kata: It's small and clean.",
+        "Tanya teman tentang library, restroom, dan office.",
+        "Tulis laporannya: The canteen is small."
+      ],
+      "contoh": [
+        "How is the canteen? It is small.",
+        "It's small and clean."
+      ],
+      "ideInteraksi": "Anak memilih ruangan di denah, bertanya How is ...?, lalu memilih kata sifat yang cocok dengan gambarnya.",
+      "gambar": [
+        "Made dan Cici bertanya jawab di depan kantin."
+      ]
+    },
+    {
+      "id": "gambarkan-ruangan",
+      "judul": "Menggambarkan ruangan",
+      "penjelasan": [
+        "Lihat gambar ruangannya.",
+        "Pakai satu kata: The classroom is narrow.",
+        "Atau dua kata dengan and.",
+        "The office is small and clean.",
+        "The classroom is large and dirty."
+      ],
+      "contoh": [
+        "The library is large.",
+        "The office is small and clean."
+      ],
+      "ideInteraksi": "Anak memilih dua kartu kata sifat untuk satu gambar ruangan, lalu app membacakan kalimatnya.",
+      "gambar": [
+        "Gambar ruangan: kantor kecil bersih, kelas luas kotor, perpustakaan luas bersih."
+      ]
+    },
+    {
+      "id": "bacaan-library",
+      "judul": "Bacaan The Library",
+      "penjelasan": [
+        "Ayo baca bersama.",
+        "It is a library.",
+        "The library is big and clean.",
+        "It is beside the office.",
+        "We go to the library at the breaktime."
+      ],
+      "contoh": [
+        "The library is big and clean."
+      ],
+      "ideInteraksi": "Kalimat bacaan menyala satu per satu saat dibacakan. Anak menirukan, lalu menjawab pertanyaan tentang isinya.",
+      "gambar": [
+        "Perpustakaan yang besar dan bersih di samping kantor."
+      ]
+    },
+    {
+      "id": "tulis-kantin",
+      "judul": "Menulis tentang kantin",
+      "penjelasan": [
+        "Sekarang tulis tentang kantin.",
+        "Beri judul: The Canteen.",
+        "Ceritakan keadaannya: big atau small, clean atau dirty.",
+        "Ceritakan kegiatannya: We buy food there."
+      ],
+      "contoh": [
+        "The canteen is small and clean.",
+        "We buy food in the canteen."
+      ],
+      "ideInteraksi": "Anak menyusun paragraf dari kartu kalimat: judul, keadaan, letak, dan kegiatan di kantin.",
+      "gambar": [
+        "Kantin Bhineka dengan meja, etalase, dan anak-anak membeli makanan."
+      ]
+    },
+    {
+      "id": "lagu-kebersihan",
+      "judul": "Lagu kondisi ruangan",
+      "penjelasan": [
+        "Ayo bernyanyi dengan irama Pelangi-pelangi.",
+        "My class is big, the office is small.",
+        "Restroom is narrow, library is large.",
+        "Bathroom is clean, schoolyard is clean.",
+        "Let's keep the cleanliness wherever you are."
+      ],
+      "contoh": [
+        "Let's keep the cleanliness."
+      ],
+      "ideInteraksi": "Lirik muncul baris demi baris; gambar ruangan yang disebut ikut muncul.",
+      "gambar": [
+        "Anak-anak bernyanyi dikelilingi gambar ruangan sekolah."
+      ]
+    }
+  ],
+  "ideGame": "Petugas kebersihan: ruangan sekolah tampil kotor. Anak membersihkannya, lalu memilih kalimat yang tepat untuk ruangan itu (The classroom is clean, The restroom is narrow).",
+  "latihan": {
+    "saran": {
+      "baik": "Saat merapikan rumah, ajak anak menyebut keadaannya: The room is clean. The kitchen is small.",
+      "belum-konsisten": "Tanyakan: How is your classroom? Bantu anak menjawab It is big and clean.",
+      "perlu-didampingi": "Bersama anak, bandingkan dua ruangan di rumah: mana yang large, mana yang small."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Mengenal kata kondisi ruangan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Kondisi dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana ruangannya?",
+                "gambar": "Ruang kelas dengan sampah kertas berserakan di lantai.",
+                "pilihan": [
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "large",
+                    "label": "large"
+                  }
+                ],
+                "kunci": "dirty",
+                "petunjuk": "Lihat sampah di lantai.",
+                "alasan": "Ada banyak sampah. Ruangannya kotor, dirty."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana ruangannya?",
+                "gambar": "Lorong toilet yang sempit, hanya muat satu orang.",
+                "pilihan": [
+                  {
+                    "id": "large",
+                    "label": "large"
+                  },
+                  {
+                    "id": "narrow",
+                    "label": "narrow"
+                  },
+                  {
+                    "id": "big",
+                    "label": "big"
+                  }
+                ],
+                "kunci": "narrow",
+                "petunjuk": "Ruangannya kecil memanjang dan sempit.",
+                "alasan": "Ruangan sempit disebut narrow."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana ruangannya?",
+                "gambar": "Perpustakaan luas dengan banyak rak dan meja.",
+                "pilihan": [
+                  {
+                    "id": "small",
+                    "label": "small"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "large",
+                    "label": "large"
+                  }
+                ],
+                "kunci": "large",
+                "petunjuk": "Ruangannya luas sekali.",
+                "alasan": "Ruangan yang luas disebut large."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Susun huruf",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf ini membentuk kata apa?",
+                "kutipan": "i – d – r – y – t",
+                "pilihan": [
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "big",
+                    "label": "big"
+                  }
+                ],
+                "kunci": "dirty",
+                "petunjuk": "Ada huruf d, i, r.",
+                "alasan": "D-I-R-T-Y. Dirty artinya kotor."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf ini membentuk kata apa?",
+                "kutipan": "r – w – o – n – a – r",
+                "pilihan": [
+                  {
+                    "id": "large",
+                    "label": "large"
+                  },
+                  {
+                    "id": "narrow",
+                    "label": "narrow"
+                  },
+                  {
+                    "id": "small",
+                    "label": "small"
+                  }
+                ],
+                "kunci": "narrow",
+                "petunjuk": "Ada dua huruf r.",
+                "alasan": "N-A-R-R-O-W. Narrow artinya sempit."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf ini membentuk kata apa?",
+                "kutipan": "l – l – m – a – s",
+                "pilihan": [
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "large",
+                    "label": "large"
+                  },
+                  {
+                    "id": "small",
+                    "label": "small"
+                  }
+                ],
+                "kunci": "small",
+                "petunjuk": "Ada dua huruf l dan huruf s.",
+                "alasan": "S-M-A-L-L. Small artinya kecil."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Kata dan artinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "clean",
+                    "kanan": "bersih"
+                  },
+                  {
+                    "kiri": "dirty",
+                    "kanan": "kotor"
+                  },
+                  {
+                    "kiri": "narrow",
+                    "kanan": "sempit"
+                  }
+                ],
+                "petunjuk": "Clean dan dirty berlawanan.",
+                "alasan": "Clean bersih, dirty kotor, narrow sempit."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "large",
+                    "kanan": "luas"
+                  },
+                  {
+                    "kiri": "small",
+                    "kanan": "kecil"
+                  },
+                  {
+                    "kiri": "clean",
+                    "kanan": "bersih"
+                  }
+                ],
+                "petunjuk": "Large dan small berlawanan.",
+                "alasan": "Large luas, small kecil, clean bersih."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "big",
+                    "kanan": "besar"
+                  },
+                  {
+                    "kiri": "narrow",
+                    "kanan": "sempit"
+                  },
+                  {
+                    "kiri": "dirty",
+                    "kanan": "kotor"
+                  }
+                ],
+                "petunjuk": "Big artinya besar.",
+                "alasan": "Big besar, narrow sempit, dirty kotor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menggambarkan ruangan",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Satu kata sifat",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Ruang kelas sempit dengan bangku berdesakan, lantainya bersih.",
+                "pilihan": [
+                  {
+                    "id": "the-classroom-is-narrow",
+                    "label": "The classroom is narrow."
+                  },
+                  {
+                    "id": "the-classroom-is-large",
+                    "label": "The classroom is large."
+                  },
+                  {
+                    "id": "the-classroom-is-dirty",
+                    "label": "The classroom is dirty."
+                  }
+                ],
+                "kunci": "the-classroom-is-narrow",
+                "petunjuk": "Lihat lebar kelasnya.",
+                "alasan": "Kelasnya sempit. The classroom is narrow."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Halaman sekolah luas dengan sampah plastik berserakan.",
+                "pilihan": [
+                  {
+                    "id": "the-schoolyard-is-clean",
+                    "label": "The schoolyard is clean."
+                  },
+                  {
+                    "id": "the-schoolyard-is-dirty",
+                    "label": "The schoolyard is dirty."
+                  },
+                  {
+                    "id": "the-schoolyard-is-small",
+                    "label": "The schoolyard is small."
+                  }
+                ],
+                "kunci": "the-schoolyard-is-dirty",
+                "petunjuk": "Lihat sampah di halaman.",
+                "alasan": "Halamannya kotor. The schoolyard is dirty."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Perpustakaan luas dan rapi dengan banyak rak.",
+                "pilihan": [
+                  {
+                    "id": "the-library-is-narrow",
+                    "label": "The library is narrow."
+                  },
+                  {
+                    "id": "the-library-is-dirty",
+                    "label": "The library is dirty."
+                  },
+                  {
+                    "id": "the-library-is-large",
+                    "label": "The library is large."
+                  }
+                ],
+                "kunci": "the-library-is-large",
+                "petunjuk": "Lihat luas perpustakaannya.",
+                "alasan": "Perpustakaannya luas. The library is large."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Dua kata sifat",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "The office is ___ and clean.",
+                "gambar": "Kantor kecil yang rapi dan bersih.",
+                "pilihan": [
+                  {
+                    "id": "small",
+                    "label": "small"
+                  },
+                  {
+                    "id": "large",
+                    "label": "large"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  }
+                ],
+                "kunci": "small",
+                "petunjuk": "Lihat ukuran kantornya.",
+                "alasan": "Kantornya kecil dan bersih. The office is small and clean."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "The classroom is large and ___.",
+                "gambar": "Ruang kelas luas dengan sampah di lantai.",
+                "pilihan": [
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "narrow",
+                    "label": "narrow"
+                  }
+                ],
+                "kunci": "dirty",
+                "petunjuk": "Lihat lantai kelasnya.",
+                "alasan": "Kelasnya luas tapi kotor. The classroom is large and dirty."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang tepat?",
+                "kutipan": "The computer laboratory is ___ and clean.",
+                "gambar": "Laboratorium komputer sempit, rapi, dan bersih.",
+                "pilihan": [
+                  {
+                    "id": "narrow",
+                    "label": "narrow"
+                  },
+                  {
+                    "id": "large",
+                    "label": "large"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  }
+                ],
+                "kunci": "narrow",
+                "petunjuk": "Lihat lebar ruangannya.",
+                "alasan": "Laboratorium itu sempit dan bersih."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "How is the room?",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "How is the canteen?",
+                "gambar": "Kantin kecil.",
+                "pilihan": [
+                  {
+                    "id": "it-is-small",
+                    "label": "It is small."
+                  },
+                  {
+                    "id": "it-is-a-canteen",
+                    "label": "It is a canteen."
+                  },
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  }
+                ],
+                "kunci": "it-is-small",
+                "petunjuk": "Pertanyaannya tentang keadaan.",
+                "alasan": "How is dijawab dengan keadaan: It is small."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "How does the canteen look like?",
+                "gambar": "Kantin kecil yang bersih.",
+                "pilihan": [
+                  {
+                    "id": "its-a-canteen",
+                    "label": "It's a canteen."
+                  },
+                  {
+                    "id": "its-small-and-clean",
+                    "label": "It's small and clean."
+                  },
+                  {
+                    "id": "no-it-isnt",
+                    "label": "No, it isn't."
+                  }
+                ],
+                "kunci": "its-small-and-clean",
+                "petunjuk": "Pertanyaannya tentang keadaan.",
+                "alasan": "Cici menjawab keadaan kantin: It's small and clean."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Apa jawabannya?",
+                "kutipan": "How is the library?",
+                "gambar": "Perpustakaan besar yang bersih.",
+                "pilihan": [
+                  {
+                    "id": "it-is-big-and-clean",
+                    "label": "It is big and clean."
+                  },
+                  {
+                    "id": "it-is-a-library",
+                    "label": "It is a library."
+                  },
+                  {
+                    "id": "it-is-beside-the-office",
+                    "label": "It is beside the office."
+                  }
+                ],
+                "kunci": "it-is-big-and-clean",
+                "petunjuk": "Pertanyaannya tentang keadaan, bukan nama atau letak.",
+                "alasan": "How is dijawab dengan keadaan: It is big and clean."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Membaca dan bernyanyi",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Bacaan The Library",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "cerita": "It is a library. The library is big and clean. It is beside the office. We go to the library at the breaktime.",
+                "tanya": "Bagaimana perpustakaannya?",
+                "pilihan": [
+                  {
+                    "id": "big-and-clean",
+                    "label": "big and clean"
+                  },
+                  {
+                    "id": "small-and-dirty",
+                    "label": "small and dirty"
+                  },
+                  {
+                    "id": "narrow-and-clean",
+                    "label": "narrow and clean"
+                  }
+                ],
+                "kunci": "big-and-clean",
+                "petunjuk": "Baca kalimat kedua.",
+                "alasan": "The library is big and clean."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "cerita": "It is a library. The library is big and clean. It is beside the office. We go to the library at the breaktime.",
+                "tanya": "Di mana perpustakaannya?",
+                "pilihan": [
+                  {
+                    "id": "beside-the-office",
+                    "label": "beside the office"
+                  },
+                  {
+                    "id": "behind-the-canteen",
+                    "label": "behind the canteen"
+                  },
+                  {
+                    "id": "in-the-classroom",
+                    "label": "in the classroom"
+                  }
+                ],
+                "kunci": "beside-the-office",
+                "petunjuk": "Baca kalimat ketiga.",
+                "alasan": "It is beside the office."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "cerita": "It is a library. The library is big and clean. It is beside the office. We go to the library at the breaktime.",
+                "tanya": "Kapan kita ke perpustakaan?",
+                "pilihan": [
+                  {
+                    "id": "at-the-breaktime",
+                    "label": "at the breaktime"
+                  },
+                  {
+                    "id": "on-sunday",
+                    "label": "on Sunday"
+                  },
+                  {
+                    "id": "in-the-evening",
+                    "label": "in the evening"
+                  }
+                ],
+                "kunci": "at-the-breaktime",
+                "petunjuk": "Baca kalimat terakhir.",
+                "alasan": "We go to the library at the breaktime. Saat istirahat."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi lirik lagu",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang hilang?",
+                "kutipan": "My class is big, the office is ___.",
+                "pilihan": [
+                  {
+                    "id": "small",
+                    "label": "small"
+                  },
+                  {
+                    "id": "clean",
+                    "label": "clean"
+                  },
+                  {
+                    "id": "narrow",
+                    "label": "narrow"
+                  }
+                ],
+                "kunci": "small",
+                "petunjuk": "Kelasnya besar, kantornya ...?",
+                "alasan": "Liriknya: My class is big, the office is small."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang hilang?",
+                "kutipan": "Restroom is ___, library is large.",
+                "pilihan": [
+                  {
+                    "id": "narrow",
+                    "label": "narrow"
+                  },
+                  {
+                    "id": "dirty",
+                    "label": "dirty"
+                  },
+                  {
+                    "id": "big",
+                    "label": "big"
+                  }
+                ],
+                "kunci": "narrow",
+                "petunjuk": "Toiletnya sempit.",
+                "alasan": "Liriknya: Restroom is narrow, library is large."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Kata apa yang hilang?",
+                "kutipan": "Let's keep the ___ wherever you are.",
+                "pilihan": [
+                  {
+                    "id": "cleanliness",
+                    "label": "cleanliness"
+                  },
+                  {
+                    "id": "classroom",
+                    "label": "classroom"
+                  },
+                  {
+                    "id": "canteen",
+                    "label": "canteen"
+                  }
+                ],
+                "kunci": "cleanliness",
+                "petunjuk": "Lagu mengajak menjaga kebersihan.",
+                "alasan": "Liriknya: Let's keep the cleanliness wherever you are."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The office",
+                  "is",
+                  "small",
+                  "and",
+                  "clean."
+                ],
+                "petunjuk": "Mulai dari The office.",
+                "alasan": "The office is small and clean. Kantornya kecil dan bersih."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The library",
+                  "is",
+                  "big",
+                  "and",
+                  "clean."
+                ],
+                "petunjuk": "Mulai dari The library.",
+                "alasan": "The library is big and clean. Perpustakaannya besar dan bersih."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How",
+                  "is",
+                  "the canteen?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan How.",
+                "alasan": "How is the canteen? Bagaimana keadaan kantinnya?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Kondisi ruangan: large, big, small, narrow.",
+    "Clean artinya bersih. Dirty artinya kotor.",
+    "How is the canteen? It is small.",
+    "The office is small and clean."
+  ]
+}
