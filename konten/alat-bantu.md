@@ -10,9 +10,10 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Islam kelas 4
 
-Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-3 (PR Agama Islam kelas 1-3): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`.
+Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-3 (PR Agama Islam kelas 1-3): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`, `alat-kartu-asmaulhusna`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
-| `alat-tokoh-pai-4` | Tokoh anak PAI kelas 4 | Pendidikan Agama Islam kelas 4 | Anak SD kelas 4: laki-laki berpeci dan perempuan berkerudung, seragam sekolah dan baju muslim, dari berbagai suku. Pose dasar: mengaji, menulis, salat, berdiskusi, bermain bersama. Diketuk: tokoh mengucap salam. Dipakai sebagai pemeran cerita dan soal. | islam-4-1 | BS hlm. 3, 15 |
+| `alat-tokoh-pai-4` | Tokoh anak PAI kelas 4 | Pendidikan Agama Islam kelas 4 | Anak SD kelas 4: laki-laki berpeci dan perempuan berkerudung, seragam sekolah dan baju muslim, dari berbagai suku. Pose dasar: mengaji, menulis, salat, berdiskusi, bermain bersama. Diketuk: tokoh mengucap salam. Dipakai sebagai pemeran cerita dan soal. | islam-4-1, islam-4-2 | BS hlm. 3, 15 |
 | `alat-peta-keragaman` | Peta keragaman Nusantara | Pendidikan Agama Islam kelas 4-6 | Peta Indonesia dengan kartu anak berpakaian daerah dari berbagai suku dan agama. Anak menyeret kartu ke pulau asalnya lalu menarik tali persahabatan antar-kartu; tiap tali menyala dan kalimat sikap baik dibacakan. Dipakai untuk keragaman sebagai sunnatullah dan saling menghargai. | islam-4-1 | BS hlm. 8, 15 |
+| `alat-pohon-akhlak` | Pohon akhlak teladan | Pendidikan Agama Islam kelas 4-6 | Pohon dengan dahan bertanda nama Asmaulhusna atau nilai akhlak. Anak menyeret kartu perbuatan (menahan diri, mandiri, bersih, santun, tertib, dan pengecohnya) ke dahan yang tepat; kartu tepat menjadi daun dan bunga, kartu buruk layu dan jatuh. Dahan bisa diganti untuk bab akhlak lain. | islam-4-2 | BS hlm. 30-36 |

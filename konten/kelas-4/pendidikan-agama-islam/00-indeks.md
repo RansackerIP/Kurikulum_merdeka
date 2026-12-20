@@ -10,3 +10,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Mari Mengaji dan Mengkaji Q.S. Al-Ḥujurāt/49:13 dan Hadis tentang Keragaman | `islam-4-1` | `bab-01-mari-mengaji-dan-mengkaji-qs-al-hujurat-49-13/` | 3-17 / 21-44 | `islam-3-1` | review-guru |
+| 2 | Teladan Mulia Asmaulhusna | `islam-4-2` | `bab-02-teladan-mulia-asmaulhusna/` | 23-36 / 50-61 | `islam-3-2` | review-guru |
