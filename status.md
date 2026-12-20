@@ -142,3 +142,4 @@ Status:
 | 6 | pendidikan-agama-islam | 7 | Indahnya Ketetapan Allah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-07-indahnya-ketetapan-allah/ |
 | 6 | pendidikan-agama-islam | 8 | Peduli Lingkungan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-08-peduli-lingkungan/ |
 | 6 | pendidikan-agama-islam | 9 | Mengamalkan Puasa Sunah | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-09-mengamalkan-puasa-sunah/ |
+| 6 | pendidikan-agama-islam | 10 | Meneladani Jasa Khalifah Uṡman bin Affan dan Ali bin Abi Ṭalib | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-10-meneladani-jasa-khalifah-usman-dan-ali/ |
