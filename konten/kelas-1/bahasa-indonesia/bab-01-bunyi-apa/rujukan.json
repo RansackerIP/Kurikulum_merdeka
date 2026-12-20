@@ -1,0 +1,845 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "bin-1-1",
+  "fase": "A",
+  "elemen": [
+    "Menyimak",
+    "Membaca dan Memirsa",
+    "Berbicara dan Mempresentasikan",
+    "Menulis"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Panduan Guru Bahasa Indonesia: Aku Bisa! untuk SD/MI Kelas I (Edisi Revisi)",
+      "penulis": "Sofie Dewayani",
+      "tahun": 2023,
+      "isbn": "978-623-118-510-5",
+      "file": "sumber/kelas-1/bahasa-indonesia/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD/MI Kelas I (Edisi Revisi)",
+      "penulis": "Sofie Dewayani",
+      "tahun": 2023,
+      "isbn": "978-623-118-362-0",
+      "file": "sumber/kelas-1/bahasa-indonesia/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Peserta didik mampu bersikap menjadi pendengar yang penuh perhatian. Peserta didik menunjukkan minat pada tuturan yang didengar serta mampu memahami pesan lisan dan informasi dari media audio, teks aural (teks yang dibacakan dan/atau didengar), instruksi lisan, dan percakapan yang berkaitan dengan tujuan berkomunikasi.",
+      "elemen": "Menyimak",
+      "halaman": {
+        "bukuGuru": [
+          "12"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu bersikap menjadi pembaca dan yang menunjukkan minat terhadap teks yang dibaca atau dipirsa. Peserta didik mampu membaca kata-kata yang dikenalinya sehari-hari dengan fasih. Peserta didik mampu memahami informasi dari bacaan dan tayangan yang dipirsa tentang diri dan lingkungan, narasi imajinatif, dan puisi anak. Peserta didik mampu memaknai kosakata baru dari teks yang dibaca atau tayangan yang dipirsa dengan bantuan ilustrasi.",
+      "elemen": "Membaca dan Memirsa",
+      "halaman": {
+        "bukuGuru": [
+          "12"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu berbicara dengan santun tentang beragam topik yang dikenali menggunakan volume dan intonasi yang tepat sesuai konteks. Peserta didik mampu merespons dengan bertanya tentang sesuatu, menjawab, dan menanggapi komentar orang lain (teman, guru, dan orang dewasa) dengan baik dan santun dalam suatu percakapan. Peserta didik mampu mengungkapkan gagasan secara lisan dengan atau tanpa bantuan gambar/ilustrasi. Peserta didik mampu menceritakan kembali suatu isi informasi yang dibaca atau didengar; dan menceritakan kembali teks narasi yang dibacakan atau dibaca dengan topik diri dan lingkungan.",
+      "elemen": "Berbicara dan Mempresentasikan",
+      "halaman": {
+        "bukuGuru": [
+          "12"
+        ]
+      }
+    },
+    {
+      "teks": "Peserta didik mampu menunjukkan keterampilan menulis permulaan dengan benar (cara memegang alat tulis, jarak mata dengan buku, menebalkan garis/huruf, dll.) di atas kertas dan/atau melalui media digital. Peserta didik mengembangkan tulisan tangan yang semakin baik. Peserta didik mampu menulis teks deskripsi dengan beberapa kalimat sederhana, menulis teks rekon tentang pengalaman diri, menulis kembali narasi berdasarkan teks fiksi yang dibaca atau didengar, menulis teks prosedur tentang kehidupan sehari-hari, dan menulis teks eksposisi tentang kehidupan sehari-hari.",
+      "elemen": "Menulis",
+      "halaman": {
+        "bukuGuru": [
+          "13"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Dengan menyimak dan menanggapi bacaan tentang bunyi dan pancaindra secara lisan, peserta didik dapat mengenali abjad, merangkai suku kata yang diawali huruf ‘b’, menulis huruf ‘B’ dan ‘b,’ serta menulis namanya sendiri.",
+      "halaman": {
+        "bukuGuru": [
+          "44"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Menyimak cerita “Duk! Duk!”",
+      "pembagian": "usulan",
+      "materiId": [
+        "cerita-duk-duk",
+        "pancaindra"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "49-50",
+          "58"
+        ],
+        "bukuSiswa": [
+          "2-7",
+          "17"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Mengenali dan melafalkan abjad",
+      "pembagian": "usulan",
+      "materiId": [
+        "abjad"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "51-52"
+        ],
+        "bukuSiswa": [
+          "8-9"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Merangkai huruf ‘b’ menjadi suku kata bo-, bi-, ba-",
+      "pembagian": "usulan",
+      "materiId": [
+        "suku-kata-b"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "55"
+        ],
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Menulis nama sendiri",
+      "pembagian": "usulan",
+      "materiId": [
+        "menulis-b-dan-nama"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "53-54"
+        ],
+        "bukuSiswa": [
+          "11"
+        ]
+      }
+    },
+    {
+      "kode": "E",
+      "judul": "Memperkenalkan diri",
+      "pembagian": "usulan",
+      "materiId": [
+        "menulis-b-dan-nama"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "45",
+          "54-55"
+        ],
+        "bukuSiswa": [
+          "11"
+        ]
+      }
+    },
+    {
+      "kode": "F",
+      "judul": "Membaca kartu kata bo- dan bi-",
+      "pembagian": "usulan",
+      "materiId": [
+        "suku-kata-b"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "46",
+          "55-56"
+        ],
+        "bukuSiswa": [
+          "12"
+        ]
+      }
+    },
+    {
+      "kode": "G",
+      "judul": "Mengamati gambar “Pagi yang Sibuk”",
+      "pembagian": "usulan",
+      "materiId": [
+        "pagi-sibuk"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "46",
+          "56-57"
+        ],
+        "bukuSiswa": [
+          "13"
+        ]
+      }
+    },
+    {
+      "kode": "H",
+      "judul": "Menanggapi gambar binatang dan bunyi",
+      "pembagian": "usulan",
+      "materiId": [
+        "bunyi-sekitar"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "46",
+          "57-58"
+        ],
+        "bukuSiswa": [
+          "14-16"
+        ]
+      }
+    },
+    {
+      "kode": "I",
+      "judul": "Menulis huruf ‘B’ dan ‘b’",
+      "pembagian": "usulan",
+      "materiId": [
+        "menulis-b-dan-nama"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "46",
+          "58-60"
+        ],
+        "bukuSiswa": [
+          "18-20"
+        ]
+      }
+    },
+    {
+      "kode": "J",
+      "judul": "Membaca kata dengan suku kata ba-, bu-, be-",
+      "pembagian": "usulan",
+      "materiId": [
+        "kata-ba-bu-be"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "46",
+          "60-61"
+        ],
+        "bukuSiswa": [
+          "21-22"
+        ]
+      }
+    },
+    {
+      "kode": "K",
+      "judul": "Mendiskusikan kata baru ‘sibuk’",
+      "pembagian": "usulan",
+      "materiId": [
+        "pagi-sibuk"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "47",
+          "61"
+        ],
+        "bukuSiswa": [
+          "22-23"
+        ]
+      }
+    },
+    {
+      "kode": "L",
+      "judul": "Membaca kata berawalan ‘b’ secara mandiri",
+      "pembagian": "usulan",
+      "materiId": [
+        "kata-ba-bu-be"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "47",
+          "62-63"
+        ],
+        "bukuSiswa": [
+          "24-25"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "50"
+        ],
+        "bukuSiswa": [
+          "4"
+        ]
+      },
+      "catatan": "Pertanyaan no. 1 BS hlm. 7; pilihan jawaban usulan."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "4"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "5"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "50"
+        ],
+        "bukuSiswa": [
+          "6-7"
+        ]
+      },
+      "catatan": "Pertanyaan no. 4 BS hlm. 7; jawaban dari gambar (bebek). Pilihan usulan."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "50"
+        ],
+        "bukuSiswa": [
+          "5"
+        ]
+      },
+      "catatan": "Pertanyaan no. 3 BS hlm. 7. Buku tidak menyebut nama tempatnya; gambar menunjukkan genangan air/kolam berumput."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "3-7"
+        ]
+      },
+      "catatan": "Kalimat dari cerita BS; tugas mengurutkan usulan, mendukung pertanyaan no. 5 (menceritakan kembali)."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "4-7"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "58"
+        ],
+        "bukuSiswa": [
+          "17"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuGuru": [
+          "58"
+        ],
+        "bukuSiswa": [
+          "17"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "8"
+        ]
+      },
+      "catatan": "Pengecoh d dan p usulan penyusun (bentuk mirip)."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "usulan",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "8"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuGuru": [
+          "51"
+        ],
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "9"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "9"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "9"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "I",
+      "halaman": {
+        "bukuGuru": [
+          "58"
+        ],
+        "bukuSiswa": [
+          "14",
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "I",
+      "halaman": {
+        "bukuGuru": [
+          "58"
+        ],
+        "bukuSiswa": [
+          "14",
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "I",
+      "halaman": {
+        "bukuGuru": [
+          "58"
+        ],
+        "bukuSiswa": [
+          "14",
+          "19"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "55"
+        ],
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "55"
+        ],
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "55"
+        ],
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "F",
+      "halaman": {
+        "bukuGuru": [
+          "55-56"
+        ],
+        "bukuSiswa": [
+          "12"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "F",
+      "halaman": {
+        "bukuGuru": [
+          "55-56"
+        ],
+        "bukuSiswa": [
+          "12"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "F",
+      "halaman": {
+        "bukuGuru": [
+          "55-56"
+        ],
+        "bukuSiswa": [
+          "12"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "10"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "adaptasi",
+      "subbab": "J",
+      "halaman": {
+        "bukuGuru": [
+          "60"
+        ],
+        "bukuSiswa": [
+          "21"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "adaptasi",
+      "subbab": "J",
+      "halaman": {
+        "bukuGuru": [
+          "60"
+        ],
+        "bukuSiswa": [
+          "22"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "adaptasi",
+      "subbab": "J",
+      "halaman": {
+        "bukuGuru": [
+          "60"
+        ],
+        "bukuSiswa": [
+          "21"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "57"
+        ],
+        "bukuSiswa": [
+          "14"
+        ]
+      },
+      "catatan": "BG: bunyi dalam bahasa daerah juga dihargai."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "57"
+        ],
+        "bukuSiswa": [
+          "14"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "57"
+        ],
+        "bukuSiswa": [
+          "14"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "57"
+        ],
+        "bukuSiswa": [
+          "15"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "57"
+        ],
+        "bukuSiswa": [
+          "16"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "subbab": "H",
+      "halaman": {
+        "bukuGuru": [
+          "57"
+        ],
+        "bukuSiswa": [
+          "16"
+        ]
+      }
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "K",
+      "halaman": {
+        "bukuGuru": [
+          "61"
+        ],
+        "bukuSiswa": [
+          "23"
+        ]
+      },
+      "catatan": "Pertanyaan no. 1 BS hlm. 23."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "usulan",
+      "subbab": "K",
+      "halaman": {
+        "bukuGuru": [
+          "56",
+          "61"
+        ]
+      },
+      "catatan": "Contoh ‘jalan raya sedang sibuk’ dari kutipan KBBI di BG hlm. 56."
+    }
+  ],
+  "alatBantu": [
+    "alat-kartu-huruf",
+    "alat-kartu-suku-kata",
+    "alat-kartu-kata",
+    "alat-deret-abjad",
+    "alat-tebalkan-huruf"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian subbab",
+      "keterangan": "Tiap baris kegiatan Tabel 1.1 BG menjadi subbab A-L (keputusan pemilik project); teks Pancaindraku digabung ke subbab A."
+    },
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Delapan bagian materi disusun penyusun; beberapa subbab digabung karena batas 8 bagian."
+    },
+    {
+      "bagian": "bab.konsep",
+      "keterangan": "Ditulis penyusun dari isi bab."
+    },
+    {
+      "bagian": "materi[].ideInteraksi",
+      "keterangan": "Ide interaksi di layar dari penyusun, diturunkan dari aktivitas buku."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Diadaptasi dari Inspirasi Kegiatan Bersama Orang Tua dan Kata Minggu Ini (BG hlm. 62-63)."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Ditulis penyusun dari isi bab; tidak ada di buku."
+    },
+    {
+      "bagian": "kataKunci",
+      "keterangan": "Arti ditulis ulang penyusun; ‘sibuk’ dari kutipan KBBI di BG hlm. 56."
+    },
+    {
+      "bagian": "kesalahanUmum",
+      "keterangan": "Dari kotak Kesalahan Umum BG hlm. 56 (nama vs bunyi huruf), ditulis ulang."
+    },
+    {
+      "bagian": "pilihan pengecoh soal",
+      "keterangan": "Sebagian besar pengecoh disusun penyusun dari kata dan gambar yang ada di bab."
+    }
+  ],
+  "catatanReview": [
+    "Kegiatan lisan dan menulis tangan (memperkenalkan diri, membuat kartu nama, menebalkan huruf) tidak bisa dinilai otomatis di app; app hanya memberi latihan menebalkan huruf dan contoh. Penilaiannya tetap di kelas.",
+    "Cerita “Duk! Duk!”: teks buku tidak menyebut tempat bola jatuh dan siapa yang bermain; jawaban ‘air’ dan ‘bebek’ diambil dari gambar BS hlm. 5-7. Mohon dicek.",
+    "BS hlm. 14: bunyi ‘Kek! Kek!’ dan ‘Cit! Cit!’ tidak jelas dipasangkan ke binatang mana (monyet atau burung). Soal hanya memakai anjing, kucing, sapi yang jelas.",
+    "BS hlm. 15-16: gambar keras/pelan ditafsirkan penyusun (kereta, kembang api = keras; berbisik = pelan). Mohon dicek.",
+    "Teks Pancaindraku (BS hlm. 17) tidak punya baris di Tabel 1.1 BG; digabung ke subbab A (Menyimak).",
+    "Pengecoh huruf d dan p pada soal mengenali huruf b adalah usulan penyusun."
+  ]
+}

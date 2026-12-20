@@ -118,7 +118,7 @@ Status:
 
 | Kelas | Mapel | Bab | Judul | Status | Diperbarui | Catatan |
 |-------|-------|-----|-------|--------|------------|---------|
-| 1 | bahasa-indonesia | 1 | Bunyi Apa? | mentah | 2026-12-19 | – |
+| 1 | bahasa-indonesia | 1 | Bunyi Apa? | review-guru | 2026-12-20 | konten/kelas-1/bahasa-indonesia/bab-01-bunyi-apa/ |
 | 1 | bahasa-indonesia | 2 | Ayo, Bermain! | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 3 | Awas Kuman! | mentah | 2026-12-19 | – |
 | 1 | bahasa-indonesia | 4 | Aku Bisa! | mentah | 2026-12-19 | – |
