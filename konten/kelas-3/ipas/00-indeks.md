@@ -16,7 +16,7 @@ Teks PDF Buku Guru kehilangan sebagian huruf (pemetaan glif rusak). Teks dipulih
 | 4 | Siklus Hidup yang Menakjubkan | `bab-04-siklus-hidup-yang-menakjubkan/` | ipas-3-3 | review-guru |
 | 5 | Bijak Berbelanja Kebutuhan | `bab-05-bijak-berbelanja-kebutuhan/` | – | review-guru |
 | 6 | Energi, sang Pemberi Kekuatan | `bab-06-energi-sang-pemberi-kekuatan/` | ipas-3-4 | review-guru |
-| 7 | Jejak Penjelajah | – | – | mentah |
+| 7 | Jejak Penjelajah | `bab-07-jejak-penjelajah/` | – | review-guru |
 | 8 | Rahasia Tiga Wujud Zat | – | – | mentah |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian IPAS kelas 3).
