@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-agama-kristen | 1 | Indahnya Ciptaan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-01-indahnya-ciptaan-allah/ |
+| 3 | pendidikan-agama-kristen | 2 | Manusia Ciptaan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-02-manusia-ciptaan-allah/ |

@@ -15,3 +15,5 @@ Alat yang dipakai ulang dari mapel lain: `alat-tokoh-pak` dan `alat-kartu-ayat` 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-tebak-kata` | Tebak kata huruf hilang | Pendidikan Agama Kristen kelas 3 | Kata dengan kotak huruf kosong di samping gambar; anak menyeret kartu huruf ke kotak. Kata lengkap membuat benda di gambar menyala dan Kak Tata membacakannya. | kristen-3-1 | BS hlm. 11; BG hlm. 33 |
+| `alat-cari-kata` | Kotak cari kata | Pendidikan Agama Kristen kelas 3 | Kotak huruf; anak menyeret jari di atas huruf berurutan (mendatar atau menurun). Kata yang ditemukan menyala dan dibacakan. Kata pengecoh boleh ada di kotak. | kristen-3-2 | BS hlm. 24; BG hlm. 49 |
+| `alat-kartu-janji` | Kartu janji buka-tutup | Pendidikan Agama Kristen kelas 3 | Pola gambar (cermin, anak memegang hati) yang dihias anak; bagian hati/cermin bisa dibuka-tutup dan berisi kalimat janji atau syukur yang ditulis atau dipilih anak. Hasil disimpan di galeri. | kristen-3-2 | BS hlm. 20-28; BG hlm. 47-51 |

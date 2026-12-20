@@ -12,3 +12,4 @@ Buku memuat pertanyaan terbuka, kegiatan, dan sebagian kunci/alternatif jawaban 
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Indahnya Ciptaan Allah | `kristen-3-1` | `bab-01-indahnya-ciptaan-allah/` | 1-14 / 25-38 | – | review-guru |
+| 2 | Manusia Ciptaan Allah | `kristen-3-2` | `bab-02-manusia-ciptaan-allah/` | 15-32 / 39-56 | `kristen-3-1` | review-guru |
