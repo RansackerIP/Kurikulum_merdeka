@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pendidikan-agama-khonghucu | 1 | Baktiku pada Tian | review-guru | 2026-12-20 | `konten/kelas-5/pendidikan-agama-khonghucu/bab-01-baktiku-pada-tian/` |
+| 5 | pendidikan-agama-khonghucu | 2 | Baktiku pada Nabi Kongzi dan Shenming | review-guru | 2026-12-20 | `konten/kelas-5/pendidikan-agama-khonghucu/bab-02-baktiku-pada-nabi-kongzi-dan-shenming/` |
