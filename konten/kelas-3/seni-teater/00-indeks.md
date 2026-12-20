@@ -11,4 +11,4 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan dijadikan 
 | 1 | Ayo Meniru! | `teater-3-1` | `bab-01-ayo-meniru/` | 27-96 | Mengalami; Merefleksikan; Berpikir dan Bekerja Artistik; Menciptakan; Berdampak | – | review-guru |
 | 2 | Aku Penulis Cerita | `teater-3-2` | `bab-02-aku-penulis-cerita/` | 97-160 | Mengalami; Merefleksikan; Berpikir dan Bekerja Artistik; Menciptakan; Berdampak | `teater-3-1` (buku, hlm. 100) | review-guru |
 | 3 | Improvisasi | `teater-3-3` | `bab-03-improvisasi/` | 161-210 | Mengalami; Berpikir dan Bekerja Artistik; Menciptakan; Berdampak (usulan pemetaan) | `teater-3-1`, `teater-3-2` (buku, hlm. 165) | review-guru |
-| 4 | Pentas Mini | `teater-3-4` | `bab-04-pentas-mini/` | 211-252 | Mengalami; Merefleksikan; Menciptakan; Berdampak (usulan pemetaan) | `teater-3-1`, `teater-3-2`, `teater-3-3` (buku, hlm. 215) | mentah |
+| 4 | Pentas Mini | `teater-3-4` | `bab-04-pentas-mini/` | 211-252 | Mengalami; Merefleksikan; Menciptakan; Berdampak (usulan pemetaan) | `teater-3-1`, `teater-3-2`, `teater-3-3` (buku, hlm. 215) | review-guru |
