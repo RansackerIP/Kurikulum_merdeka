@@ -13,3 +13,4 @@ Buku tidak memuat kunci jawaban; soal pilihan disusun dari isi buku. Lirik lagu 
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Allah Berkarya di Tengah-Tengah Masyarakat | `kristen-6-1` | `bab-01-allah-berkarya-di-tengah-masyarakat/` | 1-16 / 39-52 | Allah Berkarya | – | review-guru |
 | 2 | Mendengar Tangisan Sesama | `kristen-6-2` | `bab-02-mendengar-tangisan-sesama/` | 17-30 / 53-64 | Allah Berkarya | `kristen-6-1` | review-guru |
+| 3 | Allah, Sumber Kekuatanku! | `kristen-6-3` | `bab-03-allah-sumber-kekuatanku/` | 31-44 / 65-78 | Allah Berkarya | `kristen-6-1` | review-guru |
