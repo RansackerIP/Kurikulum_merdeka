@@ -138,3 +138,4 @@ Status:
 | 4 | pendidikan-agama-katolik | 2 | Allah Membimbing Umat Israel | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-02-allah-membimbing-umat-israel/ |
 | 4 | pendidikan-agama-katolik | 3 | Yesus Kristus Wujud Kehadiran Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-03-yesus-kristus-wujud-kehadiran-allah/ |
 | 4 | pendidikan-agama-katolik | 4 | Doa sebagai Tanggapan atas Kehadiran Allah | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-04-doa-sebagai-tanggapan-atas-kehadiran-allah/ |
+| 4 | pendidikan-agama-katolik | 5 | Menghayati Perintah Allah dalam Kehidupan Bersama | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-katolik/bab-05-menghayati-perintah-allah-dalam-kehidupan-bersama/ |

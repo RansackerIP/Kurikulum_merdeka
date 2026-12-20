@@ -15,4 +15,4 @@ Halaman PDF: Buku Guru = halaman cetak + 14; Buku Siswa = halaman cetak + 16.
 | 2 | Allah Membimbing Umat Israel | `katolik-4-2` | `bab-02-allah-membimbing-umat-israel/` | 35-80 / 55-104 | Yesus Kristus | `katolik-3-2` (disimpulkan) | review-guru |
 | 3 | Yesus Kristus Wujud Kehadiran Allah | `katolik-4-3` | `bab-03-yesus-kristus-wujud-kehadiran-allah/` | 81-114 / 105-140 | Yesus Kristus | `katolik-4-2`, `katolik-3-3` (disimpulkan) | review-guru |
 | 4 | Doa sebagai Tanggapan atas Kehadiran Allah | `katolik-4-4` | `bab-04-doa-sebagai-tanggapan-atas-kehadiran-allah/` | 115-156 / 141-184 | Gereja | `katolik-4-3`, `katolik-3-4` (disimpulkan) | review-guru |
-| 5 | Menghayati Perintah Allah dalam Kehidupan Bersama | `katolik-4-5` | – | 157-194 / 185-227 | Masyarakat | `katolik-4-2` (disimpulkan) | mentah |
+| 5 | Menghayati Perintah Allah dalam Kehidupan Bersama | `katolik-4-5` | `bab-05-menghayati-perintah-allah-dalam-kehidupan-bersama/` | 157-194 / 185-227 | Masyarakat | `katolik-4-2`, `katolik-4-4` (Pengantar BS hlm. 158) | review-guru |
