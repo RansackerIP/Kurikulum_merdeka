@@ -12,3 +12,4 @@ Buku tidak memuat soal tertulis maupun kunci jawaban; soal disusun dari kegiatan
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Aku Istimewa | `kristen-1-1` | `bab-01-aku-istimewa/` | 1-12 / 21-30 | – | review-guru |
+| 2 | Bersyukur untuk Mataku | `kristen-1-2` | `bab-02-bersyukur-untuk-mataku/` | 13-22 / 31-40 | `kristen-1-1` | review-guru |

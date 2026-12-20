@@ -4,7 +4,8 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
-| `alat-tokoh-pak` | Tokoh buku PAK: Ruben dan Hana | Pendidikan Agama Kristen kelas 1 | Ruben anak laki-laki dan Hana anak perempuan, berseragam SD atau baju sehari-hari seperti Buku Siswa. Pose dasar: bernyanyi, berdoa, membaca Alkitab, menunjuk, berbicara di balon komik refleksi. Diketuk: tokoh membacakan kalimatnya. | kristen-1-1 | BS hlm. 1-12 dst. |
+| `alat-tokoh-pak` | Tokoh buku PAK: Ruben dan Hana | Pendidikan Agama Kristen kelas 1 | Ruben anak laki-laki dan Hana anak perempuan, berseragam SD atau baju sehari-hari seperti Buku Siswa. Pose dasar: bernyanyi, berdoa, membaca Alkitab, menunjuk, berbicara di balon komik refleksi. Diketuk: tokoh membacakan kalimatnya. | kristen-1-1, kristen-1-2 | BS hlm. 1-12 dst. |
 | `alat-wayang-pak` | Boneka wayang kertas bersendi | Pendidikan Agama Kristen kelas 1 | Pola badan, lengan, dan kaki digunting lalu disatukan; anak menyeret bagian ke tempatnya, lalu boneka bisa digerakkan. Baju boneka bertulisan pesan bab. Juga dipakai guru sebagai wayang Ruben dan Hana untuk komik refleksi. | kristen-1-1 | BS hlm. 8-9; BG hlm. 28 |
+| `alat-kartu-ayat` | Kartu ayat hafalan | Pendidikan Agama Kristen kelas 1 | Kartu ayat dengan tulisan putus-putus untuk ditebalkan; diketuk membacakan ayat (rekaman suara anak). Teks ayat persis buku dan dicek guru. | kristen-1-2 | semua bab, bagian Mari Mengingat Ayat Alkitab |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
