@@ -1,0 +1,829 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-2-8",
+    "kelas": 2,
+    "mapel": "rupa",
+    "nomor": 8,
+    "judul": "Hal Baik dari Sebuah Karya Seni",
+    "konsep": "memajang karya terbaik di galeri kelas, menemukan hal baik dalam karya, menyampaikan pendapat dan perasaan, lalu menjelaskan perubahan diri setelah melihat karya",
+    "tujuan": [
+      "Menjelaskan dampak suatu karya pada dirinya."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas II (Edisi Revisi) hlm. 183-196 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (apersepsi, langkah a-c Kegiatan 1, bahan bacaan guru, asesmen formatif, rubrik Tabel 8.1, refleksi peserta didik, pengayaan). Bab ini tidak punya LKPD. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "galeri",
+      "arti": "Ruangan untuk memajang karya seni yang dianggap indah."
+    },
+    {
+      "kata": "pameran kelas",
+      "arti": "Kegiatan memajang karya anak-anak di kelas."
+    },
+    {
+      "kata": "hal baik",
+      "arti": "Kelebihan dalam karya yang kita sukai."
+    },
+    {
+      "kata": "dampak karya",
+      "arti": "Pengaruh karya pada perasaan dan pikiran kita."
+    },
+    {
+      "kata": "terinspirasi",
+      "arti": "Ingin membuat karya setelah melihat karya lain."
+    },
+    {
+      "kata": "jurnal visual",
+      "arti": "Catatan gambar dan tulisan tentang pengalaman berkarya."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "karya-hebat-saja",
+      "anggapan": "Hanya karya seniman terkenal yang punya hal baik.",
+      "pelurusan": "Karyamu dan karya temanmu juga punya hal baik."
+    },
+    {
+      "id": "asal-suka",
+      "anggapan": "Cukup bilang suka tanpa alasan.",
+      "pelurusan": "Sebutkan juga apa yang kamu sukai, misalnya warnanya cerah."
+    }
+  ],
+  "materi": [
+    {
+      "id": "galeri-kelas",
+      "judul": "Galeri di kelas kita",
+      "penjelasan": [
+        "Galeri adalah ruangan untuk memajang karya seni.",
+        "Kelas kita akan menjadi galeri.",
+        "Lihat lagi karya-karyamu selama kelas 2.",
+        "Pilih satu karya yang paling kamu sukai.",
+        "Boleh gambar, boleh juga karya tiga dimensi.",
+        "Ceritakan mengapa kamu memilihnya."
+      ],
+      "contoh": [
+        "Aku memilih wadah tanah liatku karena bentuknya bagus."
+      ],
+      "ideInteraksi": "Anak membuka map karya digital, melihat karya-karyanya, lalu memilih satu karya untuk dipajang di galeri kelas.",
+      "gambar": [
+        "Anak-anak duduk melingkar memilih karya dari map portofolio."
+      ]
+    },
+    {
+      "id": "bangga-berkembang",
+      "judul": "Aku sudah berkembang",
+      "penjelasan": [
+        "Bandingkan karya pertamamu dengan karya terbarumu.",
+        "Kamu sudah belajar banyak hal.",
+        "Peluk dirimu sendiri.",
+        "Ucapkan terima kasih pada dirimu.",
+        "Terima kasih sudah terus belajar."
+      ],
+      "contoh": [
+        "Terima kasih, aku sudah belajar setiap hari."
+      ],
+      "ideInteraksi": "Anak melihat dua karyanya berdampingan, yang lama dan yang baru, lalu menekan tombol peluk diri.",
+      "gambar": [
+        "Anak memeluk dirinya sendiri sambil tersenyum."
+      ]
+    },
+    {
+      "id": "menyiapkan-pameran",
+      "judul": "Menyiapkan pameran kelas",
+      "penjelasan": [
+        "Data dulu karya yang akan dipajang.",
+        "Buat bingkai dari kardus untuk gambar.",
+        "Buat alas untuk karya tiga dimensi.",
+        "Atur meja berbentuk huruf U.",
+        "Letakkan karya di meja atau tempel di dinding."
+      ],
+      "contoh": [
+        "Gambarku diberi bingkai kardus, lalu ditempel di dinding."
+      ],
+      "ideInteraksi": "Anak menata galeri kelas digital: memasang bingkai, menaruh alas, dan menggeser meja menjadi bentuk U.",
+      "gambar": [
+        "Denah kelas dengan meja berbentuk huruf U dan karya di atasnya."
+      ]
+    },
+    {
+      "id": "hal-baik",
+      "judul": "Menemukan hal baik",
+      "penjelasan": [
+        "Berkelilinglah melihat karya teman.",
+        "Pilih satu karya yang paling kamu sukai.",
+        "Cari hal baik dalam karya itu.",
+        "Lihat warnanya, bentuknya, dan susunannya.",
+        "Coba temukan lebih dari satu hal baik."
+      ],
+      "contoh": [
+        "Warnanya cerah. Bentuk kucingnya lucu."
+      ],
+      "ideInteraksi": "Anak berkeliling galeri dan menandai hal-hal baik pada karya dengan stiker bintang.",
+      "gambar": [
+        "Anak berkeliling galeri kelas, melihat karya teman."
+      ]
+    },
+    {
+      "id": "mengamati-karya",
+      "judul": "Mengamati karya dengan teliti",
+      "penjelasan": [
+        "Apa judul karyanya?",
+        "Siapa pembuatnya?",
+        "Bahan dan teknik apa yang dipakai?",
+        "Bagaimana warna dan bentuknya?",
+        "Mengamati teliti membuat kita lebih menghargai karya."
+      ],
+      "contoh": [
+        "Judul: Kebun Bunga. Pembuat: Sari. Bahan: krayon."
+      ],
+      "ideInteraksi": "Anak memakai kaca pembesar untuk melihat bagian-bagian karya, lalu mengisi kartu: judul, pembuat, bahan, warna.",
+      "gambar": [
+        "Anak-anak memperhatikan detail karya di sebuah galeri."
+      ]
+    },
+    {
+      "id": "pendapat-perasaan",
+      "judul": "Menyampaikan pendapat dan perasaan",
+      "penjelasan": [
+        "Katakan apa yang kamu sukai dari karya itu.",
+        "Katakan juga perasaanmu saat melihatnya.",
+        "Misalnya senang, tenang, atau kagum.",
+        "Gunakan kata-kata yang santun.",
+        "Dengarkan pendapat temanmu juga."
+      ],
+      "contoh": [
+        "Aku suka gambar ini karena berwarna cerah."
+      ],
+      "ideInteraksi": "Anak memilih kalimat pendapat dan wajah perasaan untuk karya yang dipilihnya.",
+      "gambar": [
+        "Anak menunjuk karya teman sambil berbicara."
+      ]
+    },
+    {
+      "id": "dampak-karya",
+      "judul": "Karya memberi pengaruh baik",
+      "penjelasan": [
+        "Karya seni bisa membuat kita senang.",
+        "Karya bisa membuat kita ingin membuat karya serupa.",
+        "Karya bisa memberi ide karya baru.",
+        "Kita juga bisa belajar hal baru dari karya.",
+        "Itulah dampak baik sebuah karya."
+      ],
+      "contoh": [
+        "Lukisan pantai itu membuatku tenang."
+      ],
+      "ideInteraksi": "Anak memasangkan karya dengan dampaknya: membuat senang, ingin mencoba, atau mendapat ide baru.",
+      "gambar": [
+        "Anak tersenyum memandang lukisan; di sampingnya lampu ide menyala."
+      ]
+    },
+    {
+      "id": "perubahan-diri",
+      "judul": "Aku sekarang bisa",
+      "penjelasan": [
+        "Ceritakan perubahan dirimu setelah melihat karya.",
+        "Mungkin kamu jadi ingin mencoba teknik baru.",
+        "Mungkin kamu jadi bisa mencampur warna.",
+        "Mulailah dengan kata aku sekarang.",
+        "Bagikan ceritamu bergantian dengan teman."
+      ],
+      "contoh": [
+        "Aku sekarang mulai belajar menggambar orang."
+      ],
+      "ideInteraksi": "Anak menyusun kalimat dari potongan kata: aku sekarang + kemampuan baru.",
+      "gambar": [
+        "Anak mencampur dua warna di palet sambil melihat lukisan teman."
+      ]
+    }
+  ],
+  "ideGame": "Galeri Kelasku: anak memilih karya favoritnya dari map karya, memberi bingkai atau alas, dan menata galeri berbentuk U. Lalu anak berkeliling, menempel bintang pada hal baik karya teman, memilih wajah perasaan, dan menyusun kalimat 'aku sekarang bisa ...'.",
+  "rangkuman": [
+    "Galeri adalah tempat memajang karya seni.",
+    "Setiap karya punya hal baik.",
+    "Sampaikan pendapat dan perasaan dengan alasan.",
+    "Karya bisa membuat kita senang dan ingin mencoba.",
+    "Ceritakan perubahan dirimu dengan kata aku sekarang."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Datanglah ke pameran kelas dan dengarkan penjelasan anak tentang karyanya.",
+      "belum-konsisten": "Ceritakan juga apa yang Anda sukai dari karya anak.",
+      "perlu-didampingi": "Ajak anak membuat jurnal gambar tentang karya yang ia sukai."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Galeri kelas dan pameran",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Arti galeri",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa itu galeri?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Ruangan untuk memajang karya seni"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tempat bermain bola"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tempat menyimpan makanan"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Ingat permainan toko barang seni.",
+                "alasan": "Galeri adalah ruangan untuk memajang karya seni."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Karya apa yang dipajang di galeri kelas?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Karya yang paling kamu sukai"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Kertas bekas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tas sekolah"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Pilih karya terbaikmu.",
+                "alasan": "Setiap anak memajang karya yang paling ia sukai."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Bolehkah karya tiga dimensi dipajang?",
+                "pilihan": [
+                  {
+                    "id": "boleh",
+                    "label": "Boleh"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak boleh"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Karya tidak harus gambar.",
+                "alasan": "Karya tiga dimensi juga boleh dipajang."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Menyiapkan pameran",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan persiapan pameran kelas.",
+                "butir": [
+                  "Memilih karya favorit",
+                  "Mendata karya",
+                  "Membuat bingkai atau alas",
+                  "Memajang karya"
+                ],
+                "petunjuk": "Karya dipilih lebih dulu.",
+                "alasan": "Pilih, data, buat bingkai, lalu pajang."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan di galeri kelas.",
+                "butir": [
+                  "Mengatur meja bentuk U",
+                  "Meletakkan karya",
+                  "Berkeliling melihat karya",
+                  "Memilih karya teman"
+                ],
+                "petunjuk": "Meja ditata lebih dulu.",
+                "alasan": "Tata meja, letakkan karya, berkeliling, lalu memilih."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Bingkai dan alas",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan karya dengan tempat pajangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Gambar",
+                    "kanan": "Bingkai kardus"
+                  },
+                  {
+                    "kiri": "Patung tanah liat",
+                    "kanan": "Alas karya"
+                  }
+                ],
+                "petunjuk": "Gambar itu datar.",
+                "alasan": "Gambar diberi bingkai, patung diberi alas."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan karya dengan cara memajangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Lukisan",
+                    "kanan": "Ditempel di dinding"
+                  },
+                  {
+                    "kiri": "Wadah tanah liat",
+                    "kanan": "Diletakkan di meja"
+                  }
+                ],
+                "petunjuk": "Mana yang datar, mana yang bervolume?",
+                "alasan": "Lukisan ditempel, wadah diletakkan di meja."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Menemukan hal baik dan berpendapat",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Kalimat hal baik",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang menyebut hal baik karya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Warnanya cerah sekali."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aku mau pulang."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mejanya berat."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Cari kalimat tentang karya.",
+                "alasan": "Warna cerah adalah hal baik dalam karya."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang menyebut hal baik karya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Hari ini hujan."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aku lapar."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bentuk wadahnya bagus."
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Cari kalimat tentang karya.",
+                "alasan": "Bentuk wadah yang bagus adalah hal baik."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pendapat dengan alasan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana pendapat yang ada alasannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Aku suka."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aku suka karena warnanya cerah."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bagus."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari kata karena.",
+                "alasan": "Pendapat itu menyebut alasannya: warna cerah."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana pendapat yang ada alasannya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Aku suka karena garisnya rapi."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Biasa saja."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Itu gambar."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Cari kata karena.",
+                "alasan": "Pendapat itu menyebut alasannya: garis rapi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengamati karya",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pertanyaan dengan jawabannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Apa judulnya?",
+                    "kanan": "Kebun Bunga"
+                  },
+                  {
+                    "kiri": "Siapa pembuatnya?",
+                    "kanan": "Sari"
+                  },
+                  {
+                    "kiri": "Bahannya apa?",
+                    "kanan": "Krayon"
+                  }
+                ],
+                "petunjuk": "Dengarkan kata tanyanya.",
+                "alasan": "Judul, pembuat, dan bahan karya."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bagian karya dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Warna",
+                    "kanan": "Biru dan kuning"
+                  },
+                  {
+                    "kiri": "Bentuk",
+                    "kanan": "Lingkaran"
+                  },
+                  {
+                    "kiri": "Bahan",
+                    "kanan": "Tanah liat"
+                  }
+                ],
+                "petunjuk": "Warna, bentuk, dan bahan berbeda.",
+                "alasan": "Biru itu warna, lingkaran itu bentuk, tanah liat itu bahan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Dampak karya dan perubahan diri",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Dampak baik",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana dampak baik dari melihat karya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Ingin membuat karya serupa"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Ingin merusak karya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Ingin tidur"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Karya bisa memberi semangat.",
+                "alasan": "Karya membuat kita ingin berkarya juga."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana dampak baik dari melihat karya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Merasa marah"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Senang memandangnya"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Ingin mencoret karya"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Karya bisa membuat hati senang.",
+                "alasan": "Karya membuat kita senang memandangnya."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana dampak baik dari melihat karya?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Mendapat ide karya baru"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Lupa mengerjakan tugas"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Bertengkar dengan teman"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Karya bisa memberi ide.",
+                "alasan": "Karya memberi kita ide untuk karya baru."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Kalimat perubahan diri",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana kalimat perubahan diri?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Aku sekarang bisa mencampur warna."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Gambarnya berwarna merah."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Mejanya ada empat."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Cari kata aku sekarang.",
+                "alasan": "Kalimat itu menceritakan kemampuan baru."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana kalimat perubahan diri?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Itu lukisan pantai."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aku sekarang mulai menggambar orang."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kertasnya putih."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari kata aku sekarang.",
+                "alasan": "Kalimat itu menceritakan kemampuan baru."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Perasaan dari karya",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan karya dengan perasaan yang mungkin muncul.",
+                "pasangan": [
+                  {
+                    "kiri": "Lukisan laut biru tenang",
+                    "kanan": "Tenang"
+                  },
+                  {
+                    "kiri": "Gambar badut tertawa",
+                    "kanan": "Senang"
+                  }
+                ],
+                "petunjuk": "Warna dan isi karya memberi kesan.",
+                "alasan": "Laut yang tenang terasa tenang, badut tertawa terasa senang."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan perasaan dengan wajahnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Senang",
+                    "kanan": "Wajah tersenyum"
+                  },
+                  {
+                    "kiri": "Kagum",
+                    "kanan": "Mata berbinar"
+                  },
+                  {
+                    "kiri": "Tenang",
+                    "kanan": "Wajah santai"
+                  }
+                ],
+                "petunjuk": "Perhatikan raut wajahnya.",
+                "alasan": "Tiap perasaan punya raut wajah sendiri."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Refleksi dan berbagi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Langkah berbagi",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara menjelaskan dampak karya.",
+                "butir": [
+                  "Memilih karya yang disukai",
+                  "Menyebut hal baiknya",
+                  "Menceritakan perasaan",
+                  "Menceritakan perubahan diri"
+                ],
+                "petunjuk": "Pilih karya lebih dulu.",
+                "alasan": "Pilih karya, hal baik, perasaan, lalu perubahan diri."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara berpendapat yang santun.",
+                "butir": [
+                  "Meminta izin",
+                  "Menyebut hal baik",
+                  "Menyebut perasaan",
+                  "Mengucapkan terima kasih"
+                ],
+                "petunjuk": "Minta izin dulu.",
+                "alasan": "Izin, hal baik, perasaan, lalu terima kasih."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Pertanyaan refleksi",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana pertanyaan refleksi untuk dirimu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Apa hal baik dalam karyaku?"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Jam berapa sekarang?"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Siapa yang piket?"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Refleksi itu bertanya tentang karya dan diri.",
+                "alasan": "Pertanyaan itu tentang hal baik karyamu."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana pertanyaan refleksi untuk dirimu?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Di mana tasku?"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Apa perasaanku melihat karya teman?"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Kapan libur?"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Refleksi itu bertanya tentang karya dan diri.",
+                "alasan": "Pertanyaan itu tentang perasaanmu pada karya."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Jurnal dan pameran",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa isi jurnal visual?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Gambar dan cerita berkarya"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Daftar belanja"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Nomor telepon"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Jurnal tentang pengalaman berkarya.",
+                "alasan": "Jurnal visual berisi gambar dan cerita berkarya."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang bisa diundang ke pameran kelas?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Orang tua"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Tidak ada"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Hanya guru"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Pameran untuk dilihat bersama.",
+                "alasan": "Orang tua boleh diundang ke pameran kelas."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,995 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-2-4",
+    "kelas": 2,
+    "mapel": "rupa",
+    "nomor": 4,
+    "judul": "Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya",
+    "konsep": "mencoba sifat pewarna kering dan bahan lunak serta tekniknya, lalu memilih teknik, alat, dan bahan yang cocok untuk karya dua atau tiga dimensi",
+    "tujuan": [
+      "Memilih teknik, alat, dan bahan untuk menciptakan karya dua atau tiga dimensi."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas II (Edisi Revisi) hlm. 101-124 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (eksperimen pensil, krayon, pastel minyak, teknik gosok, rintang warna, jiplak karbon, bahan lunak dan empat teknik tanah liat, resep playdough, LKPD 12). Subbab A-B = Kegiatan 1-2 buku; C = asesmen sumatif dan pengayaan (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "alat",
+      "arti": "Benda yang memudahkan kita berkarya, misalnya gunting."
+    },
+    {
+      "kata": "bahan",
+      "arti": "Benda yang habis terpakai saat berkarya, misalnya krayon."
+    },
+    {
+      "kata": "pewarna kering",
+      "arti": "Pewarna padat: pensil, pensil warna, krayon, pastel."
+    },
+    {
+      "kata": "teknik gosok",
+      "arti": "Menggosok pewarna di atas kertas yang menutupi permukaan kasar."
+    },
+    {
+      "kata": "rintang warna",
+      "arti": "Krayon atau pastel menolak air warna sehingga gambarnya tampak."
+    },
+    {
+      "kata": "bahan lunak",
+      "arti": "Bahan yang mudah dibentuk: tanah liat, plastisin, playdough."
+    },
+    {
+      "kata": "tiga dimensi",
+      "arti": "Karya yang punya panjang, lebar, dan tebal."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "krayon-sama-pastel",
+      "anggapan": "Krayon dan pastel minyak itu bahan yang sama.",
+      "pelurusan": "Krayon dari lilin keras, mengilap dan licin. Pastel minyak lunak, tidak mengilap, terasa berminyak."
+    },
+    {
+      "id": "plastisin-perlu-air",
+      "anggapan": "Plastisin perlu dibasahi air supaya bisa disambung.",
+      "pelurusan": "Tanah liat disambung dengan air. Plastisin menolak air, cukup dicubit dan dihaluskan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "alat-dan-bahan",
+      "judul": "Alat dan bahan berkarya",
+      "penjelasan": [
+        "Ayo tebak nama pewarna kering milik guru!",
+        "Ada pensil, pensil warna, krayon, dan pastel.",
+        "Untuk berkarya, kita butuh alat dan bahan.",
+        "Alat membantu kita bekerja, misalnya gunting dan stapler.",
+        "Bahan habis terpakai, misalnya pewarna dan kertas.",
+        "Pilih alat dan bahan yang ada di sekitarmu."
+      ],
+      "contoh": [
+        "Gunting adalah alat.",
+        "Krayon adalah bahan."
+      ],
+      "ideInteraksi": "Anak memilah gambar benda ke kotak alat atau kotak bahan. Kak Tata menyebut namanya.",
+      "gambar": [
+        "Meja berisi gunting, stapler, pelubang kertas, pensil, krayon, pastel, tanah liat."
+      ]
+    },
+    {
+      "id": "pensil-tekanan",
+      "judul": "Bermain tekanan pensil",
+      "penjelasan": [
+        "Pensil terbuat dari grafit yang lunak.",
+        "Goresannya mudah dihapus dan mudah membaur.",
+        "Warnai empat kotak dengan tekanan berbeda.",
+        "Tekanan lembut membuat warna samar.",
+        "Tekanan kuat membuat warna gelap.",
+        "Kamu bisa menggambar dengan penghapus juga.",
+        "Pensil warna lebih sulit dihapus."
+      ],
+      "contoh": [
+        "Tekanan satu: samar. Tekanan empat: gelap mengilap."
+      ],
+      "ideInteraksi": "Anak menekan layar pelan atau kuat. Warna kotak berubah dari samar sampai gelap.",
+      "gambar": [
+        "Empat kotak hasil arsiran pensil dari samar sampai gelap.",
+        "Gambar yang dibuat dengan menghapus arsiran pensil."
+      ]
+    },
+    {
+      "id": "teknik-gosok",
+      "judul": "Teknik gosok",
+      "penjelasan": [
+        "Letakkan kertas di atas benda yang kasar.",
+        "Misalnya daun, sol sepatu, kayu meja, atau uang logam.",
+        "Gosok kertas dengan sisi lebar pensil atau krayon.",
+        "Tekstur bendanya muncul di kertas.",
+        "Pastel minyak bisa digosok keluar dari potongan bentuk.",
+        "Hasilnya seperti sinar di sekeliling bentuk."
+      ],
+      "contoh": [
+        "Urat daun muncul setelah digosok krayon."
+      ],
+      "ideInteraksi": "Anak memilih benda kasar lalu menggosok layar. Tekstur benda muncul perlahan.",
+      "gambar": [
+        "Kertas digosok krayon di atas daun; urat daun tampak.",
+        "Bintang dari pastel dengan semburat sinar di sekelilingnya."
+      ]
+    },
+    {
+      "id": "krayon-pastel",
+      "judul": "Krayon dan pastel minyak",
+      "penjelasan": [
+        "Krayon dan pastel minyak itu berbeda.",
+        "Krayon dari lilin keras, mengilap dan licin.",
+        "Pastel minyak lunak dan terasa berminyak.",
+        "Taruh koran bekas di bawah kertas gambarmu.",
+        "Dua warna bisa dibaurkan supaya tampak menyatu.",
+        "Gosok pelan dengan jari supaya lebih halus."
+      ],
+      "contoh": [
+        "Kuning dan merah dibaurkan menjadi tampak menyatu."
+      ],
+      "ideInteraksi": "Anak menggosok perbatasan dua warna dengan jari. Kedua warna perlahan menyatu.",
+      "gambar": [
+        "Batang krayon mengilap di samping batang pastel minyak.",
+        "Dua warna yang dibaurkan."
+      ]
+    },
+    {
+      "id": "rintang-warna",
+      "judul": "Rintang warna",
+      "penjelasan": [
+        "Gambar dengan krayon putih atau kuning.",
+        "Lalu sapukan air warna dengan kuas.",
+        "Bagian krayon tidak menyerap air.",
+        "Gambarmu muncul dengan jelas!",
+        "Ini karena lilin dan minyak menolak air.",
+        "Cara ini juga dipakai dalam membuat batik."
+      ],
+      "contoh": [
+        "Air kunyit atau air daun suji bisa menjadi pewarna."
+      ],
+      "ideInteraksi": "Anak menyapukan kuas air warna di layar. Gambar krayon putih yang tersembunyi perlahan muncul.",
+      "gambar": [
+        "Empat tahap rintang warna: gambar krayon putih, disapu air warna, gambar muncul."
+      ]
+    },
+    {
+      "id": "jiplak-karbon",
+      "judul": "Menjiplak dengan pastel",
+      "penjelasan": [
+        "Warnai bagian belakang gambar dengan pastel.",
+        "Letakkan di atas kertas bersih.",
+        "Tebalkan garis tepi gambar dengan pensil.",
+        "Gambarnya tercetak di kertas bawah.",
+        "Tekan lebih kuat supaya hasilnya lebih jelas."
+      ],
+      "contoh": [
+        "Gambar kupu-kupu dijiplak tanpa alat tambahan."
+      ],
+      "ideInteraksi": "Anak menebalkan garis tepi dengan jari, lalu mengangkat kertas atas untuk melihat jiplakannya.",
+      "gambar": [
+        "Lembar gambar sederhana dengan bagian belakang diwarnai pastel."
+      ]
+    },
+    {
+      "id": "bahan-lunak",
+      "judul": "Bahan lunak untuk karya tiga dimensi",
+      "penjelasan": [
+        "Karya tiga dimensi punya panjang, lebar, dan tebal.",
+        "Bahannya bisa tanah liat, plastisin, atau playdough.",
+        "Tanah liat adalah bahan alami.",
+        "Plastisin adalah bahan buatan dari lilin.",
+        "Playdough bisa dibuat sendiri dari tepung.",
+        "Alasi meja dengan plastik sebelum mulai.",
+        "Siapkan air kalau tanah liat mulai retak."
+      ],
+      "contoh": [
+        "Tanah liat retak? Basahi jari lalu haluskan."
+      ],
+      "ideInteraksi": "Anak meremas, menekan, dan membulatkan segumpal tanah liat di layar, lalu memilih air bila retak.",
+      "gambar": [
+        "Segumpal tanah liat, plastisin warna-warni, dan playdough di atas alas plastik."
+      ]
+    },
+    {
+      "id": "teknik-tanah-liat",
+      "judul": "Teknik membentuk tanah liat",
+      "penjelasan": [
+        "Teknik lempeng: tekan tanah liat tipis lalu digilas.",
+        "Teknik cubit: jepit dengan ibu jari dan telunjuk.",
+        "Teknik tarik: tarik pelan dengan jari.",
+        "Teknik pilin: giling menjadi seperti tali.",
+        "Untuk wadah, tekan ibu jari ke tengah bola.",
+        "Lalu cubit pinggirnya dengan empat jari lain.",
+        "Kaki hewan bisa diberi lidi supaya berdiri."
+      ],
+      "contoh": [
+        "Mangkuk kecil dengan hiasan bunga."
+      ],
+      "ideInteraksi": "Anak memilih teknik lalu menggerakkan jari di layar: menekan, mencubit, menarik, atau menggiling.",
+      "gambar": [
+        "Empat teknik: lempeng, cubit, tarik, pilin.",
+        "Langkah membuat wadah dari bola tanah liat."
+      ]
+    }
+  ],
+  "ideGame": "Laboratorium Seni: anak mencoba bahan di meja percobaan. Setiap percobaan (tekanan pensil, gosok daun, rintang warna, tanah liat) membuka kartu teknik baru; di akhir, anak memilih kartu teknik dan bahan yang cocok untuk karya yang diminta tokoh.",
+  "rangkuman": [
+    "Alat membantu kita bekerja, bahan habis terpakai.",
+    "Setiap pewarna kering punya sifat berbeda.",
+    "Tanah liat bisa dilempeng, dicubit, ditarik, dan dipilin.",
+    "Pilih teknik, alat, dan bahan yang cocok untuk karyamu."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Beri tantangan mencoba teknik yang paling sulit, misalnya rintang warna dengan air kunyit.",
+      "belum-konsisten": "Ajak anak menjelaskan mengapa ia memilih pewarna atau bahan tertentu.",
+      "perlu-didampingi": "Dampingi anak mencoba satu teknik sederhana, seperti teknik gosok daun, sampai bisa sendiri. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Alat, bahan, dan pewarna kering",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Alat atau bahan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk alat?",
+                "pilihan": [
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Krayon"
+                  },
+                  {
+                    "id": "kertas",
+                    "label": "Kertas",
+                    "gambar": "Kertas gambar"
+                  }
+                ],
+                "kunci": "gunting",
+                "petunjuk": "Alat membantu kita bekerja.",
+                "alasan": "Gunting adalah alat untuk memotong."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk bahan?",
+                "pilihan": [
+                  {
+                    "id": "stapler",
+                    "label": "Stapler",
+                    "gambar": "Stapler"
+                  },
+                  {
+                    "id": "pastel",
+                    "label": "Pastel",
+                    "gambar": "Pastel minyak"
+                  },
+                  {
+                    "id": "pelubang",
+                    "label": "Pelubang kertas",
+                    "gambar": "Pelubang kertas"
+                  }
+                ],
+                "kunci": "pastel",
+                "petunjuk": "Bahan habis terpakai.",
+                "alasan": "Pastel habis terpakai saat mewarnai."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk bahan?",
+                "pilihan": [
+                  {
+                    "id": "tanahliat",
+                    "label": "Tanah liat",
+                    "gambar": "Segumpal tanah liat"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting"
+                  },
+                  {
+                    "id": "rol",
+                    "label": "Rol kayu",
+                    "gambar": "Rol kayu penggilas"
+                  }
+                ],
+                "kunci": "tanahliat",
+                "petunjuk": "Bahan habis terpakai.",
+                "alasan": "Tanah liat dipakai habis untuk membuat karya."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Tekanan pensil",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan warna pensil dari yang paling samar.",
+                "butir": [
+                  "Tekanan 1",
+                  "Tekanan 2",
+                  "Tekanan 3",
+                  "Tekanan 4"
+                ],
+                "petunjuk": "Makin kuat ditekan, makin gelap.",
+                "alasan": "Tekanan lembut samar, tekanan kuat gelap."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari tekanan paling lembut.",
+                "butir": [
+                  "Pensil tanpa ditekan",
+                  "Pensil sedikit ditekan",
+                  "Pensil seperti biasa",
+                  "Pensil ditekan kuat"
+                ],
+                "petunjuk": "Mulai dari yang paling pelan.",
+                "alasan": "Dari tanpa tekanan sampai ditekan kuat."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Sifat pensil",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang paling mudah dihapus?",
+                "pilihan": [
+                  {
+                    "id": "pensil",
+                    "label": "Pensil biasa",
+                    "gambar": "Goresan pensil biasa"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "Pensil warna",
+                    "gambar": "Goresan pensil warna"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Goresan krayon"
+                  }
+                ],
+                "kunci": "pensil",
+                "petunjuk": "Pensil biasa dari grafit.",
+                "alasan": "Goresan pensil biasa mudah dihapus."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa pensil warna sulit dihapus?",
+                "pilihan": [
+                  {
+                    "id": "lilin",
+                    "label": "Ada lilin atau minyak"
+                  },
+                  {
+                    "id": "kayu",
+                    "label": "Kayunya keras"
+                  },
+                  {
+                    "id": "panjang",
+                    "label": "Bentuknya panjang"
+                  }
+                ],
+                "kunci": "lilin",
+                "petunjuk": "Lihat isi pensil warna.",
+                "alasan": "Inti pensil warna mengandung lilin atau minyak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Teknik gosok, rintang warna, dan jiplak",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Teknik gosok",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang cocok untuk teknik gosok?",
+                "pilihan": [
+                  {
+                    "id": "daun",
+                    "label": "Daun",
+                    "gambar": "Daun dengan urat jelas"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air",
+                    "gambar": "Segelas air"
+                  },
+                  {
+                    "id": "kapas",
+                    "label": "Kapas",
+                    "gambar": "Segumpal kapas"
+                  }
+                ],
+                "kunci": "daun",
+                "petunjuk": "Pilih benda yang permukaannya kasar.",
+                "alasan": "Urat daun akan muncul saat digosok."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang cocok untuk teknik gosok?",
+                "pilihan": [
+                  {
+                    "id": "bantal",
+                    "label": "Bantal",
+                    "gambar": "Bantal empuk"
+                  },
+                  {
+                    "id": "logam",
+                    "label": "Uang logam",
+                    "gambar": "Uang logam"
+                  },
+                  {
+                    "id": "kaca",
+                    "label": "Kaca",
+                    "gambar": "Kaca jendela licin"
+                  }
+                ],
+                "kunci": "logam",
+                "petunjuk": "Pilih benda yang permukaannya kasar.",
+                "alasan": "Gambar pada uang logam akan muncul saat digosok."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagian pensil mana yang dipakai menggosok?",
+                "pilihan": [
+                  {
+                    "id": "lebar",
+                    "label": "Sisi lebar",
+                    "gambar": "Pensil dimiringkan, sisi lebar menempel"
+                  },
+                  {
+                    "id": "ujung",
+                    "label": "Ujung runcing",
+                    "gambar": "Ujung pensil yang runcing"
+                  },
+                  {
+                    "id": "pangkal",
+                    "label": "Pangkal",
+                    "gambar": "Pangkal pensil"
+                  }
+                ],
+                "kunci": "lebar",
+                "petunjuk": "Pensil dimiringkan.",
+                "alasan": "Sisi lebar pensil membuat tekstur muncul rata."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Rintang warna",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa gambar krayon tidak menyerap air warna?",
+                "pilihan": [
+                  {
+                    "id": "lilin",
+                    "label": "Krayon mengandung lilin"
+                  },
+                  {
+                    "id": "tebal",
+                    "label": "Kertasnya tebal"
+                  },
+                  {
+                    "id": "kering",
+                    "label": "Airnya kering"
+                  }
+                ],
+                "kunci": "lilin",
+                "petunjuk": "Lilin menolak air.",
+                "alasan": "Lilin pada krayon menolak air."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Teknik rintang warna dipakai juga dalam membuat apa?",
+                "pilihan": [
+                  {
+                    "id": "batik",
+                    "label": "Batik",
+                    "gambar": "Kain batik"
+                  },
+                  {
+                    "id": "roti",
+                    "label": "Roti",
+                    "gambar": "Roti tawar"
+                  },
+                  {
+                    "id": "sepatu",
+                    "label": "Sepatu",
+                    "gambar": "Sepatu kets"
+                  }
+                ],
+                "kunci": "batik",
+                "petunjuk": "Ingat kain yang dibuat dengan lilin malam.",
+                "alasan": "Batik juga memakai cara merintang warna."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Warna krayon apa yang dipakai untuk rintang warna?",
+                "pilihan": [
+                  {
+                    "id": "putih",
+                    "label": "Putih atau kuning"
+                  },
+                  {
+                    "id": "hitam",
+                    "label": "Hitam pekat"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Semua warna dicampur"
+                  }
+                ],
+                "kunci": "putih",
+                "petunjuk": "Gambar akan muncul setelah disapu air warna.",
+                "alasan": "Buku memakai krayon putih, kuning, atau krem."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Jiplak dengan pastel",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara menjiplak dengan pastel.",
+                "butir": [
+                  "Warnai belakang gambar dengan pastel",
+                  "Letakkan di atas kertas bersih",
+                  "Tebalkan garis tepi gambar",
+                  "Angkat kertas atas"
+                ],
+                "petunjuk": "Bagian belakang diwarnai lebih dulu.",
+                "alasan": "Warnai belakang, letakkan, tebalkan garis, lalu angkat."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan teknik rintang warna.",
+                "butir": [
+                  "Gambar dengan krayon putih",
+                  "Siapkan air warna dan kuas",
+                  "Sapukan air warna",
+                  "Gambar muncul"
+                ],
+                "petunjuk": "Gambar krayon dibuat lebih dulu.",
+                "alasan": "Gambar, siapkan air warna, sapukan, gambar muncul."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Krayon, pastel minyak, dan pembauran warna",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Ciri pewarna kering",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pewarna dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Krayon",
+                    "kanan": "Mengilap dan licin"
+                  },
+                  {
+                    "kiri": "Pastel minyak",
+                    "kanan": "Lunak dan berminyak"
+                  },
+                  {
+                    "kiri": "Pensil",
+                    "kanan": "Mudah dihapus"
+                  }
+                ],
+                "petunjuk": "Ingat isi tiap pewarna.",
+                "alasan": "Krayon dari lilin, pastel berminyak, pensil dari grafit."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan pewarna dengan isinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Krayon",
+                    "kanan": "Lilin keras"
+                  },
+                  {
+                    "kiri": "Pastel minyak",
+                    "kanan": "Banyak minyak"
+                  },
+                  {
+                    "kiri": "Pensil",
+                    "kanan": "Grafit"
+                  }
+                ],
+                "petunjuk": "Ingat bahan pembuatnya.",
+                "alasan": "Krayon dari lilin, pastel dari minyak, pensil dari grafit."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Membaurkan warna",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa itu membaurkan warna?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Dua warna tampak menyatu"
+                  },
+                  {
+                    "id": "hapus",
+                    "label": "Menghapus warna"
+                  },
+                  {
+                    "id": "potong",
+                    "label": "Memotong kertas"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Dua warna yang bertemu ditimpa sedikit.",
+                "alasan": "Dua warna dibaurkan sampai tampak menyatu."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Pewarna mana yang paling halus dibaurkan?",
+                "pilihan": [
+                  {
+                    "id": "pastel",
+                    "label": "Pastel minyak",
+                    "gambar": "Pastel minyak"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Krayon"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil biasa",
+                    "gambar": "Pensil biasa"
+                  }
+                ],
+                "kunci": "pastel",
+                "petunjuk": "Pastel lebih lunak dari krayon.",
+                "alasan": "Pastel minyak lunak, jadi mudah dibaurkan halus."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dipakai untuk membaurkan warna dengan halus?",
+                "pilihan": [
+                  {
+                    "id": "jari",
+                    "label": "Jari tangan",
+                    "gambar": "Jari menggosok perbatasan warna"
+                  },
+                  {
+                    "id": "gunting",
+                    "label": "Gunting",
+                    "gambar": "Gunting"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air",
+                    "gambar": "Segelas air"
+                  }
+                ],
+                "kunci": "jari",
+                "petunjuk": "Gosok pelan perbatasan warna.",
+                "alasan": "Jari membantu warna membaur lebih halus."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Bekerja dengan rapi",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa koran bekas ditaruh di bawah kertas gambar?",
+                "pilihan": [
+                  {
+                    "id": "remah",
+                    "label": "Menampung remahan krayon"
+                  },
+                  {
+                    "id": "baca",
+                    "label": "Untuk dibaca"
+                  },
+                  {
+                    "id": "hias",
+                    "label": "Supaya gambar indah"
+                  }
+                ],
+                "kunci": "remah",
+                "petunjuk": "Krayon dan pastel meninggalkan remahan.",
+                "alasan": "Koran menjaga meja dan tangan tetap bersih."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Meja berminyak kena plastisin. Bagaimana membersihkannya?",
+                "pilihan": [
+                  {
+                    "id": "jeruk",
+                    "label": "Air dan perasan jeruk nipis"
+                  },
+                  {
+                    "id": "biar",
+                    "label": "Dibiarkan saja"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Ditutup krayon"
+                  }
+                ],
+                "kunci": "jeruk",
+                "petunjuk": "Jeruk nipis membantu menghapus minyak.",
+                "alasan": "Air dengan perasan jeruk nipis menghilangkan bekas minyak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Bahan lunak dan teknik tiga dimensi",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Empat teknik tanah liat",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknik dengan caranya.",
+                "pasangan": [
+                  {
+                    "kiri": "Teknik cubit",
+                    "kanan": "Dijepit ibu jari dan telunjuk"
+                  },
+                  {
+                    "kiri": "Teknik pilin",
+                    "kanan": "Digiling seperti tali"
+                  },
+                  {
+                    "kiri": "Teknik lempeng",
+                    "kanan": "Ditekan tipis lalu digilas"
+                  }
+                ],
+                "petunjuk": "Ingat nama tiap gerakan.",
+                "alasan": "Cubit dijepit, pilin digiling, lempeng ditekan tipis."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan teknik dengan caranya.",
+                "pasangan": [
+                  {
+                    "kiri": "Teknik tarik",
+                    "kanan": "Ditarik pelan dengan jari"
+                  },
+                  {
+                    "kiri": "Teknik cubit",
+                    "kanan": "Dijepit ibu jari dan telunjuk"
+                  },
+                  {
+                    "kiri": "Teknik pilin",
+                    "kanan": "Disusun melingkar seperti tali"
+                  }
+                ],
+                "petunjuk": "Ingat nama tiap gerakan.",
+                "alasan": "Tarik ditarik, cubit dijepit, pilin melingkar."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Menyambung bahan lunak",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Tanah liat mulai retak. Apa yang dilakukan?",
+                "pilihan": [
+                  {
+                    "id": "air",
+                    "label": "Basahi jari lalu haluskan"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Dibuang saja"
+                  },
+                  {
+                    "id": "jemur",
+                    "label": "Dijemur di matahari"
+                  }
+                ],
+                "kunci": "air",
+                "petunjuk": "Tanah liat butuh lembap.",
+                "alasan": "Jari basah membuat retakan menyatu lagi."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana menyambung dua bagian plastisin?",
+                "pilihan": [
+                  {
+                    "id": "cubit",
+                    "label": "Cubit dan haluskan dengan jari"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Basahi dengan air"
+                  },
+                  {
+                    "id": "lem",
+                    "label": "Tetesi lem kertas"
+                  }
+                ],
+                "kunci": "cubit",
+                "petunjuk": "Plastisin dari lilin, jadi menolak air.",
+                "alasan": "Plastisin cukup dicubit dan dihaluskan tanpa air."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Membuat wadah",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara membuat wadah dari tanah liat.",
+                "butir": [
+                  "Buat bola tanah liat",
+                  "Tekan ibu jari ke tengah",
+                  "Cubit pinggirnya",
+                  "Tambahkan hiasan"
+                ],
+                "petunjuk": "Mulai dari bola.",
+                "alasan": "Bola, tekan ibu jari, cubit, lalu hias."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara membuat hewan yang berdiri.",
+                "butir": [
+                  "Buat badan lonjong",
+                  "Tanam lidi untuk kaki",
+                  "Tutup lidi dengan tanah liat",
+                  "Tambahkan kepala"
+                ],
+                "petunjuk": "Badan dulu, lalu kaki.",
+                "alasan": "Badan, kaki dari lidi, ditutup, lalu kepala."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Memilih teknik dan bahan",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin membuat mangkuk kecil. Bahan apa yang dipilih?",
+                "pilihan": [
+                  {
+                    "id": "tanah",
+                    "label": "Tanah liat",
+                    "gambar": "Segumpal tanah liat"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensil",
+                    "gambar": "Pensil"
+                  },
+                  {
+                    "id": "krayon",
+                    "label": "Krayon",
+                    "gambar": "Krayon"
+                  }
+                ],
+                "kunci": "tanah",
+                "petunjuk": "Mangkuk adalah karya tiga dimensi.",
+                "alasan": "Tanah liat bisa dibentuk menjadi mangkuk."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin gambar daun yang bertekstur. Teknik apa yang dipilih?",
+                "pilihan": [
+                  {
+                    "id": "gosok",
+                    "label": "Teknik gosok"
+                  },
+                  {
+                    "id": "pilin",
+                    "label": "Teknik pilin"
+                  },
+                  {
+                    "id": "cubit",
+                    "label": "Teknik cubit"
+                  }
+                ],
+                "kunci": "gosok",
+                "petunjuk": "Tekstur muncul dari permukaan kasar.",
+                "alasan": "Teknik gosok memunculkan urat daun di kertas."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Kamu ingin gambar laut yang tersembunyi lalu muncul. Teknik apa?",
+                "pilihan": [
+                  {
+                    "id": "rintang",
+                    "label": "Rintang warna"
+                  },
+                  {
+                    "id": "lempeng",
+                    "label": "Teknik lempeng"
+                  },
+                  {
+                    "id": "jiplak",
+                    "label": "Jiplak karbon"
+                  }
+                ],
+                "kunci": "rintang",
+                "petunjuk": "Gambar muncul setelah disapu air warna.",
+                "alasan": "Rintang warna membuat gambar krayon muncul."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

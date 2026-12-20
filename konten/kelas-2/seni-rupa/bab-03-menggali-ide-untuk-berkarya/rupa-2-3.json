@@ -1,0 +1,902 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "rupa-2-3",
+    "kelas": 2,
+    "mapel": "rupa",
+    "nomor": 3,
+    "judul": "Menggali Ide untuk Berkarya",
+    "konsep": "menemukan gagasan berkarya dari mengamati karya dan lingkungan serta dari pengalaman, perasaan, dan minat sendiri, lalu menceritakan sumbernya",
+    "tujuan": [
+      "Menceritakan sumber gagasan untuk menciptakan karya dua atau tiga dimensi."
+    ],
+    "sumber": "Panduan Guru Seni Rupa untuk SD/MI Kelas II (Edisi Revisi) hlm. 83-100 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (apersepsi awan, penilaian awal, metode ATM, sambung gambar, panggung boneka, LKPD 11). Subbab A-C = Kegiatan 1-3 buku; D = asesmen sumatif dan pengayaan (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "gagasan",
+      "arti": "Ide atau gambaran di pikiran untuk membuat karya."
+    },
+    {
+      "kata": "sumber gagasan",
+      "arti": "Asal ide, misalnya pengamatan, pengalaman, atau perasaan."
+    },
+    {
+      "kata": "ATM",
+      "arti": "Amati, Tiru, dan Modifikasi: cara mencari ide dari karya lain."
+    },
+    {
+      "kata": "modifikasi",
+      "arti": "Mengubah atau menambah sesuatu supaya menjadi karya baru."
+    },
+    {
+      "kata": "panggung boneka",
+      "arti": "Pertunjukan cerita memakai boneka kertas dan latar gambar."
+    },
+    {
+      "kata": "enniki",
+      "arti": "Buku harian bergambar."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "ide-mencontoh",
+      "anggapan": "Mencari ide artinya mencontoh karya orang lain persis sama.",
+      "pelurusan": "Kita boleh mengamati karya lain, lalu mengubahnya menjadi karya kita sendiri."
+    },
+    {
+      "id": "hasil-harus-sama",
+      "anggapan": "Hasil karya harus sama dengan yang dibayangkan di awal.",
+      "pelurusan": "Hasil bisa berbeda dari bayangan awal. Itu wajar."
+    }
+  ],
+  "materi": [
+    {
+      "id": "awan-ide",
+      "judul": "Awan yang mirip sesuatu",
+      "penjelasan": [
+        "Ayo keluar kelas dan lihat awan!",
+        "Bentuk awan itu mirip apa?",
+        "Mungkin mirip kura-kura, topi, atau ikan.",
+        "Setiap anak bisa melihat bentuk berbeda.",
+        "Semua jawaban boleh.",
+        "Itulah cara kita membayangkan sesuatu."
+      ],
+      "contoh": [
+        "Awan ini mirip kura-kura berenang."
+      ],
+      "ideInteraksi": "Anak mengetuk awan di langit. Kak Tata menebalkan garis tepinya, lalu anak memilih gambar yang menurutnya mirip.",
+      "gambar": [
+        "Langit biru dengan awan yang bentuknya mirip kura-kura, topi, dan ikan."
+      ]
+    },
+    {
+      "id": "lengkapi-gambar",
+      "judul": "Bentuk menjadi gambar baru",
+      "penjelasan": [
+        "Gambar satu bidang, huruf, atau angka.",
+        "Lalu kembangkan menjadi gambar baru.",
+        "Segitiga bisa menjadi topi atau atap rumah.",
+        "Segitiga juga bisa menjadi paruh burung.",
+        "Coba pikirkan gambar yang berbeda dari temanmu."
+      ],
+      "contoh": [
+        "Segitiga menjadi terompet.",
+        "Lingkaran menjadi matahari."
+      ],
+      "ideInteraksi": "Anak memilih satu bentuk, lalu menambahkan garis dan bidang dari palet sampai menjadi gambar baru.",
+      "gambar": [
+        "Satu segitiga yang berubah menjadi topi, terompet, atap rumah, dan paruh burung."
+      ]
+    },
+    {
+      "id": "sumber-gagasan",
+      "judul": "Dari mana datangnya ide?",
+      "penjelasan": [
+        "Sebelum berkarya, kita butuh ide atau gagasan.",
+        "Ide yang muncul sering digambarkan dengan lampu menyala.",
+        "Ide bisa datang dari mengamati karya seni.",
+        "Ide bisa datang dari mengamati lingkungan.",
+        "Ide juga datang dari pengalaman dan perasaanmu.",
+        "Ide juga datang dari minat dan harapanmu."
+      ],
+      "contoh": [
+        "Aku menggambar kucing karena kucingku lucu."
+      ],
+      "ideInteraksi": "Lampu di atas kepala tokoh menyala saat anak memilih sumber ide yang cocok dengan cerita tokoh.",
+      "gambar": [
+        "Anak dengan lampu menyala di atas kepala.",
+        "Peta sumber gagasan: karya seni, lingkungan, pengalaman, perasaan, minat, harapan."
+      ]
+    },
+    {
+      "id": "atm",
+      "judul": "Amati, Tiru, Modifikasi",
+      "penjelasan": [
+        "Ada cara mudah mencari ide: ATM.",
+        "Amati karya seni yang ada.",
+        "Tiru bagian yang kamu sukai.",
+        "Modifikasi artinya ubah atau tambahkan sesuatu.",
+        "Jadilah karya baru milikmu sendiri.",
+        "Semakin banyak melihat karya, semakin banyak idemu."
+      ],
+      "contoh": [
+        "Lihat gambar kapal, lalu tambahkan bendera dan ikan."
+      ],
+      "ideInteraksi": "Anak melihat gambar karya anak lain, lalu memilih bagian yang ingin ditambah atau diubah.",
+      "gambar": [
+        "Gambar karya anak kelas 2 dan versi barunya dengan tambahan."
+      ]
+    },
+    {
+      "id": "tema-sehari-hari",
+      "judul": "Ide dari kehidupan sehari-hari",
+      "penjelasan": [
+        "Ide bisa diambil dari kegiatanmu setiap hari.",
+        "Misalnya keluarga, hewan, atau permainan kesukaan.",
+        "Bisa juga peristiwa yang berkesan.",
+        "Gambarlah, lalu tulis keterangannya.",
+        "Buku harian bergambar disebut enniki.",
+        "Ingat juga waktunya: pagi, siang, atau malam?"
+      ],
+      "contoh": [
+        "Aku bermain di kebun bersama ayah dan ibu."
+      ],
+      "ideInteraksi": "Anak memilih gambar kegiatan sehari-hari, lalu menambah detail: tempat, benda, dan warna langit.",
+      "gambar": [
+        "Halaman buku harian bergambar: gambar kegiatan dan keterangan singkat."
+      ]
+    },
+    {
+      "id": "sambung-gambar",
+      "judul": "Bermain sambung gambar",
+      "penjelasan": [
+        "Ayo bermain sambung gambar berkelompok!",
+        "Gambarlah satu bidang di kertas.",
+        "Guru berkata geser!",
+        "Berikan kertasmu ke teman di sebelah kanan.",
+        "Tambahkan satu garis atau bidang di kertas temanmu.",
+        "Lama-lama gambarnya mulai berbentuk."
+      ],
+      "contoh": [
+        "Lingkaran ditambah segitiga, lalu garis, menjadi ikan."
+      ],
+      "ideInteraksi": "Empat tokoh bergiliran menambah bentuk pada satu gambar. Anak menebak gambar akhirnya.",
+      "gambar": [
+        "Anak-anak duduk melingkar menggeser buku gambar ke kanan."
+      ]
+    },
+    {
+      "id": "gagasan-berbeda",
+      "judul": "Gagasan setiap orang berbeda",
+      "penjelasan": [
+        "Hasil sambung gambar bisa berbeda dari bayanganmu.",
+        "Itu wajar.",
+        "Setiap orang punya pengalaman sendiri.",
+        "Pengalaman yang sama bisa menjadi karya berbeda.",
+        "Saat hari raya, ada yang ingat bersalaman.",
+        "Ada yang ingat bermain bersama sepupu."
+      ],
+      "contoh": [
+        "Dua anak menggambar hari raya dengan cerita berbeda."
+      ],
+      "ideInteraksi": "Dua tokoh menceritakan hari raya yang sama. Anak mencocokkan tiap cerita dengan gambarnya.",
+      "gambar": [
+        "Dua gambar hari raya: bersalaman dengan keluarga, bermain dengan sepupu."
+      ]
+    },
+    {
+      "id": "panggung-boneka",
+      "judul": "Membuat panggung boneka",
+      "penjelasan": [
+        "Ayo membuat panggung boneka berkelompok!",
+        "Pikirkan cerita pendek tentang kegiatanmu sehari-hari.",
+        "Gambar tokoh di kertas tebal atau kardus bekas.",
+        "Tebalkan garis tepinya dengan spidol.",
+        "Gunting, lalu tempel pada lidi atau ranting kecil.",
+        "Gambar juga latar tempat ceritanya.",
+        "Ceritakan dari mana kalian mendapat ide."
+      ],
+      "contoh": [
+        "Boneka jari memakai cincin kertas di belakangnya."
+      ],
+      "ideInteraksi": "Anak menyusun boneka: memilih tokoh, menebalkan garis tepi, menggunting, lalu memasang gagang. Boneka bergerak di depan latar.",
+      "gambar": [
+        "Boneka kertas bergagang lidi di depan latar ruang kelas.",
+        "Boneka jari dengan cincin kertas."
+      ]
+    }
+  ],
+  "ideGame": "Lampu Ide: tokoh anak berjalan di kampung dan sekolah. Setiap kali anak mengetuk sumber ide (awan, karya di galeri, kegiatan keluarga), lampu di atas kepala tokoh menyala dan muncul potongan gambar untuk panggung boneka.",
+  "rangkuman": [
+    "Ide bisa datang dari mengamati karya dan lingkungan.",
+    "Ide juga datang dari pengalaman, perasaan, dan minatmu.",
+    "Amati, tiru, lalu modifikasi menjadi karyamu sendiri.",
+    "Gagasan setiap orang boleh berbeda."
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Beri tantangan: cari ide hiasan untuk kamar atau dinding rumah.",
+      "belum-konsisten": "Ajak anak membuat buku harian bergambar tentang kegiatannya hari ini.",
+      "perlu-didampingi": "Mulai dari ide sederhana: hiasan untuk sampul buku tulis. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Membayangkan dan mengembangkan bentuk",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bentuk menjadi gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Segitiga ini bisa menjadi apa?",
+                "pilihan": [
+                  {
+                    "id": "topi",
+                    "label": "Topi",
+                    "gambar": "Topi ulang tahun berbentuk segitiga"
+                  },
+                  {
+                    "id": "bola",
+                    "label": "Bola",
+                    "gambar": "Bola bundar"
+                  },
+                  {
+                    "id": "pintu",
+                    "label": "Pintu",
+                    "gambar": "Pintu persegi panjang"
+                  }
+                ],
+                "kunci": "topi",
+                "petunjuk": "Cari gambar yang memakai segitiga.",
+                "alasan": "Topi ulang tahun berbentuk segitiga."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Segitiga ini bisa menjadi apa?",
+                "pilihan": [
+                  {
+                    "id": "jam",
+                    "label": "Jam",
+                    "gambar": "Jam dinding bulat"
+                  },
+                  {
+                    "id": "atap",
+                    "label": "Atap rumah",
+                    "gambar": "Rumah beratap segitiga"
+                  },
+                  {
+                    "id": "buku",
+                    "label": "Buku",
+                    "gambar": "Buku persegi panjang"
+                  }
+                ],
+                "kunci": "atap",
+                "petunjuk": "Cari gambar yang memakai segitiga.",
+                "alasan": "Atap rumah bisa berbentuk segitiga."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Segitiga ini bisa menjadi apa?",
+                "pilihan": [
+                  {
+                    "id": "paruh",
+                    "label": "Paruh burung",
+                    "gambar": "Burung dengan paruh segitiga"
+                  },
+                  {
+                    "id": "roda",
+                    "label": "Roda",
+                    "gambar": "Roda sepeda bundar"
+                  },
+                  {
+                    "id": "meja",
+                    "label": "Meja",
+                    "gambar": "Meja persegi panjang"
+                  }
+                ],
+                "kunci": "paruh",
+                "petunjuk": "Cari gambar yang memakai segitiga.",
+                "alasan": "Paruh burung bisa digambar dengan segitiga."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Lampu ide",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Lampu menyala di atas kepala artinya apa?",
+                "pilihan": [
+                  {
+                    "id": "ide",
+                    "label": "Muncul ide"
+                  },
+                  {
+                    "id": "gelap",
+                    "label": "Hari sudah malam"
+                  },
+                  {
+                    "id": "lampu",
+                    "label": "Lampu rusak"
+                  }
+                ],
+                "kunci": "ide",
+                "petunjuk": "Lampu yang menyala itu terang.",
+                "alasan": "Lampu menyala menggambarkan ide yang muncul."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Kapan pembuatan karya dimulai?",
+                "pilihan": [
+                  {
+                    "id": "ide",
+                    "label": "Saat ada gagasan"
+                  },
+                  {
+                    "id": "selesai",
+                    "label": "Saat karya dipajang"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Saat tidur"
+                  }
+                ],
+                "kunci": "ide",
+                "petunjuk": "Sebelum menggambar, kita berpikir dulu.",
+                "alasan": "Karya dimulai saat ada gagasan di pikiran."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Awan yang mirip sesuatu",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bayu melihat awan mirip kura-kura. Sinta melihat topi. Mana yang benar?",
+                "pilihan": [
+                  {
+                    "id": "bayu",
+                    "label": "Hanya Bayu"
+                  },
+                  {
+                    "id": "sinta",
+                    "label": "Hanya Sinta"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Keduanya boleh"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Setiap anak bisa melihat bentuk berbeda.",
+                "alasan": "Jawaban berbeda itu boleh. Itu hasil membayangkan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Temanmu melihat awan mirip ikan. Kamu melihat hal lain. Bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "boleh",
+                    "label": "Boleh berbeda"
+                  },
+                  {
+                    "id": "ikut",
+                    "label": "Harus ikut teman"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Tidak usah bercerita"
+                  }
+                ],
+                "kunci": "boleh",
+                "petunjuk": "Ingat: semua jawaban boleh.",
+                "alasan": "Setiap anak boleh membayangkan bentuk yang berbeda."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Sumber gagasan dan metode ATM",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Menemukan sumber gagasan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "cerita": "Ayah Teja seorang penjahit. Teja menggambar mesin jahit, gantungan baju, dan setrika di rumahnya.",
+                "tanya": "Dari mana Teja mendapat ide gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "pengalaman",
+                    "label": "Pengalaman di rumah"
+                  },
+                  {
+                    "id": "mimpi",
+                    "label": "Mimpi semalam"
+                  },
+                  {
+                    "id": "teman",
+                    "label": "Gambar teman"
+                  }
+                ],
+                "kunci": "pengalaman",
+                "petunjuk": "Lihat apa yang ada di rumah Teja.",
+                "alasan": "Teja menggambar yang dilihatnya di rumah setiap hari."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "cerita": "Rara melihat kupu-kupu di taman sekolah. Lalu Rara menggambar taman penuh kupu-kupu.",
+                "tanya": "Dari mana Rara mendapat ide gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "karya",
+                    "label": "Karya seni"
+                  },
+                  {
+                    "id": "lingkungan",
+                    "label": "Mengamati sekitar"
+                  },
+                  {
+                    "id": "perasaan",
+                    "label": "Perasaan sedih"
+                  }
+                ],
+                "kunci": "lingkungan",
+                "petunjuk": "Rara melihat sesuatu di halaman.",
+                "alasan": "Rara mendapat ide dari mengamati lingkungan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "cerita": "Dimas melihat lukisan kapal di galeri kelas. Lalu Dimas menggambar kapal dengan bendera.",
+                "tanya": "Dari mana Dimas mendapat ide gambarnya?",
+                "pilihan": [
+                  {
+                    "id": "karya",
+                    "label": "Karya seni"
+                  },
+                  {
+                    "id": "pengalaman",
+                    "label": "Pengalaman liburan"
+                  },
+                  {
+                    "id": "lingkungan",
+                    "label": "Halaman sekolah"
+                  }
+                ],
+                "kunci": "karya",
+                "petunjuk": "Dimas melihat sesuatu di galeri kelas.",
+                "alasan": "Dimas mendapat ide dari mengamati karya seni."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Langkah ATM",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara mencari ide dengan ATM.",
+                "butir": [
+                  "Amati karya",
+                  "Tiru bagian yang disukai",
+                  "Modifikasi menjadi karya baru"
+                ],
+                "petunjuk": "Ingat singkatannya: A, T, M.",
+                "alasan": "Amati, tiru, lalu modifikasi."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan kegiatan menggambar dari karya lain.",
+                "butir": [
+                  "Melihat contoh karya",
+                  "Memilih bagian yang disukai",
+                  "Menambah atau mengubah",
+                  "Menggambar karya sendiri"
+                ],
+                "petunjuk": "Lihat dulu, lalu pilih.",
+                "alasan": "Lihat, pilih, ubah, lalu gambar karyamu sendiri."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Modifikasi",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh modifikasi?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Gambar A",
+                    "gambar": "Gambar kapal yang sama persis dengan contoh"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Gambar B",
+                    "gambar": "Gambar kapal ditambah bendera dan ikan"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Gambar C",
+                    "gambar": "Kertas kosong"
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Modifikasi berarti ada yang diubah.",
+                "alasan": "Gambar B mengubah dan menambah contoh."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti modifikasi?",
+                "pilihan": [
+                  {
+                    "id": "ubah",
+                    "label": "Mengubah atau menambah"
+                  },
+                  {
+                    "id": "sama",
+                    "label": "Membuat sama persis"
+                  },
+                  {
+                    "id": "buang",
+                    "label": "Membuang karya"
+                  }
+                ],
+                "kunci": "ubah",
+                "petunjuk": "Huruf M pada ATM.",
+                "alasan": "Modifikasi artinya mengubah atau menambah sesuatu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Sambung gambar dan gagasan yang berbeda",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Langkah sambung gambar",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan permainan sambung gambar.",
+                "butir": [
+                  "Gambar satu bidang",
+                  "Guru berkata geser",
+                  "Berikan ke teman di kanan",
+                  "Tambahkan garis atau bidang"
+                ],
+                "petunjuk": "Mulai dari menggambar bidang.",
+                "alasan": "Gambar, geser, berikan, lalu tambahkan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan gambar sambung ini.",
+                "butir": [
+                  "Lingkaran",
+                  "Lingkaran dan segitiga",
+                  "Ikan lengkap dengan mata"
+                ],
+                "petunjuk": "Gambar makin lengkap setiap putaran.",
+                "alasan": "Satu bentuk ditambah terus sampai jelas."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Hasil berbeda dari bayangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Hasil sambung gambar berbeda dari bayanganmu. Bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "wajar",
+                    "label": "Itu wajar"
+                  },
+                  {
+                    "id": "ulang",
+                    "label": "Harus diulang"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah pada teman"
+                  }
+                ],
+                "kunci": "wajar",
+                "petunjuk": "Setiap teman punya cara pandang sendiri.",
+                "alasan": "Hasilnya boleh berbeda dari bayangan awal."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa gagasan setiap orang berbeda?",
+                "pilihan": [
+                  {
+                    "id": "pengalaman",
+                    "label": "Pengalamannya berbeda"
+                  },
+                  {
+                    "id": "pensil",
+                    "label": "Pensilnya berbeda"
+                  },
+                  {
+                    "id": "meja",
+                    "label": "Mejanya berbeda"
+                  }
+                ],
+                "kunci": "pengalaman",
+                "petunjuk": "Ingat cerita hari raya.",
+                "alasan": "Setiap orang mengalami kehidupan yang berbeda."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Ani dan Bimo merayakan hari raya yang sama. Apakah gambarnya harus sama?",
+                "pilihan": [
+                  {
+                    "id": "tidak",
+                    "label": "Tidak, boleh berbeda"
+                  },
+                  {
+                    "id": "ya",
+                    "label": "Ya, harus sama"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Setiap orang fokus pada hal berbeda.",
+                "alasan": "Pengalaman yang sama bisa menjadi karya berbeda."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Satu peristiwa, banyak cerita",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan cerita hari raya dengan gambarnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Cerita Ani",
+                    "kanan": "Gambar 1",
+                    "gambarKanan": "Anak bersalaman dengan nenek"
+                  },
+                  {
+                    "kiri": "Cerita Bimo",
+                    "kanan": "Gambar 2",
+                    "gambarKanan": "Anak bermain bersama sepupu"
+                  },
+                  {
+                    "kiri": "Cerita Cici",
+                    "kanan": "Gambar 3",
+                    "gambarKanan": "Anak berkeliling kampung"
+                  }
+                ],
+                "petunjuk": "Dengarkan cerita setiap anak.",
+                "alasan": "Ani ingat bersalaman, Bimo bermain, Cici berkeliling kampung."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan cerita dengan sumber idenya.",
+                "pasangan": [
+                  {
+                    "kiri": "Melihat kupu-kupu di taman",
+                    "kanan": "Mengamati lingkungan"
+                  },
+                  {
+                    "kiri": "Melihat lukisan di galeri",
+                    "kanan": "Mengamati karya seni"
+                  },
+                  {
+                    "kiri": "Ingat liburan ke pantai",
+                    "kanan": "Pengalaman"
+                  }
+                ],
+                "petunjuk": "Tanyakan: dari mana idenya?",
+                "alasan": "Taman itu lingkungan, lukisan itu karya seni, liburan itu pengalaman."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Mewujudkan gagasan dalam panggung boneka",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Membuat boneka bergagang",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara membuat boneka bergagang.",
+                "butir": [
+                  "Gambar tokoh di kertas tebal",
+                  "Tebalkan garis tepi dengan spidol",
+                  "Gunting mengikuti garis tepi",
+                  "Tempel pada lidi"
+                ],
+                "petunjuk": "Gambar dulu, gagang paling akhir.",
+                "alasan": "Gambar, tebalkan, gunting, lalu tempel pada gagang."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan persiapan panggung boneka.",
+                "butir": [
+                  "Memikirkan cerita",
+                  "Membagi tugas",
+                  "Membuat boneka dan latar",
+                  "Menampilkan cerita"
+                ],
+                "petunjuk": "Cerita dipikirkan lebih dulu.",
+                "alasan": "Cerita, bagi tugas, buat boneka, lalu tampil."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Alat dan bahan boneka",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa garis tepi boneka ditebalkan dengan spidol?",
+                "pilihan": [
+                  {
+                    "id": "jauh",
+                    "label": "Supaya terlihat dari jauh"
+                  },
+                  {
+                    "id": "berat",
+                    "label": "Supaya lebih berat"
+                  },
+                  {
+                    "id": "wangi",
+                    "label": "Supaya wangi"
+                  }
+                ],
+                "kunci": "jauh",
+                "petunjuk": "Penonton duduk agak jauh.",
+                "alasan": "Garis tebal membuat boneka terlihat jelas dari jauh."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang bisa menjadi gagang boneka?",
+                "pilihan": [
+                  {
+                    "id": "lidi",
+                    "label": "Lidi",
+                    "gambar": "Sebatang lidi"
+                  },
+                  {
+                    "id": "air",
+                    "label": "Air",
+                    "gambar": "Segelas air"
+                  },
+                  {
+                    "id": "bantal",
+                    "label": "Bantal",
+                    "gambar": "Bantal empuk"
+                  }
+                ],
+                "kunci": "lidi",
+                "petunjuk": "Gagang harus panjang dan kaku.",
+                "alasan": "Lidi, sumpit, atau ranting kecil bisa menjadi gagang."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Kertas apa yang cocok untuk boneka?",
+                "pilihan": [
+                  {
+                    "id": "tebal",
+                    "label": "Kardus bekas",
+                    "gambar": "Potongan kardus kemasan bekas"
+                  },
+                  {
+                    "id": "tisu",
+                    "label": "Tisu",
+                    "gambar": "Selembar tisu"
+                  },
+                  {
+                    "id": "plastik",
+                    "label": "Kantong plastik",
+                    "gambar": "Kantong plastik tipis"
+                  }
+                ],
+                "kunci": "tebal",
+                "petunjuk": "Boneka harus bisa berdiri tegak.",
+                "alasan": "Kertas tebal atau kardus bekas membuat boneka kuat."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Menceritakan sumber gagasan",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Guru bertanya: dari mana ide cerita kalian? Mana jawaban yang tepat?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Dari kegiatan kami di sekolah."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pokoknya bagus."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Tidak tahu."
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Sebutkan asal idenya.",
+                "alasan": "Jawaban itu menyebut sumber gagasan cerita."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana kalimat yang menceritakan sumber gagasan?",
+                "pilihan": [
+                  {
+                    "id": "a",
+                    "label": "Bonekaku besar."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Aku ingat bermain di kebun."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Aku suka merah."
+                  }
+                ],
+                "kunci": "b",
+                "petunjuk": "Cari kalimat tentang asal ide.",
+                "alasan": "Kalimat itu menyebut pengalaman yang menjadi ide."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
