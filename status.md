@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | pendidikan-agama-khonghucu | 1 | Agama Khonghucu Pedoman Hidupku | review-guru | 2026-12-20 | `konten/kelas-4/pendidikan-agama-khonghucu/bab-01-agama-khonghucu-pedoman-hidupku/` |
 | 4 | pendidikan-agama-khonghucu | 2 | Nabi Kongzi Tian zhi Muduo | review-guru | 2026-12-20 | `konten/kelas-4/pendidikan-agama-khonghucu/bab-02-nabi-kongzi-tian-zhi-muduo/` |
+| 4 | pendidikan-agama-khonghucu | 3 | Perilaku Delapan Kebajikan | review-guru | 2026-12-20 | `konten/kelas-4/pendidikan-agama-khonghucu/bab-03-perilaku-delapan-kebajikan/` |
