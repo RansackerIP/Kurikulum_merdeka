@@ -134,3 +134,11 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 6 | pendidikan-agama-buddha | 1 | Meneladan Sifat Buddha dalam Mengatasi Kesulitan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-buddha/bab-01-meneladan-sifat-buddha-dalam-mengatasi-kesulitan/ |
+| 6 | pendidikan-agama-buddha | 2 | Meneladan Sifat-Sifat Luhur Bodhisattva | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 3 | Menyelesaikan Masalah dengan Musyawarah | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 4 | Menghargai Perbedaan Pendapat | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 5 | Menghormati Ibadah Berbagai Aliran dan Agama Lain | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 6 | Mendukung Kegiatan Puja | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 7 | Hak-Kewajiban Anak dan Peserta Didik | mentah | 2026-12-20 | – |
+| 6 | pendidikan-agama-buddha | 8 | Hak dan Kewajiban Umat Buddha, Warga Negara, dan Masyarakat | mentah | 2026-12-20 | – |

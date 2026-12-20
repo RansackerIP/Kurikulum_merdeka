@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Buddha kelas 6
+
+Alat bantu `alat-tokoh-pab`, `alat-hening-sadar`, dan `alat-wayang-jataka` dibuat untuk Pendidikan Agama Buddha kelas 1 (cabang `claude/project-thread-my5rox`); `alat-teka-teki-silang` dari Kristen kelas 2 (cabang `claude/project-thread-71rk25`); `alat-bagan-masalah-solusi` dan `alat-tabel-aliran` dari Buddha kelas 5 (cabang `claude/project-thread-jrap5l`). Semuanya dipakai ulang di kelas 6. Tokoh kelas 6 yang perlu ditambahkan ke `alat-tokoh-pab`: Wirya dan Karuna (siswa kelas VI) serta teman-teman yang muncul di Buku Siswa kelas VI.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kotak-harta-karun` | Kotak harta karun nilai | Pendidikan Agama Buddha kelas 6 | Kotak peti yang bisa dibuka. Di dalamnya ada gulungan kertas bertuliskan nilai positif dan negatif dari kisah yang baru dibaca. Anak mengambil gulungan, membukanya, lalu menyeret nilai positif ke lembar "Harta Karun Kebaikan" dan nilai negatif ke kotak buang. Isi gulungan bisa diganti untuk kisah lain. | buddha-6-1 | BS hlm. 5 |
+| `alat-pos-saran` | Pos-pos saran menuju rumah teman | Pendidikan Agama Buddha kelas 6 | Peta jalan desa dengan beberapa pos. Di tiap pos ada kartu masalah teman; anak memilih saran yang tepat agar gerbang pos terbuka dan tokoh melangkah ke pos berikutnya sampai tiba di rumah teman. Isi pos bisa diganti untuk bab lain (masalah, musyawarah, hak dan kewajiban). | buddha-6-1 | BS hlm. 16 |
