@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pendidikan-pancasila | 1 | Belajar Pancasila dengan Menyenangkan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-01-belajar-pancasila-dengan-menyenangkan/ |
+| 6 | pendidikan-pancasila | 2 | Mengamalkan Pancasila untuk Kebahagiaan Bersama | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-02-mengamalkan-pancasila-untuk-kebahagiaan-bersama/ |

@@ -10,7 +10,7 @@ Halaman PDF = halaman cetak + 12 (Buku Guru) dan + 18 (Buku Siswa). Halaman BG d
 | No | Bab | Id | Folder | Elemen | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Belajar Pancasila dengan Menyenangkan | `pancasila-6-1` | `bab-01-belajar-pancasila-dengan-menyenangkan/` | Pancasila | 1-22 / 31-62 | `pancasila-5-1` | review-guru |
-| 2 | Mengamalkan Pancasila untuk Kebahagiaan Bersama | `pancasila-6-2` | – | Pancasila | 23-48 / 63-94 | – | mentah |
+| 2 | Mengamalkan Pancasila untuk Kebahagiaan Bersama | `pancasila-6-2` | `bab-02-mengamalkan-pancasila-untuk-kebahagiaan-bersama/` | Pancasila | 23-48 / 63-94 | `pancasila-6-1` | review-guru |
 | 3 | Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara | `pancasila-6-3` | – | UUD NRI 1945 | 49-74 / 95-128 | – | mentah |
 | 4 | Belajar Bermusyawarah | `pancasila-6-4` | – | UUD NRI 1945 | 75-92 / 129-152 | – | mentah |
 | 5 | Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari | `pancasila-6-5` | – | Bhinneka Tunggal Ika | 93-114 / 153-196 | – | mentah |
