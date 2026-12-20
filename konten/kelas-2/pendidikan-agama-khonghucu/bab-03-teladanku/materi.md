@@ -70,7 +70,7 @@ Sumber: Buku Guru hlm. 104-110; Buku Siswa hlm. 109-120
 
 - Renungan Junzi 3A, Dizigui (BS hlm. 100): "Bila baru membaca buku yang ini, janganlah tergiur dengan buku yang itu; Sebelum menyelesaikan buku yang satu, janganlah memulai membaca buku yang lain."
 - Renungan Junzi 3B, Dizigui (BS hlm. 113): "Tidak giat menerapkan yang telah dipelajari, tetapi suka belajar ilmu. Hanya akan menumbuhkan rasa bangga, mau jadi manusia apa?"
-- Ayat yang diminta dibuka dari kitab (teksnya tidak tertulis di buku): Lunyu VII:1 (BS hlm. 96), Lunyu I:1 (hlm. 101), Zhongyong XIX:19 (hlm. 114), Lunyu VIII:17 (hlm. 116).
+- Ayat yang diminta dibuka dari kitab (teksnya tidak tertulis di buku): Lunyu VII:1 (BS hlm. 96), Lunyu I:1 (hlm. 101; teksnya ada di BS hlm. 196), Zhongyong XIX:19 (hlm. 114), Lunyu VIII:17 (hlm. 116).
 
 ## Kunci jawaban
 
