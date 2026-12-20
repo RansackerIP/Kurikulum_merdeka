@@ -16,4 +16,4 @@ Prasyarat lintas kelas disimpulkan penyusun (buku tidak menulis prasyarat).
 | 1 | Baktiku pada Tian | `khonghucu-5-1` | `bab-01-baktiku-pada-tian/` | 1-40 / 51-96 | `khonghucu-4-1`, `khonghucu-4-3` | review-guru |
 | 2 | Baktiku pada Nabi Kongzi dan Shenming | `khonghucu-5-2` | `bab-02-baktiku-pada-nabi-kongzi-dan-shenming/` | 41-84 / 97-140 | `khonghucu-4-2`, `khonghucu-5-1` | review-guru |
 | 3 | Baktiku pada Leluhur | `khonghucu-5-3` | `bab-03-baktiku-pada-leluhur/` | 85-136 / 141-192 | `khonghucu-3-2`, `khonghucu-5-1` | review-guru |
-| 4 | Hormatku pada Nabi dan Raja Suci | `khonghucu-5-4` | `bab-04-hormatku-pada-nabi-dan-raja-suci/` | 137-176 / 193-234 | – | mentah |
+| 4 | Hormatku pada Nabi dan Raja Suci | `khonghucu-5-4` | `bab-04-hormatku-pada-nabi-dan-raja-suci/` | 137-176 / 193-234 | `khonghucu-5-2`, `khonghucu-4-1` | review-guru |
