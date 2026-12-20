@@ -1,0 +1,819 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-2-6",
+    "kelas": 2,
+    "mapel": "big",
+    "nomor": 6,
+    "judul": "It is my family",
+    "konsep": "memperkenalkan anggota keluarga dengan he, she, my, his, dan her",
+    "tujuan": [
+      "Pada pembelajaran ini peserta didik mampu menyebutkan kata my and your, juga dapat menyebutkan kata his dan her dalam memperkenalkan keluarga dan teman.",
+      "Students are able to use my/your related to friends and family.",
+      "Students are able to use his/her related to friends and family."
+    ],
+    "sumber": "My Next Words Grade 2, Teacher's Book (2022) hlm. 59-68; Student's Book hlm. 67-75",
+    "catatan": "Unit 6 buku My Next Words Grade 2. Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi (seri My Next Words). Subbab = kegiatan buku (usulan). Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "he",
+      "arti": "dia, untuk laki-laki."
+    },
+    {
+      "kata": "she",
+      "arti": "dia, untuk perempuan."
+    },
+    {
+      "kata": "his name",
+      "arti": "namanya, untuk laki-laki."
+    },
+    {
+      "kata": "her name",
+      "arti": "namanya, untuk perempuan."
+    },
+    {
+      "kata": "my",
+      "arti": "punyaku. My father artinya ayahku."
+    },
+    {
+      "kata": "family",
+      "arti": "keluarga"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "he-she-tertukar",
+      "anggapan": "Ibu disebut he.",
+      "pelurusan": "He untuk laki-laki. She untuk perempuan. She is my mother."
+    },
+    {
+      "id": "his-her-tertukar",
+      "anggapan": "Nama ayah disebut her name.",
+      "pelurusan": "Untuk laki-laki pakai his. His name is Pak Udin."
+    }
+  ],
+  "materi": [
+    {
+      "id": "keluarga-cici",
+      "judul": "Keluarga Cici",
+      "penjelasan": [
+        "Hello, I am Cici. It is my family.",
+        "He is my father. His name is Pak Udin.",
+        "She is my mother. Her name is Ibu Neneng.",
+        "He is my brother. His name is Ujang.",
+        "She is my sister. Her name is Lili."
+      ],
+      "contoh": [
+        "It is my family.",
+        "He is my father."
+      ],
+      "ideInteraksi": "Pohon keluarga. Anak mengetuk wajah di pohon, Cici memperkenalkan orang itu.",
+      "gambar": [
+        "Pohon keluarga dengan wajah ayah, ibu, kakak, Cici, dan adik; Cici berkata Hello, I am Cici. It is my family."
+      ]
+    },
+    {
+      "id": "he-dan-she",
+      "judul": "He dan she",
+      "penjelasan": [
+        "He untuk laki-laki.",
+        "She untuk perempuan.",
+        "Ayah dan Ujang laki-laki. He is my father.",
+        "Ibu dan Lili perempuan. She is my sister.",
+        "Untuk diri sendiri pakai I. I am Cici."
+      ],
+      "contoh": [
+        "He is Ujang.",
+        "She is Lili."
+      ],
+      "ideInteraksi": "Anak menyeret label He atau She ke gambar orang.",
+      "gambar": [
+        "Dua anak di depan kelas: Ujang (laki-laki) dan seorang anak perempuan."
+      ]
+    },
+    {
+      "id": "his-dan-her",
+      "judul": "His name dan her name",
+      "penjelasan": [
+        "His name artinya namanya, untuk laki-laki.",
+        "Her name artinya namanya, untuk perempuan.",
+        "His name is Pak Udin.",
+        "Her name is Ibu Neneng.",
+        "She is a teacher. Her name is Rahma."
+      ],
+      "contoh": [
+        "His name is Ujang.",
+        "Her name is Lili."
+      ],
+      "ideInteraksi": "Anak melingkari his atau her pada kalimat sambil melihat gambar orangnya.",
+      "gambar": [
+        "Bu Rahma mengajar di depan kelas."
+      ]
+    },
+    {
+      "id": "keluarga-joshua",
+      "judul": "Keluarga Joshua",
+      "penjelasan": [
+        "My name is Joshua. This is my family.",
+        "Pak Johanes: He is my father.",
+        "His name is Johanes.",
+        "Bu Mariah: She is my mother.",
+        "Her name is Mariah.",
+        "I am Joshua."
+      ],
+      "contoh": [
+        "He is my father. His name is Johanes."
+      ],
+      "ideInteraksi": "Anak melengkapi kalimat dengan menyeret kata father, mother, atau nama ke titik-titik.",
+      "gambar": [
+        "Joshua berdiri bersama Pak Johanes dan Bu Mariah."
+      ]
+    },
+    {
+      "id": "foto-keluargaku",
+      "judul": "Foto keluargaku",
+      "penjelasan": [
+        "Bawa foto keluargamu.",
+        "Tempel fotonya di kotak.",
+        "Tulis: He is my father. His name is ...",
+        "She is my mother. Her name is ...",
+        "Lalu ceritakan di depan kelas."
+      ],
+      "contoh": [
+        "He is my brother. His name is ..."
+      ],
+      "ideInteraksi": "Anak memilih avatar anggota keluarga, menyusun kalimat perkenalan, lalu merekam suaranya.",
+      "gambar": [
+        "Lima bingkai foto kosong dengan kalimat rumpang He is my ___. His name is ___."
+      ]
+    },
+    {
+      "id": "kata-keluarga",
+      "judul": "Teka-teki keluarga",
+      "penjelasan": [
+        "Lihat gambarnya. Tulis namanya dalam bahasa Inggris.",
+        "Father, brother, mother, sister.",
+        "Kerjakan bersama keluargamu di rumah.",
+        "Kata baru kita: family, he, his, she, her."
+      ],
+      "contoh": [
+        "father",
+        "sister"
+      ],
+      "ideInteraksi": "Teka-teki silang: anak menyeret huruf ke kotak sesuai gambar.",
+      "gambar": [
+        "Empat wajah: ayah, kakak laki-laki, ibu, adik perempuan, dan kotak teka-teki silang.",
+        "Foto keluarga: ayah (he - his), ibu berjilbab (she - her), anak perempuan."
+      ]
+    }
+  ],
+  "ideGame": "Album keluarga: foto anggota keluarga muncul satu per satu. Anak memilih He atau She, lalu His atau Her, dan kalimat perkenalan tersusun dan dibacakan.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak memperkenalkan keluarga dari foto: He is my father. His name is ...",
+      "belum-konsisten": "Tunjuk anggota keluarga, anak menjawab He atau She.",
+      "perlu-didampingi": "Ucapkan bersama: Ayah laki-laki, he. Ibu perempuan, she. Ulangi untuk tiap anggota keluarga."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Memakai he dan she",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Memilih He atau She",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Ini ayah Cici. ___ is my father.",
+                "gambar": "Wajah ayah Cici.",
+                "pilihan": [
+                  {
+                    "id": "he",
+                    "label": "He"
+                  },
+                  {
+                    "id": "she",
+                    "label": "She"
+                  },
+                  {
+                    "id": "i",
+                    "label": "I"
+                  }
+                ],
+                "kunci": "he",
+                "petunjuk": "Ayah laki-laki.",
+                "alasan": "Ayah laki-laki, jadi He is my father."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Ini ibu Cici. ___ is my mother.",
+                "gambar": "Wajah ibu Cici berambut panjang.",
+                "pilihan": [
+                  {
+                    "id": "he",
+                    "label": "He"
+                  },
+                  {
+                    "id": "she",
+                    "label": "She"
+                  },
+                  {
+                    "id": "i",
+                    "label": "I"
+                  }
+                ],
+                "kunci": "she",
+                "petunjuk": "Ibu perempuan.",
+                "alasan": "Ibu perempuan, jadi She is my mother."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Ini Ujang. ___ is my brother.",
+                "gambar": "Wajah Ujang, anak laki-laki.",
+                "pilihan": [
+                  {
+                    "id": "she",
+                    "label": "She"
+                  },
+                  {
+                    "id": "i",
+                    "label": "I"
+                  },
+                  {
+                    "id": "he",
+                    "label": "He"
+                  }
+                ],
+                "kunci": "he",
+                "petunjuk": "Ujang laki-laki.",
+                "alasan": "Ujang laki-laki, jadi He is my brother."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Melingkari he atau she",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Anak laki-laki membawa bola. ___ is Roni.",
+                "gambar": "Anak laki-laki memegang bola basket.",
+                "pilihan": [
+                  {
+                    "id": "he",
+                    "label": "He"
+                  },
+                  {
+                    "id": "she",
+                    "label": "She"
+                  }
+                ],
+                "kunci": "he",
+                "petunjuk": "Roni anak laki-laki.",
+                "alasan": "Roni laki-laki, jadi He is Roni."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Anak perempuan berjilbab. ___ is my sister.",
+                "gambar": "Anak perempuan berjilbab tersenyum.",
+                "pilihan": [
+                  {
+                    "id": "he",
+                    "label": "He"
+                  },
+                  {
+                    "id": "she",
+                    "label": "She"
+                  }
+                ],
+                "kunci": "she",
+                "petunjuk": "Dia anak perempuan.",
+                "alasan": "Anak perempuan memakai She. She is my sister."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Bu Rahma di depan kelas. ___ is a teacher.",
+                "gambar": "Bu Rahma mengajar di depan kelas.",
+                "pilihan": [
+                  {
+                    "id": "she",
+                    "label": "She"
+                  },
+                  {
+                    "id": "he",
+                    "label": "He"
+                  }
+                ],
+                "kunci": "she",
+                "petunjuk": "Bu Rahma perempuan.",
+                "alasan": "Bu Rahma perempuan, jadi She is a teacher."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Memperkenalkan keluarga",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Cici menunjuk adiknya, Lili. Apa kata Cici?",
+                "gambar": "Cici menunjuk Lili.",
+                "pilihan": [
+                  {
+                    "id": "he-is-my-sister",
+                    "label": "He is my sister."
+                  },
+                  {
+                    "id": "she-is-my-sister",
+                    "label": "She is my sister."
+                  },
+                  {
+                    "id": "i-am-my-sister",
+                    "label": "I am my sister."
+                  }
+                ],
+                "kunci": "she-is-my-sister",
+                "petunjuk": "Lili anak perempuan.",
+                "alasan": "Lili perempuan. She is my sister."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Cici menunjuk keluarganya. Apa kata Cici?",
+                "gambar": "Cici di depan pohon keluarga.",
+                "pilihan": [
+                  {
+                    "id": "it-is-my-family",
+                    "label": "It is my family."
+                  },
+                  {
+                    "id": "it-is-your-family",
+                    "label": "It is your family."
+                  },
+                  {
+                    "id": "he-is-my-family",
+                    "label": "He is my family."
+                  }
+                ],
+                "kunci": "it-is-my-family",
+                "petunjuk": "Cici bicara tentang keluarganya sendiri.",
+                "alasan": "Keluarga sendiri: It is my family."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Cici memperkenalkan dirinya. Apa kata Cici?",
+                "gambar": "Cici menunjuk dirinya.",
+                "pilihan": [
+                  {
+                    "id": "she-is-cici",
+                    "label": "She is Cici."
+                  },
+                  {
+                    "id": "he-is-cici",
+                    "label": "He is Cici."
+                  },
+                  {
+                    "id": "i-am-cici",
+                    "label": "I am Cici."
+                  }
+                ],
+                "kunci": "i-am-cici",
+                "petunjuk": "Untuk diri sendiri pakai I.",
+                "alasan": "Untuk diri sendiri: I am Cici."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Memakai his name dan her name",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Memilih His atau Her",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Ayah Cici. ___ name is Pak Udin.",
+                "gambar": "Ayah Cici duduk di ruang tamu.",
+                "pilihan": [
+                  {
+                    "id": "his",
+                    "label": "His"
+                  },
+                  {
+                    "id": "her",
+                    "label": "Her"
+                  }
+                ],
+                "kunci": "his",
+                "petunjuk": "Ayah laki-laki.",
+                "alasan": "Untuk laki-laki pakai His. His name is Pak Udin."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Ibu Cici. ___ name is Ibu Neneng.",
+                "pilihan": [
+                  {
+                    "id": "his",
+                    "label": "His"
+                  },
+                  {
+                    "id": "her",
+                    "label": "Her"
+                  }
+                ],
+                "kunci": "her",
+                "petunjuk": "Ibu perempuan.",
+                "alasan": "Untuk perempuan pakai Her. Her name is Ibu Neneng."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Cici menggendong kucingnya. This is ___ cat.",
+                "gambar": "Cici menggendong kucing.",
+                "pilihan": [
+                  {
+                    "id": "his",
+                    "label": "His"
+                  },
+                  {
+                    "id": "her",
+                    "label": "Her"
+                  }
+                ],
+                "kunci": "her",
+                "petunjuk": "Kucing itu milik Cici.",
+                "alasan": "Cici perempuan, jadi kucingnya her cat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pasangkan orang dan namanya",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan orangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "He is my father.",
+                    "kanan": "His name is Pak Udin."
+                  },
+                  {
+                    "kiri": "She is my mother.",
+                    "kanan": "Her name is Ibu Neneng."
+                  },
+                  {
+                    "kiri": "He is my brother.",
+                    "kanan": "His name is Ujang."
+                  }
+                ],
+                "petunjuk": "Ingat keluarga Cici.",
+                "alasan": "Ayah Pak Udin, ibu Ibu Neneng, kakak Ujang."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan orangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "She is my sister.",
+                    "kanan": "Her name is Lili."
+                  },
+                  {
+                    "kiri": "He is my brother.",
+                    "kanan": "His name is Ujang."
+                  },
+                  {
+                    "kiri": "He is my father.",
+                    "kanan": "His name is Pak Udin."
+                  }
+                ],
+                "petunjuk": "Ingat keluarga Cici.",
+                "alasan": "Adik Lili, kakak Ujang, ayah Pak Udin."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kalimat dengan orangnya.",
+                "pasangan": [
+                  {
+                    "kiri": "He is my father.",
+                    "kanan": "His name is Johanes."
+                  },
+                  {
+                    "kiri": "She is my mother.",
+                    "kanan": "Her name is Mariah."
+                  },
+                  {
+                    "kiri": "I am Joshua.",
+                    "kanan": "My name is Joshua."
+                  }
+                ],
+                "petunjuk": "Ingat keluarga Joshua.",
+                "alasan": "Ayah Joshua Pak Johanes, ibunya Bu Mariah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Keluarga Joshua",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Pak Johanes. He is my ___.",
+                "gambar": "Pak Johanes menggandeng Joshua.",
+                "pilihan": [
+                  {
+                    "id": "mother",
+                    "label": "mother"
+                  },
+                  {
+                    "id": "father",
+                    "label": "father"
+                  },
+                  {
+                    "id": "brother",
+                    "label": "brother"
+                  }
+                ],
+                "kunci": "father",
+                "petunjuk": "Pak Johanes ayah Joshua.",
+                "alasan": "He is my father. His name is Johanes."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Bu Mariah. She is my ___.",
+                "gambar": "Bu Mariah menggandeng Joshua.",
+                "pilihan": [
+                  {
+                    "id": "mother",
+                    "label": "mother"
+                  },
+                  {
+                    "id": "sister",
+                    "label": "sister"
+                  },
+                  {
+                    "id": "father",
+                    "label": "father"
+                  }
+                ],
+                "kunci": "mother",
+                "petunjuk": "Bu Mariah ibu Joshua.",
+                "alasan": "She is my mother. Her name is Mariah."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Bu Mariah. ___ name is Mariah.",
+                "gambar": "Bu Mariah tersenyum.",
+                "pilihan": [
+                  {
+                    "id": "his",
+                    "label": "His"
+                  },
+                  {
+                    "id": "her",
+                    "label": "Her"
+                  },
+                  {
+                    "id": "my",
+                    "label": "My"
+                  }
+                ],
+                "kunci": "her",
+                "petunjuk": "Bu Mariah perempuan.",
+                "alasan": "Untuk perempuan: Her name is Mariah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menyusun kalimat keluarga",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menyusun kalimat",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "He",
+                  "is",
+                  "my",
+                  "father."
+                ],
+                "petunjuk": "Mulai dengan He.",
+                "alasan": "Kalimatnya: He is my father."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Her",
+                  "name",
+                  "is",
+                  "Lili."
+                ],
+                "petunjuk": "Mulai dengan Her.",
+                "alasan": "Kalimatnya: Her name is Lili."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "She",
+                  "is",
+                  "my",
+                  "friend."
+                ],
+                "petunjuk": "Mulai dengan She.",
+                "alasan": "Kalimatnya: She is my friend."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menulis kata keluarga",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Teka-teki: F _ _ H _ R. Kata apa?",
+                "gambar": "Wajah ayah.",
+                "pilihan": [
+                  {
+                    "id": "father",
+                    "label": "father"
+                  },
+                  {
+                    "id": "mother",
+                    "label": "mother"
+                  },
+                  {
+                    "id": "brother",
+                    "label": "brother"
+                  }
+                ],
+                "kunci": "father",
+                "petunjuk": "Huruf pertama F.",
+                "alasan": "F-A-T-H-E-R, father."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Teka-teki: S _ _ _ E R. Kata apa?",
+                "gambar": "Wajah adik perempuan berkuncir.",
+                "pilihan": [
+                  {
+                    "id": "sister",
+                    "label": "sister"
+                  },
+                  {
+                    "id": "mother",
+                    "label": "mother"
+                  },
+                  {
+                    "id": "father",
+                    "label": "father"
+                  }
+                ],
+                "kunci": "sister",
+                "petunjuk": "Huruf pertama S.",
+                "alasan": "S-I-S-T-E-R, sister."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Teka-teki: B _ O _ H E R. Kata apa?",
+                "gambar": "Wajah kakak laki-laki.",
+                "pilihan": [
+                  {
+                    "id": "mother",
+                    "label": "mother"
+                  },
+                  {
+                    "id": "brother",
+                    "label": "brother"
+                  },
+                  {
+                    "id": "father",
+                    "label": "father"
+                  }
+                ],
+                "kunci": "brother",
+                "petunjuk": "Huruf pertama B.",
+                "alasan": "B-R-O-T-H-E-R, brother."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Memperkenalkan dari foto",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Foto adik laki-lakimu, Adi. He is Adi. ___ is my brother.",
+                "gambar": "Foto anak laki-laki bernama Adi.",
+                "pilihan": [
+                  {
+                    "id": "she",
+                    "label": "She"
+                  },
+                  {
+                    "id": "he",
+                    "label": "He"
+                  },
+                  {
+                    "id": "her",
+                    "label": "Her"
+                  }
+                ],
+                "kunci": "he",
+                "petunjuk": "Adi laki-laki.",
+                "alasan": "Adi laki-laki: He is Adi. He is my brother."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Foto temanmu, Lala. She is Lala. ___ is my friend.",
+                "gambar": "Foto anak perempuan bernama Lala.",
+                "pilihan": [
+                  {
+                    "id": "she",
+                    "label": "She"
+                  },
+                  {
+                    "id": "he",
+                    "label": "He"
+                  },
+                  {
+                    "id": "his",
+                    "label": "His"
+                  }
+                ],
+                "kunci": "she",
+                "petunjuk": "Lala perempuan.",
+                "alasan": "Lala perempuan: She is Lala. She is my friend."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Foto ibumu. Kalimat mana yang tepat?",
+                "gambar": "Foto seorang ibu.",
+                "pilihan": [
+                  {
+                    "id": "he-is-my-mother",
+                    "label": "He is my mother."
+                  },
+                  {
+                    "id": "she-is-my-father",
+                    "label": "She is my father."
+                  },
+                  {
+                    "id": "she-is-my-mother",
+                    "label": "She is my mother."
+                  }
+                ],
+                "kunci": "she-is-my-mother",
+                "petunjuk": "Ibu perempuan.",
+                "alasan": "Ibu perempuan: She is my mother."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "He untuk laki-laki. She untuk perempuan.",
+    "His name untuk laki-laki. Her name untuk perempuan.",
+    "My artinya punyaku. It is my family."
+  ]
+}
