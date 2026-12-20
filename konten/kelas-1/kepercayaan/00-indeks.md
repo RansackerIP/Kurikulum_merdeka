@@ -17,4 +17,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Lirik lagu ci
 | 4 | Indahnya Alamku | `kepercayaan-1-4` | `bab-04-indahnya-alamku/` | 73-96 / 83-106 | `kepercayaan-1-1` | review-guru |
 | 5 | Karunia Tuhan | `kepercayaan-1-5` | `bab-05-karunia-tuhan/` | 97-114 / 107-128 | `kepercayaan-1-1` | review-guru |
 | 6 | Kewajibanku | `kepercayaan-1-6` | `bab-06-kewajibanku/` | 115-134 / 129-152 | `kepercayaan-1-2`, `kepercayaan-1-5` | review-guru |
-| 7 | Mari Saling Membantu | `kepercayaan-1-7` | – | 135-150 / 153-172 | `kepercayaan-1-3` | mentah |
+| 7 | Mari Saling Membantu | `kepercayaan-1-7` | `bab-07-mari-saling-membantu/` | 135-150 / 153-172 | `kepercayaan-1-3` | review-guru |
