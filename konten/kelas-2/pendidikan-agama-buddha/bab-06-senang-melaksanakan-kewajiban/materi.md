@@ -1,7 +1,7 @@
 # Bab 06: Senang Melaksanakan Kewajiban
 
 Kelas 2 · Fase A · Pendidikan Agama Buddha dan Budi Pekerti · Elemen: Etika (usulan pemetaan, lihat catatanReview)
-Periode: 4 pertemuan x 4 JP (35 menit) (Buku Guru hlm. 158)
+Periode: 2 pertemuan x 4 JP (35 menit) (Buku Guru hlm. 157)
 Status: review-guru
 
 **Prasyarat bab:** `buddha-2-1`. Bab 1 membahas berbakti dan membantu orang tua, dasar kewajiban anak di rumah (disimpulkan penyusun)
