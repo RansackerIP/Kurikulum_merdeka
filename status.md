@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | pendidikan-agama-islam | 1 | Aku Cinta Al-Qur'an | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-01-aku-cinta-al-quran/ |
+| 1 | pendidikan-agama-islam | 2 | Mengenal Rukun Iman | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-islam/bab-02-mengenal-rukun-iman/ |
