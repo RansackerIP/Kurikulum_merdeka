@@ -141,3 +141,4 @@ Status:
 | 3 | kepercayaan | 5 | Tuhan Maha Mendengar | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-05-tuhan-maha-mendengar/` |
 | 3 | kepercayaan | 6 | Tuhan Yang Maha Esa | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-06-tuhan-yang-maha-esa/` |
 | 3 | kepercayaan | 7 | Makhluk Paling Sempurna | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-07-makhluk-paling-sempurna/` |
+| 3 | kepercayaan | 8 | Ayo Taati Aturan | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-08-ayo-taati-aturan/` |

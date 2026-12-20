@@ -18,4 +18,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Lirik lagu ci
 | 5 | Tuhan Maha Mendengar | `kepercayaan-3-5` | `bab-05-tuhan-maha-mendengar/` | 65-78 / 107-132 | `kepercayaan-3-4` | review-guru |
 | 6 | Tuhan Yang Maha Esa | `kepercayaan-3-6` | `bab-06-tuhan-yang-maha-esa/` | 79-94 / 133-154 | `kepercayaan-2-5` | review-guru |
 | 7 | Makhluk Paling Sempurna | `kepercayaan-3-7` | `bab-07-makhluk-paling-sempurna/` | 95-110 / 155-178 | `kepercayaan-3-6` | review-guru |
-| 8 | Ayo Taati Aturan | `kepercayaan-3-8` | `bab-08-ayo-taati-aturan/` | 111-132 / 179-202 | `kepercayaan-2-7` | mentah |
+| 8 | Ayo Taati Aturan | `kepercayaan-3-8` | `bab-08-ayo-taati-aturan/` | 111-121 / 179-202 | `kepercayaan-2-7` | review-guru |
