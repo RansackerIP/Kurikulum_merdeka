@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Seni Tari kelas 3
+
+Alat baru dari Seni Tari kelas 3. Seni Tari kelas 3 juga memakai ulang `alat-hitungan-tari` dan `alat-panggung-kelas` (Seni Tari kelas 1) serta `alat-pengatur-unsur-tari`, `alat-pola-lintasan`, dan `alat-bintang-apresiasi` (Seni Tari kelas 2); tambahannya (volume luas-sempit, lintasan tegak/mendatar/huruf/angka, posisi tinggi-sedang-rendah, arah hadap) ditulis di aset-brief tiap bab.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-ekspresi` | Kartu tebak ekspresi | Seni Tari kelas 3 | Lima kartu wajah (bahagia, sedih, takut, marah, terkejut) yang menonjolkan bentuk alis, mata, dan mulut, ditambah kartu kalimat situasi (barang direbut, dikagetkan teman, binatang buas melintas, teman sakit, hadiah naik kelas). Kartu dibalik, tokoh memperagakan, anak menebak; dua kartu bisa dirangkai menjadi cerita tari. | tari-3-1 | BG hlm. 14-18, 25-30, 57-58 |
+| `alat-sapu-tangan-warna` | Sapu tangan enam warna | Seni Tari kelas 3 | Enam sapu tangan (merah, putih, biru, kuning, hijau, ungu) yang bisa dilambaikan, diputar, dipegang erat, atau dioper estafet. Anak memilih warna lalu ekspresi menurut perasaannya; satu-satunya contoh buku: merah untuk marah. | tari-3-1, tari-3-3 | BG hlm. 35-38, 43, 60, 143 |
