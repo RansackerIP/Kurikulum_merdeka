@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | pendidikan-agama-islam | 1 | Menyayangi Anak Yatim | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-01-menyayangi-anak-yatim/ |
 | 5 | pendidikan-agama-islam | 2 | Lebih Dekat dengan Nama-Nama Allah | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-02-lebih-dekat-dengan-nama-nama-allah/ |
+| 5 | pendidikan-agama-islam | 3 | Aku Anak Saleh | review-guru | 2026-12-20 | konten/kelas-5/pendidikan-agama-islam/bab-03-aku-anak-saleh/ |
