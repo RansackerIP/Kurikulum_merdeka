@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Agama Islam kelas 5
 
-Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam kelas 1-4): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`.
+Alat yang dipakai ulang dari Pendidikan Agama Islam kelas 1-4 (PR Agama Islam kelas 1-4): `alat-ayat-bertahap`, `alat-detektif-tajwid`, `alat-kaligrafi-tebal`, `alat-kartu-asmaulhusna`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|

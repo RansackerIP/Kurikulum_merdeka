@@ -10,3 +10,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Menyayangi Anak Yatim | `islam-5-1` | `bab-01-menyayangi-anak-yatim/` | 1-30 / 13-36 | `islam-4-6` `islam-3-1` | review-guru |
+| 2 | Lebih Dekat dengan Nama-Nama Allah | `islam-5-2` | `bab-02-lebih-dekat-dengan-nama-nama-allah/` | 31-54 / 37-53 | `islam-4-2` `islam-3-2` | review-guru |
