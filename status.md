@@ -139,3 +139,4 @@ Status:
 | 1 | bahasa-inggris | 3 | My name is Joshua | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-03-my-name-is-joshua/ |
 | 1 | bahasa-inggris | 4 | My number is ten | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-04-my-number-is-ten/ |
 | 1 | bahasa-inggris | 5 | I have four books | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-05-i-have-four-books/ |
+| 1 | bahasa-inggris | 6 | My garden is colorful | review-guru | 2026-12-20 | konten/kelas-1/bahasa-inggris/bab-06-my-garden-is-colorful/ |
