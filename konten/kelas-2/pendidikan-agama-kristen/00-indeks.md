@@ -12,3 +12,4 @@ Buku tidak memuat soal pilihan ganda; kunci hanya untuk teka-teki/permainan tert
 | No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Keluargaku Pemberian Tuhan | `kristen-2-1` | `bab-01-keluargaku-pemberian-tuhan/` | 1-16 / 23-38 | Allah Berkarya (subelemen Allah Pencipta dan Allah Pemelihara) | `kristen-1-7` | review-guru |
+| 2 | Aku Mengasihi Teman | `kristen-2-2` | `bab-02-aku-mengasihi-teman/` | 17-36 / 39-56 | Allah Berkarya (subelemen Allah Pencipta dan Allah Pemelihara) | `kristen-1-8`, `kristen-2-1` | review-guru |
