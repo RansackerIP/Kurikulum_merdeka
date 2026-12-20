@@ -9,7 +9,7 @@ Urutan mengikuti buku (5 bab, dua atau tiga TP per bab sesuai ATP kelas III hlm.
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Seni Rupa di Sekitarku | `rupa-3-1` | `bab-01-seni-rupa-di-sekitarku/` | 27-100 | Mengalami, Merefleksikan, Berpikir dan Bekerja Artistik | `rupa-2-1` | review-guru |
-| 2 | Bicara Tentang Karya | `rupa-3-2` | – | 101-140 | – | – | mentah |
+| 2 | Bicara Tentang Karya | `rupa-3-2` | `bab-02-bicara-tentang-karya/` | 101-140 | Mengalami, Merefleksikan, Berpikir dan Bekerja Artistik | `rupa-3-1`, `rupa-2-2` | review-guru |
 | 3 | Berkreasi dengan Warna | `rupa-3-3` | – | 141-176 | – | – | mentah |
 | 4 | Kisah Gunting dan Tempel | `rupa-3-4` | – | 177-208 | – | – | mentah |
 | 5 | Eksplorasi Membuat Bentuk 3 Dimensi: Hewan di Sekitarku | `rupa-3-5` | – | 209-246 | – | – | mentah |
