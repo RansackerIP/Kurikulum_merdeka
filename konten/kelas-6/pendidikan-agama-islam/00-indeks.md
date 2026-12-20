@@ -15,3 +15,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 4 | Hukum Halal dan Haram | `islam-6-4` | `bab-04-hukum-halal-dan-haram/` | 65-73 / 59-66 | `islam-4-4` | review-guru |
 | 5 | Jasa Khulafaurrasyidin untuk Dunia | `islam-6-5` | `bab-05-jasa-khulafaurrasyidin-untuk-dunia/` | 83-93 / 73-77 | `islam-5-10` | review-guru |
 | 6 | Mengaji Al-Qur’an Surah Al-A‘la | `islam-6-6` | `bab-06-mengaji-al-quran-surah-al-ala/` | 103-114 / 83-91 | `islam-6-1` | review-guru |
+| 7 | Indahnya Ketetapan Allah | `islam-6-7` | `bab-07-indahnya-ketetapan-allah/` | 125-134 / 99-107 | `islam-5-7` | review-guru |
