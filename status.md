@@ -138,3 +138,4 @@ Status:
 | 4 | pendidikan-agama-hindu | 2 | Kemahakuasaan Hyang Widhi Wasa sebagai Cadu Sakti | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-02-kemahakuasaan-hyang-widhi-wasa-sebagai-cadu-sakti/ |
 | 4 | pendidikan-agama-hindu | 3 | Subha Asubha Karma | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-03-subha-asubha-karma/ |
 | 4 | pendidikan-agama-hindu | 4 | Tempat Suci | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-04-tempat-suci/ |
+| 4 | pendidikan-agama-hindu | 5 | Tokoh Hindu Setelah Kemerdekaan Indonesia | review-guru | 2026-12-20 | konten/kelas-4/pendidikan-agama-hindu/bab-05-tokoh-hindu-setelah-kemerdekaan-indonesia/ |
