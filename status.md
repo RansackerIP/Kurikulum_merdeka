@@ -137,3 +137,4 @@ Status:
 | 1 | seni-musik | 1 | Bermain dan Bernyanyi | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-01-bermain-dan-bernyanyi/` |
 | 1 | seni-musik | 2 | Tepuk Tangan dan Entakkan Kakimu | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-02-tepuk-tangan-dan-entakkan-kakimu/` |
 | 1 | seni-musik | 3 | Dengarkan dan Bunyikan | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-03-dengarkan-dan-bunyikan/` |
+| 1 | seni-musik | 4 | Mari Bermain Musik | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-04-mari-bermain-musik/` |
