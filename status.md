@@ -138,3 +138,4 @@ Status:
 | 3 | matematika | 2 | Kalimat Matematika | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-02-kalimat-matematika/` |
 | 3 | matematika | 3 | Pengukuran Panjang dan Berat | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-03-pengukuran-panjang-dan-berat/` |
 | 3 | matematika | 4 | Unsur-Unsur Bangun Datar | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-04-unsur-unsur-bangun-datar/` |
+| 3 | matematika | 5 | Penyajian Data dalam Tabel | review-guru | 2026-12-20 | `konten/kelas-3/matematika/bab-05-penyajian-data-dalam-tabel/` |

@@ -12,6 +12,6 @@ Urutan mengikuti buku (5 bab). Kode bab = `mtk-3-<nomor>`. Halaman PDF: Buku Gur
 | 2 | Kalimat Matematika | `bab-02-kalimat-matematika/` | mtk-3-1 | review-guru |
 | 3 | Pengukuran Panjang dan Berat | `bab-03-pengukuran-panjang-dan-berat/` | mtk-2-6, mtk-3-1 | review-guru |
 | 4 | Unsur-Unsur Bangun Datar | `bab-04-unsur-unsur-bangun-datar/` | mtk-2-3 | review-guru |
-| 5 | Penyajian Data dalam Tabel | – | – | mentah |
+| 5 | Penyajian Data dalam Tabel | `bab-05-penyajian-data-dalam-tabel/` | mtk-2-8, mtk-3-1 | review-guru |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 3).
