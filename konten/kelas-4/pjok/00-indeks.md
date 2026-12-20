@@ -9,7 +9,7 @@ Urutan mengikuti Buku Siswa. Subbab A, B, C, ... mengikuti Buku Siswa dan Aktivi
 | No | Bab | Id | Folder | Halaman BS | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Ayo, Bergerak! | `pjok-4-1` | `bab-01-ayo-bergerak/` | 1-36 | Terampil Bergerak; Belajar melalui Gerak | `pjok-3-1` | review-guru |
-| 2 | Ayo, Bermain! | `pjok-4-2` | – | 37-70 | Terampil Bergerak; Belajar melalui Gerak; Bergaya Hidup Aktif | `pjok-4-1`, `pjok-3-2` | mentah |
+| 2 | Ayo, Bermain! | `pjok-4-2` | `bab-02-ayo-bermain/` | 37-70 | Terampil Bergerak; Belajar melalui Gerak; Bergaya Hidup Aktif | `pjok-4-1`, `pjok-3-2` | review-guru |
 | 3 | Ayo, Merangkai Gerak! | `pjok-4-3` | – | 71-118 | Terampil Bergerak; Belajar melalui Gerak | `pjok-4-1`, `pjok-3-3` | mentah |
 | 4 | Ayo, Bugarkan Tubuhmu! | `pjok-4-4` | – | 119-156 | Terampil Bergerak; Bergaya Hidup Aktif | `pjok-4-1`, `pjok-3-4` | mentah |
 | 5 | Hidup yang Menyehatkan | `pjok-4-5` | – | 157-186 | Memilih Hidup yang Menyehatkan | `pjok-3-5` | mentah |
