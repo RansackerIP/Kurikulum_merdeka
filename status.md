@@ -138,3 +138,4 @@ Status:
 | 4 | kepercayaan | 2 | Sopan Santun di Sekolah | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-02-sopan-santun-di-sekolah/` |
 | 4 | kepercayaan | 3 | Persahabatan | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-03-persahabatan/` |
 | 4 | kepercayaan | 4 | Cita-citaku | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-04-cita-citaku/` |
+| 4 | kepercayaan | 5 | Aku Tahu Kewajibanku | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-05-aku-tahu-kewajibanku/` |

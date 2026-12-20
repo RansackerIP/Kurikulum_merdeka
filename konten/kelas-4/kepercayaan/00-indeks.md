@@ -15,3 +15,4 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Doa dan sujud
 | 2 | Sopan Santun di Sekolah | `kepercayaan-4-2` | `bab-02-sopan-santun-di-sekolah/` | 19-36 / 39-60 | Budi Pekerti | `kepercayaan-2-4`, `kepercayaan-4-1` | review-guru |
 | 3 | Persahabatan | `kepercayaan-4-3` | `bab-03-persahabatan/` | 37-58 / 61-82 | Budi Pekerti | `kepercayaan-4-2` | review-guru |
 | 4 | Cita-citaku | `kepercayaan-4-4` | `bab-04-cita-citaku/` | 59-86 / 83-112 | Budi Pekerti | `kepercayaan-4-3` | review-guru |
+| 5 | Aku Tahu Kewajibanku | `kepercayaan-4-5` | `bab-05-aku-tahu-kewajibanku/` | 87-110 / 113-140 | Larangan dan Kewajiban, Keagungan Tuhan | `kepercayaan-2-7`, `kepercayaan-4-2` | review-guru |

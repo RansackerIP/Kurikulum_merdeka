@@ -10,7 +10,7 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Pendidikan Kepercayaan kelas 4
 
-Alat baru dari Pendidikan Kepercayaan kelas 4. Kelas 4 juga memakai ulang alat dari kelas sebelumnya: `alat-salam-rahayu` (kepercayaan-4-1), `alat-kartu-sikap` (kepercayaan-4-2, kepercayaan-4-3), `alat-papan-tiga-tempat` (kepercayaan-4-4).
+Alat baru dari Pendidikan Kepercayaan kelas 4. Kelas 4 juga memakai ulang alat dari kelas sebelumnya: `alat-salam-rahayu` (kepercayaan-4-1), `alat-kartu-sikap` (kepercayaan-4-2, kepercayaan-4-3, kepercayaan-4-5), `alat-papan-tiga-tempat` (kepercayaan-4-4).
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
@@ -19,3 +19,4 @@ Alat baru dari Pendidikan Kepercayaan kelas 4. Kelas 4 juga memakai ulang alat d
 | `alat-lapangan-upacara` | Lapangan upacara | Pendidikan Kepercayaan kelas 4 | Denah lapangan sekolah dengan tiang bendera, barisan, dan posisi petugas (pemimpin upacara, pembawa acara, pengibar bendera, paduan suara, pembina). Anak menyeret kartu petugas ke posisinya; bendera naik perlahan saat semua tepat. | kepercayaan-4-2 | BS hlm. 30-31; BG hlm. 52-57 |
 | `alat-panggung-keragaman` | Panggung keragaman | Pendidikan Kepercayaan kelas 4 | Panggung dengan tokoh anak dari berbagai agama dan kepercayaan (berbusana sesuai keyakinannya). Anak menyeret tokoh ke panggung atau memasangkan tokoh dengan keyakinan yang diwakilinya; di akhir semua tokoh bergandengan. Busana dibuat umum dan hormat, dicek tokoh tiap agama/kepercayaan. | kepercayaan-4-3 | BS hlm. 49-51; BG hlm. 79 |
 | `alat-tangga-cita-cita` | Tangga cita-cita | Pendidikan Kepercayaan kelas 4 | Tangga bertingkat menuju bintang cita-cita. Tiap anak tangga terbuka bila anak memilih kartu usaha atau sikap baik (rajin belajar, berdoa, gotong royong, rela berkorban). Anak bisa memilih gambar profesi sebagai bintangnya. | kepercayaan-4-4 | BS hlm. 75-81; BG hlm. 105-109 |
+| `alat-lingkar-memayu` | Empat lingkar Memayu Hayuning | Pendidikan Kepercayaan kelas 4 | Empat lingkaran bertingkat: pribadi (anak), kulawarga (keluarga), sesama (kampung), bawana (bumi). Anak menyeret kartu perbuatan baik ke lingkarannya; lingkaran menyala dari dalam ke luar. Kartu larangan ditolak dengan lembut. | kepercayaan-4-5 | BS hlm. 103-105; BG hlm. 136-137 |
