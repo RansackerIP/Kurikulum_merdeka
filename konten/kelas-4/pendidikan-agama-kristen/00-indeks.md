@@ -18,3 +18,4 @@ Tiap pelajaran punya 5 soal pilihan ganda dengan kunci di Buku Guru; soal lain d
 | 5 | Aku Mengasihi Sesamaku Seperti Diriku Sendiri | `kristen-4-5` | `bab-05-aku-mengasihi-sesamaku-seperti-diriku-sendiri/` | 43-52 / 79-88 | Manusia dan Nilai-nilai Kristiani (subelemen Nilai-nilai Kristiani) | `kristen-4-2` | review-guru |
 | 6 | Aku Mau Hidup Rukun | `kristen-4-6` | `bab-06-aku-mau-hidup-rukun/` | 53-62 / 89-100 | Manusia dan Nilai-nilai Kristiani (subelemen Nilai-nilai Kristiani) | `kristen-4-5` | review-guru |
 | 7 | Ibadah yang Sejati | `kristen-4-7` | `bab-07-ibadah-yang-sejati/` | 63-76 / 101-114 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-4-5` | review-guru |
+| 8 | Melayani dengan Segenap Hati | `kristen-4-8` | `bab-08-melayani-dengan-segenap-hati/` | 77-86 / 115-130 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-4-7` | review-guru |
