@@ -19,3 +19,4 @@ Buku tidak memuat soal pilihan ganda; kunci hanya untuk teka-teki/permainan tert
 | 6 | Hidup Rukun di Sekolah | `kristen-2-6` | `bab-06-hidup-rukun-di-sekolah/` | 91-112 / 105-122 | Manusia dan Nilai-nilai Kristiani (subelemen Nilai-nilai Kristiani) | `kristen-2-5` | review-guru |
 | 7 | Aku Rajin ke Gereja | `kristen-2-7` | `bab-07-aku-rajin-ke-gereja/` | 113-134 / 123-142 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-1-9` | review-guru |
 | 8 | Aku Suka Membaca Alkitab | `kristen-2-8` | `bab-08-aku-suka-membaca-alkitab/` | 135-152 / 143-158 | Gereja dan Masyarakat Majemuk (subelemen Tugas Panggilan Gereja) | `kristen-2-7` | review-guru |
+| 9 | Mengasihi Orang yang Berbeda Suku | `kristen-2-9` | `bab-09-mengasihi-orang-yang-berbeda-suku/` | 153-170 / 159-174 | Gereja dan Masyarakat Majemuk (subelemen Masyarakat Majemuk) | `kristen-1-10` | review-guru |

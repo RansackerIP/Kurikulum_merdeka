@@ -142,3 +142,4 @@ Status:
 | 2 | pendidikan-agama-kristen | 6 | Hidup Rukun di Sekolah | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-06-hidup-rukun-di-sekolah/ |
 | 2 | pendidikan-agama-kristen | 7 | Aku Rajin ke Gereja | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-07-aku-rajin-ke-gereja/ |
 | 2 | pendidikan-agama-kristen | 8 | Aku Suka Membaca Alkitab | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-08-aku-suka-membaca-alkitab/ |
+| 2 | pendidikan-agama-kristen | 9 | Mengasihi Orang yang Berbeda Suku | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-09-mengasihi-orang-yang-berbeda-suku/ |
