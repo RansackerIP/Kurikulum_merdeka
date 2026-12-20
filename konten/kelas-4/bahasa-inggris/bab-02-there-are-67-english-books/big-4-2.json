@@ -1,0 +1,836 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-4-2",
+    "kelas": 4,
+    "mapel": "big",
+    "nomor": 2,
+    "judul": "There are 67 English books",
+    "konsep": "angka 50-100 dalam bahasa Inggris, bertanya How many ...? dan menjawab There are ..., serta membaca hitungan plus dan minus",
+    "tujuan": [
+      "Peserta didik dapat mengidentifikasi angka 50-100 dalam Bahasa Inggris.",
+      "Peserta didik dapat menghitung benda dengan menggunakan angka 50-100 dalam bahasa Inggris.",
+      "Children are able identify numbers 50-100.",
+      "Children are able to count the things."
+    ],
+    "sumber": "My Next Words Grade 4, Teacher's Book (2021) hlm. 6-10; Student's Book (2021) hlm. 14-20",
+    "catatan": "Unit 2 buku My Next Words Grade 4. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "fifty",
+      "arti": "Lima puluh."
+    },
+    {
+      "kata": "sixty-seven",
+      "arti": "Enam puluh tujuh."
+    },
+    {
+      "kata": "one hundred",
+      "arti": "Seratus."
+    },
+    {
+      "kata": "How many books are there?",
+      "arti": "Ada berapa buku?"
+    },
+    {
+      "kata": "plus",
+      "arti": "Tambah (+)."
+    },
+    {
+      "kata": "minus",
+      "arti": "Kurang (-)."
+    },
+    {
+      "kata": "between",
+      "arti": "Di antara dua angka."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "teen-ty",
+      "anggapan": "Sixteen dan sixty sama saja.",
+      "pelurusan": "Sixteen artinya 16. Sixty artinya 60. Akhiran -ty untuk puluhan."
+    },
+    {
+      "id": "urutan-angka",
+      "anggapan": "Sixty-seven ditulis 76.",
+      "pelurusan": "Sebut puluhannya dulu: sixty (60), lalu seven (7). Jadi 67."
+    },
+    {
+      "id": "tanda-plus-minus",
+      "anggapan": "Minus artinya tambah.",
+      "pelurusan": "Plus artinya tambah. Minus artinya kurang."
+    }
+  ],
+  "materi": [
+    {
+      "id": "puluhan",
+      "judul": "Angka puluhan",
+      "penjelasan": [
+        "Ayo hitung puluhan dalam bahasa Inggris.",
+        "50 fifty. 60 sixty. 70 seventy.",
+        "80 eighty. 90 ninety.",
+        "100 one hundred.",
+        "Puluhan memakai akhiran -ty.",
+        "Hati-hati: sixty (60) beda dengan sixteen (16)."
+      ],
+      "contoh": [
+        "fifty",
+        "ninety",
+        "one hundred"
+      ],
+      "ideInteraksi": "Anak menggeser penggaris angka dari 50 ke 100. Setiap puluhan menyala dan dibacakan.",
+      "gambar": [
+        "Deretan kartu 50, 60, 70, 80, 90, 100."
+      ]
+    },
+    {
+      "id": "angka-50-100",
+      "judul": "Angka 50 sampai 100",
+      "penjelasan": [
+        "Sebut puluhannya dulu, lalu satuannya.",
+        "67 = sixty-seven.",
+        "58 = fifty-eight.",
+        "89 = eighty-nine.",
+        "How many English books are there?",
+        "Sixty-seven. Ada enam puluh tujuh buku bahasa Inggris."
+      ],
+      "contoh": [
+        "sixty-seven",
+        "seventy-eight",
+        "ninety-two"
+      ],
+      "ideInteraksi": "Anak mengetuk bunga, lebah, atau kupu-kupu bernomor di taman. Angkanya dibacakan dalam bahasa Inggris.",
+      "gambar": [
+        "Taman dengan bunga, lebah, kupu-kupu, burung, dan kambing. Tiap benda bernomor 50-100."
+      ]
+    },
+    {
+      "id": "plus-minus",
+      "judul": "Plus dan minus",
+      "penjelasan": [
+        "Tanda + dibaca plus. Artinya tambah.",
+        "Tanda - dibaca minus. Artinya kurang.",
+        "Tanda = dibaca is atau equal.",
+        "Seventy plus three is seventy-three.",
+        "Twenty-five plus fifteen is forty.",
+        "Seventy-five minus three is seventy-two."
+      ],
+      "contoh": [
+        "70 + 3 = 73: seventy plus three is seventy-three.",
+        "75 - 3 = 72: seventy-five minus three is seventy-two."
+      ],
+      "ideInteraksi": "Kak Tata membacakan hitungan. Anak menyusun kartu angka dan tanda, lalu memilih hasilnya."
+    },
+    {
+      "id": "tebak-angka",
+      "judul": "Guess my number",
+      "penjelasan": [
+        "Ayo main tebak angka.",
+        "Cici: What is my number? It is between 50 and 60.",
+        "Between artinya di antara.",
+        "Aisyah: Your number is fifty-five.",
+        "Angkanya lebih dari 50 dan kurang dari 60."
+      ],
+      "contoh": [
+        "What is my number?",
+        "It is between 50 and 60.",
+        "Your number is fifty-five."
+      ],
+      "ideInteraksi": "Tokoh menyembunyikan kartu angka. Anak mendengar petunjuk between, lalu memilih kartu yang mungkin.",
+      "gambar": [
+        "Cici memegang kartu angka tersembunyi, Aisyah menebak."
+      ]
+    },
+    {
+      "id": "nomor-rumah",
+      "judul": "Nomor rumah",
+      "penjelasan": [
+        "Lihat deretan rumah di gambar.",
+        "Tiap rumah punya nomor.",
+        "What number is Mr. Putra's house?",
+        "It is sixty-three.",
+        "Mr. Surya's house is sixty-seven.",
+        "Tulis nomor rumah dengan kata."
+      ],
+      "contoh": [
+        "Mr. Putra: sixty-three.",
+        "Mr. Hendro: eighty."
+      ],
+      "ideInteraksi": "Anak mengetuk rumah. Nama pemilik dan nomor rumahnya dibacakan, lalu anak memilih tulisan angkanya.",
+      "gambar": [
+        "Deretan rumah berlabel nama dan nomor: Mr. Putra 63, Mr. Surya 67, Mr. Ilham 71, Mr. Rahmat 75, Mr. Adi 66, Mr. Edo 70, Mr. Dede 74, Mr. Hendro 80."
+      ]
+    }
+  ],
+  "ideGame": "Ular tangga angka: anak melempar dadu, pion berjalan, lalu anak memilih tulisan nomor petak tempat pion berhenti. Petak bergambar meminta anak menyebut kegiatannya juga.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menghitung benda di rumah sampai 100, mis. biji jagung atau kelereng, dalam bahasa Inggris.",
+      "belum-konsisten": "Main tebak angka: pikirkan satu angka, beri petunjuk It is between 60 and 70.",
+      "perlu-didampingi": "Baca nomor rumah, harga, atau kalender bersama. Sebut puluhannya dulu, lalu satuannya."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Angka 50-100",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mencocokkan angka dan tulisan",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan angka dengan tulisannya.",
+                "pasangan": [
+                  {
+                    "kiri": "58",
+                    "kanan": "fifty-eight"
+                  },
+                  {
+                    "kiri": "62",
+                    "kanan": "sixty-two"
+                  },
+                  {
+                    "kiri": "75",
+                    "kanan": "seventy-five"
+                  }
+                ],
+                "petunjuk": "Baca puluhannya dulu.",
+                "alasan": "58 fifty-eight, 62 sixty-two, 75 seventy-five."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan angka dengan tulisannya.",
+                "pasangan": [
+                  {
+                    "kiri": "89",
+                    "kanan": "eighty-nine"
+                  },
+                  {
+                    "kiri": "67",
+                    "kanan": "sixty-seven"
+                  },
+                  {
+                    "kiri": "56",
+                    "kanan": "fifty-six"
+                  }
+                ],
+                "petunjuk": "Lihat angka depan: 8, 6, atau 5.",
+                "alasan": "89 eighty-nine, 67 sixty-seven, 56 fifty-six."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan angka dengan tulisannya.",
+                "pasangan": [
+                  {
+                    "kiri": "72",
+                    "kanan": "seventy-two"
+                  },
+                  {
+                    "kiri": "92",
+                    "kanan": "ninety-two"
+                  },
+                  {
+                    "kiri": "98",
+                    "kanan": "ninety-eight"
+                  }
+                ],
+                "petunjuk": "Seventy untuk 70, ninety untuk 90.",
+                "alasan": "72 seventy-two, 92 ninety-two, 98 ninety-eight."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Membaca angka di taman",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Angka berapa yang dibacakan?",
+                "kutipan": "seventy-eight",
+                "gambar": "Bunga biru bernomor di taman.",
+                "pilihan": [
+                  {
+                    "id": "87",
+                    "label": "87"
+                  },
+                  {
+                    "id": "68",
+                    "label": "68"
+                  },
+                  {
+                    "id": "78",
+                    "label": "78"
+                  }
+                ],
+                "kunci": "78",
+                "petunjuk": "Seventy berarti tujuh puluh.",
+                "alasan": "Seventy-eight = 70 + 8 = 78."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Angka berapa yang dibacakan?",
+                "kutipan": "sixty-nine",
+                "gambar": "Bunga merah bernomor di taman.",
+                "pilihan": [
+                  {
+                    "id": "69",
+                    "label": "69"
+                  },
+                  {
+                    "id": "96",
+                    "label": "96"
+                  },
+                  {
+                    "id": "59",
+                    "label": "59"
+                  }
+                ],
+                "kunci": "69",
+                "petunjuk": "Sixty berarti enam puluh.",
+                "alasan": "Sixty-nine = 60 + 9 = 69."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Angka berapa yang dibacakan?",
+                "kutipan": "eighty-three",
+                "gambar": "Bunga jingga besar bernomor di taman.",
+                "pilihan": [
+                  {
+                    "id": "38",
+                    "label": "38"
+                  },
+                  {
+                    "id": "83",
+                    "label": "83"
+                  },
+                  {
+                    "id": "93",
+                    "label": "93"
+                  }
+                ],
+                "kunci": "83",
+                "petunjuk": "Eighty berarti delapan puluh.",
+                "alasan": "Eighty-three = 80 + 3 = 83."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Puluhan dan teen",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 60?",
+                "pilihan": [
+                  {
+                    "id": "sixteen",
+                    "label": "sixteen"
+                  },
+                  {
+                    "id": "six",
+                    "label": "six"
+                  },
+                  {
+                    "id": "sixty",
+                    "label": "sixty"
+                  }
+                ],
+                "kunci": "sixty",
+                "petunjuk": "Puluhan memakai akhiran -ty.",
+                "alasan": "60 dibaca sixty. Sixteen adalah 16."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 80?",
+                "pilihan": [
+                  {
+                    "id": "eighty",
+                    "label": "eighty"
+                  },
+                  {
+                    "id": "eighteen",
+                    "label": "eighteen"
+                  },
+                  {
+                    "id": "eight",
+                    "label": "eight"
+                  }
+                ],
+                "kunci": "eighty",
+                "petunjuk": "Puluhan memakai akhiran -ty.",
+                "alasan": "80 dibaca eighty. Eighteen adalah 18."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 100?",
+                "pilihan": [
+                  {
+                    "id": "ten",
+                    "label": "ten"
+                  },
+                  {
+                    "id": "one-hundred",
+                    "label": "one hundred"
+                  },
+                  {
+                    "id": "ninety",
+                    "label": "ninety"
+                  }
+                ],
+                "kunci": "one-hundred",
+                "petunjuk": "Angka ini sesudah 99.",
+                "alasan": "100 dibaca one hundred. Ninety adalah 90."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Plus dan minus",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Hitungan plus",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Berapa hasilnya?",
+                "kutipan": "Twenty-five plus fifteen is ...",
+                "pilihan": [
+                  {
+                    "id": "thirty",
+                    "label": "thirty"
+                  },
+                  {
+                    "id": "fifty",
+                    "label": "fifty"
+                  },
+                  {
+                    "id": "forty",
+                    "label": "forty"
+                  }
+                ],
+                "kunci": "forty",
+                "petunjuk": "25 + 15. Hitung satuannya dulu.",
+                "alasan": "25 + 15 = 40. Twenty-five plus fifteen is forty."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Berapa hasilnya?",
+                "kutipan": "Seventy-three plus twenty-seven is ...",
+                "pilihan": [
+                  {
+                    "id": "one-hundred",
+                    "label": "one hundred"
+                  },
+                  {
+                    "id": "ninety",
+                    "label": "ninety"
+                  },
+                  {
+                    "id": "eighty",
+                    "label": "eighty"
+                  }
+                ],
+                "kunci": "one-hundred",
+                "petunjuk": "73 + 27. Satuannya 3 + 7 = 10.",
+                "alasan": "73 + 27 = 100. Seventy-three plus twenty-seven is one hundred."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Berapa hasilnya?",
+                "kutipan": "Seventy-five plus fifteen is ...",
+                "pilihan": [
+                  {
+                    "id": "eighty",
+                    "label": "eighty"
+                  },
+                  {
+                    "id": "ninety",
+                    "label": "ninety"
+                  },
+                  {
+                    "id": "seventy",
+                    "label": "seventy"
+                  }
+                ],
+                "kunci": "ninety",
+                "petunjuk": "75 + 15. Satuannya 5 + 5 = 10.",
+                "alasan": "75 + 15 = 90. Seventy-five plus fifteen is ninety."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Hitungan minus",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa hasilnya?",
+                "kutipan": "Seventy-five minus three is ...",
+                "pilihan": [
+                  {
+                    "id": "seventy-eight",
+                    "label": "seventy-eight"
+                  },
+                  {
+                    "id": "sixty-two",
+                    "label": "sixty-two"
+                  },
+                  {
+                    "id": "seventy-two",
+                    "label": "seventy-two"
+                  }
+                ],
+                "kunci": "seventy-two",
+                "petunjuk": "Minus artinya kurang. 75 - 3.",
+                "alasan": "75 - 3 = 72. Seventy-five minus three is seventy-two."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa hasilnya?",
+                "kutipan": "One hundred minus twenty-five is ...",
+                "pilihan": [
+                  {
+                    "id": "seventy-five",
+                    "label": "seventy-five"
+                  },
+                  {
+                    "id": "eighty-five",
+                    "label": "eighty-five"
+                  },
+                  {
+                    "id": "sixty-five",
+                    "label": "sixty-five"
+                  }
+                ],
+                "kunci": "seventy-five",
+                "petunjuk": "100 - 25. Kurangi puluhannya dulu.",
+                "alasan": "100 - 25 = 75. One hundred minus twenty-five is seventy-five."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Berapa hasilnya?",
+                "kutipan": "Thirty-five minus two is ...",
+                "pilihan": [
+                  {
+                    "id": "thirty-seven",
+                    "label": "thirty-seven"
+                  },
+                  {
+                    "id": "thirty-three",
+                    "label": "thirty-three"
+                  },
+                  {
+                    "id": "twenty-three",
+                    "label": "twenty-three"
+                  }
+                ],
+                "kunci": "thirty-three",
+                "petunjuk": "35 - 2. Satuannya 5 - 2.",
+                "alasan": "35 - 2 = 33. Thirty-five minus two is thirty-three."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Tanda dan hasil hitungan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tanda dengan cara membacanya.",
+                "pasangan": [
+                  {
+                    "kiri": "+",
+                    "kanan": "plus"
+                  },
+                  {
+                    "kiri": "-",
+                    "kanan": "minus"
+                  },
+                  {
+                    "kiri": "=",
+                    "kanan": "is"
+                  }
+                ],
+                "petunjuk": "Ingat kartu tanda di Look and Answer.",
+                "alasan": "+ plus, - minus, = is."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hitungan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "40 - 2",
+                    "kanan": "thirty-eight"
+                  },
+                  {
+                    "kiri": "80 + 2",
+                    "kanan": "eighty-two"
+                  },
+                  {
+                    "kiri": "30 + 13",
+                    "kanan": "forty-three"
+                  }
+                ],
+                "petunjuk": "Hitung dulu, lalu cari tulisannya.",
+                "alasan": "40 - 2 = 38, 80 + 2 = 82, 30 + 13 = 43."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan hitungan dengan hasilnya.",
+                "pasangan": [
+                  {
+                    "kiri": "15 + 4",
+                    "kanan": "nineteen"
+                  },
+                  {
+                    "kiri": "100 - 25",
+                    "kanan": "seventy-five"
+                  },
+                  {
+                    "kiri": "25 + 15",
+                    "kanan": "forty"
+                  }
+                ],
+                "petunjuk": "Hitung dulu, lalu cari tulisannya.",
+                "alasan": "15 + 4 = 19, 100 - 25 = 75, 25 + 15 = 40."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Tebak angka dan nomor rumah",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Guess my number",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Angka mana yang mungkin?",
+                "kutipan": "It is between 50 and 60. What is my number?",
+                "pilihan": [
+                  {
+                    "id": "sixty-five",
+                    "label": "sixty-five"
+                  },
+                  {
+                    "id": "forty-five",
+                    "label": "forty-five"
+                  },
+                  {
+                    "id": "fifty-five",
+                    "label": "fifty-five"
+                  }
+                ],
+                "kunci": "fifty-five",
+                "petunjuk": "Between 50 and 60: lebih dari 50, kurang dari 60.",
+                "alasan": "55 ada di antara 50 dan 60. Your number is fifty-five."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Angka mana yang mungkin?",
+                "kutipan": "It is between 70 and 80. What is my number?",
+                "pilihan": [
+                  {
+                    "id": "seventy-three",
+                    "label": "seventy-three"
+                  },
+                  {
+                    "id": "eighty-three",
+                    "label": "eighty-three"
+                  },
+                  {
+                    "id": "sixty-three",
+                    "label": "sixty-three"
+                  }
+                ],
+                "kunci": "seventy-three",
+                "petunjuk": "Cari angka antara 70 dan 80.",
+                "alasan": "73 ada di antara 70 dan 80."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Angka mana yang mungkin?",
+                "kutipan": "It is between 90 and 100. What is my number?",
+                "pilihan": [
+                  {
+                    "id": "nineteen",
+                    "label": "nineteen"
+                  },
+                  {
+                    "id": "ninety-one",
+                    "label": "ninety-one"
+                  },
+                  {
+                    "id": "eighty-one",
+                    "label": "eighty-one"
+                  }
+                ],
+                "kunci": "ninety-one",
+                "petunjuk": "Cari angka antara 90 dan 100.",
+                "alasan": "91 ada di antara 90 dan 100."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Nomor rumah",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Berapa nomor rumahnya?",
+                "kutipan": "What number is Mr. Surya's house?",
+                "gambar": "Deretan rumah berlabel nama dan nomor: Mr. Putra 63, Mr. Surya 67, Mr. Ilham 71, Mr. Rahmat 75, Mr. Adi 66, Mr. Edo 70, Mr. Dede 74, Mr. Hendro 80.",
+                "pilihan": [
+                  {
+                    "id": "seventy-six",
+                    "label": "seventy-six"
+                  },
+                  {
+                    "id": "sixty-three",
+                    "label": "sixty-three"
+                  },
+                  {
+                    "id": "sixty-seven",
+                    "label": "sixty-seven"
+                  }
+                ],
+                "kunci": "sixty-seven",
+                "petunjuk": "Cari rumah biru milik Mr. Surya.",
+                "alasan": "Rumah Mr. Surya bernomor 67, sixty-seven."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Berapa nomor rumahnya?",
+                "kutipan": "What number is Mr. Hendro's house?",
+                "gambar": "Deretan rumah berlabel nama dan nomor: Mr. Putra 63, Mr. Surya 67, Mr. Ilham 71, Mr. Rahmat 75, Mr. Adi 66, Mr. Edo 70, Mr. Dede 74, Mr. Hendro 80.",
+                "pilihan": [
+                  {
+                    "id": "eighty",
+                    "label": "eighty"
+                  },
+                  {
+                    "id": "eighteen",
+                    "label": "eighteen"
+                  },
+                  {
+                    "id": "seventy",
+                    "label": "seventy"
+                  }
+                ],
+                "kunci": "eighty",
+                "petunjuk": "Cari rumah paling ujung milik Mr. Hendro.",
+                "alasan": "Rumah Mr. Hendro bernomor 80, eighty."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Berapa nomor rumahnya?",
+                "kutipan": "What number is Mr. Ilham's house?",
+                "gambar": "Deretan rumah berlabel nama dan nomor: Mr. Putra 63, Mr. Surya 67, Mr. Ilham 71, Mr. Rahmat 75, Mr. Adi 66, Mr. Edo 70, Mr. Dede 74, Mr. Hendro 80.",
+                "pilihan": [
+                  {
+                    "id": "seventeen",
+                    "label": "seventeen"
+                  },
+                  {
+                    "id": "seventy-one",
+                    "label": "seventy-one"
+                  },
+                  {
+                    "id": "sixty-one",
+                    "label": "sixty-one"
+                  }
+                ],
+                "kunci": "seventy-one",
+                "petunjuk": "Cari rumah hijau milik Mr. Ilham.",
+                "alasan": "Rumah Mr. Ilham bernomor 71, seventy-one."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat How many",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "How many",
+                  "English books",
+                  "are",
+                  "there?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan How many.",
+                "alasan": "How many English books are there? Ada berapa buku bahasa Inggris?"
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi jawaban.",
+                "butir": [
+                  "There are",
+                  "sixty-seven",
+                  "English books."
+                ],
+                "petunjuk": "Mulai dari There are.",
+                "alasan": "There are sixty-seven English books. Ada enam puluh tujuh buku bahasa Inggris."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Your number",
+                  "is",
+                  "fifty-five."
+                ],
+                "petunjuk": "Mulai dari Your number.",
+                "alasan": "Your number is fifty-five. Angkamu lima puluh lima."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Puluhan: fifty, sixty, seventy, eighty, ninety, one hundred.",
+    "Sebut puluhan dulu, lalu satuan: 67 = sixty-seven.",
+    "Plus = tambah, minus = kurang, is = sama dengan.",
+    "How many books are there? There are sixty-seven books."
+  ]
+}

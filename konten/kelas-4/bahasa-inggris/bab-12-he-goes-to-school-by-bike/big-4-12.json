@@ -1,0 +1,804 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-4-12",
+    "kelas": 4,
+    "mapel": "big",
+    "nomor": 12,
+    "judul": "He Goes to School by Bike",
+    "konsep": "kalimat kegiatan sehari-hari dengan tujuan, jam, dan kendaraan: ... goes to ... at ... by ... (Father goes to the office at 07.00 by bus), on foot, serta go untuk dua orang atau lebih",
+    "tujuan": [
+      "Siswa mampu mengidentifikasi jenis-jenis kendaraan.",
+      "Siswa mampu membuat kalimat sederhara tentang kendaraan",
+      "Children are able to identify daily activities with vehicles used.",
+      "Children are able to tell how do they go to public places."
+    ],
+    "sumber": "My Next Words Grade 4, Teacher's Book (2021) hlm. 65-71; Student's Book (2021) hlm. 127-133",
+    "catatan": "Unit 12 buku My Next Words Grade 4. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "office",
+      "arti": "Kantor."
+    },
+    {
+      "kata": "paddy field",
+      "arti": "Sawah."
+    },
+    {
+      "kata": "book store",
+      "arti": "Toko buku."
+    },
+    {
+      "kata": "at",
+      "arti": "Pukul (jam)."
+    },
+    {
+      "kata": "by",
+      "arti": "Naik (kendaraan)."
+    },
+    {
+      "kata": "on foot",
+      "arti": "Berjalan kaki."
+    },
+    {
+      "kata": "quarter to seven",
+      "arti": "Pukul 06.45."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "go-untuk-satu",
+      "anggapan": "Father go to the office.",
+      "pelurusan": "Untuk satu orang (he, she, Father) pakai goes: Father goes to the office."
+    },
+    {
+      "id": "goes-untuk-dua",
+      "anggapan": "Joshua and Made goes to Malang.",
+      "pelurusan": "Dua orang atau lebih pakai go: Joshua and Made go to Malang."
+    },
+    {
+      "id": "by-on-foot",
+      "anggapan": "Grandfather goes by foot.",
+      "pelurusan": "Jalan kaki memakai on foot: Grandfather goes to the paddy field on foot."
+    }
+  ],
+  "materi": [
+    {
+      "id": "tempat-tujuan",
+      "judul": "Pergi ke mana?",
+      "penjelasan": [
+        "Setiap pagi keluarga Joshua pergi ke tempat berbeda.",
+        "Father goes to the office. Ayah ke kantor.",
+        "Mother goes to the market. Ibu ke pasar.",
+        "Cici goes to the book store. Cici ke toko buku.",
+        "Grandfather goes to the paddy field. Kakek ke sawah.",
+        "Bertanya: Where does Father go?"
+      ],
+      "contoh": [
+        "school",
+        "office",
+        "market",
+        "book store",
+        "paddy field"
+      ],
+      "ideInteraksi": "Anak menyeret tiap anggota keluarga ke tempat tujuannya. Nama tempat dibacakan.",
+      "gambar": [
+        "Lima tempat: sekolah, kantor, pasar, toko buku, sawah."
+      ]
+    },
+    {
+      "id": "jam-berangkat",
+      "judul": "Pukul berapa?",
+      "penjelasan": [
+        "Untuk jam kita pakai at.",
+        "At 07.00 dibaca at seven o'clock.",
+        "At 06.30 dibaca at half past six.",
+        "Quarter to seven artinya pukul 06.45.",
+        "Bertanya: What time does he go?"
+      ],
+      "contoh": [
+        "at 07.00",
+        "at 06.30",
+        "at quarter to seven"
+      ],
+      "ideInteraksi": "Jarum jam diputar ke waktu berangkat tokoh. Kalimat dengan at dibacakan.",
+      "gambar": [
+        "Jam dinding menunjukkan pukul 07.00 di halte bus."
+      ]
+    },
+    {
+      "id": "pola-go-by-at",
+      "judul": "Go to ... at ... by ...",
+      "penjelasan": [
+        "Kalimat lengkap: siapa, ke mana, pukul berapa, naik apa.",
+        "Father goes to the office at 07.00 by bus.",
+        "Joshua goes to school at 06.30 by bike.",
+        "Mother goes to the market at 06.00 by pedicab.",
+        "Grandfather goes to the paddy field at 06.30 on foot.",
+        "Bertanya: How does he go to school?"
+      ],
+      "contoh": [
+        "Cici goes to the book store at 09.00 by car.",
+        "I go to Bali by plane."
+      ],
+      "ideInteraksi": "Anak menyusun kartu siapa, tempat, jam, dan kendaraan menjadi satu kalimat. Kalimatnya dibacakan.",
+      "gambar": [
+        "Ayah di halte bus, Joshua bersepeda, ibu naik becak, Cici di toko buku, kakek berjalan ke sawah."
+      ]
+    },
+    {
+      "id": "go-goes",
+      "judul": "Go atau goes?",
+      "penjelasan": [
+        "Satu orang memakai goes.",
+        "Joshua goes to school.",
+        "Dua orang atau lebih memakai go.",
+        "Joshua and Made go to Malang.",
+        "I, you, we, they juga memakai go.",
+        "I go to Bali by plane."
+      ],
+      "contoh": [
+        "Mrs. Maria goes to the office.",
+        "Aisyah and her family go to Surabaya."
+      ],
+      "ideInteraksi": "Anak memilih go atau goes untuk kartu satu orang dan kartu banyak orang."
+    }
+  ],
+  "ideGame": "Stasiun keberangkatan: tokoh datang satu per satu. Kak Tata membacakan kalimat, anak memilih tujuan dan kendaraan yang tepat agar tokoh berangkat.",
+  "latihan": {
+    "saran": {
+      "baik": "Ceritakan keberangkatan keluarga tiap pagi: Father goes to work at 07.00 by motorcycle.",
+      "belum-konsisten": "Tanyakan How do you go to school? Bantu anak menjawab dengan kalimat lengkap.",
+      "perlu-didampingi": "Saat bepergian, ajak anak menyebut tujuan, jam, dan kendaraannya."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Tempat dan kendaraan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Ke mana tokoh pergi",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Where does Father go?",
+                "cerita": "Father goes to the office at 07.00 by bus.",
+                "pilihan": [
+                  {
+                    "id": "to-the-office",
+                    "label": "to the office"
+                  },
+                  {
+                    "id": "to-the-market",
+                    "label": "to the market"
+                  },
+                  {
+                    "id": "to-school",
+                    "label": "to school"
+                  }
+                ],
+                "kunci": "to-the-office",
+                "petunjuk": "Baca kalimat di bawah gambar.",
+                "alasan": "Father goes to the office. Ayah pergi ke kantor."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Where does Grandfather go?",
+                "cerita": "Grandfather goes to the paddy field at 06.30 on foot.",
+                "pilihan": [
+                  {
+                    "id": "to-the-book-store",
+                    "label": "to the book store"
+                  },
+                  {
+                    "id": "to-the-paddy-field",
+                    "label": "to the paddy field"
+                  },
+                  {
+                    "id": "to-the-office",
+                    "label": "to the office"
+                  }
+                ],
+                "kunci": "to-the-paddy-field",
+                "petunjuk": "Kakek membawa cangkul.",
+                "alasan": "Grandfather goes to the paddy field. Kakek pergi ke sawah."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Where does Cici go?",
+                "gambar": "Cici turun dari mobil biru di depan Toko Buku.",
+                "pilihan": [
+                  {
+                    "id": "to-the-paddy-field",
+                    "label": "to the paddy field"
+                  },
+                  {
+                    "id": "to-the-market",
+                    "label": "to the market"
+                  },
+                  {
+                    "id": "to-the-book-store",
+                    "label": "to the book store"
+                  }
+                ],
+                "kunci": "to-the-book-store",
+                "petunjuk": "Lihat papan Toko Buku.",
+                "alasan": "Cici goes to the book store. Cici pergi ke toko buku."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Naik apa",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "How does Mother go to the market?",
+                "gambar": "Ibu duduk di becak merah muda menuju pasar.",
+                "pilihan": [
+                  {
+                    "id": "by-pedicab",
+                    "label": "by pedicab"
+                  },
+                  {
+                    "id": "by-bus",
+                    "label": "by bus"
+                  },
+                  {
+                    "id": "on-foot",
+                    "label": "on foot"
+                  }
+                ],
+                "kunci": "by-pedicab",
+                "petunjuk": "Lihat kendaraan beroda tiga.",
+                "alasan": "Mother goes to the market by pedicab. Ibu naik becak."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "How does Father go to the office?",
+                "gambar": "Ayah berdiri di halte, bus merah datang.",
+                "pilihan": [
+                  {
+                    "id": "by-bike",
+                    "label": "by bike"
+                  },
+                  {
+                    "id": "by-bus",
+                    "label": "by bus"
+                  },
+                  {
+                    "id": "by-car",
+                    "label": "by car"
+                  }
+                ],
+                "kunci": "by-bus",
+                "petunjuk": "Ayah menunggu di halte.",
+                "alasan": "Father goes to the office by bus. Ayah naik bus."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "How does Grandfather go to the paddy field?",
+                "gambar": "Kakek berjalan di pematang sawah.",
+                "pilihan": [
+                  {
+                    "id": "by-car",
+                    "label": "by car"
+                  },
+                  {
+                    "id": "by-bike",
+                    "label": "by bike"
+                  },
+                  {
+                    "id": "on-foot",
+                    "label": "on foot"
+                  }
+                ],
+                "kunci": "on-foot",
+                "petunjuk": "Kakek tidak naik kendaraan.",
+                "alasan": "Grandfather goes on foot. Kakek berjalan kaki."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Tempat dan artinya",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tempat dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "office",
+                    "kanan": "kantor"
+                  },
+                  {
+                    "kiri": "market",
+                    "kanan": "pasar"
+                  },
+                  {
+                    "kiri": "paddy field",
+                    "kanan": "sawah"
+                  }
+                ],
+                "petunjuk": "Ingat gambar Look and Say.",
+                "alasan": "Office kantor, market pasar, paddy field sawah."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tempat dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "book store",
+                    "kanan": "toko buku"
+                  },
+                  {
+                    "kiri": "supermarket",
+                    "kanan": "pasar swalayan"
+                  },
+                  {
+                    "kiri": "school",
+                    "kanan": "sekolah"
+                  }
+                ],
+                "petunjuk": "Book artinya buku.",
+                "alasan": "Book store toko buku, supermarket pasar swalayan, school sekolah."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tokoh dengan tujuannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Father",
+                    "kanan": "the office"
+                  },
+                  {
+                    "kiri": "Joshua",
+                    "kanan": "school"
+                  },
+                  {
+                    "kiri": "Grandfather",
+                    "kanan": "the paddy field"
+                  }
+                ],
+                "petunjuk": "Ingat gambar Look and Say.",
+                "alasan": "Ayah ke kantor, Joshua ke sekolah, kakek ke sawah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Look and Match",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Gambar dan kalimat",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Joshua berseragam bersepeda di depan rumah biru.",
+                "pilihan": [
+                  {
+                    "id": "joshua-goes-to-school-by-bike",
+                    "label": "Joshua goes to school by bike."
+                  },
+                  {
+                    "id": "joshua-goes-to-school-by-bus",
+                    "label": "Joshua goes to school by bus."
+                  },
+                  {
+                    "id": "joshua-goes-to-school-by-train",
+                    "label": "Joshua goes to school by train."
+                  }
+                ],
+                "kunci": "joshua-goes-to-school-by-bike",
+                "petunjuk": "Lihat kendaraan Joshua.",
+                "alasan": "Joshua bersepeda ke sekolah."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Joshua dan Made duduk di dalam kereta api.",
+                "pilihan": [
+                  {
+                    "id": "joshua-and-made-go-by-car",
+                    "label": "Joshua and Made go by car."
+                  },
+                  {
+                    "id": "joshua-and-made-go-by-train",
+                    "label": "Joshua and Made go by train."
+                  },
+                  {
+                    "id": "joshua-and-made-go-by-pedicab",
+                    "label": "Joshua and Made go by pedicab."
+                  }
+                ],
+                "kunci": "joshua-and-made-go-by-train",
+                "petunjuk": "Mereka duduk di gerbong panjang.",
+                "alasan": "Joshua dan Made naik kereta api ke Malang."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok?",
+                "gambar": "Aisyah dan keluarga di dalam mobil biru.",
+                "pilihan": [
+                  {
+                    "id": "aisyah-and-her-family-go-by-bus",
+                    "label": "Aisyah and her family go by bus."
+                  },
+                  {
+                    "id": "aisyah-and-her-family-go-on-foot",
+                    "label": "Aisyah and her family go on foot."
+                  },
+                  {
+                    "id": "aisyah-and-her-family-go-by-car",
+                    "label": "Aisyah and her family go by car."
+                  }
+                ],
+                "kunci": "aisyah-and-her-family-go-by-car",
+                "petunjuk": "Lihat mobil biru.",
+                "alasan": "Aisyah dan keluarganya naik mobil ke Surabaya."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Go atau goes",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Mrs. Maria ___ to the office by bus.",
+                "pilihan": [
+                  {
+                    "id": "goes",
+                    "label": "goes"
+                  },
+                  {
+                    "id": "go",
+                    "label": "go"
+                  }
+                ],
+                "kunci": "goes",
+                "petunjuk": "Mrs. Maria satu orang.",
+                "alasan": "Mrs. Maria goes to the office at 07.00 by bus."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "Joshua and Made ___ to Malang by train.",
+                "pilihan": [
+                  {
+                    "id": "goes",
+                    "label": "goes"
+                  },
+                  {
+                    "id": "go",
+                    "label": "go"
+                  }
+                ],
+                "kunci": "go",
+                "petunjuk": "Joshua dan Made dua orang.",
+                "alasan": "Joshua and Made go to Malang at 06.00 by train."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "I ___ to Bali by plane.",
+                "pilihan": [
+                  {
+                    "id": "go",
+                    "label": "go"
+                  },
+                  {
+                    "id": "goes",
+                    "label": "goes"
+                  }
+                ],
+                "kunci": "go",
+                "petunjuk": "Subjeknya I.",
+                "alasan": "I go to Bali by plane."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Tokoh dan kendaraan",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tokoh dengan kendaraannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Mrs. Maria",
+                    "kanan": "by bus"
+                  },
+                  {
+                    "kiri": "My mother",
+                    "kanan": "by pedicab"
+                  },
+                  {
+                    "kiri": "Joshua and Made",
+                    "kanan": "by train"
+                  }
+                ],
+                "petunjuk": "Ingat kalimat Look and Match.",
+                "alasan": "Mrs. Maria naik bus, ibu naik becak, Joshua dan Made naik kereta."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tokoh dengan kendaraannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Father",
+                    "kanan": "by bus"
+                  },
+                  {
+                    "kiri": "Cici",
+                    "kanan": "by car"
+                  },
+                  {
+                    "kiri": "Grandfather",
+                    "kanan": "on foot"
+                  }
+                ],
+                "petunjuk": "Ingat kalimat Look and Say.",
+                "alasan": "Ayah naik bus, Cici naik mobil, kakek berjalan kaki."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan tujuan dengan kendaraannya.",
+                "pasangan": [
+                  {
+                    "kiri": "to Bali",
+                    "kanan": "by plane"
+                  },
+                  {
+                    "kiri": "to Malang",
+                    "kanan": "by train"
+                  },
+                  {
+                    "kiri": "to Surabaya",
+                    "kanan": "by car"
+                  }
+                ],
+                "petunjuk": "Ingat Game dan Look and Match.",
+                "alasan": "Ke Bali naik pesawat, ke Malang naik kereta, ke Surabaya naik mobil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Jam dan kalimat lengkap",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Pukul berapa",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "What time does Joshua go to school?",
+                "cerita": "Joshua goes to school at 06.30 by bike.",
+                "pilihan": [
+                  {
+                    "id": "at-06-30",
+                    "label": "at 06.30"
+                  },
+                  {
+                    "id": "at-07-00",
+                    "label": "at 07.00"
+                  },
+                  {
+                    "id": "at-09-00",
+                    "label": "at 09.00"
+                  }
+                ],
+                "kunci": "at-06-30",
+                "petunjuk": "Baca kalimat Joshua.",
+                "alasan": "Joshua goes to school at 06.30 by bike."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "What time does Father go to the office?",
+                "cerita": "Father goes to the office at 07.00 by bus.",
+                "pilihan": [
+                  {
+                    "id": "at-06-00",
+                    "label": "at 06.00"
+                  },
+                  {
+                    "id": "at-07-00",
+                    "label": "at 07.00"
+                  },
+                  {
+                    "id": "at-06-30",
+                    "label": "at 06.30"
+                  }
+                ],
+                "kunci": "at-07-00",
+                "petunjuk": "Baca kalimat Father.",
+                "alasan": "Father goes to the office at 07.00 by bus."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Quarter to seven itu pukul berapa?",
+                "kutipan": "Father goes to work at quarter to seven.",
+                "pilihan": [
+                  {
+                    "id": "07-15",
+                    "label": "07.15"
+                  },
+                  {
+                    "id": "06-30",
+                    "label": "06.30"
+                  },
+                  {
+                    "id": "06-45",
+                    "label": "06.45"
+                  }
+                ],
+                "kunci": "06-45",
+                "petunjuk": "Seperempat jam sebelum pukul tujuh.",
+                "alasan": "Quarter to seven = pukul 06.45."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menyusun kalimat lengkap",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Father",
+                  "goes to the office",
+                  "at 07.00",
+                  "by bus."
+                ],
+                "petunjuk": "Siapa, ke mana, jam, kendaraan.",
+                "alasan": "Father goes to the office at 07.00 by bus."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Cici",
+                  "goes to the book store",
+                  "at 09.00",
+                  "by car."
+                ],
+                "petunjuk": "Siapa, ke mana, jam, kendaraan.",
+                "alasan": "Cici goes to the book store at 09.00 by car."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "Mother",
+                  "goes to the market",
+                  "at 06.00",
+                  "by pedicab."
+                ],
+                "petunjuk": "Siapa, ke mana, jam, kendaraan.",
+                "alasan": "Mother goes to the market at 06.00 by pedicab."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Look and Write",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok dengan gambar?",
+                "gambar": "Kakek membawa cangkul dan sepeda di jalan sawah.",
+                "pilihan": [
+                  {
+                    "id": "grandfather-goes-to-the-paddy-field-by-bike",
+                    "label": "Grandfather goes to the paddy field by bike."
+                  },
+                  {
+                    "id": "grandfather-goes-to-the-paddy-field-by-car",
+                    "label": "Grandfather goes to the paddy field by car."
+                  },
+                  {
+                    "id": "grandfather-goes-to-the-market-by-bike",
+                    "label": "Grandfather goes to the market by bike."
+                  }
+                ],
+                "kunci": "grandfather-goes-to-the-paddy-field-by-bike",
+                "petunjuk": "Lihat tempat dan kendaraan kakek.",
+                "alasan": "Kakek bersepeda ke sawah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok dengan gambar?",
+                "gambar": "Perempuan berkerudung di depan Supermarket, mobil merah di dekatnya.",
+                "pilihan": [
+                  {
+                    "id": "she-goes-to-the-supermarket-on-foot",
+                    "label": "She goes to the supermarket on foot."
+                  },
+                  {
+                    "id": "she-goes-to-the-supermarket-by-car",
+                    "label": "She goes to the supermarket by car."
+                  },
+                  {
+                    "id": "she-goes-to-the-office-by-car",
+                    "label": "She goes to the office by car."
+                  }
+                ],
+                "kunci": "she-goes-to-the-supermarket-by-car",
+                "petunjuk": "Lihat papan Supermarket dan mobil merah.",
+                "alasan": "Ibu itu naik mobil ke pasar swalayan."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Kalimat mana yang cocok dengan gambar?",
+                "gambar": "Ayah berhelm di samping sepeda motor.",
+                "pilihan": [
+                  {
+                    "id": "father-goes-to-work-by-bus",
+                    "label": "Father goes to work by bus."
+                  },
+                  {
+                    "id": "father-goes-to-work-on-foot",
+                    "label": "Father goes to work on foot."
+                  },
+                  {
+                    "id": "father-goes-to-work-by-motorcycle",
+                    "label": "Father goes to work by motorcycle."
+                  }
+                ],
+                "kunci": "father-goes-to-work-by-motorcycle",
+                "petunjuk": "Lihat kendaraan di samping ayah.",
+                "alasan": "Father goes to work at quarter to seven by motorcycle."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Tempat: school, office, market, book store, paddy field, supermarket.",
+    "Pola: Father goes to the office at 07.00 by bus.",
+    "At untuk jam, by untuk kendaraan, on foot untuk jalan kaki.",
+    "Satu orang goes; dua orang atau lebih go."
+  ]
+}

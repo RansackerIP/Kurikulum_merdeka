@@ -1,0 +1,815 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "big-4-5",
+    "kelas": 4,
+    "mapel": "big",
+    "nomor": 5,
+    "judul": "Where is my pencil?",
+    "konsep": "nama benda di ruang keluarga dan kamar tidur, kalimat There is/There are ... in/on the ..., serta bertanya What are in the living room? dan Where is ...?",
+    "tujuan": [
+      "Peserta didik mampu menyebutkan benda – benda di dalam ruangan dengan baik dan lancar.",
+      "Peserta didik dapat menulis kalimat yang berkaitan dengan benda di ruangan.",
+      "Children are able to say things in each rooms.",
+      "Children are able to produce sentence related to the things in each rooms."
+    ],
+    "sumber": "My Next Words Grade 4, Teacher's Book (2021) hlm. 23-28; Student's Book (2021) hlm. 45-53",
+    "catatan": "Unit 5 buku My Next Words Grade 4. Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi. Subbab = kegiatan di Prosedur Kegiatan Buku Guru (usulan). Narasi Indonesia ditulis penyusun; ungkapan Inggris dari buku. Rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "cupboard",
+      "arti": "Lemari."
+    },
+    {
+      "kata": "wardrobe",
+      "arti": "Lemari pakaian."
+    },
+    {
+      "kata": "pillow",
+      "arti": "Bantal."
+    },
+    {
+      "kata": "bolster",
+      "arti": "Guling."
+    },
+    {
+      "kata": "blanket",
+      "arti": "Selimut."
+    },
+    {
+      "kata": "There is",
+      "arti": "Ada (untuk satu benda)."
+    },
+    {
+      "kata": "There are",
+      "arti": "Ada (untuk banyak benda)."
+    },
+    {
+      "kata": "Where is ...?",
+      "arti": "Di mana ...?"
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "pillow-bolster",
+      "anggapan": "Pillow dan bolster sama.",
+      "pelurusan": "Pillow bantal untuk kepala. Bolster guling yang dipeluk."
+    },
+    {
+      "id": "there-is-banyak",
+      "anggapan": "There is 2 pillows.",
+      "pelurusan": "Satu benda pakai There is. Banyak benda pakai There are: There are 2 pillows."
+    },
+    {
+      "id": "cupboard-wardrobe",
+      "anggapan": "Semua lemari disebut wardrobe.",
+      "pelurusan": "Wardrobe lemari pakaian di kamar. Cupboard lemari di ruang keluarga atau dapur."
+    }
+  ],
+  "materi": [
+    {
+      "id": "benda-ruang-keluarga",
+      "judul": "Benda di ruang keluarga",
+      "penjelasan": [
+        "Lihat ruang keluarga.",
+        "Ada clock, jam dinding.",
+        "Ada picture, lukisan di dinding.",
+        "Ada shelf, rak buku, dan cupboard, lemari.",
+        "Ada television, lamp, dan vase.",
+        "Ada sofa dan table."
+      ],
+      "contoh": [
+        "clock",
+        "television",
+        "vase"
+      ],
+      "ideInteraksi": "Anak mengetuk benda di ruang keluarga. Namanya dibacakan dan tulisan muncul.",
+      "gambar": [
+        "Ruang keluarga: jam dinding, lukisan, rak buku, televisi, lemari, lampu berdiri, sofa, vas bunga di meja."
+      ]
+    },
+    {
+      "id": "benda-kamar-tidur",
+      "judul": "Benda di kamar tidur",
+      "penjelasan": [
+        "Lihat kamar tidur.",
+        "Ada bed, tempat tidur.",
+        "Ada pillow, bantal, dan bolster, guling.",
+        "Ada blanket, selimut.",
+        "Ada wardrobe, lemari pakaian.",
+        "Ada mirror, cermin, dan chair, kursi."
+      ],
+      "contoh": [
+        "bed",
+        "pillow",
+        "wardrobe"
+      ],
+      "ideInteraksi": "Anak merapikan kamar: menyeret bantal, guling, dan selimut ke tempat tidur. Namanya dibacakan.",
+      "gambar": [
+        "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi."
+      ]
+    },
+    {
+      "id": "there-is-are",
+      "judul": "There is dan there are",
+      "penjelasan": [
+        "Untuk satu benda, pakai There is.",
+        "There is a bed in the bedroom.",
+        "Untuk banyak benda, pakai There are.",
+        "There are 2 pillows on the bed.",
+        "There is a mirror on the wall."
+      ],
+      "contoh": [
+        "There is a bed in the bedroom.",
+        "There are 2 pillows on the bed."
+      ],
+      "ideInteraksi": "Anak menambah atau mengurangi bantal di tempat tidur. Kalimat berubah dari There is ke There are.",
+      "gambar": [
+        "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi."
+      ]
+    },
+    {
+      "id": "what-are-in",
+      "judul": "What are in the living room?",
+      "penjelasan": [
+        "Tanya teman: What are in the living room?",
+        "Teman melihat kartunya.",
+        "Teman menjawab: Sofa, table, television, and cupboard.",
+        "Lalu tukar kartu dan tanya lagi."
+      ],
+      "contoh": [
+        "What are in the living room?",
+        "Sofa, table, television, and cupboard."
+      ],
+      "ideInteraksi": "Dua tokoh bermain kartu. Anak memilih semua benda yang ada di kartu ruangan."
+    },
+    {
+      "id": "where-is-pencil",
+      "judul": "Where is my pencil?",
+      "penjelasan": [
+        "Cici mencari pensilnya.",
+        "Where is her pencil?",
+        "Lihat meja. The pencil is on the table.",
+        "Where does Cici sit? On the sofa.",
+        "Made merapikan kamar.",
+        "The shirt and trousers are in the cupboard."
+      ],
+      "contoh": [
+        "Where is her pencil?",
+        "It is on the table.",
+        "The shirt and trousers are in the cupboard."
+      ],
+      "ideInteraksi": "Anak membantu Cici mencari pensil dengan mengetuk benda di ruang keluarga. Kak Tata menyebut letaknya.",
+      "gambar": [
+        "Ruang keluarga: Cici duduk di sofa merah membaca buku; pensil Cici di atas meja; kotak pensil di sofa; tas Cici di lantai di samping meja."
+      ]
+    }
+  ],
+  "ideGame": "Cari barang: Kak Tata menyebut Where is the vase? Anak mengetuk benda di ruangan, lalu memilih kalimat letaknya (on the table, beside the sofa).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak berkeliling rumah dan menyebut nama benda di tiap ruangan dalam bahasa Inggris.",
+      "belum-konsisten": "Main sembunyikan benda, lalu tanya Where is the pencil? Anak menjawab on the table atau under the bed.",
+      "perlu-didampingi": "Tempel label nama benda (clock, mirror, pillow) di rumah dan baca bersama."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Nama benda di ruangan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Nama benda dari gambar",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Benda apa ini?",
+                "gambar": "Jam dinding bulat merah.",
+                "pilihan": [
+                  {
+                    "id": "lamp",
+                    "label": "lamp"
+                  },
+                  {
+                    "id": "vase",
+                    "label": "vase"
+                  },
+                  {
+                    "id": "clock",
+                    "label": "clock"
+                  }
+                ],
+                "kunci": "clock",
+                "petunjuk": "Benda ini menunjukkan waktu.",
+                "alasan": "Benda bulat berjarum adalah jam dinding. Clock."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Benda apa ini?",
+                "gambar": "Guling biru panjang di tempat tidur.",
+                "pilihan": [
+                  {
+                    "id": "bolster",
+                    "label": "bolster"
+                  },
+                  {
+                    "id": "pillow",
+                    "label": "pillow"
+                  },
+                  {
+                    "id": "blanket",
+                    "label": "blanket"
+                  }
+                ],
+                "kunci": "bolster",
+                "petunjuk": "Benda ini panjang dan dipeluk saat tidur.",
+                "alasan": "Benda panjang yang dipeluk adalah guling. Bolster."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Benda apa ini?",
+                "gambar": "Cermin di dinding kamar.",
+                "pilihan": [
+                  {
+                    "id": "picture",
+                    "label": "picture"
+                  },
+                  {
+                    "id": "mirror",
+                    "label": "mirror"
+                  },
+                  {
+                    "id": "television",
+                    "label": "television"
+                  }
+                ],
+                "kunci": "mirror",
+                "petunjuk": "Kita bisa melihat wajah kita di sini.",
+                "alasan": "Kaca untuk bercermin adalah mirror."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Benda dan ruangannya",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan ruangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "sofa",
+                    "kanan": "living room"
+                  },
+                  {
+                    "kiri": "bed",
+                    "kanan": "bedroom"
+                  }
+                ],
+                "petunjuk": "Di mana benda ini biasanya ada?",
+                "alasan": "Sofa di ruang keluarga, bed di kamar tidur."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "pillow",
+                    "kanan": "bantal"
+                  },
+                  {
+                    "kiri": "blanket",
+                    "kanan": "selimut"
+                  },
+                  {
+                    "kiri": "cupboard",
+                    "kanan": "lemari"
+                  }
+                ],
+                "petunjuk": "Ingat gambar Look and Say.",
+                "alasan": "Pillow bantal, blanket selimut, cupboard lemari."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan benda dengan artinya.",
+                "pasangan": [
+                  {
+                    "kiri": "shelf",
+                    "kanan": "rak"
+                  },
+                  {
+                    "kiri": "vase",
+                    "kanan": "vas bunga"
+                  },
+                  {
+                    "kiri": "lamp",
+                    "kanan": "lampu"
+                  }
+                ],
+                "petunjuk": "Vase tempat bunga.",
+                "alasan": "Shelf rak, vase vas bunga, lamp lampu."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Menyusun huruf acak",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun huruf menjadi nama benda.",
+                "butir": [
+                  "T",
+                  "A",
+                  "B",
+                  "L",
+                  "E"
+                ],
+                "petunjuk": "Benda ini tempat menaruh buku.",
+                "alasan": "BTLEA menjadi TABLE, meja."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun huruf menjadi nama benda.",
+                "butir": [
+                  "S",
+                  "O",
+                  "F",
+                  "A"
+                ],
+                "petunjuk": "Benda ini tempat duduk empuk.",
+                "alasan": "FOSA menjadi SOFA."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun huruf menjadi nama benda.",
+                "butir": [
+                  "L",
+                  "A",
+                  "M",
+                  "P"
+                ],
+                "petunjuk": "Benda ini menyala saat gelap.",
+                "alasan": "MLAP menjadi LAMP, lampu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "There is dan there are",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "There is atau there are",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "___ a bed in the bedroom.",
+                "gambar": "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "there-are",
+                    "label": "There are"
+                  },
+                  {
+                    "id": "they-are",
+                    "label": "They are"
+                  },
+                  {
+                    "id": "there-is",
+                    "label": "There is"
+                  }
+                ],
+                "kunci": "there-is",
+                "petunjuk": "Berapa tempat tidurnya?",
+                "alasan": "Hanya satu tempat tidur. There is a bed in the bedroom."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "___ 2 pillows on the bed.",
+                "gambar": "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "there-are",
+                    "label": "There are"
+                  },
+                  {
+                    "id": "there-is",
+                    "label": "There is"
+                  },
+                  {
+                    "id": "it-is",
+                    "label": "It is"
+                  }
+                ],
+                "kunci": "there-are",
+                "petunjuk": "Bantalnya lebih dari satu.",
+                "alasan": "Bantalnya dua. There are 2 pillows on the bed."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Pilih kata yang tepat.",
+                "kutipan": "___ a mirror on the wall.",
+                "gambar": "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "there-are",
+                    "label": "There are"
+                  },
+                  {
+                    "id": "there-is",
+                    "label": "There is"
+                  },
+                  {
+                    "id": "they-are",
+                    "label": "They are"
+                  }
+                ],
+                "kunci": "there-is",
+                "petunjuk": "Berapa cerminnya?",
+                "alasan": "Hanya satu cermin. There is a mirror on the wall."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Benda di kamar tidur",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Kata apa yang tepat?",
+                "kutipan": "There are 2 ___ on the bed.",
+                "gambar": "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "tables",
+                    "label": "tables"
+                  },
+                  {
+                    "id": "mirrors",
+                    "label": "mirrors"
+                  },
+                  {
+                    "id": "pillows",
+                    "label": "pillows"
+                  }
+                ],
+                "kunci": "pillows",
+                "petunjuk": "Lihat benda empuk di kepala tempat tidur.",
+                "alasan": "There are 2 pillows on the bed."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Kata apa yang tepat?",
+                "kutipan": "There is a blanket on the ___.",
+                "gambar": "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "bed",
+                    "label": "bed"
+                  },
+                  {
+                    "id": "wardrobe",
+                    "label": "wardrobe"
+                  },
+                  {
+                    "id": "chair",
+                    "label": "chair"
+                  }
+                ],
+                "kunci": "bed",
+                "petunjuk": "Selimut ada di tempat kita tidur.",
+                "alasan": "There is a blanket on the bed."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Kata apa yang tepat?",
+                "kutipan": "There is a mirror on the ___.",
+                "gambar": "Kamar tidur: satu tempat tidur dengan dua bantal dan dua guling, selimut di atas tempat tidur, cermin di dinding, lemari pakaian, meja belajar dan kursi.",
+                "pilihan": [
+                  {
+                    "id": "bed",
+                    "label": "bed"
+                  },
+                  {
+                    "id": "wall",
+                    "label": "wall"
+                  },
+                  {
+                    "id": "table",
+                    "label": "table"
+                  }
+                ],
+                "kunci": "wall",
+                "petunjuk": "Cermin digantung.",
+                "alasan": "There is a mirror on the wall."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "What are in the room?",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "What are in the living room?",
+                "pilihan": [
+                  {
+                    "id": "bed-pillow-and-blanket",
+                    "label": "Bed, pillow, and blanket."
+                  },
+                  {
+                    "id": "stove-pan-and-plate",
+                    "label": "Stove, pan, and plate."
+                  },
+                  {
+                    "id": "sofa-table-television-and-cupboard",
+                    "label": "Sofa, table, television, and cupboard."
+                  }
+                ],
+                "kunci": "sofa-table-television-and-cupboard",
+                "petunjuk": "Benda apa yang ada di ruang keluarga?",
+                "alasan": "Di ruang keluarga ada sofa, meja, televisi, dan lemari."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Jawaban mana yang cocok?",
+                "kutipan": "What are in the bedroom?",
+                "pilihan": [
+                  {
+                    "id": "bed-pillow-and-blanket",
+                    "label": "Bed, pillow, and blanket."
+                  },
+                  {
+                    "id": "sofa-vase-and-television",
+                    "label": "Sofa, vase, and television."
+                  },
+                  {
+                    "id": "clock-shelf-and-lamp",
+                    "label": "Clock, shelf, and lamp."
+                  }
+                ],
+                "kunci": "bed-pillow-and-blanket",
+                "petunjuk": "Benda apa yang ada di kamar tidur?",
+                "alasan": "Di kamar tidur ada tempat tidur, bantal, dan selimut."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Benda mana yang tidak ada di ruang keluarga?",
+                "pilihan": [
+                  {
+                    "id": "sofa",
+                    "label": "sofa"
+                  },
+                  {
+                    "id": "pillow",
+                    "label": "pillow"
+                  },
+                  {
+                    "id": "television",
+                    "label": "television"
+                  }
+                ],
+                "kunci": "pillow",
+                "petunjuk": "Bantal biasanya ada di tempat tidur.",
+                "alasan": "Pillow ada di kamar tidur. Sofa dan television ada di ruang keluarga."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Where is my pencil?",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Mencari barang Cici",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Di mana pensil Cici?",
+                "kutipan": "Where is her pencil?",
+                "gambar": "Ruang keluarga: Cici duduk di sofa merah membaca buku; pensil Cici di atas meja; kotak pensil di sofa; tas Cici di lantai di samping meja.",
+                "pilihan": [
+                  {
+                    "id": "on-the-chair",
+                    "label": "on the chair"
+                  },
+                  {
+                    "id": "under-the-sofa",
+                    "label": "under the sofa"
+                  },
+                  {
+                    "id": "on-the-table",
+                    "label": "on the table"
+                  }
+                ],
+                "kunci": "on-the-table",
+                "petunjuk": "Lihat meja di depan sofa.",
+                "alasan": "Pensil Cici ada di atas meja. It is on the table."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Di mana Cici duduk?",
+                "kutipan": "Where does Cici sit?",
+                "gambar": "Ruang keluarga: Cici duduk di sofa merah membaca buku; pensil Cici di atas meja; kotak pensil di sofa; tas Cici di lantai di samping meja.",
+                "pilihan": [
+                  {
+                    "id": "on-the-sofa",
+                    "label": "on the sofa"
+                  },
+                  {
+                    "id": "on-the-table",
+                    "label": "on the table"
+                  },
+                  {
+                    "id": "in-the-bedroom",
+                    "label": "in the bedroom"
+                  }
+                ],
+                "kunci": "on-the-sofa",
+                "petunjuk": "Lihat kursi merah besar.",
+                "alasan": "Cici duduk di sofa. She sits on the sofa."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Lihat gambar. Pilih jawabannya.",
+                "kutipan": "Is Cici's pencil on the chair?",
+                "gambar": "Ruang keluarga: Cici duduk di sofa merah membaca buku; pensil Cici di atas meja; kotak pensil di sofa; tas Cici di lantai di samping meja.",
+                "pilihan": [
+                  {
+                    "id": "yes-it-is",
+                    "label": "Yes, it is."
+                  },
+                  {
+                    "id": "no-it-isnt",
+                    "label": "No, it isn't."
+                  },
+                  {
+                    "id": "yes-she-does",
+                    "label": "Yes, she does."
+                  }
+                ],
+                "kunci": "no-it-isnt",
+                "petunjuk": "Apakah ada pensil di kursi?",
+                "alasan": "Pensilnya di meja, bukan di kursi. No, it isn't."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menaruh barang di tempatnya",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Di mana tempat baju dan celana?",
+                "pilihan": [
+                  {
+                    "id": "on-the-bed",
+                    "label": "on the bed"
+                  },
+                  {
+                    "id": "under-the-table",
+                    "label": "under the table"
+                  },
+                  {
+                    "id": "in-the-cupboard",
+                    "label": "in the cupboard"
+                  }
+                ],
+                "kunci": "in-the-cupboard",
+                "petunjuk": "Pakaian disimpan rapi.",
+                "alasan": "The shirt and trousers are in the cupboard. Baju dan celana di dalam lemari."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Di mana tempat bantal?",
+                "pilihan": [
+                  {
+                    "id": "on-the-bed",
+                    "label": "on the bed"
+                  },
+                  {
+                    "id": "in-the-cupboard",
+                    "label": "in the cupboard"
+                  },
+                  {
+                    "id": "under-the-chair",
+                    "label": "under the chair"
+                  }
+                ],
+                "kunci": "on-the-bed",
+                "petunjuk": "Bantal dipakai saat tidur.",
+                "alasan": "The pillow is on the bed. Bantal di atas tempat tidur."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Di mana tempat buku?",
+                "pilihan": [
+                  {
+                    "id": "on-the-bed",
+                    "label": "on the bed"
+                  },
+                  {
+                    "id": "on-the-shelf",
+                    "label": "on the shelf"
+                  },
+                  {
+                    "id": "under-the-bed",
+                    "label": "under the bed"
+                  }
+                ],
+                "kunci": "on-the-shelf",
+                "petunjuk": "Buku disusun di rak.",
+                "alasan": "The books are on the shelf. Buku di rak."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Menyusun kalimat letak benda",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "There is",
+                  "a bed",
+                  "in the",
+                  "bedroom."
+                ],
+                "petunjuk": "Mulai dari There is.",
+                "alasan": "There is a bed in the bedroom. Ada tempat tidur di kamar."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi kalimat.",
+                "butir": [
+                  "The shirt and trousers",
+                  "are",
+                  "in the",
+                  "cupboard."
+                ],
+                "petunjuk": "Mulai dari nama benda.",
+                "alasan": "The shirt and trousers are in the cupboard. Baju dan celana di dalam lemari."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun menjadi pertanyaan.",
+                "butir": [
+                  "What",
+                  "are",
+                  "in the",
+                  "living room?"
+                ],
+                "petunjuk": "Pertanyaan dimulai dengan What.",
+                "alasan": "What are in the living room? Ada apa saja di ruang keluarga?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ruang keluarga: clock, picture, shelf, television, cupboard, lamp, sofa, vase, table.",
+    "Kamar tidur: bed, pillow, bolster, blanket, wardrobe, mirror, chair.",
+    "There is untuk satu benda. There are untuk banyak benda.",
+    "Where is her pencil? It is on the table."
+  ]
+}
