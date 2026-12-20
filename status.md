@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | ipas | 1 | Di Mana Indonesia Berada? | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-01-di-mana-indonesia-berada/` |
 | 5 | ipas | 2 | Majulah Daerahku! | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-02-majulah-daerahku/` |
+| 5 | ipas | 3 | Harmoni dalam Ekosistem | review-guru | 2026-12-20 | `konten/kelas-5/ipas/bab-03-harmoni-dalam-ekosistem/` |

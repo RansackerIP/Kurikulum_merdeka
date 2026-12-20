@@ -14,7 +14,7 @@ Prasyarat dari kelas 3 dan 4 disimpulkan penyusun dari bagian "Konsep dan Ketera
 |----|-----|--------|-----------|--------|
 | 1 | Di Mana Indonesia Berada? | `bab-01-di-mana-indonesia-berada/` | ipas-4-3 | review-guru |
 | 2 | Majulah Daerahku! | `bab-02-majulah-daerahku/` | ipas-3-5, ipas-5-1 | review-guru |
-| 3 | Harmoni dalam Ekosistem | – | – | mentah |
+| 3 | Harmoni dalam Ekosistem | `bab-03-harmoni-dalam-ekosistem/` | – | review-guru |
 | 4 | Air Sumber Kehidupan | – | – | mentah |
 | 5 | Daerahku yang Bersejarah | – | – | mentah |
 | 6 | Perubahan pada Diriku | – | – | mentah |
