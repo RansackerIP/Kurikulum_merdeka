@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | kepercayaan | 1 | Keluarga Harmonis | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-01-keluarga-harmonis/` |
 | 4 | kepercayaan | 2 | Sopan Santun di Sekolah | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-02-sopan-santun-di-sekolah/` |
+| 4 | kepercayaan | 3 | Persahabatan | review-guru | 2026-12-20 | `konten/kelas-4/kepercayaan/bab-03-persahabatan/` |
