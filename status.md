@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | seni-musik | 1 | Eksplorasi Bunyi | review-guru | 2026-12-20 | `konten/kelas-6/seni-musik/bab-01-eksplorasi-bunyi/` |
+| 6 | seni-musik | 2 | Bermain Alat Musik | review-guru | 2026-12-20 | `konten/kelas-6/seni-musik/bab-02-bermain-alat-musik/` |
