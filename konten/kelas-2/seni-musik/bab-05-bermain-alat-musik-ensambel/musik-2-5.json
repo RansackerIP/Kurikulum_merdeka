@@ -1,0 +1,927 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-2-5",
+    "kelas": 2,
+    "mapel": "musik",
+    "nomor": 5,
+    "judul": "Bermain Alat Musik Ensambel",
+    "konsep": "bernyanyi bersama lagu berbirama 2/4, 3/4, dan 4/4, lalu mengiringinya bersama-sama dengan anggota tubuh, benda sekitar, dan alat musik ritmis serta melodis",
+    "tujuan": [
+      "Peserta didik akan merespons aktivitas permainan imitasi bunyi dan bernyanyi bersama.",
+      "Selain itu, peserta didik akan mengidentifikasi penggabungan ragam alat musik ritmis dan melodis serta bunyi yang dihasilkannya.",
+      "Peserta didik juga akan menjalankan praktik bermain alat musik ritmis dan melodis yang memberikan dampak positif bagi dirinya."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas II (Edisi Revisi 2024) hlm. 165-210 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, asesmen formatif Tabel 5.8, tabel permainan). Subbab A-B = Kegiatan 1-2 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, kesalahanUmum, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "ensambel",
+      "arti": "Sekelompok orang bermain musik bersama-sama."
+    },
+    {
+      "kata": "metronom",
+      "arti": "Alat yang berbunyi dengan ketukan teratur."
+    },
+    {
+      "kata": "birama",
+      "arti": "Pengelompokan ketukan dalam lagu, seperti 2/4, 3/4, 4/4."
+    },
+    {
+      "kata": "bertekanan",
+      "arti": "Ketukan yang dipukul lebih keras."
+    },
+    {
+      "kata": "dinamika",
+      "arti": "Keras lembutnya bunyi."
+    },
+    {
+      "kata": "artikulasi",
+      "arti": "Kejelasan kata yang dinyanyikan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "semua-ketukan-sama",
+      "anggapan": "Semua pukulan dalam lagu sama kerasnya.",
+      "pelurusan": "Ketukan pertama dipukul keras, sisanya lembut."
+    },
+    {
+      "id": "ensambel-alat-mahal",
+      "anggapan": "Ensambel hanya bisa dengan alat musik mahal.",
+      "pelurusan": "Tepuk tangan, batu, dan plastik juga bisa ikut ensambel."
+    },
+    {
+      "id": "bernyanyi-berteriak",
+      "anggapan": "Bernyanyi bagus berarti berteriak sekeras mungkin.",
+      "pelurusan": "Bernyanyilah dengan nada tepat, tanpa berteriak."
+    }
+  ],
+  "materi": [
+    {
+      "id": "metronom",
+      "judul": "Metronom dan ketukan teratur",
+      "penjelasan": [
+        "Ini metronom.",
+        "Metronom berbunyi tik, tik, tik dengan teratur.",
+        "Pemain musik memakainya untuk menjaga tempo.",
+        "Gerakkan kepalamu ke kanan dan kiri mengikuti bunyinya.",
+        "Tidak ada metronom? Lihat jarum jam dinding.",
+        "Pukulan bebas tidak teratur. Bunyi metronom teratur."
+      ],
+      "ideInteraksi": "Metronom di layar berayun dan berbunyi. Anak mengetuk tiap ayunan. Lalu anak memilih mana bunyi yang teratur dan mana yang acak.",
+      "gambar": [
+        "Metronom berbandul; jam dinding; anak menggerakkan kepala ke kanan dan kiri."
+      ]
+    },
+    {
+      "id": "birama",
+      "judul": "Lagu dengan birama berbeda",
+      "penjelasan": [
+        "Lagu punya birama.",
+        "Ampar-Ampar Pisang berbirama dua per empat.",
+        "Topi Saya Bundar berbirama tiga per empat.",
+        "Anak Kambing Saya berbirama empat per empat.",
+        "Ampar-Ampar Pisang lagu daerah Kalimantan Selatan.",
+        "Anak Kambing Saya lagu daerah Nusa Tenggara Timur."
+      ],
+      "contoh": [
+        "2/4: Ampar-Ampar Pisang.",
+        "3/4: Topi Saya Bundar.",
+        "4/4: Anak Kambing Saya."
+      ],
+      "ideInteraksi": "Tiga kartu lagu. Saat diketuk, lagu diputar dan lampu ketukan berkedip dalam kelompok dua, tiga, atau empat.",
+      "gambar": [
+        "Tiga kartu lagu dengan angka 2/4, 3/4, 4/4."
+      ]
+    },
+    {
+      "id": "ketukan-bertekanan",
+      "judul": "Pukulan keras dan lembut",
+      "penjelasan": [
+        "Dalam birama, ada ketukan yang dipukul keras.",
+        "Ketukan itu disebut bertekanan.",
+        "Ketukan lainnya dipukul lembut.",
+        "Birama 2/4: satu keras, satu lembut.",
+        "Birama 3/4: satu keras, dua lembut.",
+        "Birama 4/4: satu keras, tiga lembut."
+      ],
+      "contoh": [
+        "Tepuk tangan keras, tepuk paha lembut."
+      ],
+      "ideInteraksi": "Tabel ketukan: X besar untuk tepuk keras, O kecil untuk tepuk lembut. Anak mengetuk X dan O mengikuti penanda yang berjalan.",
+      "gambar": [
+        "Deretan X besar dan O kecil di bawah angka ketukan."
+      ]
+    },
+    {
+      "id": "gerak-topi",
+      "judul": "Gerak lagu Topi Saya Bundar",
+      "penjelasan": [
+        "Ayo bernyanyi sambil bergerak!",
+        "Topi: kedua telunjuk di atas kepala.",
+        "Saya: silangkan kedua lengan di dada.",
+        "Bundar: jari membentuk bundar.",
+        "Kalau tidak dan bukan: silangkan tangan di depan dada.",
+        "Satu kelompok bernyanyi, satu bertepuk, satu bergerak."
+      ],
+      "ideInteraksi": "Tokoh memperagakan gerak tiap kata. Anak menyusun kartu gerak sesuai urutan kata lagu, lalu tokoh bernyanyi dan bergerak.",
+      "gambar": [
+        "Anak memperagakan gerak topi, saya, bundar, dan bukan."
+      ]
+    },
+    {
+      "id": "bernyanyi-benar",
+      "judul": "Bernyanyi dengan benar",
+      "penjelasan": [
+        "Duduklah tegak dan santai.",
+        "Pandangan lurus ke depan.",
+        "Tarik napas lewat hidung.",
+        "Keluarkan lewat mulut seperti ular mendesis.",
+        "Ucapkan A I U E O lambat, lalu cepat.",
+        "Coba juga keras, lalu lembut.",
+        "Bernyanyilah dengan nada tepat, jangan berteriak."
+      ],
+      "contoh": [
+        "Lambat: A sepanjang empat ketukan.",
+        "Cepat: A di setiap ketukan."
+      ],
+      "ideInteraksi": "Tokoh duduk tegak dan menarik napas. Anak mengikuti aba-aba napas di layar, lalu menyanyikan A I U E O mengikuti panjang garis.",
+      "gambar": [
+        "Anak duduk tegak; tanda panah napas masuk lewat hidung dan keluar lewat mulut."
+      ]
+    },
+    {
+      "id": "ensambel",
+      "judul": "Apa itu ensambel?",
+      "penjelasan": [
+        "Ensambel artinya bermain musik bersama-sama.",
+        "Alat musiknya boleh sama atau berbeda.",
+        "Ada kelompok tepuk tangan dan tepuk paha.",
+        "Ada kelompok batu dan plastik.",
+        "Ada kelompok tambur dan marakas.",
+        "Ada kelompok pianika dan angklung.",
+        "Setiap pemain punya tugas sendiri."
+      ],
+      "ideInteraksi": "Anak memilih satu kelompok untuk dimainkan. Kelompok lain dimainkan tokoh. Semua bunyi menyatu menjadi satu lagu.",
+      "gambar": [
+        "Tujuh kelompok anak dengan anggota tubuh, batu, plastik, tambur, marakas, pianika, angklung."
+      ]
+    },
+    {
+      "id": "iringan-ensambel",
+      "judul": "Bermain bersama dengan baik",
+      "penjelasan": [
+        "Lihat tabel iringan bersama teman.",
+        "Tanda X dimainkan keras.",
+        "Pemain pianika menekan tuts C dan E bersamaan.",
+        "Suara nyanyian dan alat musik harus seimbang.",
+        "Dengarkan permainan temanmu.",
+        "Beri kesempatan teman bermain sesuai tugasnya.",
+        "Setelah lancar, boleh berimprovisasi."
+      ],
+      "ideInteraksi": "Tabel iringan berjalan. Anak memainkan satu baris (misalnya batu) sementara baris lain dimainkan otomatis.",
+      "gambar": [
+        "Tabel iringan berwarna; jari menekan tuts C dan E pada pianika."
+      ]
+    }
+  ],
+  "ideGame": "Orkes Kelas: anak memilih alat untuk tiap kelompok (tubuh, benda, tambur, pianika), lalu memimpin dengan tongkat dirigen. Bila semua kelompok bermain sesuai tabel, penonton bertepuk tangan dan lagu diputar utuh.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak menyanyikan lagu dari sekolah sambil mengiringinya dengan benda di rumah. Jadikan sudut rumah panggung gembira.",
+      "belum-konsisten": "Bertepuklah bersama anak: satu tepuk keras, lalu tepuk lembut, mengikuti lagu.",
+      "perlu-didampingi": "Nyanyikan satu lagu pendek bersama anak sambil bertepuk tiap hari. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Metronom dan ketukan",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengenal metronom",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana bunyi metronom?",
+                "pilihan": [
+                  {
+                    "id": "acak",
+                    "label": "Ketukannya acak"
+                  },
+                  {
+                    "id": "teratur",
+                    "label": "Ketukannya teratur"
+                  }
+                ],
+                "kunci": "teratur",
+                "petunjuk": "Dengarkan tik, tik, tik.",
+                "alasan": "Metronom berbunyi dengan ketukan teratur."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Metronom dipakai untuk apa?",
+                "pilihan": [
+                  {
+                    "id": "tempo",
+                    "label": "Menjaga tempo stabil"
+                  },
+                  {
+                    "id": "nada",
+                    "label": "Membuat nada tinggi"
+                  },
+                  {
+                    "id": "lirik",
+                    "label": "Menulis lirik"
+                  }
+                ],
+                "kunci": "tempo",
+                "petunjuk": "Metronom membantu pemain musik.",
+                "alasan": "Metronom dipakai sebagai acuan supaya tempo tetap stabil."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Tidak ada metronom. Apa penggantinya?",
+                "pilihan": [
+                  {
+                    "id": "jam",
+                    "label": "Jam dinding"
+                  },
+                  {
+                    "id": "cermin",
+                    "label": "Cermin"
+                  },
+                  {
+                    "id": "payung",
+                    "label": "Payung"
+                  }
+                ],
+                "kunci": "jam",
+                "petunjuk": "Benda ini juga berdetak teratur.",
+                "alasan": "Jarum jam dinding bisa menggantikan metronom."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Teratur atau tidak teratur",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Guru memukul meja dengan bebas. Ketukannya bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "teratur",
+                    "label": "Teratur"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak teratur"
+                  }
+                ],
+                "kunci": "tidak",
+                "petunjuk": "Pukulannya kadang cepat, kadang lambat.",
+                "alasan": "Pukulan bebas guru tidak teratur, berbeda dengan metronom."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Metronom berbunyi. Kepalamu bergerak bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "bebas",
+                    "label": "Bebas sesukaku"
+                  },
+                  {
+                    "id": "ikut",
+                    "label": "Kanan kiri ikut ketukan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam terus"
+                  }
+                ],
+                "kunci": "ikut",
+                "petunjuk": "Ikuti tik, tik, tik.",
+                "alasan": "Kepala bergerak ke kanan dan kiri mengikuti ketukan metronom."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Birama lagu",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Pasangkan lagu dan biramanya",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan lagu dengan biramanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ampar-Ampar Pisang",
+                    "kanan": "2/4"
+                  },
+                  {
+                    "kiri": "Topi Saya Bundar",
+                    "kanan": "3/4"
+                  },
+                  {
+                    "kiri": "Anak Kambing Saya",
+                    "kanan": "4/4"
+                  }
+                ],
+                "petunjuk": "Ingat tiga kartu lagu.",
+                "alasan": "Ampar-Ampar Pisang 2/4. Topi Saya Bundar 3/4. Anak Kambing Saya 4/4."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan lagu dengan biramanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kalau Kau Suka Hati",
+                    "kanan": "4/4"
+                  },
+                  {
+                    "kiri": "Naik-Naik ke Puncak Gunung",
+                    "kanan": "3/4"
+                  },
+                  {
+                    "kiri": "Ampar-Ampar Pisang",
+                    "kanan": "2/4"
+                  }
+                ],
+                "petunjuk": "Hitung ketukan sambil bernyanyi dalam hati.",
+                "alasan": "Kalau Kau Suka Hati 4/4. Naik-Naik ke Puncak Gunung 3/4. Ampar-Ampar Pisang 2/4."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Pukulan bertekanan",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Birama 2/4. Setelah satu pukulan keras, ada berapa pukulan lembut?",
+                "pilihan": [
+                  {
+                    "id": "satu",
+                    "label": "Satu"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga"
+                  }
+                ],
+                "kunci": "satu",
+                "petunjuk": "Angka atas 2 artinya dua ketukan.",
+                "alasan": "Birama 2/4: satu pukulan keras dan satu pukulan lembut."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Birama 3/4. Setelah satu pukulan keras, ada berapa pukulan lembut?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "Tiga"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Satu",
+                    "kesalahan": "semua-ketukan-sama"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Angka atas 3 artinya tiga ketukan.",
+                "alasan": "Birama 3/4: satu pukulan keras dan dua pukulan lembut."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Birama 4/4. Setelah satu pukulan keras, ada berapa pukulan lembut?",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "Dua"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Satu"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Angka atas 4 artinya empat ketukan.",
+                "alasan": "Birama 4/4: satu pukulan keras dan tiga pukulan lembut."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Asal lagu daerah",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Ampar-Ampar Pisang lagu daerah mana?",
+                "pilihan": [
+                  {
+                    "id": "ntt",
+                    "label": "Nusa Tenggara Timur"
+                  },
+                  {
+                    "id": "kalsel",
+                    "label": "Kalimantan Selatan"
+                  },
+                  {
+                    "id": "papua",
+                    "label": "Papua"
+                  }
+                ],
+                "kunci": "kalsel",
+                "petunjuk": "Ingat kartu lagu Ampar-Ampar Pisang.",
+                "alasan": "Ampar-Ampar Pisang lagu daerah Kalimantan Selatan."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Anak Kambing Saya lagu daerah mana?",
+                "pilihan": [
+                  {
+                    "id": "jabar",
+                    "label": "Jawa Barat"
+                  },
+                  {
+                    "id": "kalsel",
+                    "label": "Kalimantan Selatan"
+                  },
+                  {
+                    "id": "ntt",
+                    "label": "Nusa Tenggara Timur"
+                  }
+                ],
+                "kunci": "ntt",
+                "petunjuk": "Ingat kartu lagu Anak Kambing Saya.",
+                "alasan": "Anak Kambing Saya lagu daerah Nusa Tenggara Timur."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Bernyanyi dengan benar dan bergerak",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Posisi dan napas",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana posisi duduk saat berlatih bernyanyi?",
+                "pilihan": [
+                  {
+                    "id": "bungkuk",
+                    "label": "Duduk membungkuk"
+                  },
+                  {
+                    "id": "tegak",
+                    "label": "Duduk tegak dan santai"
+                  },
+                  {
+                    "id": "baring",
+                    "label": "Berbaring"
+                  }
+                ],
+                "kunci": "tegak",
+                "petunjuk": "Napas perlu ruang di dada.",
+                "alasan": "Duduk tegak dengan badan rileks dan pandangan lurus ke depan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Tarik napas lewat hidung. Lalu keluarkan lewat mana?",
+                "pilihan": [
+                  {
+                    "id": "mulut",
+                    "label": "Mulut, seperti ular mendesis"
+                  },
+                  {
+                    "id": "telinga",
+                    "label": "Telinga"
+                  },
+                  {
+                    "id": "mata",
+                    "label": "Mata"
+                  }
+                ],
+                "kunci": "mulut",
+                "petunjuk": "Ingat bunyi ular: sss.",
+                "alasan": "Napas dikeluarkan lewat mulut seperti ular mendesis."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana bernyanyi yang baik?",
+                "pilihan": [
+                  {
+                    "id": "tepat",
+                    "label": "Nada tepat, tidak berteriak"
+                  },
+                  {
+                    "id": "teriak",
+                    "label": "Berteriak sekeras mungkin",
+                    "kesalahan": "bernyanyi-berteriak"
+                  }
+                ],
+                "kunci": "tepat",
+                "petunjuk": "Dengarkan contoh guru.",
+                "alasan": "Bernyanyi yang baik memakai nada tepat dan tidak berteriak."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Tempo latihan vokal",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Mengucap A sepanjang empat ketukan. Temponya apa?",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  }
+                ],
+                "kunci": "lambat",
+                "petunjuk": "Satu A dibuat sangat panjang.",
+                "alasan": "A sepanjang empat ketukan adalah tempo lambat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengucap A pada setiap ketukan. Temponya apa?",
+                "pilihan": [
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Ada A di setiap ketukan.",
+                "alasan": "A di setiap ketukan adalah tempo cepat."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Mengucap A pada ketukan 1 dan 3. Temponya apa?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  }
+                ],
+                "kunci": "sedang",
+                "petunjuk": "Setiap A panjangnya dua ketukan.",
+                "alasan": "A pada ketukan 1 dan 3 adalah tempo sedang."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Gerak Topi Saya Bundar",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata lagu dengan geraknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Topi",
+                    "kanan": "Telunjuk di atas kepala"
+                  },
+                  {
+                    "kiri": "Saya",
+                    "kanan": "Lengan disilang di dada"
+                  },
+                  {
+                    "kiri": "Bundar",
+                    "kanan": "Jari membentuk bundar"
+                  }
+                ],
+                "petunjuk": "Gerak meniru arti katanya.",
+                "alasan": "Topi: telunjuk di kepala. Saya: lengan disilang di dada. Bundar: jari membentuk bundar."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kata lagu dengan geraknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bundar",
+                    "kanan": "Jari membentuk bundar"
+                  },
+                  {
+                    "kiri": "Bukan",
+                    "kanan": "Tangan disilang di depan dada"
+                  },
+                  {
+                    "kiri": "Topi",
+                    "kanan": "Telunjuk di atas kepala"
+                  }
+                ],
+                "petunjuk": "Gerak meniru arti katanya.",
+                "alasan": "Bundar: jari membentuk bundar. Bukan: tangan disilang. Topi: telunjuk di kepala."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Bermain ensambel",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Arti ensambel",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa itu ensambel?",
+                "pilihan": [
+                  {
+                    "id": "sendiri",
+                    "label": "Bernyanyi sendirian"
+                  },
+                  {
+                    "id": "bersama",
+                    "label": "Bermain musik bersama-sama"
+                  },
+                  {
+                    "id": "menonton",
+                    "label": "Menonton konser"
+                  }
+                ],
+                "kunci": "bersama",
+                "petunjuk": "Ensambel melibatkan banyak pemain.",
+                "alasan": "Ensambel adalah bermain musik bersama-sama."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Kelompok tepuk, batu, tambur, dan pianika bermain bersama. Disebut apa?",
+                "pilihan": [
+                  {
+                    "id": "metronom",
+                    "label": "Metronom"
+                  },
+                  {
+                    "id": "solo",
+                    "label": "Bernyanyi solo"
+                  },
+                  {
+                    "id": "ensambel",
+                    "label": "Ensambel"
+                  }
+                ],
+                "kunci": "ensambel",
+                "petunjuk": "Ada banyak alat musik berbeda.",
+                "alasan": "Bermain bersama dengan alat musik berbeda disebut ensambel."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Bisakah ensambel memakai batu dan plastik?",
+                "pilihan": [
+                  {
+                    "id": "bisa",
+                    "label": "Bisa"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak bisa",
+                    "kesalahan": "ensambel-alat-mahal"
+                  }
+                ],
+                "kunci": "bisa",
+                "petunjuk": "Ingat kelompok benda sekitar.",
+                "alasan": "Bisa. Batu dan plastik dipakai kelompok benda sekitar."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Kelompok alat musik",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tepuk tangan",
+                    "kanan": "Anggota tubuh"
+                  },
+                  {
+                    "kiri": "Batu",
+                    "kanan": "Benda sekitar"
+                  },
+                  {
+                    "kiri": "Tambur",
+                    "kanan": "Alat musik konvensional"
+                  },
+                  {
+                    "kiri": "Pianika",
+                    "kanan": "Alat musik melodis"
+                  }
+                ],
+                "petunjuk": "Ingat tujuh kelompok ensambel.",
+                "alasan": "Tepuk tangan anggota tubuh. Batu benda sekitar. Tambur alat konvensional. Pianika alat melodis."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan alat dengan kelompoknya.",
+                "pasangan": [
+                  {
+                    "kiri": "Angklung",
+                    "kanan": "Alat musik melodis"
+                  },
+                  {
+                    "kiri": "Tepuk paha",
+                    "kanan": "Anggota tubuh"
+                  },
+                  {
+                    "kiri": "Marakas",
+                    "kanan": "Alat musik konvensional"
+                  },
+                  {
+                    "kiri": "Plastik",
+                    "kanan": "Benda sekitar"
+                  }
+                ],
+                "petunjuk": "Ingat tujuh kelompok ensambel.",
+                "alasan": "Angklung alat melodis. Tepuk paha anggota tubuh. Marakas alat konvensional. Plastik benda sekitar."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Bermain bersama dengan baik",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Saat ensambel, suara nyanyi dan alat musik harus bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "seimbang",
+                    "label": "Seimbang"
+                  },
+                  {
+                    "id": "alat",
+                    "label": "Alat musik paling keras"
+                  },
+                  {
+                    "id": "nyanyi",
+                    "label": "Nyanyian paling keras"
+                  }
+                ],
+                "kunci": "seimbang",
+                "petunjuk": "Semua bunyi perlu terdengar.",
+                "alasan": "Intensitas nyanyian dan suara alat musik harus seimbang."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Giliran temanmu bermain. Apa yang kamu lakukan?",
+                "pilihan": [
+                  {
+                    "id": "rebut",
+                    "label": "Merebut alat musiknya"
+                  },
+                  {
+                    "id": "dukung",
+                    "label": "Menunggu dan mendengarkan"
+                  }
+                ],
+                "kunci": "dukung",
+                "petunjuk": "Setiap pemain punya tugas.",
+                "alasan": "Kita saling memberi kesempatan bermain sesuai peran."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Membaca tabel iringan",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Di tabel iringan, tanda X dimainkan bagaimana?",
+                "pilihan": [
+                  {
+                    "id": "keras",
+                    "label": "Dengan keras"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Tidak dimainkan"
+                  },
+                  {
+                    "id": "pelan",
+                    "label": "Sangat pelan"
+                  }
+                ],
+                "kunci": "keras",
+                "petunjuk": "X menandai ketukan bertekanan.",
+                "alasan": "Tanda X dimainkan dengan volume keras."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Pemain pianika melihat huruf C. Tuts apa yang ditekan?",
+                "pilihan": [
+                  {
+                    "id": "g",
+                    "label": "G saja"
+                  },
+                  {
+                    "id": "ce",
+                    "label": "C dan E"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Semua tuts"
+                  }
+                ],
+                "kunci": "ce",
+                "petunjuk": "Ada dua tuts yang ditekan bersama.",
+                "alasan": "Tanda C berarti menekan tuts C dan E."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Metronom berbunyi dengan ketukan teratur.",
+    "Ampar-Ampar Pisang 2/4, Topi Saya Bundar 3/4, Anak Kambing Saya 4/4.",
+    "Ketukan pertama dipukul keras, sisanya lembut.",
+    "Ensambel adalah bermain musik bersama-sama.",
+    "Bernyanyilah dengan duduk tegak, napas teratur, dan tidak berteriak."
+  ]
+}

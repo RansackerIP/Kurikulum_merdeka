@@ -138,3 +138,4 @@ Status:
 | 2 | seni-musik | 2 | Bermain Melalui Musik | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-02-bermain-melalui-musik/` |
 | 2 | seni-musik | 3 | Berkreasi Menggunakan Alat Musik Sederhana | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-03-berkreasi-menggunakan-alat-musik-sederhana/` |
 | 2 | seni-musik | 4 | Menggali Kekuatan Bunyi | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-04-menggali-kekuatan-bunyi/` |
+| 2 | seni-musik | 5 | Bermain Alat Musik Ensambel | review-guru | 2026-12-20 | `konten/kelas-2/seni-musik/bab-05-bermain-alat-musik-ensambel/` |
