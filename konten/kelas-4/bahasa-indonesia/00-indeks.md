@@ -9,3 +9,4 @@ Urutan mengikuti buku (8 bab). Buku kelas 4 tidak memakai subbab A, B, C: isinya
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Sudah Besar | `bin-4-1` | `bab-01-sudah-besar/` | 1-24 / 45-68 | `bin-3-1` | review-guru |
+| 2 | Di Bawah Atap | `bin-4-2` | `bab-02-di-bawah-atap/` | 25-46 / 69-96 | `bin-4-1`, `bin-3-3` | review-guru |

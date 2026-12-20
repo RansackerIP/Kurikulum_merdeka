@@ -10,10 +10,11 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Bahasa Indonesia kelas 4
 
-Alat baru dari Bahasa Indonesia kelas 4. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-kamus-mini`, `alat-kotak-spo`.
+Alat baru dari Bahasa Indonesia kelas 4. Alat yang dipakai ulang dari mapel atau kelas lain (entrinya ada di PR mapel asal): `alat-kamus-mini`, `alat-kartu-dan-tetapi`, `alat-kartu-spok`, `alat-kotak-spo`, `alat-tabel-tugas`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-kartu-kamus` | Kamus Kartu | Bahasa Indonesia kelas 4 | Kartu digital seukuran 10 × 10 cm berisi kata baru, nama pemilik, tanggal, kelas kata (n, v, a, dll.), arti dengan kata-kata anak, dan gambar kecil. Kartu tersimpan di kotak kamus pribadi yang tersusun menurut abjad; bisa dibalik untuk berlatih. Proyek sepanjang kelas 4. | bin-4-1 dst. | BS hlm. 18-19; BG hlm. 26-27, 57-58 |
 | `alat-templat-surat` | Templat surat pribadi | Bahasa Indonesia kelas 4 | Lima bagian surat (tempat dan tanggal, salam pembuka, isi, salam penutup, nama pengirim) yang bisa diseret ke tempatnya; isi surat bisa diketik atau direkam. Pilihan tampilan tulisan tegak bersambung. | bin-4-1 | BS hlm. 16-17; BG hlm. 57 |
 | `alat-jurnal-membaca` | Jurnal Membaca | Bahasa Indonesia kelas 4 | Formulir catatan bacaan: judul, nama koran/majalah/laman, penulis, ilustrator, isi singkat, kalimat yang paling disukai, dan alasannya. Bacaan yang sudah dicatat tampil sebagai rak buku pribadi. | bin-4-1 dst. | BS hlm. 20; BG hlm. 59 |
+| `alat-kartu-imbuhan-me` | Kartu awalan me- | Bahasa Indonesia kelas 4 | Kartu awalan (me-, men-, mem-, meng-, menge-, meny-) diseret ke kartu kata dasar. Bentuk awalan menyesuaikan huruf awal; huruf k, p, t, s memudar lalu hilang (luluh), dan Kak Tata membaca kata barunya. Bisa dipakai untuk awalan lain di bab berikutnya. | bin-4-2 dst. | BS hlm. 33-34; BG hlm. 78 |

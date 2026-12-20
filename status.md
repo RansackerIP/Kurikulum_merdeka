@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 4 | bahasa-indonesia | 1 | Sudah Besar | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-01-sudah-besar/ |
+| 4 | bahasa-indonesia | 2 | Di Bawah Atap | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-02-di-bawah-atap/ |
