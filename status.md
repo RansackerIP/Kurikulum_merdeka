@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | bahasa-indonesia | 1 | Aku yang Unik | review-guru | 2026-12-20 | konten/kelas-5/bahasa-indonesia/bab-01-aku-yang-unik/ |
+| 5 | bahasa-indonesia | 2 | Buku Jendela Dunia | review-guru | 2026-12-20 | konten/kelas-5/bahasa-indonesia/bab-02-buku-jendela-dunia/ |
