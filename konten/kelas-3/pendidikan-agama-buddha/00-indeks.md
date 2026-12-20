@@ -15,3 +15,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 | 3 | Menghargai Identitas Masyarakat di Lingkungan Terdekat | `buddha-3-3` | `bab-03-menghargai-identitas-masyarakat/` | 65-80 / 74-89 | `buddha-2-2` | review-guru |
 | 4 | Mencintai Keberagaman Budaya | `buddha-3-4` | `bab-04-mencintai-keberagaman-budaya/` | 81-102 / 91-109 | `buddha-3-3` | review-guru |
 | 5 | Menghargai Sesama dan Lingkungan | `buddha-3-5` | `bab-05-menghargai-sesama-dan-lingkungan/` | 103-118 / 110-125 | `buddha-2-9` | review-guru |
+| 6 | Doa Sehari-hari | `buddha-3-6` | `bab-06-doa-sehari-hari/` | 119-142 / 127-153 | `buddha-2-5` | review-guru |
