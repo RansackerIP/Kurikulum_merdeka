@@ -11,7 +11,7 @@ Offset halaman PDF: Buku Guru = halaman cetak + 14, Buku Siswa = halaman cetak +
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Ayo Belajar Al-Qur'an | `islam-2-1` | `bab-01-ayo-belajar-al-quran/` | 1-32 / 15-46 | `islam-1-1` `islam-1-6` | review-guru |
-| 2 | Mari Mengenal Allah Swt. | `islam-2-2` | – | 33-60 / 47-74 | `islam-1-2` | mentah |
+| 2 | Mari Mengenal Allah Swt. | `islam-2-2` | `bab-02-mari-mengenal-allah/` | 33-60 / 47-74 | `islam-1-2` | review-guru |
 | 3 | Ayo Berperilaku Terpuji | `islam-2-3` | – | 61-84 / 75-106 | `islam-1-7` | mentah |
 | 4 | Alhamdulillah, Aku Bisa Salat | `islam-2-4` | – | 85-120 / 107-132 | `islam-1-4` `islam-1-9` | mentah |
 | 5 | Asyiknya Belajar Kisah Nabi Nuh a.s. | `islam-2-5` | – | 121-142 / 133-160 | `islam-1-5` | mentah |
