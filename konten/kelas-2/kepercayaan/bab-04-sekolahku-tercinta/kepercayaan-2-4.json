@@ -184,16 +184,16 @@
                 "tanya": "Uli ingin pulang. Apa yang seharusnya Uli lakukan?",
                 "pilihan": [
                   {
+                    "id": "suruh",
+                    "label": "Menyuruh Sekar"
+                  },
+                  {
                     "id": "pulang",
                     "label": "Langsung pulang"
                   },
                   {
                     "id": "piket",
                     "label": "Ikut piket bersama"
-                  },
-                  {
-                    "id": "suruh",
-                    "label": "Menyuruh Sekar"
                   }
                 ],
                 "kunci": "piket",
@@ -206,16 +206,16 @@
                 "tanya": "Piket cepat selesai karena ...",
                 "pilihan": [
                   {
-                    "id": "sendiri",
-                    "label": "Dikerjakan sendiri"
-                  },
-                  {
                     "id": "bersama",
                     "label": "Dikerjakan bersama"
                   },
                   {
                     "id": "tunda",
                     "label": "Ditunda besok"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Dikerjakan sendiri"
                   }
                 ],
                 "kunci": "bersama",
@@ -234,16 +234,16 @@
                 "tanya": "Memperhatikan guru saat pelajaran adalah sikap ...",
                 "pilihan": [
                   {
-                    "id": "syukur",
-                    "label": "Bersyukur"
-                  },
-                  {
                     "id": "tj",
                     "label": "Bertanggung jawab"
                   },
                   {
                     "id": "maaf",
                     "label": "Pemaaf"
+                  },
+                  {
+                    "id": "syukur",
+                    "label": "Bersyukur"
                   }
                 ],
                 "kunci": "tj",
@@ -256,16 +256,16 @@
                 "tanya": "Mana sikap bertanggung jawab?",
                 "pilihan": [
                   {
-                    "id": "tugas",
-                    "label": "Tidak mengerjakan tugas"
-                  },
-                  {
                     "id": "telat",
                     "label": "Masuk kelas terlambat"
                   },
                   {
                     "id": "jadwal",
                     "label": "Piket sesuai jadwal"
+                  },
+                  {
+                    "id": "tugas",
+                    "label": "Tidak mengerjakan tugas"
                   }
                 ],
                 "kunci": "jadwal",
@@ -284,16 +284,16 @@
                 "tanya": "Siswa yang rajin selalu ... sebelum pelajaran.",
                 "pilihan": [
                   {
+                    "id": "jajan",
+                    "label": "Jajan"
+                  },
+                  {
                     "id": "doa",
                     "label": "Berdoa"
                   },
                   {
                     "id": "tidur",
                     "label": "Tidur"
-                  },
-                  {
-                    "id": "jajan",
-                    "label": "Jajan"
                   }
                 ],
                 "kunci": "doa",
@@ -306,11 +306,6 @@
                 "tanya": "Mana anak yang bertanggung jawab di kelas?",
                 "pilihan": [
                   {
-                    "id": "perhati",
-                    "label": "Memperhatikan guru",
-                    "gambar": "Anak memperhatikan guru menjelaskan"
-                  },
-                  {
                     "id": "ngobrol",
                     "label": "Mengobrol saat belajar",
                     "gambar": "Dua anak mengobrol saat guru menjelaskan"
@@ -319,6 +314,11 @@
                     "id": "coret",
                     "label": "Mencoret meja",
                     "gambar": "Anak mencoret-coret meja"
+                  },
+                  {
+                    "id": "perhati",
+                    "label": "Memperhatikan guru",
+                    "gambar": "Anak memperhatikan guru menjelaskan"
                   }
                 ],
                 "kunci": "perhati",
@@ -343,16 +343,16 @@
                 "tanya": "Kepada teman berbeda keyakinan, kita sebaiknya ...",
                 "pilihan": [
                   {
-                    "id": "ejek",
-                    "label": "Mengejek"
-                  },
-                  {
                     "id": "hormat",
                     "label": "Menghormati"
                   },
                   {
                     "id": "jauh",
                     "label": "Menjauhi"
+                  },
+                  {
+                    "id": "ejek",
+                    "label": "Mengejek"
                   }
                 ],
                 "kunci": "hormat",
@@ -427,16 +427,16 @@
                 "tanya": "Menghormati teman berbeda keyakinan adalah sikap ...",
                 "pilihan": [
                   {
-                    "id": "toleransi",
-                    "label": "Toleransi"
-                  },
-                  {
                     "id": "malas",
                     "label": "Malas"
                   },
                   {
                     "id": "marah",
                     "label": "Pemarah"
+                  },
+                  {
+                    "id": "toleransi",
+                    "label": "Toleransi"
                   }
                 ],
                 "kunci": "toleransi",
@@ -449,16 +449,16 @@
                 "tanya": "Saling menghargai teman dapat menjalin ...",
                 "pilihan": [
                   {
+                    "id": "rukun",
+                    "label": "Kerukunan"
+                  },
+                  {
                     "id": "indah",
                     "label": "Keindahan"
                   },
                   {
                     "id": "rapi",
                     "label": "Kerapian"
-                  },
-                  {
-                    "id": "rukun",
-                    "label": "Kerukunan"
                   }
                 ],
                 "kunci": "rukun",
@@ -483,16 +483,16 @@
                 "tanya": "Para pahlawan disiplin dan kerja keras untuk ...",
                 "pilihan": [
                   {
+                    "id": "hadiah",
+                    "label": "Mendapat hadiah"
+                  },
+                  {
                     "id": "indonesia",
                     "label": "Negara Indonesia"
                   },
                   {
                     "id": "diri",
                     "label": "Diri sendiri"
-                  },
-                  {
-                    "id": "hadiah",
-                    "label": "Mendapat hadiah"
                   }
                 ],
                 "kunci": "indonesia",
@@ -505,16 +505,16 @@
                 "tanya": "Saat bendera dikibarkan, kami ...",
                 "pilihan": [
                   {
-                    "id": "hormat",
-                    "label": "Memberi hormat"
-                  },
-                  {
                     "id": "duduk",
                     "label": "Duduk santai"
                   },
                   {
                     "id": "ngobrol",
                     "label": "Mengobrol"
+                  },
+                  {
+                    "id": "hormat",
+                    "label": "Memberi hormat"
                   }
                 ],
                 "kunci": "hormat",
@@ -605,6 +605,11 @@
                 "tanya": "Mana sikap disiplin?",
                 "pilihan": [
                   {
+                    "id": "seragam",
+                    "label": "Seragam tidak rapi",
+                    "gambar": "Anak berseragam tidak rapi"
+                  },
+                  {
                     "id": "tepat",
                     "label": "Berangkat tepat waktu",
                     "gambar": "Anak tiba di gerbang sekolah pagi hari"
@@ -613,11 +618,6 @@
                     "id": "telat",
                     "label": "Datang terlambat",
                     "gambar": "Anak berlari, gerbang sudah ditutup"
-                  },
-                  {
-                    "id": "seragam",
-                    "label": "Seragam tidak rapi",
-                    "gambar": "Anak berseragam tidak rapi"
                   }
                 ],
                 "kunci": "tepat",

@@ -189,16 +189,16 @@
                 "tanya": "Saat masuk rumah, Wijil mengucapkan ...",
                 "pilihan": [
                   {
+                    "id": "maaf",
+                    "label": "Maaf"
+                  },
+                  {
                     "id": "pamit",
                     "label": "Berpamitan"
                   },
                   {
                     "id": "rahayu",
                     "label": "Salam Rahayu"
-                  },
-                  {
-                    "id": "maaf",
-                    "label": "Maaf"
                   }
                 ],
                 "kunci": "rahayu",
@@ -211,16 +211,16 @@
                 "tanya": "Sebelum keluar rumah, Wijil ...",
                 "pilihan": [
                   {
+                    "id": "pamit",
+                    "label": "Berpamitan"
+                  },
+                  {
                     "id": "diam",
                     "label": "Pergi diam-diam"
                   },
                   {
                     "id": "lari",
                     "label": "Berlari keluar"
-                  },
-                  {
-                    "id": "pamit",
-                    "label": "Berpamitan"
                   }
                 ],
                 "kunci": "pamit",
@@ -289,6 +289,11 @@
                 "tanya": "Mana sikap santun di sekolah?",
                 "pilihan": [
                   {
+                    "id": "tetangga",
+                    "label": "Menyapa tetangga di jalan",
+                    "gambar": "Anak menyapa tetangga di jalan kampung"
+                  },
+                  {
                     "id": "guru",
                     "label": "Memberi salam kepada guru",
                     "gambar": "Anak menyapa guru di depan kelas"
@@ -297,11 +302,6 @@
                     "id": "pamit",
                     "label": "Pamit kepada orang tua",
                     "gambar": "Anak pamit kepada ibu di pintu rumah"
-                  },
-                  {
-                    "id": "tetangga",
-                    "label": "Menyapa tetangga di jalan",
-                    "gambar": "Anak menyapa tetangga di jalan kampung"
                   }
                 ],
                 "kunci": "guru",
@@ -314,6 +314,11 @@
                 "tanya": "Mana sikap santun di masyarakat?",
                 "pilihan": [
                   {
+                    "id": "teman",
+                    "label": "Menyapa teman di kelas",
+                    "gambar": "Anak menyapa teman di kelas"
+                  },
+                  {
                     "id": "ayah",
                     "label": "Salam kepada ayah dan ibu",
                     "gambar": "Anak memberi salam kepada ayah dan ibu"
@@ -322,11 +327,6 @@
                     "id": "tetangga",
                     "label": "Menyapa tetangga di jalan",
                     "gambar": "Anak menyapa tetangga di jalan kampung"
-                  },
-                  {
-                    "id": "teman",
-                    "label": "Menyapa teman di kelas",
-                    "gambar": "Anak menyapa teman di kelas"
                   }
                 ],
                 "kunci": "tetangga",
@@ -401,16 +401,16 @@
                 "tanya": "Ibu memaafkan Sekar karena Sekar ...",
                 "pilihan": [
                   {
+                    "id": "lari",
+                    "label": "Lari ke luar"
+                  },
+                  {
                     "id": "akui",
                     "label": "Mengakui kesalahan"
                   },
                   {
                     "id": "nangis",
                     "label": "Menangis keras"
-                  },
-                  {
-                    "id": "lari",
-                    "label": "Lari ke luar"
                   }
                 ],
                 "kunci": "akui",
@@ -423,16 +423,16 @@
                 "tanya": "Sekar melaksanakan tanggung jawab di ...",
                 "pilihan": [
                   {
+                    "id": "pasar",
+                    "label": "Pasar"
+                  },
+                  {
                     "id": "sekolah",
                     "label": "Sekolah"
                   },
                   {
                     "id": "rumah",
                     "label": "Rumah"
-                  },
-                  {
-                    "id": "pasar",
-                    "label": "Pasar"
                   }
                 ],
                 "kunci": "rumah",
@@ -541,16 +541,16 @@
                 "tanya": "Kalau saling membantu, pekerjaan jadi ...",
                 "pilihan": [
                   {
+                    "id": "lama",
+                    "label": "Lama sekali"
+                  },
+                  {
                     "id": "berat",
                     "label": "Berat"
                   },
                   {
                     "id": "ringan",
                     "label": "Ringan"
-                  },
-                  {
-                    "id": "lama",
-                    "label": "Lama sekali"
                   }
                 ],
                 "kunci": "ringan",
@@ -591,16 +591,16 @@
                 "tanya": "Keluarga yang hidup rukun merasa ...",
                 "pilihan": [
                   {
-                    "id": "cemas",
-                    "label": "Cemas"
-                  },
-                  {
                     "id": "bahagia",
                     "label": "Bahagia"
                   },
                   {
                     "id": "khawatir",
                     "label": "Khawatir"
+                  },
+                  {
+                    "id": "cemas",
+                    "label": "Cemas"
                   }
                 ],
                 "kunci": "bahagia",
@@ -613,6 +613,11 @@
                 "tanya": "Mana contoh saling membantu?",
                 "pilihan": [
                   {
+                    "id": "tv",
+                    "label": "Menonton televisi",
+                    "gambar": "Anak menonton televisi"
+                  },
+                  {
                     "id": "sapu",
                     "label": "Membantu ibu menyapu",
                     "gambar": "Anak membantu ibu menyapu lantai"
@@ -621,11 +626,6 @@
                     "id": "main",
                     "label": "Bermain saat ibu sibuk",
                     "gambar": "Anak bermain saat ibu menyapu sendirian"
-                  },
-                  {
-                    "id": "tv",
-                    "label": "Menonton televisi",
-                    "gambar": "Anak menonton televisi"
                   }
                 ],
                 "kunci": "sapu",
