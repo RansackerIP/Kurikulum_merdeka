@@ -137,3 +137,4 @@ Status:
 | 3 | pendidikan-agama-hindu | 1 | Kitab Purana | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-hindu/bab-01-kitab-purana/ |
 | 3 | pendidikan-agama-hindu | 2 | Tri Murti | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-hindu/bab-02-tri-murti/ |
 | 3 | pendidikan-agama-hindu | 3 | Tri Parartha | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-hindu/bab-03-tri-parartha/ |
+| 3 | pendidikan-agama-hindu | 4 | Hari Suci Agama Hindu | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-hindu/bab-04-hari-suci-agama-hindu/ |
