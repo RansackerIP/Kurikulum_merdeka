@@ -13,6 +13,6 @@ Urutan mengikuti buku. Subbab tiap bab = baris kegiatan di tabel Materi Pembelaj
 | 3 | Awas Kuman! | `bin-1-3` | `bab-03-awas-kuman/` | 55-82 / 95-122 | `bin-1-2` | review-guru |
 | 4 | Aku Bisa! | `bin-1-4` | `bab-04-aku-bisa/` | 83-108 / 123-146 | `bin-1-3` | review-guru |
 | 5 | Teman Baru | `bin-1-5` | `bab-05-teman-baru/` | 109-136 / 147-168 | `bin-1-4` | review-guru |
-| 6 | Temanku Berbeda | `bin-1-6` | – | 139-164 / 169-192 | `bin-1-5` | mentah |
+| 6 | Temanku Berbeda | `bin-1-6` | `bab-06-temanku-berbeda/` | 139-164 / 169-192 | `bin-1-5` | review-guru |
 | 7 | Aku Ingin | `bin-1-7` | – | 165-194 / 193-218 | `bin-1-6` | mentah |
 | 8 | Di Sekitar Rumah | `bin-1-8` | – | 195-221 / 219- | `bin-1-7` | mentah |
