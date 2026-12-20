@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | seni-rupa | 1 | Eksplorasi Media Berkarya Seni Rupa | review-guru | 2026-12-20 | `konten/kelas-1/seni-rupa/bab-01-eksplorasi-media-berkarya-seni-rupa/` |
+| 1 | seni-rupa | 2 | Menceritakan Hasil Pengamatan | review-guru | 2026-12-20 | `konten/kelas-1/seni-rupa/bab-02-menceritakan-hasil-pengamatan/` |

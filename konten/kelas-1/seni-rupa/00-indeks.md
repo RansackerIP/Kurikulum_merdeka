@@ -9,6 +9,6 @@ Urutan mengikuti buku (contoh ATP hlm. 30: TP 1-4 untuk kelas 1, satu TP per bab
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Eksplorasi Media Berkarya Seni Rupa | `rupa-1-1` | `bab-01-eksplorasi-media-berkarya-seni-rupa/` | 39-76 | Berpikir dan Bekerja Artistik | – | review-guru |
-| 2 | Menceritakan Hasil Pengamatan | `rupa-1-2` | – | 77-100 | Mengalami | – | mentah |
+| 2 | Menceritakan Hasil Pengamatan | `rupa-1-2` | `bab-02-menceritakan-hasil-pengamatan/` | 77-100 | Mengalami | – | review-guru |
 | 3 | Menyimpulkan Karakteristik Alat dan Bahan | `rupa-1-3` | – | 101-124 | Berpikir dan Bekerja Artistik | `rupa-1-1`, `rupa-1-2` | mentah |
 | 4 | Menyimpulkan Hasil Temuan Tiga Unsur Rupa di Sekitar | `rupa-1-4` | – | 125-143 | Berpikir dan Bekerja Artistik | `rupa-1-1`, `rupa-1-2` | mentah |
