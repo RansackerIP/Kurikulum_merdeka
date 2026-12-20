@@ -11,7 +11,8 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | What are you doing? | `big-4-1` | `bab-01-what-are-you-doing/` | 1-13 / 1-5 | `big-3-8` | review-guru |
+| 2 | There are 67 English books | `big-4-2` | `bab-02-there-are-67-english-books/` | 14-20 / 6-10 | `big-3-10` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata dan pola kalimat yang dipakai ulang antarunit dan dari Bahasa Inggris kelas 3 (buku tidak menuliskan prasyarat); mohon dicek guru.
 
-Unit 2-12 belum diolah.
+Unit 3-12 belum diolah.
