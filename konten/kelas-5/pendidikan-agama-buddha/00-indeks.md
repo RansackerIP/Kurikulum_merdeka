@@ -15,4 +15,4 @@ Offset halaman PDF: Buku Guru = halaman cetak + 8; Buku Siswa = halaman cetak + 
 | 3 | Meneladan Bodhisattva dan Buddha | `buddha-5-3` | `bab-03-meneladan-bodhisattva-dan-buddha/` | 12-18 | 75-116 / 93-130 | `buddha-3-2`, `buddha-4-1` | review-guru |
 | 4 | Aku Memuja | `buddha-5-4` | `bab-04-aku-memuja/` | 19-24 | 117-158 / 131-164 | `buddha-4-5`, `buddha-5-2` | review-guru |
 | 5 | Keragaman dalam Masyarakat | `buddha-5-5` | `bab-05-keragaman-dalam-masyarakat/` | 25-29 | 159-186 / 165-188 | `buddha-4-3`, `buddha-5-1` | review-guru |
-| 6 | Lestari Alamku | `buddha-5-6` | `bab-06-lestari-alamku/` | 30-34 | 187-212 / 189-218 | – | mentah |
+| 6 | Lestari Alamku | `buddha-5-6` | `bab-06-lestari-alamku/` | 30-34 | 187-212 / 189-218 | `buddha-4-8`, `buddha-5-5` | review-guru |
