@@ -137,3 +137,4 @@ Status:
 | 2 | pendidikan-agama-islam | 1 | Ayo Belajar Al-Qur'an | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-01-ayo-belajar-al-quran/ |
 | 2 | pendidikan-agama-islam | 2 | Mari Mengenal Allah Swt. | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-02-mari-mengenal-allah/ |
 | 2 | pendidikan-agama-islam | 3 | Ayo Berperilaku Terpuji | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-03-ayo-berperilaku-terpuji/ |
+| 2 | pendidikan-agama-islam | 4 | Alhamdulillah, Aku Bisa Salat | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-04-aku-bisa-salat/ |
