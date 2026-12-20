@@ -137,3 +137,4 @@ Status:
 | 1 | pendidikan-agama-kristen | 1 | Aku Istimewa | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-01-aku-istimewa/ |
 | 1 | pendidikan-agama-kristen | 2 | Bersyukur untuk Mataku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-02-bersyukur-untuk-mataku/ |
 | 1 | pendidikan-agama-kristen | 3 | Mulutku Memuji Tuhan | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-03-mulutku-memuji-tuhan/ |
+| 1 | pendidikan-agama-kristen | 4 | Telingaku Mendengar Nasihat | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-kristen/bab-04-telingaku-mendengar-nasihat/ |
