@@ -12,7 +12,7 @@ Halaman = nomor cetak. PDF Buku Guru = cetak + 16; PDF Buku Siswa = cetak + 12.
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Tokoh-Tokoh Dharma dalam Mahabharata | `hindu-2-1` | `bab-01-tokoh-tokoh-dharma-dalam-mahabharata/` | Sumber Ajaran | 1-42 / 51-80 | `hindu-1-1` | review-guru |
 | 2 | Hyang Widhi Wasa sebagai Sumber Hidup | `hindu-2-2` | `bab-02-hyang-widhi-wasa-sebagai-sumber-hidup/` | Keimanan | 43-66 / 81-114 | `hindu-1-2` | review-guru |
-| 3 | Orang Suci Agama Hindu | `hindu-2-3` | `bab-03-orang-suci-agama-hindu/` | Akhlak Mulia | 67-94 / 115-146 | – | mentah |
+| 3 | Orang Suci Agama Hindu | `hindu-2-3` | `bab-03-orang-suci-agama-hindu/` | Akhlak Mulia | 67-94 / 115-146 | – | review-guru |
 | 4 | Sarana Persembahyangan | `hindu-2-4` | `bab-04-sarana-persembahyangan/` | Ibadah | 95-121 / 147-178 | `hindu-1-4` | mentah |
 
 Prasyarat ke bab kelas 1 disimpulkan penyusun (buku tidak menuliskannya); lihat `rujukan.json` tiap bab.
