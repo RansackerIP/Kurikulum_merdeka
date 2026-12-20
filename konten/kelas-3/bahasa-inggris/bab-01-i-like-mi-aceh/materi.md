@@ -18,8 +18,8 @@ Status: review-guru
 
 ## Tujuan Pembelajaran (persis sesuai buku)
 
-1. Peserta didik mampu menyebutkan jenis makanan dan minuman dalam bahasa Inggris dengan lancar dan benar. (Tujuan Pembelajaran Unit 1, Teacher's Book hlm. 1)
-2. Peserta didik mampu berbicara tentang makanan dan minuman menggunakan like dan dislike. (Tujuan Pembelajaran Unit 1, Teacher's Book hlm. 1)
+1. Peserta didik mampu menyebutkan jenis makanan dan minuman dalam bahasa Inggris dengan lancar dan benar. (Tujuan Pembelajaran Unit 1, Teacher's Book hlm. 2)
+2. Peserta didik mampu berbicara tentang makanan dan minuman menggunakan like dan dislike. (Tujuan Pembelajaran Unit 1, Teacher's Book hlm. 2)
 3. Students are able to mention food and drink. (Objectives, Framework, Teacher's Book hlm. vii)
 4. Students are able to talk about food and drink using like and dislike. (Objectives, Framework, Teacher's Book hlm. vii)
 
