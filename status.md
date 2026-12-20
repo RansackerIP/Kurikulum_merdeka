@@ -137,3 +137,4 @@ Status:
 | 3 | pjok | 1 | Gerakku Semakin Lincah | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-01-gerakku-semakin-lincah/` |
 | 3 | pjok | 2 | Ayo, Bermain Strategi! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-02-ayo-bermain-strategi/` |
 | 3 | pjok | 3 | Tim Hebat, Kompak Bergerak! | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-03-tim-hebat-kompak-bergerak/` |
+| 3 | pjok | 4 | Aktif dan Sehat Setiap Hari | review-guru | 2026-12-20 | `konten/kelas-3/pjok/bab-04-aktif-dan-sehat-setiap-hari/` |
