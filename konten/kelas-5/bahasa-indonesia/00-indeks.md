@@ -1,0 +1,11 @@
+# Bahasa Indonesia Kelas 5 — Indeks Bab
+
+Fase: C
+Buku Guru: Panduan Guru Bahasa Indonesia: Bergerak Bersama untuk SD/MI Kelas V, Edisi Revisi 2024 (`sumber/kelas-5/bahasa-indonesia/buku-guru.pdf`)
+Buku Siswa: Bahasa Indonesia: Bergerak Bersama untuk SD/MI Kelas V, Edisi Revisi 2024 (`sumber/kelas-5/bahasa-indonesia/buku-siswa.pdf`)
+
+Urutan mengikuti buku (6 bab). Buku kelas 5 memakai subbab berhuruf (Subbab A, B, ...) di Buku Siswa dan bagian E Panduan Pembelajaran Buku Guru, jadi subbab buku bertanda `buku`. Lembar Kerja Peserta Didik (LKPD, topik penyu) di akhir Buku Siswa dijadikan subbab pengayaan terakhir tiap bab (bertanda `usulan`); kuncinya di Buku Guru hlm. 153-178. Tujuan pembelajaran tiap bab = kotak Tujuan Pembelajaran di halaman pembuka bab Buku Siswa + Kriteria Ketercapaian Tujuan Pembelajaran di Pendahuluan Buku Guru. CP Fase C: Tabel 2 Buku Guru hlm. 14-16. Halaman PDF: Buku Guru = halaman cetak + 16, Buku Siswa = halaman cetak + 8.
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Aku yang Unik | `bin-5-1` | `bab-01-aku-yang-unik/` | 1-18, LKPD 140-158 / 41-60, 154-156 | – | review-guru |
