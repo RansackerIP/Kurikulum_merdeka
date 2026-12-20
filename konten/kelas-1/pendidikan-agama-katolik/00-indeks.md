@@ -13,6 +13,6 @@ Halaman PDF: Buku Guru = halaman cetak + 12; Buku Siswa = halaman cetak + 14.
 |----|-----|----|--------|-----------------|--------|-----------|--------|
 | 1 | Aku Bangga Menjadi Diriku | `katolik-1-1` | `bab-01-aku-bangga-menjadi-diriku/` | 1-32 / 13-46 | Pribadi peserta didik | – | review-guru |
 | 2 | Aku Berkembang dalam Lingkungan | `katolik-1-2` | `bab-02-aku-berkembang-dalam-lingkungan/` | 32-64 / 47-82 | Masyarakat | – | review-guru |
-| 3 | Allah Sang Pencipta | `katolik-1-3` | `bab-03-allah-sang-pencipta/` | 65-88 / 83-108 | Yesus Kristus | `katolik-1-1` | mentah |
+| 3 | Allah Sang Pencipta | `katolik-1-3` | `bab-03-allah-sang-pencipta/` | 65-88 / 83-108 | Yesus Kristus | `katolik-1-1` (disimpulkan) | review-guru |
 | 4 | Kisah Kelahiran Yesus Kristus | `katolik-1-4` | `bab-04-kisah-kelahiran-yesus-kristus/` | 89-112 / 109-132 | Yesus Kristus | – | mentah |
 | 5 | Doa dalam Gereja Katolik | `katolik-1-5` | `bab-05-doa-dalam-gereja-katolik/` | 113-160 / 133-177 | Gereja | – | mentah |
