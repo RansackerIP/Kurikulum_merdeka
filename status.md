@@ -140,3 +140,4 @@ Status:
 | 4 | ipas | 4 | Iklim dan Perubahannya | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-04-iklim-dan-perubahannya/` |
 | 4 | ipas | 5 | Ini Khas Daerahku! | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-05-ini-khas-daerahku/` |
 | 4 | ipas | 6 | Peranku di Lingkungan Sekolah dan Masyarakat | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-06-peranku-di-lingkungan-sekolah-dan-masyarakat/` |
+| 4 | ipas | 7 | Keragaman Budaya dan Kearifan Lokal | review-guru | 2026-12-20 | `konten/kelas-4/ipas/bab-07-keragaman-budaya-dan-kearifan-lokal/` |
