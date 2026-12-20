@@ -134,3 +134,7 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 1 | pendidikan-pancasila | 1 | Aku dan Teman-Temanku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-pancasila/bab-01-aku-dan-teman-temanku/ |
+| 1 | pendidikan-pancasila | 2 | Aku Patuh pada Aturan | mentah | 2026-12-20 | – |
+| 1 | pendidikan-pancasila | 3 | Aku Mengenal Indonesia | mentah | 2026-12-20 | – |
+| 1 | pendidikan-pancasila | 4 | Aku dan Lingkunganku | mentah | 2026-12-20 | – |
