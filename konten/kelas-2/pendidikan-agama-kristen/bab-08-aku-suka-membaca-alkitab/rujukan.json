@@ -1,0 +1,421 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "kristen-2-8",
+  "fase": "A",
+  "elemen": [
+    "Gereja dan Masyarakat Majemuk"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "kristen-2-7"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "Veronica Hematang",
+      "tahun": 2021,
+      "isbn": "978-602-244-665-1",
+      "file": "sumber/kelas-2/pendidikan-agama-kristen/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "Veronica Hematang",
+      "tahun": 2021,
+      "isbn": "978-602-244-705-4",
+      "file": "sumber/kelas-2/pendidikan-agama-kristen/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Menerima tugas panggilan gereja untuk bersekutu, bersaksi, dan melayani.",
+      "elemen": "Gereja dan Masyarakat Majemuk",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ]
+      }
+    },
+    {
+      "teks": "Tekun beribadah di Sekolah Minggu, menolong teman, dan membaca Alkitab.",
+      "elemen": "Gereja dan Masyarakat Majemuk",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Menjelaskan apa itu Alkitab.",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ]
+      }
+    },
+    {
+      "teks": "Menjelaskan manfaat membaca Alkitab.",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ]
+      }
+    },
+    {
+      "teks": "Menjelaskan pentingnya berdoa sebelum membaca Alkitab.",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ]
+      }
+    },
+    {
+      "teks": "Mempraktikkan kebiasaan membaca Alkitab.",
+      "halaman": {
+        "bukuGuru": [
+          "144"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Apa Itu Alkitab?",
+      "pembagian": "buku",
+      "materiId": [
+        "apa-itu-alkitab"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "148-149"
+        ],
+        "bukuSiswa": [
+          "137-138"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Aku Perlu Membaca Alkitab",
+      "pembagian": "buku",
+      "materiId": [
+        "firman-pelita",
+        "ajaran-alkitab"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "149-151"
+        ],
+        "bukuSiswa": [
+          "139-141"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Belajar dari Timotius",
+      "pembagian": "buku",
+      "materiId": [
+        "cerita-timotius",
+        "kegunaan-firman"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "152-153"
+        ],
+        "bukuSiswa": [
+          "142-145"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Berdoa Sebelum Membaca Alkitab",
+      "pembagian": "buku",
+      "materiId": [
+        "doa-sebelum-membaca"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "153-154"
+        ],
+        "bukuSiswa": [
+          "146"
+        ]
+      }
+    },
+    {
+      "kode": "E",
+      "judul": "Aku Mau Rajin Membaca Alkitab",
+      "pembagian": "buku",
+      "materiId": [
+        "rajin-membaca"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "154-156"
+        ],
+        "bukuSiswa": [
+          "146-152"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "137"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "137"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "139"
+        ]
+      }
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "140"
+        ]
+      },
+      "catatan": "Dari komik Ruben dan Hana."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "catatan": "Sesuai BG hlm. 151."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "catatan": "Sesuai BG hlm. 151."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "142"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "142"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "142",
+          "143"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "142",
+          "143"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "144",
+          "145"
+        ]
+      }
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "146"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "145"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "145"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "146",
+          "149"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "148"
+        ]
+      }
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "buku",
+      "subbab": "E",
+      "halaman": {
+        "bukuSiswa": [
+          "150"
+        ]
+      },
+      "catatan": "Dari komik refleksi."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "buku",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "144"
+        ]
+      },
+      "catatan": "Dari komik Ruben dan Hana."
+    }
+  ],
+  "alatBantu": [
+    "alat-tokoh-pak",
+    "alat-kartu-ayat",
+    "alat-ayat-rumpang",
+    "alat-garis-pasangan",
+    "alat-kartu-ucapan",
+    "alat-tabel-centang",
+    "alat-wayang-pak"
+  ],
+  "usulan": [
+    {
+      "bagian": "pembagian materi",
+      "keterangan": "Subbab A-E dari Daftar Isi BS; subbab B dan C masing-masing dipecah dua bagian materi oleh penyusun."
+    },
+    {
+      "bagian": "rangkuman",
+      "keterangan": "Ditulis penyusun dari kalimat inti tiap subbab dan pesan refleksi (BS hlm. 150)."
+    },
+    {
+      "bagian": "konsep, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun. Kosakata kunci buku: Alkitab, membaca, berdoa, bersyukur (BG hlm. 147)."
+    },
+    {
+      "bagian": "ideInteraksi dan ideGame",
+      "keterangan": "Usulan penyusun berdasarkan kegiatan Buku Siswa."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Usulan penyusun, mengacu ke Interaksi Guru dengan Orang Tua (BG hlm. 158)."
+    },
+    {
+      "bagian": "soal",
+      "keterangan": "Buku Siswa tidak memuat soal pilihan ganda. Soal dibuat dari kegiatan, cerita, komik, dan ayat; pengecoh dibuat penyusun."
+    },
+    {
+      "bagian": "prasyarat",
+      "keterangan": "Dipilih penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Elemen dan subelemen dari Pengantar BG hlm. 145 (Gereja dan Masyarakat Majemuk; Tugas Panggilan Gereja).",
+    "PDF tanpa teks; isi dibaca dengan OCR dan dicek dengan gambar halaman.",
+    "Daftar Isi BS menulis halaman pelajaran 8 sampai hlm. 153, tetapi pelajaran 9 dimulai di hlm. 153; isi pelajaran 8 berakhir di hlm. 152.",
+    "Doa penutup BS hlm. 152 (\"terima kasih untuk semua orang yang kami jumpai di gereja ... beribadah dengan benar\") sama dengan doa pelajaran 7; tampaknya salah salin. Tidak dipakai.",
+    "BG hlm. 152 menulis \"Timotius 3:16\" tanpa angka 2; berkas memakai 2 Timotius 3:16 sesuai BS hlm. 144.",
+    "Soal p1-c memakai label \"Gambar 1/2/3\" di sisi kiri supaya nama nasihat tidak bocor lewat label.",
+    "Lagu \"Firman-Mu Pelita\" (KC 140) tidak diketik liriknya; cek izin sebelum direkam."
+  ]
+}
