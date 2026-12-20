@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | pendidikan-agama-islam | 1 | Ayo Belajar Al-Qur'an | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-01-ayo-belajar-al-quran/ |
 | 2 | pendidikan-agama-islam | 2 | Mari Mengenal Allah Swt. | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-02-mari-mengenal-allah/ |
+| 2 | pendidikan-agama-islam | 3 | Ayo Berperilaku Terpuji | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-islam/bab-03-ayo-berperilaku-terpuji/ |

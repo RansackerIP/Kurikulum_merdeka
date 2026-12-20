@@ -41,7 +41,7 @@ Sumber: Buku Guru hlm. 19-25; Buku Siswa hlm. 4-7
 - Surah an-Nās 6 ayat (BS hlm. 5, Gambar 1.4; diketik ulang, cocokkan dengan buku): قُلْ اَعُوْذُ بِرَبِّ النَّاسِۙ مَلِكِ النَّاسِۙ اِلٰهِ النَّاسِۙ مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ مِنَ الْجِنَّةِ وَالنَّاسِ ࣖ
 - Keterampilanku: membaca an-Nās dengan tartil. Aktivitasku: membaca mandiri berulang. Aktivitas Kelompok: membaca bergantian, satu membaca satu menyimak. Bismillah, Aku Pasti Bisa: daftar cek membaca ayat 1-6 (BS hlm. 6-7).
 
-**Kesalahan umum (BG hlm. 24):** anak sulit membedakan bunyi sīn, syīn, dan ṣād, terutama di ayat 4 dan 5; guru memberi contoh dan latihan terus-menerus.
+**Kesalahan umum (BG hlm. 22-23):** anak sulit membedakan bunyi sīn, syīn, dan ṣād, terutama di ayat 4 dan 5; guru memberi contoh dan latihan terus-menerus.
 
 **Bagian materi di berkas bab:** `baca-an-nas`
 
@@ -52,7 +52,7 @@ Sumber: Buku Guru hlm. 25-30; Buku Siswa hlm. 7-9
 - Menghafal itu mudah: baca berkali-kali bersama teman (BS hlm. 7).
 - Aktivitas Kelompok: menghafal bergantian; satu menghafal, yang lain menyimak, menilai, dan memberi masukan (BS hlm. 8). Daftar cek hafalan ayat 1-6 (BS hlm. 9).
 
-**Kesalahan umum (BG hlm. 28):** lafal مِنْ شَرِّ di ayat 4 tertukar dengan Surah al-Falaq; guru membantu membedakan.
+**Kesalahan umum (BG hlm. 27-28):** lafal مِنْ شَرِّ di ayat 4 tertukar dengan Surah al-Falaq; guru membantu membedakan.
 
 **Bagian materi di berkas bab:** `hafal-an-nas`
 
@@ -79,7 +79,7 @@ Sumber: Buku Guru hlm. 34-42; Buku Siswa hlm. 12-22
 - Makhārijul ḥurūf = tempat keluarnya huruf; 5 macam: al-Jauf (rongga mulut: ا و ي), al-Ḥalq (tenggorokan: ء ه ح خ ع غ), al-Lisān (lidah, 18 huruf), asy-Syafatain (dua bibir: م و ب), al-Khaisyūm (hidung, bacaan gunnah) (BS hlm. 19-21).
 - Latihan makhraj dalam Surah an-Nās; Aku Anak Muslim (BS hlm. 22).
 
-**Kesalahan umum (BG hlm. 38):** anak belum melafalkan sesuai makhraj, terutama ح خ ص ض ط ظ ش; guru membimbing ekstra.
+**Kesalahan umum (BG hlm. 39):** anak belum melafalkan sesuai makhraj, terutama ح خ ص ض ط ظ ش; guru membimbing ekstra.
 
 **Bagian materi di berkas bab:** `hijaiah-sambung`, `makharij`, `baca-tartil`
 
