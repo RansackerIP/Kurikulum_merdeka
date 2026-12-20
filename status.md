@@ -137,3 +137,4 @@ Status:
 | 6 | kepercayaan | 1 | Senangnya Bercerita tentang Kepercayaan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-01-senangnya-bercerita-tentang-kepercayaan/` |
 | 6 | kepercayaan | 2 | Keteladanan Tokoh Kepercayaan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-02-keteladanan-tokoh-kepercayaan/` |
 | 6 | kepercayaan | 3 | Indahnya Berbudi Pekerti Luhur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-03-indahnya-berbudi-pekerti-luhur/` |
+| 6 | kepercayaan | 4 | Rendah Hati dan Berjiwa Besar | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-04-rendah-hati-dan-berjiwa-besar/` |
