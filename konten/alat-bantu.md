@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Katolik kelas 5
+
+Alat `alat-kisah-kitab-suci` dan `alat-kartu-doa` (Katolik kelas 1) serta `alat-papan-slogan` dan `alat-panggung-boneka-kisah` (Katolik kelas 3) dipakai ulang di kelas 5. Alat baru:
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-profesi-setara` | Kartu profesi setara | Pendidikan Agama Katolik kelas 5 (bisa dipakai Pancasila/IPS) | Kartu kostum profesi (pilot, dokter, koki, petani, guru, sopir truk, perawat) dan dua tokoh, perempuan dan laki-laki. Anak memasangkan kostum ke tokoh mana saja; semua pasangan diterima dan Kak Tata menegaskan kesempatan yang sama. Mode kedua memilah kartu anggapan ke kotak 'menghargai' atau 'merendahkan'. | katolik-5-1 | BS hlm. 11-13; BG hlm. 30-31 |
+| `alat-surat-syukur` | Penyusun surat dan doa syukur | Pendidikan Agama Katolik (semua kelas SD; bisa dipakai Bahasa Indonesia) | Kertas surat berhias dengan kartu kalimat: salam, ucapan terima kasih, permohonan doa, penutup. Anak menyusun dan menyunting kalimat, memilih hiasan, lalu mengunduh untuk ditulis ulang dan diberikan kepada orang tua atau dipakai sebagai doa tertulis. | katolik-5-1 dst. | BS hlm. 8, 23; BG hlm. 26, 44 |
