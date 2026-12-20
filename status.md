@@ -138,3 +138,4 @@ Status:
 | 6 | ipas | 2 | Tarik dan Embuskan | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-02-tarik-dan-embuskan/` |
 | 6 | ipas | 3 | Jejak Sang Pahlawan | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-03-jejak-sang-pahlawan/` |
 | 6 | ipas | 4 | Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-04-kearifan-lokal-warisan-leluhur-untuk-persatuan-bangsa/` |
+| 6 | ipas | 5 | Energi untuk Masa Depan | review-guru | 2026-12-20 | `konten/kelas-6/ipas/bab-05-energi-untuk-masa-depan/` |

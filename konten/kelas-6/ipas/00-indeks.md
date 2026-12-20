@@ -14,7 +14,7 @@ Teks PDF Panduan Guru kehilangan ligatur fi/fl (mis. 'Pro l' = Profil, 're eksi'
 | 2 | Tarik dan Embuskan | `bab-02-tarik-dan-embuskan/` | ipas-6-1, ipas-3-1 | review-guru |
 | 3 | Jejak Sang Pahlawan | `bab-03-jejak-sang-pahlawan/` | ipas-5-5 | review-guru |
 | 4 | Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa | `bab-04-kearifan-lokal-warisan-leluhur-untuk-persatuan-bangsa/` | ipas-4-5, ipas-5-5 | review-guru |
-| 5 | Energi untuk Masa Depan | – | – | mentah |
+| 5 | Energi untuk Masa Depan | `bab-05-energi-untuk-masa-depan/` | ipas-3-6, ipas-4-1, ipas-4-4 | review-guru |
 | 6 | Mengembara di Jagat Raya | – | – | mentah |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian IPAS kelas 6).

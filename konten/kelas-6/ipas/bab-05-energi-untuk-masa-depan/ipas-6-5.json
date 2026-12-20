@@ -1,0 +1,1167 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-6-5",
+    "kelas": 6,
+    "mapel": "ipas",
+    "nomor": 5,
+    "judul": "Energi untuk Masa Depan",
+    "konsep": "energi fosil sebagai energi tak terbarukan beserta manfaat dan kelemahannya, sumber energi terbarukan untuk pembangkit listrik, serta energi bersih dan perilaku hemat energi sebagai upaya mitigasi perubahan iklim",
+    "tujuan": [
+      "Peserta didik dapat menganalisis penggunaan energi fosil di lingkungannya dan menghasilkan upaya penghematan energi.",
+      "Peserta didik dapat menjelaskan pemanfaatan sumber energi alternatif dalam upaya mitigasi perubahan iklim."
+    ],
+    "sumber": "Panduan Guru Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI (Edisi Revisi) (2025) hlm. 161-198; Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI (Edisi Revisi) (2025) hlm. 111-140.",
+    "catatan": "Status review-guru. Bab ini memakai dua tujuan, persis Panduan Guru hlm. 162 (TP 6.5 dan 6.6). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "energi fosil",
+      "arti": "Energi dari sisa makhluk hidup yang tertimbun di kerak Bumi jutaan tahun."
+    },
+    {
+      "kata": "energi tak terbarukan",
+      "arti": "Energi yang sulit diperbarui dan bisa habis."
+    },
+    {
+      "kata": "energi terbarukan",
+      "arti": "Energi dari alam yang dapat diperbarui dan tidak terbatas."
+    },
+    {
+      "kata": "energi alternatif",
+      "arti": "Sumber energi pengganti energi fosil."
+    },
+    {
+      "kata": "energi bersih",
+      "arti": "Energi yang tidak menghasilkan polusi saat dipakai."
+    },
+    {
+      "kata": "generator",
+      "arti": "Alat yang menghasilkan listrik ketika diputar."
+    },
+    {
+      "kata": "turbin",
+      "arti": "Baling-baling besar yang berputar dan memutar generator."
+    },
+    {
+      "kata": "perubahan iklim",
+      "arti": "Perubahan pola cuaca jangka panjang, salah satunya karena banyaknya gas CO2."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "energi-tidak-habis",
+      "anggapan": "Energi tidak akan habis karena bensin selalu ada di SPBU dan listrik selalu menyala.",
+      "pelurusan": "Energi fosil butuh jutaan tahun untuk terbentuk, jadi bisa habis."
+    },
+    {
+      "id": "fosil-hanya-polusi",
+      "anggapan": "Kerusakan lingkungan dari energi fosil hanya polusi udara.",
+      "pelurusan": "Penambangan energi fosil juga dapat merusak hutan dan laut."
+    },
+    {
+      "id": "alternatif-selalu-lebih-baik",
+      "anggapan": "Energi alternatif selalu lebih baik dalam segala hal.",
+      "pelurusan": "Energi alternatif juga punya tantangan: cuaca, biaya, tambang bahan baterai, dan limbah baterai."
+    },
+    {
+      "id": "surya-hanya-siang",
+      "anggapan": "Energi Matahari hanya bisa dipakai siang hari.",
+      "pelurusan": "Panel surya bisa menyimpan energi di baterai untuk malam hari."
+    },
+    {
+      "id": "terbarukan-hanya-kota",
+      "anggapan": "Hanya negara maju atau kota besar yang bisa memakai energi terbarukan.",
+      "pelurusan": "Banyak desa di Indonesia sudah memakai energi terbarukan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "energi-fosil",
+      "judul": "Energi fosil dari kerak Bumi",
+      "penjelasan": [
+        "Bensin, solar, minyak tanah, dan elpiji berasal dari minyak bumi.",
+        "Minyak bumi, batu bara, dan gas alam disebut energi fosil.",
+        "Energi fosil berasal dari makhluk hidup yang sudah mati lalu tertimbun tanah, pasir, dan batuan.",
+        "Timbunan itu terpanaskan di kerak Bumi selama jutaan tahun dan berubah secara kimia.",
+        "Untuk mendapatkannya, manusia menggali kerak Bumi lewat tambang.",
+        "Energi fosil dipakai untuk kendaraan bermotor, kompor gas, dan pembangkit listrik."
+      ],
+      "contoh": [
+        "Di kilang, minyak bumi dipanaskan sangat tinggi lalu diolah menjadi bahan bakar.",
+        "Minyak bumi juga diolah menjadi aspal, oli, bahan baku plastik, dan cat."
+      ],
+      "ideInteraksi": "Anak menggeser waktu dari 'makhluk hidup mati' ke 'jutaan tahun kemudian'; lapisan tanah menumpuk dan muncul minyak bumi, batu bara, dan gas alam.",
+      "gambar": [
+        "Penampang kerak Bumi: lapisan batuan dengan kantong minyak bumi, batu bara, dan gas alam."
+      ]
+    },
+    {
+      "id": "energi-tak-terbarukan",
+      "judul": "Energi fosil bisa habis",
+      "penjelasan": [
+        "Energi fosil butuh waktu jutaan tahun untuk terbentuk kembali.",
+        "Karena itu jumlahnya di Bumi semakin menipis.",
+        "Energi fosil termasuk energi tak terbarukan.",
+        "Energi tak terbarukan berasal dari sumber daya alam yang terbatas.",
+        "Para ahli memperkirakan sisa ketersediaan energi fosil dunia seperti tabel di samping.",
+        "Kita perlu memakai energi fosil dengan bijaksana."
+      ],
+      "contoh": [
+        "Pakai gas elpiji dan listrik secukupnya.",
+        "Matikan listrik jika tidak digunakan.",
+        "Bersepeda, berjalan kaki, atau naik transportasi umum."
+      ],
+      "ideInteraksi": "Anak mengisi tangki energi fosil lalu melihat jarum turun setiap kali kegiatan boros dipilih; kegiatan hemat memperlambat turunnya jarum.",
+      "gambar": [
+        "Tabel perkiraan sisa ketersediaan: minyak bumi 133-139 tahun, batu bara 47-56 tahun, gas bumi 49-52 tahun."
+      ]
+    },
+    {
+      "id": "manfaat-kelemahan-fosil",
+      "judul": "Manfaat dan kelemahan energi fosil",
+      "penjelasan": [
+        "Energi fosil masih menjadi sumber energi utama di seluruh dunia.",
+        "Sebagian besar transportasi memakai BBM.",
+        "Listrik terbesar di Indonesia berasal dari PLTU berbahan bakar batu bara.",
+        "Untuk memasak, banyak orang memakai elpiji dan minyak tanah.",
+        "Kelemahan pertama: energi fosil sulit diperbarui dan bisa habis.",
+        "Kelemahan kedua: menghasilkan gas karbon dioksida (CO2) yang mencemari udara dan memicu perubahan iklim.",
+        "Kelemahan ketiga: penambangannya dapat merusak hutan dan laut."
+      ],
+      "contoh": [
+        "Survei turus: 16 dari 20 orang memakai elpiji, artinya 16/20 x 100% = 80%.",
+        "Semakin tinggi persentase, semakin tinggi ketergantungan pada energi itu."
+      ],
+      "ideInteraksi": "Anak memberi turus pada tabel survei (memasak, bepergian), lalu alat mengubah turus menjadi persentase dan diagram batang.",
+      "gambar": [
+        "Diagram batang persentase pemakaian elpiji, BBM, dan minyak tanah di sekitar."
+      ]
+    },
+    {
+      "id": "pembangkit-listrik",
+      "judul": "Cara pembangkit listrik bekerja",
+      "penjelasan": [
+        "Energi listrik dihasilkan dari putaran generator.",
+        "Generator berputar karena diputar oleh turbin.",
+        "Turbin butuh sumber energi yang besar agar bisa berputar.",
+        "Di PLTU, panas dari batu bara menghasilkan uap yang memutar turbin.",
+        "Para ahli lalu mencari energi lain untuk memutar turbin dan generator.",
+        "Energi pengganti energi fosil disebut energi alternatif."
+      ],
+      "contoh": [
+        "Baterai sel surya pada senter terisi lagi bila dijemur di bawah sinar Matahari."
+      ],
+      "ideInteraksi": "Anak memilih sumber energi (uap, air, angin); turbin berputar, generator menyala, dan lampu kota hidup.",
+      "gambar": [
+        "Bagan PLTU: batu bara, ketel uap, turbin, generator, kabel listrik ke rumah."
+      ]
+    },
+    {
+      "id": "sumber-energi-terbarukan",
+      "judul": "Sumber energi terbarukan",
+      "penjelasan": [
+        "Energi terbarukan berasal dari alam, dapat diperbarui, dan tidak terbatas.",
+        "Sinar Matahari diubah menjadi listrik dengan panel surya, juga untuk memanaskan air.",
+        "Angin memutar kincir angin yang memutar generator.",
+        "Air yang mengalir deras memutar turbin, lalu generator menghasilkan listrik.",
+        "Gelombang dan pasang surut laut cocok untuk wilayah dekat pantai.",
+        "Panas bumi menghasilkan uap untuk memutar turbin dan bisa menggantikan batu bara.",
+        "Biomassa dari limbah tumbuhan dan bahan organik, berupa biodiesel dan biogas.",
+        "Hidrogen adalah gas ringan pengganti gas alam."
+      ],
+      "contoh": [
+        "Di Nusa Penida, Bali, 24% pasokan listriknya berasal dari PLTS.",
+        "PLTS terapung Cirata di Jawa Barat diresmikan tahun 2023.",
+        "Sepeda motor listrik tetap kendaraan bermotor; pengendaranya harus punya SIM, minimal 17 tahun."
+      ],
+      "ideInteraksi": "Anak menyeret ikon sumber energi ke peta bentang alam (pantai, sungai deras, gunung berapi, padang terbuka); tempat yang cocok menyala.",
+      "gambar": [
+        "Infografik tujuh sumber energi terbarukan: Matahari, angin, arus air, laut, panas bumi, biomassa, hidrogen."
+      ]
+    },
+    {
+      "id": "energi-bersih",
+      "judul": "Energi bersih, udara bersih",
+      "penjelasan": [
+        "Energi bersih adalah energi yang tidak menghasilkan polusi saat dipakai.",
+        "Sebagian besar energi terbarukan adalah energi bersih, misalnya Matahari dan angin.",
+        "Biodiesel dan biogas terbarukan, tetapi tetap menghasilkan gas CO2.",
+        "Biodiesel dan biogas tetap lebih baik karena memanfaatkan limbah.",
+        "Energi fosil menghasilkan CO2 yang menjadi salah satu penyebab perubahan iklim.",
+        "Memakai energi bersih membantu mencegah perubahan iklim."
+      ],
+      "contoh": [
+        "Lingkungan Ian penuh asap dari pabrik dan kendaraan.",
+        "Lingkungan Dara memakai panel surya dan kincir angin sehingga udaranya bersih."
+      ],
+      "ideInteraksi": "Anak mengganti cerobong asap kota dengan panel surya dan kincir angin satu per satu; langit kota berubah dari kelabu ke biru.",
+      "gambar": [
+        "Dua kota berdampingan: kiri penuh asap, kanan bersih dengan panel surya dan kincir angin."
+      ]
+    },
+    {
+      "id": "tantangan-energi-alternatif",
+      "judul": "Banyak manfaat, tetapi tidak mudah",
+      "penjelasan": [
+        "Energi alternatif sangat bergantung pada kondisi alam.",
+        "Saat hujan atau mendung, PLTS hanya mendapat sedikit sinar Matahari.",
+        "Listrik dari PLTB dipengaruhi kecepatan angin.",
+        "Energi laut dipengaruhi ombak, angin, arus, dan pasang surut.",
+        "Penelitian dan pembangunannya butuh biaya besar dan waktu lama.",
+        "Pembuatan baterai kendaraan listrik butuh tambang nikel yang berdampak pada ekosistem.",
+        "Panel surya bisa menyimpan energi di baterai untuk malam hari."
+      ],
+      "contoh": [
+        "Panas bumi: ahli mencari sumber panas, menggali sumur sangat dalam, lalu membangun pembangkit."
+      ],
+      "ideInteraksi": "Anak mengubah cuaca (cerah, mendung, malam, angin kencang); lampu PLTS dan PLTB meredup atau menyala sesuai kondisi.",
+      "gambar": [
+        "Pembangkit Listrik Tenaga Panas Bumi dengan pipa uap di pegunungan."
+      ]
+    },
+    {
+      "id": "aksi-hemat-energi",
+      "judul": "Aksi kecil hemat energi",
+      "penjelasan": [
+        "Selama energi alternatif dikembangkan, energi fosil masih diperlukan.",
+        "Karena itu, hemat energi perlu menjadi kebiasaan sehari-hari.",
+        "Sebagian besar listrik masih dihasilkan dari energi fosil.",
+        "Jadi menghemat listrik juga menghemat energi fosil.",
+        "Saling mengingatkan teman dan keluarga untuk hemat energi."
+      ],
+      "contoh": [
+        "Kurangi pemakaian lampu pada siang hari.",
+        "Matikan AC atau kipas angin saat tidak dipakai.",
+        "Bersepeda atau naik transportasi umum ke sekolah.",
+        "Habiskan makanan agar gas untuk memasak tidak terbuang."
+      ],
+      "ideInteraksi": "Anak berkeliling rumah virtual dan mematikan alat yang menyala tanpa dipakai; meteran energi turun.",
+      "gambar": [
+        "Rumah dengan lampu menyala di siang hari, kipas angin di kamar kosong, dan sepeda di halaman."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membuat kampanye kecil hemat energi untuk keluarga, misalnya poster di dekat sakelar lampu.",
+      "belum-konsisten": "Lakukan tantangan Jejak Energi Harian bersama selama satu hari: catat kegiatan yang memakai listrik, BBM, atau gas, lalu pilih satu yang bisa dihemat.",
+      "perlu-didampingi": "Mulai dari benda di rumah: tunjuk alat yang memakai listrik, gas, atau bensin, lalu bicarakan apa jadinya bila energinya habis. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: asal energi fosil dan alasan energi fosil termasuk energi tak terbarukan (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengenal energi fosil",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk energi fosil?",
+                "pilihan": [
+                  {
+                    "id": "batu-bara",
+                    "label": "Batu bara"
+                  },
+                  {
+                    "id": "sinar-matahari",
+                    "label": "Sinar Matahari"
+                  },
+                  {
+                    "id": "angin",
+                    "label": "Angin"
+                  },
+                  {
+                    "id": "panas-bumi",
+                    "label": "Panas bumi"
+                  }
+                ],
+                "kunci": "batu-bara",
+                "petunjuk": "Energi fosil berasal dari kerak Bumi.",
+                "alasan": "Minyak bumi, batu bara, dan gas alam disebut energi fosil."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Bensin, solar, minyak tanah, dan elpiji berasal dari apa?",
+                "pilihan": [
+                  {
+                    "id": "batu-bara",
+                    "label": "Batu bara"
+                  },
+                  {
+                    "id": "minyak-bumi",
+                    "label": "Minyak bumi"
+                  },
+                  {
+                    "id": "air-terjun",
+                    "label": "Air terjun"
+                  },
+                  {
+                    "id": "biogas",
+                    "label": "Biogas"
+                  }
+                ],
+                "kunci": "minyak-bumi",
+                "petunjuk": "Lihat pembuka Subbab A.",
+                "alasan": "Bensin, solar, minyak tanah, dan elpiji adalah energi yang berasal dari minyak bumi."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Energi fosil berasal dari apa?",
+                "pilihan": [
+                  {
+                    "id": "sinar-matahari-yang-ditangkap-panel",
+                    "label": "Sinar Matahari yang ditangkap panel"
+                  },
+                  {
+                    "id": "angin-yang-memutar-kincir",
+                    "label": "Angin yang memutar kincir"
+                  },
+                  {
+                    "id": "makhluk-hidup-yang-mati-lalu-tertimbun",
+                    "label": "Makhluk hidup yang mati lalu tertimbun"
+                  },
+                  {
+                    "id": "air-sungai-yang-deras",
+                    "label": "Air sungai yang deras"
+                  }
+                ],
+                "kunci": "makhluk-hidup-yang-mati-lalu-tertimbun",
+                "petunjuk": "Ingat arti kata fosil.",
+                "alasan": "Energi fosil berasal dari makhluk hidup yang mati dan tertimbun tanah, pasir, dan batuan jutaan tahun."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Mengurutkan proses energi fosil",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan proses terbentuknya energi fosil.",
+                "butir": [
+                  "Makhluk hidup mati",
+                  "Tertimbun tanah, pasir, dan batuan",
+                  "Terpanaskan di kerak Bumi jutaan tahun",
+                  "Menjadi minyak bumi, batu bara, dan gas alam"
+                ],
+                "petunjuk": "Mulai dari makhluk hidup.",
+                "alasan": "Sisa makhluk hidup tertimbun, terpanaskan dan berubah secara kimia selama jutaan tahun, lalu menjadi energi fosil."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan perjalanan minyak bumi sampai menjadi bensin.",
+                "butir": [
+                  "Minyak bumi terbentuk di kerak Bumi",
+                  "Manusia mencari letak sumur minyak",
+                  "Minyak bumi diambil dari sumur",
+                  "Minyak bumi dipanaskan di kilang",
+                  "Bensin siap dipakai kendaraan"
+                ],
+                "petunjuk": "Kilang adalah tempat mengolah minyak bumi.",
+                "alasan": "Minyak bumi dicari dan diambil dari sumur, lalu dipanaskan di kilang menjadi bahan bakar."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan langkah menyelidiki pemakaian energi fosil di sekitarmu.",
+                "butir": [
+                  "Survei minimal 20 orang dengan turus",
+                  "Hitung persentase tiap energi",
+                  "Buat diagram batang",
+                  "Tarik simpulan dari diagram"
+                ],
+                "petunjuk": "Data dikumpulkan dulu, baru diolah.",
+                "alasan": "Data survei dikumpulkan dengan turus, diolah menjadi persentase dan diagram batang, lalu disimpulkan."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Energi fosil bisa habis",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Mengapa energi fosil termasuk energi tak terbarukan?",
+                "pilihan": [
+                  {
+                    "id": "selalu-ada-setiap-hari",
+                    "label": "Selalu ada setiap hari"
+                  },
+                  {
+                    "id": "bisa-dibuat-di-pabrik-dalam-sehari",
+                    "label": "Bisa dibuat di pabrik dalam sehari"
+                  },
+                  {
+                    "id": "berasal-dari-sinar-matahari",
+                    "label": "Berasal dari sinar Matahari"
+                  },
+                  {
+                    "id": "butuh-jutaan-tahun-untuk-terbentuk-kemba",
+                    "label": "Butuh jutaan tahun untuk terbentuk kembali"
+                  }
+                ],
+                "kunci": "butuh-jutaan-tahun-untuk-terbentuk-kemba",
+                "petunjuk": "Ingat lamanya proses pembentukan.",
+                "alasan": "Pembentukannya jutaan tahun, jadi jumlahnya terbatas dan bisa habis."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "gambar": "Tabel: minyak bumi 133-139 tahun; batu bara 47-56 tahun; gas bumi 49-52 tahun.",
+                "tanya": "Menurut perkiraan ahli, berapa lama batu bara dunia masih tersedia?",
+                "pilihan": [
+                  {
+                    "id": "47-56-tahun",
+                    "label": "47-56 tahun"
+                  },
+                  {
+                    "id": "133-139-tahun",
+                    "label": "133-139 tahun"
+                  },
+                  {
+                    "id": "selamanya",
+                    "label": "Selamanya"
+                  },
+                  {
+                    "id": "1-2-tahun",
+                    "label": "1-2 tahun"
+                  }
+                ],
+                "kunci": "47-56-tahun",
+                "petunjuk": "Lihat tabel perkiraan ketersediaan.",
+                "alasan": "Para ahli memperkirakan batu bara dunia tersedia 47-56 tahun lagi."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "gambar": "Tabel: minyak bumi 133-139 tahun; batu bara 47-56 tahun; gas bumi 49-52 tahun.",
+                "tanya": "Menurut perkiraan ahli, energi fosil mana yang tersedia paling lama?",
+                "pilihan": [
+                  {
+                    "id": "batu-bara",
+                    "label": "Batu bara"
+                  },
+                  {
+                    "id": "minyak-bumi",
+                    "label": "Minyak bumi"
+                  },
+                  {
+                    "id": "gas-bumi",
+                    "label": "Gas bumi"
+                  },
+                  {
+                    "id": "ketiganya-sama",
+                    "label": "Ketiganya sama"
+                  }
+                ],
+                "kunci": "minyak-bumi",
+                "petunjuk": "Bandingkan angka di tabel.",
+                "alasan": "Minyak bumi 133-139 tahun, batu bara 47-56 tahun, gas bumi 49-52 tahun."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: pengolahan data survei, manfaat dan kelemahan energi fosil, serta cara menghemat (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Mengolah data survei",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "angka",
+                "tanya": "Dari 20 orang, 16 orang memasak dengan elpiji. Berapa persen pemakai elpiji?",
+                "kunci": 80,
+                "satuan": "%",
+                "petunjuk": "Hitung 16/20 x 100%.",
+                "alasan": "16/20 x 100% = 80%."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "angka",
+                "tanya": "Dari 20 orang, 5 orang memakai minyak tanah. Berapa persen pemakai minyak tanah?",
+                "kunci": 25,
+                "satuan": "%",
+                "petunjuk": "Hitung 5/20 x 100%.",
+                "alasan": "5/20 x 100% = 25%."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "angka",
+                "tanya": "Dari 20 orang, 18 orang bepergian dengan BBM. Berapa persen pemakai BBM?",
+                "kunci": 90,
+                "satuan": "%",
+                "petunjuk": "Hitung 18/20 x 100%.",
+                "alasan": "18/20 x 100% = 90%."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Manfaat dan kelemahan energi fosil",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Sumber listrik terbesar di Indonesia saat ini berasal dari mana?",
+                "pilihan": [
+                  {
+                    "id": "panel-surya-di-atap-rumah",
+                    "label": "Panel surya di atap rumah"
+                  },
+                  {
+                    "id": "kincir-angin",
+                    "label": "Kincir angin"
+                  },
+                  {
+                    "id": "pltu-berbahan-bakar-batu-bara",
+                    "label": "PLTU berbahan bakar batu bara"
+                  },
+                  {
+                    "id": "ombak-laut",
+                    "label": "Ombak laut"
+                  }
+                ],
+                "kunci": "pltu-berbahan-bakar-batu-bara",
+                "petunjuk": "Lihat bacaan Energi Fosil, Kebutuhan Utama.",
+                "alasan": "Pasokan listrik terbesar di Indonesia masih berasal dari PLTU berbahan bakar batu bara."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Gas apa dari energi fosil yang mencemari udara dan memicu perubahan iklim?",
+                "pilihan": [
+                  {
+                    "id": "oksigen",
+                    "label": "Oksigen"
+                  },
+                  {
+                    "id": "uap-air-bersih",
+                    "label": "Uap air bersih"
+                  },
+                  {
+                    "id": "hidrogen",
+                    "label": "Hidrogen"
+                  },
+                  {
+                    "id": "karbon-dioksida-co2",
+                    "label": "Karbon dioksida (CO2)"
+                  }
+                ],
+                "kunci": "karbon-dioksida-co2",
+                "petunjuk": "Ingat efek rumah kaca dari kelas IV.",
+                "alasan": "Energi fosil menghasilkan CO2 yang menyebabkan efek rumah kaca dan perubahan iklim."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Mana kelemahan energi fosil?",
+                "pilihan": [
+                  {
+                    "id": "penambangannya-dapat-merusak-hutan-dan-l",
+                    "label": "Penambangannya dapat merusak hutan dan laut"
+                  },
+                  {
+                    "id": "tidak-bisa-dipakai-kendaraan",
+                    "label": "Tidak bisa dipakai kendaraan"
+                  },
+                  {
+                    "id": "tergantung-cuaca-setiap-hari",
+                    "label": "Tergantung cuaca setiap hari"
+                  },
+                  {
+                    "id": "tidak-bisa-menghasilkan-listrik",
+                    "label": "Tidak bisa menghasilkan listrik"
+                  }
+                ],
+                "kunci": "penambangannya-dapat-merusak-hutan-dan-l",
+                "petunjuk": "Ada tiga kelemahan di bacaan.",
+                "alasan": "Kelemahan energi fosil: bisa habis, menimbulkan polusi, dan penambangannya merusak lingkungan."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Menghemat energi fosil",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana cara menghemat energi fosil?",
+                "pilihan": [
+                  {
+                    "id": "menyalakan-lampu-sepanjang-hari",
+                    "label": "Menyalakan lampu sepanjang hari"
+                  },
+                  {
+                    "id": "berjalan-kaki-ke-warung-dekat-rumah",
+                    "label": "Berjalan kaki ke warung dekat rumah"
+                  },
+                  {
+                    "id": "membiarkan-kompor-menyala",
+                    "label": "Membiarkan kompor menyala"
+                  },
+                  {
+                    "id": "naik-motor-ke-rumah-tetangga-sebelah",
+                    "label": "Naik motor ke rumah tetangga sebelah"
+                  }
+                ],
+                "kunci": "berjalan-kaki-ke-warung-dekat-rumah",
+                "petunjuk": "Pilih kegiatan yang tidak memakai BBM atau listrik.",
+                "alasan": "Berjalan kaki, bersepeda, dan transportasi umum menghemat energi fosil."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "tanya": "Menyalakan lampu juga memakai energi fosil. Mengapa?",
+                "pilihan": [
+                  {
+                    "id": "lampu-berisi-minyak-tanah",
+                    "label": "Lampu berisi minyak tanah"
+                  },
+                  {
+                    "id": "lampu-memakai-elpiji",
+                    "label": "Lampu memakai elpiji"
+                  },
+                  {
+                    "id": "sebagian-besar-listrik-dibuat-dari-batu",
+                    "label": "Sebagian besar listrik dibuat dari batu bara"
+                  },
+                  {
+                    "id": "kabel-listrik-terbuat-dari-bensin",
+                    "label": "Kabel listrik terbuat dari bensin"
+                  }
+                ],
+                "kunci": "sebagian-besar-listrik-dibuat-dari-batu",
+                "petunjuk": "Ingat sumber listrik terbesar di Indonesia.",
+                "alasan": "Listrik banyak dihasilkan PLTU batu bara, jadi menyalakan lampu ikut memakai energi fosil."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "tanya": "Banu mencatat Jejak Energi Harian. Kegiatan mana yang memakai energi fosil?",
+                "pilihan": [
+                  {
+                    "id": "membaca-buku-di-teras-siang-hari",
+                    "label": "Membaca buku di teras siang hari"
+                  },
+                  {
+                    "id": "bersepeda-ke-sekolah",
+                    "label": "Bersepeda ke sekolah"
+                  },
+                  {
+                    "id": "menjemur-pakaian",
+                    "label": "Menjemur pakaian"
+                  },
+                  {
+                    "id": "memasak-dengan-kompor-gas",
+                    "label": "Memasak dengan kompor gas"
+                  }
+                ],
+                "kunci": "memasak-dengan-kompor-gas",
+                "petunjuk": "Cari yang memakai gas, BBM, atau listrik.",
+                "alasan": "Kompor gas memakai elpiji yang berasal dari minyak bumi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: cara pembangkit listrik bekerja dan sumber energi terbarukan di sekitar (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Turbin dan generator",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara kerja PLTU.",
+                "butir": [
+                  "Batu bara dibakar menghasilkan panas",
+                  "Panas mengubah air menjadi uap",
+                  "Uap memutar turbin",
+                  "Turbin memutar generator",
+                  "Generator menghasilkan listrik"
+                ],
+                "petunjuk": "Ikuti Gambar PLTU.",
+                "alasan": "Panas batu bara menghasilkan uap yang memutar turbin; turbin memutar generator yang menghasilkan listrik."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara arus air menghasilkan listrik.",
+                "butir": [
+                  "Air mengalir deras",
+                  "Turbin berputar",
+                  "Generator ikut berputar",
+                  "Listrik dihasilkan"
+                ],
+                "petunjuk": "Mulai dari sumber energinya.",
+                "alasan": "Air yang deras memutar turbin, turbin memutar generator, lalu generator menghasilkan listrik."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan cara kincir angin menghasilkan listrik.",
+                "butir": [
+                  "Angin bertiup",
+                  "Kincir angin berputar",
+                  "Generator ikut berputar",
+                  "Listrik dihasilkan"
+                ],
+                "petunjuk": "Mulai dari sumber energinya.",
+                "alasan": "Angin memutar kincir angin, kincir memutar generator, lalu generator menghasilkan listrik."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Mengenal sumber energi terbarukan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sumber energi dengan cara memakainya.",
+                "pasangan": [
+                  {
+                    "kiri": "Sinar Matahari",
+                    "kanan": "Panel surya"
+                  },
+                  {
+                    "kiri": "Angin",
+                    "kanan": "Kincir angin"
+                  },
+                  {
+                    "kiri": "Air yang mengalir deras",
+                    "kanan": "Turbin air"
+                  },
+                  {
+                    "kiri": "Limbah tumbuhan",
+                    "kanan": "Biodiesel dan biogas"
+                  }
+                ],
+                "petunjuk": "Lihat infografik Sumber Energi Terbarukan.",
+                "alasan": "Matahari diubah panel surya, angin memutar kincir, air memutar turbin, limbah tumbuhan menjadi biomassa."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan bentang alam dengan potensi energinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kawah gunung berapi",
+                    "kanan": "Panas bumi"
+                  },
+                  {
+                    "kiri": "Pantai dengan ombak",
+                    "kanan": "Energi laut"
+                  },
+                  {
+                    "kiri": "Padang terbuka berangin",
+                    "kanan": "Angin"
+                  },
+                  {
+                    "kiri": "Air terjun",
+                    "kanan": "Arus air"
+                  }
+                ],
+                "petunjuk": "Bayangkan energi apa yang ada di tiap tempat.",
+                "alasan": "Kawah punya panas bumi, pantai punya ombak, padang terbuka punya angin, air terjun punya arus air."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan sumber energi dengan keterangannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Panas bumi",
+                    "kanan": "Uap dari dalam bumi memutar turbin"
+                  },
+                  {
+                    "kiri": "Hidrogen",
+                    "kanan": "Gas ringan pengganti gas alam"
+                  },
+                  {
+                    "kiri": "Energi laut",
+                    "kanan": "Gelombang dan pasang surut"
+                  },
+                  {
+                    "kiri": "Biomassa",
+                    "kanan": "Bahan bakar dari bahan organik"
+                  }
+                ],
+                "petunjuk": "Lihat infografik Sumber Energi Terbarukan.",
+                "alasan": "Panas bumi menghasilkan uap, hidrogen pengganti gas alam, energi laut dari gelombang, biomassa dari bahan organik."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Energi terbarukan atau tak terbarukan",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti energi terbarukan?",
+                "pilihan": [
+                  {
+                    "id": "energi-dari-alam-yang-tidak-akan-habis",
+                    "label": "Energi dari alam yang tidak akan habis"
+                  },
+                  {
+                    "id": "energi-dari-kerak-bumi-yang-bisa-habis",
+                    "label": "Energi dari kerak Bumi yang bisa habis"
+                  },
+                  {
+                    "id": "energi-yang-hanya-ada-di-kota",
+                    "label": "Energi yang hanya ada di kota"
+                  },
+                  {
+                    "id": "energi-yang-selalu-menghasilkan-asap",
+                    "label": "Energi yang selalu menghasilkan asap"
+                  }
+                ],
+                "kunci": "energi-dari-alam-yang-tidak-akan-habis",
+                "petunjuk": "Lawan dari energi fosil.",
+                "alasan": "Energi terbarukan berasal dari alam, dapat diperbarui, dan tidak akan habis."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa sinar Matahari termasuk energi terbarukan?",
+                "pilihan": [
+                  {
+                    "id": "matahari-ditambang-di-kerak-bumi",
+                    "label": "Matahari ditambang di kerak Bumi"
+                  },
+                  {
+                    "id": "matahari-akan-selalu-ada-setiap-hari",
+                    "label": "Matahari akan selalu ada setiap hari"
+                  },
+                  {
+                    "id": "matahari-dibuat-di-kilang",
+                    "label": "Matahari dibuat di kilang"
+                  },
+                  {
+                    "id": "matahari-butuh-jutaan-tahun-untuk-terben",
+                    "label": "Matahari butuh jutaan tahun untuk terbentuk"
+                  }
+                ],
+                "kunci": "matahari-akan-selalu-ada-setiap-hari",
+                "petunjuk": "Lihat kunci Uji Kompetensi lampu tenaga Matahari.",
+                "alasan": "Sinar Matahari tidak bisa habis karena Matahari akan selalu ada."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Mana sumber energi tak terbarukan?",
+                "pilihan": [
+                  {
+                    "id": "hidrogen",
+                    "label": "Hidrogen"
+                  },
+                  {
+                    "id": "panas-bumi",
+                    "label": "Panas bumi"
+                  },
+                  {
+                    "id": "gas-alam",
+                    "label": "Gas alam"
+                  },
+                  {
+                    "id": "arus-air",
+                    "label": "Arus air"
+                  }
+                ],
+                "kunci": "gas-alam",
+                "petunjuk": "Ingat tiga energi fosil.",
+                "alasan": "Gas alam termasuk energi fosil yang bisa habis; tiga lainnya energi terbarukan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab C: energi bersih, tantangan energi alternatif, dan kaitannya dengan mitigasi perubahan iklim (TP 2).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Energi bersih",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Energi terbarukan mana yang tetap menghasilkan gas CO2?",
+                "pilihan": [
+                  {
+                    "id": "sinar-matahari",
+                    "label": "Sinar Matahari"
+                  },
+                  {
+                    "id": "angin",
+                    "label": "Angin"
+                  },
+                  {
+                    "id": "arus-air",
+                    "label": "Arus air"
+                  },
+                  {
+                    "id": "biogas",
+                    "label": "Biogas"
+                  }
+                ],
+                "kunci": "biogas",
+                "petunjuk": "Lihat bacaan Apakah Energi Terbarukan Adalah Energi Bersih?",
+                "alasan": "Biodiesel dan biogas terbarukan, tetapi tetap menghasilkan gas CO2."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa biodiesel dan biogas tetap pilihan yang lebih baik?",
+                "pilihan": [
+                  {
+                    "id": "memanfaatkan-limbah-yang-bisa-mencemari",
+                    "label": "Memanfaatkan limbah yang bisa mencemari lingkungan"
+                  },
+                  {
+                    "id": "tidak-menghasilkan-gas-sama-sekali",
+                    "label": "Tidak menghasilkan gas sama sekali"
+                  },
+                  {
+                    "id": "berasal-dari-batu-bara",
+                    "label": "Berasal dari batu bara"
+                  },
+                  {
+                    "id": "lebih-murah-dari-sinar-matahari",
+                    "label": "Lebih murah dari sinar Matahari"
+                  }
+                ],
+                "kunci": "memanfaatkan-limbah-yang-bisa-mencemari",
+                "petunjuk": "Lihat cara pembuatannya.",
+                "alasan": "Biodiesel dan biogas memanfaatkan limbah, sehingga limbah tidak menumpuk mencemari lingkungan."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana energi bersih membantu mencegah perubahan iklim?",
+                "pilihan": [
+                  {
+                    "id": "membuat-cuaca-selalu-cerah",
+                    "label": "Membuat cuaca selalu cerah"
+                  },
+                  {
+                    "id": "tidak-menghasilkan-polusi-gas-co2",
+                    "label": "Tidak menghasilkan polusi gas CO2"
+                  },
+                  {
+                    "id": "menambah-tambang-batu-bara",
+                    "label": "Menambah tambang batu bara"
+                  },
+                  {
+                    "id": "membuat-hujan-turun-setiap-hari",
+                    "label": "Membuat hujan turun setiap hari"
+                  }
+                ],
+                "kunci": "tidak-menghasilkan-polusi-gas-co2",
+                "petunjuk": "Ingat penyebab perubahan iklim.",
+                "alasan": "Energi bersih tidak menghasilkan CO2, gas yang menjadi salah satu penyebab perubahan iklim."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Tantangan energi alternatif",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Listrik dari Pembangkit Listrik Tenaga Bayu (PLTB) sangat dipengaruhi oleh apa?",
+                "pilihan": [
+                  {
+                    "id": "jumlah-batu-bara",
+                    "label": "Jumlah batu bara"
+                  },
+                  {
+                    "id": "panas-dari-dalam-bumi",
+                    "label": "Panas dari dalam bumi"
+                  },
+                  {
+                    "id": "kecepatan-angin",
+                    "label": "Kecepatan angin"
+                  },
+                  {
+                    "id": "banyaknya-limbah",
+                    "label": "Banyaknya limbah"
+                  }
+                ],
+                "kunci": "kecepatan-angin",
+                "petunjuk": "Bayu artinya angin.",
+                "alasan": "Kecepatan angin sangat memengaruhi listrik yang dihasilkan PLTB."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa kita belum sepenuhnya beralih ke energi alternatif?",
+                "pilihan": [
+                  {
+                    "id": "energi-alternatif-cepat-habis",
+                    "label": "Energi alternatif cepat habis"
+                  },
+                  {
+                    "id": "energi-alternatif-mencemari-udara",
+                    "label": "Energi alternatif mencemari udara"
+                  },
+                  {
+                    "id": "indonesia-tidak-punya-sinar-matahari",
+                    "label": "Indonesia tidak punya sinar Matahari"
+                  },
+                  {
+                    "id": "butuh-biaya-besar-dan-waktu-lama",
+                    "label": "Butuh biaya besar dan waktu lama"
+                  }
+                ],
+                "kunci": "butuh-biaya-besar-dan-waktu-lama",
+                "petunjuk": "Lihat bacaan Banyak Manfaatnya, Namun Tidak Mudah.",
+                "alasan": "Penelitian, teknologi, dan pembangunan pembangkit energi alternatif butuh biaya besar dan waktu lama."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Panel surya tidak mendapat sinar pada malam hari. Bagaimana listriknya tetap bisa dipakai?",
+                "pilihan": [
+                  {
+                    "id": "energi-disimpan-di-baterai",
+                    "label": "Energi disimpan di baterai"
+                  },
+                  {
+                    "id": "panel-surya-ditutup-kain",
+                    "label": "Panel surya ditutup kain"
+                  },
+                  {
+                    "id": "panel-diganti-batu-bara",
+                    "label": "Panel diganti batu bara"
+                  },
+                  {
+                    "id": "listrik-tidak-bisa-dipakai-sama-sekali",
+                    "label": "Listrik tidak bisa dipakai sama sekali"
+                  }
+                ],
+                "kunci": "energi-disimpan-di-baterai",
+                "petunjuk": "Ingat senter sel surya Subbab B.",
+                "alasan": "Panel surya bisa menyimpan energi di baterai untuk dipakai malam hari."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Aksi hemat energi",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana aksi kecil hemat energi di sekolah?",
+                "pilihan": [
+                  {
+                    "id": "menyalakan-lampu-kelas-siang-hari",
+                    "label": "Menyalakan lampu kelas siang hari"
+                  },
+                  {
+                    "id": "mematikan-kipas-angin-saat-kelas-kosong",
+                    "label": "Mematikan kipas angin saat kelas kosong"
+                  },
+                  {
+                    "id": "membiarkan-ac-menyala-saat-pulang",
+                    "label": "Membiarkan AC menyala saat pulang"
+                  },
+                  {
+                    "id": "mengisi-daya-ponsel-semalaman",
+                    "label": "Mengisi daya ponsel semalaman"
+                  }
+                ],
+                "kunci": "mematikan-kipas-angin-saat-kelas-kosong",
+                "petunjuk": "Pilih kebiasaan yang mengurangi pemakaian listrik.",
+                "alasan": "Mematikan kipas angin atau AC yang tidak dipakai menghemat listrik."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Mengapa hemat energi tetap perlu walaupun ada energi alternatif?",
+                "pilihan": [
+                  {
+                    "id": "energi-alternatif-sudah-dipakai-di-semua",
+                    "label": "Energi alternatif sudah dipakai di semua rumah"
+                  },
+                  {
+                    "id": "listrik-tidak-berasal-dari-energi-fosil",
+                    "label": "Listrik tidak berasal dari energi fosil"
+                  },
+                  {
+                    "id": "energi-fosil-masih-diperlukan-sampai-ene",
+                    "label": "Energi fosil masih diperlukan sampai energi alternatif siap"
+                  },
+                  {
+                    "id": "hemat-energi-membuat-cuaca-cerah",
+                    "label": "Hemat energi membuat cuaca cerah"
+                  }
+                ],
+                "kunci": "energi-fosil-masih-diperlukan-sampai-ene",
+                "petunjuk": "Energi alternatif masih dikembangkan.",
+                "alasan": "Selama penelitian berlangsung, energi fosil masih dipakai, jadi hemat energi harus menjadi kebiasaan."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Menurut kunci Uji Kompetensi, tidak membuang makanan termasuk hemat energi. Mengapa?",
+                "pilihan": [
+                  {
+                    "id": "makanan-menghasilkan-listrik",
+                    "label": "Makanan menghasilkan listrik"
+                  },
+                  {
+                    "id": "sisa-makanan-menjadi-bensin",
+                    "label": "Sisa makanan menjadi bensin"
+                  },
+                  {
+                    "id": "piring-jadi-lebih-ringan",
+                    "label": "Piring jadi lebih ringan"
+                  },
+                  {
+                    "id": "gas-elpiji-untuk-memasak-tidak-terbuang",
+                    "label": "Gas elpiji untuk memasak tidak terbuang"
+                  }
+                ],
+                "kunci": "gas-elpiji-untuk-memasak-tidak-terbuang",
+                "petunjuk": "Memasak memakai elpiji.",
+                "alasan": "Makanan yang dibuang berarti gas elpiji untuk memasaknya ikut terbuang."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Energi fosil (minyak bumi, batu bara, gas alam) terbentuk jutaan tahun dari sisa makhluk hidup, jadi bisa habis.",
+    "Energi fosil masih menjadi sumber energi utama, tetapi menghasilkan CO2 dan penambangannya merusak lingkungan.",
+    "Listrik dihasilkan generator yang diputar turbin; energi terbarukan seperti Matahari, angin, air, laut, dan panas bumi bisa memutarnya.",
+    "Energi bersih tidak menghasilkan polusi dan membantu mencegah perubahan iklim, tetapi masih punya tantangan cuaca, biaya, dan waktu.",
+    "Hemat energi setiap hari karena sebagian besar listrik masih berasal dari energi fosil."
+  ],
+  "ideGame": "Kota Energi Masa Depan: anak memulai dengan kota berasap yang bergantung pada PLTU dan BBM. Setiap jawaban tepat memberi satu pembangkit energi bersih (panel surya, kincir angin, turbin air, panas bumi) yang harus ditempatkan di bentang alam yang cocok, dan setiap aksi hemat energi menurunkan meteran pemakaian. Saat kota 100% memakai energi bersih, langit berubah biru seperti gambar Lihat di Lingkungan Sekitar. Diturunkan dari kegiatan Lihat di Lingkungan Sekitar (BS hlm. 135) dan remedial menjodohkan kondisi alam dan energi (BG hlm. 196)."
+}
