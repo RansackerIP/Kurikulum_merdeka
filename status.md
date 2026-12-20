@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pendidikan-agama-islam | 1 | Belajar Al-Qur’an dan Ḥadiṡ | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-01-belajar-al-quran-dan-hadis/ |
 | 6 | pendidikan-agama-islam | 2 | Allah Swt. Maha Segalanya | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-02-allah-swt-maha-segalanya/ |
+| 6 | pendidikan-agama-islam | 3 | Hidup Damai dengan Saling Memaafkan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-islam/bab-03-hidup-damai-dengan-saling-memaafkan/ |

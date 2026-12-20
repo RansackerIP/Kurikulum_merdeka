@@ -11,3 +11,4 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Belajar Al-Qur’an dan Ḥadiṡ | `islam-6-1` | `bab-01-belajar-al-quran-dan-hadis/` | 3-24 / 19-29 | `islam-5-1` | review-guru |
 | 2 | Allah Swt. Maha Segalanya | `islam-6-2` | `bab-02-allah-swt-maha-segalanya/` | 35-40 / 37-42 | `islam-5-2` `islam-4-2` | review-guru |
+| 3 | Hidup Damai dengan Saling Memaafkan | `islam-6-3` | `bab-03-hidup-damai-dengan-saling-memaafkan/` | 49-55 / 47-53 | `islam-6-2` | review-guru |
