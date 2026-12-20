@@ -21,6 +21,6 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi.
 | 7 | She is my sister | `big-2-7` | `bab-07-she-is-my-sister/` | 76-91 / 69-79 | `big-2-6` | review-guru |
 | 8 | The elephant is big | `big-2-8` | `bab-08-the-elephant-is-big/` | 92-98 / 80-87 | `big-2-7` | review-guru |
 | 9 | The giraffe is tall | `big-2-9` | `bab-09-the-giraffe-is-tall/` | 99-110 / 88-95 | `big-2-8` | review-guru |
-| 10 | Yummy fried chicken | `big-2-10` | – | 111-124 / 96-105 | – | mentah |
+| 10 | Yummy fried chicken | `big-2-10` | `bab-10-yummy-fried-chicken/` | 111-124 / 96-105 | `big-2-1`, `big-2-2` | review-guru |
 
 Prasyarat ditentukan penyusun dari kosakata yang dipakai ulang antarunit (buku tidak menuliskan prasyarat); mohon dicek guru.
