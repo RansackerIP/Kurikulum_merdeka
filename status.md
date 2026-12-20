@@ -144,3 +144,4 @@ Status:
 | 6 | kepercayaan | 8 | Inspirasi Keterbatasan Diri | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-08-inspirasi-keterbatasan-diri/` |
 | 6 | kepercayaan | 9 | Kemahakuasaan Tuhan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-09-kemahakuasaan-tuhan/` |
 | 6 | kepercayaan | 10 | Ragam dan Nilai-Nilai Spiritual Kepercayaan | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-10-ragam-dan-nilai-nilai-spiritual-kepercayaan/` |
+| 6 | kepercayaan | 11 | Pentingnya Sikap Menghormati | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-11-pentingnya-sikap-menghormati/` |

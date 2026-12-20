@@ -21,5 +21,4 @@ Elemen per pelajaran adalah usulan penyusun: buku tidak menulisnya per pelajaran
 | 8 | Inspirasi Keterbatasan Diri | `kepercayaan-6-8` | `bab-08-inspirasi-keterbatasan-diri/` | 97-114 / 139-156 | `kepercayaan-5-9`, `kepercayaan-6-6` | Martabat Spiritual | review-guru |
 | 9 | Kemahakuasaan Tuhan | `kepercayaan-6-9` | `bab-09-kemahakuasaan-tuhan/` | 115-128 / 157-172 | `kepercayaan-5-6`, `kepercayaan-5-10` | Keagungan Tuhan | review-guru |
 | 10 | Ragam dan Nilai-Nilai Spiritual Kepercayaan | `kepercayaan-6-10` | `bab-10-ragam-dan-nilai-nilai-spiritual-kepercayaan/` | 129-140 / 173-190 | `kepercayaan-5-8`, `kepercayaan-6-1` | Martabat Spiritual | review-guru |
-
-Belum diolah (mentah): 11. Pentingnya Sikap Menghormati
+| 11 | Pentingnya Sikap Menghormati | `kepercayaan-6-11` | `bab-11-pentingnya-sikap-menghormati/` | 141-152 / 191-204 | `kepercayaan-4-1`, `kepercayaan-6-5` | Larangan dan Kewajiban, Budi Pekerti | review-guru |
