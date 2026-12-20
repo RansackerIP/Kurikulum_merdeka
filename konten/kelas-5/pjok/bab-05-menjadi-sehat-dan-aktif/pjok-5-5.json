@@ -1,0 +1,968 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "pjok-5-5",
+    "kelas": 5,
+    "mapel": "pjok",
+    "nomor": 5,
+    "judul": "Menjadi Sehat dan Aktif",
+    "konsep": "risiko gaya hidup tidak sehat, cara membaca label gizi, dan cara memenuhi kebutuhan gizi harian untuk hidup aktif",
+    "tujuan": [
+      "Peserta didik dapat mengidentifikasi risiko kesehatan akibat gaya hidup dan pencegahan melalui aktivitas jasmani berdasarkan rekomendasi otoritas kesehatan. Peserta didik juga dapat mengidentifikasi dan menerapkan pola makan sehat untuk mendukung gaya hidup aktif. Selain itu, memilih makanan sehat untuk menunjang aktivitas jasmani berdasarkan informasi kandungan gizi pada makanan."
+    ],
+    "sumber": "Buku Siswa PJOK SD/MI Kelas V (2024) hlm. 143-180; Panduan Guru PJOK SD/MI Kelas V (2024) hlm. 13-16, 211-266",
+    "catatan": "Subbab A-C mengikuti Buku Siswa dan Panduan Guru. Lima soal pilihan ganda Uji Kompetensi (BS hlm. 178, kunci BG hlm. 238) dipakai; soal lain adaptasi dari isi buku; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "gaya hidup",
+      "arti": "Kebiasaan sehari-hari, misalnya cara bermain, bergerak, dan makan."
+    },
+    {
+      "kata": "perilaku sedenter",
+      "arti": "Kebiasaan kurang gerak, seperti terlalu lama duduk menonton layar."
+    },
+    {
+      "kata": "makanan cepat saji",
+      "arti": "Makanan praktis yang sering tinggi gula, garam, lemak, dan pengawet."
+    },
+    {
+      "kata": "label gizi",
+      "arti": "Keterangan pada kemasan tentang isi dan kandungan gizi makanan atau minuman."
+    },
+    {
+      "kata": "takaran saji",
+      "arti": "Jumlah makanan untuk satu kali makan yang dipakai sebagai dasar nilai gizi di label."
+    },
+    {
+      "kata": "AKG",
+      "arti": "Angka Kecukupan Gizi: persen kebutuhan gizi harian yang dipenuhi satu takaran saji."
+    },
+    {
+      "kata": "gizi seimbang",
+      "arti": "Makanan beragam yang memberi karbohidrat, protein, lemak, vitamin, mineral, dan air secukupnya."
+    },
+    {
+      "kata": "dehidrasi",
+      "arti": "Keadaan tubuh kekurangan cairan."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "game-tanpa-batas",
+      "anggapan": "Bermain gim daring boleh berjam-jam asal tugas selesai.",
+      "pelurusan": "Bermain gawai perlu dibatasi; terlalu lama membuat kurang gerak dan bisa kecanduan."
+    },
+    {
+      "id": "minuman-susu-sehat",
+      "anggapan": "Minuman kemasan rasa susu pasti sehat karena isinya susu.",
+      "pelurusan": "Baca labelnya: ada minuman yang gulanya lebih banyak daripada susunya."
+    },
+    {
+      "id": "lemak-selalu-buruk",
+      "anggapan": "Semua lemak buruk dan harus dihindari.",
+      "pelurusan": "Tubuh butuh lemak sehat, misalnya dari ikan dan kacang-kacangan."
+    },
+    {
+      "id": "lewat-sarapan",
+      "anggapan": "Tidak sarapan membuat badan lebih ideal.",
+      "pelurusan": "Melewatkan sarapan membuat sangat lapar di siang hari dan cenderung makan berlebihan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "gaya-hidup-digital",
+      "judul": "Gaya hidup anak di era digital",
+      "penjelasan": [
+        "Telepon genggam dipakai untuk berkomunikasi, mencari informasi, dan hiburan seperti gim daring.",
+        "Bermain gim memang menyenangkan, bahkan ada yang berprestasi di e-sports.",
+        "Namun, waktu bermain telepon genggam harus dibatasi.",
+        "Luangkan waktu untuk bergerak dan bermain di taman atau lapangan.",
+        "Bermain gawai berlebihan membuat anak suka menyendiri dan kurang bergerak.",
+        "Seimbangkan teknologi dengan aktivitas fisik, istirahat cukup, dan bertemu orang secara langsung."
+      ],
+      "contoh": [
+        "Bermain sepak bola sepulang sekolah.",
+        "Membantu ayah di kebun."
+      ],
+      "ideInteraksi": "Anak membagi jam satu hari untuk tokoh: sekolah, bermain di luar, gawai, makan, dan tidur; Kak Tata memberi tanda bila waktu gawai terlalu banyak.",
+      "gambar": [
+        "Anak asyik bermain gim di telepon genggam.",
+        "Anak yang sama bermain di lapangan bersama teman."
+      ]
+    },
+    {
+      "id": "dampak-kurang-gerak",
+      "judul": "Dampak kurang gerak dan kecanduan gawai",
+      "penjelasan": [
+        "Perilaku sedenter adalah kebiasaan kurang gerak, misalnya lama menonton layar.",
+        "Kurang gerak bisa menyebabkan berat badan berlebih, gangguan tidur, dan masalah penglihatan.",
+        "Duduk diam lebih dari dua jam bisa menyebabkan obesitas pada anak.",
+        "Bermain gawai tiga jam sehari termasuk rentan kecanduan.",
+        "Kecanduan membuat sulit mengendalikan diri, malas belajar, dan gelisah tanpa gawai.",
+        "Cegah dengan hobi di luar ruangan dan disiplin membatasi gawai."
+      ],
+      "contoh": [
+        "Mengganti satu jam gim dengan bersepeda.",
+        "Mencatat lama bermain gim setiap hari."
+      ],
+      "ideInteraksi": "Anak mengisi tabel waktu bermain gim tokoh pagi, siang, sore, dan malam, lalu melihat totalnya dan memilih kegiatan pengganti.",
+      "gambar": [
+        "Infografik dampak kecanduan gim: mata lelah, kurang tidur, berat badan naik, gelisah.",
+        "Tiga tip: hobi di luar, pahami pentingnya bergerak, disiplin gawai."
+      ]
+    },
+    {
+      "id": "cepat-saji",
+      "judul": "Makanan cepat saji",
+      "penjelasan": [
+        "Saat lama bermain gim, kita mudah lapar dan memilih makanan cepat saji.",
+        "Contohnya mi instan, minuman bersoda, dan ayam bersaus.",
+        "Makanan ini praktis, tetapi sering mengandung pengawet, gula, garam, dan lemak tinggi.",
+        "Gerakan Sekolah Sehat mengajak kita mengurangi makanan cepat saji dan minuman berpemanis.",
+        "Kurang gerak ditambah pola makan tidak sehat membuat tubuh rentan sakit.",
+        "Kebiasaan buruk itu sulit diputus, jadi mulailah berubah sekarang."
+      ],
+      "contoh": [
+        "Mengganti minuman bersoda dengan air putih.",
+        "Mengganti mi instan dengan nasi dan sayur."
+      ],
+      "ideInteraksi": "Anak membuat poster digital dengan menempelkan gambar dampak kebiasaan gim berlebihan dan makanan cepat saji.",
+      "gambar": [
+        "Meja berisi mi instan, minuman bersoda, ayam bersaus di dekat telepon genggam."
+      ]
+    },
+    {
+      "id": "label-kemasan",
+      "judul": "Isi label kemasan",
+      "penjelasan": [
+        "Dulu anak-anak lebih banyak makan jajanan tradisional seperti klepon, getuk, dan kue cucur.",
+        "Kini banyak anak memilih makanan dan minuman kemasan.",
+        "Kemasan memuat nama produk, label halal, komposisi, dan nilai gizi.",
+        "Ada juga izin edar, berat atau isi, tanggal kedaluwarsa, dan tempat produksi.",
+        "Beberapa label memberi peringatan untuk orang yang punya alergi.",
+        "Label gizi membantu memilih makanan dan membatasi gula serta garam."
+      ],
+      "contoh": [
+        "Membaca tanggal kedaluwarsa sebelum membeli.",
+        "Melihat komposisi keripik."
+      ],
+      "ideInteraksi": "Anak mengetuk bagian-bagian kemasan; tiap bagian menyala dan Kak Tata menyebut namanya.",
+      "gambar": [
+        "Jajanan tradisional: klepon, onde-onde, serabi, getuk, cendol.",
+        "Kemasan dengan delapan bagian label ditandai."
+      ]
+    },
+    {
+      "id": "zat-gizi",
+      "judul": "Zat gizi utama",
+      "penjelasan": [
+        "Karbohidrat adalah sumber energi utama untuk bergerak.",
+        "Karbohidrat kompleks dari biji-bijian utuh memberi energi stabil; gula olahan cepat menaikkan gula darah.",
+        "Protein membangun dan memperbaiki otot, dari kacang, tahu, tempe, daging, ikan, dan telur.",
+        "Lemak sehat dari ikan dan kacang-kacangan dibutuhkan untuk energi dan melindungi organ.",
+        "Vitamin dan mineral dari buah, sayur, dan lauk menjaga kekebalan tubuh dan tulang.",
+        "Air menjaga tubuh tetap terhidrasi; minumlah sebelum, selama, dan sesudah beraktivitas.",
+        "Tanda dehidrasi: urine gelap, mulut dan kulit kering, badan lelah."
+      ],
+      "contoh": [
+        "Tempe dan tahu sebagai protein nabati.",
+        "Semangka dan jeruk mengandung banyak air."
+      ],
+      "ideInteraksi": "Anak menyeret kartu makanan lokal ke kotak zat gizi: karbohidrat, protein, lemak sehat, vitamin dan mineral, atau air.",
+      "gambar": [
+        "Lima kelompok zat gizi dengan contoh makanan Indonesia.",
+        "Tabel vitamin A-K dan mineral beserta sumbernya."
+      ]
+    },
+    {
+      "id": "baca-label-gizi",
+      "judul": "Membaca informasi nilai gizi",
+      "penjelasan": [
+        "Takaran saji adalah jumlah untuk satu kali makan.",
+        "Kalau makan lebih dari satu takaran, gizi dan kalori yang masuk ikut bertambah.",
+        "%AKG menunjukkan berapa persen kebutuhan harian dipenuhi satu takaran saji.",
+        "Jika %AKG lebih dari 20%, kandungan gizi itu termasuk tinggi.",
+        "Perhatikan lemak total, gula, dan natrium atau garam.",
+        "Satu kaleng minuman bersoda 350 ml rata-rata berisi gula sekitar sepuluh sendok teh.",
+        "Terlalu sering minum minuman manis meningkatkan risiko diabetes."
+      ],
+      "contoh": [
+        "Sebungkus keripik berisi dua takaran saji.",
+        "Membandingkan gula dua minuman kemasan."
+      ],
+      "ideInteraksi": "Anak membaca label rekaan, lalu menjawab berapa takaran saji dan apakah %AKG gula termasuk tinggi.",
+      "gambar": [
+        "Contoh label informasi nilai gizi dengan takaran saji, %AKG, lemak, gula, natrium.",
+        "Sepuluh sendok teh gula di samping kaleng minuman bersoda."
+      ]
+    },
+    {
+      "id": "menu-harian",
+      "judul": "Menu sehat sepanjang hari",
+      "penjelasan": [
+        "Makanan sehat tidak harus dimakan sekaligus, yang penting beragam dan seimbang setiap hari.",
+        "Sarapan memberi energi pagi, misalnya bubur ayam dengan wortel, singkong rebus, atau telur rebus.",
+        "Melewatkan sarapan membuat sangat lapar di siang hari dan cenderung makan berlebihan.",
+        "Bekal makan siang bisa berisi nasi, ayam panggang, sayur kukus, dan buah.",
+        "Makan malam kaya gizi, misalnya ikan bakar dan sup sayur, atau tahu dan tempe.",
+        "Camilan sehat bisa potongan buah, kacang-kacangan, dan biji-bijian.",
+        "Minumlah air yang cukup dan kurangi makanan bergula tinggi."
+      ],
+      "contoh": [
+        "Sarapan singkong rebus dan telur rebus.",
+        "Camilan potongan pepaya berbentuk bintang."
+      ],
+      "ideInteraksi": "Anak menyusun menu sarapan, bekal siang, makan malam, dan camilan dari kartu makanan; piring menyala bila zat gizinya lengkap.",
+      "gambar": [
+        "Empat piring: sarapan, bekal makan siang, makan malam, camilan sehat.",
+        "Camilan sehat dari buah dibandingkan camilan manis seperti kukis dan keripik."
+      ]
+    },
+    {
+      "id": "pilih-makanan-luar",
+      "judul": "Memilih makanan di luar rumah",
+      "penjelasan": [
+        "Di sekolah, pilih jajanan yang bersih, aman, dan bergizi.",
+        "Contohnya susu segar, sate telur puyuh, kacang tanah, kentang kukus, dan singkong rebus.",
+        "Di warung atau restoran, pilih makanan rendah garam dan perbanyak sayur serta buah.",
+        "Jangan menambahkan garam dapur lagi pada makanan.",
+        "Di pesta, pilih porsi sehat dan menu bersayur; jangan datang dengan perut kosong.",
+        "Bekal dari rumah lebih terjaga kebersihannya.",
+        "Saat membawa bekal, pilih makanan yang tidak mudah basi dan simpan dengan baik."
+      ],
+      "contoh": [
+        "Membawa air minum dari rumah.",
+        "Memilih puding buah di kantin."
+      ],
+      "ideInteraksi": "Anak berkeliling kantin sekolah di layar dan memilih makanan beserta alasannya.",
+      "gambar": [
+        "Kantin sekolah dengan jajanan sehat dan kurang sehat.",
+        "Warung makan dengan menu sayur dan buah."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membaca label gizi makanan kemasan di rumah dan membandingkan kandungan gulanya.",
+      "belum-konsisten": "Buat bersama jadwal harian yang membatasi waktu gawai dan menyediakan waktu bermain di luar.",
+      "perlu-didampingi": "Dampingi anak menyusun menu sarapan dan bekal sehat dari bahan yang ada di rumah."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Gaya hidup di era digital",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Dampak kurang gerak",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang bukan akibat buruk kurang gerak dan terlalu lama menatap layar telepon genggam?",
+                "pilihan": [
+                  {
+                    "id": "lelah",
+                    "label": "tubuh mudah lelah"
+                  },
+                  {
+                    "id": "mata",
+                    "label": "gangguan penglihatan"
+                  },
+                  {
+                    "id": "obes",
+                    "label": "berat tubuh berlebih (obesitas)"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "kualitas tidur membaik"
+                  }
+                ],
+                "kunci": "tidur",
+                "petunjuk": "Cari yang justru baik bagi tubuh.",
+                "alasan": "Kurang gerak dan layar berlebihan menyebabkan lelah, gangguan penglihatan, obesitas, dan gangguan tidur, bukan tidur membaik."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa yang dimaksud perilaku sedenter?",
+                "pilihan": [
+                  {
+                    "id": "olahraga",
+                    "label": "Kebiasaan berolahraga setiap hari"
+                  },
+                  {
+                    "id": "makan",
+                    "label": "Kebiasaan makan sayur dan buah"
+                  },
+                  {
+                    "id": "tidur",
+                    "label": "Kebiasaan tidur cukup"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Kebiasaan kurang gerak, seperti lama menonton layar"
+                  }
+                ],
+                "kunci": "diam",
+                "petunjuk": "Sedenter berarti cenderung tidak aktif.",
+                "alasan": "Perilaku sedenter adalah gaya hidup kurang gerak, misalnya terlalu lama menonton televisi atau telepon genggam."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Batas waktu gawai",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Menurut Kemenkes, bermain gawai berapa jam sehari sudah rentan kecanduan?",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "3 jam sehari"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "Setengah jam sehari"
+                  },
+                  {
+                    "id": "sepuluh",
+                    "label": "10 menit sehari"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "Tidak ada batasnya"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Lihat kotak Info di buku.",
+                "alasan": "Kemenkes menyebut bermain gawai 3 jam sehari termasuk rentan kecanduan."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana cara yang tepat untuk menghindari kecanduan gawai?",
+                "pilihan": [
+                  {
+                    "id": "tambah",
+                    "label": "Menambah waktu bermain gim"
+                  },
+                  {
+                    "id": "malam",
+                    "label": "Bermain gim sampai larut malam"
+                  },
+                  {
+                    "id": "hobi",
+                    "label": "Melakukan hobi di luar ruangan dan membatasi gawai"
+                  },
+                  {
+                    "id": "sendiri",
+                    "label": "Menyendiri di kamar seharian"
+                  }
+                ],
+                "kunci": "hobi",
+                "petunjuk": "Ada tiga tip di buku.",
+                "alasan": "Tipnya: melakukan hobi di luar ruangan, memahami pentingnya bergerak aktif, dan disiplin bermain gawai."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Makanan cepat saji",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Dampak buruk bila anak sering makan makanan cepat saji adalah ...",
+                "pilihan": [
+                  {
+                    "id": "kronis",
+                    "label": "peningkatan risiko penyakit kronis"
+                  },
+                  {
+                    "id": "fokus",
+                    "label": "meningkatkan fokus belajar"
+                  },
+                  {
+                    "id": "stamina",
+                    "label": "peningkatan stamina"
+                  },
+                  {
+                    "id": "otot",
+                    "label": "meningkatkan kekuatan otot"
+                  }
+                ],
+                "kunci": "kronis",
+                "petunjuk": "Makanan cepat saji tinggi gula, garam, dan lemak.",
+                "alasan": "Kebiasaan makan makanan cepat saji meningkatkan risiko masalah kesehatan dan penyakit kronis."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Sering makan makanan tinggi gula dan lemak dapat menyebabkan ...",
+                "pilihan": [
+                  {
+                    "id": "metab",
+                    "label": "peningkatan metabolisme"
+                  },
+                  {
+                    "id": "gigi",
+                    "label": "kesehatan gigi yang lebih baik"
+                  },
+                  {
+                    "id": "obes",
+                    "label": "risiko obesitas dan diabetes"
+                  },
+                  {
+                    "id": "stamina",
+                    "label": "peningkatan stamina"
+                  }
+                ],
+                "kunci": "obes",
+                "petunjuk": "Ingat bahaya minuman manis.",
+                "alasan": "Gula dan lemak berlebih meningkatkan risiko obesitas dan diabetes."
+              }
+            ]
+          },
+          {
+            "id": "p1-d",
+            "ringkas": "Gawai, kebiasaan, dan pengganti",
+            "varian": [
+              {
+                "id": "p1-d1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan kebiasaan dengan pengganti yang lebih sehat.",
+                "pasangan": [
+                  {
+                    "kiri": "Bermain gim berjam-jam",
+                    "kanan": "Bersepeda atau bermain bola di luar"
+                  },
+                  {
+                    "kiri": "Minum minuman bersoda",
+                    "kanan": "Minum air putih"
+                  },
+                  {
+                    "kiri": "Makan mi instan saat lapar",
+                    "kanan": "Makan nasi, lauk, dan sayur"
+                  },
+                  {
+                    "kiri": "Jajan camilan manis",
+                    "kanan": "Makan potongan buah segar"
+                  }
+                ],
+                "petunjuk": "Pilih yang membuat tubuh bergerak atau bergizi.",
+                "alasan": "Setiap kebiasaan kurang sehat bisa diganti dengan aktivitas fisik atau makanan dan minuman yang bergizi."
+              },
+              {
+                "id": "p1-d2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan dampak kecanduan gim dengan contohnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Pengendalian diri kurang",
+                    "kanan": "Sulit berhenti bermain walau sudah waktunya tidur"
+                  },
+                  {
+                    "kiri": "Motivasi belajar turun",
+                    "kanan": "Malas mengerjakan tugas sekolah"
+                  },
+                  {
+                    "kiri": "Interaksi langsung berkurang",
+                    "kanan": "Jarang mengobrol dengan keluarga"
+                  }
+                ],
+                "petunjuk": "Lihat dampak kecanduan gim menurut Kemenkes.",
+                "alasan": "Kecanduan gim membuat pengendalian diri kurang, motivasi belajar turun, dan interaksi langsung berkurang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Label gizi dan zat gizi",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Gunanya membaca label",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa manfaat membaca label gizi pada makanan?",
+                "pilihan": [
+                  {
+                    "id": "rasa",
+                    "label": "untuk mengetahui rasa makanan"
+                  },
+                  {
+                    "id": "harga",
+                    "label": "untuk menentukan harga produk"
+                  },
+                  {
+                    "id": "nutrisi",
+                    "label": "untuk memahami kandungan kalori dan nutrisi"
+                  },
+                  {
+                    "id": "warna",
+                    "label": "untuk mengetahui warna kemasan"
+                  }
+                ],
+                "kunci": "nutrisi",
+                "petunjuk": "Label gizi berisi informasi nilai gizi.",
+                "alasan": "Label gizi membantu kita memahami kandungan kalori dan nutrisi sehingga bisa memilih makanan yang sehat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Bagian label yang menunjukkan batas waktu aman makanan dikonsumsi adalah ...",
+                "pilihan": [
+                  {
+                    "id": "komposisi",
+                    "label": "Komposisi"
+                  },
+                  {
+                    "id": "nilai",
+                    "label": "Nilai gizi"
+                  },
+                  {
+                    "id": "halal",
+                    "label": "Label halal"
+                  },
+                  {
+                    "id": "kedaluwarsa",
+                    "label": "Tanggal kedaluwarsa"
+                  }
+                ],
+                "kunci": "kedaluwarsa",
+                "petunjuk": "Lihat gambar bagian-bagian label kemasan.",
+                "alasan": "Setiap bagian label punya peran: bahan, batas waktu aman, kandungan gizi, dan kehalalan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Takaran saji dan AKG",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Sebungkus keripik berisi dua takaran saji. Kamu menghabiskan semuanya. Gizi dan kalori yang masuk ...",
+                "pilihan": [
+                  {
+                    "id": "sama",
+                    "label": "sama dengan yang tertulis di label"
+                  },
+                  {
+                    "id": "setengah",
+                    "label": "setengah dari yang tertulis"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "dua kali yang tertulis di label"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "tidak ada sama sekali"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Nilai di label untuk satu takaran saji.",
+                "alasan": "Nilai gizi di label dihitung untuk satu takaran saji; dua takaran berarti dua kali lipat."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Label menunjukkan %AKG gula 25%. Artinya kandungan gula itu ...",
+                "pilihan": [
+                  {
+                    "id": "rendah",
+                    "label": "termasuk rendah"
+                  },
+                  {
+                    "id": "nol",
+                    "label": "tidak ada gulanya"
+                  },
+                  {
+                    "id": "cukup",
+                    "label": "sudah memenuhi semua kebutuhan sehari"
+                  },
+                  {
+                    "id": "tinggi",
+                    "label": "termasuk tinggi karena lebih dari 20%"
+                  }
+                ],
+                "kunci": "tinggi",
+                "petunjuk": "Buku memberi batas 20%.",
+                "alasan": "Bila %AKG lebih dari 20%, kandungan zat gizi itu termasuk tinggi."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Zat gizi dan sumbernya",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan zat gizi dengan fungsinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Karbohidrat",
+                    "kanan": "Sumber energi utama"
+                  },
+                  {
+                    "kiri": "Protein",
+                    "kanan": "Membangun dan memperbaiki otot"
+                  },
+                  {
+                    "kiri": "Lemak sehat",
+                    "kanan": "Cadangan energi dan pelindung organ"
+                  },
+                  {
+                    "kiri": "Air",
+                    "kanan": "Menjaga tubuh tetap terhidrasi"
+                  }
+                ],
+                "petunjuk": "Ingat lima komponen gizi utama.",
+                "alasan": "Karbohidrat memberi energi, protein membangun otot, lemak menyimpan energi dan melindungi organ, air mencegah dehidrasi."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan makanan dengan zat gizi utamanya.",
+                "pasangan": [
+                  {
+                    "kiri": "Tahu dan tempe",
+                    "kanan": "Protein nabati"
+                  },
+                  {
+                    "kiri": "Singkong rebus",
+                    "kanan": "Karbohidrat"
+                  },
+                  {
+                    "kiri": "Jeruk",
+                    "kanan": "Vitamin C"
+                  },
+                  {
+                    "kiri": "Ikan",
+                    "kanan": "Lemak sehat dan protein"
+                  }
+                ],
+                "petunjuk": "Lihat contoh sumber zat gizi di buku.",
+                "alasan": "Tahu dan tempe protein nabati, singkong karbohidrat, jeruk vitamin C, ikan memberi protein dan lemak sehat."
+              }
+            ]
+          },
+          {
+            "id": "p2-d",
+            "ringkas": "Gula dan cairan tubuh",
+            "varian": [
+              {
+                "id": "p2-d1",
+                "jenis": "pilihan",
+                "tanya": "Satu kaleng minuman bersoda 350 ml rata-rata berisi gula sekitar ...",
+                "pilihan": [
+                  {
+                    "id": "1",
+                    "label": "satu sendok teh"
+                  },
+                  {
+                    "id": "10",
+                    "label": "sepuluh sendok teh"
+                  },
+                  {
+                    "id": "0",
+                    "label": "tanpa gula"
+                  },
+                  {
+                    "id": "2",
+                    "label": "dua sendok teh"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Sekitar 39 gram gula.",
+                "alasan": "Satu kaleng minuman bersoda berisi rata-rata 39 gram gula, sekitar sepuluh sendok teh."
+              },
+              {
+                "id": "p2-d2",
+                "jenis": "pilihan",
+                "tanya": "Mana tanda tubuh kekurangan cairan atau dehidrasi?",
+                "pilihan": [
+                  {
+                    "id": "segar",
+                    "label": "Badan terasa segar"
+                  },
+                  {
+                    "id": "gelap",
+                    "label": "Urine gelap dan mulut kering"
+                  },
+                  {
+                    "id": "jernih",
+                    "label": "Urine jernih"
+                  },
+                  {
+                    "id": "lembap",
+                    "label": "Kulit lembap"
+                  }
+                ],
+                "kunci": "gelap",
+                "petunjuk": "Tubuh kekurangan air.",
+                "alasan": "Dehidrasi ditandai urine gelap, mulut dan kulit kering, serta badan lelah."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Memenuhi kebutuhan gizi harian",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Sarapan dan bekal",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa sarapan penting?",
+                "pilihan": [
+                  {
+                    "id": "ngantuk",
+                    "label": "Supaya mengantuk di kelas"
+                  },
+                  {
+                    "id": "diet",
+                    "label": "Supaya tidak perlu makan siang"
+                  },
+                  {
+                    "id": "manis",
+                    "label": "Supaya bisa makan camilan manis"
+                  },
+                  {
+                    "id": "energi",
+                    "label": "Memberi energi dan mencegah makan berlebihan"
+                  }
+                ],
+                "kunci": "energi",
+                "petunjuk": "Apa yang terjadi bila sarapan dilewatkan?",
+                "alasan": "Sarapan memberi energi pagi; melewatkannya membuat sangat lapar di siang hari dan makan berlebihan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana bekal makan siang yang seimbang?",
+                "pilihan": [
+                  {
+                    "id": "lengkap",
+                    "label": "Nasi, ayam panggang, sayur kukus, dan buah"
+                  },
+                  {
+                    "id": "mi",
+                    "label": "Mi instan dan minuman bersoda"
+                  },
+                  {
+                    "id": "keripik",
+                    "label": "Keripik dan permen"
+                  },
+                  {
+                    "id": "kue",
+                    "label": "Kue manis saja"
+                  }
+                ],
+                "kunci": "lengkap",
+                "petunjuk": "Ada karbohidrat, protein, sayur, dan buah.",
+                "alasan": "Nasi, ayam panggang, sayur kukus, dan buah memberi karbohidrat, protein, vitamin, dan mineral."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Camilan sehat",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Mana camilan yang sehat?",
+                "pilihan": [
+                  {
+                    "id": "kukis",
+                    "label": "Kukis manis"
+                  },
+                  {
+                    "id": "buah",
+                    "label": "Potongan buah segar"
+                  },
+                  {
+                    "id": "es",
+                    "label": "Es krim"
+                  },
+                  {
+                    "id": "keripik",
+                    "label": "Keripik berperisa"
+                  }
+                ],
+                "kunci": "buah",
+                "petunjuk": "Pilih yang segar dan bergizi.",
+                "alasan": "Potongan buah segar, kacang-kacangan, dan biji-bijian adalah camilan sehat."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana contoh menu sarapan sehat dari buku?",
+                "pilihan": [
+                  {
+                    "id": "soda",
+                    "label": "Permen dan minuman bersoda"
+                  },
+                  {
+                    "id": "gorengan",
+                    "label": "Gorengan dan teh manis"
+                  },
+                  {
+                    "id": "lewat",
+                    "label": "Tidak sarapan sama sekali"
+                  },
+                  {
+                    "id": "singkong",
+                    "label": "Singkong rebus dan telur rebus"
+                  }
+                ],
+                "kunci": "singkong",
+                "petunjuk": "Ingat contoh menu harian.",
+                "alasan": "Buku memberi contoh menu sehat untuk sarapan, makan siang, makan malam, dan camilan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Makan di luar rumah",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Saat memilih makanan di restoran atau di luar rumah, yang harus diperhatikan adalah ...",
+                "pilihan": [
+                  {
+                    "id": "mahal",
+                    "label": "memilih makanan dengan harga mahal"
+                  },
+                  {
+                    "id": "gizi",
+                    "label": "memperhatikan keseimbangan gizi"
+                  },
+                  {
+                    "id": "penyedap",
+                    "label": "memilih makanan dengan penyedap rasa"
+                  },
+                  {
+                    "id": "viral",
+                    "label": "hanya memilih makanan yang sedang viral"
+                  }
+                ],
+                "kunci": "gizi",
+                "petunjuk": "Yang penting isi gizinya.",
+                "alasan": "Di luar rumah, pilih makanan dengan gizi seimbang, rendah garam, dan banyak sayur serta buah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Menurut tip Kemenkes, apa yang dilakukan saat makan di warung?",
+                "pilihan": [
+                  {
+                    "id": "tambah",
+                    "label": "Menambah garam supaya enak"
+                  },
+                  {
+                    "id": "goreng",
+                    "label": "Hanya memilih gorengan"
+                  },
+                  {
+                    "id": "soda",
+                    "label": "Memesan minuman bersoda"
+                  },
+                  {
+                    "id": "garam",
+                    "label": "Tidak menambahkan garam dapur lagi"
+                  }
+                ],
+                "kunci": "garam",
+                "petunjuk": "Makanan sudah mengandung natrium.",
+                "alasan": "Pilih makanan rendah natrium, perbanyak sayur dan buah, dan jangan menambahkan garam dapur."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Bekal dan jajanan sekolah",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Makanan apa yang tepat dibawa sebagai bekal keluar rumah?",
+                "pilihan": [
+                  {
+                    "id": "basi",
+                    "label": "Makanan yang cepat basi"
+                  },
+                  {
+                    "id": "tahan",
+                    "label": "Makanan yang tidak mudah basi"
+                  },
+                  {
+                    "id": "banyak",
+                    "label": "Makanan sebanyak mungkin"
+                  },
+                  {
+                    "id": "bebas",
+                    "label": "Makanan apa saja tanpa dipikirkan"
+                  }
+                ],
+                "kunci": "tahan",
+                "petunjuk": "Ingat empat tip membawa bekal.",
+                "alasan": "Buku memberi empat tip berurutan: pertimbangkan kebutuhan, pilih makanan tahan lama, simpan dengan baik, bawa alat makan."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Jajanan sekolah yang menjadi sumber protein adalah ...",
+                "pilihan": [
+                  {
+                    "id": "kacang",
+                    "label": "Kacang tanah"
+                  },
+                  {
+                    "id": "puyuh",
+                    "label": "Sate telur puyuh"
+                  },
+                  {
+                    "id": "kentang",
+                    "label": "Kentang kukus"
+                  },
+                  {
+                    "id": "permen",
+                    "label": "Permen"
+                  }
+                ],
+                "kunci": "puyuh",
+                "petunjuk": "Lihat anjuran jajanan sehat Kemenkes.",
+                "alasan": "Telur puyuh sumber protein, kacang tanah sumber lemak sehat, kentang kukus sumber karbohidrat."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Batasi waktu gawai dan luangkan waktu bergerak di luar ruangan.",
+    "Kurang gerak dan makanan cepat saji meningkatkan risiko obesitas dan penyakit.",
+    "Label gizi menunjukkan takaran saji, %AKG, dan kandungan gula, lemak, serta garam.",
+    "Tubuh butuh karbohidrat, protein, lemak sehat, vitamin, mineral, dan air.",
+    "Sarapan, bekal, makan malam, dan camilan sehat memenuhi gizi harian."
+  ]
+}

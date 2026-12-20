@@ -12,3 +12,4 @@ Urutan mengikuti buku. Subbab A, B, C, ... mengikuti buku; bagian penutup tiap b
 | 2 | Berpikir Cerdas, Bergerak Taktis | `pjok-5-2` | `bab-02-berpikir-cerdas-bergerak-taktis/` | 41-82 | Terampil Bergerak, Belajar melalui Gerak | `pjok-5-1`, `pjok-4-2` | review-guru |
 | 3 | Aturan Baru, Permainan Seru | `pjok-5-3` | `bab-03-aturan-baru-permainan-seru/` | 83-106 | Belajar melalui Gerak | `pjok-5-2`, `pjok-4-2` | review-guru |
 | 4 | Komunitas Kesehatan | `pjok-5-4` | `bab-04-komunitas-kesehatan/` | 107-142 | Belajar melalui Gerak, Bergaya Hidup Aktif | `pjok-4-4` | review-guru |
+| 5 | Menjadi Sehat dan Aktif | `pjok-5-5` | `bab-05-menjadi-sehat-dan-aktif/` | 143-180 | Memilih Hidup yang Menyehatkan | `pjok-4-5` | review-guru |
