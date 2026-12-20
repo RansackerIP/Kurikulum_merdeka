@@ -10,7 +10,7 @@ Urutan mengikuti buku. Buku tidak memakai subbab A, B, C: subbab tiap bab = akti
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Mengenal Perasaan | `bin-2-1` | `bab-01-mengenal-perasaan/` | 1-18 / 31-56 | – | review-guru |
 | 2 | Menjaga Kesehatan | `bin-2-2` | `bab-02-menjaga-kesehatan/` | 19-38 / 57-80 | `bin-2-1` | review-guru |
-| 3 | Berhati-hati di Mana Saja | `bin-2-3` | – | 39-62 / 81-110 | – | mentah |
+| 3 | Berhati-hati di Mana Saja | `bin-2-3` | `bab-03-berhati-hati-di-mana-saja/` | 39-62 / 81-110 | `bin-2-2` | review-guru |
 | 4 | Keluargaku Unik | `bin-2-4` | – | 63-86 / 111-134 | – | mentah |
 | 5 | Berteman dalam Keragaman | `bin-2-5` | – | 87-110 / 135-160 | – | mentah |
 | 6 | Bijak Memakai Uang | `bin-2-6` | – | 111-134 / 161-182 | – | mentah |

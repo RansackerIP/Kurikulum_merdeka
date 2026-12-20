@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 2 | bahasa-indonesia | 1 | Mengenal Perasaan | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-01-mengenal-perasaan/ |
 | 2 | bahasa-indonesia | 2 | Menjaga Kesehatan | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-02-menjaga-kesehatan/ |
+| 2 | bahasa-indonesia | 3 | Berhati-hati di Mana Saja | review-guru | 2026-12-20 | konten/kelas-2/bahasa-indonesia/bab-03-berhati-hati-di-mana-saja/ |
