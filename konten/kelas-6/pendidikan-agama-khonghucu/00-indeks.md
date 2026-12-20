@@ -15,5 +15,5 @@ Prasyarat lintas kelas disimpulkan penyusun (buku tidak menulis prasyarat).
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Penciptaan Alam Semesta | `khonghucu-6-1` | `bab-01-penciptaan-alam-semesta/` | 1-34 / 47-74 | `khonghucu-5-1`, `khonghucu-4-1` | review-guru |
 | 2 | San Cai | `khonghucu-6-2` | `bab-02-san-cai/` | 35-72 / 75-102 | `khonghucu-6-1`, `khonghucu-3-3` | review-guru |
-| 3 | Sila-Sila dalam Agama Khonghucu | `khonghucu-6-3` | `bab-03-sila-sila-dalam-agama-khonghucu/` | 73-130 / 103-144 | – | mentah |
+| 3 | Sila-Sila dalam Agama Khonghucu | `khonghucu-6-3` | `bab-03-sila-sila-dalam-agama-khonghucu/` | 73-130 / 103-144 | `khonghucu-6-2`, `khonghucu-4-1` | review-guru |
 | 4 | Sejarah Agama Khonghucu di Indonesia | `khonghucu-6-4` | `bab-04-sejarah-agama-khonghucu-di-indonesia/` | 131-156 / 145-163 | – | mentah |

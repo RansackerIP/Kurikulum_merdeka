@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pendidikan-agama-khonghucu | 1 | Penciptaan Alam Semesta | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-01-penciptaan-alam-semesta/ |
 | 6 | pendidikan-agama-khonghucu | 2 | San Cai | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-02-san-cai/ |
+| 6 | pendidikan-agama-khonghucu | 3 | Sila-Sila dalam Agama Khonghucu | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-03-sila-sila-dalam-agama-khonghucu/ |
