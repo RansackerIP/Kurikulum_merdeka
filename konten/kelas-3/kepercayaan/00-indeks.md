@@ -14,7 +14,7 @@ Prasyarat antarbab adalah usulan penyusun; buku tidak menyebutnya. Lirik lagu ci
 | 1 | Jejak Para Leluhur | `kepercayaan-3-1` | `bab-01-jejak-para-leluhur/` | 1-16 / 13-36 | `kepercayaan-2-6` | review-guru |
 | 2 | Rumah Kita, Indonesia | `kepercayaan-3-2` | `bab-02-rumah-kita-indonesia/` | 17-32 / 37-62 | `kepercayaan-2-1`, `kepercayaan-2-4` | review-guru |
 | 3 | Saya Seorang Penghayat | `kepercayaan-3-3` | `bab-03-saya-seorang-penghayat/` | 33-48 / 63-84 | `kepercayaan-3-1` | review-guru |
-| 4 | Selalu Ingat Tuhan | `kepercayaan-3-4` | `bab-04-selalu-ingat-tuhan/` | 49-64 / 85-106 | `kepercayaan-2-5` | mentah |
+| 4 | Selalu Ingat Tuhan | `kepercayaan-3-4` | `bab-04-selalu-ingat-tuhan/` | 49-64 / 85-106 | `kepercayaan-2-5` | review-guru |
 | 5 | Tuhan Maha Mendengar | `kepercayaan-3-5` | `bab-05-tuhan-maha-mendengar/` | 65-78 / 107-132 | `kepercayaan-3-4` | mentah |
 | 6 | Tuhan Yang Maha Esa | `kepercayaan-3-6` | `bab-06-tuhan-yang-maha-esa/` | 79-94 / 133-154 | `kepercayaan-2-5` | mentah |
 | 7 | Makhluk Paling Sempurna | `kepercayaan-3-7` | `bab-07-makhluk-paling-sempurna/` | 95-110 / 155-178 | `kepercayaan-3-6` | mentah |

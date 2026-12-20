@@ -137,3 +137,4 @@ Status:
 | 3 | kepercayaan | 1 | Jejak Para Leluhur | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-01-jejak-para-leluhur/` |
 | 3 | kepercayaan | 2 | Rumah Kita, Indonesia | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-02-rumah-kita-indonesia/` |
 | 3 | kepercayaan | 3 | Saya Seorang Penghayat | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-03-saya-seorang-penghayat/` |
+| 3 | kepercayaan | 4 | Selalu Ingat Tuhan | review-guru | 2026-12-20 | `konten/kelas-3/kepercayaan/bab-04-selalu-ingat-tuhan/` |
