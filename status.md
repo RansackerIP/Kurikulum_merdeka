@@ -139,3 +139,4 @@ Status:
 | 6 | kepercayaan | 3 | Indahnya Berbudi Pekerti Luhur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-03-indahnya-berbudi-pekerti-luhur/` |
 | 6 | kepercayaan | 4 | Rendah Hati dan Berjiwa Besar | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-04-rendah-hati-dan-berjiwa-besar/` |
 | 6 | kepercayaan | 5 | Bangsa Berkarakter Luhur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-05-bangsa-berkarakter-luhur/` |
+| 6 | kepercayaan | 6 | Senangnya Selalu Bersyukur | review-guru | 2026-12-20 | `konten/kelas-6/kepercayaan/bab-06-senangnya-selalu-bersyukur/` |
