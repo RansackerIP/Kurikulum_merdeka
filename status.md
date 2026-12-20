@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | seni-teater | 1 | Ayo Meniru! | review-guru | 2026-12-20 | `konten/kelas-3/seni-teater/bab-01-ayo-meniru/` |
+| 3 | seni-teater | 2 | Aku Penulis Cerita | review-guru | 2026-12-20 | `konten/kelas-3/seni-teater/bab-02-aku-penulis-cerita/` |
