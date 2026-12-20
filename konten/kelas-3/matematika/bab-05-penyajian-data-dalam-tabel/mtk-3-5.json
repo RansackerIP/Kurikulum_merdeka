@@ -1,0 +1,1276 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-3-5",
+    "kelas": 3,
+    "mapel": "mtk",
+    "nomor": 5,
+    "judul": "Penyajian Data dalam Tabel",
+    "konsep": "mengurutkan data dari terkecil ke terbesar, data terkecil, data terbesar, dan jangkauan, membandingkan data, menulis turus, menyajikan data dalam tabel, serta menentukan data paling banyak dan paling sedikit",
+    "tujuan": [
+      "Mengurutkan data dari terkecil ke terbesar dengan benar.",
+      "Membandingkan data dengan benar.",
+      "Menyajikan data dalam bentuk tabel dengan benar.",
+      "Menentukan data paling banyak dan paling sedikit dalam bentuk tabel dengan benar."
+    ],
+    "sumber": "Buku Panduan Guru Matematika SD/MI Kelas III (2022) hlm. 193-214; Buku Siswa Matematika SD/MI Kelas III (2022) hlm. 195-212.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 193. Pembagian 6 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "data",
+      "arti": "Kumpulan keterangan, misalnya nilai ulangan."
+    },
+    {
+      "kata": "urutan data",
+      "arti": "Data yang disusun dari terkecil ke terbesar atau sebaliknya."
+    },
+    {
+      "kata": "data terkecil",
+      "arti": "Nilai data yang paling kecil."
+    },
+    {
+      "kata": "data terbesar",
+      "arti": "Nilai data yang paling besar."
+    },
+    {
+      "kata": "jangkauan",
+      "arti": "Selisih data terbesar dan data terkecil."
+    },
+    {
+      "kata": "turus",
+      "arti": "Garis tegak untuk menghitung banyak data; lima ditulis satu ikat."
+    },
+    {
+      "kata": "tabel",
+      "arti": "Susunan data dalam baris dan kolom."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "lupa-data-kembar",
+      "anggapan": "Saat mengurutkan, nilai yang sama hanya ditulis sekali.",
+      "pelurusan": "Semua data ditulis, termasuk yang sama: 6 6 6 6."
+    },
+    {
+      "id": "turus-lima-tegak",
+      "anggapan": "Data kelima ditulis garis tegak kelima.",
+      "pelurusan": "Data kelima ditulis garis miring melintang empat garis tegak."
+    },
+    {
+      "id": "macam-dan-banyak",
+      "anggapan": "Banyak macam nilai dianggap sama dengan banyak data.",
+      "pelurusan": "Ada 20 data, tetapi hanya 6 macam nilai."
+    },
+    {
+      "id": "jangkauan-dijumlah",
+      "anggapan": "Jangkauan dihitung dengan menjumlah data terbesar dan terkecil.",
+      "pelurusan": "Jangkauan = data terbesar - data terkecil."
+    }
+  ],
+  "materi": [
+    {
+      "id": "mengurutkan-data",
+      "judul": "Mengurutkan data",
+      "penjelasan": [
+        "Data adalah kumpulan keterangan, misalnya banyak anggota keluarga.",
+        "Data bisa diurutkan dari terkecil ke terbesar.",
+        "Pilih data terkecil terlebih dahulu.",
+        "Lalu tulis data berikutnya yang lebih besar.",
+        "Data yang sama ditulis berdampingan.",
+        "Data juga bisa diurutkan dari terbesar ke terkecil."
+      ],
+      "contoh": [
+        "Nilai 9, 7, 5, 10 diurutkan menjadi 5, 7, 9, 10.",
+        "Nilai 6, 5, 6 diurutkan menjadi 5, 6, 6."
+      ],
+      "ideInteraksi": "Kartu nilai acak di layar. Anak menyeret kartu terkecil ke depan, satu per satu, sampai urut.",
+      "gambar": [
+        "Pak Guru dan siswa membicarakan nilai ulangan yang diurutkan.",
+        "Lembar isian nama dan banyak anggota keluarga."
+      ]
+    },
+    {
+      "id": "terbesar-terkecil",
+      "judul": "Data terbesar, terkecil, dan jangkauan",
+      "penjelasan": [
+        "Setelah diurutkan, data terkecil ada di depan.",
+        "Data terbesar ada di belakang.",
+        "Selisih data terbesar dan terkecil disebut jangkauan.",
+        "Jangkauan = nilai data terbesar - nilai data terkecil.",
+        "Nilai ulangan terkecil 5, terbesar 10.",
+        "Jangkauannya 10 - 5 = 5."
+      ],
+      "contoh": [
+        "Data 3, 5, 6, 8, 10: jangkauan 10 - 3 = 7."
+      ],
+      "ideInteraksi": "Data terkecil dan terbesar menyala di ujung barisan. Garis di antaranya menampilkan selisihnya.",
+      "gambar": [
+        "Barisan nilai urut dengan ujung kiri dan kanan disorot."
+      ]
+    },
+    {
+      "id": "membandingkan-data",
+      "judul": "Membandingkan data",
+      "penjelasan": [
+        "Data bisa dibandingkan: lebih banyak, lebih sedikit, atau sama banyak.",
+        "Hitung berapa kali sebuah nilai muncul.",
+        "Ada 6 macam nilai: 5, 6, 7, 8, 9, dan 10.",
+        "Nilai 9 didapat 5 siswa.",
+        "Nilai 10 didapat 2 siswa.",
+        "Jadi lebih banyak siswa yang mendapat nilai 9."
+      ],
+      "contoh": [
+        "Meutia 7 kelereng, Alfa 7 kelereng. Sama banyak.",
+        "Andi 2 kelereng, paling sedikit."
+      ],
+      "ideInteraksi": "Anak mengetuk sebuah nilai. Semua nilai yang sama menyala dan dihitung bersama.",
+      "gambar": [
+        "Lima anak dengan kelereng: Alen 3, Meutia 7, Galih 5, Alfa 7, Andi 2."
+      ]
+    },
+    {
+      "id": "turus",
+      "judul": "Turus atau tally",
+      "penjelasan": [
+        "Turus adalah garis tegak untuk menghitung banyak data.",
+        "Satu data ditulis satu garis tegak.",
+        "Empat data ditulis empat garis tegak.",
+        "Data kelima ditulis satu garis miring melintang.",
+        "Jadi satu ikat turus berarti 5.",
+        "Data keenam mulai ikat baru di sebelahnya."
+      ],
+      "contoh": [
+        "Tujuh data: satu ikat lima dan dua garis tegak.",
+        "Tiga data: tiga garis tegak."
+      ],
+      "ideInteraksi": "Anak mengetuk benda satu per satu. Tiap ketukan menambah satu lidi; lidi kelima jatuh miring.",
+      "gambar": [
+        "Lidi tegak 1 sampai 4, lalu lidi kelima miring di atasnya.",
+        "Turus 6, 7, 8, dan 9: satu ikat lima dan lidi tegak."
+      ]
+    },
+    {
+      "id": "tabel-data",
+      "judul": "Menyajikan data dalam tabel",
+      "penjelasan": [
+        "Tabel adalah susunan data dalam baris dan kolom.",
+        "Urutkan nilai data terlebih dahulu.",
+        "Buat tabel tiga kolom: data, turus, dan banyaknya.",
+        "Tulis tiap nilai di satu baris.",
+        "Isi turus untuk setiap data yang muncul.",
+        "Hitung turus, lalu tulis banyaknya dengan angka."
+      ],
+      "contoh": [
+        "Kata SEKOLAH ADA: huruf A ditulis turus 3, banyaknya 3.",
+        "STATISTIKA: S 2, T 3, A 2, I 2, K 1."
+      ],
+      "ideInteraksi": "Anak mengetuk huruf dalam kata. Turus bertambah di baris huruf itu dan angka di kolom banyaknya ikut berubah.",
+      "gambar": [
+        "Tabel tiga kolom: huruf, turus, banyak huruf.",
+        "Manik-manik merah, hijau, kuning dalam wadah dan tabel hasil."
+      ]
+    },
+    {
+      "id": "membaca-tabel",
+      "judul": "Membaca tabel",
+      "penjelasan": [
+        "Tabel membantu kita membaca data dengan cepat.",
+        "Lihat kolom banyaknya.",
+        "Angka terbesar menunjukkan data paling banyak.",
+        "Angka terkecil menunjukkan data paling sedikit.",
+        "Angka yang sama menunjukkan data sama banyak.",
+        "Kita juga bisa menghitung data lebih dari atau kurang dari suatu nilai."
+      ],
+      "contoh": [
+        "Nilai lebih dari 7: 4 + 6 + 2 = 12 siswa.",
+        "Huruf T muncul 3 kali, paling banyak di STATISTIKA."
+      ],
+      "ideInteraksi": "Anak mengetuk baris tabel. Baris dengan angka terbesar menyala hijau, terkecil menyala kuning.",
+      "gambar": [
+        "Tabel nilai ulangan dengan kolom nilai, turus, dan banyak siswa."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak mengumpulkan data di rumah, misalnya tanaman di halaman atau ruangan di rumah, lalu menyajikannya dalam tabel.",
+      "belum-konsisten": "Latih menulis turus dengan lidi: empat tegak, kelima miring. Lalu buat tabel dari huruf nama anak.",
+      "perlu-didampingi": "Kumpulkan data kecil bersama anak (misalnya warna pakaian keluarga), urutkan, lalu hitung satu per satu. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: mengurutkan data dan jangkauan (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Mengurutkan data",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Urutkan dari terkecil: 9, 7, 5, 10.",
+                "pilihan": [
+                  {
+                    "id": "5-7-9-10",
+                    "label": "5, 7, 9, 10"
+                  },
+                  {
+                    "id": "10-9-7-5",
+                    "label": "10, 9, 7, 5"
+                  },
+                  {
+                    "id": "5-9-7-10",
+                    "label": "5, 9, 7, 10"
+                  }
+                ],
+                "kunci": "5-7-9-10",
+                "petunjuk": "Pilih yang terkecil terlebih dahulu.",
+                "alasan": "5 paling kecil, lalu 7, 9, dan 10."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "cerita": "Alen 3 kelereng. Galih 5 kelereng. Andi 2 kelereng.",
+                "tanya": "Urutkan anak dari kelereng paling sedikit.",
+                "pilihan": [
+                  {
+                    "id": "andi-alen-galih",
+                    "label": "Andi, Alen, Galih"
+                  },
+                  {
+                    "id": "galih-alen-andi",
+                    "label": "Galih, Alen, Andi"
+                  },
+                  {
+                    "id": "alen-andi-galih",
+                    "label": "Alen, Andi, Galih"
+                  }
+                ],
+                "kunci": "andi-alen-galih",
+                "petunjuk": "Bandingkan 2, 3, dan 5.",
+                "alasan": "Andi 2, Alen 3, Galih 5."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Urutkan dari terbesar: 6, 8, 3, 10.",
+                "pilihan": [
+                  {
+                    "id": "3-6-8-10",
+                    "label": "3, 6, 8, 10"
+                  },
+                  {
+                    "id": "10-8-6-3",
+                    "label": "10, 8, 6, 3"
+                  },
+                  {
+                    "id": "10-6-8-3",
+                    "label": "10, 6, 8, 3"
+                  }
+                ],
+                "kunci": "10-8-6-3",
+                "petunjuk": "Pilih yang terbesar terlebih dahulu.",
+                "alasan": "10 paling besar, lalu 8, 6, dan 3."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Data terkecil dan terbesar",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa nilai terkecil?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Cari angka yang paling kecil.",
+                "alasan": "Angka paling kecil adalah 5."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa nilai terbesar?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "10",
+                "petunjuk": "Cari angka yang paling besar.",
+                "alasan": "Angka paling besar adalah 10."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa macam nilai?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "6",
+                    "label": "6"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  }
+                ],
+                "kunci": "6",
+                "petunjuk": "Hitung nilai yang berbeda saja.",
+                "alasan": "Ada nilai 5, 6, 7, 8, 9, dan 10. Jadi 6 macam."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Jangkauan",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa jangkauan data nilai ulangan?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "15",
+                    "label": "15"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Nilai terbesar dikurangi nilai terkecil.",
+                "alasan": "10 - 5 = 5."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Nilai terkecil 3, terbesar 10. Berapa jangkauannya?",
+                "pilihan": [
+                  {
+                    "id": "13",
+                    "label": "13"
+                  },
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Hitung 10 - 3.",
+                "alasan": "Jangkauan = 10 - 3 = 7."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Jangkauan adalah ....",
+                "pilihan": [
+                  {
+                    "id": "jumlah-semua-data",
+                    "label": "Jumlah semua data"
+                  },
+                  {
+                    "id": "data-yang-paling-banyak",
+                    "label": "Data yang paling banyak"
+                  },
+                  {
+                    "id": "selisih-data-terbesar-dan-terkecil",
+                    "label": "Selisih data terbesar dan terkecil"
+                  }
+                ],
+                "kunci": "selisih-data-terbesar-dan-terkecil",
+                "petunjuk": "Ingat rumus jangkauan.",
+                "alasan": "Jangkauan = data terbesar - data terkecil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: membandingkan data (TP 2).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Paling banyak dan sedikit",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "cerita": "Kelereng: Alen 3, Meutia 7, Galih 5, Alfa 7, Andi 2.",
+                "tanya": "Siapa yang kelerengnya paling sedikit?",
+                "pilihan": [
+                  {
+                    "id": "alen",
+                    "label": "Alen"
+                  },
+                  {
+                    "id": "andi",
+                    "label": "Andi"
+                  },
+                  {
+                    "id": "galih",
+                    "label": "Galih"
+                  }
+                ],
+                "kunci": "andi",
+                "petunjuk": "Cari angka terkecil.",
+                "alasan": "Andi hanya punya 2 kelereng."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "cerita": "Kelereng: Alen 3, Meutia 7, Galih 5, Alfa 7, Andi 2.",
+                "tanya": "Siapa yang kelerengnya sama banyak?",
+                "pilihan": [
+                  {
+                    "id": "meutia-dan-alfa",
+                    "label": "Meutia dan Alfa"
+                  },
+                  {
+                    "id": "alen-dan-galih",
+                    "label": "Alen dan Galih"
+                  },
+                  {
+                    "id": "andi-dan-alen",
+                    "label": "Andi dan Alen"
+                  }
+                ],
+                "kunci": "meutia-dan-alfa",
+                "petunjuk": "Cari angka yang sama.",
+                "alasan": "Meutia 7 dan Alfa 7."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "cerita": "Kelereng: Alen 3, Meutia 7, Galih 5, Alfa 7, Andi 2.",
+                "tanya": "Berapa jumlah kelereng kelima anak?",
+                "pilihan": [
+                  {
+                    "id": "22",
+                    "label": "22"
+                  },
+                  {
+                    "id": "24",
+                    "label": "24"
+                  },
+                  {
+                    "id": "25",
+                    "label": "25"
+                  }
+                ],
+                "kunci": "24",
+                "petunjuk": "Jumlahkan semua kelereng.",
+                "alasan": "3 + 7 + 5 + 7 + 2 = 24."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Menghitung nilai yang sama",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang mendapat nilai 9?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Hitung angka 9 satu per satu.",
+                "alasan": "Angka 9 muncul 5 kali."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang mendapat nilai 10?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Hitung angka 10.",
+                "alasan": "Angka 10 muncul 2 kali."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Lebih banyak siswa dengan nilai 6 atau nilai 8?",
+                "gambar": "Kartu nilai ulangan 20 siswa: 9 9 7 8 6 10 5 9 8 7 7 9 6 6 6 8 9 10 7 7.",
+                "pilihan": [
+                  {
+                    "id": "nilai-8",
+                    "label": "Nilai 8"
+                  },
+                  {
+                    "id": "sama-banyak",
+                    "label": "Sama banyak"
+                  },
+                  {
+                    "id": "nilai-6",
+                    "label": "Nilai 6"
+                  }
+                ],
+                "kunci": "nilai-6",
+                "petunjuk": "Hitung angka 6 dan angka 8.",
+                "alasan": "Nilai 6 ada 4 siswa, nilai 8 ada 3 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Membandingkan banyak buku",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pilihan",
+                "cerita": "Andi, Meutia, Alen kelas 3: 8 buku. Beni kelas 6: 10 buku.",
+                "tanya": "Siapa yang bukunya paling banyak?",
+                "pilihan": [
+                  {
+                    "id": "andi",
+                    "label": "Andi"
+                  },
+                  {
+                    "id": "meutia",
+                    "label": "Meutia"
+                  },
+                  {
+                    "id": "beni",
+                    "label": "Beni"
+                  }
+                ],
+                "kunci": "beni",
+                "petunjuk": "Beni kelas 6, yang lain kelas 3.",
+                "alasan": "Beni butuh 10 buku, lebih dari 8."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pilihan",
+                "cerita": "Andi, Meutia, Alen kelas 3: 8 buku. Beni kelas 6: 10 buku.",
+                "tanya": "Siapa saja yang bukunya sama banyak?",
+                "pilihan": [
+                  {
+                    "id": "andi-meutia-alen",
+                    "label": "Andi, Meutia, Alen"
+                  },
+                  {
+                    "id": "andi-dan-beni",
+                    "label": "Andi dan Beni"
+                  },
+                  {
+                    "id": "beni-dan-alen",
+                    "label": "Beni dan Alen"
+                  }
+                ],
+                "kunci": "andi-meutia-alen",
+                "petunjuk": "Siapa yang sekelas?",
+                "alasan": "Andi, Meutia, Alen kelas 3. Masing-masing 8 buku."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "pilihan",
+                "cerita": "Andi kelas 3: 8 buku. Beni kelas 6: 10 buku.",
+                "tanya": "Berapa selisih buku Beni dan Andi?",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Hitung 10 - 8.",
+                "alasan": "Beni 10 buku, Andi 8 buku. Selisihnya 2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: turus dan menyajikan data dalam tabel (TP 3).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Membaca turus",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Empat garis tegak dan satu garis miring berarti ....",
+                "gambar": "Turus ikat lima: empat garis tegak, satu garis miring.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Garis miring adalah data kelima.",
+                "alasan": "4 garis tegak + 1 garis miring = 5."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Satu ikat lima dan dua garis tegak berarti ....",
+                "gambar": "Turus: satu ikat lima dan dua garis tegak.",
+                "pilihan": [
+                  {
+                    "id": "7",
+                    "label": "7"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "7",
+                "petunjuk": "Satu ikat lima bernilai 5.",
+                "alasan": "5 + 2 = 7."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Turus untuk 3 data adalah ....",
+                "pilihan": [
+                  {
+                    "id": "tiga-garis-tegak",
+                    "label": "Tiga garis tegak"
+                  },
+                  {
+                    "id": "tiga-garis-miring",
+                    "label": "Tiga garis miring"
+                  },
+                  {
+                    "id": "satu-ikat-lima",
+                    "label": "Satu ikat lima"
+                  }
+                ],
+                "kunci": "tiga-garis-tegak",
+                "petunjuk": "Satu data satu garis tegak.",
+                "alasan": "Tiga data ditulis tiga garis tegak."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Melengkapi tabel huruf",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Pada kata STATISTIKA, berapa banyak huruf T?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung huruf T satu per satu.",
+                "alasan": "S-T-A-T-I-S-T-I-K-A: ada 3 huruf T."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Pada kata MATEMATIKA, berapa banyak huruf A?",
+                "pilihan": [
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Hitung huruf A satu per satu.",
+                "alasan": "M-A-T-E-M-A-T-I-K-A: ada 3 huruf A."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Pada kata STATISTIKA, berapa banyak huruf K?",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "1",
+                "petunjuk": "Hitung huruf K.",
+                "alasan": "Huruf K hanya muncul 1 kali."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Kolom tabel",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Sebelum membuat tabel, data sebaiknya ....",
+                "pilihan": [
+                  {
+                    "id": "diurutkan",
+                    "label": "Diurutkan"
+                  },
+                  {
+                    "id": "dijumlahkan",
+                    "label": "Dijumlahkan"
+                  },
+                  {
+                    "id": "dihapus",
+                    "label": "Dihapus"
+                  }
+                ],
+                "kunci": "diurutkan",
+                "petunjuk": "Ingat percakapan di Buku Siswa.",
+                "alasan": "Urutkan nilai data dari terkecil ke terbesar dulu."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Kolom tabel data biasanya berisi ....",
+                "pilihan": [
+                  {
+                    "id": "data-turus-banyaknya",
+                    "label": "Data, turus, banyaknya"
+                  },
+                  {
+                    "id": "nama-alamat-umur",
+                    "label": "Nama, alamat, umur"
+                  },
+                  {
+                    "id": "hari-jam-tanggal",
+                    "label": "Hari, jam, tanggal"
+                  }
+                ],
+                "kunci": "data-turus-banyaknya",
+                "petunjuk": "Tabel dibuat tiga kolom.",
+                "alasan": "Tabel memuat kolom data, turus, dan banyaknya data."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Lima data ditulis dengan turus ....",
+                "pilihan": [
+                  {
+                    "id": "lima-garis-tegak",
+                    "label": "Lima garis tegak"
+                  },
+                  {
+                    "id": "satu-ikat-lima",
+                    "label": "Satu ikat lima"
+                  },
+                  {
+                    "id": "lima-garis-miring",
+                    "label": "Lima garis miring"
+                  }
+                ],
+                "kunci": "satu-ikat-lima",
+                "petunjuk": "Data kelima ditulis miring.",
+                "alasan": "Empat garis tegak dan satu garis miring disebut ikat lima."
+              }
+            ]
+          },
+          {
+            "id": "p3-d",
+            "ringkas": "Tabel nilai ulangan",
+            "varian": [
+              {
+                "id": "p3-d1",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang mendapat nilai 6?",
+                "gambar": "Tabel nilai, turus, banyak siswa: 5 (2), 6 (3), 7 (3), 8 (4), 9 (6), 10 (2).",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "4",
+                    "label": "4"
+                  }
+                ],
+                "kunci": "3",
+                "petunjuk": "Lihat baris nilai 6.",
+                "alasan": "Baris nilai 6 berisi 3 turus."
+              },
+              {
+                "id": "p3-d2",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang mendapat nilai 5?",
+                "gambar": "Tabel nilai, turus, banyak siswa: 5 (2), 6 (3), 7 (3), 8 (4), 9 (6), 10 (2).",
+                "pilihan": [
+                  {
+                    "id": "2",
+                    "label": "2"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "1",
+                    "label": "1"
+                  }
+                ],
+                "kunci": "2",
+                "petunjuk": "Lihat baris nilai 5.",
+                "alasan": "Baris nilai 5 berisi 2 turus."
+              },
+              {
+                "id": "p3-d3",
+                "jenis": "pilihan",
+                "tanya": "Berapa banyak semua siswa?",
+                "gambar": "Tabel nilai, turus, banyak siswa: 5 (2), 6 (3), 7 (3), 8 (4), 9 (6), 10 (2).",
+                "pilihan": [
+                  {
+                    "id": "18",
+                    "label": "18"
+                  },
+                  {
+                    "id": "20",
+                    "label": "20"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "20",
+                "petunjuk": "Jumlahkan kolom banyak siswa.",
+                "alasan": "Jumlah kolom banyak siswa adalah 20."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: menentukan data paling banyak dan paling sedikit dalam tabel (TP 4).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Paling banyak di tabel",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Nilai berapa yang paling banyak didapat siswa?",
+                "gambar": "Tabel nilai, turus, banyak siswa: 5 (2), 6 (3), 7 (3), 8 (4), 9 (6), 10 (2).",
+                "pilihan": [
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "9",
+                    "label": "9"
+                  },
+                  {
+                    "id": "10",
+                    "label": "10"
+                  }
+                ],
+                "kunci": "9",
+                "petunjuk": "Cari angka terbesar di kolom banyak siswa.",
+                "alasan": "Nilai 9 didapat 6 siswa, paling banyak."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang paling banyak di SEKOLAH ADA?",
+                "gambar": "Tabel huruf: S 2, E 1, K 1, O 1, L 1, A 3, H 1, D 1.",
+                "pilihan": [
+                  {
+                    "id": "s",
+                    "label": "S"
+                  },
+                  {
+                    "id": "a",
+                    "label": "A"
+                  },
+                  {
+                    "id": "k",
+                    "label": "K"
+                  }
+                ],
+                "kunci": "a",
+                "petunjuk": "Bandingkan kolom banyak huruf.",
+                "alasan": "A ada 3, S ada 2, yang lain 1."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang paling banyak di STATISTIKA?",
+                "gambar": "Tabel huruf: S 2, T 3, A 2, I 2, K 1.",
+                "pilihan": [
+                  {
+                    "id": "s",
+                    "label": "S"
+                  },
+                  {
+                    "id": "t",
+                    "label": "T"
+                  },
+                  {
+                    "id": "i",
+                    "label": "I"
+                  }
+                ],
+                "kunci": "t",
+                "petunjuk": "Lihat angka terbesar.",
+                "alasan": "T ada 3; S, A, I masing-masing 2."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Paling sedikit dan sama banyak",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang paling sedikit di STATISTIKA?",
+                "gambar": "Tabel huruf: S 2, T 3, A 2, I 2, K 1.",
+                "pilihan": [
+                  {
+                    "id": "k",
+                    "label": "K"
+                  },
+                  {
+                    "id": "a",
+                    "label": "A"
+                  },
+                  {
+                    "id": "t",
+                    "label": "T"
+                  }
+                ],
+                "kunci": "k",
+                "petunjuk": "Lihat angka terkecil.",
+                "alasan": "K hanya 1, paling sedikit."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang sama banyak di STATISTIKA?",
+                "gambar": "Tabel huruf: S 2, T 3, A 2, I 2, K 1.",
+                "pilihan": [
+                  {
+                    "id": "s-a-i",
+                    "label": "S, A, I"
+                  },
+                  {
+                    "id": "t-dan-k",
+                    "label": "T dan K"
+                  },
+                  {
+                    "id": "s-dan-t",
+                    "label": "S dan T"
+                  }
+                ],
+                "kunci": "s-a-i",
+                "petunjuk": "Cari angka yang sama.",
+                "alasan": "S, A, dan I masing-masing 2."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang paling sedikit di MATEMATIKA?",
+                "gambar": "Tabel huruf: M 2, A 3, T 2, E 1, I 1, K 1.",
+                "pilihan": [
+                  {
+                    "id": "m-dan-t",
+                    "label": "M dan T"
+                  },
+                  {
+                    "id": "e-i-k",
+                    "label": "E, I, K"
+                  },
+                  {
+                    "id": "a",
+                    "label": "A"
+                  }
+                ],
+                "kunci": "e-i-k",
+                "petunjuk": "Lihat angka 1 di tabel.",
+                "alasan": "E, I, dan K masing-masing 1."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Lebih dari dan kurang dari",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang nilainya lebih dari 7?",
+                "gambar": "Tabel nilai, turus, banyak siswa: 5 (2), 6 (3), 7 (3), 8 (4), 9 (6), 10 (2).",
+                "pilihan": [
+                  {
+                    "id": "10",
+                    "label": "10"
+                  },
+                  {
+                    "id": "12",
+                    "label": "12"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "12",
+                "petunjuk": "Jumlahkan nilai 8, 9, dan 10.",
+                "alasan": "4 + 6 + 2 = 12 siswa."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang nilainya kurang dari 7?",
+                "gambar": "Tabel nilai, turus, banyak siswa: 5 (2), 6 (3), 7 (3), 8 (4), 9 (6), 10 (2).",
+                "pilihan": [
+                  {
+                    "id": "5",
+                    "label": "5"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  }
+                ],
+                "kunci": "5",
+                "petunjuk": "Jumlahkan nilai 5 dan 6.",
+                "alasan": "2 + 3 = 5 siswa."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa siswa yang nilainya lebih dari 6?",
+                "gambar": "Tabel nilai dan banyak siswa: 3 (1), 5 (1), 6 (5), 7 (5), 8 (9), 9 (5), 10 (4).",
+                "pilihan": [
+                  {
+                    "id": "23",
+                    "label": "23"
+                  },
+                  {
+                    "id": "25",
+                    "label": "25"
+                  },
+                  {
+                    "id": "18",
+                    "label": "18"
+                  }
+                ],
+                "kunci": "23",
+                "petunjuk": "Jumlahkan nilai 7, 8, 9, dan 10.",
+                "alasan": "5 + 9 + 5 + 4 = 23 siswa."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Menghitung huruf dalam data",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Pada data huruf, berapa banyak huruf a?",
+                "gambar": "Tiga baris huruf: a b c x y z b c x y a b c / a b c x y y b c x y x b c / x b c x a y b c x c c b c.",
+                "pilihan": [
+                  {
+                    "id": "4",
+                    "label": "4"
+                  },
+                  {
+                    "id": "3",
+                    "label": "3"
+                  },
+                  {
+                    "id": "5",
+                    "label": "5"
+                  }
+                ],
+                "kunci": "4",
+                "petunjuk": "Beri turus setiap menemukan a.",
+                "alasan": "Huruf a muncul 4 kali."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Huruf apa yang paling banyak di data itu?",
+                "gambar": "Tiga baris huruf: a b c x y z b c x y a b c / a b c x y y b c x y x b c / x b c x a y b c x c c b c.",
+                "pilihan": [
+                  {
+                    "id": "b",
+                    "label": "b"
+                  },
+                  {
+                    "id": "x",
+                    "label": "x"
+                  },
+                  {
+                    "id": "c",
+                    "label": "c"
+                  }
+                ],
+                "kunci": "c",
+                "petunjuk": "Buat tabel turus dulu.",
+                "alasan": "c ada 11, b 9, x 8."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "x adalah pensil, y adalah buku. Berapa jumlah keduanya?",
+                "gambar": "Tiga baris huruf: a b c x y z b c x y a b c / a b c x y y b c x y x b c / x b c x a y b c x c c b c.",
+                "pilihan": [
+                  {
+                    "id": "14",
+                    "label": "14"
+                  },
+                  {
+                    "id": "8",
+                    "label": "8"
+                  },
+                  {
+                    "id": "6",
+                    "label": "6"
+                  }
+                ],
+                "kunci": "14",
+                "petunjuk": "Hitung x dan y, lalu jumlahkan.",
+                "alasan": "8 pensil + 6 buku = 14."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Data bisa diurutkan dari terkecil ke terbesar atau sebaliknya.",
+    "Jangkauan = data terbesar - data terkecil.",
+    "Turus: satu garis untuk satu data, data kelima ditulis miring.",
+    "Tabel data punya kolom data, turus, dan banyaknya.",
+    "Dari tabel kita tahu data paling banyak, paling sedikit, dan sama banyak."
+  ],
+  "ideGame": "Undian manik-manik: anak mengambil 10 manik-manik acak dari wadah berisi merah, hijau, dan kuning, menghitung yang merah, lalu mencatat hasil 10 kali ambilan dalam tabel turus (dari Aktivitas 3, BS hlm. 204-205)."
+}

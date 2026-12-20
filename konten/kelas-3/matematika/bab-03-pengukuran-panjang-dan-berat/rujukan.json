@@ -1,0 +1,768 @@
+{
+  "$schema": "../../../../skema/rujukan.schema.json",
+  "versiRujukan": 1,
+  "babId": "mtk-3-3",
+  "fase": "B",
+  "elemen": [
+    "Pengukuran"
+  ],
+  "status": "review-guru",
+  "prasyaratBab": [
+    "mtk-2-6",
+    "mtk-3-1"
+  ],
+  "sumber": {
+    "bukuGuru": {
+      "judul": "Buku Panduan Guru Matematika untuk SD/MI Kelas III",
+      "penulis": "Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Hobri",
+      "tahun": 2022,
+      "isbn": "978-602-427-936-3",
+      "file": "sumber/kelas-3/matematika/buku-guru.pdf"
+    },
+    "bukuSiswa": {
+      "judul": "Matematika untuk SD/MI Kelas III",
+      "penulis": "Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Hobri",
+      "tahun": 2022,
+      "isbn": "978-602-427-935-6",
+      "file": "sumber/kelas-3/matematika/buku-siswa.pdf"
+    }
+  },
+  "capaianPembelajaran": [
+    {
+      "teks": "Pada akhir kelas 3, peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku. Peserta didik dapat menentukan hubungan antar-satuan baku Panjang (cm, m).",
+      "elemen": "Pengukuran",
+      "halaman": {
+        "bukuGuru": [
+          "9"
+        ]
+      }
+    },
+    {
+      "teks": "Pada akhir Fase B pada kelas III, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 1.000. Mereka dapat melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 100, dapat melakukan operasi perkalian dan pembagian bilangan cacah, dapat mengisi nilai yang belum diketahui dalam sebuah kalimat matematika dengan penjumlahan dan pengurangan bilangan cacah sampai 100. Mereka dapat menyelesaikan masalah berkaitan dengan uang menggunakan ribuan sebagai satuan. Peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku, dan dapat menentukan hubungan antar-satuan baku panjang. Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar. Peserta didik dapat mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi tabel (skala satuan).",
+      "elemen": "Capaian Pembelajaran Fase B untuk Kelas III",
+      "halaman": {
+        "bukuGuru": [
+          "7"
+        ]
+      }
+    }
+  ],
+  "tujuanPembelajaran": [
+    {
+      "teks": "Mengukur panjang benda menggunakan satuan baku.",
+      "halaman": {
+        "bukuGuru": [
+          "119"
+        ]
+      }
+    },
+    {
+      "teks": "Menentukan hubungan antarsatuan baku panjang.",
+      "halaman": {
+        "bukuGuru": [
+          "119"
+        ]
+      }
+    },
+    {
+      "teks": "Mengukur berat benda menggunakan satuan baku.",
+      "halaman": {
+        "bukuGuru": [
+          "119"
+        ]
+      }
+    },
+    {
+      "teks": "Menentukan hubungan antarsatuan baku berat.",
+      "halaman": {
+        "bukuGuru": [
+          "119"
+        ]
+      }
+    }
+  ],
+  "subbab": [
+    {
+      "kode": "A",
+      "judul": "Pengukuran Panjang dengan Satuan Baku",
+      "pembagian": "buku",
+      "materiId": [
+        "satuan-baku-panjang",
+        "alat-ukur-panjang"
+      ],
+      "tujuanPembelajaran": [
+        1
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "122-127"
+        ],
+        "bukuSiswa": [
+          "106-119"
+        ]
+      }
+    },
+    {
+      "kode": "B",
+      "judul": "Hubungan Antarsatuan Baku Panjang",
+      "pembagian": "buku",
+      "materiId": [
+        "cm-dan-m",
+        "hitung-panjang"
+      ],
+      "tujuanPembelajaran": [
+        2
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "127-130"
+        ],
+        "bukuSiswa": [
+          "119-123"
+        ]
+      }
+    },
+    {
+      "kode": "C",
+      "judul": "Pengukuran Berat dengan Satuan Baku",
+      "pembagian": "buku",
+      "materiId": [
+        "satuan-baku-berat",
+        "alat-ukur-berat"
+      ],
+      "tujuanPembelajaran": [
+        3
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "130-134"
+        ],
+        "bukuSiswa": [
+          "124-134"
+        ]
+      }
+    },
+    {
+      "kode": "D",
+      "judul": "Hubungan Antarsatuan Baku Berat",
+      "pembagian": "buku",
+      "materiId": [
+        "kg-dan-gram",
+        "hitung-berat"
+      ],
+      "tujuanPembelajaran": [
+        4
+      ],
+      "halaman": {
+        "bukuGuru": [
+          "134-136"
+        ],
+        "bukuSiswa": [
+          "135-140"
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "varianId": "p1-a1",
+      "asal": "usulan",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "107-108"
+        ]
+      },
+      "catatan": "Dari langkah Aktivitas 1 (ujung benda di 0 cm)."
+    },
+    {
+      "varianId": "p1-a2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118-119"
+        ],
+        "bukuGuru": [
+          "126"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 4 (pensil tidak tepat di ujung penggaris, BG hlm. 126); angka usulan penyusun karena gambar buku tidak jelas."
+    },
+    {
+      "varianId": "p1-a3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "118"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3d (angka dari gambar BS hlm. 118)."
+    },
+    {
+      "varianId": "p1-b1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "115-117"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati dan Ayo Berlatih B no. 1-2."
+    },
+    {
+      "varianId": "p1-b2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "111"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (panjang pulpen)."
+    },
+    {
+      "varianId": "p1-b3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "111"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (lingkar perut); nama 'meteran jahit' usulan penyusun, BS menyebut 'meteran'."
+    },
+    {
+      "varianId": "p1-c1",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 (centang benda untuk meteran)."
+    },
+    {
+      "varianId": "p1-c2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p1-c3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p1-d1",
+      "asal": "buku",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "117"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (hubungkan alat ukur dan benda); BG tidak memberi kunci."
+    },
+    {
+      "varianId": "p1-d2",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "111",
+          "117"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih A no. 2 dan B no. 2."
+    },
+    {
+      "varianId": "p1-d3",
+      "asal": "adaptasi",
+      "subbab": "A",
+      "halaman": {
+        "bukuSiswa": [
+          "112",
+          "117"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih A no. 2-3 dan B no. 2."
+    },
+    {
+      "varianId": "p2-a1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "121"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 (BG tidak memberi kunci; dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-a2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p2-a3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "121"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p2-b1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (tabel tinggi badan)."
+    },
+    {
+      "varianId": "p2-b2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p2-b3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2."
+    },
+    {
+      "varianId": "p2-c1",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2a (data dipendekkan jadi tiga nama)."
+    },
+    {
+      "varianId": "p2-c2",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2b."
+    },
+    {
+      "varianId": "p2-c3",
+      "asal": "adaptasi",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "122"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2c (dipendekkan jadi tiga nama)."
+    },
+    {
+      "varianId": "p2-d1",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "123"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3 (BG tidak memberi kunci; dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-d2",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "123"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4 (dihitung penyusun)."
+    },
+    {
+      "varianId": "p2-d3",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "catatan": "Asesmen no. 1c (kunci BG hlm. 136: 250 cm)."
+    },
+    {
+      "varianId": "p2-d4",
+      "asal": "buku",
+      "subbab": "B",
+      "halaman": {
+        "bukuSiswa": [
+          "141"
+        ]
+      },
+      "catatan": "Asesmen no. 2 (kunci BG hlm. 136: 1.800 cm = 18 m)."
+    },
+    {
+      "varianId": "p3-a1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati (gram untuk tepung, gula, pensil, buku)."
+    },
+    {
+      "varianId": "p3-a2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "125"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati (kilogram untuk berat badan, beras, buah)."
+    },
+    {
+      "varianId": "p3-a3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "105",
+          "125"
+        ]
+      },
+      "catatan": "Dari cerita Posyandu dan Ayo Mengamati."
+    },
+    {
+      "varianId": "p3-b1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "131"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati timbangan 1-3 (beras)."
+    },
+    {
+      "varianId": "p3-b2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "130-131"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati sayuran dan buah Meutia."
+    },
+    {
+      "varianId": "p3-b3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "105",
+          "131"
+        ]
+      },
+      "catatan": "Dari cerita Posyandu dan Ayo Mengamati."
+    },
+    {
+      "varianId": "p3-c1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "129"
+        ]
+      },
+      "catatan": "Dari Ayo Berlatih no. 2 (pernyataan B/S 'berat buah tambahan 500 gram'; jawabannya S). Diubah jadi pilihan."
+    },
+    {
+      "varianId": "p3-c2",
+      "asal": "usulan",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "125-127"
+        ]
+      },
+      "catatan": "Usulan penyusun dari Ayo Mengamati (membaca berat apel)."
+    },
+    {
+      "varianId": "p3-c3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuGuru": [
+          "133"
+        ]
+      },
+      "catatan": "Dari Miskonsepsi BG hlm. 133 (menimbang tidak dimulai dari 0)."
+    },
+    {
+      "varianId": "p3-d1",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "126",
+          "131"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati (hubungkan penjual dan timbangan; pilih timbangan 1-3)."
+    },
+    {
+      "varianId": "p3-d2",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "110",
+          "127"
+        ]
+      },
+      "catatan": "Dari tabel nama alat ukur dan satuannya."
+    },
+    {
+      "varianId": "p3-d3",
+      "asal": "adaptasi",
+      "subbab": "C",
+      "halaman": {
+        "bukuSiswa": [
+          "108",
+          "125"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati panjang dan berat."
+    },
+    {
+      "varianId": "p4-a1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1 (BG tidak memberi kunci; dihitung penyusun)."
+    },
+    {
+      "varianId": "p4-a2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p4-a3",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 1."
+    },
+    {
+      "varianId": "p4-b1",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "136"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati (1 kg = 10 ons)."
+    },
+    {
+      "varianId": "p4-b2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "136"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati (1 ons = 100 gram)."
+    },
+    {
+      "varianId": "p4-b3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "137"
+        ]
+      },
+      "catatan": "Dari Pengamatan 2 (tepung Meutia)."
+    },
+    {
+      "varianId": "p4-c1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "140"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 4 (jumlah anak timbangan dibaca dari gambar BS hlm. 140)."
+    },
+    {
+      "varianId": "p4-c2",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "136",
+          "139"
+        ]
+      },
+      "catatan": "Dari Ayo Mengamati dan Ayo Berlatih no. 1 (1.200 gram)."
+    },
+    {
+      "varianId": "p4-c3",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "137",
+          "139"
+        ]
+      },
+      "catatan": "Dari Pengamatan 2 dan Ayo Berlatih no. 1-2."
+    },
+    {
+      "varianId": "p4-d1",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "139"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 2 (dihitung penyusun)."
+    },
+    {
+      "varianId": "p4-d2",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "142"
+        ]
+      },
+      "catatan": "Asesmen no. 4 (kunci BG hlm. 136)."
+    },
+    {
+      "varianId": "p4-d3",
+      "asal": "buku",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "142"
+        ]
+      },
+      "catatan": "Asesmen no. 5 (kunci BG hlm. 136: 12 kg)."
+    },
+    {
+      "varianId": "p4-d4",
+      "asal": "adaptasi",
+      "subbab": "D",
+      "halaman": {
+        "bukuSiswa": [
+          "140"
+        ]
+      },
+      "catatan": "Ayo Berlatih no. 3."
+    }
+  ],
+  "alatBantu": [
+    "alat-penggaris-meteran",
+    "alat-timbangan-baku"
+  ],
+  "usulan": [
+    {
+      "bagian": "materi (pembagian 8 bagian)",
+      "keterangan": "Subbab A-D dari buku; tiap subbab dipecah 2 bagian mengikuti urutan kegiatan Buku Siswa. Pengelompokan usulan penyusun."
+    },
+    {
+      "bagian": "materi[].ideInteraksi, ideGame",
+      "keterangan": "Usulan penyusun, diturunkan dari Aktivitas 1-3 dan Ayo Mengamati."
+    },
+    {
+      "bagian": "latihan",
+      "keterangan": "Putaran, slot, dan sebagian varian disusun penyusun; asal tiap varian di daftar soal."
+    },
+    {
+      "bagian": "latihan.saran",
+      "keterangan": "Dari Panduan Remedial dan Pedoman Pengayaan (BG hlm. 140-141) serta Ayo Berlatih menimbang bahan dapur (BS hlm. 134)."
+    },
+    {
+      "bagian": "bab.konsep, rangkuman, kataKunci, kesalahanUmum",
+      "keterangan": "Ditulis penyusun dari isi bab. ukur-bukan-dari-nol, timbang-bukan-dari-nol, dan ubah-satuan-kali-10 dari bagian Miskonsepsi BG hlm. 126, 129, 133; campur-satuan usulan penyusun."
+    }
+  ],
+  "catatanReview": [
+    "Prasyarat mtk-2-6 dari Ayo Mengingat (BS hlm. 106, BG hlm. 123-124: satuan tidak baku); mtk-3-1 disimpulkan karena soal memakai penjumlahan, pengurangan, dan perkalian.",
+    "Elemen dari tabel ATP BG hlm. 9: bab 3 = Pengukuran. CP elemen Pengukuran ditulis persis, termasuk huruf besar 'Panjang (cm, m)'.",
+    "BG bab ini tidak memuat kunci Ayo Berlatih (hanya merujuk QR Code ke berkas Pengayaan_Bab3_MTK3.pdf di static.buku.kemdikbud.go.id, yang tidak bisa diakses dari sini). Kunci Ayo Berlatih dihitung penyusun; kunci Asesmen dari BG hlm. 136.",
+    "Asesmen no. 3: BS hlm. 141 dan kunci BG hlm. 136 menulis jarum 'menunjuk angka 4 kurang 3 garis' dengan jawaban 3 kg 700 gram, tetapi rubrik BG hlm. 138 menulis '3 kurang 4 garis'. Arti satu garis tidak dijelaskan buku, jadi soal ini tidak dipakai di app.",
+    "Panjang pensil di Ayo Berlatih A no. 4 (BS hlm. 118-119) hanya berupa gambar yang tidak jelas titik awalnya. Soal app memakai angka usulan penyusun (pensil dari 2 sampai 12).",
+    "Tinggi tanaman pot 1-3 (20, 15, 35 cm) dibaca dari gambar BS hlm. 118; data tinggi badan dari tabel BS hlm. 122.",
+    "Ayo Berlatih C no. 2 (B atau S: 'berat buah tambahan 500 gram') dijadikan soal pilihan berapa tambahannya (400 gram) supaya tidak memakai kata 'salah'.",
+    "Nama 'meteran jahit' untuk lingkar perut adalah usulan penyusun; BS hanya menyebut meteran, meteran gulung, penggaris, pengukur tinggi badan.",
+    "BG hlm. 135 menulis 'Untuk Aktivitas 4' padahal yang dimaksud Aktivitas 3.",
+    "Kegiatan mengukur jari sendiri dan menimbang bahan dapur (BS hlm. 112, 134) tidak dijadikan soal app; disarankan sebagai kegiatan luring."
+  ]
+}
