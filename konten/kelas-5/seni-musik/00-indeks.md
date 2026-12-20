@@ -9,7 +9,7 @@ Urutan mengikuti buku. Buku tidak punya subbab A, B, C; tiap Kegiatan Pembelajar
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Alat Musik Ritmis dan Melodis | `musik-5-1` | `bab-01-alat-musik-ritmis-dan-melodis/` | 25-62 | Mengalami | `musik-4-1`, `musik-4-3` | review-guru |
-| 2 | Unsur-Unsur Musik | `musik-5-2` | – | 63-98 | – | – | mentah |
+| 2 | Unsur-Unsur Musik | `musik-5-2` | `bab-02-unsur-unsur-musik/` | 63-98 | Mengalami | `musik-5-1` | review-guru |
 | 3 | Apresiasi Musik | `musik-5-3` | – | 99-138 | – | – | mentah |
 | 4 | Bermain Alat Musik Sederhana | `musik-5-4` | – | 139-162 | – | – | mentah |
 | 5 | Menyanyikan Lagu | `musik-5-5` | – | 163-200 | – | – | mentah |

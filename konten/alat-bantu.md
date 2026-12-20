@@ -10,8 +10,10 @@ Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematik
 
 ## Seni Musik kelas 5
 
-Seni Musik kelas 5 juga memakai ulang alat dari Seni Musik kelas 1-4: `alat-kartu-alat-musik` (kelas 5 menambah label ritmis/melodis, membranofon/idiofon, asal daerah, dan cara memainkan alat Barat), `alat-peta-alat-musik` (tambah sape, rebab, arbab), `alat-notasi-angka`, dan `alat-pianika`.
+Seni Musik kelas 5 juga memakai ulang alat dari Seni Musik kelas 1-4: `alat-kartu-alat-musik` (kelas 5 menambah label ritmis/melodis, membranofon/idiofon, asal daerah, dan cara memainkan alat Barat), `alat-peta-alat-musik` (tambah sape, rebab, arbab), `alat-notasi-angka`, `alat-pianika`, `alat-pola-dirigen` (urutan buku kelas 5: 4/4 bawah-kiri-kanan-atas), dan `alat-metronom`.
 
 | ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
 |----|------|-------------|-----------------------------------|------------|--------------------|
 | `alat-pola-bass-treble` | Papan pola ritmik bass-treble | Seni Musik kelas 5 | Empat kotak ketukan per birama, dipisah garis tegak, berisi B (bunyi bass: dug/bah), T (bunyi treble: tak/plak), atau titik (diam). Saat diputar, penanda berjalan per ketukan; beberapa lajur pola bisa diputar bersamaan oleh kelompok berbeda dan diatur dinamika serta temponya. | musik-5-1 | BG hlm. 33, 36 |
+| `alat-nilai-not` | Kartu nilai not | Seni Musik kelas 5 | Kartu not balok (penuh, setengah, seperempat, seperdelapan, seperenam belas), tanda diamnya, not bertitik, dan padanan not angkanya (1 . . . = 4 ketuk, 0 = diam). Di samping kartu ada balok waktu sepanjang jumlah ketuknya; disentuh berbunyi selama nilai notnya mengikuti metronom. | musik-5-2 | BG hlm. 70-72 |
+| `alat-paranada` | Papan paranada | Seni Musik kelas 5 | Lima garis dan empat spasi dengan tanda kunci G (bisa diganti F atau C). Not bisa diseret ke garis atau spasi dan berbunyi sesuai letaknya; tombol tanda kres, mol, dan pugar menaikkan, menurunkan, atau mengembalikan nada setengah; mode tangga nada menandai jarak 1 dan ½. | musik-5-2 | BG hlm. 83-87 |
