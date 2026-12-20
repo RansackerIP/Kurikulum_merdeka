@@ -15,7 +15,7 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, Azam, dan kucing Kimi.
 | 1 | Do you like apple? | `big-2-1` | `bab-01-do-you-like-apple/` | 1-12 / 1-12 | – | review-guru |
 | 2 | My father likes watermelon | `big-2-2` | `bab-02-my-father-likes-watermelon/` | 13-24 / 13-22 | `big-2-1` | review-guru |
 | 3 | Where is my pen? | `big-2-3` | `bab-03-where-is-my-pen/` | 25-39 / 23-34 | `big-2-1` | review-guru |
-| 4 | How many books are there on the bookshelf? | `big-2-4` | – | 40-49 / 35-43 | – | mentah |
+| 4 | How many books are there on the bookshelf? | `big-2-4` | `bab-04-how-many-books-are-there-on-the-bookshelf/` | 40-49 / 35-43 | `big-2-3` | review-guru |
 | 5 | Where is my pencil? | `big-2-5` | – | 50-65 / 44-58 | – | mentah |
 | 6 | It is my family | `big-2-6` | – | 66-75 / 59-68 | – | mentah |
 | 7 | She is my sister | `big-2-7` | – | 76-91 / 69-79 | – | mentah |
