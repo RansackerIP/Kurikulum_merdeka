@@ -322,15 +322,25 @@
               },
               {
                 "id": "p1-b2",
-                "jenis": "urutkan",
-                "tanya": "Urutkan permainan fotokopi.",
-                "butir": [
-                  "Tirukan gambar, lalu diam",
-                  "Bu Guru memberi suasana",
-                  "Bergerak dan bersuara sesuai suasana"
+                "jenis": "pilihan",
+                "tanya": "Apa yang dilakukan pertama dalam permainan fotokopi?",
+                "pilihan": [
+                  {
+                    "id": "suasana",
+                    "label": "Bu Guru memberi suasana"
+                  },
+                  {
+                    "id": "tiru",
+                    "label": "Tirukan gambar, lalu diam"
+                  },
+                  {
+                    "id": "gerak",
+                    "label": "Bergerak sesuai suasana"
+                  }
                 ],
+                "kunci": "tiru",
                 "petunjuk": "Mulai dari meniru gambar.",
-                "alasan": "Tirukan gambar, dengar suasananya, lalu bergerak sesuai suasana."
+                "alasan": "Tirukan gambar dulu, lalu dengar suasananya dan bergerak."
               }
             ]
           },
@@ -340,16 +350,25 @@
             "varian": [
               {
                 "id": "p1-c1",
-                "jenis": "urutkan",
-                "tanya": "Urutkan cerita Loli.",
-                "butir": [
-                  "Loli mendaki gunung",
-                  "Loli beristirahat dan minum",
-                  "Loli mendaki lagi",
-                  "Loli sampai di puncak"
+                "jenis": "pilihan",
+                "tanya": "Loli lelah saat mendaki. Apa yang ia lakukan?",
+                "pilihan": [
+                  {
+                    "id": "istirahat",
+                    "label": "Beristirahat dan minum"
+                  },
+                  {
+                    "id": "pulang",
+                    "label": "Langsung pulang"
+                  },
+                  {
+                    "id": "lari",
+                    "label": "Berlari lebih cepat"
+                  }
                 ],
+                "kunci": "istirahat",
                 "petunjuk": "Loli istirahat dulu sebelum mendaki lagi.",
-                "alasan": "Loli mendaki, beristirahat, mendaki lagi, lalu sampai di puncak."
+                "alasan": "Loli beristirahat dan minum, lalu mendaki lagi sampai puncak."
               },
               {
                 "id": "p1-c2",
@@ -571,14 +590,23 @@
             "varian": [
               {
                 "id": "p3-a1",
-                "jenis": "urutkan",
-                "tanya": "Urutkan cara membuat topeng.",
-                "butir": [
-                  "Potong karton berbentuk wajah",
-                  "Gambar wajah tokoh",
-                  "Lubangi mata, hidung, mulut",
-                  "Pasang tali ke telinga"
+                "jenis": "pilihan",
+                "tanya": "Apa langkah pertama membuat topeng?",
+                "pilihan": [
+                  {
+                    "id": "tali",
+                    "label": "Pasang tali ke telinga"
+                  },
+                  {
+                    "id": "lubang",
+                    "label": "Lubangi mata dan mulut"
+                  },
+                  {
+                    "id": "potong",
+                    "label": "Potong karton berbentuk wajah"
+                  }
                 ],
+                "kunci": "potong",
                 "petunjuk": "Kartonnya dipotong dulu.",
                 "alasan": "Potong karton, gambar wajah, lubangi, lalu pasang tali."
               },
@@ -612,30 +640,28 @@
             "varian": [
               {
                 "id": "p3-b1",
-                "jenis": "pasangkan",
-                "tanya": "Pasangkan peran dengan kostumnya.",
-                "pasangan": [
+                "jenis": "pilihan",
+                "tanya": "Doni berperan sebagai pohon. Kostum apa yang ia pakai?",
+                "pilihan": [
                   {
-                    "kiri": "Pak Tani",
-                    "gambarKiri": "Anak berperan sebagai Pak Tani",
-                    "kanan": "Caping kertas",
-                    "gambarKanan": "Caping dari kertas bekas"
+                    "id": "caping",
+                    "label": "Caping",
+                    "gambar": "Caping dari kertas bekas"
                   },
                   {
-                    "kiri": "Kelinci",
-                    "gambarKiri": "Anak berperan sebagai kelinci",
-                    "kanan": "Topi kelinci",
-                    "gambarKanan": "Topi bertelinga panjang dari karton"
+                    "id": "topi-kelinci",
+                    "label": "Topi kelinci",
+                    "gambar": "Topi bertelinga panjang dari karton"
                   },
                   {
-                    "kiri": "Pohon",
-                    "gambarKiri": "Anak berperan sebagai pohon",
-                    "kanan": "Kostum daun",
-                    "gambarKanan": "Rompi berhias daun dari kertas"
+                    "id": "daun",
+                    "label": "Kostum daun",
+                    "gambar": "Rompi berhias daun dari kertas"
                   }
                 ],
-                "petunjuk": "Pikirkan ciri tiap tokoh.",
-                "alasan": "Pak Tani memakai caping, kelinci memakai topi bertelinga, pohon memakai daun."
+                "kunci": "daun",
+                "petunjuk": "Pohon punya banyak daun.",
+                "alasan": "Pohon memakai kostum daun dari kertas."
               },
               {
                 "id": "p3-b2",
@@ -726,14 +752,23 @@
             "varian": [
               {
                 "id": "p4-a1",
-                "jenis": "urutkan",
-                "tanya": "Urutkan persiapan sebelum pentas.",
-                "butir": [
-                  "Berkumpul dengan kelompok",
-                  "Pakai kostum dan siapkan properti",
-                  "Undi urutan tampil",
-                  "Berdoa bersama"
+                "jenis": "pilihan",
+                "tanya": "Apa yang dilakukan pertama sebelum pentas?",
+                "pilihan": [
+                  {
+                    "id": "undi",
+                    "label": "Undi urutan tampil"
+                  },
+                  {
+                    "id": "kumpul",
+                    "label": "Berkumpul dengan kelompok"
+                  },
+                  {
+                    "id": "doa",
+                    "label": "Berdoa bersama"
+                  }
                 ],
+                "kunci": "kumpul",
                 "petunjuk": "Berkumpul dulu dengan kelompokmu.",
                 "alasan": "Berkumpul, berkostum, mengundi urutan, lalu berdoa sebelum mulai."
               },

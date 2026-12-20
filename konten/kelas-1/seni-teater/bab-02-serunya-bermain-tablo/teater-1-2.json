@@ -738,32 +738,25 @@
             "varian": [
               {
                 "id": "p3-b1",
-                "jenis": "pasangkan",
-                "tanya": "Pasangkan properti dengan bahan bekasnya.",
-                "pasangan": [
+                "jenis": "pilihan",
+                "tanya": "Topi petani dibuat dari bahan bekas apa?",
+                "pilihan": [
                   {
-                    "kiri": "Topi petani",
-                    "gambarKiri": "Topi caping segitiga",
-                    "kanan": "Koran bekas"
+                    "id": "botol",
+                    "label": "Botol bekas"
                   },
                   {
-                    "kiri": "Stetoskop",
-                    "gambarKiri": "Stetoskop dokter",
-                    "kanan": "Tali rafia"
+                    "id": "koran",
+                    "label": "Koran bekas"
                   },
                   {
-                    "kiri": "Alat suntik",
-                    "gambarKiri": "Alat suntik mainan",
-                    "kanan": "Sedotan bekas"
-                  },
-                  {
-                    "kiri": "Infus",
-                    "gambarKiri": "Kantong infus",
-                    "kanan": "Botol bekas"
+                    "id": "sedotan",
+                    "label": "Sedotan bekas"
                   }
                 ],
+                "kunci": "koran",
                 "petunjuk": "Ingat cerita Serunya Bermain Tablo.",
-                "alasan": "Semua properti ini dibuat dari barang bekas. Jangan lupa dibersihkan dulu."
+                "alasan": "Topi petani dibuat dari koran bekas. Bahan bekas dibersihkan dulu."
               },
               {
                 "id": "p3-b2",
@@ -879,16 +872,25 @@
             "varian": [
               {
                 "id": "p4-a1",
-                "jenis": "urutkan",
-                "tanya": "Urutkan senam wajah.",
-                "butir": [
-                  "Gerakkan dahi naik turun",
-                  "Putar dan lirikkan mata",
-                  "Monyongkan mulut tertutup",
-                  "Buka mulut lebar tanpa suara"
+                "jenis": "pilihan",
+                "tanya": "Senam wajah dimulai dari bagian mana?",
+                "pilihan": [
+                  {
+                    "id": "mulut",
+                    "label": "Mulut"
+                  },
+                  {
+                    "id": "dahi",
+                    "label": "Dahi"
+                  },
+                  {
+                    "id": "mata",
+                    "label": "Mata"
+                  }
                 ],
+                "kunci": "dahi",
                 "petunjuk": "Mulai dari bagian wajah paling atas.",
-                "alasan": "Dahi, lalu mata, lalu mulut tertutup, lalu mulut terbuka."
+                "alasan": "Senam wajah mulai dari dahi, lalu mata, lalu mulut."
               },
               {
                 "id": "p4-a2",

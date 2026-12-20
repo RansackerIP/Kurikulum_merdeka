@@ -585,53 +585,47 @@
             "varian": [
               {
                 "id": "p2-a1",
-                "jenis": "pasangkan",
-                "tanya": "Pasangkan kegiatan dengan jenisnya.",
-                "pasangan": [
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk kewajiban warga negara?",
+                "pilihan": [
                   {
-                    "kiri": "Mendapat pelajaran di sekolah",
-                    "kanan": "Hak"
+                    "id": "pelajaran",
+                    "label": "Mendapat pelajaran di sekolah"
                   },
                   {
-                    "kiri": "Membayar pajak",
-                    "kanan": "Kewajiban"
+                    "id": "pajak",
+                    "label": "Membayar pajak"
                   },
                   {
-                    "kiri": "Berobat di Puskesmas",
-                    "kanan": "Hak"
-                  },
-                  {
-                    "kiri": "Menjunjung hukum",
-                    "kanan": "Kewajiban"
+                    "id": "berobat",
+                    "label": "Berobat di Puskesmas"
                   }
                 ],
+                "kunci": "pajak",
                 "petunjuk": "Hak adalah yang kita terima. Kewajiban adalah yang kita lakukan.",
-                "alasan": "Pelajaran dan layanan kesehatan adalah hak; pajak dan taat hukum adalah kewajiban."
+                "alasan": "Membayar pajak adalah kewajiban. Pelajaran dan layanan kesehatan adalah hak."
               },
               {
                 "id": "p2-a2",
-                "jenis": "pasangkan",
-                "tanya": "Pasangkan kegiatan dengan jenisnya.",
-                "pasangan": [
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk hak warga negara?",
+                "pilihan": [
                   {
-                    "kiri": "Menerima rapor sesuai jadwal",
-                    "kanan": "Hak"
+                    "id": "belajar",
+                    "label": "Belajar dengan baik"
                   },
                   {
-                    "kiri": "Belajar dengan baik",
-                    "kanan": "Kewajiban"
+                    "id": "rapor",
+                    "label": "Menerima rapor sesuai jadwal"
                   },
                   {
-                    "kiri": "Memakai jalan yang baik",
-                    "kanan": "Hak"
-                  },
-                  {
-                    "kiri": "Menghormati hak orang lain",
-                    "kanan": "Kewajiban"
+                    "id": "menghormati",
+                    "label": "Menghormati hak orang lain"
                   }
                 ],
+                "kunci": "rapor",
                 "petunjuk": "Tanyakan: ini diterima atau dilakukan?",
-                "alasan": "Rapor dan jalan baik diterima warga; belajar dan menghormati hak orang lain adalah kewajiban."
+                "alasan": "Menerima rapor adalah hak. Belajar dan menghormati hak orang lain adalah kewajiban."
               }
             ]
           },
