@@ -13,7 +13,7 @@ Tokoh buku: Made, Joshua, Cici, Aisyah, dan kucing Kimi.
 | 1 | How are you? | `big-1-1` | `bab-01-how-are-you/` | 1-22 / 1-10 | – | review-guru |
 | 2 | Hi, I am Kimi. Meow. | `big-1-2` | `bab-02-hi-i-am-kimi-meow/` | 23-28 / 11-16 | `big-1-1` | review-guru |
 | 3 | My name is Joshua | `big-1-3` | `bab-03-my-name-is-joshua/` | 29-34 / 17-21 | `big-1-2` | review-guru |
-| 4 | My number is ten | `big-1-4` | `bab-04-my-number-is-ten/` | 35-42 / 22-27 | `big-1-3` | mentah |
+| 4 | My number is ten | `big-1-4` | `bab-04-my-number-is-ten/` | 35-42 / 22-27 | `big-1-3` | review-guru |
 | 5 | I have four books | `big-1-5` | `bab-05-i-have-four-books/` | 43-53 / 28-35 | `big-1-4` | mentah |
 | 6 | My garden is colorful | `big-1-6` | `bab-06-my-garden-is-colorful/` | 54-61 / 36-41 | – | mentah |
 | 7 | It is a big circle | `big-1-7` | `bab-07-it-is-a-big-circle/` | 62-72 / 42-47 | `big-1-6` | mentah |
