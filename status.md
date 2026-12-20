@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | pendidikan-pancasila | 1 | Belajar Pancasila dengan Menyenangkan | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-01-belajar-pancasila-dengan-menyenangkan/ |
 | 6 | pendidikan-pancasila | 2 | Mengamalkan Pancasila untuk Kebahagiaan Bersama | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-02-mengamalkan-pancasila-untuk-kebahagiaan-bersama/ |
+| 6 | pendidikan-pancasila | 3 | Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-pancasila/bab-03-mengenal-norma-hak-dan-kewajiban/ |

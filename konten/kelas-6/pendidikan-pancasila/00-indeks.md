@@ -11,7 +11,7 @@ Halaman PDF = halaman cetak + 12 (Buku Guru) dan + 18 (Buku Siswa). Halaman BG d
 |----|-----|----|--------|--------|-----------------|-----------|--------|
 | 1 | Belajar Pancasila dengan Menyenangkan | `pancasila-6-1` | `bab-01-belajar-pancasila-dengan-menyenangkan/` | Pancasila | 1-22 / 31-62 | `pancasila-5-1` | review-guru |
 | 2 | Mengamalkan Pancasila untuk Kebahagiaan Bersama | `pancasila-6-2` | `bab-02-mengamalkan-pancasila-untuk-kebahagiaan-bersama/` | Pancasila | 23-48 / 63-94 | `pancasila-6-1` | review-guru |
-| 3 | Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara | `pancasila-6-3` | – | UUD NRI 1945 | 49-74 / 95-128 | – | mentah |
+| 3 | Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara | `pancasila-6-3` | `bab-03-mengenal-norma-hak-dan-kewajiban/` | UUD NRI 1945 | 49-74 / 95-128 | `pancasila-6-2`, `pancasila-5-2` | review-guru |
 | 4 | Belajar Bermusyawarah | `pancasila-6-4` | – | UUD NRI 1945 | 75-92 / 129-152 | – | mentah |
 | 5 | Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari | `pancasila-6-5` | – | Bhinneka Tunggal Ika | 93-114 / 153-196 | – | mentah |
 | 6 | Provinsiku Bagian dari Wilayah Negara Kesatuan Republik Indonesia | `pancasila-6-6` | – | NKRI | 115-134 / 197-222 | – | mentah |
