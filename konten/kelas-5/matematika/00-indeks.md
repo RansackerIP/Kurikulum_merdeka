@@ -15,7 +15,7 @@ Urutan mengikuti buku (9 bab). Kode bab = `mtk-5-<nomor>`. Halaman PDF: Buku Gur
 | 5 | Luas Daerah Bangun Datar | `bab-05-luas-daerah-bangun-datar/` | mtk-5-4, mtk-4-4, mtk-5-3 | review-guru |
 | 6 | Sudut | `bab-06-sudut/` | mtk-3-4, mtk-4-5 | review-guru |
 | 7 | Membandingkan Ciri-Ciri Bangun Datar | `bab-07-membandingkan-ciri-ciri-bangun-datar/` | mtk-4-5, mtk-5-6 | review-guru |
-| 8 | Data | `bab-08-data/` | – | mentah |
+| 8 | Data | `bab-08-data/` | mtk-4-6 | review-guru |
 | 9 | Bilangan Cacah Sampai 1.000.000 | `bab-09-bilangan-cacah-sampai-1000000/` | – | mentah |
 
 Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 5).
