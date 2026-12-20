@@ -9,3 +9,4 @@ Urutan mengikuti buku (6 bab; semester 1 = Bab I-III, semester 2 = Bab IV-VI men
 | No | Bab | Id | Folder | Halaman BG | Elemen | Prasyarat | Status |
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Unsur dan Prinsip Seni Rupa di Sekitar Kita | `rupa-5-1` | `bab-01-unsur-dan-prinsip-seni-rupa-di-sekitar-kita/` | 59-76 | Mengalami, Merefleksikan, Berdampak | `rupa-3-1`, `rupa-4-1` | review-guru |
+| 2 | Mengeksplorasi Ritme dalam Objek di Sekitar Kita | `rupa-5-2` | `bab-02-mengeksplorasi-ritme-dalam-objek-di-sekitar-kita/` | 77-92 | Mengalami, Berpikir dan Bekerja Artistik, Menciptakan | `rupa-5-1` | review-guru |

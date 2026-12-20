@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | seni-rupa | 1 | Unsur dan Prinsip Seni Rupa di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-01-unsur-dan-prinsip-seni-rupa-di-sekitar-kita/` |
+| 5 | seni-rupa | 2 | Mengeksplorasi Ritme dalam Objek di Sekitar Kita | review-guru | 2026-12-20 | `konten/kelas-5/seni-rupa/bab-02-mengeksplorasi-ritme-dalam-objek-di-sekitar-kita/` |
