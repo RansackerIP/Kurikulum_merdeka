@@ -1,0 +1,1157 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "mtk-5-1",
+    "kelas": 5,
+    "mapel": "mtk",
+    "nomor": 1,
+    "judul": "Bilangan Cacah Sampai 100.000",
+    "konsep": "membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, menyusun dan menguraikan, serta menghitung operasi bilangan cacah sampai 100.000",
+    "tujuan": [
+      "membaca bilangan cacah sampai 100.000,",
+      "menuliskan bilangan cacah sampai 100.000,",
+      "menentukan nilai tempat bilangan cacah sampai 100.000,",
+      "membandingkan dua bilangan cacah sampai 100.000,",
+      "mengurutkan beberapa bilangan cacah sampai 100.000,",
+      "menyusun/komposisi bilangan cacah sampai 100.000,",
+      "menguraikan/dekomposisi bilangan cacah sampai 100.000,",
+      "menghitung operasi bilangan cacah sampai 100.000, dan",
+      "memecahkan masalah yang berkaitan dengan bilangan cacah sampai 100.000."
+    ],
+    "sumber": "Buku Panduan Guru Matematika untuk SD/MI Kelas V (2022) hlm. 15-42; Buku Siswa Matematika untuk SD/MI Kelas V (2022) hlm. 1-28.",
+    "catatan": "Status review-guru. Tujuan persis Buku Guru hlm. 15 (nomor 1.1-1.9, tanda baca akhir sesuai buku). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "bilangan cacah",
+      "arti": "Bilangan 0, 1, 2, 3, dan seterusnya."
+    },
+    {
+      "kata": "nilai tempat",
+      "arti": "Kedudukan angka: satuan, puluhan, ratusan, ribuan, puluh ribuan."
+    },
+    {
+      "kata": "puluh ribuan",
+      "arti": "Nilai tempat kelima dari kanan, misalnya angka 1 pada 14.500."
+    },
+    {
+      "kata": "komposisi",
+      "arti": "Menyusun bilangan dari bagian-bagiannya, misalnya dari lembar uang."
+    },
+    {
+      "kata": "dekomposisi",
+      "arti": "Menguraikan bilangan menurut nilai tempatnya, misalnya 57.500 = 50.000 + 7.000 + 500."
+    },
+    {
+      "kata": "bersusun pendek",
+      "arti": "Cara menghitung dengan menulis bilangan bertumpuk sesuai nilai tempat."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "baca-terlepas",
+      "anggapan": "Bilangan dibaca angka per angka tanpa melihat nilai tempatnya.",
+      "pelurusan": "Lihat nilai tempatnya dulu: 66.500 dibaca enam puluh enam ribu lima ratus."
+    },
+    {
+      "id": "angka-belakang-besar",
+      "anggapan": "Bilangan yang angka belakangnya besar dianggap lebih besar.",
+      "pelurusan": "Bandingkan dari angka paling depan, yaitu puluh ribuan, lalu ribuan, dan seterusnya."
+    },
+    {
+      "id": "nol-terlewat",
+      "anggapan": "Angka nol tidak ditulis, misalnya lima puluh ribu tiga ratus tiga ditulis 5.303.",
+      "pelurusan": "Setiap nilai tempat harus terisi. Yang kosong diisi nol: 50.303."
+    },
+    {
+      "id": "lupa-menyimpan",
+      "anggapan": "Saat menjumlah bersusun, simpanan ke nilai tempat berikutnya lupa ditambahkan.",
+      "pelurusan": "Kalau hasil satu kolom 10 atau lebih, simpan 1 ke kolom di kirinya."
+    },
+    {
+      "id": "salah-pilih-operasi",
+      "anggapan": "Soal cerita dihitung dengan operasi yang tidak cocok.",
+      "pelurusan": "Baca cerita pelan-pelan. Tentukan dulu: digabung, diambil, dikali, atau dibagi rata?"
+    }
+  ],
+  "materi": [
+    {
+      "id": "menulis-bilangan",
+      "judul": "Menulis bilangan sampai 100.000",
+      "penjelasan": [
+        "Bilangan lima angka punya nilai tempat puluh ribuan, ribuan, ratusan, puluhan, dan satuan.",
+        "Untuk menulis bilangan, tentukan angka tiap nilai tempat dari kiri.",
+        "Nilai tempat yang kosong diisi angka nol.",
+        "Empat belas ribu lima ratus ditulis 14.500."
+      ],
+      "contoh": [
+        "Harga empat buku tulis Yohana empat belas ribu lima ratus rupiah, ditulis Rp14.500,00."
+      ],
+      "ideInteraksi": "Anak menyeret kartu angka ke tabel nilai tempat lima kolom sampai bilangan yang dibacakan terbentuk.",
+      "gambar": [
+        "Empat buku tulis dengan label harga.",
+        "Tabel nilai tempat lima kolom berisi 1, 4, 5, 0, 0."
+      ]
+    },
+    {
+      "id": "membaca-nilai-tempat",
+      "judul": "Membaca bilangan dan nilai tempat",
+      "penjelasan": [
+        "Bilangan dibaca dari nilai tempat terbesar.",
+        "Dua angka paling kiri dibaca dulu bersama kata ribu.",
+        "Lalu tiga angka sisanya dibaca biasa.",
+        "Angka 7 pada 87.986 bernilai ribuan, yaitu 7.000."
+      ],
+      "contoh": [
+        "Rp66.500,00 dibaca enam puluh enam ribu lima ratus rupiah.",
+        "Penduduk 26.932 jiwa dibaca dua puluh enam ribu sembilan ratus tiga puluh dua jiwa."
+      ],
+      "ideInteraksi": "Anak mengetuk satu angka pada bilangan; kolom nilai tempatnya menyala dan nilainya muncul.",
+      "gambar": [
+        "Label harga obat batuk Rp66.500,00 per botol."
+      ]
+    },
+    {
+      "id": "membandingkan-bilangan",
+      "judul": "Membandingkan bilangan",
+      "penjelasan": [
+        "Bandingkan angka pada nilai tempat paling depan dulu.",
+        "Kalau angka puluh ribuannya sama, bandingkan angka ribuannya.",
+        "Begitu seterusnya sampai ada angka yang berbeda.",
+        "Tanda > berarti lebih dari, tanda < berarti kurang dari."
+      ],
+      "contoh": [
+        "56.560 < 65.750 karena puluh ribuan 5 kurang dari 6.",
+        "86.567 < 86.576 karena puluh ribuan, ribuan, dan ratusan sama, lalu puluhan 6 kurang dari 7."
+      ],
+      "ideInteraksi": "Dua label harga papan dakon masuk ke tabel nilai tempat; kolom dibandingkan satu per satu dari kiri sampai ada yang berbeda.",
+      "gambar": [
+        "Empat papan dakon berlabel harga Rp56.560,00, Rp65.750,00, Rp57.000,00, Rp75.360,00."
+      ]
+    },
+    {
+      "id": "mengurutkan-bilangan",
+      "judul": "Mengurutkan bilangan",
+      "penjelasan": [
+        "Mengurutkan berarti menyusun dari terkecil ke terbesar atau sebaliknya.",
+        "Cari dulu bilangan dengan puluh ribuan terkecil.",
+        "Kalau puluh ribuannya sama, lihat ribuannya.",
+        "Barisan bilangan juga bisa punya loncatan tetap, misalnya naik 1.000."
+      ],
+      "contoh": [
+        "Harga dakon dari termurah: 56.560, 57.000, 65.750, 75.360.",
+        "15.500, 16.500, 17.500, 18.500, 19.500 naik 1.000 setiap langkah."
+      ],
+      "ideInteraksi": "Anak menyusun kartu harga papan dakon di rak dari termurah ke termahal."
+    },
+    {
+      "id": "komposisi-uang",
+      "judul": "Menyusun bilangan dari uang",
+      "penjelasan": [
+        "Komposisi berarti menyusun bilangan dari bagian-bagiannya.",
+        "Tiga lembar sepuluh ribuan bernilai 30.000.",
+        "Delapan lembar seribuan bernilai 8.000, enam keping seratusan bernilai 600.",
+        "Jadi uang Asep 30.000 + 8.000 + 600 = 38.600."
+      ],
+      "contoh": [
+        "Uang Lukas: 6 lembar sepuluh ribuan, 3 lembar seribuan, 5 keping seratusan, yaitu 63.500."
+      ],
+      "ideInteraksi": "Anak menyeret lembar dan keping uang ke dompet; jumlahnya tampil di tabel nilai tempat.",
+      "gambar": [
+        "Uang Asep: 3 lembar sepuluh ribuan, 8 lembar seribuan, 6 keping seratusan.",
+        "Uang Lukas: 6 lembar sepuluh ribuan, 3 lembar seribuan, 5 keping seratusan."
+      ]
+    },
+    {
+      "id": "dekomposisi",
+      "judul": "Menguraikan bilangan",
+      "penjelasan": [
+        "Dekomposisi berarti menguraikan bilangan menurut nilai tempatnya.",
+        "57.500 diuraikan menjadi 50.000 + 7.000 + 500 + 0 + 0.",
+        "Satu jumlah uang bisa dibayar dengan beberapa susunan uang.",
+        "Komang bisa membayar 45.600 dengan cara yang berbeda-beda."
+      ],
+      "contoh": [
+        "45.600 = 4 lembar sepuluh ribuan, 5 lembar seribuan, 6 keping seratusan.",
+        "45.600 = 3 lembar sepuluh ribuan, 15 lembar seribuan, 6 keping seratusan."
+      ],
+      "ideInteraksi": "Anak membayar belanja Rp45.600,00 dengan dua susunan uang yang berbeda.",
+      "gambar": [
+        "Uang Komang: 5 lembar sepuluh ribuan, 15 lembar seribuan, 16 keping seratusan."
+      ]
+    },
+    {
+      "id": "jumlah-kurang",
+      "judul": "Penjumlahan dan pengurangan",
+      "penjelasan": [
+        "Jumlahkan angka yang nilai tempatnya sama.",
+        "Cara bersusun panjang: uraikan dulu, lalu jumlahkan tiap nilai tempat.",
+        "Cara bersusun pendek: tulis bertumpuk, hitung mulai dari satuan.",
+        "Pengurangan dihitung dengan cara yang sama, juga mulai dari satuan."
+      ],
+      "contoh": [
+        "Uang Nisa 57.500 + 22.000 = 79.500.",
+        "Lukas punya 47.900, membayar 32.500 + 13.250 = 45.750, sisa 2.150."
+      ],
+      "ideInteraksi": "Papan bersusun lima kolom; kolom yang sedang dihitung menyala dan angka simpanan muncul di atasnya.",
+      "gambar": [
+        "Ayam taliwang Rp32.500 dan plencing kangkung Rp13.250 di warung makan Lombok."
+      ]
+    },
+    {
+      "id": "kali-bagi",
+      "judul": "Perkalian dan pembagian",
+      "penjelasan": [
+        "Perkalian bisa dihitung dengan memisah pengali menurut nilai tempat.",
+        "12 × 5.000 = (10 × 5.000) + (2 × 5.000) = 50.000 + 10.000 = 60.000.",
+        "Pembagian dipakai untuk membagi sama rata.",
+        "64.000 dibagi rata kepada 4 anak, setiap anak mendapat 16.000."
+      ],
+      "contoh": [
+        "Yohana mendapat 12 angpau berisi Rp5.000,00, jumlahnya Rp60.000,00."
+      ],
+      "ideInteraksi": "Anak mengisi 12 amplop angpau masing-masing 5.000, lalu membagi 64.000 ke 4 anak satu lembar demi satu lembar.",
+      "gambar": [
+        "Dua belas amplop angpau merah."
+      ]
+    }
+  ],
+  "ideGame": "Pasar Sukawati: anak menjadi pembeli oleh-oleh, membandingkan harga di beberapa lapak, lalu membayar dengan susunan lembar uang yang tepat dan menghitung kembaliannya (dari Ayo Menyimak dan Subbab C-D).",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak membelanjakan uang untuk keperluan rumah di warung, lalu mencatat harga, jumlah, dan kembaliannya (Interaksi dengan Orang Tua BG hlm. 42).",
+      "belum-konsisten": "Tulis harga barang di rumah pada tabel nilai tempat. Ajak anak membaca, membandingkan, dan menjumlahkannya pelan-pelan.",
+      "perlu-didampingi": "Pakai uang mainan atau uang asli: susun jumlah tertentu bersama anak dari lembar sepuluh ribuan, seribuan, dan seratusan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: menulis, membaca, dan nilai tempat (TP 1-3).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Menulis bilangan dari kata",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Tulis dengan angka: lima puluh ribu tiga ratus tiga.",
+                "pilihan": [
+                  {
+                    "id": "50303",
+                    "label": "50.303"
+                  },
+                  {
+                    "id": "5303",
+                    "label": "5.303"
+                  },
+                  {
+                    "id": "50033",
+                    "label": "50.033"
+                  }
+                ],
+                "kunci": "50303",
+                "petunjuk": "Tentukan angka tiap nilai tempat. Yang kosong diisi nol.",
+                "alasan": "Puluh ribuan 5, ribuan 0, ratusan 3, puluhan 0, satuan 3."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Tulis dengan angka: tiga puluh tiga ribu empat ratus tiga.",
+                "pilihan": [
+                  {
+                    "id": "33430",
+                    "label": "33.430"
+                  },
+                  {
+                    "id": "3343",
+                    "label": "3.343"
+                  },
+                  {
+                    "id": "33403",
+                    "label": "33.403"
+                  }
+                ],
+                "kunci": "33403",
+                "petunjuk": "Mulai dari puluh ribuan, lalu ribuan, ratusan, puluhan, satuan.",
+                "alasan": "Tiga puluh tiga ribu = 33.000, empat ratus tiga = 403."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Tulis dengan angka: tiga belas ribu lima ratus tujuh puluh delapan.",
+                "pilihan": [
+                  {
+                    "id": "13587",
+                    "label": "13.587"
+                  },
+                  {
+                    "id": "31578",
+                    "label": "31.578"
+                  },
+                  {
+                    "id": "13578",
+                    "label": "13.578"
+                  }
+                ],
+                "kunci": "13578",
+                "petunjuk": "Tiga belas ribu dulu, lalu lima ratus tujuh puluh delapan.",
+                "alasan": "13.000 + 578 = 13.578."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Membaca bilangan",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 72.135?",
+                "pilihan": [
+                  {
+                    "id": "tujuh-dua-ribu-seratus-tiga-lima",
+                    "label": "tujuh dua ribu seratus tiga lima"
+                  },
+                  {
+                    "id": "tujuh-puluh-dua-seratus-tiga-puluh-lima",
+                    "label": "tujuh puluh dua seratus tiga puluh lima"
+                  },
+                  {
+                    "id": "tujuh-puluh-dua-ribu-seratus-tiga-puluh",
+                    "label": "tujuh puluh dua ribu seratus tiga puluh lima"
+                  }
+                ],
+                "kunci": "tujuh-puluh-dua-ribu-seratus-tiga-puluh",
+                "petunjuk": "Dua angka depan dibaca bersama kata ribu.",
+                "alasan": "72 ribu, lalu 135: tujuh puluh dua ribu seratus tiga puluh lima."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca 15.229?",
+                "pilihan": [
+                  {
+                    "id": "lima-belas-ribu-dua-ratus-sembilan-puluh",
+                    "label": "lima belas ribu dua ratus sembilan puluh dua"
+                  },
+                  {
+                    "id": "lima-belas-ribu-dua-ratus-dua-puluh-semb",
+                    "label": "lima belas ribu dua ratus dua puluh sembilan"
+                  },
+                  {
+                    "id": "satu-lima-ribu-dua-dua-sembilan",
+                    "label": "satu lima ribu dua dua sembilan"
+                  }
+                ],
+                "kunci": "lima-belas-ribu-dua-ratus-dua-puluh-semb",
+                "petunjuk": "Baca 15 ribu dulu, lalu 229.",
+                "alasan": "15.229 = lima belas ribu dua ratus dua puluh sembilan."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana membaca Rp66.500,00?",
+                "pilihan": [
+                  {
+                    "id": "enam-puluh-enam-ribu-lima-ratus-rupiah",
+                    "label": "enam puluh enam ribu lima ratus rupiah"
+                  },
+                  {
+                    "id": "enam-enam-ribu-lima-ratus-rupiah",
+                    "label": "enam enam ribu lima ratus rupiah"
+                  },
+                  {
+                    "id": "enam-puluh-enam-ribu-lima-puluh-rupiah",
+                    "label": "enam puluh enam ribu lima puluh rupiah"
+                  }
+                ],
+                "kunci": "enam-puluh-enam-ribu-lima-ratus-rupiah",
+                "petunjuk": "Lihat nilai tempat angka 5.",
+                "alasan": "Angka 5 ada di ratusan, jadi dibaca lima ratus."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Nilai tempat angka",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Angka 7 pada 87.986 menempati nilai tempat apa?",
+                "pilihan": [
+                  {
+                    "id": "puluh-ribuan",
+                    "label": "puluh ribuan"
+                  },
+                  {
+                    "id": "ribuan",
+                    "label": "ribuan"
+                  },
+                  {
+                    "id": "ratusan",
+                    "label": "ratusan"
+                  }
+                ],
+                "kunci": "ribuan",
+                "petunjuk": "Hitung dari kanan: satuan, puluhan, ratusan, ribuan.",
+                "alasan": "87.986: 8 puluh ribuan, 7 ribuan."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Angka 7 pada 56.786 menempati nilai tempat apa?",
+                "pilihan": [
+                  {
+                    "id": "ratusan",
+                    "label": "ratusan"
+                  },
+                  {
+                    "id": "puluhan",
+                    "label": "puluhan"
+                  },
+                  {
+                    "id": "ribuan",
+                    "label": "ribuan"
+                  }
+                ],
+                "kunci": "ratusan",
+                "petunjuk": "Hitung dari kanan: satuan, puluhan, ratusan.",
+                "alasan": "56.786: 7 ada di ratusan."
+              },
+              {
+                "id": "p1-c3",
+                "jenis": "pilihan",
+                "tanya": "Angka 2 pada 26.932 menempati nilai tempat apa?",
+                "pilihan": [
+                  {
+                    "id": "ribuan",
+                    "label": "ribuan"
+                  },
+                  {
+                    "id": "puluh-ribuan",
+                    "label": "puluh ribuan"
+                  },
+                  {
+                    "id": "puluhan",
+                    "label": "puluhan"
+                  }
+                ],
+                "kunci": "puluh-ribuan",
+                "petunjuk": "Angka paling kiri pada bilangan lima angka.",
+                "alasan": "26.932: angka 2 di depan bernilai 20.000, yaitu puluh ribuan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab B: membandingkan dan mengurutkan (TP 4-5).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Bilangan yang lebih kecil",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih kecil?",
+                "pilihan": [
+                  {
+                    "id": "43217",
+                    "label": "43.217"
+                  },
+                  {
+                    "id": "56475",
+                    "label": "56.475"
+                  }
+                ],
+                "kunci": "43217",
+                "petunjuk": "Bandingkan angka puluh ribuan dulu.",
+                "alasan": "Puluh ribuan 4 kurang dari 5, jadi 43.217 lebih kecil."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih kecil?",
+                "pilihan": [
+                  {
+                    "id": "87897",
+                    "label": "87.897"
+                  },
+                  {
+                    "id": "78897",
+                    "label": "78.897"
+                  }
+                ],
+                "kunci": "78897",
+                "petunjuk": "Lihat angka paling kiri.",
+                "alasan": "7 puluh ribuan kurang dari 8 puluh ribuan."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana yang lebih kecil?",
+                "pilihan": [
+                  {
+                    "id": "97768",
+                    "label": "97.768"
+                  },
+                  {
+                    "id": "89876",
+                    "label": "89.876"
+                  }
+                ],
+                "kunci": "89876",
+                "petunjuk": "Jangan lihat angka belakang dulu. Lihat puluh ribuan.",
+                "alasan": "8 puluh ribuan kurang dari 9 puluh ribuan."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Tanda lebih dari, kurang dari",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Tanda yang tepat: 76.675 ... 67.765",
+                "pilihan": [
+                  {
+                    "id": "x",
+                    "label": "<"
+                  },
+                  {
+                    "id": "x-2",
+                    "label": ">"
+                  },
+                  {
+                    "id": "x-3",
+                    "label": "="
+                  }
+                ],
+                "kunci": "x-2",
+                "petunjuk": "Bandingkan puluh ribuan: 7 dan 6.",
+                "alasan": "7 lebih dari 6, jadi 76.675 > 67.765."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Tanda yang tepat: 86.567 ... 86.576",
+                "pilihan": [
+                  {
+                    "id": "x",
+                    "label": "<"
+                  },
+                  {
+                    "id": "x-2",
+                    "label": ">"
+                  },
+                  {
+                    "id": "x-3",
+                    "label": "="
+                  }
+                ],
+                "kunci": "x",
+                "petunjuk": "Puluh ribuan, ribuan, ratusan sama. Lihat puluhan.",
+                "alasan": "Puluhan 6 kurang dari 7, jadi 86.567 < 86.576."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Tanda yang tepat: 13.234 ... 13.234",
+                "pilihan": [
+                  {
+                    "id": "x",
+                    "label": ">"
+                  },
+                  {
+                    "id": "x-2",
+                    "label": "<"
+                  },
+                  {
+                    "id": "x-3",
+                    "label": "="
+                  }
+                ],
+                "kunci": "x-3",
+                "petunjuk": "Bandingkan semua angkanya.",
+                "alasan": "Semua angka sama, jadi kedua bilangan sama."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Mengurutkan harga",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan harga papan dakon dari yang paling murah.",
+                "butir": [
+                  "Rp56.560,00",
+                  "Rp57.000,00",
+                  "Rp65.750,00",
+                  "Rp75.360,00"
+                ],
+                "petunjuk": "Cari puluh ribuan terkecil. Kalau sama, lihat ribuan.",
+                "alasan": "56.560 dan 57.000 sama-sama 5 puluh ribuan; ribuan 6 kurang dari 7."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang paling besar.",
+                "butir": [
+                  "88.976",
+                  "54.675",
+                  "40.350",
+                  "25.786",
+                  "13.456"
+                ],
+                "petunjuk": "Lihat angka puluh ribuan tiap bilangan.",
+                "alasan": "Puluh ribuannya 8, 5, 4, 2, 1."
+              },
+              {
+                "id": "p2-c3",
+                "jenis": "urutkan",
+                "tanya": "Urutkan dari yang paling kecil.",
+                "butir": [
+                  "85.350",
+                  "85.400",
+                  "85.450",
+                  "85.500",
+                  "85.550"
+                ],
+                "petunjuk": "Puluh ribuan dan ribuannya sama. Lihat ratusan dan puluhan.",
+                "alasan": "Naik 50 setiap langkah: 85.350, 85.400, 85.450, 85.500, 85.550."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab C: komposisi dan dekomposisi dengan uang (TP 6-7).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Menyusun dari lembar uang",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "3 lembar sepuluh ribuan, 8 lembar seribuan, 6 keping seratusan. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "38600",
+                    "label": "38.600"
+                  },
+                  {
+                    "id": "3860",
+                    "label": "3.860"
+                  },
+                  {
+                    "id": "30860",
+                    "label": "30.860"
+                  }
+                ],
+                "kunci": "38600",
+                "petunjuk": "Hitung nilai tiap jenis uang, lalu jumlahkan.",
+                "alasan": "30.000 + 8.000 + 600 = 38.600."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "6 lembar sepuluh ribuan, 3 lembar seribuan, 5 keping seratusan. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "63500",
+                    "label": "63.500"
+                  },
+                  {
+                    "id": "36500",
+                    "label": "36.500"
+                  },
+                  {
+                    "id": "60350",
+                    "label": "60.350"
+                  }
+                ],
+                "kunci": "63500",
+                "petunjuk": "Enam lembar sepuluh ribuan bernilai 60.000.",
+                "alasan": "60.000 + 3.000 + 500 = 63.500."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "9 lembar sepuluh ribuan, 7 lembar seribuan, 5 keping seratusan. Berapa jumlahnya?",
+                "pilihan": [
+                  {
+                    "id": "79500",
+                    "label": "79.500"
+                  },
+                  {
+                    "id": "90750",
+                    "label": "90.750"
+                  },
+                  {
+                    "id": "97500",
+                    "label": "97.500"
+                  }
+                ],
+                "kunci": "97500",
+                "petunjuk": "Jumlahkan 90.000, 7.000, dan 500.",
+                "alasan": "90.000 + 7.000 + 500 = 97.500."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Menguraikan bilangan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "57.500 diuraikan menjadi ...",
+                "pilihan": [
+                  {
+                    "id": "50000-plus-7000-plus-500",
+                    "label": "50.000 + 7.000 + 500"
+                  },
+                  {
+                    "id": "5000-plus-7000-plus-500",
+                    "label": "5.000 + 7.000 + 500"
+                  },
+                  {
+                    "id": "50000-plus-700-plus-50",
+                    "label": "50.000 + 700 + 50"
+                  }
+                ],
+                "kunci": "50000-plus-7000-plus-500",
+                "petunjuk": "Angka 5 paling kiri bernilai puluh ribuan.",
+                "alasan": "5 puluh ribuan = 50.000, 7 ribuan = 7.000, 5 ratusan = 500."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "22.000 diuraikan menjadi ...",
+                "pilihan": [
+                  {
+                    "id": "20000-plus-2000",
+                    "label": "20.000 + 2.000"
+                  },
+                  {
+                    "id": "2000-plus-2000",
+                    "label": "2.000 + 2.000"
+                  },
+                  {
+                    "id": "20000-plus-200",
+                    "label": "20.000 + 200"
+                  }
+                ],
+                "kunci": "20000-plus-2000",
+                "petunjuk": "Angka 2 pertama bernilai puluh ribuan, angka 2 kedua ribuan.",
+                "alasan": "22.000 = 20.000 + 2.000 + 0 + 0 + 0."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "47.900 diuraikan menjadi ...",
+                "pilihan": [
+                  {
+                    "id": "40000-plus-7000-plus-900",
+                    "label": "40.000 + 7.000 + 900"
+                  },
+                  {
+                    "id": "40000-plus-700-plus-90",
+                    "label": "40.000 + 700 + 90"
+                  },
+                  {
+                    "id": "4000-plus-7000-plus-900",
+                    "label": "4.000 + 7.000 + 900"
+                  }
+                ],
+                "kunci": "40000-plus-7000-plus-900",
+                "petunjuk": "Uraikan sesuai nilai tempat dari kiri.",
+                "alasan": "4 puluh ribuan, 7 ribuan, 9 ratusan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Cara membayar",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pilihan",
+                "tanya": "Mana yang jumlahnya Rp45.600,00?",
+                "pilihan": [
+                  {
+                    "id": "4-sepuluh-ribuan-5-seribuan-6-seratusan",
+                    "label": "4 sepuluh ribuan, 5 seribuan, 6 seratusan"
+                  },
+                  {
+                    "id": "5-sepuluh-ribuan-4-seribuan-6-seratusan",
+                    "label": "5 sepuluh ribuan, 4 seribuan, 6 seratusan"
+                  },
+                  {
+                    "id": "4-sepuluh-ribuan-6-seribuan-5-seratusan",
+                    "label": "4 sepuluh ribuan, 6 seribuan, 5 seratusan"
+                  }
+                ],
+                "kunci": "4-sepuluh-ribuan-5-seribuan-6-seratusan",
+                "petunjuk": "Hitung jumlah tiap susunan uang.",
+                "alasan": "40.000 + 5.000 + 600 = 45.600."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang juga jumlahnya Rp45.600,00?",
+                "pilihan": [
+                  {
+                    "id": "3-sepuluh-ribuan-15-seribuan-6-seratusan",
+                    "label": "3 sepuluh ribuan, 15 seribuan, 6 seratusan"
+                  },
+                  {
+                    "id": "3-sepuluh-ribuan-5-seribuan-6-seratusan",
+                    "label": "3 sepuluh ribuan, 5 seribuan, 6 seratusan"
+                  },
+                  {
+                    "id": "4-sepuluh-ribuan-15-seribuan-6-seratusan",
+                    "label": "4 sepuluh ribuan, 15 seribuan, 6 seratusan"
+                  }
+                ],
+                "kunci": "3-sepuluh-ribuan-15-seribuan-6-seratusan",
+                "petunjuk": "15 lembar seribuan bernilai 15.000.",
+                "alasan": "30.000 + 15.000 + 600 = 45.600."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "pilihan",
+                "tanya": "Berapa jumlah uang di dompet ini?",
+                "gambar": "Isi dompet: 2 lembar Rp20.000, 1 lembar Rp10.000, 1 lembar Rp5.000, 1 lembar Rp1.000, 1 keping Rp500, 4 keping Rp100.",
+                "pilihan": [
+                  {
+                    "id": "rp56900-00",
+                    "label": "Rp56.900,00"
+                  },
+                  {
+                    "id": "rp56500-00",
+                    "label": "Rp56.500,00"
+                  },
+                  {
+                    "id": "rp57900-00",
+                    "label": "Rp57.900,00"
+                  }
+                ],
+                "kunci": "rp56900-00",
+                "petunjuk": "Jumlahkan nilai semua lembar dan keping.",
+                "alasan": "40.000 + 10.000 + 5.000 + 1.000 + 500 + 400 = 56.900."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab D: operasi hitung dan soal cerita (TP 8-9).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Penjumlahan dan pengurangan",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "57.500 + 22.000 = ...",
+                "pilihan": [
+                  {
+                    "id": "77500",
+                    "label": "77.500"
+                  },
+                  {
+                    "id": "79000",
+                    "label": "79.000"
+                  },
+                  {
+                    "id": "79500",
+                    "label": "79.500"
+                  }
+                ],
+                "kunci": "79500",
+                "petunjuk": "Jumlahkan angka yang nilai tempatnya sama.",
+                "alasan": "50.000 + 20.000 = 70.000; 7.000 + 2.000 = 9.000; tambah 500. Hasilnya 79.500."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "76.598 + 12.456 = ...",
+                "pilihan": [
+                  {
+                    "id": "88954",
+                    "label": "88.954"
+                  },
+                  {
+                    "id": "89054",
+                    "label": "89.054"
+                  },
+                  {
+                    "id": "89044",
+                    "label": "89.044"
+                  }
+                ],
+                "kunci": "89054",
+                "petunjuk": "Mulai dari satuan. Jangan lupa simpanan.",
+                "alasan": "8 + 6 = 14, simpan 1. Hasil akhirnya 89.054."
+              },
+              {
+                "id": "p4-a3",
+                "jenis": "pilihan",
+                "tanya": "67.987 − 13.453 = ...",
+                "pilihan": [
+                  {
+                    "id": "54434",
+                    "label": "54.434"
+                  },
+                  {
+                    "id": "53534",
+                    "label": "53.534"
+                  },
+                  {
+                    "id": "54534",
+                    "label": "54.534"
+                  }
+                ],
+                "kunci": "54534",
+                "petunjuk": "Kurangkan mulai dari satuan.",
+                "alasan": "Kurangkan tiap kolom dari satuan sampai puluh ribuan. Hasilnya 54.534."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Perkalian dan pembagian",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Yohana mendapat 12 angpau. Tiap angpau berisi Rp5.000,00. Berapa jumlah uangnya?",
+                "pilihan": [
+                  {
+                    "id": "rp50000-00",
+                    "label": "Rp50.000,00"
+                  },
+                  {
+                    "id": "rp17000-00",
+                    "label": "Rp17.000,00"
+                  },
+                  {
+                    "id": "rp60000-00",
+                    "label": "Rp60.000,00"
+                  }
+                ],
+                "kunci": "rp60000-00",
+                "petunjuk": "Pisahkan 12 menjadi 10 dan 2.",
+                "alasan": "10 × 5.000 = 50.000 dan 2 × 5.000 = 10.000. Jumlahnya 60.000."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Rp64.000,00 dibagi rata kepada 4 anak. Berapa uang setiap anak?",
+                "pilihan": [
+                  {
+                    "id": "rp16000-00",
+                    "label": "Rp16.000,00"
+                  },
+                  {
+                    "id": "rp14000-00",
+                    "label": "Rp14.000,00"
+                  },
+                  {
+                    "id": "rp60000-00",
+                    "label": "Rp60.000,00"
+                  }
+                ],
+                "kunci": "rp16000-00",
+                "petunjuk": "Membagi rata berarti pembagian.",
+                "alasan": "64.000 : 4 = 16.000."
+              },
+              {
+                "id": "p4-b3",
+                "jenis": "pilihan",
+                "tanya": "567 × 98 = ...",
+                "pilihan": [
+                  {
+                    "id": "55656",
+                    "label": "55.656"
+                  },
+                  {
+                    "id": "55566",
+                    "label": "55.566"
+                  },
+                  {
+                    "id": "5556",
+                    "label": "5.556"
+                  }
+                ],
+                "kunci": "55566",
+                "petunjuk": "Hitung 567 × 100, lalu kurangi 567 × 2.",
+                "alasan": "56.700 − 1.134 = 55.566."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Soal cerita belanja",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Lukas membeli ayam taliwang Rp32.500 dan plencing kangkung Rp13.250. Uangnya Rp47.900. Berapa sisa uangnya?",
+                "pilihan": [
+                  {
+                    "id": "rp45750",
+                    "label": "Rp45.750"
+                  },
+                  {
+                    "id": "rp2250",
+                    "label": "Rp2.250"
+                  },
+                  {
+                    "id": "rp2150",
+                    "label": "Rp2.150"
+                  }
+                ],
+                "kunci": "rp2150",
+                "petunjuk": "Jumlahkan harga makanan dulu, lalu kurangkan dari uang Lukas.",
+                "alasan": "32.500 + 13.250 = 45.750. Lalu 47.900 − 45.750 = 2.150."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Yohana membeli dua bungkus mangga (Rp23.500 per bungkus) dan satu bungkus jeruk (Rp17.000). Berapa yang dibayar?",
+                "pilihan": [
+                  {
+                    "id": "rp40500",
+                    "label": "Rp40.500"
+                  },
+                  {
+                    "id": "rp64000",
+                    "label": "Rp64.000"
+                  },
+                  {
+                    "id": "rp47000",
+                    "label": "Rp47.000"
+                  }
+                ],
+                "kunci": "rp64000",
+                "petunjuk": "Kalikan harga mangga dengan 2, lalu tambah harga jeruk.",
+                "alasan": "2 × 23.500 = 47.000, ditambah 17.000 = 64.000."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Zafran dan Ula masing-masing membeli Paket A seharga Rp27.500. Berapa jumlah yang dibayar?",
+                "pilihan": [
+                  {
+                    "id": "rp53000",
+                    "label": "Rp53.000"
+                  },
+                  {
+                    "id": "rp55000",
+                    "label": "Rp55.000"
+                  },
+                  {
+                    "id": "rp27500",
+                    "label": "Rp27.500"
+                  }
+                ],
+                "kunci": "rp55000",
+                "petunjuk": "Dua porsi berarti dikali 2.",
+                "alasan": "2 × 27.500 = 55.000."
+              }
+            ]
+          },
+          {
+            "id": "p4-d",
+            "ringkas": "Benar atau tidak",
+            "varian": [
+              {
+                "id": "p4-d1",
+                "jenis": "pilihan",
+                "tanya": "Buah naga Rp15.000, alpukat Rp32.000. Apakah harga dua bungkus buah naga lebih mahal dari satu bungkus alpukat?",
+                "pilihan": [
+                  {
+                    "id": "ya-lebih-mahal",
+                    "label": "Ya, lebih mahal"
+                  },
+                  {
+                    "id": "tidak-lebih-murah",
+                    "label": "Tidak, lebih murah"
+                  },
+                  {
+                    "id": "harganya-sama",
+                    "label": "Harganya sama"
+                  }
+                ],
+                "kunci": "tidak-lebih-murah",
+                "petunjuk": "Hitung dulu 2 × 15.000.",
+                "alasan": "2 × 15.000 = 30.000, kurang dari 32.000."
+              },
+              {
+                "id": "p4-d2",
+                "jenis": "pilihan",
+                "tanya": "Jeruk Rp17.000, kelengkeng Rp34.000. Apakah harga tiga bungkus jeruk sama dengan satu bungkus kelengkeng?",
+                "pilihan": [
+                  {
+                    "id": "tidak-sama",
+                    "label": "Tidak sama"
+                  },
+                  {
+                    "id": "ya-sama",
+                    "label": "Ya, sama"
+                  }
+                ],
+                "kunci": "tidak-sama",
+                "petunjuk": "Hitung dulu 3 × 17.000.",
+                "alasan": "3 × 17.000 = 51.000, tidak sama dengan 34.000."
+              },
+              {
+                "id": "p4-d3",
+                "jenis": "pilihan",
+                "tanya": "Mangga Rp23.500, jeruk Rp17.000, kelengkeng Rp34.000, buah naga Rp15.000, alpukat Rp32.000. Buah apa yang paling murah?",
+                "pilihan": [
+                  {
+                    "id": "buah-naga",
+                    "label": "Buah naga"
+                  },
+                  {
+                    "id": "jeruk",
+                    "label": "Jeruk"
+                  },
+                  {
+                    "id": "mangga",
+                    "label": "Mangga"
+                  }
+                ],
+                "kunci": "buah-naga",
+                "petunjuk": "Bandingkan angka ribuan tiap harga.",
+                "alasan": "15.000 paling kecil, jadi buah naga paling murah."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Bilangan sampai 100.000 punya nilai tempat puluh ribuan, ribuan, ratusan, puluhan, dan satuan.",
+    "Membandingkan bilangan dimulai dari angka paling depan.",
+    "Bilangan bisa disusun dan diuraikan menurut nilai tempatnya, misalnya dengan lembar uang.",
+    "Penjumlahan dan pengurangan dihitung per nilai tempat, mulai dari satuan.",
+    "Perkalian dan pembagian membantu menghitung uang yang dikali atau dibagi rata."
+  ]
+}
