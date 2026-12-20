@@ -136,3 +136,4 @@ Status:
 | 6 | seni-tari | 1 | Mengenal Bentuk dan Teknik Gerak Tari Tradisional | review-guru | 2026-12-20 | `konten/kelas-6/seni-tari/bab-01-bentuk-dan-teknik-gerak-tari-tradisional/` |
 | 6 | seni-tari | 2 | Menata Gerak Tari Kreasi Baru | review-guru | 2026-12-20 | `konten/kelas-6/seni-tari/bab-02-menata-gerak-tari-kreasi-baru/` |
 | 6 | seni-tari | 3 | Menggagas Unsur-Unsur Pendukung Tari | review-guru | 2026-12-20 | `konten/kelas-6/seni-tari/bab-03-unsur-unsur-pendukung-tari/` |
+| 6 | seni-tari | 4 | Pergelaran Tari | review-guru | 2026-12-20 | `konten/kelas-6/seni-tari/bab-04-pergelaran-tari/` |
