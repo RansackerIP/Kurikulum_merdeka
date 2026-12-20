@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 5 | kepercayaan | 1 | Kepercayaan kepada Tuhan Yang Maha Esa | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-01-kepercayaan-kepada-tuhan-yang-maha-esa/` |
 | 5 | kepercayaan | 2 | Belajar Keteladanan dari Sang Tokoh | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-02-belajar-keteladanan-dari-sang-tokoh/` |
+| 5 | kepercayaan | 3 | Bahagia Menjadi Kebanggaan Keluarga | review-guru | 2026-12-20 | `konten/kelas-5/kepercayaan/bab-03-bahagia-menjadi-kebanggaan-keluarga/` |
