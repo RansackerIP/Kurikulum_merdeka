@@ -13,3 +13,4 @@ Buku memuat pertanyaan terbuka, kegiatan, dan sebagian kunci/alternatif jawaban 
 |----|-----|----|--------|-----------------|-----------|--------|
 | 1 | Indahnya Ciptaan Allah | `kristen-3-1` | `bab-01-indahnya-ciptaan-allah/` | 1-14 / 25-38 | – | review-guru |
 | 2 | Manusia Ciptaan Allah | `kristen-3-2` | `bab-02-manusia-ciptaan-allah/` | 15-32 / 39-56 | `kristen-3-1` | review-guru |
+| 3 | Allah Memelihara Hidupku | `kristen-3-3` | `bab-03-allah-memelihara-hidupku/` | 33-52 / 57-76 | `kristen-3-2` | review-guru |

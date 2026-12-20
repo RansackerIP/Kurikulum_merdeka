@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | pendidikan-agama-kristen | 1 | Indahnya Ciptaan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-01-indahnya-ciptaan-allah/ |
 | 3 | pendidikan-agama-kristen | 2 | Manusia Ciptaan Allah | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-02-manusia-ciptaan-allah/ |
+| 3 | pendidikan-agama-kristen | 3 | Allah Memelihara Hidupku | review-guru | 2026-12-20 | konten/kelas-3/pendidikan-agama-kristen/bab-03-allah-memelihara-hidupku/ |
