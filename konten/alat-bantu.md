@@ -7,3 +7,11 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Kepercayaan kelas 2
+
+Alat baru dari Pendidikan Kepercayaan kelas 2. Kelas 2 juga memakai ulang alat dari Pendidikan Kepercayaan kelas 1: `alat-papan-tiga-tempat` (kepercayaan-2-1), `alat-salam-rahayu` (kepercayaan-2-1).
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-kartu-sikap` | Kartu sikap dua kolom | Pendidikan Kepercayaan kelas 2 | Kartu gambar sikap sehari-hari dan dua kolom (mis. bertanggung jawab / tidak bertanggung jawab, jujur / tidak jujur, baik / kurang baik). Anak menyeret kartu ke kolomnya; kartu di kolom sikap baik tersenyum. Kolom sikap kurang baik tidak diberi warna merah atau tanda silang. | kepercayaan-2-1 | BS hlm. 11 dst.; BG hlm. 27 dst. |
