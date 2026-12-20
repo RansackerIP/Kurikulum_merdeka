@@ -140,3 +140,4 @@ Status:
 | 4 | bahasa-indonesia | 4 | Meliuk dan Menerjang | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-04-meliuk-dan-menerjang/ |
 | 4 | bahasa-indonesia | 5 | Bertukar dan Membayar | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-05-bertukar-dan-membayar/ |
 | 4 | bahasa-indonesia | 6 | Satu Titik | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-06-satu-titik/ |
+| 4 | bahasa-indonesia | 7 | Asal-Usul | review-guru | 2026-12-20 | konten/kelas-4/bahasa-indonesia/bab-07-asal-usul/ |
