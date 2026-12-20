@@ -138,3 +138,4 @@ Status:
 | 2 | pendidikan-agama-khonghucu | 2 | Aku Ciptaan Tian | review-guru | 2026-12-20 | `konten/kelas-2/pendidikan-agama-khonghucu/bab-02-aku-ciptaan-tian/` |
 | 2 | pendidikan-agama-khonghucu | 3 | Teladanku | review-guru | 2026-12-20 | `konten/kelas-2/pendidikan-agama-khonghucu/bab-03-teladanku/` |
 | 2 | pendidikan-agama-khonghucu | 4 | Aku Beribadah | review-guru | 2026-12-20 | `konten/kelas-2/pendidikan-agama-khonghucu/bab-04-aku-beribadah/` |
+| 2 | pendidikan-agama-khonghucu | 5 | Keluargaku Harmonis | review-guru | 2026-12-20 | `konten/kelas-2/pendidikan-agama-khonghucu/bab-05-keluargaku-harmonis/` |
