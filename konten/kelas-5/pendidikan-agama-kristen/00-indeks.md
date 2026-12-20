@@ -17,3 +17,4 @@ Buku Guru tidak memuat kunci jawaban; semua pertanyaan buku terbuka. Soal piliha
 | 4 | Yesus Lahir Bagiku | `kristen-5-4` | `bab-04-yesus-lahir-bagiku/` | 37-48 / 85-96 | Allah Berkarya | – | review-guru |
 | 5 | Yesus Disalib, Mati, dan Bangkit Bagiku | `kristen-5-5` | `bab-05-yesus-disalib-mati-dan-bangkit-bagiku/` | 49-60 / 97-108 | Allah Berkarya | `kristen-5-4` | review-guru |
 | 6 | Menjadi Manusia Baru | `kristen-5-6` | `bab-06-menjadi-manusia-baru/` | 61-72 / 109-122 | Allah Berkarya | `kristen-5-5` | review-guru |
+| 7 | Aku Mau Bertobat | `kristen-5-7` | `bab-07-aku-mau-bertobat/` | 73-84 / 123-134 | Manusia dan Nilai-nilai Kristiani | `kristen-5-6` | review-guru |
