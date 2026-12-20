@@ -138,3 +138,4 @@ Status:
 | 1 | pendidikan-agama-khonghucu | 2 | Aku Seorang Junzi | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-khonghucu/bab-02-aku-seorang-junzi/ |
 | 1 | pendidikan-agama-khonghucu | 3 | Nabi Kongzi Idolaku | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-khonghucu/bab-03-nabi-kongzi-idolaku/ |
 | 1 | pendidikan-agama-khonghucu | 4 | Tian Yang Maha Esa | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-khonghucu/bab-04-tian-yang-maha-esa/ |
+| 1 | pendidikan-agama-khonghucu | 5 | Aku Anak Berbakti | review-guru | 2026-12-20 | konten/kelas-1/pendidikan-agama-khonghucu/bab-05-aku-anak-berbakti/ |
