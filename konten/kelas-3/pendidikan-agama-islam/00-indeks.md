@@ -14,7 +14,7 @@ Kode mapel: `islam`. Teks Arab di semua bab diketik ulang penyusun dan wajib dic
 | 3 | Perilaku Terpuji Adalah Kepribadianku | `islam-3-3` | `bab-03-perilaku-terpuji-adalah-kepribadianku/` | 61-88 / 53-74 | – | review-guru |
 | 4 | Aku Bangga Mampu Berpuasa | `islam-3-4` | `bab-04-aku-bangga-mampu-berpuasa/` | 89-108 / 75-89 | `islam-1-4` | review-guru |
 | 5 | Aku Suka Belajar Sejarah Islam | `islam-3-5` | `bab-05-aku-suka-belajar-sejarah-islam/` | 109-132 / 91-110 | – | review-guru |
-| 6 | Senangnya Belajar Hadis | `islam-3-6` | `bab-06-senangnya-belajar-hadis/` | 137-160 / 111-130 | `islam-3-1` | mentah |
+| 6 | Senangnya Belajar Hadis | `islam-3-6` | `bab-06-senangnya-belajar-hadis/` | 137-156 / 111-130 | `islam-3-1` | review-guru |
 | 7 | Ayo Beriman Kepada Kitab-Kitab Allah Swt. | `islam-3-7` | `bab-07-ayo-beriman-kepada-kitab-kitab-allah/` | 161-182 / 131-148 | `islam-3-2` | mentah |
 | 8 | Aku Senang Berkalimah Ṭayyibah | `islam-3-8` | `bab-08-aku-senang-berkalimah-tayyibah/` | 183-204 / 149-166 | – | mentah |
 | 9 | Senangnya Salat Rawātib | `islam-3-9` | `bab-09-senangnya-salat-rawatib/` | 205-226 / 167-186 | `islam-3-6` | mentah |
