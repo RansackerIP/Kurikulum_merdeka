@@ -15,5 +15,6 @@ Elemen per pelajaran adalah usulan penyusun: buku tidak menulisnya per pelajaran
 | 2 | Keteladanan Tokoh Kepercayaan | `kepercayaan-6-2` | `bab-02-keteladanan-tokoh-kepercayaan/` | 11-22 / 29-42 | `kepercayaan-5-2`, `kepercayaan-6-1` | Sejarah, Budi Pekerti | review-guru |
 | 3 | Indahnya Berbudi Pekerti Luhur | `kepercayaan-6-3` | `bab-03-indahnya-berbudi-pekerti-luhur/` | 23-40 / 43-64 | `kepercayaan-5-3`, `kepercayaan-6-2` | Budi Pekerti | review-guru |
 | 4 | Rendah Hati dan Berjiwa Besar | `kepercayaan-6-4` | `bab-04-rendah-hati-dan-berjiwa-besar/` | 41-50 / 65-76 | `kepercayaan-5-9`, `kepercayaan-6-3` | Budi Pekerti, Larangan dan Kewajiban | review-guru |
+| 5 | Bangsa Berkarakter Luhur | `kepercayaan-6-5` | `bab-05-bangsa-berkarakter-luhur/` | 51-70 / 77-102 | `kepercayaan-5-4`, `kepercayaan-6-4` | Budi Pekerti | review-guru |
 
-Belum diolah (mentah): 5. Bangsa Berkarakter Luhur; 6. Senangnya Selalu Bersyukur; 7. Indahnya Hidup Rukun; 8. Inspirasi Keterbatasan Diri; 9. Kemahakuasaan Tuhan; 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati
+Belum diolah (mentah): 6. Senangnya Selalu Bersyukur; 7. Indahnya Hidup Rukun; 8. Inspirasi Keterbatasan Diri; 9. Kemahakuasaan Tuhan; 10. Ragam dan Nilai-Nilai Spiritual Kepercayaan; 11. Pentingnya Sikap Menghormati
