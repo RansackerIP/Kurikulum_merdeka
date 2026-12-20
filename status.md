@@ -134,3 +134,4 @@ Status:
 | 1 | matematika | 6 | Penjumlahan dan Pengurangan sampai dengan 20 | mentah | 2026-12-19 | – |
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
+| 2 | pjok | 1 | Ayo, Gerakkan Badanmu! | review-guru | 2026-12-20 | `konten/kelas-2/pjok/bab-01-ayo-gerakkan-badanmu/` |
