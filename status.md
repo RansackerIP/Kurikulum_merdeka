@@ -137,3 +137,4 @@ Status:
 | 6 | seni-musik | 1 | Eksplorasi Bunyi | review-guru | 2026-12-20 | `konten/kelas-6/seni-musik/bab-01-eksplorasi-bunyi/` |
 | 6 | seni-musik | 2 | Bermain Alat Musik | review-guru | 2026-12-20 | `konten/kelas-6/seni-musik/bab-02-bermain-alat-musik/` |
 | 6 | seni-musik | 3 | Membuat Kreasi Musik | review-guru | 2026-12-20 | `konten/kelas-6/seni-musik/bab-03-membuat-kreasi-musik/` |
+| 6 | seni-musik | 4 | Pertunjukan dan Apresiasi Musik | review-guru | 2026-12-20 | `konten/kelas-6/seni-musik/bab-04-pertunjukan-dan-apresiasi-musik/` |

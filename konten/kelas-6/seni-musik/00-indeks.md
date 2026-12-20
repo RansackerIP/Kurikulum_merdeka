@@ -11,4 +11,4 @@ Urutan mengikuti buku (empat bab). Buku tidak punya subbab A, B, C; tiap Kegiata
 | 1 | Eksplorasi Bunyi | `musik-6-1` | `bab-01-eksplorasi-bunyi/` | 17-72 | Menciptakan; Berpikir dan Bekerja secara Artistik | `musik-5-1`, `musik-5-2`, `musik-5-4` | review-guru |
 | 2 | Bermain Alat Musik | `musik-6-2` | `bab-02-bermain-alat-musik/` | 73-130 | Mengalami; Berpikir dan Bekerja secara Artistik | `musik-6-1`, `musik-5-1` | review-guru |
 | 3 | Membuat Kreasi Musik | `musik-6-3` | `bab-03-membuat-kreasi-musik/` | 131-180 | Berpikir dan Bekerja secara Artistik; Menciptakan | `musik-6-1`, `musik-6-2`, `musik-5-6` | review-guru |
-| 4 | Pertunjukan dan Apresiasi Musik | `musik-6-4` | – | – | – | – | mentah |
+| 4 | Pertunjukan dan Apresiasi Musik | `musik-6-4` | `bab-04-pertunjukan-dan-apresiasi-musik/` | 183-224 | Merefleksikan; Menciptakan | `musik-6-1`, `musik-6-2`, `musik-6-3`, `musik-5-3` | review-guru |
