@@ -7,3 +7,11 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Kristen kelas 3
+
+Alat yang dipakai ulang dari mapel lain: `alat-tokoh-pak` dan `alat-kartu-ayat` (Kristen kelas 1), `alat-kartu-hari-penciptaan` (Katolik kelas 1), `alat-pilah-sampah` (Pancasila kelas 2). Bab Kristen kelas 3 yang memakainya tercatat di `rujukan.json` masing-masing.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-tebak-kata` | Tebak kata huruf hilang | Pendidikan Agama Kristen kelas 3 | Kata dengan kotak huruf kosong di samping gambar; anak menyeret kartu huruf ke kotak. Kata lengkap membuat benda di gambar menyala dan Kak Tata membacakannya. | kristen-3-1 | BS hlm. 11; BG hlm. 33 |

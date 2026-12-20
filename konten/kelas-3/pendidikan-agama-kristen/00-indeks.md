@@ -1,0 +1,14 @@
+# Pendidikan Agama Kristen dan Budi Pekerti Kelas 3 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas III, Poppy Febrina Purba, cetakan pertama 2022, ISBN 978-602-244-689-7 (`sumber/kelas-3/pendidikan-agama-kristen/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas III, Poppy Febrina Purba, cetakan pertama 2022, ISBN 978-602-244-639-2 (`sumber/kelas-3/pendidikan-agama-kristen/buku-siswa.pdf`)
+
+Urutan mengikuti buku (10 pelajaran). Subbab A, B, C (dst.) sesuai Buku Siswa. Tokoh buku: Ruben dan Hana (sama dengan kelas 1).
+Kode mapel: `kristen`. Nomor halaman PDF = halaman cetak + 10 (Buku Guru) dan + 8 (Buku Siswa).
+Elemen dan subelemen diambil dari Pengantar tiap pelajaran di Buku Guru.
+Buku memuat pertanyaan terbuka, kegiatan, dan sebagian kunci/alternatif jawaban di Buku Guru; soal pilihan disusun dari isi buku. Kutipan ayat ditulis persis buku. Lirik lagu tidak diketik (cek izin).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Prasyarat | Status |
+|----|-----|----|--------|-----------------|-----------|--------|
+| 1 | Indahnya Ciptaan Allah | `kristen-3-1` | `bab-01-indahnya-ciptaan-allah/` | 1-14 / 25-38 | – | review-guru |
