@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 3 | seni-rupa | 1 | Seni Rupa di Sekitarku | review-guru | 2026-12-20 | `konten/kelas-3/seni-rupa/bab-01-seni-rupa-di-sekitarku/` |
 | 3 | seni-rupa | 2 | Bicara Tentang Karya | review-guru | 2026-12-20 | `konten/kelas-3/seni-rupa/bab-02-bicara-tentang-karya/` |
+| 3 | seni-rupa | 3 | Berkreasi dengan Warna | review-guru | 2026-12-20 | `konten/kelas-3/seni-rupa/bab-03-berkreasi-dengan-warna/` |
