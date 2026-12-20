@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Agama Katolik kelas 3
+
+Alat `alat-kisah-kitab-suci`, `alat-sudut-doa`, `alat-kartu-doa`, dan `alat-gerakan-tanda-salib` (Katolik kelas 1) serta `alat-kartu-perbuatan-baik` dan `alat-kartu-tokoh-iman` (Katolik kelas 2) dipakai ulang di kelas 3. Alat baru:
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-garis-tumbuh` | Garis waktu tumbuh kembang | Pendidikan Agama Katolik kelas 3 (bisa dipakai IPAS/PJOK) | Garis waktu dengan tahap bayi, balita, anak TK, anak SD, dewasa. Anak menyeret gambar kemampuan (merangkak, melangkah, bersepeda) ke tahapnya; tiap tahap menampilkan satu kebiasaan yang membantu tumbuh. | katolik-3-1 | BS hlm. 2-4; BG hlm. 17-18 |
+| `alat-jadwal-belajar` | Jadwal belajar mingguan | Pendidikan Agama Katolik kelas 3 (semua mapel) | Tabel Senin-Sabtu dengan kolom pelajaran dan jam. Anak menyeret kartu pelajaran dan jam, menulis doa di bawah tabel, lalu kolom tanda tangan orang tua dan guru menyala setelah dikonfirmasi. | katolik-3-1 | BS hlm. 8-9; BG hlm. 20 |
