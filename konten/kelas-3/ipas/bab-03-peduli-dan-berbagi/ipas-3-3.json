@@ -1,0 +1,909 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "ipas-3-3",
+    "kelas": 3,
+    "mapel": "ipas",
+    "nomor": 3,
+    "judul": "Peduli dan Berbagi",
+    "konsep": "siklus hidup manusia (bayi, kanak-kanak, remaja, dewasa muda, dewasa, lanjut usia) beserta ciri dan aktivitas tiap fase; peran, tugas, dan tanggung jawab anggota keluarga di ruangan rumah; nilai dan norma di lingkungan keluarga; peran yang bertambah seiring tumbuh kembang",
+    "tujuan": [
+      "Peserta didik dapat menceritakan kembali siklus hidup manusia melalui simulasi sederhana.",
+      "Peserta didik dapat memahami peran, tugas, tanggung jawab, dan interaksi di lingkungan keluarga."
+    ],
+    "sumber": "Panduan Guru IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 77-100; Buku Siswa IPAS SD/MI Kelas III Edisi Revisi (2025) hlm. 49-66.",
+    "catatan": "Status review-guru. Tujuan persis Panduan Guru Tabel 3.1 hlm. 78 (TP 3.4 dan 3.5). Pembagian 8 bagian materi dan semua varian soal disusun penyusun dari isi buku (rinci di rujukan.json)."
+  },
+  "kataKunci": [
+    {
+      "kata": "siklus hidup",
+      "arti": "Tahapan hidup yang berulang, digambarkan seperti lingkaran."
+    },
+    {
+      "kata": "fase",
+      "arti": "Satu tahap dalam siklus hidup, misalnya kanak-kanak."
+    },
+    {
+      "kata": "tumbuh",
+      "arti": "Tubuh bertambah besar dan tinggi."
+    },
+    {
+      "kata": "peran",
+      "arti": "Tugas seseorang di dalam keluarga."
+    },
+    {
+      "kata": "tanggung jawab",
+      "arti": "Melakukan tugas sendiri sampai selesai."
+    },
+    {
+      "kata": "norma",
+      "arti": "Aturan baik yang dilakukan agar hidup rukun."
+    },
+    {
+      "kata": "nilai",
+      "arti": "Kebaikan yang ada di dalam diri kita."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "tugas-rumah-ibu",
+      "anggapan": "Semua pekerjaan rumah adalah tugas ibu.",
+      "pelurusan": "Pekerjaan rumah adalah tanggung jawab semua anggota keluarga."
+    },
+    {
+      "id": "kakak-selalu-mengalah",
+      "anggapan": "Kakak harus selalu mengalah pada adik.",
+      "pelurusan": "Kakak sedang belajar memberi contoh baik dan bersikap sabar."
+    },
+    {
+      "id": "peran-harus-sama",
+      "anggapan": "Peranku di rumah harus sama dengan peran temanku.",
+      "pelurusan": "Tiap keluarga punya aturan dan pembagian peran yang berbeda."
+    },
+    {
+      "id": "siklus-garis-lurus",
+      "anggapan": "Siklus hidup berhenti di satu tahap saja.",
+      "pelurusan": "Siklus artinya kejadian berulang, digambarkan seperti lingkaran."
+    }
+  ],
+  "materi": [
+    {
+      "id": "siklus-hidup-manusia",
+      "judul": "Enam tahap hidup manusia",
+      "penjelasan": [
+        "Semua makhluk hidup tumbuh dan berkembang.",
+        "Hal ini disebut siklus hidup.",
+        "Siklus artinya kejadian yang berulang, seperti lingkaran.",
+        "Hidup manusia punya enam tahap.",
+        "Bayi, kanak-kanak, remaja, dewasa muda, dewasa, lanjut usia.",
+        "Kamu sekarang ada di tahap kanak-kanak."
+      ],
+      "contoh": [
+        "Raka dulu bayi mungil yang suka digendong.",
+        "Sekarang Raka sudah kanak-kanak."
+      ],
+      "ideInteraksi": "Lingkaran enam tahap. Anak menyeret gambar orang ke tahap yang sesuai, lalu lingkaran berputar.",
+      "gambar": [
+        "Lingkaran siklus hidup manusia dengan enam tahap dari bayi sampai lanjut usia."
+      ]
+    },
+    {
+      "id": "fase-awal",
+      "judul": "Bayi, kanak-kanak, dan remaja",
+      "penjelasan": [
+        "Bayi berusia 0 sampai 2 tahun.",
+        "Bayi mulai belajar berbicara dan berjalan.",
+        "Tubuh bayi tumbuh dengan cepat.",
+        "Pada kanak-kanak, gigi susu lengkap lalu mulai tanggal.",
+        "Gerak tubuh kanak-kanak makin baik.",
+        "Pada remaja, otot dan tulang menguat.",
+        "Suara remaja mulai berubah."
+      ],
+      "contoh": [
+        "Bayi merangkak, menangis, dan menyusu."
+      ],
+      "ideInteraksi": "Anak mengetuk tiap tahap. Ciri tubuh muncul satu per satu: gigi tanggal, suara berubah.",
+      "gambar": [
+        "Bayi merangkak, anak dengan gigi tanggal, remaja yang lebih tinggi."
+      ]
+    },
+    {
+      "id": "fase-dewasa",
+      "judul": "Dewasa muda, dewasa, dan lanjut usia",
+      "penjelasan": [
+        "Dewasa muda berusia 19 sampai 40 tahun.",
+        "Kekuatan tubuh dewasa muda paling baik.",
+        "Banyak dewasa muda bekerja dan membentuk keluarga.",
+        "Dewasa berusia 41 sampai 65 tahun.",
+        "Rambut dewasa mulai memutih dan kulit mulai keriput.",
+        "Lanjut usia berusia lebih dari 65 tahun.",
+        "Tulang dan tenaga lanjut usia makin lemah."
+      ],
+      "contoh": [
+        "Ayah dan ibu muda bekerja dan merawat anak.",
+        "Kakek berambut putih memilih olahraga ringan."
+      ],
+      "ideInteraksi": "Satu tokoh bertambah usia saat penggeser digeser: tubuh menguat, lalu rambut memutih perlahan.",
+      "gambar": [
+        "Satu orang dari dewasa muda, dewasa, sampai lanjut usia berdampingan."
+      ]
+    },
+    {
+      "id": "aktivitas-tiap-fase",
+      "judul": "Aktivitas di tiap fase",
+      "penjelasan": [
+        "Tiap fase punya kegiatan yang berbeda.",
+        "Bayi makan makanan yang lembut.",
+        "Orang dewasa bisa memasak makanan.",
+        "Saat kita tumbuh, tugas dan peran kita berubah.",
+        "Dulu kita dibantu, sekarang kita bisa membantu."
+      ],
+      "contoh": [
+        "Anak boleh membantu Ibu menyiapkan bahan masakan."
+      ],
+      "ideInteraksi": "Kartu kegiatan (menyusu, sekolah, bekerja, olahraga ringan) diseret ke fase yang sesuai.",
+      "gambar": [
+        "Kartu kegiatan: bayi menyusu, anak bersekolah, orang dewasa memasak, kakek berjalan santai."
+      ]
+    },
+    {
+      "id": "peran-di-ruangan",
+      "judul": "Peran keluarga di tiap ruangan",
+      "penjelasan": [
+        "Rumah adalah tempat nyaman untuk berkumpul.",
+        "Rumah nyaman bila semua anggota ikut merawatnya.",
+        "Di dapur, Ibu memasak dan Kakak mencuci piring.",
+        "Aku menyapu lantai.",
+        "Ayah memperbaiki keran air.",
+        "Pekerjaan rumah adalah tanggung jawab bersama."
+      ],
+      "contoh": [
+        "Ruangan di rumah: dapur, kamar tidur, ruang keluarga, kamar mandi."
+      ],
+      "ideInteraksi": "Denah rumah dengan empat ruangan. Anak menyeret anggota keluarga ke ruangan dan memilih tugasnya.",
+      "gambar": [
+        "Denah rumah sederhana: dapur, kamar tidur, ruang keluarga, kamar mandi."
+      ]
+    },
+    {
+      "id": "nilai-dan-norma",
+      "judul": "Nilai dan norma di rumah",
+      "penjelasan": [
+        "Norma adalah aturan baik yang kita lakukan.",
+        "Norma membuat lingkungan rukun.",
+        "Nilai adalah kebaikan yang ada dalam diri kita.",
+        "Membereskan mainan adalah norma.",
+        "Nilainya adalah tanggung jawab.",
+        "Menyiram tanaman menunjukkan nilai kepedulian."
+      ],
+      "contoh": [
+        "Mia suka membantu Ibu menyiram tanaman."
+      ],
+      "ideInteraksi": "Kartu kegiatan dibalik dan menampilkan nilainya: tanggung jawab, kepedulian, kerja sama.",
+      "gambar": [
+        "Ibu berbincang dengan Dara dan Mia di ruang keluarga."
+      ]
+    },
+    {
+      "id": "peran-bertambah",
+      "judul": "Makin besar, peran makin banyak",
+      "penjelasan": [
+        "Dulu, saat Ian kecil, Ayah dan Ibu membantunya.",
+        "Sekarang Ian sudah besar dan punya adik, Nara.",
+        "Ian membantu Nara merapikan mainan.",
+        "Makin besar, tugas dan peran kita bertambah.",
+        "Membantu adik melatih sabar dan peduli."
+      ],
+      "contoh": [
+        "Nara berterima kasih dan berbagi cokelat dengan Ian."
+      ],
+      "ideInteraksi": "Anak membantu Ian memasukkan mainan Nara ke kotak. Setelah rapi, Nara datang membawa cokelat.",
+      "gambar": [
+        "Ian dan adiknya Nara merapikan mainan bersama."
+      ]
+    },
+    {
+      "id": "peduli-lingkungan",
+      "judul": "Peduli di luar rumah",
+      "penjelasan": [
+        "Tempat lain juga nyaman bila bersih dan rapi.",
+        "Contohnya kelas, taman, dan tempat ibadah.",
+        "Kita bisa ikut menjaga kebersihannya.",
+        "Buang sampah pada tempatnya."
+      ],
+      "contoh": [
+        "Menyapu kelas saat jadwal piket."
+      ],
+      "ideInteraksi": "Taman yang berantakan. Anak mengetuk sampah untuk dibuang ke tempat sampah sampai taman bersih.",
+      "gambar": [
+        "Taman umum dengan beberapa sampah yang bisa dipungut."
+      ]
+    }
+  ],
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak memilih satu tugas rumah tetap minggu ini, lalu ceritakan nilainya.",
+      "belum-konsisten": "Lihat foto keluarga bersama anak. Minta anak menyebut fase hidup tiap orang di foto.",
+      "perlu-didampingi": "Kerjakan satu tugas rumah bersama anak sambil menyebut perannya. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Subbab A: enam tahap siklus hidup manusia dan urutannya (TP 1).",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Urutan fase hidup",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap hidup manusia dari awal.",
+                "butir": [
+                  "Bayi",
+                  "Kanak-kanak",
+                  "Remaja",
+                  "Dewasa muda"
+                ],
+                "petunjuk": "Mulai dari tahap saat kita baru lahir.",
+                "alasan": "Manusia tumbuh dari bayi, kanak-kanak, remaja, lalu dewasa muda."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "urutkan",
+                "tanya": "Urutkan tahap hidup manusia sampai akhir.",
+                "butir": [
+                  "Remaja",
+                  "Dewasa muda",
+                  "Dewasa",
+                  "Lanjut usia"
+                ],
+                "petunjuk": "Pikirkan siapa yang paling tua.",
+                "alasan": "Setelah remaja ada dewasa muda, dewasa, lalu lanjut usia."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Arti siklus hidup",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti siklus?",
+                "pilihan": [
+                  {
+                    "id": "ulang",
+                    "label": "Kejadian yang berulang"
+                  },
+                  {
+                    "id": "sekali",
+                    "label": "Kejadian sekali saja"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Tidak pernah berubah"
+                  }
+                ],
+                "kunci": "ulang",
+                "petunjuk": "Siklus digambarkan seperti lingkaran.",
+                "alasan": "Siklus adalah kejadian yang berulang seperti lingkaran."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa tahap hidup manusia di buku?",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "Empat tahap"
+                  },
+                  {
+                    "id": "enam",
+                    "label": "Enam tahap"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua tahap"
+                  }
+                ],
+                "kunci": "enam",
+                "petunjuk": "Hitung dari bayi sampai lanjut usia.",
+                "alasan": "Ada enam tahap: bayi sampai lanjut usia."
+              }
+            ]
+          },
+          {
+            "id": "p1-c",
+            "ringkas": "Tahapku sekarang",
+            "varian": [
+              {
+                "id": "p1-c1",
+                "jenis": "pilihan",
+                "tanya": "Kamu kelas III. Kamu ada di tahap apa?",
+                "pilihan": [
+                  {
+                    "id": "bayi",
+                    "label": "Bayi"
+                  },
+                  {
+                    "id": "remaja",
+                    "label": "Remaja"
+                  },
+                  {
+                    "id": "kanak",
+                    "label": "Kanak-kanak"
+                  }
+                ],
+                "kunci": "kanak",
+                "petunjuk": "Anak SD biasanya berumur 6 sampai 12 tahun.",
+                "alasan": "Anak SD berada di tahap kanak-kanak."
+              },
+              {
+                "id": "p1-c2",
+                "jenis": "pilihan",
+                "tanya": "Tahap pertama hidup manusia adalah apa?",
+                "pilihan": [
+                  {
+                    "id": "bayi",
+                    "label": "Bayi"
+                  },
+                  {
+                    "id": "kanak",
+                    "label": "Kanak-kanak"
+                  },
+                  {
+                    "id": "lansia",
+                    "label": "Lanjut usia"
+                  }
+                ],
+                "kunci": "bayi",
+                "petunjuk": "Pikirkan saat manusia baru lahir.",
+                "alasan": "Tahap pertama adalah bayi."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Subbab A: ciri fisik dan aktivitas tiap fase (TP 1).",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Ciri fase awal",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Fase mana yang mulai belajar berbicara dan berjalan?",
+                "pilihan": [
+                  {
+                    "id": "bayi",
+                    "label": "Bayi"
+                  },
+                  {
+                    "id": "remaja",
+                    "label": "Remaja"
+                  },
+                  {
+                    "id": "dewasa",
+                    "label": "Dewasa"
+                  }
+                ],
+                "kunci": "bayi",
+                "petunjuk": "Pikirkan anak yang masih digendong.",
+                "alasan": "Bayi mulai belajar berbicara dan berjalan."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gigi susu mulai tanggal pada fase apa?",
+                "pilihan": [
+                  {
+                    "id": "bayi",
+                    "label": "Bayi"
+                  },
+                  {
+                    "id": "kanak",
+                    "label": "Kanak-kanak"
+                  },
+                  {
+                    "id": "lansia",
+                    "label": "Lanjut usia"
+                  }
+                ],
+                "kunci": "kanak",
+                "petunjuk": "Mungkin gigimu juga sedang goyang.",
+                "alasan": "Pada kanak-kanak, gigi susu tanggal dan diganti."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Suara mulai berubah pada fase apa?",
+                "pilihan": [
+                  {
+                    "id": "dewasa",
+                    "label": "Dewasa"
+                  },
+                  {
+                    "id": "bayi",
+                    "label": "Bayi"
+                  },
+                  {
+                    "id": "remaja",
+                    "label": "Remaja"
+                  }
+                ],
+                "kunci": "remaja",
+                "petunjuk": "Fase ini datang setelah kanak-kanak.",
+                "alasan": "Pada remaja, suara berubah dan otot menguat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Ciri fase dewasa",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pilihan",
+                "tanya": "Rambut mulai memutih pada fase apa?",
+                "pilihan": [
+                  {
+                    "id": "dewasa",
+                    "label": "Dewasa"
+                  },
+                  {
+                    "id": "remaja",
+                    "label": "Remaja"
+                  },
+                  {
+                    "id": "kanak",
+                    "label": "Kanak-kanak"
+                  }
+                ],
+                "kunci": "dewasa",
+                "petunjuk": "Fase ini berusia 41 sampai 65 tahun.",
+                "alasan": "Pada fase dewasa, rambut mulai memutih dan kulit keriput."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pilihan",
+                "tanya": "Fase mana yang kekuatan fisiknya paling baik?",
+                "pilihan": [
+                  {
+                    "id": "lansia",
+                    "label": "Lanjut usia"
+                  },
+                  {
+                    "id": "muda",
+                    "label": "Dewasa muda"
+                  },
+                  {
+                    "id": "bayi",
+                    "label": "Bayi"
+                  }
+                ],
+                "kunci": "muda",
+                "petunjuk": "Fase ini berusia 19 sampai 40 tahun.",
+                "alasan": "Dewasa muda punya kekuatan fisik paling baik."
+              },
+              {
+                "id": "p2-b3",
+                "jenis": "pilihan",
+                "tanya": "Tulang makin lemah pada fase apa?",
+                "pilihan": [
+                  {
+                    "id": "lansia",
+                    "label": "Lanjut usia"
+                  },
+                  {
+                    "id": "remaja",
+                    "label": "Remaja"
+                  },
+                  {
+                    "id": "muda",
+                    "label": "Dewasa muda"
+                  }
+                ],
+                "kunci": "lansia",
+                "petunjuk": "Pikirkan fase paling akhir.",
+                "alasan": "Pada lanjut usia, tulang dan tenaga melemah."
+              }
+            ]
+          },
+          {
+            "id": "p2-c",
+            "ringkas": "Aktivitas tiap fase",
+            "varian": [
+              {
+                "id": "p2-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan fase dengan kegiatannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bayi",
+                    "kanan": "menyusu dan merangkak"
+                  },
+                  {
+                    "kiri": "Kanak-kanak",
+                    "kanan": "bersekolah dan bermain"
+                  },
+                  {
+                    "kiri": "Lanjut usia",
+                    "kanan": "olahraga ringan"
+                  }
+                ],
+                "petunjuk": "Pikirkan apa yang bisa dilakukan tiap usia.",
+                "alasan": "Tiap fase punya kegiatan yang sesuai kemampuannya."
+              },
+              {
+                "id": "p2-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan fase dengan cirinya.",
+                "pasangan": [
+                  {
+                    "kiri": "Bayi",
+                    "kanan": "tubuh kecil dan kulit lembut"
+                  },
+                  {
+                    "kiri": "Remaja",
+                    "kanan": "suara berubah"
+                  },
+                  {
+                    "kiri": "Dewasa",
+                    "kanan": "rambut mulai memutih"
+                  }
+                ],
+                "petunjuk": "Ingat infografik Aku Tumbuh dan Berkembang.",
+                "alasan": "Tiap fase punya ciri tubuh yang berbeda."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Subbab B: peran anggota keluarga di ruangan rumah dan tanggung jawab bersama (TP 2).",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Peran di ruangan rumah",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Di dapur, apa peran Ibu dalam contoh buku?",
+                "pilihan": [
+                  {
+                    "id": "masak",
+                    "label": "Memasak"
+                  },
+                  {
+                    "id": "keran",
+                    "label": "Memperbaiki keran"
+                  },
+                  {
+                    "id": "mobil",
+                    "label": "Mencuci mobil"
+                  }
+                ],
+                "kunci": "masak",
+                "petunjuk": "Dapur adalah tempat membuat makanan.",
+                "alasan": "Dalam contoh buku, Ibu memasak di dapur."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Siapa yang memperbaiki keran air dalam contoh buku?",
+                "pilihan": [
+                  {
+                    "id": "adik",
+                    "label": "Adik"
+                  },
+                  {
+                    "id": "ayah",
+                    "label": "Ayah"
+                  },
+                  {
+                    "id": "kakak",
+                    "label": "Kakak"
+                  }
+                ],
+                "kunci": "ayah",
+                "petunjuk": "Baca lagi contoh peran di dapur.",
+                "alasan": "Dalam contoh buku, Ayah memperbaiki keran air."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Tanggung jawab bersama",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Pekerjaan rumah itu tugas siapa?",
+                "pilihan": [
+                  {
+                    "id": "ibu",
+                    "label": "Hanya Ibu"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Semua anggota keluarga"
+                  },
+                  {
+                    "id": "ayah",
+                    "label": "Hanya Ayah"
+                  }
+                ],
+                "kunci": "semua",
+                "petunjuk": "Rumah dipakai oleh seluruh keluarga.",
+                "alasan": "Pekerjaan rumah adalah tanggung jawab bersama."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Bagaimana rumah menjadi tempat yang nyaman?",
+                "pilihan": [
+                  {
+                    "id": "rawat",
+                    "label": "Semua ikut merawat rumah"
+                  },
+                  {
+                    "id": "biar",
+                    "label": "Dibiarkan berantakan"
+                  },
+                  {
+                    "id": "satu",
+                    "label": "Satu orang membereskan semua"
+                  }
+                ],
+                "kunci": "rawat",
+                "petunjuk": "Rumahku istanaku.",
+                "alasan": "Rumah nyaman bila semua anggota ikut menjaga dan merawatnya."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Peran anggota keluarga",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan anggota keluarga dengan perannya.",
+                "pasangan": [
+                  {
+                    "kiri": "Ayah",
+                    "kanan": "memperbaiki keran air"
+                  },
+                  {
+                    "kiri": "Kakak",
+                    "kanan": "mencuci piring"
+                  },
+                  {
+                    "kiri": "Adik",
+                    "kanan": "merapikan mainan"
+                  }
+                ],
+                "petunjuk": "Lihat peta konsep Peran Anggota Keluargaku.",
+                "alasan": "Setiap anggota keluarga punya peran di rumah."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan ruangan dengan kegiatan merawatnya.",
+                "pasangan": [
+                  {
+                    "kiri": "Dapur",
+                    "kanan": "mencuci piring"
+                  },
+                  {
+                    "kiri": "Kamar tidur",
+                    "kanan": "merapikan kasur"
+                  },
+                  {
+                    "kiri": "Kamar mandi",
+                    "kanan": "menyikat lantai"
+                  }
+                ],
+                "petunjuk": "Pikirkan kegiatan yang dilakukan di tiap ruangan.",
+                "alasan": "Tiap ruangan perlu dirawat dengan cara yang sesuai."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Subbab B: nilai dan norma, serta peran yang bertambah seiring tumbuh kembang (TP 2).",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Arti nilai dan norma",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Apa arti norma menurut Ibu Dara?",
+                "pilihan": [
+                  {
+                    "id": "aturan",
+                    "label": "Aturan baik yang dilakukan"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Nama sebuah mainan"
+                  },
+                  {
+                    "id": "lagu",
+                    "label": "Lagu anak-anak"
+                  }
+                ],
+                "kunci": "aturan",
+                "petunjuk": "Mia bilang norma seperti aturan.",
+                "alasan": "Norma adalah aturan baik agar lingkungan rukun."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Apa arti nilai menurut Ibu Dara?",
+                "pilihan": [
+                  {
+                    "id": "uang",
+                    "label": "Uang jajan"
+                  },
+                  {
+                    "id": "baik",
+                    "label": "Kebaikan dalam diri kita"
+                  },
+                  {
+                    "id": "angka",
+                    "label": "Angka di rapor"
+                  }
+                ],
+                "kunci": "baik",
+                "petunjuk": "Nilai ada di dalam diri kita.",
+                "alasan": "Nilai adalah kebaikan yang ada dalam diri kita."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Menemukan nilai",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Membereskan mainan menunjukkan nilai apa?",
+                "pilihan": [
+                  {
+                    "id": "tanggung",
+                    "label": "Tanggung jawab"
+                  },
+                  {
+                    "id": "malas",
+                    "label": "Malas"
+                  },
+                  {
+                    "id": "marah",
+                    "label": "Marah"
+                  }
+                ],
+                "kunci": "tanggung",
+                "petunjuk": "Mainan itu kita yang memakai.",
+                "alasan": "Membereskan mainan sendiri adalah tanggung jawab."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Mia suka menyiram tanaman. Ini nilai apa?",
+                "pilihan": [
+                  {
+                    "id": "jahil",
+                    "label": "Jahil"
+                  },
+                  {
+                    "id": "lupa",
+                    "label": "Pelupa"
+                  },
+                  {
+                    "id": "peduli",
+                    "label": "Peduli lingkungan"
+                  }
+                ],
+                "kunci": "peduli",
+                "petunjuk": "Mia merawat makhluk hidup di sekitarnya.",
+                "alasan": "Menyiram tanaman menunjukkan kepedulian terhadap lingkungan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Peran yang bertambah",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Kenapa Ian diminta membantu adiknya Nara?",
+                "pilihan": [
+                  {
+                    "id": "besar",
+                    "label": "Ian sudah besar dan teladan"
+                  },
+                  {
+                    "id": "hukum",
+                    "label": "Ian sedang dihukum"
+                  },
+                  {
+                    "id": "mainan",
+                    "label": "Itu mainan milik Ian"
+                  }
+                ],
+                "kunci": "besar",
+                "petunjuk": "Dulu Ayah dan Ibu yang membantu Ian.",
+                "alasan": "Makin besar, tugas dan peran kita bertambah."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Membantu adik melatih sikap apa?",
+                "pilihan": [
+                  {
+                    "id": "sabar",
+                    "label": "Sabar dan peduli"
+                  },
+                  {
+                    "id": "sombong",
+                    "label": "Sombong"
+                  },
+                  {
+                    "id": "iri",
+                    "label": "Iri hati"
+                  }
+                ],
+                "kunci": "sabar",
+                "petunjuk": "Ingat kata Ibu kepada Ian.",
+                "alasan": "Membantu adik melatih kita untuk sabar dan peduli."
+              },
+              {
+                "id": "p4-c3",
+                "jenis": "pilihan",
+                "tanya": "Kakak sebaiknya bersikap bagaimana kepada adik?",
+                "pilihan": [
+                  {
+                    "id": "mengalah",
+                    "label": "Selalu mengalah tanpa alasan"
+                  },
+                  {
+                    "id": "contoh",
+                    "label": "Memberi contoh baik"
+                  },
+                  {
+                    "id": "cuek",
+                    "label": "Tidak peduli"
+                  }
+                ],
+                "kunci": "contoh",
+                "petunjuk": "Kakak sedang belajar menjadi teladan.",
+                "alasan": "Kakak belajar memberi contoh baik dan bersikap sabar."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Manusia tumbuh dari bayi sampai lanjut usia dalam enam tahap.",
+    "Tiap tahap punya ciri tubuh dan kegiatan yang berbeda.",
+    "Pekerjaan rumah adalah tanggung jawab semua anggota keluarga.",
+    "Norma adalah aturan baik, nilai adalah kebaikan dalam diri.",
+    "Makin besar, peran dan tanggung jawab kita bertambah."
+  ],
+  "ideGame": "Teka-Teki Tumbuh: Kak Tata menyebut satu ciri (gigi tanggal, rambut memutih, belajar berjalan). Anak memilih secepatnya kartu fase yang tepat di lingkaran siklus hidup (dari permainan Teka-Teki Tumbuh BS hlm. 53)."
+}
