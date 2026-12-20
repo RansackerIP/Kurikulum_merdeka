@@ -135,3 +135,4 @@ Status:
 | 1 | matematika | 7 | Mengukur Panjang Benda | mentah | 2026-12-19 | – |
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 1 | seni-musik | 1 | Bermain dan Bernyanyi | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-01-bermain-dan-bernyanyi/` |
+| 1 | seni-musik | 2 | Tepuk Tangan dan Entakkan Kakimu | review-guru | 2026-12-20 | `konten/kelas-1/seni-musik/bab-02-tepuk-tangan-dan-entakkan-kakimu/` |

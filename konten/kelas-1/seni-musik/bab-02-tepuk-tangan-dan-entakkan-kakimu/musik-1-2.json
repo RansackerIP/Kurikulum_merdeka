@@ -1,0 +1,880 @@
+{
+  "$schema": "../../../../skema/materi-bab.schema.json",
+  "versiStandar": 1,
+  "bab": {
+    "id": "musik-1-2",
+    "kelas": 1,
+    "mapel": "musik",
+    "nomor": 2,
+    "judul": "Tepuk Tangan dan Entakkan Kakimu",
+    "konsep": "ketukan, tempo lambat-sedang-cepat, dan pola ritme sederhana dengan tepuk tangan dan entakan kaki",
+    "tujuan": [
+      "Peserta didik mengidentifikasi unsur-unsur tempo dan ketukan.",
+      "Peserta didik mengimitasi pulsa/ketukan, tempo, dan pola irama sederhana."
+    ],
+    "sumber": "Panduan Guru Seni Musik untuk SD/MI Kelas I (Edisi Revisi) hlm. 64-98 (tidak ada Buku Siswa)",
+    "catatan": "Tidak ada Buku Siswa; materi dan soal disusun dari Panduan Guru (kegiatan, tabel pola ritme, LKPD hlm. 92-97, kunci hlm. 171-174). Subbab A-C = Kegiatan Pembelajaran 1-3 (usulan). Konsep, rangkuman, saran, ideInteraksi, ideGame, dan sebagian soal adalah usulan; rinci di rujukan.json."
+  },
+  "kataKunci": [
+    {
+      "kata": "ketukan",
+      "arti": "Bunyi yang berulang teratur, seperti detak jam."
+    },
+    {
+      "kata": "denyut",
+      "arti": "Ketukan di dalam tubuh, seperti denyut jantung."
+    },
+    {
+      "kata": "tempo",
+      "arti": "Cepat atau lambatnya musik dimainkan."
+    },
+    {
+      "kata": "ritme",
+      "arti": "Pola bunyi yang tersusun dan diulang."
+    },
+    {
+      "kata": "suku kata",
+      "arti": "Bagian kata yang diucapkan sekali, seperti je dan ruk."
+    },
+    {
+      "kata": "entakan kaki",
+      "arti": "Menghentakkan kaki ke lantai sampai berbunyi."
+    }
+  ],
+  "kesalahanUmum": [
+    {
+      "id": "tempo-hanya-cepat",
+      "anggapan": "Tempo hanya ada dalam musik yang cepat atau riuh.",
+      "pelurusan": "Semua musik punya tempo. Lagu yang pelan juga punya tempo."
+    },
+    {
+      "id": "ketukan-lepas-tempo",
+      "anggapan": "Ketukan tidak ada hubungannya dengan tempo.",
+      "pelurusan": "Tempo menentukan seberapa cepat ketukan berbunyi."
+    },
+    {
+      "id": "ritme-semua-sama",
+      "anggapan": "Semua lagu memiliki pola ritme yang sama.",
+      "pelurusan": "Tiap lagu punya pola ritme sendiri. Dengarkan, lalu tirukan."
+    },
+    {
+      "id": "pola-lepas-musik",
+      "anggapan": "Pola ritme boleh dimainkan sembarangan, tidak usah sesuai musiknya.",
+      "pelurusan": "Pola ritme harus pas dengan musik yang sedang dimainkan."
+    }
+  ],
+  "materi": [
+    {
+      "id": "ketukan",
+      "judul": "Denyut dan ketukan",
+      "penjelasan": [
+        "Letakkan tanganmu di dada sebelah kiri.",
+        "Terasa dug, dug, dug? Itu denyut jantung.",
+        "Denyut jantung berulang dengan teratur.",
+        "Bunyi yang berulang teratur disebut ketukan.",
+        "Jarak antarketukan selalu sama.",
+        "Detak jam dan tetesan air juga ketukan.",
+        "Ayo tirukan denyut jantungmu dengan tepuk tangan!"
+      ],
+      "contoh": [
+        "Tik, tok, tik, tok, detak jam dinding.",
+        "Tetesan air yang jatuh satu per satu."
+      ],
+      "ideInteraksi": "Anak menempelkan tangan di dada pada gambar. Jantung berdenyut, lalu anak mengetuk layar mengikuti denyutnya; ketukan anak berbunyi tepuk.",
+      "gambar": [
+        "Anak meletakkan tangan di dada kiri.",
+        "Jam dinding berdetak dan tetesan air jatuh."
+      ]
+    },
+    {
+      "id": "tempo",
+      "judul": "Tempo lambat, sedang, dan cepat",
+      "penjelasan": [
+        "Tempo artinya cepat atau lambatnya musik.",
+        "Ada tempo lambat, sedang, dan cepat.",
+        "Ayo melangkah sambil berhitung satu, dua, tiga, empat.",
+        "Mula-mula melangkah pelan.",
+        "Lalu langkahmu dipercepat menjadi sedang.",
+        "Lalu melangkah cepat!",
+        "Satu lagu bisa dinyanyikan lambat, sedang, atau cepat.",
+        "Tempo ada di semua musik, yang pelan maupun yang ramai."
+      ],
+      "contoh": [
+        "Kereta api berjalan lambat, sedang, atau cepat.",
+        "Tepuk tangan pelan, lalu makin cepat."
+      ],
+      "ideInteraksi": "Jejak Tempo: tokoh melangkah di jejak kaki sambil berhitung satu sampai empat. Anak memilih lambat, sedang, atau cepat, lalu mengetuk mengikuti langkahnya.",
+      "gambar": [
+        "Jejak kaki di lantai kelas dalam tiga jalur: lambat, sedang, cepat.",
+        "Anak bertepuk tangan sambil melangkah."
+      ]
+    },
+    {
+      "id": "tempo-sekitar",
+      "judul": "Tempo di sekitar kita",
+      "penjelasan": [
+        "Gerakan di sekitar kita juga punya tempo.",
+        "Kura-kura berjalan lambat.",
+        "Anak yang merangkak bergerak lambat.",
+        "Anak yang berlari bergerak cepat.",
+        "Coba bandingkan, mana yang lebih cepat?"
+      ],
+      "contoh": [
+        "Kura-kura: lambat.",
+        "Anak berlari: cepat."
+      ],
+      "ideInteraksi": "Anak memilah gambar ke tiga jalur berwarna: lambat, sedang, dan cepat.",
+      "gambar": [
+        "Kura-kura berjalan, anak merangkak, anak berlari."
+      ]
+    },
+    {
+      "id": "ritme-suku-kata",
+      "judul": "Ritme dari suku kata",
+      "penjelasan": [
+        "Bunyi yang tersusun menjadi pola disebut ritme.",
+        "Ayo bermain Sebutkan Suku Kata!",
+        "Satu suku kata dibaca dalam satu ketukan.",
+        "Je-ruk ada dua ketukan.",
+        "Se-pa-tu ada tiga ketukan.",
+        "Pa-pan tu-lis ada empat ketukan.",
+        "Tepuk tangan pada tiap suku kata."
+      ],
+      "contoh": [
+        "Pen-sil: dua tepukan.",
+        "Pe-pa-ya: tiga tepukan.",
+        "Je-ruk ma-nis: empat tepukan."
+      ],
+      "ideInteraksi": "Gambar benda muncul dengan suku katanya. Kak Tata membaca berirama, anak mengetuk sekali untuk tiap suku kata.",
+      "gambar": [
+        "Kartu bergambar: jeruk, pensil, sepatu, pepaya, papan tulis.",
+        "Kartu LKPD: apel, gelas, rambutan, sepeda, jambu biji, kacamata."
+      ]
+    },
+    {
+      "id": "ritme-sekitar",
+      "judul": "Bunyi berpola di sekitar kita",
+      "penjelasan": [
+        "Banyak bunyi di sekitar kita berpola.",
+        "Bunyi kereta api berjalan punya pola.",
+        "Bunyi kentungan ronda juga punya pola.",
+        "Di Bali ada nyanyian tari kecak.",
+        "Di Jawa Tengah ada bunyi pandai menempa gong.",
+        "Dengarkan berulang-ulang, lalu tirukan."
+      ],
+      "contoh": [
+        "Bunyi kereta api berjalan.",
+        "Bunyi kentungan ronda malam."
+      ],
+      "ideInteraksi": "Anak mengetuk gambar kereta api, kentungan, penari kecak, atau pandai gong untuk mendengar bunyinya, lalu menirukan polanya dengan tepuk tangan.",
+      "gambar": [
+        "Kereta api, kentungan ronda, penari kecak, pandai menempa gong."
+      ]
+    },
+    {
+      "id": "tepuk-entak",
+      "judul": "Tepuk tangan dan entakkan kaki",
+      "penjelasan": [
+        "Pola ritme bisa dimainkan dengan tubuh kita.",
+        "Lingkaran putih artinya tepuk tangan.",
+        "Lingkaran biru artinya entakkan kaki.",
+        "Dua lingkaran dalam satu ketukan dimainkan cepat.",
+        "Pola tiga ketukan: tepuk, tepuk, entak.",
+        "Pola empat ketukan: tepuk, tepuk, entak-entak, tepuk.",
+        "Ulangi polanya berkali-kali."
+      ],
+      "contoh": [
+        "Dua ketukan: entak-entak, tepuk.",
+        "Tiga ketukan: tepuk, tepuk, entak."
+      ],
+      "ideInteraksi": "Papan pola ritme: penanda berjalan dari ketukan satu ke ketukan berikutnya. Anak menepuk atau mengentak sesuai simbol, bersama tokoh.",
+      "gambar": [
+        "Papan ritme dua, tiga, dan empat ketukan dengan lingkaran putih dan biru.",
+        "Gambar tangan bertepuk dan kaki mengentak."
+      ]
+    },
+    {
+      "id": "main-ritme",
+      "judul": "Ayo mainkan ritmenya",
+      "penjelasan": [
+        "Kelas dibagi menjadi dua kelompok.",
+        "Kelompok satu bertepuk tangan pada tiap ketukan.",
+        "Kelompok dua memainkan pola ritme.",
+        "Mainkan dengan tempo pelan, sedang, lalu cepat.",
+        "Tepukan bisa diganti pukulan stik drum.",
+        "Boleh juga menepuk meja.",
+        "Ayo buat pola ritmemu sendiri!"
+      ],
+      "contoh": [
+        "Bermain pola ritme bersama teman sebangku."
+      ],
+      "ideInteraksi": "Anak menjadi kelompok dua: menyusun pola di papan ritme, lalu memainkannya bersama ketukan tetap dari tokoh kelompok satu. Anak memilih temponya.",
+      "gambar": [
+        "Dua kelompok anak: satu bertepuk tangan, satu memainkan pola dengan tangan dan kaki.",
+        "Anak memukul meja dengan stik drum."
+      ]
+    }
+  ],
+  "ideGame": "Kereta Ritme: tiap gerbong satu ketukan. Anak mengisi gerbong dengan simbol tepuk atau entak, lalu kereta berjalan dengan tempo yang dipilih dan memainkan polanya.",
+  "latihan": {
+    "saran": {
+      "baik": "Ajak anak bermain pola ritme dua, tiga, dan empat ketukan bersama keluarga dengan tempo beragam.",
+      "belum-konsisten": "Bermain tepuk tangan dan langkah kaki bertempo cepat dan lambat bersama anak di rumah.",
+      "perlu-didampingi": "Ajak anak merasakan denyut jantungnya, lalu menepuk mengikutinya pelan-pelan. Bila masih sulit, bicarakan dengan guru."
+    },
+    "putaran": [
+      {
+        "id": "p1",
+        "fokus": "Ketukan dan tempo",
+        "slot": [
+          {
+            "id": "p1-a",
+            "ringkas": "Bunyi berulang teratur",
+            "varian": [
+              {
+                "id": "p1-a1",
+                "jenis": "pilihan",
+                "tanya": "Mana bunyi yang berulang teratur?",
+                "pilihan": [
+                  {
+                    "id": "guntur",
+                    "label": "Guntur",
+                    "gambar": "Petir dan awan gelap"
+                  },
+                  {
+                    "id": "jam",
+                    "label": "Detak jam",
+                    "gambar": "Jam dinding berdetak"
+                  },
+                  {
+                    "id": "ngobrol",
+                    "label": "Orang mengobrol",
+                    "gambar": "Dua orang bercakap-cakap"
+                  }
+                ],
+                "kunci": "jam",
+                "petunjuk": "Cari bunyi yang jaraknya selalu sama.",
+                "alasan": "Detak jam berbunyi tik, tok dengan teratur."
+              },
+              {
+                "id": "p1-a2",
+                "jenis": "pilihan",
+                "tanya": "Mana bunyi yang berulang teratur?",
+                "pilihan": [
+                  {
+                    "id": "air",
+                    "label": "Tetesan air",
+                    "gambar": "Air menetes satu-satu ke ember"
+                  },
+                  {
+                    "id": "pintu",
+                    "label": "Pintu dibanting",
+                    "gambar": "Pintu ditutup keras"
+                  },
+                  {
+                    "id": "teriak",
+                    "label": "Anak berteriak",
+                    "gambar": "Anak berteriak memanggil teman"
+                  }
+                ],
+                "kunci": "air",
+                "petunjuk": "Cari bunyi yang jaraknya selalu sama.",
+                "alasan": "Tetesan air jatuh satu per satu dengan teratur."
+              },
+              {
+                "id": "p1-a3",
+                "jenis": "pilihan",
+                "tanya": "Mana bunyi yang berulang teratur?",
+                "pilihan": [
+                  {
+                    "id": "anjing",
+                    "label": "Anjing menggonggong",
+                    "gambar": "Anjing menggonggong"
+                  },
+                  {
+                    "id": "kucing",
+                    "label": "Kucing mengeong",
+                    "gambar": "Kucing mengeong"
+                  },
+                  {
+                    "id": "jantung",
+                    "label": "Denyut jantung",
+                    "gambar": "Anak memegang dada kiri"
+                  }
+                ],
+                "kunci": "jantung",
+                "petunjuk": "Letakkan tangan di dadamu. Rasakan.",
+                "alasan": "Denyut jantung berulang dengan teratur."
+              }
+            ]
+          },
+          {
+            "id": "p1-b",
+            "ringkas": "Arti tempo",
+            "varian": [
+              {
+                "id": "p1-b1",
+                "jenis": "pilihan",
+                "tanya": "Tempo menunjukkan apa?",
+                "pilihan": [
+                  {
+                    "id": "penyanyi",
+                    "label": "Banyaknya penyanyi"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat lambatnya musik"
+                  },
+                  {
+                    "id": "judul",
+                    "label": "Judul lagu"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Ingat langkah kaki pelan lalu cepat.",
+                "alasan": "Tempo adalah cepat atau lambatnya musik."
+              },
+              {
+                "id": "p1-b2",
+                "jenis": "pilihan",
+                "tanya": "Mana yang termasuk jenis tempo?",
+                "pilihan": [
+                  {
+                    "id": "warna",
+                    "label": "Merah, kuning, hijau"
+                  },
+                  {
+                    "id": "ukuran",
+                    "label": "Besar dan kecil"
+                  },
+                  {
+                    "id": "tempo",
+                    "label": "Lambat, sedang, cepat"
+                  }
+                ],
+                "kunci": "tempo",
+                "petunjuk": "Tempo berhubungan dengan kecepatan.",
+                "alasan": "Jenis tempo adalah lambat, sedang, dan cepat."
+              },
+              {
+                "id": "p1-b3",
+                "jenis": "pilihan",
+                "tanya": "Lagu yang pelan punya tempo atau tidak?",
+                "pilihan": [
+                  {
+                    "id": "punya",
+                    "label": "Punya tempo"
+                  },
+                  {
+                    "id": "tidak",
+                    "label": "Tidak punya tempo",
+                    "kesalahan": "tempo-hanya-cepat"
+                  }
+                ],
+                "kunci": "punya",
+                "petunjuk": "Lagu pelan bisa dinyanyikan sambil berhitung.",
+                "alasan": "Semua musik punya tempo, termasuk lagu yang pelan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "fokus": "Tempo gerakan di sekitar",
+        "slot": [
+          {
+            "id": "p2-a",
+            "ringkas": "Tempo gerakan",
+            "varian": [
+              {
+                "id": "p2-a1",
+                "jenis": "pilihan",
+                "tanya": "Gerakan ini bertempo apa?",
+                "gambar": "Kura-kura berjalan",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  }
+                ],
+                "kunci": "lambat",
+                "petunjuk": "Bayangkan cara kura-kura berjalan.",
+                "alasan": "Kura-kura berjalan lambat."
+              },
+              {
+                "id": "p2-a2",
+                "jenis": "pilihan",
+                "tanya": "Gerakan ini bertempo apa?",
+                "gambar": "Anak berlari",
+                "pilihan": [
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  }
+                ],
+                "kunci": "cepat",
+                "petunjuk": "Bayangkan anak yang sedang berlomba lari.",
+                "alasan": "Anak yang berlari bergerak cepat."
+              },
+              {
+                "id": "p2-a3",
+                "jenis": "pilihan",
+                "tanya": "Gerakan ini bertempo apa?",
+                "gambar": "Anak merangkak",
+                "pilihan": [
+                  {
+                    "id": "sedang",
+                    "label": "Sedang"
+                  },
+                  {
+                    "id": "lambat",
+                    "label": "Lambat"
+                  },
+                  {
+                    "id": "cepat",
+                    "label": "Cepat"
+                  }
+                ],
+                "kunci": "lambat",
+                "petunjuk": "Bayangkan bayi yang merangkak.",
+                "alasan": "Anak yang merangkak bergerak lambat."
+              }
+            ]
+          },
+          {
+            "id": "p2-b",
+            "ringkas": "Cocokkan gambar dan tempo",
+            "varian": [
+              {
+                "id": "p2-b1",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan temponya.",
+                "pasangan": [
+                  {
+                    "kiri": "Kura-kura",
+                    "gambarKiri": "Kura-kura berjalan",
+                    "kanan": "Lambat"
+                  },
+                  {
+                    "kiri": "Anak berlari",
+                    "gambarKiri": "Anak berlari",
+                    "kanan": "Cepat"
+                  }
+                ],
+                "petunjuk": "Mana yang bergerak pelan?",
+                "alasan": "Kura-kura berjalan lambat. Anak berlari cepat."
+              },
+              {
+                "id": "p2-b2",
+                "jenis": "pasangkan",
+                "tanya": "Pasangkan gambar dengan temponya.",
+                "pasangan": [
+                  {
+                    "kiri": "Anak berlari",
+                    "gambarKiri": "Anak berlari",
+                    "kanan": "Cepat"
+                  },
+                  {
+                    "kiri": "Anak merangkak",
+                    "gambarKiri": "Anak merangkak",
+                    "kanan": "Lambat"
+                  }
+                ],
+                "petunjuk": "Mana yang bergerak paling cepat?",
+                "alasan": "Anak berlari bergerak cepat. Anak merangkak bergerak lambat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "fokus": "Menghitung ketukan dan suku kata",
+        "slot": [
+          {
+            "id": "p3-a",
+            "ringkas": "Hitung tepukan",
+            "varian": [
+              {
+                "id": "p3-a1",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa tepukan?",
+                "gambar": "Dua gambar tangan bertepuk berjajar.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "Tiga ketukan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua ketukan"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat ketukan"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Hitung gambar tangan satu per satu.",
+                "alasan": "Ada dua gambar tangan bertepuk, jadi dua ketukan."
+              },
+              {
+                "id": "p3-a2",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa tepukan?",
+                "gambar": "Tiga gambar tangan bertepuk.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "Dua ketukan"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat ketukan"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga ketukan"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Hitung gambar tangan satu per satu.",
+                "alasan": "Ada tiga gambar tangan bertepuk, jadi tiga ketukan."
+              },
+              {
+                "id": "p3-a3",
+                "jenis": "pilihan",
+                "tanya": "Ada berapa tepukan?",
+                "gambar": "Empat gambar tangan bertepuk.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "Empat ketukan"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga ketukan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua ketukan"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Hitung gambar tangan satu per satu.",
+                "alasan": "Ada empat gambar tangan bertepuk, jadi empat ketukan."
+              }
+            ]
+          },
+          {
+            "id": "p3-b",
+            "ringkas": "Suku kata dan ketukan",
+            "varian": [
+              {
+                "id": "p3-b1",
+                "jenis": "pilihan",
+                "tanya": "Kata ini berapa ketukan?",
+                "kutipan": "je-ruk",
+                "gambar": "Buah jeruk.",
+                "pilihan": [
+                  {
+                    "id": "dua",
+                    "label": "Dua ketukan"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat ketukan"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga ketukan"
+                  }
+                ],
+                "kunci": "dua",
+                "petunjuk": "Tepuk sekali untuk tiap suku kata.",
+                "alasan": "Je-ruk punya dua suku kata, jadi dua ketukan."
+              },
+              {
+                "id": "p3-b2",
+                "jenis": "pilihan",
+                "tanya": "Kata ini berapa ketukan?",
+                "kutipan": "se-pa-tu",
+                "gambar": "Sepasang sepatu.",
+                "pilihan": [
+                  {
+                    "id": "empat",
+                    "label": "Empat ketukan"
+                  },
+                  {
+                    "id": "tiga",
+                    "label": "Tiga ketukan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua ketukan"
+                  }
+                ],
+                "kunci": "tiga",
+                "petunjuk": "Tepuk sekali untuk tiap suku kata.",
+                "alasan": "Se-pa-tu punya tiga suku kata, jadi tiga ketukan."
+              },
+              {
+                "id": "p3-b3",
+                "jenis": "pilihan",
+                "tanya": "Kata ini berapa ketukan?",
+                "kutipan": "pa-pan tu-lis",
+                "gambar": "Papan tulis kelas.",
+                "pilihan": [
+                  {
+                    "id": "tiga",
+                    "label": "Tiga ketukan"
+                  },
+                  {
+                    "id": "dua",
+                    "label": "Dua ketukan"
+                  },
+                  {
+                    "id": "empat",
+                    "label": "Empat ketukan"
+                  }
+                ],
+                "kunci": "empat",
+                "petunjuk": "Tepuk sekali untuk tiap suku kata.",
+                "alasan": "Pa-pan tu-lis punya empat suku kata, jadi empat ketukan."
+              }
+            ]
+          },
+          {
+            "id": "p3-c",
+            "ringkas": "Susun suku kata",
+            "varian": [
+              {
+                "id": "p3-c1",
+                "jenis": "urutkan",
+                "tanya": "Susun suku katanya menjadi rambutan.",
+                "butir": [
+                  "ram",
+                  "bu",
+                  "tan"
+                ],
+                "petunjuk": "Ucapkan pelan: ram, lalu bu.",
+                "alasan": "Ram-bu-tan, tiga suku kata, tiga ketukan."
+              },
+              {
+                "id": "p3-c2",
+                "jenis": "urutkan",
+                "tanya": "Susun suku katanya menjadi sepeda.",
+                "butir": [
+                  "se",
+                  "pe",
+                  "da"
+                ],
+                "petunjuk": "Ucapkan pelan: se, lalu pe.",
+                "alasan": "Se-pe-da, tiga suku kata, tiga ketukan."
+              },
+              {
+                "id": "p3-c3",
+                "jenis": "urutkan",
+                "tanya": "Susun suku katanya menjadi kacamata.",
+                "butir": [
+                  "ka",
+                  "ca",
+                  "ma",
+                  "ta"
+                ],
+                "petunjuk": "Ucapkan pelan: ka, lalu ca.",
+                "alasan": "Ka-ca-ma-ta, empat suku kata, empat ketukan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "fokus": "Pola tepuk tangan dan entakan kaki",
+        "slot": [
+          {
+            "id": "p4-a",
+            "ringkas": "Arti simbol ritme",
+            "varian": [
+              {
+                "id": "p4-a1",
+                "jenis": "pilihan",
+                "tanya": "Lingkaran putih artinya apa?",
+                "gambar": "Papan ritme dengan lingkaran putih.",
+                "pilihan": [
+                  {
+                    "id": "entak",
+                    "label": "Entakkan kaki"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk tangan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  }
+                ],
+                "kunci": "tepuk",
+                "petunjuk": "Ingat warna simbol di papan ritme.",
+                "alasan": "Lingkaran putih berarti tepuk tangan."
+              },
+              {
+                "id": "p4-a2",
+                "jenis": "pilihan",
+                "tanya": "Lingkaran biru artinya apa?",
+                "gambar": "Papan ritme dengan lingkaran biru.",
+                "pilihan": [
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk tangan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  },
+                  {
+                    "id": "entak",
+                    "label": "Entakkan kaki"
+                  }
+                ],
+                "kunci": "entak",
+                "petunjuk": "Ingat warna simbol di papan ritme.",
+                "alasan": "Lingkaran biru berarti entakkan kaki."
+              }
+            ]
+          },
+          {
+            "id": "p4-b",
+            "ringkas": "Membaca pola ritme",
+            "varian": [
+              {
+                "id": "p4-b1",
+                "jenis": "pilihan",
+                "tanya": "Ketukan ketiga dimainkan dengan apa?",
+                "cerita": "Pola tiga ketukan: putih, putih, biru.",
+                "gambar": "Papan tiga ketukan: lingkaran putih, putih, biru.",
+                "pilihan": [
+                  {
+                    "id": "entak",
+                    "label": "Entakkan kaki"
+                  },
+                  {
+                    "id": "tepuk",
+                    "label": "Tepuk tangan"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  }
+                ],
+                "kunci": "entak",
+                "petunjuk": "Lihat warna lingkaran ketiga.",
+                "alasan": "Lingkaran ketiga berwarna biru, jadi kaki dientakkan."
+              },
+              {
+                "id": "p4-b2",
+                "jenis": "pilihan",
+                "tanya": "Ada dua lingkaran biru di satu ketukan. Bagaimana memainkannya?",
+                "gambar": "Papan empat ketukan: putih, putih, dua biru, putih.",
+                "pilihan": [
+                  {
+                    "id": "satu-tepuk",
+                    "label": "Satu tepuk tangan"
+                  },
+                  {
+                    "id": "dua-entak",
+                    "label": "Dua entakan cepat"
+                  },
+                  {
+                    "id": "diam",
+                    "label": "Diam saja"
+                  }
+                ],
+                "kunci": "dua-entak",
+                "petunjuk": "Ingat, dua lingkaran dimainkan cepat.",
+                "alasan": "Dua lingkaran biru berarti dua entakan kaki cepat dalam satu ketukan."
+              }
+            ]
+          },
+          {
+            "id": "p4-c",
+            "ringkas": "Memainkan pola ritme",
+            "varian": [
+              {
+                "id": "p4-c1",
+                "jenis": "pilihan",
+                "tanya": "Pola ritme boleh dimainkan dengan tempo apa?",
+                "pilihan": [
+                  {
+                    "id": "cepat",
+                    "label": "Hanya cepat",
+                    "kesalahan": "tempo-hanya-cepat"
+                  },
+                  {
+                    "id": "semua",
+                    "label": "Pelan, sedang, atau cepat"
+                  },
+                  {
+                    "id": "pelan",
+                    "label": "Hanya pelan"
+                  }
+                ],
+                "kunci": "semua",
+                "petunjuk": "Ingat latihan bersama teman sebangku.",
+                "alasan": "Pola ritme bisa dimainkan pelan, sedang, lalu cepat."
+              },
+              {
+                "id": "p4-c2",
+                "jenis": "pilihan",
+                "tanya": "Tepuk tangan bisa diganti dengan apa?",
+                "pilihan": [
+                  {
+                    "id": "gambar",
+                    "label": "Menggambar"
+                  },
+                  {
+                    "id": "baca",
+                    "label": "Membaca buku"
+                  },
+                  {
+                    "id": "stik",
+                    "label": "Pukulan stik drum"
+                  }
+                ],
+                "kunci": "stik",
+                "petunjuk": "Pilih yang menghasilkan bunyi.",
+                "alasan": "Tepukan bisa diganti pukulan stik drum atau tepukan ke meja."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rangkuman": [
+    "Ketukan adalah bunyi yang berulang teratur.",
+    "Tempo adalah cepat atau lambatnya musik.",
+    "Ada tempo lambat, sedang, dan cepat.",
+    "Satu suku kata dibaca dalam satu ketukan.",
+    "Pola ritme bisa dimainkan dengan tepuk tangan dan entakan kaki."
+  ]
+}
