@@ -143,3 +143,4 @@ Status:
 | 2 | pendidikan-agama-kristen | 7 | Aku Rajin ke Gereja | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-07-aku-rajin-ke-gereja/ |
 | 2 | pendidikan-agama-kristen | 8 | Aku Suka Membaca Alkitab | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-08-aku-suka-membaca-alkitab/ |
 | 2 | pendidikan-agama-kristen | 9 | Mengasihi Orang yang Berbeda Suku | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-09-mengasihi-orang-yang-berbeda-suku/ |
+| 2 | pendidikan-agama-kristen | 10 | Mengasihi Orang yang Berbeda Agama | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-kristen/bab-10-mengasihi-orang-yang-berbeda-agama/ |
