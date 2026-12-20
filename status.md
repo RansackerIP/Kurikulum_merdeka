@@ -137,3 +137,4 @@ Status:
 | 6 | pendidikan-agama-khonghucu | 1 | Penciptaan Alam Semesta | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-01-penciptaan-alam-semesta/ |
 | 6 | pendidikan-agama-khonghucu | 2 | San Cai | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-02-san-cai/ |
 | 6 | pendidikan-agama-khonghucu | 3 | Sila-Sila dalam Agama Khonghucu | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-03-sila-sila-dalam-agama-khonghucu/ |
+| 6 | pendidikan-agama-khonghucu | 4 | Sejarah Agama Khonghucu di Indonesia | review-guru | 2026-12-20 | konten/kelas-6/pendidikan-agama-khonghucu/bab-04-sejarah-agama-khonghucu-di-indonesia/ |
