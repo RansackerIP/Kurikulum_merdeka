@@ -138,3 +138,4 @@ Status:
 | 2 | pendidikan-agama-katolik | 2 | Tokoh-tokoh Iman dalam Perjanjian Lama | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-02-tokoh-tokoh-iman-dalam-perjanjian-lama/ |
 | 2 | pendidikan-agama-katolik | 3 | Masa Kanak-kanak Yesus | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-03-masa-kanak-kanak-yesus/ |
 | 2 | pendidikan-agama-katolik | 4 | Beriman dan Berdoa kepada Allah | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-04-beriman-dan-berdoa-kepada-allah/ |
+| 2 | pendidikan-agama-katolik | 5 | Mewujudkan Iman dalam Masyarakat | review-guru | 2026-12-20 | konten/kelas-2/pendidikan-agama-katolik/bab-05-mewujudkan-iman-dalam-masyarakat/ |
