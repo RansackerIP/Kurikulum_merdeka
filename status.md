@@ -136,3 +136,4 @@ Status:
 | 1 | matematika | 8 | Mengenal Diagram | mentah | 2026-12-19 | – |
 | 6 | seni-teater | 1 | Dasar-Dasar Pemeranan | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-01-dasar-dasar-pemeranan/` |
 | 6 | seni-teater | 2 | Menulis Lakon | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-02-menulis-lakon/` |
+| 6 | seni-teater | 3 | Mewujudkan Tokoh | review-guru | 2026-12-20 | `konten/kelas-6/seni-teater/bab-03-mewujudkan-tokoh/` |

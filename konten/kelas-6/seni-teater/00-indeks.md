@@ -10,5 +10,5 @@ Urutan mengikuti buku (4 bab). Buku tidak punya subbab A, B, C; tiap Kegiatan (1
 |----|-----|----|--------|------------|--------|-----------|--------|
 | 1 | Dasar-Dasar Pemeranan | `teater-6-1` | `bab-01-dasar-dasar-pemeranan/` | 25-84 | Mengalami; Merefleksikan; Menciptakan | `teater-5-1`, `teater-5-2` (disimpulkan; buku menyebut "kelas 5", hlm. 26, 28) | review-guru |
 | 2 | Menulis Lakon | `teater-6-2` | `bab-02-menulis-lakon/` | 85-148 | Merefleksikan; Menciptakan; Berdampak | `teater-6-1`, `teater-5-4` (buku menyebut Bab 1 dan "kelas 5", hlm. 88; teater-5-4 disimpulkan) | review-guru |
-| 3 | Mewujudkan Tokoh | `teater-6-3` | – | 149-198 | Mengalami; Merefleksikan; Menciptakan | `teater-6-1`, `teater-6-2`, `teater-5-3` (buku menyebut kelas 5 dan bab sebelumnya, hlm. 152; teater-5-3 disimpulkan) | mentah |
+| 3 | Mewujudkan Tokoh | `teater-6-3` | `bab-03-mewujudkan-tokoh/` | 149-198 | Mengalami; Merefleksikan; Menciptakan | `teater-6-1`, `teater-6-2`, `teater-5-3` (buku menyebut kelas 5 dan bab sebelumnya, hlm. 152; teater-5-3 disimpulkan) | review-guru |
 | 4 | Pementasan | `teater-6-4` | – | 199-248 | Berpikir dan Bekerja Artistik; Menciptakan; Berdampak | `teater-6-1`, `teater-6-2`, `teater-6-3` (buku, hlm. 202) | mentah |
