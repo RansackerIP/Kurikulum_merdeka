@@ -1,0 +1,18 @@
+# Matematika Kelas 4 — Indeks Bab
+
+Fase: B
+Buku Guru: Buku Panduan Guru Matematika untuk SD/MI Kelas IV, Hobri dkk., 2022 (`sumber/kelas-4/matematika/buku-guru.pdf`)
+Buku Siswa: Matematika untuk SD/MI Kelas IV, Hobri dkk., 2022 (`sumber/kelas-4/matematika/buku-siswa.pdf`)
+
+Urutan mengikuti buku (6 bab). Kode bab = `mtk-4-<nomor>`. Halaman PDF: Buku Guru = hlm. cetak + 12, Buku Siswa = hlm. cetak + 12.
+
+| No | Bab | Folder | Prasyarat | Status |
+|----|-----|--------|-----------|--------|
+| 1 | Bilangan Cacah sampai 10.000 | `bab-01-bilangan-cacah-sampai-10000/` | mtk-3-1 | review-guru |
+| 2 | Pecahan | – | – | mentah |
+| 3 | Pola Gambar dan Pola Bilangan | – | – | mentah |
+| 4 | Pengukuran Luas dan Volume | – | – | mentah |
+| 5 | Bangun Datar | – | – | mentah |
+| 6 | Piktogram dan Diagram Batang | – | – | mentah |
+
+Alat bantu lintas bab: `konten/alat-bantu.md` (bagian Matematika kelas 4).

@@ -7,3 +7,17 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Matematika kelas 4
+
+Alat bantu yang dipakai bab Matematika kelas 4. Alat dengan ID yang sama dengan Matematika kelas 1-3 adalah alat yang sama; kolom deskripsi menulis perluasannya untuk kelas 4.
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-blok-dienes` | Blok satuan, puluhan, ratusan, ribuan | Matematika kelas 4 | Perluasan kelas 3: ditambah kubus ribuan (10 papan ratusan). Sepuluh blok satu tempat bisa digabung menjadi satu blok tempat berikutnya (menyimpan) dan dipecah kembali (mengambil). | mtk-4-1 | BS hlm. 25-38; BG hlm. 46-58 |
+| `alat-kartu-bilangan` | Kartu bilangan | Matematika kelas 4 | Sama dengan kelas 1-3. Di kelas 4: kartu 0-9 dari karton 10 x 10 cm, sampai empat paket dengan warna tulisan berbeda (biru, oranye, hijau, merah) untuk menyusun bilangan empat angka. Kartu bisa diambil acak dari kardus. | mtk-4-1 | BS hlm. 6, 13-14, 18; BG hlm. 32-33, 36 |
+| `alat-papan-banding` | Papan spon pembanding | Matematika kelas 4 | Papan spon 80 x 20 cm dibagi kiri dan kanan, masing-masing empat paku untuk kartu bilangan. Anak membuka kartu dari ribuan; saat angka berbeda, tanda >, <, atau = muncul di tengah. | mtk-4-1 | BS hlm. 18-19; BG hlm. 41-42 |
+| `alat-papan-bersusun` | Papan hitung bersusun | Matematika kelas 4 | Perluasan kelas 3: kolom ratusan, puluhan, satuan dengan baris simpanan dan ambilan. Ditambah mode perkalian bersusun (satuan dulu, angka simpanan di atas puluhan) dan pembagian bersusun (hasil bagi di atas, dikurangi lalu angka diturunkan). | mtk-4-1 | BS hlm. 29-47; BG hlm. 50-69 |
+| `alat-tabel-nilai-tempat` | Tabel nilai tempat | Matematika kelas 4 | Perluasan kelas 3: empat kolom ribuan, ratusan, puluhan, satuan untuk bilangan sampai 10.000, bisa berupa empat kardus berlabel. Kolom diisi kartu angka atau blok; nilai tiap angka (6.000, 300, 40, 8) bisa dimunculkan. Mode banding: dua tabel berjajar, kolom ribuan menyala dulu, lalu ratusan, puluhan, satuan bila sebelumnya sama. | mtk-4-1 | BS hlm. 6-27; BG hlm. 31-48 |
+| `alat-uang-rupiah` | Uang rupiah mainan | Matematika kelas 4 | Uang logam Rp100, Rp500 dan uang kertas Rp1.000, Rp2.000 (bisa ditambah Rp5.000, Rp10.000). Anak menyeret uang ke nampan; jumlah di nampan dihitung dan dibandingkan dengan harga. Dipakai untuk mengurai bilangan dan uang kembalian. | mtk-4-1 | BS hlm. 11, 28; BG hlm. 48 |
+| `alat-wadah-sama-banyak` | Wadah sama banyak | Matematika kelas 4 | Sama dengan kelas 3. Di kelas 4: 48 permen atau kerikil dimasukkan bergiliran ke 2, 3, 4, 6, atau 8 wadah; tabel mencatat isi tiap wadah dan sisa. Mode faktor: banyak wadah yang membuat sisa 0 menyala sebagai faktor. | mtk-4-1 | BS hlm. 44-49; BG hlm. 65-72 |
