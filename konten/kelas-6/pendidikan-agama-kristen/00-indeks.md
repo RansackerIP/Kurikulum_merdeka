@@ -1,0 +1,14 @@
+# Pendidikan Agama Kristen dan Budi Pekerti Kelas 6 — Indeks Bab
+
+Fase: C
+Buku Guru: Buku Panduan Guru Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas VI, Novy Amelia Elisabeth Sine, cetakan pertama 2022, ISBN 978-602-244-666-8 (`sumber/kelas-6/pendidikan-agama-kristen/buku-guru.pdf`)
+Buku Siswa: Pendidikan Agama Kristen dan Budi Pekerti untuk SD Kelas VI, Novy Amelia Elisabeth Sine, cetakan pertama 2022, ISBN 978-602-244-649-1 (`sumber/kelas-6/pendidikan-agama-kristen/buku-siswa.pdf`)
+
+Urutan mengikuti buku (12 pelajaran). Buku tidak punya subbab materi: huruf A-G di tiap pelajaran adalah bagian Pengantar, Uraian Materi, Rangkuman, Refleksi, Penilaian, Pengayaan, Doa. Subbab A, B, C (dst.) di berkas = kelompok Kegiatan di Uraian Materi (usulan penyusun).
+Kode mapel: `kristen`. Nomor halaman PDF = halaman cetak + 18 (Buku Guru) dan + 14 (Buku Siswa).
+Elemen, subelemen, CP Fase C, CP Tahunan, Alur Konten, dan TP diambil dari tabel di awal tiap pelajaran Buku Guru.
+Buku tidak memuat kunci jawaban; soal pilihan disusun dari isi buku. Lirik lagu tidak diketik (cek izin).
+
+| No | Bab | Id | Folder | Halaman BS / BG | Elemen | Prasyarat | Status |
+|----|-----|----|--------|-----------------|--------|-----------|--------|
+| 1 | Allah Berkarya di Tengah-Tengah Masyarakat | `kristen-6-1` | `bab-01-allah-berkarya-di-tengah-masyarakat/` | 1-16 / 39-52 | Allah Berkarya | – | review-guru |
