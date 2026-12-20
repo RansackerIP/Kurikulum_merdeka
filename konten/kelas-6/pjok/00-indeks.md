@@ -1,0 +1,15 @@
+# PJOK Kelas 6 — Indeks Bab
+
+Fase: C
+Buku Siswa: Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas VI, Alda Indrawan dan Tri Agus Prasetijo, Cetakan Pertama 2025 (`sumber/kelas-6/pjok/buku-siswa.pdf`)
+Buku Guru: Panduan Guru Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas VI, Tri Agus Prasetijo dan Alda Indrawan, Cetakan Pertama 2025 (`sumber/kelas-6/pjok/buku-guru.pdf`). Sepasang dengan Buku Siswa (5 bab, subbab sama).
+
+Urutan mengikuti buku. Subbab A, B, C, ... mengikuti buku; bagian penutup tiap bab (Uji Kompetensi, Pengayaan, Refleksi) diberi huruf oleh penyusun. Nomor halaman = nomor cetak (PDF Buku Siswa = cetak + 8; PDF Buku Guru = cetak + 14). CP Fase C: Panduan Guru hlm. 7-11 (Tabel 2); TP Kelas 6 hlm. 9-12; ATP per bab hlm. 12-13.
+
+| No | Bab | Id | Folder | Halaman BS | Elemen | Prasyarat | Status |
+|----|-----|----|--------|------------|--------|-----------|--------|
+| 1 | Jago Bergerak: Taktik Juara | `pjok-6-1` | `bab-01-jago-bergerak-taktik-juara/` | 1-36 | Terampil Bergerak | `pjok-5-1`, `pjok-5-2` | review-guru |
+| 2 | Sahabat Lapangan: Serunya Main Adil dan Kompak! | `pjok-6-2` | – | 37-66 | – | – | mentah |
+| 3 | Energi Super: Rahasia Tubuh Sehat dan Kuat | `pjok-6-3` | – | 67-106 | – | – | mentah |
+| 4 | Makanan Sehat: Bahan Bakar untuk Bergerak | `pjok-6-4` | – | 107-142 | – | – | mentah |
+| 5 | Pahlawan Cilik: Siap Menolong dan Jaga Diri | `pjok-6-5` | – | 143-176 | – | – | mentah |
