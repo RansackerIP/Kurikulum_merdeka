@@ -7,3 +7,12 @@ Daftar alat bantu (manipulatif) yang muncul di lebih dari satu bagian materi ata
 | – | – | – | – | – | – |
 
 Contoh entri yang akan muncul nanti: bingkai 10 dan pasangan bilangan (Matematika kelas 1). Entri hanya ditambahkan setelah alat itu benar-benar dipakai di buku.
+
+## Pendidikan Pancasila kelas 3
+
+| ID | Nama | Mapel/kelas | Deskripsi dan perilaku interaktif | Dipakai di | Sumber buku (hlm.) |
+|----|------|-------------|-----------------------------------|------------|--------------------|
+| `alat-tokoh-pancasila-3` | Tokoh buku Pendidikan Pancasila kelas 3 | Pendidikan Pancasila kelas 3 | Abed (Toraja), Bagas (Jawa), Hasan (Palembang) anak laki-laki; Ulfa (NTB, berjilbab), Sonia (Kalimantan Timur), Maruna (Papua) anak perempuan; Sinta dan Bima memakai SIBI (bahasa isyarat). Seragam SD merah putih dan pakaian rumah. Pose dasar: berdiri, melambai, menunjuk, bekerja, bermain, berisyarat. Diketuk: tokoh menyebut nama dan daerah asalnya. | pancasila-3-1 dst. | BS hlm. xvi |
+| `alat-kartu-identitas` | Kartu Identitasku | Pendidikan Pancasila kelas 3 | Kartu dengan kotak foto dan kolom nama, alamat, agama, budaya, suku bangsa, bahasa. Keterangan bisa diseret ke kolom; contoh terisi milik Sonia. | pancasila-3-1 | BS hlm. 8 |
+| `alat-peta-suku-bangsa` | Peta Indonesia suku bangsa dan budaya | Pendidikan Pancasila kelas 3 (cocok juga untuk IPAS) | Peta Indonesia per pulau (Sumatra, Jawa, Kalimantan, Sulawesi, Bali-NTB-NTT, Papua). Diketuk: daftar suku bangsa muncul. Lapisan tambahan: pakaian adat, rumah adat, tarian, lagu, dan permainan daerah (diisi bab yang memakai). Kartu tokoh atau suku bisa diseret ke pulau. | pancasila-3-1, pancasila-3-3 | BS hlm. 11-13, 89-115 |
+| `alat-denah-mata-angin` | Denah lingkungan dengan mata angin | Pendidikan Pancasila kelas 3 (cocok juga untuk IPAS) | Denah sederhana jalan, rumah bernama, dan bangunan umum, dengan mata angin delapan arah. Kak Tata menyebut arah, anak mengetuk bangunan; atau anak menyusun denah sendiri dari kepingan bangunan. Label RT/RW bisa ditampilkan. | pancasila-3-1 | BS hlm. 23, 29, 40 |
